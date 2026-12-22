@@ -1,0 +1,96 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isNotMuted() {
+      let userDoc = get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+      return !('chatMutedUntil' in userDoc)
+        || userDoc.chatMutedUntil == null
+        || userDoc.chatMutedUntil < request.time;
+    }
+
+    // Kullanıcı Profilleri
+    match /users/{uid} {
+      // Sinefil profili ve sıralama görüntüleme için giriş yapmış kullanıcılar okuyabilir
+      allow read: if isSignedIn();
+
+      // İlk profil oluşturmada kritik alanlar yazılamaz
+      allow create: if isOwner(uid)
+        && !request.resource.data.keys().hasAny([
+          'coins', 'points', 'rankPoints', 'league',
+          'dailyAdCount', 'lastAdDate', 'isBanned', 'chatMutedUntil'
+        ]);
+
+      // Güncellemede yalnızca güvenli profil alanlarına izin verilir
+      allow update: if isOwner(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'username', 'avatarUrl', 'favoriteShowIds', 'favoriteShowTitles',
+          'language', 'updatedAt'
+        ]);
+
+      allow delete: if false;
+
+      // Engellenenler (Yazma yalnızca blockUser Cloud Function üzerinden)
+      match /blocked/{targetUid} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+    }
+
+    // Sorular (Doğru şık burada tutulmaz)
+    match /questions/{questionId} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+
+    // Soru Cevap Anahtarları (İstemciye tamamen kapalı)
+    match /question_secrets/{questionId} {
+      allow read, write: if false;
+    }
+
+    // Liderlik Tabloları (Yalnızca Cloud Functions yazar)
+    match /leaderboards/{seasonId}/entries/{uid} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+
+    // Kullanıcı Raporları (Yalnızca submitReport Cloud Function yazar)
+    match /reports/{reportId} {
+      allow read, write: if false;
+    }
+
+    // Kalıcı 1-1 Özel Mesajlaşma (DM)
+    // chatId formatı: alfabetik sıralı "uidA_uidB"
+    match /direct_chats/{chatId} {
+      function isParticipant() {
+        return isSignedIn() && request.auth.uid in resource.data.participants;
+      }
+
+      allow read: if isParticipant();
+      allow create: if isSignedIn()
+        && request.resource.data.participants is list
+        && request.resource.data.participants.size() == 2
+        && request.auth.uid in request.resource.data.participants;
+      allow update, delete: if false;
+
+      match /messages/{messageId} {
+        function parentParticipants() {
+          return get(/databases/$(database)/documents/direct_chats/$(chatId)).data.participants;
+        }
+
+        allow read: if isSignedIn() && request.auth.uid in parentParticipants();
+
+        allow create: if false;
+        allow update, delete: if false;
+      }
+    }
+  }
+}

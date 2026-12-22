@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_028_q01",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Terminator 2: Judgment Day (1991) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Terminator 2: Judgment Day (1991)?",
+    "options_tr": [
+      "Ridley Scott",
+      "Steven Spielberg",
+      "James Cameron",
+      "John McTiernan"
+    ],
+    "options_en": [
+      "Ridley Scott",
+      "Steven Spielberg",
+      "James Cameron",
+      "John McTiernan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film James Cameron tarafından yönetilmiş ve William Wisher ile birlikte yazılmıştır.",
+    "explanation_en": "The film was directed by James Cameron, who co-wrote it with William Wisher.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q02",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Terminator 2'de T-800 model Terminatör'ü kim canlandırmaktadır?",
+    "question_en": "Who stars as the reprogrammed T-800 Terminator in Terminator 2?",
+    "options_tr": [
+      "Sylvester Stallone",
+      "Bruce Willis",
+      "Robert Patrick",
+      "Arnold Schwarzenegger"
+    ],
+    "options_en": [
+      "Sylvester Stallone",
+      "Bruce Willis",
+      "Robert Patrick",
+      "Arnold Schwarzenegger"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Arnold Schwarzenegger, John Connor'ı korumak için yeniden programlanmış T-800'ü canlandırır.",
+    "explanation_en": "Arnold Schwarzenegger portrays the reprogrammed T-800 sent to protect John Connor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q03",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sıvı metalden oluşan gelişmiş suikastçı T-1000 karakterini kim oynamaktadır?",
+    "question_en": "Who portrays the shape-shifting liquid metal T-1000?",
+    "options_tr": [
+      "Robert Patrick",
+      "Michael Biehn",
+      "Lance Henriksen",
+      "Joe Morton"
+    ],
+    "options_en": [
+      "Robert Patrick",
+      "Michael Biehn",
+      "Lance Henriksen",
+      "Joe Morton"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "T-1000 karakterini Robert Patrick canlandırmıştır.",
+    "explanation_en": "The T-1000 is played by Robert Patrick.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q04",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "T-800'ün T-1000'i dondurup parçalamadan önce söylediği ikonik İspanyolca replik nedir?",
+    "question_en": "What iconic Spanish catchphrase does the T-800 say before shattering the frozen T-1000?",
+    "options_tr": [
+      "Adiós, amigo",
+      "Hasta la vista, baby",
+      "No hay problema",
+      "Vaya con Dios"
+    ],
+    "options_en": [
+      "Adiós, amigo",
+      "Hasta la vista, baby",
+      "No hay problema",
+      "Vaya con Dios"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "John Connor'ın öğrettiği 'Hasta la vista, baby' repliği sinema tarihine geçmiştir.",
+    "explanation_en": "The T-800's line 'Hasta la vista, baby' became one of cinema's most iconic quotes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q05",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sarah Connor rolünü hangi oyuncu canlandırmaktadır?",
+    "question_en": "Which actress plays Sarah Connor in Terminator 2?",
+    "options_tr": [
+      "Sigourney Weaver",
+      "Jamie Lee Curtis",
+      "Linda Hamilton",
+      "Carrie Fisher"
+    ],
+    "options_en": [
+      "Sigourney Weaver",
+      "Jamie Lee Curtis",
+      "Linda Hamilton",
+      "Carrie Fisher"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Linda Hamilton, ilk filmdeki gibi Sarah Connor rolünü üstlenmiştir.",
+    "explanation_en": "Linda Hamilton reprises her role as Sarah Connor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q06",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Genç John Connor karakterini kim oynamıştır?",
+    "question_en": "Who played young John Connor in Terminator 2?",
+    "options_tr": [
+      "Christian Bale",
+      "Haley Joel Osment",
+      "Elijah Wood",
+      "Edward Furlong"
+    ],
+    "options_en": [
+      "Christian Bale",
+      "Haley Joel Osment",
+      "Elijah Wood",
+      "Edward Furlong"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John Connor'ı genç oyuncu Edward Furlong canlandırmıştır.",
+    "explanation_en": "Young John Connor was played by Edward Furlong.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q07",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde insanlığa karşı nükleer savaş başlatacak olan yapay zekanın adı nedir?",
+    "question_en": "What is the name of the malevolent artificial intelligence in Terminator 2?",
+    "options_tr": [
+      "Skynet",
+      "HAL 9000",
+      "Matrix",
+      "VIKI"
+    ],
+    "options_en": [
+      "Skynet",
+      "HAL 9000",
+      "Matrix",
+      "VIKI"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gelecekte insanlıkla savaşan yapay zekanın adı Skynet'tir.",
+    "explanation_en": "The artificial intelligence fighting humanity is called Skynet.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q08",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "T-800, filmin finalinde erimiş metal kazanına inerken John'a hangi el işaretini yapar?",
+    "question_en": "What hand gesture does the T-800 give John as it is lowered into the molten steel?",
+    "options_tr": [
+      "Zafer işareti (V)",
+      "Başparmak yukarı (Thumbs-up)",
+      "El sallama",
+      "Asker selamı"
+    ],
+    "options_en": [
+      "Victory sign (V)",
+      "Thumbs-up",
+      "Waving goodbye",
+      "Military salute"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "T-800, kazana batarken John'a başparmak yukarı (thumbs-up) işareti yapar.",
+    "explanation_en": "The T-800 gives John a thumbs-up as it is incinerated in the molten steel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q09",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sarah Connor'ın T-800 ile ilk karşılaştığında duyduğu ve T-800'ün söylediği ünlü replik nedir?",
+    "question_en": "What famous line does the T-800 say to Sarah Connor during their hospital rescue?",
+    "options_tr": [
+      "I'll be back",
+      "Trust me",
+      "Come with me if you want to live",
+      "Stay down"
+    ],
+    "options_en": [
+      "I'll be back",
+      "Trust me",
+      "Come with me if you want to live",
+      "Stay down"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "T-800, Sarah'ya 'Come with me if you want to live' (Yaşamak istiyorsan benimle gel) der.",
+    "explanation_en": "The T-800 tells Sarah, 'Come with me if you want to live.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q10",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Terminator 2: Judgment Day filminin müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the music for Terminator 2: Judgment Day?",
+    "options_tr": [
+      "John Williams",
+      "Alan Silvestri",
+      "Hans Zimmer",
+      "Brad Fiedel"
+    ],
+    "options_en": [
+      "John Williams",
+      "Alan Silvestri",
+      "Hans Zimmer",
+      "Brad Fiedel"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin unutulmaz elektronik müzikleri Brad Fiedel tarafından bestelenmiştir.",
+    "explanation_en": "The film's score was composed by Brad Fiedel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q11",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Skynet'in kehanet edilen 'Kıyamet Günü' (Judgment Day) hangi tarihte gerçekleşecektir?",
+    "question_en": "On what exact date is Skynet's prophesied 'Judgment Day' set to occur?",
+    "options_tr": [
+      "29 Ağustos 1997",
+      "4 Temmuz 1999",
+      "1 Ocak 2000",
+      "12 Mayıs 1995"
+    ],
+    "options_en": [
+      "August 29, 1997",
+      "July 4, 1999",
+      "January 1, 2000",
+      "May 12, 1995"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sarah'ya göre Skynet 29 Ağustos 1997'de bilincini kazanıp nükleer kıyameti başlatacaktır.",
+    "explanation_en": "Judgment Day is prophesied for August 29, 1997, when Skynet becomes self-aware.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q12",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarah Connor filmin başında hangi akıl hastanesinde tutulmaktadır?",
+    "question_en": "In which state hospital is Sarah Connor incarcerated at the start of the film?",
+    "options_tr": [
+      "Arkham Asylum",
+      "Pescadero Devlet Hastanesi (Pescadero State Hospital)",
+      "Bellevue Hastanesi",
+      "Fairview Kliniği"
+    ],
+    "options_en": [
+      "Arkham Asylum",
+      "Pescadero State Hospital",
+      "Bellevue Hospital",
+      "Fairview Clinic"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sarah Connor, Pescadero Devlet Hastanesi'nde tutulmaktadır.",
+    "explanation_en": "Sarah Connor is incarcerated in Pescadero State Hospital.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q13",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarah Connor'ın Pescadero'daki doktorunun adı nedir?",
+    "question_en": "What is the name of Sarah Connor's doctor at Pescadero State Hospital?",
+    "options_tr": [
+      "Dr. Arthur Pendelton",
+      "Dr. Miles Dyson",
+      "Dr. Peter Silberman",
+      "Dr. Sam Loomis"
+    ],
+    "options_en": [
+      "Dr. Arthur Pendelton",
+      "Dr. Miles Dyson",
+      "Dr. Peter Silberman",
+      "Dr. Sam Loomis"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sarah'nın doktoru Earl Boen tarafından canlandırılan Dr. Peter Silberman'dır.",
+    "explanation_en": "Sarah's doctor is Dr. Peter Silberman, played by Earl Boen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q14",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Skynet'in temelini oluşturacak devrimsel mikroişlemciyi geliştiren Cyberdyne mühendisi kimdir?",
+    "question_en": "Who is the Cyberdyne engineer developing the revolutionary microprocessor crucial to Skynet?",
+    "options_tr": [
+      "Peter Silberman",
+      "Todd Voight",
+      "Enrique Salceda",
+      "Miles Bennett Dyson"
+    ],
+    "options_en": [
+      "Peter Silberman",
+      "Todd Voight",
+      "Enrique Salceda",
+      "Miles Bennett Dyson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cyberdyne Systems'ın özel projeler direktörü Miles Bennett Dyson (Joe Morton), Skynet'in işlemcisini geliştirmektedir.",
+    "explanation_en": "Miles Bennett Dyson (Joe Morton) is the director of special projects at Cyberdyne Systems.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q15",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Miles Dyson, araştırmalarını hangi parçalar üzerinden tersine mühendislikle geliştirmiştir?",
+    "question_en": "From what items did Miles Dyson reverse-engineer his microprocessor research?",
+    "options_tr": [
+      "1984 Terminatörünün işlemcisi (CPU) ve kopmuş kolundan",
+      "Bir uzay gemisi enkazından",
+      "Soğuk Savaş döneminden kalma bir süper bilgisayardan",
+      "T-1000'in bir parçasından"
+    ],
+    "options_en": [
+      "The CPU and severed arm of the 1984 Terminator",
+      "A crashed spaceship",
+      "A Cold War supercomputer",
+      "A piece of the T-1000"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dyson, araştırmasının 1984'teki ilk Terminatör'ün işlemcisi ve kopmuş kolundan tersine mühendislikle yapıldığını açıklar.",
+    "explanation_en": "Dyson reveals his research was reverse-engineered from the CPU and severed arm of the 1984 Terminator.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q16",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "T-800 ve T-1000 ilk olarak John Connor'ın peşinde nerede karşılaşırlar?",
+    "question_en": "Where do the T-800 and T-1000 first confront each other while pursuing John Connor?",
+    "options_tr": [
+      "Bir otoyolda",
+      "Bir alışveriş merkezinde (shopping mall)",
+      "Bir tren istasyonunda",
+      "John'un okulunda"
+    ],
+    "options_en": [
+      "On a highway",
+      "In a shopping mall",
+      "At a train station",
+      "At John's school"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "T-1000, John'u bir alışveriş merkezinde bulur ancak T-800 müdahale ederek John'un kaçmasını sağlar (gül kutulu tüfek sahnesi).",
+    "explanation_en": "The T-1000 locates John in a shopping mall, where the T-800 intervenes to help him escape.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q17",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Connor, T-800'ün kendisine itaat etmeye programlı olduğunu anladığında ona hangi yasağı koyar?",
+    "question_en": "What rule does John forbid the T-800 from breaking once he realizes it must obey him?",
+    "options_tr": [
+      "Yalan söylemek",
+      "Araba çalmak",
+      "İnsan öldürmek",
+      "Silah kullanmak"
+    ],
+    "options_en": [
+      "Lying",
+      "Stealing cars",
+      "Killing people",
+      "Using guns"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "John, T-800'e insanları öldürmesini kesinlikle yasaklar.",
+    "explanation_en": "John forbids the T-800 from killing people.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q18",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Connor'ın üvey anne ve babasının adları nedir?",
+    "question_en": "What are the names of John Connor's foster parents?",
+    "options_tr": [
+      "Martha ve Jonathan Kent",
+      "Sarah ve Kyle Reese",
+      "Tarissa ve Miles Dyson",
+      "Janelle ve Todd Voight"
+    ],
+    "options_en": [
+      "Martha and Jonathan Kent",
+      "Sarah and Kyle Reese",
+      "Tarissa and Miles Dyson",
+      "Janelle and Todd Voight"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John, Janelle (Jenette Goldstein) ve Todd Voight (Xander Berkeley) çiftiyle yaşamaktadır.",
+    "explanation_en": "John lives with his foster parents Janelle and Todd Voight.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q19",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Miles Dyson, Cyberdyne binasına yapılan polis baskını sırasında nasıl ölür?",
+    "question_en": "How does Miles Dyson die during the police assault on Cyberdyne?",
+    "options_tr": [
+      "Polis tarafından vurulur ve ölürken patlayıcıları tetikler",
+      "T-1000 tarafından öldürülür",
+      "Sarah Connor tarafından vurulur",
+      "Araba kazasında ölür"
+    ],
+    "options_en": [
+      "Fatally shot by police, detonating the explosives as he dies",
+      "Killed by the T-1000",
+      "Shot by Sarah Connor",
+      "Dies in a car crash"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Polis tarafından ölümcül şekilde vurulan Dyson, son nefesinde patlayıcıların tetiğine basarak laboratuvarı yok eder.",
+    "explanation_en": "Fatally shot by police, Dyson detonates the explosives as he dies to destroy the lab.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q20",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin son çatışması nerede gerçekleşir?",
+    "question_en": "Where does the final showdown of Terminator 2 take place?",
+    "options_tr": [
+      "Bir havaalanında",
+      "Bir çelik fabrikasında (steel mill)",
+      "Bir nükleer santralde",
+      "Meksika sınırında"
+    ],
+    "options_en": [
+      "At an airport",
+      "In a steel mill",
+      "At a nuclear power plant",
+      "At the Mexican border"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "T-1000, Sarah, John ve T-800'ü bir çelik fabrikasında köşeye sıkıştırır.",
+    "explanation_en": "The T-1000 corners Sarah, John, and the T-800 in a steel mill.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q21",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "T-800 neden kendisinin de erimiş çeliğe indirilip yok edilmesi gerektiğini söyler?",
+    "question_en": "Why does the T-800 insist that it must also be destroyed in the molten steel?",
+    "options_tr": [
+      "Pili bittiği için",
+      "Sarah ondan korktuğu için",
+      "Gelecekte Skynet'e temel oluşturacak bir parça kalmaması için",
+      "Zaman yolculuğu kuralı gereği"
+    ],
+    "options_en": [
+      "Its battery is dead",
+      "Because Sarah fears it",
+      "To prevent it from serving as a foundation for Skynet",
+      "Due to time travel rules"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "T-800, kendi işlemcisinin de gelecekte Skynet'in yaratılmasına temel olmaması için yok edilmesi gerektiğini açıklar.",
+    "explanation_en": "The T-800 explains it must be destroyed to prevent its technology from serving as a foundation for Skynet.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q22",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Terminator 2'nin 1991 yılındaki bütçesi ne kadardı ve bu konuda nasıl bir rekor kırdı?",
+    "question_en": "What was Terminator 2's budget, and what record did it hold at the time?",
+    "options_tr": [
+      "30 milyon dolar — en kârlı bağımsız film",
+      "150 milyon dolar — ilk 100 milyon üzeri film",
+      "50 milyon dolar — en pahalı aksiyon filmi",
+      "94–102 milyon dolar — zamanının en pahalı filmi"
+    ],
+    "options_en": [
+      "$30 million — most profitable indie film",
+      "$150 million — first $100M+ film",
+      "$50 million — most expensive action film",
+      "$94–102 million — the most expensive film made in its time"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "94–102 milyon dolarlık bütçesiyle yapıldığı dönemin en pahalı filmiydi.",
+    "explanation_en": "With a $94–102 million budget, it was the most expensive film made in its time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q23",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Terminator 2 dünya genelinde gişede yaklaşık ne kadar hasılat elde etmiştir?",
+    "question_en": "How much did Terminator 2 gross worldwide?",
+    "options_tr": [
+      "519–520.9 milyon dolar",
+      "350 milyon dolar",
+      "210 milyon dolar",
+      "780 milyon dolar"
+    ],
+    "options_en": [
+      "$519–520.9 million",
+      "$350 million",
+      "$210 million",
+      "$780 million"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film dünya çapında 519–520.9 milyon dolar hasılat elde ederek Arnold Schwarzenegger'in en yüksek hasılatlı filmi olmuştur.",
+    "explanation_en": "The film grossed $519–520.9 million worldwide, remaining Schwarzenegger's highest-grossing film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q24",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "T-1000'in Sarah Connor kılığına girdiği sahnelerde gerçek Sarah ile T-1000'i aynı karede gösterebilmek için kimden yararlanılmıştır?",
+    "question_en": "Who appeared alongside Linda Hamilton in scenes where the T-1000 impersonates Sarah Connor?",
+    "options_tr": [
+      "Bir dublör robot",
+      "Linda Hamilton'ın ikiz kız kardeşi Leslie Hamilton Gearren",
+      "Robert Patrick makyajla",
+      "Tamamen CGI"
+    ],
+    "options_en": [
+      "A robot double",
+      "Linda Hamilton's twin sister Leslie Hamilton Gearren",
+      "Robert Patrick in makeup",
+      "Purely CGI"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Linda Hamilton'ın ikiz kardeşi Leslie Hamilton Gearren, T-1000'in Sarah kılığına girdiği sahnelerde oynamıştır.",
+    "explanation_en": "Linda Hamilton's twin sister, Leslie Hamilton Gearren, appeared in scenes where the T-1000 impersonates Sarah.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q25",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Pescadero Devlet Hastanesi'ndeki gardiyanı ve T-1000'in onun kılığına girdiği anı hangi ikiz oyuncular canlandırmıştır?",
+    "question_en": "Which twins portrayed the Pescadero State Hospital guard and the T-1000 imitating him?",
+    "options_tr": [
+      "Sprouse ikizleri",
+      "Phelps ikizleri",
+      "Don ve Dan Stanton",
+      "Winklevoss ikizleri"
+    ],
+    "options_en": [
+      "The Sprouse twins",
+      "The Phelps twins",
+      "Don and Dan Stanton",
+      "The Winklevoss twins"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İkiz oyuncular Don ve Dan Stanton, hastane gardiyanı ve T-1000'in onu taklit ettiği sahneyi canlandırmıştır.",
+    "explanation_en": "Twins Don and Dan Stanton portrayed the guard at Pescadero State Hospital and the T-1000 imitating him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q26",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Sarah'nın Meksika sınırına yakın dostu Enrique Salceda'yı kim canlandırmıştır?",
+    "question_en": "Who played Sarah's friend Enrique Salceda in Terminator 2?",
+    "options_tr": [
+      "Danny Trejo",
+      "Edward James Olmos",
+      "Cheech Marin",
+      "Cástulo Guerra"
+    ],
+    "options_en": [
+      "Danny Trejo",
+      "Edward James Olmos",
+      "Cheech Marin",
+      "Cástulo Guerra"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Enrique Salceda karakterini Cástulo Guerra oynamıştır.",
+    "explanation_en": "Enrique Salceda was played by Cástulo Guerra.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q27",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Terminator 2, 1992 Saturn Ödülleri'nde hangi ödülleri kazanmıştır?",
+    "question_en": "Which awards did Terminator 2 win at the 1992 Saturn Awards?",
+    "options_tr": [
+      "En İyi Bilim Kurgu Filmi, En İyi Yönetmen, En İyi Kadın Oyuncu, En İyi Genç Oyuncu ve En İyi Özel Efekt",
+      "Sadece En İyi Özel Efekt",
+      "Sadece En İyi Erkek Oyuncu",
+      "Hiç ödül alamadı"
+    ],
+    "options_en": [
+      "Best Science Fiction Film, Best Director, Best Actress, Best Younger Actor, and Best Special Effects",
+      "Only Best Special Effects",
+      "Only Best Actor",
+      "None"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film 1992 Saturn Ödülleri'nde En İyi Bilim Kurgu, Yönetmen (Cameron), Kadın Oyuncu (Hamilton), Genç Oyuncu (Furlong) ve Özel Efekt ödüllerini aldı.",
+    "explanation_en": "At the 1992 Saturn Awards, it won Best Sci-Fi Film, Best Director, Best Actress, Best Performance by a Younger Actor, and Best Special Effects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q28",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "45. BAFTA Ödülleri'nde Terminator 2 hangi iki kategoride ödül kazanmıştır?",
+    "question_en": "In which two categories did Terminator 2 win at the 45th BAFTA Awards?",
+    "options_tr": [
+      "En İyi Film ve En İyi Kurgu",
+      "En İyi Ses ve En İyi Özel Görsel Efektler",
+      "En İyi Müzik ve En İyi Görüntü",
+      "En İyi Senaryo ve En İyi Kostüm"
+    ],
+    "options_en": [
+      "Best Film and Best Editing",
+      "Best Sound and Best Special Visual Effects",
+      "Best Music and Best Cinematography",
+      "Best Screenplay and Best Costume"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, BAFTA'da En İyi Ses ve En İyi Özel Görsel Efektler ödüllerini kazanmıştır.",
+    "explanation_en": "At the 45th BAFTA Awards, Terminator 2 won Best Sound and Best Special Visual Effects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q29",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Terminator 2'nin özel efektlerinde Stan Winston ile birlikte çalışan görsel efekt stüdyosu hangisidir?",
+    "question_en": "Which visual effects studio worked alongside Stan Winston on Terminator 2?",
+    "options_tr": [
+      "Weta Digital",
+      "Pixar",
+      "ILM (Industrial Light & Magic)",
+      "Digital Domain"
+    ],
+    "options_en": [
+      "Weta Digital",
+      "Pixar",
+      "ILM (Industrial Light & Magic)",
+      "Digital Domain"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin çığır açan görsel efektleri ILM ve Stan Winston tarafından yapılmıştır.",
+    "explanation_en": "The film's groundbreaking visual effects were created by ILM and Stan Winston.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q30",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Terminator 2: Judgment Day hangi yıl ABD Kongre Kütüphanesi Ulusal Film Arşivi'ne (National Film Registry) seçilmiştir?",
+    "question_en": "In what year was Terminator 2 selected for preservation in the U.S. National Film Registry?",
+    "options_tr": [
+      "2001",
+      "2010",
+      "2015",
+      "2023"
+    ],
+    "options_en": [
+      "2001",
+      "2010",
+      "2015",
+      "2023"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 2023 yılında Kongre Kütüphanesi tarafından Ulusal Film Arşivi'ne seçilmiştir.",
+    "explanation_en": "In 2023, the Library of Congress selected Terminator 2 for preservation in the National Film Registry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q31",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin başında T-800 ve T-1000 gelecekten hangi yıla gönderilir?",
+    "question_en": "From 2029, to which year are the T-800 and T-1000 sent back in Terminator 2?",
+    "options_tr": [
+      "1995",
+      "1991",
+      "1984",
+      "1997"
+    ],
+    "options_en": [
+      "1995",
+      "1991",
+      "1984",
+      "1997"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "2029 yılından 1995 Los Angeles'ına gönderilirler.",
+    "explanation_en": "They are sent back from 2029 to 1995 Los Angeles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q32",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Terminator 2'nin süresi kaç dakikadır?",
+    "question_en": "What is the theatrical running time of Terminator 2?",
+    "options_tr": [
+      "107 dakika",
+      "137 dakika",
+      "121 dakika",
+      "154 dakika"
+    ],
+    "options_en": [
+      "107 minutes",
+      "137 minutes",
+      "121 minutes",
+      "154 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Terminator 2: Judgment Day'in sinema gösterim süresi 137 dakikadır.",
+    "explanation_en": "The running time of Terminator 2: Judgment Day is 137 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q33",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin görüntü yönetmeni kimdir?",
+    "question_en": "Who was the cinematographer of Terminator 2?",
+    "options_tr": [
+      "Dean Cundey",
+      "Janusz Kamiński",
+      "Adam Greenberg",
+      "Roger Deakins"
+    ],
+    "options_en": [
+      "Dean Cundey",
+      "Janusz Kamiński",
+      "Adam Greenberg",
+      "Roger Deakins"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin görüntü yönetmenliğini Adam Greenberg yapmıştır.",
+    "explanation_en": "The cinematography was by Adam Greenberg.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q34",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Connor, T-1000'in üvey anne ve babasını öldürdüğünü nasıl anlar?",
+    "question_en": "How does John realize the T-1000 has killed his foster parents?",
+    "options_tr": [
+      "Polis telsizinden duyarak",
+      "Haberlerden öğrenerek",
+      "Eve gidip görerek",
+      "Eve telefon açtığında T-800'ün durumu çıkarsamasıyla"
+    ],
+    "options_en": [
+      "Over police radio",
+      "From the news",
+      "By going home",
+      "When John calls to warn them and the T-800 deduces it"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John üvey ailesini uyarmak için telefon ettiğinde T-800, T-1000'in onları çoktan öldürdüğünü çıkarsar.",
+    "explanation_en": "When John calls to warn his foster parents, the T-800 deduces that the T-1000 has already killed them.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q35",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarah Connor, T-800'ün John ile kurduğu ilişkiyi yolculuk boyunca nasıl görmeye başlar?",
+    "question_en": "How does Sarah come to view the T-800's relationship with John during their journey?",
+    "options_tr": [
+      "John için bir arkadaş ve baba figürü olarak",
+      "Tehlikeli bir tehdit olarak",
+      "Sadece bir koruma makinesi olarak",
+      "Bir düşman olarak"
+    ],
+    "options_en": [
+      "As a friend and father figure to John",
+      "As a dangerous threat",
+      "Merely as a bodyguard machine",
+      "As an enemy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sarah, T-800'ün John'a bir arkadaş ve baba figürü gibi davrandığını görür.",
+    "explanation_en": "Sarah sees the T-800 serving as a friend and father figure to John.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q36",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarah Connor, Miles Dyson'ı evinde öldürmeye karar verdiğinde neden vazgeçer?",
+    "question_en": "Why does Sarah abandon her plan to kill Miles Dyson in his home?",
+    "options_tr": [
+      "T-800 engel olduğu için",
+      "Dyson'ı öldürmeye elinin varmaması üzerine planından vazgeçer",
+      "Polis bastığı için",
+      "Dyson kaçtığı için"
+    ],
+    "options_en": [
+      "The T-800 stops her",
+      "She cannot bring herself to kill him",
+      "Police arrive",
+      "Dyson escapes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sarah, Dyson'a evinde saldırır ama onu öldürmeyi kendine yediremez ve planından vazgeçer.",
+    "explanation_en": "Sarah attacks Dyson in his home but cannot bring herself to kill him, abandoning her plan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q37",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Miles Dyson'ın eşi Tarissa ve oğlu Danny'yi kimler canlandırmıştır?",
+    "question_en": "Who played Miles Dyson's wife Tarissa and son Danny?",
+    "options_tr": [
+      "Angela Bassett ve Jaden Smith",
+      "Viola Davis ve Michael B. Jordan",
+      "S. Epatha Merkerson ve DeVaughn Nixon",
+      "Alfre Woodard veLarenz Tate"
+    ],
+    "options_en": [
+      "Angela Bassett and Jaden Smith",
+      "Viola Davis and Michael B. Jordan",
+      "S. Epatha Merkerson and DeVaughn Nixon",
+      "Alfre Woodard and Larenz Tate"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tarissa Dyson'ı S. Epatha Merkerson, oğlu Danny'yi ise DeVaughn Nixon canlandırmıştır.",
+    "explanation_en": "Tarissa and Danny Dyson were played by S. Epatha Merkerson and DeVaughn Nixon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q38",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Connor'ın alışveriş merkezindeki genç arkadaşı Tim'i kim oynamıştır?",
+    "question_en": "Who played John Connor's friend Tim?",
+    "options_tr": [
+      "Jonathan Brandis",
+      "Wil Wheaton",
+      "Corey Feldman",
+      "Danny Cooksey"
+    ],
+    "options_en": [
+      "Jonathan Brandis",
+      "Wil Wheaton",
+      "Corey Feldman",
+      "Danny Cooksey"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John'un arkadaşı Tim'i Danny Cooksey canlandırmıştır.",
+    "explanation_en": "John's friend Tim was played by Danny Cooksey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q39",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "T-800'ün tam model tanımı (cast listesinde geçtiği şekliyle) nedir?",
+    "question_en": "What is the T-800's full model designation as listed in the cast?",
+    "options_tr": [
+      "Model 101 Series 800",
+      "Model 100 Series 700",
+      "Model 202 Series 850",
+      "Model 101 Series 900"
+    ],
+    "options_en": [
+      "Model 101 Series 800",
+      "Model 100 Series 700",
+      "Model 202 Series 850",
+      "Model 101 Series 900"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Arnold Schwarzenegger'in karakteri yeniden programlanmış 'Model 101 Series 800' olarak tanımlanır.",
+    "explanation_en": "Schwarzenegger's character is a reprogrammed Model 101 Series 800 'T-800' Terminator.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q40",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarah Connor filmin sonunda otoyolda ilerlerken gelecek hakkında ne düşünür?",
+    "question_en": "What does Sarah reflect on at the end of the film as she drives down the highway?",
+    "options_tr": [
+      "Savaşın kaçınılmaz olduğunu",
+      "Bir T-800 bile yaşamın değerini öğrenebiliyorsa insanlığın da öğrenebileceğini",
+      "Meksika'da saklanacaklarını",
+      "Skynet'in geri döneceğini"
+    ],
+    "options_en": [
+      "That war is inevitable",
+      "That if a T-800 can learn the value of life, so can humanity",
+      "That they will hide in Mexico",
+      "That Skynet will return"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sarah, eğer bir makine bile yaşamın değerini öğrenebiliyorsa insanlığın da bunu başarabileceğine dair umut duyar.",
+    "explanation_en": "Sarah muses that if the T-800 could learn the value of life, so can humanity.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q41",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "T-800'ün dış görünüşü (metal iç iskeletinin üzeri) ne ile kaplıdır?",
+    "question_en": "What covers the T-800's metal endoskeleton?",
+    "options_tr": [
+      "Sıvı metal",
+      "Titanyum zırh",
+      "Canlı insan dokusu",
+      "Karbon fiber"
+    ],
+    "options_en": [
+      "Liquid metal",
+      "Titanium armor",
+      "Living human tissue",
+      "Carbon fiber"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "T-800, metal bir iç iskeletin (endoskeleton) üzerinde canlı insan dokusuyla kaplıdır.",
+    "explanation_en": "The T-800 is composed of living human tissue over a metal endoskeleton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q42",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "T-1000'in gövdesi hangi maddeden yapılmıştır?",
+    "question_en": "What material is the T-1000 made of?",
+    "options_tr": [
+      "Çelik alaşım",
+      "Radyoaktif kristal",
+      "Plastik polimer",
+      "Sıvı metal (liquid metal)"
+    ],
+    "options_en": [
+      "Steel alloy",
+      "Radioactive crystal",
+      "Plastic polymer",
+      "Liquid metal"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "T-1000, neredeyse yok edilemez sıvı metalden oluşan şekil değiştirebilen bir prototiptir.",
+    "explanation_en": "The T-1000 is a shape-shifting prototype made of virtually indestructible liquid metal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q43",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Terminator 2'nin yapım şirketlerinden biri olan ve James Cameron'ın kurduğu stüdyo hangisidir?",
+    "question_en": "Which production company co-founded by James Cameron produced Terminator 2?",
+    "options_tr": [
+      "Lightstorm Entertainment",
+      "Amblin Entertainment",
+      "Bad Robot",
+      "Syncopy"
+    ],
+    "options_en": [
+      "Lightstorm Entertainment",
+      "Amblin Entertainment",
+      "Bad Robot",
+      "Syncopy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film; Carolco Pictures, Pacific Western Productions, Lightstorm Entertainment ve Le Studio Canal+ ortak yapımıdır.",
+    "explanation_en": "The film was produced by Carolco Pictures, Pacific Western Productions, Lightstorm Entertainment, and Le Studio Canal+.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q44",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Terminator 2'nin ABD'deki dağıtımını hangi şirket üstlenmiştir?",
+    "question_en": "Which company distributed Terminator 2 in the United States?",
+    "options_tr": [
+      "Universal Pictures",
+      "Tri-Star Pictures",
+      "Paramount Pictures",
+      "20th Century Fox"
+    ],
+    "options_en": [
+      "Universal Pictures",
+      "Tri-Star Pictures",
+      "Paramount Pictures",
+      "20th Century Fox"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin ABD dağıtımını Tri-Star Pictures yapmıştır.",
+    "explanation_en": "The film was distributed in the US by Tri-Star Pictures.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q45",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Terminator 2'nin kurgucuları arasında kimler yer almaktadır?",
+    "question_en": "Who edited Terminator 2: Judgment Day?",
+    "options_tr": [
+      "Michael Kahn ve Pietro Scalia",
+      "Thelma Schoonmaker ve Lee Smith",
+      "Conrad Buff, Mark Goldblatt ve Richard A. Harris",
+      "Arthur Schmidt ve Tom Cross"
+    ],
+    "options_en": [
+      "Michael Kahn and Pietro Scalia",
+      "Thelma Schoonmaker and Lee Smith",
+      "Conrad Buff, Mark Goldblatt, and Richard A. Harris",
+      "Arthur Schmidt and Tom Cross"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin kurgusu Conrad Buff, Mark Goldblatt ve Richard A. Harris tarafından yapılmıştır.",
+    "explanation_en": "Terminator 2 was edited by Conrad Buff, Mark Goldblatt, and Richard A. Harris.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q46",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Çelik fabrikasında T-1000 John'u kandırmak için kimin sesini ve görünüşünü taklit eder?",
+    "question_en": "Whose appearance and voice does the T-1000 assume in the steel mill to lure out John?",
+    "options_tr": [
+      "Dr. Silberman'ın",
+      "T-800'ün",
+      "Miles Dyson'ın",
+      "Sarah Connor'ın"
+    ],
+    "options_en": [
+      "Dr. Silberman's",
+      "The T-800's",
+      "Miles Dyson's",
+      "Sarah Connor's"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "T-1000, John'u tuzağa düşürmek için annesi Sarah Connor'ın görünümünü ve sesini taklit eder.",
+    "explanation_en": "The T-1000 assumes Sarah Connor's appearance and voice to lure out John.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q47",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John, çelik fabrikasında 1984 Terminatörünün kolunu ve işlemcisini ne yapar?",
+    "question_en": "What does John do with the 1984 Terminator's arm and CPU at the steel mill?",
+    "options_tr": [
+      "Erimiş çelik kazanına atar",
+      "Polise teslim eder",
+      "Meksika'ya götürür",
+      "Gömerek saklar"
+    ],
+    "options_en": [
+      "Throws them into the molten steel vat",
+      "Hands them to the police",
+      "Takes them to Mexico",
+      "Buries them"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "John, 1984 Terminatörünün kolunu ve işlemcisini de erimiş çelik kazanına atarak yok eder.",
+    "explanation_en": "John throws the 1984 Terminator's arm and CPU into the vat of molten steel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q48",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarah Connor, T-800'ü erimiş çeliğe indirmeden önce ona saygısını göstermek için ne yapar?",
+    "question_en": "What does Sarah do before lowering the T-800 into the molten steel to show her respect?",
+    "options_tr": [
+      "Alnından öper",
+      "Elini sıkar (shakes its hand)",
+      "Asker selamı verir",
+      "Ona bir madalya takar"
+    ],
+    "options_en": [
+      "Kisses its forehead",
+      "Shakes its hand",
+      "Gives a military salute",
+      "Pins a medal on it"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "T-800'e saygı duymaya başlayan Sarah, onun elini sıkar ve onu kazana indirir.",
+    "explanation_en": "Having come to respect the T-800, Sarah shakes its hand and lowers it into the vat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q49",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Terminator 2'nin ABD genelinde vizyon tarihi nedir?",
+    "question_en": "When was Terminator 2 released in the United States?",
+    "options_tr": [
+      "25 Aralık 1990",
+      "15 Kasım 1991",
+      "3 Temmuz 1991",
+      "14 Haziran 1992"
+    ],
+    "options_en": [
+      "December 25, 1990",
+      "November 15, 1991",
+      "July 3, 1991",
+      "June 14, 1992"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, 1 Temmuz 1991'de Century City'de galasını yapmış, 3 Temmuz 1991'de ABD'de vizyona girmiştir.",
+    "explanation_en": "It premiered on July 1, 1991, and was released in the United States on July 3, 1991.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_028_q50",
+    "showId": "movie_028",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John, T-800'ün insanlara daha çok benzemesi için ona neler öğretir?",
+    "question_en": "What does John teach the T-800 during their journey to make it more human-like?",
+    "options_tr": [
+      "Araba tamir etmeyi",
+      "Yabancı diller",
+      "Yemek pişirmeyi",
+      "Kalıp ifadeler (catchphrases) ve el işaretleri"
+    ],
+    "options_en": [
+      "Car repair",
+      "Foreign languages",
+      "Cooking",
+      "Catchphrases and hand signs"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John, T-800'e 'Hasta la vista, baby' gibi kalıp ifadeler ve el işaretleri öğretir.",
+    "explanation_en": "John teaches the T-800 catchphrases and hand signs while encouraging it to become more human-like.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "tr_006_q01",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Behzat Ç. ve Cinayet Büro ekibi Türkiye'nin hangi şehrinde görev yapmaktadır?",
+    "question_en": "In which Turkish city do Behzat Ç. and his Homicide Bureau team operate?",
+    "options_tr": [
+      "Ankara",
+      "İstanbul",
+      "İzmir",
+      "Eskişehir"
+    ],
+    "options_en": [
+      "Ankara",
+      "Istanbul",
+      "Izmir",
+      "Eskişehir"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi, soğuk sokakları, pavyonları ve gri atmosferiyle tam bir Ankara polisiyesidir.",
+    "explanation_en": "The series is a quintessential Ankara crime drama set across the Turkish capital.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q02",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin emniyet teşkilatındaki görev birimi hangisidir?",
+    "question_en": "Which police unit does Behzat Ç. lead?",
+    "options_tr": [
+      "Narkotik Şube",
+      "Cinayet Büro Amirliği",
+      "Trafik Denetleme",
+      "Siber Suçlar"
+    ],
+    "options_en": [
+      "Narcotics",
+      "Homicide Bureau",
+      "Traffic Police",
+      "Cybercrime"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Behzat Ç., Ankara Emniyet Müdürlüğü Cinayet Büro Amirliği'nin başkomiseridir.",
+    "explanation_en": "Behzat Ç. serves as Chief Inspector of the Ankara Homicide Bureau.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q03",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Behzat Ç. karakterini canlandıran usta oyuncu kimdir?",
+    "question_en": "Which acclaimed Turkish actor portrays Behzat Ç.?",
+    "options_tr": [
+      "Nejat İşler",
+      "Haluk Bilginer",
+      "Erdal Beşikçioğlu",
+      "Fatih Artman"
+    ],
+    "options_en": [
+      "Nejat İşler",
+      "Haluk Bilginer",
+      "Erdal Beşikçioğlu",
+      "Fatih Artman"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Erdal Beşikçioğlu, Behzat Ç. performansıyla Türk televizyon tarihine damga vurmuştur.",
+    "explanation_en": "Erdal Beşikçioğlu's iconic portrayal of Behzat Ç. defined modern Turkish crime TV.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q04",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin Cinayet Büro'daki üç temel ekip arkadaşı kimlerdir?",
+    "question_en": "Who are Behzat Ç.'s three core Homicide Bureau teammates?",
+    "options_tr": [
+      "Selim, Emre ve Kaan",
+      "Cevdet, Tahsin ve Memduh",
+      "Ercüment, Şevket ve Aziz",
+      "Harun, Hayalet ve Akbaba"
+    ],
+    "options_en": [
+      "Selim, Emre, and Kaan",
+      "Cevdet, Tahsin, and Memduh",
+      "Ercüment, Şevket, and Aziz",
+      "Harun, Hayalet, and Akbaba"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Harun, Hayalet (Sabri) ve Akbaba (İsmet), Behzat Ç.'nin en sadık ekip arkadaşlarıdır.",
+    "explanation_en": "Harun, Hayalet (Sabri), and Akbaba (İsmet) form Behzat's loyal inner circle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q05",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin büyük bir acıyla sarsıldığı ve tüm hikâyenin seyrini değiştiren kızının adı nedir?",
+    "question_en": "What is the name of Behzat Ç.'s daughter, whose tragic death drives the series?",
+    "options_tr": [
+      "Berna",
+      "Eda",
+      "Esra",
+      "Suna"
+    ],
+    "options_en": [
+      "Berna",
+      "Eda",
+      "Esra",
+      "Suna"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Berna'nın ölümü, Behzat Ç.'nin hem baba hem komiser olarak yaşadığı en büyük kırılmadır.",
+    "explanation_en": "The loss of his daughter Berna is the central emotional trauma driving Behzat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q06",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin temelini oluşturan 'Her Temas İz Bırakır' romanının yazarı kimdir?",
+    "question_en": "Who wrote the crime novel 'Her Temas İz Bırakır' on which the series is based?",
+    "options_tr": [
+      "Ahmet Ümit",
+      "Emrah Serbes",
+      "Alper Canıgüz",
+      "Hakan Günday"
+    ],
+    "options_en": [
+      "Ahmet Ümit",
+      "Emrah Serbes",
+      "Alper Canıgüz",
+      "Hakan Günday"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Behzat Ç. karakteri, yazar Emrah Serbes'in romanlarından uyarlanmıştır.",
+    "explanation_en": "The character of Behzat Ç. was created by novelist Emrah Serbes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q07",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki ince belli çay bardağı ve eski dava dosyası hangi ofis atmosferinin simgesidir?",
+    "question_en": "This tulip tea glass and worn case folder symbolize the desk of which police unit?",
+    "options_tr": [
+      "Adli Tıp laboratuvarı",
+      "Savcılık makamı",
+      "Cinayet Büro Amirliği",
+      "Valilik binası"
+    ],
+    "options_en": [
+      "Forensics lab",
+      "Prosecutor's office",
+      "Ankara Homicide Bureau",
+      "Governor's office"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cinayet Büro'da sabaha kadar süren sorguların ve dosya incelemelerinin vazgeçilmezi ince belli çaydır.",
+    "explanation_en": "Endless tulip glasses of tea and worn case files define late nights at the Homicide Bureau.",
+    "imageAsset": "assets/images/questions/tr_006_q07.png",
+    "visualPrompt_en": "Turkish tulip glass of dark tea beside a worn beige manila case folder on a scratched office desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q08",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı-siyah Gençlerbirliği atkısı Behzat Ç.'nin hangi tutkusunu yansıtır?",
+    "question_en": "This red-and-black scarf reflects Behzat Ç.'s lifelong devotion to which Ankara football club?",
+    "options_tr": [
+      "Trabzonspor",
+      "Ankaragücü",
+      "Beşiktaş",
+      "Gençlerbirliği"
+    ],
+    "options_en": [
+      "Trabzonspor",
+      "Ankaragücü",
+      "Beşiktaş",
+      "Gençlerbirliği"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Behzat Ç., gerçek bir Ankara sembolü olan kırmızı-siyahlı Gençlerbirliği taraftarıdır.",
+    "explanation_en": "Behzat Ç. is a devoted supporter of Ankara's iconic red-and-black club, Gençlerbirliği.",
+    "imageAsset": "assets/images/questions/tr_006_q08.png",
+    "visualPrompt_en": "Knitted red and black striped football fan scarf folded neatly on a dark concrete bench, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q09",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Saçma sapan konuşma la!' vurgusundaki sert Ankara şivesi hangi başkomisere aittir?",
+    "question_en": "This blunt Ankara-accented 'Don't talk nonsense!' catchphrase belongs to which chief inspector?",
+    "options_tr": [
+      "Behzat Ç.",
+      "Savcı Esra",
+      "Tahsin Müdür",
+      "Ercüment Çözer"
+    ],
+    "options_en": [
+      "Behzat Ç.",
+      "Prosecutor Esra",
+      "Director Tahsin",
+      "Ercüment Çözer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Saçma sapan konuşma la!' Behzat Ç.'nin en meşhur ve en çok tekrarlanan repliğidir.",
+    "explanation_en": "'Saçma sapan konuşma la!' is Behzat Ç.'s trademark grumpy catchphrase.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_006_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s gruff, weary male studio voice with an Anatolian cadence."
+  },
+  {
+    "id": "tr_006_q10",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hüzünlü elektro-gitar ve piyano eşliğindeki gece müziği hangi grubun imzasını taşır?",
+    "question_en": "This brooding electric-guitar and piano soundtrack is the signature sound of which Turkish rock band?",
+    "options_tr": [
+      "Mor ve Ötesi",
+      "Pilli Bebek",
+      "Duman",
+      "Athena"
+    ],
+    "options_en": [
+      "Mor ve Ötesi",
+      "Pilli Bebek",
+      "Duman",
+      "Athena"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cem Kısmet liderliğindeki Pilli Bebek ('Haram Geceler', 'Bak', 'Olsun'), dizinin ruhunu yaratan müzikleri yapmıştır.",
+    "explanation_en": "Ankara rock band Pilli Bebek created the melancholic soundtrack defining the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_006_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s melancholic brooding Turkish alternative-rock electric guitar arpeggio."
+  },
+  {
+    "id": "tr_006_q11",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin soğukkanlı, zeki ve psikopat baş düşmanı olan varlıklı karakter kimdir?",
+    "question_en": "Who is Behzat Ç.'s wealthy, calculating, and sociopathic arch-nemesis?",
+    "options_tr": [
+      "Aziz Başkomiser",
+      "Memduh Başgan",
+      "Ercüment Çözer",
+      "Şevket"
+    ],
+    "options_en": [
+      "Chief Inspector Aziz",
+      "Memduh Başgan",
+      "Ercüment Çözer",
+      "Şevket"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nejat İşler'in canlandırdığı Ercüment Çözer, 'Saygı' takıntısıyla tanınan unutulmaz kötü karakterdir.",
+    "explanation_en": "Played by Nejat İşler, Ercüment Çözer is the unforgettable nemesis obsessed with 'respect.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q12",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin hem mesleki olarak sık sık çatıştığı hem de derin bir aşk yaşayıp evlendiği savcı kimdir?",
+    "question_en": "Who is the prosecutor whom Behzat Ç. frequently clashes with and eventually marries?",
+    "options_tr": [
+      "Şule",
+      "Savcı Leyla",
+      "Komiser Eda",
+      "Savcı Esra"
+    ],
+    "options_en": [
+      "Şule",
+      "Prosecutor Leyla",
+      "Inspector Eda",
+      "Prosecutor Esra"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Canan Ergüder'in canlandırdığı Savcı Esra, Behzat Ç.'nin hayatındaki en büyük aşkıdır.",
+    "explanation_en": "Played by Canan Ergüder, Prosecutor Esra is Behzat's fiercest intellectual match and wife.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q13",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin alışveriş merkezi yöneticiliği yapan, düzenli ve kurallara bağlı abisinin adı nedir?",
+    "question_en": "What is the name of Behzat Ç.'s tidy, rule-abiding older brother who manages a shopping mall?",
+    "options_tr": [
+      "Şevket",
+      "Tahsin",
+      "Cevdet",
+      "Selim"
+    ],
+    "options_en": [
+      "Şevket",
+      "Tahsin",
+      "Cevdet",
+      "Selim"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ege Aydan'ın canlandırdığı Şevket, kardeşi Behzat'ın tam zıttı bir hayat tarzına sahiptir.",
+    "explanation_en": "Played by Ege Aydan, Şevket is Behzat's polished, orderly older brother.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q14",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cinayet Büro'nun iri yarı, saf kalpli ve Eda'ya aşık komiseri Harun'u kim canlandırmaktadır?",
+    "question_en": "Which actor portrays Harun, the big-hearted Homicide Bureau detective in love with Eda?",
+    "options_tr": [
+      "İnanç Konukçu",
+      "Fatih Artman",
+      "Berkan Şal",
+      "Seda Bakan"
+    ],
+    "options_en": [
+      "İnanç Konukçu",
+      "Fatih Artman",
+      "Berkan Şal",
+      "Seda Bakan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fatih Artman'ın canlandırdığı Harun, 'Seviyorum merkez!' repliğiyle hafızalara kazınmıştır.",
+    "explanation_en": "Fatih Artman plays Harun, famous for his heartfelt 'Seviyorum merkez!' radio confession.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q15",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cinayet Büro'da olay yeri inceleme ve adli detaylara olan tutkusuyla tanınan 'Akbaba' lakaplı polisin gerçek adı nedir?",
+    "question_en": "What is the real name of 'Akbaba', the quiet forensics-loving detective in the Homicide Bureau?",
+    "options_tr": [
+      "Cevdet",
+      "Sabri",
+      "İsmet",
+      "Tahsin"
+    ],
+    "options_en": [
+      "Cevdet",
+      "Sabri",
+      "İsmet",
+      "Tahsin"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Berkan Şal'ın canlandırdığı Akbaba'nın gerçek adı İsmet'tir; ölülerle konuşur gibi delilleri inceler.",
+    "explanation_en": "Played by Berkan Şal, Akbaba's real name is İsmet, known for his eerie devotion to crime scenes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q16",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ercüment Çözer'in her zaman yanında olan, devlet içindeki karanlık bağlantıları yöneten karakter kimdir?",
+    "question_en": "Who is Ercüment Çözer's shadowy ally with deep underworld and state connections?",
+    "options_tr": [
+      "Yalçın",
+      "Tahsin Müdür",
+      "Aziz",
+      "Memduh Başgan"
+    ],
+    "options_en": [
+      "Yalçın",
+      "Director Tahsin",
+      "Aziz",
+      "Memduh Başgan"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Güven Kıraç'ın canlandırdığı Memduh Başgan, Ercüment Çözer'in stratejik ortağıdır.",
+    "explanation_en": "Played by Güven Kıraç, Memduh Başgan is Ercüment Çözer's cunning strategic partner.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q17",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin yıllarca evinde baktığı ve sonradan büyük bir sırrı ortaya çıkan genç kız kimdir?",
+    "question_en": "Who is the mysterious young woman who stays at Behzat Ç.'s apartment and holds a major secret?",
+    "options_tr": [
+      "Şule",
+      "Eda",
+      "Suna",
+      "Ceyda"
+    ],
+    "options_en": [
+      "Şule",
+      "Eda",
+      "Suna",
+      "Ceyda"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Şule, Behzat'ın hayatına ansızın girer ve Berna'nın ölümüyle bağlantılı sarsıcı bir sır taşır.",
+    "explanation_en": "Şule moves into Behzat's life unexpectedly and holds a shocking secret tied to Berna's death.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q18",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eski polis telsizi, Harun'un hangi unutulmaz aşk itirafına sahne olmuştur?",
+    "question_en": "This vintage police walkie-talkie was used by Harun for which unforgettable confession?",
+    "options_tr": [
+      "Ercüment'i ihbar etmesi",
+      "'Seviyorum merkez!' diye tüm emniyete Eda'ya aşkını haykırması",
+      "İstifa etmesi",
+      "Maç skorunu anons etmesi"
+    ],
+    "options_en": [
+      "Reporting Ercüment",
+      "Shouting 'I'm in love, dispatch!' over the police radio",
+      "Resigning on air",
+      "Announcing a football score"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Harun'un telsizden 'Seviyorum merkez!' diye bağırması dizinin en ikonik sahnelerindendir.",
+    "explanation_en": "Harun shouting 'Seviyorum merkez!' into the police radio is one of the show's most beloved scenes.",
+    "imageAsset": "assets/images/questions/tr_006_q18.png",
+    "visualPrompt_en": "Rugged black police handheld two-way radio walkie-talkie with coiled microphone cord on a desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q19",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah deri ceket ve eski beyaz polis aracı hangi başkomiserin Ankara sokaklarındaki imzasıdır?",
+    "question_en": "This worn black leather jacket and plain white patrol car are the street signature of which detective?",
+    "options_tr": [
+      "Şevket",
+      "Ercüment Çözer",
+      "Behzat Ç.",
+      "Memduh Başgan"
+    ],
+    "options_en": [
+      "Şevket",
+      "Ercüment Çözer",
+      "Behzat Ç.",
+      "Memduh Başgan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Behzat Ç., yıpranmış deri ceketi ve Ankara sokaklarında dolaştığı aracıyla tanınır.",
+    "explanation_en": "Behzat Ç. cruises Ankara's gritty streets in his worn black leather jacket.",
+    "imageAsset": "assets/images/questions/tr_006_q19.png",
+    "visualPrompt_en": "Weathered black leather jacket draped over a chair beside car keys under moody overcast light, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q20",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el yapımı tespih ve şık koyu takım elbise hangi 'saygı' takıntılı kötü karakteri temsil eder?",
+    "question_en": "This crisp tailored suit and refined demeanor represent which respect-obsessed antagonist?",
+    "options_tr": [
+      "Cevdet",
+      "Harun",
+      "Hayalet",
+      "Ercüment Çözer"
+    ],
+    "options_en": [
+      "Cevdet",
+      "Harun",
+      "Hayalet",
+      "Ercüment Çözer"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ercüment Çözer, kusursuz giyimi ve 'saygısızlığa tahammülü olmamasıyla' Behzat'ın tam karşıtıdır.",
+    "explanation_en": "Immaculately dressed Ercüment Çözer is Behzat's polished, ruthless polar opposite.",
+    "imageAsset": "assets/images/questions/tr_006_q20.png",
+    "visualPrompt_en": "Immaculate tailored midnight-black designer suit jacket with a crisp white pocket square and cufflinks, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q21",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu polis telsizi cızırtısı ve 'Merkez dinlemede' tonu hangi karakterin ikonik sahnesini hatırlatır?",
+    "question_en": "This crackling police radio static recalls which character's heartfelt broadcast?",
+    "options_tr": [
+      "Harun'un Eda'ya aşk ilanı",
+      "Akbaba'nın otopsi raporu",
+      "Şevket'in AVM anonsu",
+      "Ercüment'in tehdidi"
+    ],
+    "options_en": [
+      "Harun's radio love confession to Eda",
+      "Akbaba's autopsy report",
+      "Şevket's mall announcement",
+      "Ercüment's threat"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Telsiz cızırtısı eşliğindeki 'Seviyorum merkez!' sahnesi izleyicilerin favorisidir.",
+    "explanation_en": "Harun's crackling radio broadcast to dispatch became a legendary Turkish TV moment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_006_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s police walkie-talkie squelch and static click SFX."
+  },
+  {
+    "id": "tr_006_q22",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu gece vakti ıssız Ankara bulvarı ve uzak siren sesi dizinin hangi atmosferini kurar?",
+    "question_en": "This quiet midnight boulevard and distant police siren ambiance defines which mood?",
+    "options_tr": [
+      "Sabah kahvaltısı",
+      "Gece devriyesi ve cinayet ihbarı gerilimi",
+      "Stadyum coşkusu",
+      "Pazar alışverişi"
+    ],
+    "options_en": [
+      "Morning breakfast",
+      "Midnight patrol and homicide call tension",
+      "Stadium celebration",
+      "Sunday shopping"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Soğuk Ankara geceleri ve uzak siren sesleri Cinayet Büro'nun bitmeyen mesaisini anlatır.",
+    "explanation_en": "Cold Ankara nights and distant sirens set the relentless pace of the Homicide Bureau.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_006_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s quiet cold city night wind with a distant fading police siren."
+  },
+  {
+    "id": "tr_006_q23",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cinayet Büro'daki 'Hayalet' lakaplı gizemli ve hüzünlü polisin gerçek adı nedir?",
+    "question_en": "What is the real name of 'Hayalet' (Ghost), the quiet and melancholic detective?",
+    "options_tr": [
+      "Cevdet",
+      "İsmet",
+      "Sabri Özay",
+      "Tahsin"
+    ],
+    "options_en": [
+      "Cevdet",
+      "İsmet",
+      "Sabri Özay",
+      "Tahsin"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İnanç Konukçu'nun canlandırdığı Hayalet'in gerçek adı Sabri'dir.",
+    "explanation_en": "Played by İnanç Konukçu, Hayalet's real name is Sabri Özay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q24",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cinayet Büro'nun kurallara bağlı, genç ve masum komiser yardımcısı kimdir?",
+    "question_en": "Who is the polite, rule-following young assistant detective in the Homicide Bureau?",
+    "options_tr": [
+      "Yalçın",
+      "Selim",
+      "Emre",
+      "Cevdet"
+    ],
+    "options_en": [
+      "Yalçın",
+      "Selim",
+      "Emre",
+      "Cevdet"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Berke Üzrek'in canlandırdığı Cevdet, ekibin en nazik ve kuralcı üyesidir.",
+    "explanation_en": "Played by Berke Üzrek, Cevdet is the team's most polite and by-the-book junior officer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q25",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin emniyetteki amiri olan ve Behzat'ın vukuatlarını sürekli örtbas etmeye çalışan müdür kimdir?",
+    "question_en": "Who is Behzat Ç.'s long-suffering superior at Ankara Police HQ who tries to keep him out of trouble?",
+    "options_tr": [
+      "Tahsin Müdür",
+      "Aziz Başkomiser",
+      "Memduh Başgan",
+      "Şevket"
+    ],
+    "options_en": [
+      "Director Tahsin",
+      "Chief Inspector Aziz",
+      "Memduh Başgan",
+      "Şevket"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Eray Eserol'un canlandırdığı Tahsin Müdür, Behzat'ın tüm öfkesine rağmen ona hep sahip çıkar.",
+    "explanation_en": "Director Tahsin constantly shields Behzat from disciplinary boards despite his temper.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q26",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda ortaya çıkan ve cinayetlerin ardından suç mahalline kesik parmak bırakan gizemli seri katilin lakabı nedir?",
+    "question_en": "What is the nickname of the Season 2 serial killer who leaves severed fingers at crime scenes?",
+    "options_tr": [
+      "Gölge Katil",
+      "Kesik Parmak Cinayetleri (Kırmızı başlıklı katil)",
+      "Ankara Hayaleti",
+      "Gece Avcısı"
+    ],
+    "options_en": [
+      "The Shadow Killer",
+      "The Severed Finger Killer (Kesik Parmak)",
+      "Ankara Phantom",
+      "Night Hunter"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "2. sezonun ana gizemini oluşturan 'Kesik Parmak Cinayetleri' tüm ekibi derinden sarsar.",
+    "explanation_en": "The 'Severed Finger Murders' form the haunting central mystery of Season 2.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q27",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dizinin ilk sinema filmi olan 2011 yapımı filmin tam adı nedir?",
+    "question_en": "What is the full title of the first 2011 Behzat Ç. feature film?",
+    "options_tr": [
+      "Behzat Ç.: Çekiç ve Gül",
+      "Behzat Ç.: Ankara Yanıyor",
+      "Behzat Ç.: Seni Kalbime Gömdüm",
+      "Behzat Ç.: Her Temas İz Bırakır"
+    ],
+    "options_en": [
+      "Behzat Ç.: Çekiç ve Gül",
+      "Behzat Ç.: Ankara Yanıyor",
+      "Behzat Ç.: Seni Kalbime Gömdüm",
+      "Behzat Ç.: Her Temas İz Bırakır"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "2011'de vizyona giren 'Seni Kalbime Gömdüm', Red Kit lakaplı seri katilin peşindeki macerayı anlatır.",
+    "explanation_en": "Released in 2011, 'Seni Kalbime Gömdüm' follows the hunt for the 'Red Kit' killer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q28",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Harun'un yıllarca aşık olup sonunda evlendiği Cinayet Büro'daki kadın komiser kimdir?",
+    "question_en": "Who is the female Homicide Bureau detective whom Harun loves and eventually marries?",
+    "options_tr": [
+      "Aslı",
+      "Esra",
+      "Suna",
+      "Eda"
+    ],
+    "options_en": [
+      "Aslı",
+      "Esra",
+      "Suna",
+      "Eda"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Seda Bakan'ın canlandırdığı Eda, büronun en çalışkan ve sakin komiserlerinden biridir.",
+    "explanation_en": "Played by Seda Bakan, Eda is a sharp, composed detective in the Homicide Bureau.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q29",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sarı olay yeri şeridi ve delil numaraları hangi ekibin titiz incelemelerini özetler?",
+    "question_en": "This yellow crime-scene tape and vintage police evidence tag summarize whose tireless investigations?",
+    "options_tr": [
+      "Akbaba ve Cinayet Büro ekibi",
+      "Şevket'in AVM güvenliği",
+      "Savcılık arşivi",
+      "Üniversite kulübü"
+    ],
+    "options_en": [
+      "Akbaba and the Ankara Homicide Bureau",
+      "Şevket's mall security",
+      "Prosecutor archive",
+      "University club"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Akbaba'nın olay yerindeki en küçük izi bile kaçırmaması, 'Her Temas İz Bırakır' sözünü kanıtlar.",
+    "explanation_en": "Akbaba's keen eye for tiny clues embodies the motto 'Every contact leaves a trace.'",
+    "imageAsset": "assets/images/questions/tr_006_q29.png",
+    "visualPrompt_en": "Yellow crime scene barrier tape next to numbered evidence markers on wet asphalt, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q30",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kasetli eski teyp ve loş masa lambası, Behzat Ç.'nin hangi ruh hâlini yansıtır?",
+    "question_en": "This dim desk lamp and vintage cassette tape reflect Behzat Ç.'s lonely late-night hours where?",
+    "options_tr": [
+      "Emniyet spor salonunda",
+      "Evinde Berna'yı ve Esra'yı düşündüğü gecelerde",
+      "Stadyum tribününde",
+      "AVM ofisinde"
+    ],
+    "options_en": [
+      "At the police gym",
+      "At home reminiscing about Berna and Esra",
+      "In stadium stands",
+      "At the mall office"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Behzat'ın loş ve dağınık evi, yaşadığı derin yalnızlığın ve yasın aynasıdır.",
+    "explanation_en": "Behzat's dimly lit, cluttered apartment mirrors his deep grief and solitude.",
+    "imageAsset": "assets/images/questions/tr_006_q30.png",
+    "visualPrompt_en": "Warm dim desk lamp illuminating a vintage audio cassette and a glass on a cluttered apartment table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q31",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır metalik sorgu odası sandalyesi gıcırtısı hangi gerilimli sahneleri çağrıştırır?",
+    "question_en": "This scraping metal interrogation-room chair sound recalls which tense moments?",
+    "options_tr": [
+      "Kafe sohbeti",
+      "Düğün salonu",
+      "Behzat Ç.'nin şüphelileri sorguya aldığı sahneler",
+      "Park yürüyüşü"
+    ],
+    "options_en": [
+      "Cafe chat",
+      "Wedding hall",
+      "Behzat Ç.'s intense suspect interrogations",
+      "Park walk"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cinayet Büro'nun tek lambalı sorgu odası, dizinin en sert yüzleşmelerine ev sahipliği yapar.",
+    "explanation_en": "The Bureau's stark interrogation room hosts the show's sharpest psychological confrontations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_006_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s metallic chair scraping across a bare concrete interrogation floor."
+  },
+  {
+    "id": "tr_006_q32",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli Ankara oyun havası ritmi, Behzat Ç. ekibinin stres atmak için gittiği hangi mekânı simgeler?",
+    "question_en": "This upbeat Ankara folk-dance rhythm symbolizes which local nightlife spots the team visits?",
+    "options_tr": [
+      "Sirk çadırı",
+      "Opera salonu",
+      "Caz kulübü",
+      "Ankara pavyonları ve meyhaneleri"
+    ],
+    "options_en": [
+      "Circus tent",
+      "Opera house",
+      "Jazz lounge",
+      "Ankara pavyons and local taverns"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ankara'nın kültürel dokusu olan pavyon ve meyhane sahneleri dizinin gerçekçiliğini güçlendirir.",
+    "explanation_en": "Ankara's iconic pavyons and taverns ground the series in authentic local atmosphere.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_006_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s lively Anatolian bağlama and darbuka folk dance rhythm."
+  },
+  {
+    "id": "tr_006_q33",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin yönetmen koltuğunda oturan ve serinin sinematik dilini kuran yönetmen kimdir?",
+    "question_en": "Who directed the original Behzat Ç. television series?",
+    "options_tr": [
+      "Serdar Akar",
+      "Onur Ünlü",
+      "Osman Sınav",
+      "Çağan Irmak"
+    ],
+    "options_en": [
+      "Serdar Akar",
+      "Onur Ünlü",
+      "Osman Sınav",
+      "Çağan Irmak"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Usta yönetmen Serdar Akar, Behzat Ç.'nin sert ve gerçekçi sinema dilini kurmuştur.",
+    "explanation_en": "Acclaimed director Serdar Akar crafted the gritty, cinematic realism of Behzat Ç.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q34",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin 2013 yapımı ikinci sinema filminin adı nedir?",
+    "question_en": "What is the title of the second Behzat Ç. feature film released in 2013?",
+    "options_tr": [
+      "Behzat Ç.: Seni Kalbime Gömdüm",
+      "Behzat Ç.: Ankara Yanıyor",
+      "Behzat Ç.: Kış Gecesi",
+      "Behzat Ç.: Son Sorgu"
+    ],
+    "options_en": [
+      "Behzat Ç.: Seni Kalbime Gömdüm",
+      "Behzat Ç.: Ankara Yanıyor",
+      "Behzat Ç.: Kış Gecesi",
+      "Behzat Ç.: Son Sorgu"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "2013 yapımı 'Ankara Yanıyor', İçişleri Bakanı suikastı etrafında gelişen karanlık bir hikâyeyi işler.",
+    "explanation_en": "Released in 2013, 'Ankara Yanıyor' centers on a high-profile political assassination.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q35",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin 1. sezonunda ekibin başına bela olan eski cinayet büro amiri 'Aziz Başkomiser'i kim canlandırmıştır?",
+    "question_en": "Which actor portrayed 'Chief Inspector Aziz' in the series?",
+    "options_tr": [
+      "Nejat İşler",
+      "Güven Kıraç",
+      "Ahmet Uğurlu",
+      "Ege Aydan"
+    ],
+    "options_en": [
+      "Nejat İşler",
+      "Güven Kıraç",
+      "Ahmet Uğurlu",
+      "Ege Aydan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Usta oyuncu Ahmet Uğurlu, emekli başkomiser Aziz karakterine unutulmaz bir derinlik katmıştır.",
+    "explanation_en": "Veteran actor Ahmet Uğurlu brought unforgettable weight to retired Chief Inspector Aziz.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q36",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin 2022'de dijital platformda geri döndüğü yeni serinin alt başlığı nedir?",
+    "question_en": "What is the subtitle of the 2022 streaming revival of Behzat Ç.?",
+    "options_tr": [
+      "Son Temas",
+      "Ankara Geceleri",
+      "Karanlık Dosya",
+      "Çekiç ve Gül"
+    ],
+    "options_en": [
+      "Final Contact",
+      "Ankara Nights",
+      "Dark File",
+      "Çekiç ve Gül (Hammer and Rose)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Çekiç ve Gül: Bir Behzat Ç. Hikayesi' ile ekip yıllar sonra yeniden izleyiciyle buluşmuştur.",
+    "explanation_en": "'Çekiç ve Gül: Bir Behzat Ç. Hikayesi' reunited the iconic Ankara team in 2022.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q37",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Behzat Ç.'nin 1985'te polis akademisinden mezun olduğu dönemden kalma 'Ç.' harfi neyi simgeler?",
+    "question_en": "What does the mysterious initial 'Ç.' in Behzat Ç.'s name represent in the series?",
+    "options_tr": [
+      "Soyadı hiçbir zaman açıkça söylenmez; gizemli bir imza olarak kalır",
+      "Çınar",
+      "Çelik",
+      "Çetin"
+    ],
+    "options_en": [
+      "His surname is intentionally never revealed, remaining a signature mystery",
+      "Çınar",
+      "Çelik",
+      "Çetin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Behzat Ç.'nin soyadının açılımı romanlarda ve dizide bilinçli olarak hiç açıklanmamıştır.",
+    "explanation_en": "Both the novels and series deliberately keep Behzat's full surname a permanent mystery.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q38",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki çekiç ve kırmızı gül ikilisi, Behzat Ç. evreninin hangi yeni dönem hikâyesinin sembolüdür?",
+    "question_en": "This hammer and red rose pairing is the emblem of which revival chapter of Behzat Ç.?",
+    "options_tr": [
+      "Seni Kalbime Gömdüm",
+      "Çekiç ve Gül",
+      "Ankara Yanıyor",
+      "Her Temas İz Bırakır"
+    ],
+    "options_en": [
+      "Seni Kalbime Gömdüm",
+      "Çekiç ve Gül (Hammer and Rose)",
+      "Ankara Yanıyor",
+      "Her Temas İz Bırakır"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Çekiç ve Gül, sert adalet arayışı ile derin duygusallığın çatışmasını simgeler.",
+    "explanation_en": "The hammer and rose symbolize the clash between harsh justice and tender grief.",
+    "imageAsset": "assets/images/questions/tr_006_q38.png",
+    "visualPrompt_en": "Heavy steel carpenter hammer crossed gently beside a single deep red rose on dark slate, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_006_q39",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu soğuk rüzgârda tek başına yürüyen ayak sesleri ve uzak akustik gitar akoru hangi duygusal final atmosferini yansıtır?",
+    "question_en": "This lone footsteps-in-cold-wind and distant acoustic guitar chord reflects which signature ending mood?",
+    "options_tr": [
+      "Tatil başlangıcı",
+      "Şenlikli bir zafer kutlaması",
+      "Behzat Ç.'nin dosya kapansa bile dinmeyen vicdan muhasebesi",
+      "Düğün konvoyu"
+    ],
+    "options_en": [
+      "Start of a vacation",
+      "A joyful victory parade",
+      "Behzat Ç.'s lingering solitude even after closing a case",
+      "A wedding convoy"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Behzat Ç.'de katil yakalansa bile adalet tam anlamıyla ferahlatmaz; geriye hep buruk bir Ankara sessizliği kalır.",
+    "explanation_en": "Even when a case closes, Behzat Ç. ends on a bittersweet, reflective Ankara silence.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_006_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s solitary minor acoustic guitar chord fading into cold wind."
+  },
+  {
+    "id": "tr_006_q40",
+    "showId": "tr_006",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu eski cam kapının sertçe çarpıp koridorda yankılanması Cinayet Büro'da kimin öfkeyle odaya girdiğini gösterir?",
+    "question_en": "This loud slam of a frosted-glass office door echoing down the hall announces whose fiery entrance?",
+    "options_tr": [
+      "Şevket'in ziyareti",
+      "Cevdet'in çay getirmesi",
+      "Eda'nın dosya teslimi",
+      "Behzat Ç.'nin Tahsin Müdür'ün odasını basması"
+    ],
+    "options_en": [
+      "Şevket visiting",
+      "Cevdet bringing tea",
+      "Eda filing paperwork",
+      "Behzat Ç. storming into Director Tahsin's office"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Behzat Ç., adaletsizliğe veya bürokrasiye kızdığında Tahsin Müdür'ün kapısını sertçe açıp hesap sorar.",
+    "explanation_en": "Whenever bureaucracy gets in the way, Behzat bursts through Director Tahsin's glass door.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_006_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s rattling frosted-glass office door bursting open in a hallway."
+  }
+]

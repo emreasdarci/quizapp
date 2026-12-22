@@ -1,0 +1,93 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:dizi_film_quiz/core/services/play_mode.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:supabase/supabase.dart';
+
+void main() {
+  test('Only the registered app callback opens account confirmation', () {
+    expect(isAccountLink(Uri.parse('$authCallback?code=example')), isTrue);
+    for (final url in [
+      'https://auth/callback',
+      'com.dizifilmquiz.quizapp://bad/callback',
+      'com.dizifilmquiz.quizapp://auth/wrong',
+    ]) {
+      expect(isAccountLink(Uri.parse(url)), isFalse);
+    }
+  });
+  test(
+    'Supabase signup, code verification, recovery and authenticated RPC use the intended endpoints',
+    () async {
+      final api = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
+      final client = createAccounts(
+        'http://127.0.0.1:${api.port}',
+        'sb_publishable_fixture',
+      );
+      const user = {
+        'id': 'player',
+        'aud': 'authenticated',
+        'created_at': '2026-12-01T00:00:00Z',
+        'email': 'user@example.com',
+      };
+      const session = {
+        'access_token': 'fixture',
+        'refresh_token': 'refresh',
+        'expires_in': 3600,
+        'token_type': 'bearer',
+        'user': user,
+      };
+      final paths = <String>[];
+      api.listen((req) async {
+        final path = req.uri.path;
+        paths.add(path);
+        final raw = await utf8.decoder.bind(req).join();
+        if (path.endsWith('signup') || path.endsWith('recover')) {
+          expect(jsonDecode(raw)['code_challenge'], isNotEmpty);
+        }
+        if (path.endsWith('quiz_enter')) {
+          expect(req.headers.value('authorization'), 'Bearer fixture');
+        }
+        req.response.headers.contentType = ContentType.json;
+        req.response.write(
+          jsonEncode(switch (path) {
+            '/auth/v1/signup' => user,
+            '/auth/v1/token' => session,
+            '/rest/v1/rpc/quiz_enter' => {'id': 'player'},
+            _ => <String, dynamic>{},
+          }),
+        );
+        await req.response.close();
+      });
+      try {
+        final auth = client.auth;
+        const mail = 'user@example.com';
+        final signup = await auth.signUp(
+          email: mail,
+          password: 'fixture-password',
+        );
+        expect(signup.session, isNull);
+        await auth.exchangeCodeForSession('signup-fixture');
+        expect(auth.currentUser?.id, 'player');
+        expect((await client.rpc('quiz_enter'))['id'], 'player');
+        await auth.resetPasswordForEmail(mail, redirectTo: authCallback);
+        final recovery = await auth.exchangeCodeForSession('recovery-fixture');
+        expect(recovery.redirectType, AuthChangeEvent.passwordRecovery.name);
+        await auth.signInWithPassword(
+          email: mail,
+          password: 'fixture-password',
+        );
+        expect(
+          paths,
+          containsAll([
+            '/auth/v1/signup',
+            '/auth/v1/recover',
+            '/auth/v1/token',
+          ]),
+        );
+      } finally {
+        await client.dispose();
+        await api.close(force: true);
+      }
+    },
+  );
+}

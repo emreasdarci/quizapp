@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_048_q01",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Arrested Development dizisinde George Bluth Sr.'ın Michael'a sürekli tekrarladığı ve ailenin dondurulmuş muz büfesine işaret eden meşhur repliği nedir?",
+    "question_en": "What famous line does George Bluth Sr. repeatedly tell Michael, referring to the family's frozen banana stand in Arrested Development?",
+    "options_tr": [
+      "Muz standında her zaman para vardır",
+      "Aile her şeyden önce gelir",
+      "Muzlar asla çürümez",
+      "İşleri daima nakit yap"
+    ],
+    "options_en": [
+      "There's always money in the banana stand",
+      "Family always comes first",
+      "Bananas never go bad",
+      "Always do business in cash"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "George Sr., duvarların içine gizlediği 250.000 doları kastederek kelimenin tam anlamıyla 'There's always money in the banana stand' der.",
+    "explanation_en": "George Sr. literally means the $250,000 hidden inside the walls when he says 'There's always money in the banana stand'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q02",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Gob Bluth bir sihirbazlık gösterisi veya planı ters gittiğinde hangi ikonik cümleyi kurar?",
+    "question_en": "What iconic line does Gob Bluth say whenever one of his magic acts or schemes goes wrong?",
+    "options_tr": [
+      "Bu benim suçum değil",
+      "Büyük bir hata yaptım",
+      "Sihir böyle çalışır",
+      "Yine başa döndük"
+    ],
+    "options_en": [
+      "This isn't my fault",
+      "I've made a huge mistake",
+      "That's how magic works",
+      "Back to square one"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gob'ın başarısız anlarında söylediği 'I've made a huge mistake' repliği dizinin en sık tekrarlanan esprilerinden biridir.",
+    "explanation_en": "Gob's 'I've made a huge mistake' is one of the show's most frequently recurring catchphrases.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q03",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tobias Fünke, Blue Man Group seçmelerine hazırlanırken vücudunu tamamen maviye boyadıktan sonra Michael'a telefonda hangi meşhur cümleyi söyler?",
+    "question_en": "After painting his entire body blue while preparing for a Blue Man Group audition, what famous line does Tobias Fünke say to Michael on the phone?",
+    "options_tr": [
+      "Artık görünmez oldum",
+      "Sanırım mavi bir adama dönüştüm",
+      "Korkarım kendimi yeni maviye boyadım",
+      "Bu boya hiç çıkmıyor"
+    ],
+    "options_en": [
+      "I'm invisible now",
+      "I think I turned into a blue man",
+      "I'm afraid I just blue myself",
+      "This paint won't come off"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tobias'ın farkında olmadan çift anlamlı kurduğu 'I'm afraid I just blue myself' repliği hayranların favori alıntılarındandır.",
+    "explanation_en": "Tobias's oblivious double entendre 'I'm afraid I just blue myself' is a beloved fan-favorite quote.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q04",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin dış ses anlatıcısı (narrator) olarak bölümler boyu Bluth ailesinin çelişkilerini ve yalanlarını kim seslendirir?",
+    "question_en": "Who serves as the deadpan narrator throughout Arrested Development, exposing the Bluth family's contradictions and lies?",
+    "options_tr": [
+      "Jeffrey Tambor",
+      "Jason Bateman",
+      "Will Arnett",
+      "Ron Howard"
+    ],
+    "options_en": [
+      "Jeffrey Tambor",
+      "Jason Bateman",
+      "Will Arnett",
+      "Ron Howard"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizinin yapımcılarından Ron Howard, anlatıcı olarak hikâyeye esprili yorumlar ve düzeltmeler ekler.",
+    "explanation_en": "Executive producer Ron Howard voices the narrator, adding dry comedic commentary and instant fact-checks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q05",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George Michael'ın muhafazakâr sevgilisi Ann Veal'dan bahsedildiğinde, Michael ve diğer aile üyeleri genellikle nasıl tepki verir?",
+    "question_en": "How do Michael and the other Bluth family members usually react whenever George Michael's girlfriend Ann Veal is mentioned?",
+    "options_tr": [
+      "'O mu?' ('Her?') diyerek varlığını unutmuş gibi davranırlar",
+      "Onu çok sevip sürekli överler",
+      "Onu her galaya davet ederler",
+      "Onu aile şirketine müdür yaparlar"
+    ],
+    "options_en": [
+      "They ask 'Her?' as if forgetting she exists or matters",
+      "They praise her constantly",
+      "They insist on inviting her to every gala",
+      "They make her manager of the company"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aile üyeleri Ann'i o kadar sıradan bulur ki, George Michael ondan bahsettiğinde 'Her?' sorusu tekrar eden bir şakaya dönüşür.",
+    "explanation_en": "The family finds Ann so forgettable that 'Her?' becomes a signature running gag whenever she is brought up.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q06",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Lucille Bluth, Michael'a ekonomiden ve sıradan insanların hayatından ne kadar kopuk olduğunu gösteren hangi meşhur soruyu sorar?",
+    "question_en": "Which famous question does Lucille Bluth ask Michael that highlights how out of touch she is with everyday prices?",
+    "options_tr": [
+      "Bir fincan kahve 50 dolar değil mi?",
+      "Bir muz ne kadar olabilir ki, Michael? 10 dolar mı?",
+      "Otobüs bileti 100 dolar tutar mı?",
+      "Bir litre süt 20 dolar mıdır?"
+    ],
+    "options_en": [
+      "Isn't a cup of coffee $50?",
+      "It's one banana, Michael. What could it cost, $10?",
+      "Does a bus ticket cost $100?",
+      "Is a gallon of milk $20?"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lucille'in 'It's one banana, Michael. What could it cost, $10?' repliği dizinin en ünlü zenginlik eleştirisi şakalarındandır.",
+    "explanation_en": "Lucille's 'It's one banana, Michael. What could it cost, $10?' is one of the series' most quoted lines.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q07",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görselde Bluth ailesinin iskelede işlettiği, çikolata kaplı dondurulmuş tatlılar satan ve çatısı dev bir meyve şeklinde olan ikonik kulübe yer alıyor. Bu mekan hangisidir?",
+    "question_en": "The image shows the Bluth family's iconic pier kiosk shaped like a giant fruit that sells chocolate-dipped frozen treats. What is this stand?",
+    "options_tr": [
+      "Balboa Bay Lobster Shack",
+      "Sudden Valley Ice Cream",
+      "Bluth's Original Frozen Banana Stand",
+      "Gob's Magic Booth"
+    ],
+    "options_en": [
+      "Balboa Bay Lobster Shack",
+      "Sudden Valley Ice Cream",
+      "Bluth's Original Frozen Banana Stand",
+      "Gob's Magic Booth"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bluth's Original Frozen Banana Stand, dizinin hem açılış bölümünde hem de aile sırlarında kilit rol oynar.",
+    "explanation_en": "Bluth's Original Frozen Banana Stand plays a central role from the pilot episode onward.",
+    "imageAsset": "assets/images/questions/show_048_q07.png",
+    "visualPrompt_en": "Small wooden seaside pier kiosk shaped like a giant yellow peeled fruit with a serving window and wooden boardwalk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q08",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görselde Bluth ailesinin özel jeti satıldıktan sonra Michael'ın sürmek zorunda kaldığı havalimanı aracı görülüyor. Bu araç nedir?",
+    "question_en": "The image shows the airport vehicle Michael is forced to drive after the family loses its private jet. What is this vehicle?",
+    "options_tr": [
+      "Kruvaziyer servis minibüsü",
+      "Bagaj taşıma traktörü",
+      "Limuzin",
+      "Merdivenli uçak biniş aracı (Stair Car)"
+    ],
+    "options_en": [
+      "Cruise shuttle van",
+      "Baggage tug tractor",
+      "Stretch limousine",
+      "Airport stair car"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Merdivenli uçak biniş aracı (stair car), 'kaçak yolculara (hop-ons)' dikkat edilmesi gereken esprisiyle dizinin simgesidir.",
+    "explanation_en": "The airport stair car becomes a running gag, especially with Michael's constant warnings about 'hop-ons'.",
+    "imageAsset": "assets/images/questions/show_048_q08.png",
+    "visualPrompt_en": "Blue and white commercial airport boarding truck with tall metal passenger staircase mounted on the roof, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q09",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses kaydında hapishane ziyaret odasında gardiyanların George Sr. ile ailesi fiziksel temas kurduğunda hep bir ağızdan bağırdığı uyarı duyuluyor. Bu iki kelimelik slogan nedir?",
+    "question_en": "In this audio clip, prison guards shout a two-word warning in unison whenever George Sr. makes physical contact with his family. What is it?",
+    "options_tr": [
+      "DOKUNMAK YASAK! (NO TOUCHING!)",
+      "GERİ ÇEKİLİN! (STEP BACK!)",
+      "SÜRE DOLDU! (TIME'S UP!)",
+      "YERİNİZE GEÇİN! (SIT DOWN!)"
+    ],
+    "options_en": [
+      "NO TOUCHING!",
+      "STEP BACK!",
+      "TIME'S UP!",
+      "SIT DOWN!"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gardiyanların kollarını kaldırarak 'NO TOUCHING!' diye bağırması hapishane sahnelerinin vazgeçilmez şakasıdır.",
+    "explanation_en": "The guards raising their arms and shouting 'NO TOUCHING!' is a classic prison-visit running gag.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_048_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Studio-recorded unison shout by stern prison guards in a reverberant visitation room, 2 seconds."
+  },
+  {
+    "id": "show_048_q10",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses kaydında Bluth ailesi üyelerinin her birinin bambaşka ve tuhaf şekillerde taklit ettiği hayvan sesi duyuluyor. Aile üyeleri hangi hayvanı taklit etmektedir?",
+    "question_en": "In this audio clip, members of the Bluth family each perform wildly inaccurate impressions of a farm animal. What animal are they imitating?",
+    "options_tr": [
+      "Ördek (Duck)",
+      "Tavuk (Chicken)",
+      "Hindi (Turkey)",
+      "Martı (Seagull)"
+    ],
+    "options_en": [
+      "Duck",
+      "Chicken",
+      "Turkey",
+      "Seagull"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gob, Lindsay, Lucille ve George Sr.'ın tamamen farklı ve gerçek dışı 'tavuk dansı' taklitleri dizinin en ünlü işitsel ve görsel şakalarındandır.",
+    "explanation_en": "Gob, Lindsay, Lucille, and George Sr. each have completely different, absurd 'chicken dances' and noises.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_048_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Studio-recreated overlapping comical vocal clucks and rhythmic squawking noises, 3 seconds."
+  },
+  {
+    "id": "show_048_q11",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gob Bluth, gösterilerine 'sihir numarası' (trick) denmesine neden sinirlenir ve bunun yerine hangi kelimeyi kullanır?",
+    "question_en": "Why does Gob Bluth get offended when his magic acts are called 'tricks', and what word does he insist on instead?",
+    "options_tr": [
+      "Gösteri (Spectacle)",
+      "Mucize (Miracle)",
+      "İllüzyon (Illusion)",
+      "Yanılsama (Mirage)"
+    ],
+    "options_en": [
+      "Spectacle",
+      "Miracle",
+      "Illusion",
+      "Mirage"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Gob, 'İllüzyon, Michael!' diyerek sihir numaralarına 'trick' denmesini kesin bir dille reddeder.",
+    "explanation_en": "Gob insists they are 'Illusions, Michael!' and refuses to let anyone call them tricks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q12",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Buster Bluth'ın denizde sol elini kaybetmesine yol açan olay sırasında sahildeki kalabalık neden 'Loose seal!' diye bağırır?",
+    "question_en": "During the incident where Buster Bluth loses his left hand in the ocean, why does the crowd on the beach shout 'Loose seal!'?",
+    "options_tr": [
+      "Suda köpekbalığı görüldüğü için",
+      "Buster'ın mayosunun fermuarı açıldığı için",
+      "Teknenin mührü kırıldığı için",
+      "Serbest kalmış bir fok balığı yüzünden (annesi Lucille ile ses benzerliği taşıyan kelime oyunu)"
+    ],
+    "options_en": [
+      "Because a shark was spotted",
+      "Because his swimsuit zipper broke",
+      "Because a boat's cargo seal snapped",
+      "Because of a loose seal in the water (a pun on his mother Lucille's name)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Buster 'annemi (Lucille) umursamıyorum!' diye bağırırken gerçek bir 'loose seal' (başıboş fok) tarafından ısırılır.",
+    "explanation_en": "Buster yells 'I don't care about Lucille!' right before being bitten by an actual 'loose seal'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q13",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Buster'ın mezun olduğu ve sloganı 'Çocuklar ne görülmeli ne de duyulmalı' (Children should be neither seen nor heard) olan okulun adı nedir?",
+    "question_en": "What is the name of Buster's alma mater, whose motto is 'Children should be neither seen nor heard'?",
+    "options_tr": [
+      "Milford Okulu (The Milford School)",
+      "Balboa Akademisi",
+      "Newport Yatılı Okulu",
+      "Orange County Lisesi"
+    ],
+    "options_en": [
+      "The Milford School",
+      "Balboa Academy",
+      "Newport Prep",
+      "Orange County High"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Milford Akademisi öğrencileri duvarların arkasına saklanmakta ustalaşır; Buster'ın 'Milford adamı' olması bir şaka unsurudur.",
+    "explanation_en": "Milford graduates are trained to stay completely hidden; Buster being a 'Milford man' is a recurring joke.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q14",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "George Sr.'ın 1970'lerde piyasaya sürdüğü, her kullananın elini yakan tehlikeli mutfak aletinin adı nedir?",
+    "question_en": "What is the name of the dangerous 1970s kitchen appliance created by George Sr. that burns everyone who uses it?",
+    "options_tr": [
+      "The Frymaster",
+      "The Cornballer",
+      "The Bluth Toaster",
+      "The Hot Tamale"
+    ],
+    "options_en": [
+      "The Frymaster",
+      "The Cornballer",
+      "The Bluth Toaster",
+      "The Hot Tamale"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cornballer ABD'de yasaklanmasına rağmen Meksika'da satılmaya devam eder ve dokunan herkesi yakar.",
+    "explanation_en": "Despite being banned in the US, the Cornballer remains legal in Mexico and burns every character who touches it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q15",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "George Michael hayal kırıklığına uğradığında arka planda hüzünlü bir piyano ezgisiyle hangi ikonik çizgi film karakterinin yürüyüşünü yapar?",
+    "question_en": "When George Michael is disappointed and a melancholy piano tune plays, which iconic cartoon character's walk does he imitate?",
+    "options_tr": [
+      "Linus'un battaniye sürüklemesi",
+      "Snoopy'nin kulübe üstü dansı",
+      "Başı önde, omuzları düşük Charlie Brown yürüyüşü",
+      "Lucy'nin top çekmesi"
+    ],
+    "options_en": [
+      "Linus dragging a blanket",
+      "Snoopy's doghouse dance",
+      "The slumped-shoulder Charlie Brown walk",
+      "Lucy's football pull"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "George Michael'ın (ve diğer aile üyelerinin) başı önde üzgün yürüyüşü, arka plandaki kırmızı köpek kulübesiyle Peanuts'a doğrudan göndermedir.",
+    "explanation_en": "George Michael's head-down walk—often past a red doghouse—is a direct homage to Vince Guaraldi's Peanuts specials.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q16",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lucille Bluth, özel dedektif Gene Parmesan'ın kılık değiştirmiş halini her tanıdığında ne yapar?",
+    "question_en": "How does Lucille Bluth react every single time private investigator Gene Parmesan reveals his disguise?",
+    "options_tr": [
+      "Onu Buster sanır",
+      "Ona kapıyı gösterip kovar",
+      "Gözlerini devirip içkisini yudumlar",
+      "Çığlık atıp ellerini heyecanla sallayarak 'Gene!' diye bağırır"
+    ],
+    "options_en": [
+      "She mistakes him for Buster",
+      "She kicks him out immediately",
+      "She rolls her eyes and sips her drink",
+      "She squeals with delight and waves her hands, shouting 'Gene!'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lucille'in normalde soğukkanlı olan tavrının sadece Gene Parmesan'ın kötü kılık değiştirmeleri karşısında bozulması klasik bir şakadır.",
+    "explanation_en": "Normally icy Lucille breaks into pure glee every time Gene Parmesan reveals himself from an obvious disguise.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q17",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tobias Fünke'nin 'never-nude' (asla tam soyunamayan) durumundan bahsederken söylediği meşhur savunma cümlesi nedir?",
+    "question_en": "What famous defensive line does Tobias Fünke deliver when explaining that he is a 'never-nude'?",
+    "options_tr": [
+      "Aramızda düzinelerce var! Düzinelerce!",
+      "Bu çok normal bir tıbbi durum!",
+      "Kot şortlar benim zırhım!",
+      "Doktorlar bunu henüz anlamıyor!"
+    ],
+    "options_en": [
+      "There are dozens of us! Dozens!",
+      "It's a very common medical condition!",
+      "Cutoffs are my armor!",
+      "Doctors just don't understand yet!"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tobias'ın 'There are dozens of us! Dozens!' diye bağırması hayran forumlarında en çok alıntılanan repliklerden biridir.",
+    "explanation_en": "Tobias shouting 'There are dozens of us! Dozens!' is one of the most quoted lines in TV comedy forums.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q18",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görselde Tobias Fünke'nin 'yeni bir başlangıç' (A New Start) anlamında seçtiği ancak yanlış okunmaya açık otomobil plakası görünüyor. Plakada hangi harfler yer alır?",
+    "question_en": "The image shows the vanity license plate Tobias Fünke chooses to symbolize 'A New Start', which creates an unfortunate misreading. What does it say?",
+    "options_tr": [
+      "ANEWBEG",
+      "ANUSTART",
+      "BLUTOBY",
+      "ACTING1"
+    ],
+    "options_en": [
+      "ANEWBEG",
+      "ANUSTART",
+      "BLUTOBY",
+      "ACTING1"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tobias 'A New Start'ı kısaltarak 'ANUSTART' plakasını alır ve insanların neden ona garip baktığını anlamaz.",
+    "explanation_en": "Tobias abbreviates 'A New Start' as 'ANUSTART', completely oblivious to how others read the plate.",
+    "imageAsset": "assets/images/questions/show_048_q18.png",
+    "visualPrompt_en": "Blue and white California vanity car license plate mounted on the rear bumper of a silver sedan, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q19",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görselde Gob'ın eline geçirdiği ve şarkılar söyleyerek tüm aileyi rahatsız ettiği kukla görülüyor. Bu kuklanın adı nedir?",
+    "question_en": "The image shows the ventriloquist puppet Gob uses to sing inappropriate songs and annoy the family. What is the puppet's name?",
+    "options_tr": [
+      "Uncle Jack",
+      "Mister Manager",
+      "Franklin Delano Bluth",
+      "Buster Jr."
+    ],
+    "options_en": [
+      "Uncle Jack",
+      "Mister Manager",
+      "Franklin Delano Bluth",
+      "Buster Jr."
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Franklin Delano Bluth kuklası, Gob'ın filtrelemeden konuşmak için kullandığı kaotik bir araçtır.",
+    "explanation_en": "The puppet Franklin Delano Bluth serves as Gob's chaotic mouthpiece throughout the early seasons.",
+    "imageAsset": "assets/images/questions/show_048_q19.png",
+    "visualPrompt_en": "Ventriloquist hand puppet wearing a miniature beige suit, patterned tie, and sunglasses resting on a wooden stand, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q20",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görselde Lindsay'in yaptığı ve Buster'ın 'çok sulu ama içinde hafif bir jambon tadı var' diye tanımladığı tuhaf yemek görünüyor. Bu yemeğin adı nedir?",
+    "question_en": "The image shows the bizarre dish Lindsay makes, which Buster describes as 'so watery, and yet there's a smack of ham to it'. What is it called?",
+    "options_tr": [
+      "Cornballer Güveci",
+      "Jambonlu Muz Püresi",
+      "Balboa Çorbası",
+      "Sıcak Jambon Suyu (Hot Ham Water)"
+    ],
+    "options_en": [
+      "Cornballer Stew",
+      "Ham Banana Mash",
+      "Balboa Soup",
+      "Hot Ham Water"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lindsay'in haşlanmış jambon suyunu yemek diye sunması ve 'Hot Ham Water' adını vermesi dizinin en absürt şakalarındandır.",
+    "explanation_en": "Lindsay serving boiled ham water as 'Hot Ham Water' is one of the show's most absurd culinary gags.",
+    "imageAsset": "assets/images/questions/show_048_q20.png",
+    "visualPrompt_en": "Clear glass bowl filled with steaming pale pink broth and a single slice of boiled ham floating inside, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q21",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses kaydında Gob'ın sihirbazlık gösterilerine çıkarken her zaman çaldırdığı ikonik 1980'ler rock şarkısı duyuluyor. Bu parça hangisidir?",
+    "question_en": "In this audio clip, you hear the iconic 1980s rock song Gob always plays as his magic show entrance music. Which song is it?",
+    "options_tr": [
+      "Europe - 'The Final Countdown'",
+      "Survivor - 'Eye of the Tiger'",
+      "Queen - 'We Will Rock You'",
+      "Van Halen - 'Jump'"
+    ],
+    "options_en": [
+      "Europe - 'The Final Countdown'",
+      "Survivor - 'Eye of the Tiger'",
+      "Queen - 'We Will Rock You'",
+      "Van Halen - 'Jump'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gob ağzında bıçakla veya garip kostümlerle sahneye çıkarken daima Europe'un 'The Final Countdown' şarkısı çalar.",
+    "explanation_en": "Whenever Gob makes a dramatic magic entrance, Europe's 'The Final Countdown' blasts in the background.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_048_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 1980s-style triumphant brass synth fanfare inspired by arena rock entrance music, 4 seconds."
+  },
+  {
+    "id": "show_048_q22",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses kaydında George Michael'ın kuzeni Maeby ile karaoke barında neşeli ama şarkı sözlerinden habersiz şekilde söylediği düet duyuluyor. Şarkının adı nedir?",
+    "question_en": "In this audio clip, George Michael and Maeby cheerfully sing a karaoke duet without realizing the song's actual meaning. What is the song?",
+    "options_tr": [
+      "Mr. Brightside",
+      "Afternoon Delight",
+      "Careless Whisper",
+      "Island in the Sun"
+    ],
+    "options_en": [
+      "Mr. Brightside",
+      "Afternoon Delight",
+      "Careless Whisper",
+      "Island in the Sun"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Michael ve Lindsay'in de kendi çocuklarıyla bu şarkıyı söylemeye kalkması dizinin en komik yanlış anlama sahnelerinden biridir.",
+    "explanation_en": "The oblivious karaoke renditions of 'Afternoon Delight' lead to one of the show's funniest misunderstandings.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_048_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free upbeat 1970s soft-rock karaoke backing track with cheerful acoustic guitar and harmony feel, 3 seconds."
+  },
+  {
+    "id": "show_048_q23",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "George Michael muz standının yöneticisi olduğunda kendine 'Mr. Manager' unvanını verir. Babası Michael onu nasıl düzeltir?",
+    "question_en": "When George Michael is put in charge of the banana stand and calls himself 'Mr. Manager', how does his father Michael correct him?",
+    "options_tr": [
+      "'Sen sadece stajyersin' diyerek",
+      "'Henüz patron değilsin' diyerek",
+      "'Biz sadece yönetici (manager) diyoruz' diyerek",
+      "'Bunu Gob'a sorman lazım' diyerek"
+    ],
+    "options_en": [
+      "By saying 'You're just an intern'",
+      "By saying 'You're not the boss yet'",
+      "By saying 'We just say manager'",
+      "By saying 'Ask Gob first'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Michael'ın 'We just say manager' düzeltmesi, sonrasında George Michael'ın bunu kendi cümlelerinde kullanmasıyla şakaya dönüşür.",
+    "explanation_en": "Michael's correction 'We just say manager' becomes a running bit when George Michael still struggles with the phrasing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q24",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Avukat Bob Loblaw'ın hukuk alanındaki blogunun adı neden bir tekerlemeye dönüşür?",
+    "question_en": "Why does attorney Bob Loblaw's legal blog name sound like a tongue-twister?",
+    "options_tr": [
+      "Her cümlesi 'Bluth' ile bittiği için",
+      "Sadece Latince terimler kullandığı için",
+      "Web sitesi adresi çok uzun olduğu için",
+      "Adının 'Bob Loblaw's Law Blog' olması yüzünden"
+    ],
+    "options_en": [
+      "Because every sentence ends with 'Bluth'",
+      "Because it is written entirely in Latin",
+      "Because the URL is 50 letters long",
+      "Because it is called 'Bob Loblaw's Law Blog'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Scott Baio'nun canlandırdığı avukat Bob Loblaw ve 'Bob Loblaw's Law Blog' manşeti ('Bob Loblaw Lobs Law Bomb') ünlü bir kelime oyunudur.",
+    "explanation_en": "'Bob Loblaw's Law Blog'—along with headlines like 'Bob Loblaw Lobs Law Bomb'—is a classic verbal gag.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q25",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gob ve Michael, Marta'nın kendilerini aldattığını düşündükleri gizemli 'Hermano' adlı kişinin peşine düşerler. Gerçekte 'hermano' ne anlama gelmektedir?",
+    "question_en": "Gob and Michael try to track down a mysterious man named 'Hermano' whom they think Marta is seeing. What does 'hermano' actually mean?",
+    "options_tr": [
+      "İspanyolcada 'erkek kardeş' (brother)",
+      "Ünlü bir Meksikalı aktör",
+      "Gob'ın eski sihirbazlık ortağı",
+      "Balboa'daki bir restoran"
+    ],
+    "options_en": [
+      "'Brother' in Spanish",
+      "A famous Mexican telenovela actor",
+      "Gob's former magic partner",
+      "A restaurant in Balboa"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gob ve Michael İspanyolca bilmedikleri için Marta'nın 'kardeşim' (mi hermano) dediği kişiyi bir rakip sanırlar.",
+    "explanation_en": "Neither Gob nor Michael speaks Spanish, so they mistake Marta referring to 'mi hermano' (my brother) as a rival lover.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q26",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Oscar Bluth, ikiz kardeşi George Sr. ile karıştırılıp hapse atıldıktan sonra masumiyetini kanıtlamak için hangi web sitesini kurar?",
+    "question_en": "When Oscar Bluth launches a website to proclaim his innocence after being mistaken for his twin George Sr., what is the domain name?",
+    "options_tr": [
+      "SaveOscar.org",
+      "ImOscar.com",
+      "FreeBluth.com",
+      "OscarInnocent.net"
+    ],
+    "options_en": [
+      "SaveOscar.org",
+      "ImOscar.com",
+      "FreeBluth.com",
+      "OscarInnocent.net"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Oscar'ın kurduğu 'ImOscar.com' (ve sonrasında 'ImNoScar.com') sitesi ikiz kardeşlerin karıştırılması hikâyesinin bir parçasıdır.",
+    "explanation_en": "Oscar launches 'ImOscar.com' (and later 'ImNoScar.com') during the ongoing twin-brother mistaken identity plot.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q27",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Maeby Fünke lise öğrencisiyken tesadüfen nasıl bir kariyer basamağına tırmanır ve 'Marry me!' (Benimle evlen!) cümlesini neden kullanır?",
+    "question_en": "How does high schooler Maeby Fünke accidentally climb the ladder in Hollywood, and why does she constantly say 'Marry me!'?",
+    "options_tr": [
+      "Senarist olur; her diziyi aynı replikle bitirir",
+      "Ünlü bir oyuncu olur; hayranlarıyla dalga geçer",
+      "Stüdyo yöneticisi olur; 'Marry me!' diyerek yaşını gizleyip insanları şaşırtır",
+      "Kostüm tasarımcısı olur; düğün filmleri çeker"
+    ],
+    "options_en": [
+      "She becomes a screenwriter and ends every script with it",
+      "She becomes a pop star and teases fans",
+      "She becomes a movie studio executive and uses 'Marry me!' to deflect questions about her age",
+      "She becomes a wedding planner"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Maeby stüdyo yöneticisi olarak toplantılarda yetişkinlerin ciddiyetini bozmak için 'Marry me!' (ve sonra 'Babysit me!') repliğini kullanır.",
+    "explanation_en": "Maeby bluffs her way into becoming a studio executive and uses 'Marry me!' to throw off adults who question her.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q28",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Bluth Şirketi'nin inşa etmeye çalıştığı ancak ilk model evin hemen dağıldığı konut projesinin talihsiz adı nedir?",
+    "question_en": "What is the unfortunate name of the Bluth Company's housing development where the model home is poorly built?",
+    "options_tr": [
+      "Bluth Estates",
+      "Happy Acres",
+      "Sunny Pines",
+      "Sudden Valley"
+    ],
+    "options_en": [
+      "Bluth Estates",
+      "Happy Acres",
+      "Sunny Pines",
+      "Sudden Valley"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "George Michael'ın da belirttiği gibi 'Sudden Valley' ismi kulağa bir salata sosu veya tehlikeli bir yer gibi gelmektedir.",
+    "explanation_en": "As George Michael points out, 'Sudden Valley' sounds like a salad dressing—or worse, a place you shouldn't move.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q29",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görselde lisedeki herkesin tanıdığı, iki kolunu havaya kaldırarak sürekli kendi adını bağıran popüler öğrenci görülüyor. Bu karakter kimdir?",
+    "question_en": "The image shows the popular high school student who yells his own name with both arms raised in a V-shape. Who is he?",
+    "options_tr": [
+      "Steve Holt",
+      "Egg Veal",
+      "Tony Wonder",
+      "Annyong Bluth"
+    ],
+    "options_en": [
+      "Steve Holt",
+      "Egg Veal",
+      "Tony Wonder",
+      "Annyong Bluth"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gob'ın biyolojik oğlu olduğu ortaya çıkan Steve Holt, her sahneye girdiğinde 'STEVE HOLT!' diye bağırır.",
+    "explanation_en": "Steve Holt—who turns out to be Gob's biological son—announces himself everywhere by shouting 'STEVE HOLT!'",
+    "imageAsset": "assets/images/questions/show_048_q29.png",
+    "visualPrompt_en": "High school jock wearing a blue letterman jacket raising both arms in a triumphant V-pose in a school hallway, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q30",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görselde Bluth ailesinin Koreli evlatlık çocuğu görülüyor. Herkes ona adıyla seslendiğini sanırken aslında Korece 'Merhaba' anlamına gelen hangi kelimeyi söylemektedir?",
+    "question_en": "The image shows the Bluth family's adopted Korean son. Whenever he greets them, they think he is saying his name—what word does he say?",
+    "options_tr": [
+      "Kimchi",
+      "Annyong",
+      "Oppai",
+      "Sarang"
+    ],
+    "options_en": [
+      "Kimchi",
+      "Annyong",
+      "Oppai",
+      "Sarang"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lucille ona 'Annyong' adını takar; gerçek adının Hel-loh ('Hello') olması ise final bölümündeki espriyi tamamlar.",
+    "explanation_en": "Lucille names him 'Annyong' after hearing him say 'hello' in Korean; his real name is later revealed to be Hel-loh.",
+    "imageAsset": "assets/images/questions/show_048_q30.png",
+    "visualPrompt_en": "Young Korean boy in a neat collared shirt standing politely next to a white parlor chair, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q31",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses kaydında Lucille Bluth'ın televizyondaki bir kadın haberine gülümseyerek 'İyi yapmış!' (Good for her!) dediği ünlü sahne duyuluyor. Bu sahne internet kültüründe nasıl bilinir?",
+    "question_en": "In this audio clip, Lucille Bluth watches a woman on TV and cheerfully says 'Good for her!' How is this moment known in pop-culture memes?",
+    "options_tr": [
+      "Ekonomi yorumu meme'i",
+      "En iyi yemek tarifi tepkisi",
+      "Onay ve destek için kullanılan ikonik 'Good for her' meme'i",
+      "Spor zaferi kutlaması"
+    ],
+    "options_en": [
+      "A stock market meme",
+      "A cooking show reaction",
+      "The iconic 'Good for her' approval meme",
+      "A sports celebration"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lucille'in hafifçe gülümseyerek söylediği 'Good for her' repliği, dizinin internet kültüründeki en yaygın meme'lerinden biridir.",
+    "explanation_en": "Lucille's deadpan smile and 'Good for her' line became one of the most widely shared reaction memes from the show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_048_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Studio-recorded dry, cheerful aristocratic female voice saying a short approving remark, 2 seconds."
+  },
+  {
+    "id": "show_048_q32",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses kaydında George Sr.'ın 'İşte bu yüzden asla not bırakmayı unutmamalısınız!' dersini vermek için kiraladığı tek kollu karakterin repliği duyuluyor. Bu karakter kimdir?",
+    "question_en": "In this audio clip, a one-armed man shouts 'And that's why you always leave a note!' to teach the Bluth kids a terrifying lesson. Who is he?",
+    "options_tr": [
+      "Wayne Jarvis",
+      "Gene Parmesan",
+      "Barry Zuckerkorn",
+      "J. Walter Weatherman"
+    ],
+    "options_en": [
+      "Wayne Jarvis",
+      "Gene Parmesan",
+      "Barry Zuckerkorn",
+      "J. Walter Weatherman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "J. Walter Weatherman, George Sr.'ın çocuklarına hayat dersleri vermek için kiraladığı tek kollu aktördür.",
+    "explanation_en": "J. Walter Weatherman is the one-armed actor George Sr. hires to traumatize his kids into learning life lessons.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_048_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Studio-recorded dramatic male voice shouting a cautionary moral lesson over screeching brakes SFX, 3 seconds."
+  },
+  {
+    "id": "show_048_q33",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "George Bluth Sr.'ın çocuklarını küçükken kamera karşısında birbirleriyle dövüştürüp gizlice sattığı ve Michael'ın yıllar sonra keşfettiği VHS video serisinin adı nedir?",
+    "question_en": "What is the name of the secret VHS video series George Sr. filmed of his sons fighting as kids, which Michael discovers years later?",
+    "options_tr": [
+      "Boyfights",
+      "Bluth Brawl",
+      "Brother Smash",
+      "Banana Bash"
+    ],
+    "options_en": [
+      "Boyfights",
+      "Bluth Brawl",
+      "Brother Smash",
+      "Banana Bash"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Boyfights' kasetleri, George Sr.'ın çocuklarını birbirine düşüren acımasız ebeveynlik tarzının en absürt örneklerinden biridir.",
+    "explanation_en": "The 'Boyfights' tapes are one of the most absurd examples of George Sr.'s ruthless parenting and shady side businesses.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q34",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizi 3. sezonda iptal edilme tehlikesi yaşarken yayınlanan 'S.O.B.s' bölümünde Bluth ailesinin kurtarılması için düzenlenen bağış kampanyası hangi meta-şakayı içerir?",
+    "question_en": "In the Season 3 episode 'S.O.B.s', written when the show faced cancellation, what meta-joke is embedded in the 'Save Our Bluths' fundraiser?",
+    "options_tr": [
+      "Tüm oyuncuların başka kanala geçmesi",
+      "Anlatıcının 'lütfen arkadaşlarınıza bu diziden bahsedin' diyerek izleyicilere seslenmesi",
+      "Dizinin tamamen animasyona dönmesi",
+      "Bölümün sessiz çekilmesi"
+    ],
+    "options_en": [
+      "The cast moves to another network mid-episode",
+      "The narrator directly urges viewers to tell their friends about the 'Save Our Bluths' effort",
+      "The episode turns into animation",
+      "The entire episode is silent"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ron Howard'ın 'Save Our Bluths' (S.O.B.s) kampanyası üzerinden başka kanallara geçme şakası yapması TV tarihinin en ünlü meta-bölümlerindendir.",
+    "explanation_en": "The 'Save Our Bluths' episode directly parodies the show's real-life cancellation threat, even joking about moving to HBO or Showtime.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q35",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Buster'ın 'Ben bir canavarım!' (I'm a monster!) diye bağırıp koltukları devirmesine neden olan şey nedir?",
+    "question_en": "What causes Buster Bluth to yell 'I'm a monster!' and start smashing furniture?",
+    "options_tr": [
+      "Sihirbazlık gösterisini bozması",
+      "Orduda keskin nişancı olması",
+      "Kancalı protez elini kontrol edemeyip eşyaları parçalaması",
+      "Lucille'in onu evden kovması"
+    ],
+    "options_en": [
+      "Ruining Gob's magic trick",
+      "Becoming a sniper in the Army",
+      "Losing control of his hook prosthetic hand and tearing things up",
+      "Being kicked out by Lucille"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fok saldırısından sonra takılan kancalı protez el, Buster'ın öfke nöbetlerinde 'I'm a monster!' diye bağırmasına yol açar.",
+    "explanation_en": "After getting a metal hook prosthetic following the seal attack, Buster yells 'I'm a monster!' whenever he loses control of it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q36",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Lucille Bluth, tüm çocukları arasında Gob hakkında söylediği hangi kısa ve acımasız cümleyle internet kültürüne geçmiştir?",
+    "question_en": "Which short, blunt sentence does Lucille Bluth say about Gob that became a famous internet reaction?",
+    "options_tr": [
+      "Gob çok gürültücü",
+      "Gob benim favorim değil",
+      "Gob asla başaramaz",
+      "Gob'dan pek hoşlanmam (I don't care for Gob)"
+    ],
+    "options_en": [
+      "Gob is too loud",
+      "Gob is not my favorite",
+      "Gob will never succeed",
+      "I don't care for Gob"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lucille'in 'Tüm çocuklarımı eşit seviyorum... Gob'dan pek hoşlanmam' sözü dizinin en keskin kara mizah anlarındandır.",
+    "explanation_en": "Lucille saying 'I love all my children equally... I don't care for Gob' is one of the show's sharpest dark-comedy moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q37",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Ailenin beceriksiz avukatı Barry Zuckerkorn ile ilgili olarak karakterlerin sürekli söylediği ama gerçeği yansıtmayan ironik ifade nedir?",
+    "question_en": "What ironical phrase do the Bluths keep repeating about their incompetent lawyer Barry Zuckerkorn?",
+    "options_tr": [
+      "'Çok iyi bir avukat' (He's very good)",
+      "'Asla dava kaybetmez'",
+      "'Ücretsiz çalışıyor'",
+      "'Harvard birincisi'"
+    ],
+    "options_en": [
+      "'He's very good'",
+      "'He never loses a case'",
+      "'He works for free'",
+      "'He graduated top of his class at Harvard'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Barry neredeyse her hukuki tavsiyesinde yanılmasına rağmen anlatıcı veya karakterler tarafından ironik biçimde 'He's very good' diye anılır.",
+    "explanation_en": "Despite giving disastrous legal advice in nearly every scene, Barry is ironically described as 'He's very good'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q38",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görselde Gob Bluth'ın ofislerde veya sokakta etrafta süzülmek için kullandığı iki tekerlekli elektrikli araç görülüyor. Gob bu aracı nasıl kullanır?",
+    "question_en": "The image shows the two-wheeled self-balancing electric vehicle Gob Bluth uses to glide around. How does Gob characteristically use it?",
+    "options_tr": [
+      "Yarışlara katılmak için",
+      "İnsanların yanından konuşmadan veya dramatik şekilde süzülerek uzaklaşmak için",
+      "Muz dağıtımı yapmak için",
+      "Polisten kaçmak için"
+    ],
+    "options_en": [
+      "To enter street races",
+      "To glide silently or dramatically away from conversations",
+      "To deliver frozen bananas",
+      "To outrun the police"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gob'ın Segway üzerinde dimdik durarak sahneden süzülerek çıkması karakterin imzası haline gelmiştir.",
+    "explanation_en": "Gob standing stiffly on a Segway and gliding out of awkward conversations is one of his signature physical gags.",
+    "imageAsset": "assets/images/questions/show_048_q38.png",
+    "visualPrompt_en": "Two-wheeled self-balancing electric personal transporter standing upright in a corporate office hallway, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_048_q39",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses kaydında Lucille'in Buster'ı katılmaya zorladığı tuhaf 'Anne ve Oğul' yarışmasının jingle'ı duyuluyor. Bu etkinlik adı nedir?",
+    "question_en": "In this audio clip, a jingle plays for the awkward annual mother-and-son pageant Lucille forces Buster to attend. What is the event called?",
+    "options_tr": [
+      "Bluth Family Ball",
+      "Balboa Gala",
+      "Motherboy XXX",
+      "Milford Prom"
+    ],
+    "options_en": [
+      "Bluth Family Ball",
+      "Balboa Gala",
+      "Motherboy XXX",
+      "Milford Prom"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Motherboy (aynı adlı rock grubuyla da karıştırılan) yarışması, Lucille ile Buster arasındaki tuhaf bağı hicveder.",
+    "explanation_en": "The Motherboy pageant—frequently confused with the rock band of the same name—satirizes Lucille and Buster's codependent relationship.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_048_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free cheesy 1990s banquet pageant fanfare jingle on keyboard synth, 3 seconds."
+  },
+  {
+    "id": "show_048_q40",
+    "showId": "show_048",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses kaydında George Michael'ın gizlice izlediği 'Tehlikeli Kuzenler' (Les Cousins Dangereux) filminin fragmanındaki Fransızca anlatım duyuluyor. Bu film dizide neyin sembolüdür?",
+    "question_en": "In this audio clip, a French narrator speaks in the trailer for 'Les Cousins Dangereux'. What does this fictional movie represent in the show?",
+    "options_tr": [
+      "Michael'ın iş gezisi planı",
+      "Tobias'ın oyunculuk kariyerindeki ilk başrolü",
+      "Lucille'in en sevdiği sanat filmi",
+      "George Michael ve Maeby arasındaki yasak ve garip çekim"
+    ],
+    "options_en": [
+      "Michael's business trip plan",
+      "Tobias's first starring film role",
+      "Lucille's favorite art-house film",
+      "The awkward, forbidden crush between George Michael and Maeby"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fransız filmi 'Les Cousins Dangereux', George Michael ve Maeby arasındaki karmaşık ilişkinin sürekli gönderme yapılan bir parçasıdır.",
+    "explanation_en": "The fictional French film 'Les Cousins Dangereux' serves as a recurring gag about George Michael's crush on Maeby.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_048_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Studio-recorded dramatic French-accented film trailer voiceover with romantic accordion chord, 3 seconds."
+  }
+]

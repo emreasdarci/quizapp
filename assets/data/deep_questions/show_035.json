@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_035_q01",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Shield'in ilk bölümünde sorgu odasında 'İyi polis ve kötü polis bugünlük gitti, ben farklı türde bir polisim' repliğini söyleyen karakter kimdir?",
+    "question_en": "In the pilot episode of The Shield, which character says in the interrogation room, 'Good cop and bad cop left for the day, I'm a different kinda cop'?",
+    "options_tr": [
+      "Vic Mackey",
+      "Shane Vendrell",
+      "Dutch Wagenbach",
+      "David Aceveda"
+    ],
+    "options_en": [
+      "Vic Mackey",
+      "Shane Vendrell",
+      "Dutch Wagenbach",
+      "David Aceveda"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Vic Mackey, Dr. Grady'yi sorgularken masaya alkol şişesi, telefon rehberi ve maket bıçağı dizip bu meşhur repliği söyler.",
+    "explanation_en": "Vic Mackey delivers this famous line while laying out liquor, a phone book, and a box cutter in front of Dr. Grady.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q02",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Vic Mackey'nin liderlik ettiği, Farmington bölgesindeki çete ve uyuşturucu suçlarıyla yasa dışı yöntemlerle de mücadele eden özel birimin adı nedir?",
+    "question_en": "What is the name of the elite anti-gang unit led by Vic Mackey in the Farmington district?",
+    "options_tr": [
+      "Delta Birliği",
+      "Vurucu Tim (Strike Team)",
+      "Bölge 9 Ekibi",
+      "Gölge Takımı"
+    ],
+    "options_en": [
+      "Delta Unit",
+      "The Strike Team",
+      "District 9 Squad",
+      "Shadow Team"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Vic Mackey, Shane Vendrell, Curtis Lemansky ve Ronnie Gardocki'den oluşan birim Strike Team olarak bilinir.",
+    "explanation_en": "The unit consisting of Vic Mackey, Shane Vendrell, Curtis Lemansky, and Ronnie Gardocki is known as the Strike Team.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q03",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Karakolun kurulduğu eski kilisenin dizi boyunca karakterler tarafından kullanılan takma adı nedir?",
+    "question_en": "What is the nickname used throughout the series for the converted church that serves as the Farmington police precinct?",
+    "options_tr": [
+      "Kafes (The Cage)",
+      "Kule (The Tower)",
+      "Ahır (The Barn)",
+      "Sığınak (The Bunker)"
+    ],
+    "options_en": [
+      "The Cage",
+      "The Tower",
+      "The Barn",
+      "The Bunker"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Eski bir kiliseden dönüştürülen karakola tüm ekip 'The Barn' (Ahır) adını verir.",
+    "explanation_en": "The converted church precinct is referred to by the entire squad as 'The Barn'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q04",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Pilot bölümün sonunda Vic Mackey, ekibe sızdırılan hangi yeni polisi bir baskın sırasında vurarak öldürür?",
+    "question_en": "At the end of the pilot episode, which newly assigned officer planted on the Strike Team does Vic Mackey fatally shoot during a raid?",
+    "options_tr": [
+      "Kevin Hiatt",
+      "Julien Lowe",
+      "Steve Billings",
+      "Terry Crowley"
+    ],
+    "options_en": [
+      "Kevin Hiatt",
+      "Julien Lowe",
+      "Steve Billings",
+      "Terry Crowley"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Vic, Aceveda ve Adalet Bakanlığı tarafından ekibe yerleştirilen Terry Crowley'yi baskın esnasında öldürür.",
+    "explanation_en": "Vic shoots Terry Crowley, who had been planted on the team by Aceveda and the Department of Justice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q05",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Shield dizisinde Vic Mackey karakterine hangi oyuncu hayat vermiştir?",
+    "question_en": "Which actor portrays Vic Mackey in The Shield?",
+    "options_tr": [
+      "Michael Chiklis",
+      "Walton Goggins",
+      "Jay Karnes",
+      "Benito Martinez"
+    ],
+    "options_en": [
+      "Michael Chiklis",
+      "Walton Goggins",
+      "Jay Karnes",
+      "Benito Martinez"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Michael Chiklis, Vic Mackey rolüyle 2002'de Drama Dalında En İyi Erkek Oyuncu Emmy Ödülü'nü kazandı.",
+    "explanation_en": "Michael Chiklis portrayed Vic Mackey and won the 2002 Primetime Emmy Award for Outstanding Lead Actor in a Drama Series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q06",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Pilot bölümde Claudette Wyms, Vic Mackey'yi 'Rozetli Al Capone' olarak tanımlayan David Aceveda'ya Capone'un insanlara ne vererek para kazandığını söyler?",
+    "question_en": "In the pilot episode, when David Aceveda calls Vic Mackey 'Al Capone with a badge,' what does Claudette Wyms say Capone did?",
+    "options_tr": [
+      "Sadece vergi kaçırdığını",
+      "İnsanların istediğini vererek para kazandığını",
+      "Basını satın aldığını",
+      "Polislerle hiç anlaşmadığını"
+    ],
+    "options_en": [
+      "Only evaded taxes",
+      "Made money by giving people what they wanted",
+      "Bought off the press",
+      "Never made deals with cops"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Claudette, mahalle halkının arabasına soyulmadan yürümek istediğini söyleyerek Vic'in neden tolere edildiğini açıklar.",
+    "explanation_en": "Claudette explains that people just want to walk to their cars without getting mugged, framing why Vic is tolerated.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q07",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eşyalar Vic Mackey'nin pilot bölümde bir şüpheliyi konuşturmak için kahverengi kesekağıdından çıkardığı hangi sorgu sahnesini simgeler?",
+    "question_en": "Which interrogation scene from the pilot episode do the items in this illustration represent when Vic Mackey pulls them out of a brown paper bag?",
+    "options_tr": [
+      "Dutch'a doğum günü hediyesi verdiği sahne",
+      "Terry Crowley'ye rüşvet teklif ettiği sahne",
+      "Dr. Grady'yi kayıp kızın yerini söylemesi için tehdit ettiği sahne",
+      "Aceveda'yı istifaya zorladığı sahne"
+    ],
+    "options_en": [
+      "Giving Dutch a birthday gift",
+      "Offering a bribe to Terry Crowley",
+      "Threatening Dr. Grady to reveal where the missing girl is",
+      "Forcing Aceveda to resign"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vic, kesekağıdından içki şişesi, telefon rehberi, anahtar, çakmak ve maket bıçağı çıkarıp Dr. Grady'nin önüne dizer.",
+    "explanation_en": "Vic pulls a bottle of booze, a phone book, keys, a lighter, and a box cutter from a brown paper bag in front of Dr. Grady.",
+    "imageAsset": "assets/images/questions/show_035_q07.png",
+    "visualPrompt_en": "Brown paper bag beside a bottle, thick phone book, keys, lighter, and box cutter on a steel interrogation table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q08",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki parmaklıklar ardındaki polis rozeti ve kelepçe motifi, dizinin Los Angeles'taki hangi gerçek polis skandalından esinlendiğini hatırlatır?",
+    "question_en": "Which real-life Los Angeles police scandal does this badge-and-handcuffs motif evoke as the primary inspiration for The Shield?",
+    "options_tr": [
+      "Boston Bulger davası",
+      "Watergate skandalı",
+      "Knapp Komisyonu",
+      "Rampart Division (CRASH) skandalı"
+    ],
+    "options_en": [
+      "The Boston Bulger case",
+      "The Watergate scandal",
+      "The Knapp Commission",
+      "The Rampart Division (CRASH) scandal"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizi ve Strike Team, LAPD'nin Rampart Bölümü'ndeki CRASH birimi skandalından doğrudan esinlenmiştir.",
+    "explanation_en": "The series and Strike Team were directly inspired by the LAPD Rampart Division CRASH unit scandal.",
+    "imageAsset": "assets/images/questions/show_035_q08.png",
+    "visualPrompt_en": "Tarnished silver police shield badge resting beside steel handcuffs on a dark precinct desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q09",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu hangi karakterin ilk bölümde kameraya dönüp avukatını istemeden önce duyduğu tehditkar tonu temsil eder?",
+    "question_en": "Which character's interrogation-room turning point does this audio clue represent, right before he asks for his lawyer on camera?",
+    "options_tr": [
+      "Dr. Grady'nin Vic'in sözleri üzerine korkuyla avukat istemesi",
+      "Dutch'ın seri katil itirafı alması",
+      "Shane'in sorguda şarkı söylemesi",
+      "Julien'in ifade vermesi"
+    ],
+    "options_en": [
+      "Dr. Grady fearfully asking for his lawyer after Vic's threat",
+      "Dutch getting a serial killer confession",
+      "Shane singing in interrogation",
+      "Julien giving a statement"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Vic'in 'ben farklı türde bir polisim' repliğinin ardından Dr. Grady kameraya dönüp 'Avukatımı görmeye hazırım' der.",
+    "explanation_en": "Right after Vic says 'I'm a different kinda cop,' Dr. Grady looks at the surveillance camera and says he is ready to see his lawyer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_035_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated tense male voice asking for a lawyer in an echoey room."
+  },
+  {
+    "id": "show_035_q10",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Dizinin jeneriğinde çalan ve Vic Mackey'nin acımasız sokak adaletini simgeleyen agresif müzik hangi tarzda bir stüdyo kaydıdır?",
+    "question_en": "Which style of theme music accompanies The Shield's opening title card to mirror Vic Mackey's aggressive street justice?",
+    "options_tr": [
+      "Klasik yaylı dörtlüsü",
+      "Sert rap-rock / nu-metal ritmi",
+      "Yavaş caz saksafonu",
+      "Akustik country baladı"
+    ],
+    "options_en": [
+      "Classical string quartet",
+      "Hard rap-rock / nu-metal rhythm",
+      "Slow jazz saxophone",
+      "Acoustic country ballad"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizinin tema müziği, Vivian Romero ve Rodney Alejandro imzalı sert ritimli 'Just Another Day' parçasıdır.",
+    "explanation_en": "The Shield's main theme features a hard-hitting rap-rock beat reflecting the show's gritty street tone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_035_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated gritty rap-rock guitar riff and heavy drum beat."
+  },
+  {
+    "id": "show_035_q11",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Vic Mackey, sık sık alay ettiği dedektif Holland 'Dutch' Wagenbach'a hangi lakapla hitap eder?",
+    "question_en": "What mocking nickname does Vic Mackey frequently use when addressing Detective Holland 'Dutch' Wagenbach?",
+    "options_tr": [
+      "Profesör",
+      "Sherlock",
+      "Dutchboy",
+      "Çaylak"
+    ],
+    "options_en": [
+      "Professor",
+      "Sherlock",
+      "Dutchboy",
+      "Rookie"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vic, Dutch'ı küçümsemek için neredeyse her fırsatta ona 'Dutchboy' diye seslenir.",
+    "explanation_en": "Vic routinely calls Dutch 'Dutchboy' to needle and condescend to him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q12",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Vic Mackey, arabasıyla ilgili konuşurken Dutch Wagenbach'a hangi marka araba dışında her şeyi alabileceğini söyleyerek takılır?",
+    "question_en": "When teasing Dutch Wagenbach about his car, which car brand does Vic tell Danny anything is better than?",
+    "options_tr": [
+      "Volvo",
+      "Ford",
+      "Honda",
+      "Subaru"
+    ],
+    "options_en": [
+      "Volvo",
+      "Ford",
+      "Honda",
+      "Subaru"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dutch arabasının Subaru olduğunu söyleyince Vic, Danny'ye dönüp 'Subaru hariç her şey olur' diye dalga geçer.",
+    "explanation_en": "When Dutch admits he drives a Subaru, Vic jokes to Danny, 'Anything but a Subaru.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q13",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda Strike Team'in soyduğu ve milyonlarca dolar ele geçirdiği büyük hedef aşağıdakilerden hangisidir?",
+    "question_en": "In Season 2, what major target do Vic Mackey and the Strike Team rob, walking away with millions in laundered cash?",
+    "options_tr": [
+      "Ermeni Mafyasının Para Treni (Armenian Money Train)",
+      "Federal Rezerv Konvoyu",
+      "Meksika Karteli Kasası",
+      "Farmington Kumarhanesi"
+    ],
+    "options_en": [
+      "The Armenian Money Train",
+      "A Federal Reserve convoy",
+      "A Mexican cartel vault",
+      "The Farmington casino"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ekip, Ermeni mafyasının kara para aklama sevkiyatı olan 'Armenian Money Train'i soyar.",
+    "explanation_en": "The Strike Team hijacks the Armenian Mafia's money laundering shipment known as the 'Armenian Money Train.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q14",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonda işaretli banknotların federal soruşturmayı ekibe çekeceğinden korkan Curtis 'Lem' Lemansky paraların büyük kısmına ne yapar?",
+    "question_en": "In Season 3, fearing the marked bills will draw federal heat to the Strike Team, what does Curtis 'Lem' Lemansky do to most of the stolen money?",
+    "options_tr": [
+      "Okyanusa döker",
+      "Bir varilin içinde yakar",
+      "Kilise bağış kutusuna bırakır",
+      "Aceveda'nın garajına saklar"
+    ],
+    "options_en": [
+      "Dumps it in the ocean",
+      "Burns it in a barrel",
+      "Leaves it in a church donation box",
+      "Hides it in Aceveda's garage"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lem, ekip arkadaşlarını hapisten kurtarmak için paraların büyük bölümünü ateşe vererek yakar; bu olay ekibin dağılmasına yol açar.",
+    "explanation_en": "Lem burns most of the money in a desperate bid to keep the team out of prison, fracturing the Strike Team.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q15",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "5. sezonda İç İşleri (IAD) müfettişi Teğmen Jon Kavanaugh rolünü canlandıran ve Vic'i köşeye sıkıştıran oyuncu kimdir?",
+    "question_en": "Which actor plays Internal Affairs Lieutenant Jon Kavanaugh in Season 5, relentlessly pursuing Vic Mackey?",
+    "options_tr": [
+      "Anthony Anderson",
+      "Glenn Close",
+      "Forest Whitaker",
+      "Laurie Holden"
+    ],
+    "options_en": [
+      "Anthony Anderson",
+      "Glenn Close",
+      "Forest Whitaker",
+      "Laurie Holden"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Forest Whitaker, Lemansky ve Strike Team'i soruşturan saplantılı İç İşleri müfettişi Jon Kavanaugh'u canlandırmıştır.",
+    "explanation_en": "Forest Whitaker portrayed obsessive Internal Affairs investigator Lt. Jon Kavanaugh in Season 5.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q16",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "4. sezonda Farmington karakolunun yeni kaptanı olarak göreve gelen ve uyuşturucu parasıyla alınan mal varlıklarına el koyma politikasını başlatan Monica Rawling'i kim oynar?",
+    "question_en": "Who plays Captain Monica Rawling in Season 4, who introduces the controversial asset forfeiture policy at the Barn?",
+    "options_tr": [
+      "Paula Garcés",
+      "CCH Pounder",
+      "Catherine Dent",
+      "Glenn Close"
+    ],
+    "options_en": [
+      "Paula Garcés",
+      "CCH Pounder",
+      "Catherine Dent",
+      "Glenn Close"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Glenn Close, 4. sezonda Yüzbaşı Monica Rawling rolüyle Altın Küre ve Emmy adaylıkları kazanmıştır.",
+    "explanation_en": "Glenn Close starred as Captain Monica Rawling in Season 4, earning Emmy and Golden Globe nominations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q17",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 'Blowback' bölümünde bir polis köpeği ya da çatışma yerine Shane'in dikkatsizliği sonucu içinde uyuşturucu bulunan aracının çalınmasının sebebi nedir?",
+    "question_en": "In Season 1's 'Blowback,' why does Shane get his vehicle containing seized drugs stolen?",
+    "options_tr": [
+      "Kız arkadaşının evine uğrayıp birlikte olduğu için",
+      "Kahve almaya indiği için",
+      "Yanlış sokağa park ettiği için",
+      "Anahtarları Dutch'a verdiği için"
+    ],
+    "options_en": [
+      "Because he stopped by his girlfriend's house to get laid",
+      "Because he stepped out for coffee",
+      "Because he parked on the wrong street",
+      "Because he gave the keys to Dutch"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Shane arabada uyuşturucu varken kız arkadaşının evine uğrayınca araç çalınır; Vic'in azarlamasına 'Bunu düşünüyordum' diye yanıt verir.",
+    "explanation_en": "Shane stops by his girlfriend's house with the drugs inside, prompting Lem and Vic to berate him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q18",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki alevler içindeki nakit para yığını, The Shield'in 3. sezon finaline damga vuran hangi kırılma anını temsil eder?",
+    "question_en": "Which pivotal Season 3 breaking point in The Shield does this illustration of burning cash represent?",
+    "options_tr": [
+      "Antwon Mitchell'ın çalıntı paraları imha etmesi",
+      "Lemansky'nin ekibi korumak için Money Train parasını yakması",
+      "Aceveda'nın seçim fonunu yakması",
+      "Shane'in kumar borcunu yakması"
+    ],
+    "options_en": [
+      "Antwon Mitchell destroying stolen money",
+      "Lemansky burning the Money Train cash to protect the team",
+      "Aceveda burning his campaign funds",
+      "Shane burning his gambling debt"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Shane'in Lem'e silah çektiği o gergin sahnede Lem, işaretli paraları ateşe verir.",
+    "explanation_en": "In a tense standoff where Shane draws his gun on him, Lem burns the marked Money Train cash.",
+    "imageAsset": "assets/images/questions/show_035_q18.png",
+    "visualPrompt_en": "Metal barrel overflowing with burning bundles of paper currency in a dimly lit concrete basement, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q19",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el bombası, 5. sezonun sonunda hangi trajik ihaneti simgeler?",
+    "question_en": "Which tragic betrayal at the end of Season 5 does this hand grenade represent?",
+    "options_tr": [
+      "Ermeni mafyasının karakola saldırması",
+      "Vic'in Kavanaugh'un arabasını havaya uçurması",
+      "Shane'in, konuşacağından korktuğu Lemansky'yi arabasında el bombasıyla öldürmesi",
+      "Ronnie'nin kanıt deposunu patlatması"
+    ],
+    "options_en": [
+      "The Armenian mob attacking the Barn",
+      "Vic blowing up Kavanaugh's car",
+      "Shane killing Lemansky in his car with a grenade out of fear he would talk",
+      "Ronnie blowing up the evidence locker"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Shane, Lem'in anlaşma yapıp ekibi ele vereceğinden korkarak ona sandviç götürdüğü sırada arabasına el bombası atar.",
+    "explanation_en": "Fearing Lem will flip under pressure, Shane drops a live grenade into Lem's car.",
+    "imageAsset": "assets/images/questions/show_035_q19.png",
+    "visualPrompt_en": "Single olive-drab fragmentation hand grenade resting on asphalt beside a paper lunch bag, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q20",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki altın renkli masa plaketi ve kulaklıklı masa başı düzeni, Vic Mackey'nin final bölümündeki hangi ironik sonunu simgeler?",
+    "question_en": "Which ironic fate for Vic Mackey in the series finale does this desk-bound office setup symbolize?",
+    "options_tr": [
+      "Farmington belediye başkanı seçilmesi",
+      "Los Angeles Polis Şefi olması",
+      "Meksika'da emekli olması",
+      "Dokunulmazlık anlaşması karşılığında ICE'de yetkisiz bir masa başı analistine dönüşmesi"
+    ],
+    "options_en": [
+      "Being elected mayor of Farmington",
+      "Becoming LAPD Chief of Police",
+      "Retiring in Mexico",
+      "Being trapped as a powerless ICE desk analyst after his immunity deal"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Vic tüm suçlarını itiraf edip dokunulmazlık alır, ancak sokaklardan koparılıp ICE binasında penceresiz bir masaya mahkum edilir.",
+    "explanation_en": "Vic secures immunity by confessing everything, only to be stripped of street power and confined to an ICE desk job.",
+    "imageAsset": "assets/images/questions/show_035_q20.png",
+    "visualPrompt_en": "Small gray office cubicle desk with a cheap lamp, stacked manila folders, and a beige telephone under fluorescent light, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q21",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 5. sezonun sonunda bir arabanın içinden gelen patlamayla hangi Strike Team üyesinin ölümünü simgeler?",
+    "question_en": "Which Strike Team member's death inside his car at the end of Season 5 does this explosion audio clue represent?",
+    "options_tr": [
+      "Curtis 'Lem' Lemansky",
+      "Terry Crowley",
+      "Ronnie Gardocki",
+      "David Aceveda"
+    ],
+    "options_en": [
+      "Curtis 'Lem' Lemansky",
+      "Terry Crowley",
+      "Ronnie Gardocki",
+      "David Aceveda"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "5. sezon finalinde Lemansky, Shane'in arabasına bıraktığı el bombasının patlamasıyla hayatını kaybeder.",
+    "explanation_en": "In the Season 5 finale, Lemansky is killed when a grenade dropped into his car by Shane detonates.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_035_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated sharp muffled car-interior explosion with metallic rattle."
+  },
+  {
+    "id": "show_035_q22",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonda bir sorguda seri katil Sean Taylor'ı tuzağa düşüren Dutch Wagenbach'ın kendini kanıtladığı anı simgeler; Sean itirafında kaç kişiyi öldürdüğünü söyler?",
+    "question_en": "This audio clue represents Dutch trapping serial killer Sean Taylor in interrogation; how many people does Sean boast he killed?",
+    "options_tr": [
+      "5",
+      "22 (av kazasıyla 23)",
+      "11",
+      "40"
+    ],
+    "options_en": [
+      "5",
+      "22 (23 counting a hunting accident)",
+      "11",
+      "40"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sean Taylor 22 kişiyi (Rockford'daki av kazasıyla 23) öldürdüğünü söyler; Dutch ise 'O kadar özelsen seni benim gibi sıradan bir memur nasıl yakaladı?' diye karşılık verir.",
+    "explanation_en": "Sean brags about killing 22 (or 23) people, prompting Dutch to deflate him by asking how a lowly civil servant caught him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_035_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated calm detective voice challenging a smug suspect across an interrogation table."
+  },
+  {
+    "id": "show_035_q23",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1. sezonun 'Dragonchasers' bölümünde tüm karakol izlerken seri katil Sean Taylor'ı konuşturmayı başaran Dutch, ona hangi ezici soruyu yöneltir?",
+    "question_en": "In Season 1's 'Dragonchasers,' after getting serial killer Sean Taylor to confess, what cutting question does Dutch ask him?",
+    "options_tr": [
+      "'Avukatın neden hala gelmedi?'",
+      "'Neden hepsini aynı sokağa gömdün?'",
+      "'Madem bu kadar özelsin, benim gibi sıradan bir memur seni nasıl yakaladı?'",
+      "'Vic Mackey ile ne zaman tanıştın?'"
+    ],
+    "options_en": [
+      "'Why isn't your lawyer here yet?'",
+      "'Why did you bury them all on the same street?'",
+      "'If you're so special, how come a lowly civil servant like me just caught you?'",
+      "'When did you meet Vic Mackey?'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sean'ın 'ben özelim' böbürlenmesine Dutch'ın bu soğukkanlı yanıtı dizinin en sevilen karakter anlarından biridir.",
+    "explanation_en": "Dutch's cold comeback to Sean's boasting about being 'special' is one of the show's fan-favorite character moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q24",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Shane Vendrell, polis memuru Julien Lowe'a memur silahlı müdahale (OIS) soruşturmalarında gerçeği anlatırken nasıl davranması gerektiğini söyleyerek öğüt verir?",
+    "question_en": "What advice does Shane Vendrell give rookie officer Julien Lowe about telling the truth during an Officer Involved Shooting investigation?",
+    "options_tr": [
+      "'Gerçek sadece savcıya söylenir'",
+      "'Gerçek bir rozet gibidir; her zaman saklanır'",
+      "'Gerçek bir kurşun gibidir; geri alınmaz'",
+      "'Gerçek irmik lapası gibidir; sade servis edilmez, üstüne tuz ekilir'"
+    ],
+    "options_en": [
+      "'Truth is only for the DA'",
+      "'Truth is like a badge, keep it hidden'",
+      "'Truth is like a bullet, you can't take it back'",
+      "'Truth is like grits. You don't serve it up plain, pour the salt on it!'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Shane, ortağının kariyerini korumak için gerçeğin 'tuzlanıp' sunulması gerektiğini söyleyerek çaylak Julien'a çıkışır.",
+    "explanation_en": "Shane tells Julien that when a partner's career is on the line, 'truth is like grits' and needs salt poured on it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q25",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Vic Mackey, Polis Emeklilik Kurulu temsilcisi ona 'Evli bir adamsın, eşin güzel mi?' diye sorduktan sonra amiriyle ne kadar iş birliği bekleyebileceğini anlatmak için hangi kaba benzetmeyi yapar?",
+    "question_en": "When a PBA rep asks Vic if his wife is pretty, what crude hypothetical does Vic use to illustrate the level of cooperation he can expect from his Captain?",
+    "options_tr": [
+      "'Onu hafta sonu Vegas'a götürüp yormama izin verir miydin? İşte kaptanımdan bekleyeceğim iş birliği tam bu kadar'",
+      "'Bana yeni bir araba alır mıydın?'",
+      "'Maaşının yarısını bana verir miydin?'",
+      "'Rozetini bana ödünç verir miydin?'"
+    ],
+    "options_en": [
+      "'Would you mind if I take her to Vegas for a dirty weekend? That's 'bout the level of cooperation I can expect'",
+      "'Would you buy me a new car?'",
+      "'Would you give me half your salary?'",
+      "'Would you lend me your badge?'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hayranların forumlarda en iyi Vic repliklerinden biri olarak andığı bu sahne 5. sezonda gerçekleşir.",
+    "explanation_en": "Frequently cited by fans on forums as one of Vic's sharpest Season 5 comebacks, he turns the PBA rep's question back on him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q26",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Antwon Mitchell, Shane ve Army'nin silahlarını kullanarak öldürdüğü hangi kişinin cesedi üzerinden Shane'e 'artık benim emrimdesin' şantajı yapar?",
+    "question_en": "In Season 4, whose murder using Shane and Army's guns does Antwon Mitchell use to blackmail Shane?",
+    "options_tr": [
+      "Mara",
+      "Angie",
+      "Corrine",
+      "Connie"
+    ],
+    "options_en": [
+      "Mara",
+      "Angie",
+      "Corrine",
+      "Connie"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Antwon, Angie'yi Shane ve Army'nin silahlarıyla vurup yanmış cebine Shane'in kartını bırakarak onları tamamen kontrolüne alır.",
+    "explanation_en": "Antwon shoots Angie with Shane and Army's guns and leaves Shane's card in her pocket to own him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q27",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dizinin finalinde Dutch ve Claudette, Ronnie Gardocki'yi tutuklarken Ronnie'nin 'Ne için?' sorusuna Dutch nasıl yanıt verir?",
+    "question_en": "In the series finale, when Dutch and Claudette arrest Ronnie Gardocki and Ronnie asks 'For what?', what does Dutch reply?",
+    "options_tr": [
+      "'Terry Crowley için!'",
+      "'Ermeni treni için!'",
+      "'Son üç yıl için!'",
+      "'ICE anlaşması için!'"
+    ],
+    "options_en": [
+      "'Terry Crowley!'",
+      "'The Armenian train!'",
+      "'The last three years!'",
+      "'The ICE deal!'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tüm dizinin yalnızca yaklaşık üç yıllık bir zaman diliminde geçtiğini de hatırlatan bu replikle Ronnie tutuklanır.",
+    "explanation_en": "Dutch replies 'The last three years!', underscoring both Ronnie's betrayal by Vic and the show's three-year timeline.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q28",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. ve 6. sezonlar arasındaki boşluğu kapatmak için Şubat 2007'de Google Video'da yayınlanan ve Lemansky'nin cenazesini konu alan 15 dakikalık özel bölümün adı nedir?",
+    "question_en": "What is the title of the 15-minute 'promosode' released in February 2007 to bridge Seasons 5 and 6, focusing on Lemansky's funeral?",
+    "options_tr": [
+      "Of Mice and Lem",
+      "Back in the Hole",
+      "Family Meeting",
+      "Wins and Losses"
+    ],
+    "options_en": [
+      "Of Mice and Lem",
+      "Back in the Hole",
+      "Family Meeting",
+      "Wins and Losses"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Wins and Losses' adlı 15 dakikalık promosyon bölümü Lem'in cenazesi ve ekip arkadaşlarının anılarına odaklanır.",
+    "explanation_en": "The 15-minute bridge episode 'Wins and Losses' centers on Lemansky's funeral and flashbacks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q29",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kilise vitrayı ve polis telsizi karışımı, 1. sezonda kendi iç çatışmasını yaşayan hangi polis memurunun ikilemini simgeler?",
+    "question_en": "Which Farmington officer's inner conflict between faith and personal identity does this stained-glass and police radio illustration symbolize?",
+    "options_tr": [
+      "Julien Lowe",
+      "Ronnie Gardocki",
+      "Steve Billings",
+      "Terry Crowley"
+    ],
+    "options_en": [
+      "Julien Lowe",
+      "Ronnie Gardocki",
+      "Steve Billings",
+      "Terry Crowley"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Üniformalı polis memuru Julien Lowe, Hristiyan inançları ile eşcinsel kimliği arasındaki çatışmayla yüzleşir.",
+    "explanation_en": "Uniformed officer Julien Lowe struggles throughout the series with his Christian beliefs and his homosexuality.",
+    "imageAsset": "assets/images/questions/show_035_q29.png",
+    "visualPrompt_en": "Small church stained-glass window beside a black police shoulder radio on a wooden locker bench, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q30",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki alyans ve üzerinde duran boş bir ilaç şişesi, final bölümünde Shane Vendrell'in bıraktığı mektuptaki hangi itirafını hatırlatır?",
+    "question_en": "Which confession from Shane Vendrell's suicide note in the series finale does this illustration of a wedding ring beside an empty pill bottle evoke?",
+    "options_tr": [
+      "Ronnie'ye paraların yerini bıraktığı mektup",
+      "Mara ve Jackson'ın masum olduğunu, suçluların kendisi ile Vic olduğunu yazdığı mektup",
+      "Aceveda'yı belediye başkanı yaptığı mektup",
+      "Dutch'a seri katilin adını verdiği mektup"
+    ],
+    "options_en": [
+      "A note leaving the money location to Ronnie",
+      "His note stating Mara and Jackson were innocent and the guilty ones were him and Vic",
+      "A note endorsing Aceveda for mayor",
+      "A note naming a serial killer to Dutch"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Shane mektubunda 'Suçlular ben ve Vic'iz. Vic öncülük etti ama ben takip ettim. Keşke onunla hiç tanışmasaydım' yazar.",
+    "explanation_en": "In his note, Shane writes that Mara and Jackson were innocent and that 'The guilty ones are me and Vic.'",
+    "imageAsset": "assets/images/questions/show_035_q30.png",
+    "visualPrompt_en": "Gold wedding band lying next to an open empty amber pill bottle and a folded handwritten letter on a motel nightstand, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q31",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Vic Mackey'nin 3. sezonda kabadayılık taslayan bir Ermeni şüpheliye silah dayayıp kağıda hecelettirdiği meşhur iki kelimelik tehdit sahnesini temsil eder; Vic adama ne yazdırır?",
+    "question_en": "This audio clue represents the Season 3 scene where Vic forces an Armenian suspect at gunpoint to spell two words on a notepad; what words does he make him write?",
+    "options_tr": [
+      "V-I-C ve K-I-N-G",
+      "S-O-R-R-Y ve B-Y-E",
+      "L-I-F-E ve S-U-X ('Kötü imla bilen biri olarak öleceksin')",
+      "B-A-R-N ve R-U-N"
+    ],
+    "options_en": [
+      "V-I-C and K-I-N-G",
+      "S-O-R-R-Y and B-Y-E",
+      "L-I-F-E and S-U-X ('Looks like you're gonna die a bad speller')",
+      "B-A-R-N and R-U-N"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vic adamın alnına silah dayayıp 'L-I-F-E' ve 'S-U-X' yazdırır, ardından 'Kötü imla bilen biri olarak öleceksin' der.",
+    "explanation_en": "Vic forces him to write 'L-I-F-E' and 'S-U-X' before remarking, 'Looks like you're gonna die a bad speller.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_035_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated frantic marker writing on paper followed by a metallic slide rack."
+  },
+  {
+    "id": "show_035_q32",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, dizinin son sahnesinde ICE ofisinde masa başında oturan Vic Mackey'nin uzaktan duyduğu hangi sesin ardından silahını kılıfına koyup dışarı çıkmasını simgeler?",
+    "question_en": "In the final scene of the series, after hearing what sound in the distance does desk-bound Vic Mackey holster his gun and walk out?",
+    "options_tr": [
+      "Gök gürültüsü",
+      "Kilise çanları",
+      "Havalimanı anonsu",
+      "Polis sirenleri"
+    ],
+    "options_en": [
+      "Thunder",
+      "Church bells",
+      "An airport announcement",
+      "Distant police sirens"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizi, Vic Mackey'nin uzaktaki sirenleri dinleyip silahını alarak belirsiz bir yöne yürümesiyle sona erer.",
+    "explanation_en": "The series closes as Mackey hears sirens in the distance, holsters his gun, and walks out to an unknown destination.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_035_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated distant wailing city police sirens fading into tense silence."
+  },
+  {
+    "id": "show_035_q33",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Shield dizisi geliştirilirken ilk tanıtım ilanlarında bile yer alan ancak daha sonra değiştirilen çalışma adı neydi?",
+    "question_en": "What working title—even used in some early promotional ads—was seriously considered for The Shield before the final title was chosen?",
+    "options_tr": [
+      "Rampart",
+      "Farmington",
+      "The Barn",
+      "Strike Team"
+    ],
+    "options_en": [
+      "Rampart",
+      "Farmington",
+      "The Barn",
+      "Strike Team"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi, ilham aldığı LAPD Rampart Bölümü'ne atfen başlangıçta 'Rampart' adıyla düşünülmüştü.",
+    "explanation_en": "Inspired by the Rampart Division scandal, the show was seriously considered under the title 'Rampart' in early promos.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q34",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Shawn Ryan, pilot bölümün sonunda Vic'in Terry Crowley'yi vurması fikrini, hangi mafya filminin 'ya öyle bitseydi' alternatif sonundan esinlenerek yazmıştır?",
+    "question_en": "Shawn Ryan based the pilot's shocking ending—Vic shooting undercover cop Terry Crowley—on an alternate 'what-if' ending to which crime film?",
+    "options_tr": [
+      "Goodfellas",
+      "Donnie Brasco",
+      "The Departed",
+      "Serpico"
+    ],
+    "options_en": [
+      "Goodfellas",
+      "Donnie Brasco",
+      "The Departed",
+      "Serpico"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ryan, Donnie Brasco'da Al Pacino'nun karakterinin Johnny Depp'in gizli ajan karakterini başından beri bilip vurduğu bir son hayal etmişti.",
+    "explanation_en": "Ryan imagined an alternate ending to Donnie Brasco where Al Pacino's mobster knew Johnny Depp's character was undercover and shot him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q35",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Shield'in final bölümünde Ronnie Gardocki, kendisini satan Vic Mackey'ye öfkeyle ne diye haykırır?",
+    "question_en": "In the series finale, when Ronnie Gardocki realizes Vic betrayed him for an immunity deal, what does he shout at Vic?",
+    "options_tr": [
+      "'Terry Crowley'yi ben vurmadım!'",
+      "'Paraları neden yaktın?!'",
+      "'Kaçacaktım! Birlikte kaçacaktık! Peki ya ekibi korumak ne oldu, Vic?!'",
+      "'Kavanaugh haklıymış!'"
+    ],
+    "options_en": [
+      "'I didn't shoot Terry Crowley!'",
+      "'Why did you burn the money?!'",
+      "'I was going to run! We were going to run together! What about protecting the goddamn team, Vic?'",
+      "'Kavanaugh was right!'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ronnie, Lem ve Shane'in ardından Vic'in sadece kendini ve Corrine'i kurtarıp onu feda etmesine bu sözlerle isyan eder.",
+    "explanation_en": "Ronnie shouts this at Vic upon being arrested while Vic walks free under his ICE immunity deal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q36",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1. sezonun 'Circles' bölümünde Vic, arkasından çitten atlayıp yakaladığı tanığa konuşmayınca ne yaparak haftalık kotasını doldurur?",
+    "question_en": "In Season 1's 'Circles,' when a runner refuses to talk after Vic tackles him, how does Vic turn him into an arrest to make his weekly quota?",
+    "options_tr": [
+      "Aceveda'ya rüşvetle teslim eder",
+      "Onu arabasını çalmakla suçlar",
+      "İfadesini sahte imzayla yazar",
+      "Cebinden çıkardığı uyuşturucuyu adamın üstüne koyup 'Artık tanık değil, satıcısın' der"
+    ],
+    "options_en": [
+      "He hands him over to Aceveda",
+      "He charges him with stealing his car",
+      "He forges his signature on a confession",
+      "He plants crack from his own pocket on him and declares him a trafficker"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Vic, 'Sen tanık değilsin... Tutuklusun! Bu kadarı seni torbacı yapmaya yeter' diyerek haftalık kotasını tamamlar.",
+    "explanation_en": "Vic pulls crack out of his pocket, plants it on the man, and tells him he just made his quota for the week.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q37",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Shield'in ilk iki sezonunda danışman yapımcı ve senarist olarak çalıştıktan sonra Showtime için 'Dexter' dizisini geliştirmek üzere ekipten ayrılan isim kimdir?",
+    "question_en": "Who served as a consulting producer and writer on the first two seasons of The Shield before leaving to develop 'Dexter' for Showtime?",
+    "options_tr": [
+      "James Manos Jr.",
+      "Kurt Sutter",
+      "Glen Mazzara",
+      "Frank Darabont"
+    ],
+    "options_en": [
+      "James Manos Jr.",
+      "Kurt Sutter",
+      "Glen Mazzara",
+      "Frank Darabont"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "James Manos Jr., The Shield'in ilk iki sezonundan sonra ayrılarak Dexter dizisini geliştirmiştir.",
+    "explanation_en": "James Manos Jr. worked on The Shield's first two seasons before leaving to develop Showtime's Dexter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q38",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki aynanın önünde duran iki polis rozetinden birinin ters çevrilmiş olması, 7. sezonun finali 'Family Meeting'de Claudette'in Vic'e okuduğu hangi gerçeği simgeler?",
+    "question_en": "In the Season 7 finale 'Family Meeting,' what harsh truth does Claudette confront Vic with as symbolized by the overturned badge and Shane's letter?",
+    "options_tr": [
+      "Terry Crowley'nin rozetini iade etmesi",
+      "Shane'in hamile eşi ve oğluna yaptıklarını anlatan intihar mektubunu Vic'e okutması",
+      "Aceveda'nın belediye başkanı seçilmesini kutlaması",
+      "Vic'i yeniden Strike Team lideri yapması"
+    ],
+    "options_en": [
+      "Returning Terry Crowley's badge",
+      "Forcing Vic to read Shane's note detailing what happened to Mara and Jackson",
+      "Celebrating Aceveda's mayoral win",
+      "Reinstating Vic as Strike Team leader"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Claudette, ICE anlaşmasıyla dokunulmaz olan Vic'e Shane'in mektubunu ve otopsi fotoğraflarını göstererek 'Kahramanın çıkarken bıraktığı şey bu' der.",
+    "explanation_en": "Unable to arrest Vic due to his immunity, Claudette forces him to read Shane's note and view the aftermath photos.",
+    "imageAsset": "assets/images/questions/show_035_q38.png",
+    "visualPrompt_en": "Two police badges on a dark wooden table, one face down beside a folded typewritten note and crime scene folder, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_035_q39",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 7. sezonda Vic Mackey'nin ICE yetkililerine tüm Strike Team suçlarını itiraf ettiği sahnede odadaki sessizliği ve teybin kaydını simgeler; Vic tüm itiraflarına rağmen kimin için özel bir iyilik ister?",
+    "question_en": "In Season 7, as Vic Mackey confesses all the Strike Team's crimes on tape to ICE, for whom does he demand a special favor despite sacrificing Ronnie?",
+    "options_tr": [
+      "Yüzbaşı Claudette Wyms",
+      "Kızı Cassidy",
+      "Eski eşi Corrine Mackey",
+      "Dedektif Dutch Wagenbach"
+    ],
+    "options_en": [
+      "Captain Claudette Wyms",
+      "His daughter Cassidy",
+      "His ex-wife Corrine Mackey",
+      "Detective Dutch Wagenbach"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vic, Ronnie için değil, kendisini korumaya çalışırken başı derde giren eski eşi Corrine için anlaşmaya özel bir madde ekletir.",
+    "explanation_en": "Vic states the favor is not for Ronnie, but for his ex-wife Corrine, who got into trouble trying to protect him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_035_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated tape recorder click followed by heavy, quiet room tone."
+  },
+  {
+    "id": "show_035_q40",
+    "showId": "show_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonda bir cinayet şüphelisinin Dutch'ın tüm psikolojik çıkarımlarını boşa çıkarmak için söylediği hangi repliği temsil eder?",
+    "question_en": "In Season 1's 'Strays,' when Dutch tries to profile a killer by saying 'Organized sociopaths tend to...', how does the killer mock his textbook profiling?",
+    "options_tr": [
+      "'Avukatım gelene kadar tek kelime etmem'",
+      "'Ben sadece Vic Mackey için çalışıyorum'",
+      "'Senin karın da beni tanıyordu'",
+      "'Bütün bu zaman boyunca kovaladığın şey bu mu? Bir tip? Sınavdaki bir cevap mı?'"
+    ],
+    "options_en": [
+      "'I won't speak until my lawyer arrives'",
+      "'I only work for Vic Mackey'",
+      "'Your wife knew me too'",
+      "'Is that who you think you were chasing this whole time? A type? Some answer on an exam?'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "William, Dutch'ın kitabi profiline karşı çıkarak 'Park cezalarıma denk gelmeseydin kimi kovalayacaktın?' diye sorar.",
+    "explanation_en": "William rejects Dutch's textbook profiling, asking who Dutch would be chasing if he hadn't stumbled across his parking tickets.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_035_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated chilling, calm male voice dismissing a detective's psychological profile."
+  }
+]

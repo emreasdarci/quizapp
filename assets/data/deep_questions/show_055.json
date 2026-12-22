@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_055_q01",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Downton Abbey dizisinin 1. bölümü, 1912 yılında gerçekleşen ve Crawley ailesinin varislerini kaybetmesine yol açan hangi tarihi felaket haberiyle başlar?",
+    "question_en": "With the news of which 1912 historical disaster does the very first episode of Downton Abbey begin?",
+    "options_tr": [
+      "RMS Titanic gemisinin batması",
+      "I. Dünya Savaşı'nın başlaması",
+      "İspanyol Gribi salgını",
+      "Kral VII. Edward'ın ölümü"
+    ],
+    "options_en": [
+      "The sinking of the RMS Titanic",
+      "Outbreak of World War I",
+      "Spanish flu pandemic",
+      "Death of King Edward VII"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lord Grantham'ın varisi James Crawley ve oğlu Patrick'in Titanic'te ölmesiyle orta sınıf avukat Matthew Crawley yeni varis olur.",
+    "explanation_en": "James and Patrick Crawley perish aboard the RMS Titanic, making distant cousin Matthew Crawley the new heir.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q02",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dame Maggie Smith'in canlandırdığı Violet Crawley (Dul Kontes) karakterinin, Matthew Crawley'nin işten arta kalan 'hafta sonu'ndan bahsetmesi üzerine sorduğu efsanevi soru nedir?",
+    "question_en": "What iconic three-word question does Dame Maggie Smith's Dowager Countess Violet Crawley ask when Matthew mentions 'the weekend'?",
+    "options_tr": [
+      "Who is he?",
+      "What is a weekend?",
+      "Why work at all?",
+      "Where is Yorkshire?"
+    ],
+    "options_en": [
+      "Who is he?",
+      "What is a weekend?",
+      "Why work at all?",
+      "Where is Yorkshire?"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Aristokrat sınıfı hiç çalışmadığı için hafta sonu kavramını bilmeyen Violet'in 'What is a weekend?' sorusu dizinin en ünlü repliğidir.",
+    "explanation_en": "Violet's baffled 'What is a weekend?' in Series 1 Episode 2 is the most famous line in Downton Abbey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q03",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Downton Abbey malikanesinin dış ve iç mekan çekimlerinin çoğunun yapıldığı gerçek tarihi şatonun adı nedir?",
+    "question_en": "What is the name of the real-life English country house in Hampshire used for Downton Abbey's exterior and most interior scenes?",
+    "options_tr": [
+      "Windsor Castle",
+      "Alnwick Castle",
+      "Highclere Castle",
+      "Blenheim Palace"
+    ],
+    "options_en": [
+      "Windsor Castle",
+      "Alnwick Castle",
+      "Highclere Castle",
+      "Blenheim Palace"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Highclere Castle gerçekte de I. Dünya Savaşı sırasında tıpkı dizideki gibi bir nekahat hastanesine dönüştürülmüştür.",
+    "explanation_en": "Highclere Castle served as the primary filming location—and in real life, it also served as a WWI convalescent hospital.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q04",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Crawley ailesinin üç kızının en büyüğü olan ve sert mizaçlı ama malikaneyi korumaya kararlı abla kimdir?",
+    "question_en": "Who is the eldest of the three Crawley daughters, known for her sharp wit and determination to protect Downton?",
+    "options_tr": [
+      "Lady Edith Crawley",
+      "Lady Rose MacClare",
+      "Lady Sybil Crawley",
+      "Lady Mary Crawley"
+    ],
+    "options_en": [
+      "Lady Edith Crawley",
+      "Lady Rose MacClare",
+      "Lady Sybil Crawley",
+      "Lady Mary Crawley"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Michelle Dockery tarafından canlandırılan Lady Mary Crawley, Matthew ile yaşadığı aşkla dizinin merkezindedir.",
+    "explanation_en": "Played by Michelle Dockery, Lady Mary Crawley is the eldest daughter and central figure of the estate's future.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q05",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Downton Abbey'de hizmetkarların başındaki katı ama son derece sadık başkahya (butler) kimdir?",
+    "question_en": "Who is the traditional, fiercely loyal head butler of Downton Abbey?",
+    "options_tr": [
+      "Charles Carson (Mr. Carson)",
+      "John Bates",
+      "Thomas Barrow",
+      "Joseph Molesley"
+    ],
+    "options_en": [
+      "Charles Carson (Mr. Carson)",
+      "John Bates",
+      "Thomas Barrow",
+      "Joseph Molesley"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jim Carter tarafından canlandırılan Mr. Carson, eski geleneklere bağlılığı ve Mrs. Hughes ile olan bağıyla sevilir.",
+    "explanation_en": "Played by Jim Carter, Mr. Carson runs the downstairs staff with strict adherence to tradition.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q06",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin yaratıcısı ve neredeyse tüm bölümlerinin senaristi olan, daha önce 'Gosford Park' ile Oscar kazanmış İngiliz yazar kimdir?",
+    "question_en": "Who created and wrote Downton Abbey after winning an Oscar for 'Gosford Park'?",
+    "options_tr": [
+      "Steven Moffat",
+      "Julian Fellowes",
+      "Peter Morgan",
+      "Jesse Armstrong"
+    ],
+    "options_en": [
+      "Steven Moffat",
+      "Julian Fellowes",
+      "Peter Morgan",
+      "Jesse Armstrong"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Julian Fellowes başlangıçta Gosford Park'ın bir yan dizisi olarak düşündüğü fikri Downton Abbey'ye dönüştürmüştür.",
+    "explanation_en": "Julian Fellowes created Downton Abbey, initially inspired by his Oscar-winning script for 'Gosford Park'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q07",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eski tip kollu telefon, Violet Crawley'nin bu yeni icat çalarken söylediği hangi alaycı repliği simgeler?",
+    "question_en": "The vintage early-20th-century telephone shown here prompts Violet Crawley to ask which famous sarcastic question?",
+    "options_tr": [
+      "Bu kimin sesi?",
+      "Kabloyu kesin!",
+      "Bu bir iletişim aracı mı yoksa işkence aleti mi? ('Is this an instrument of communication or torture?')",
+      "Neden çalıyor?"
+    ],
+    "options_en": [
+      "Whose voice is that?",
+      "Cut the wire!",
+      "Is this an instrument of communication or torture?",
+      "Why is it ringing?"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Violet elektrik ve telefon gibi modern yeniliklerden nefret eder; telefonla konuşurken 'Is this an instrument of communication or torture?' der.",
+    "explanation_en": "Hating modern technology, Violet complains over the phone: 'Is this an instrument of communication or torture?'",
+    "imageAsset": "assets/images/questions/show_055_q07.png",
+    "visualPrompt_en": "An antique 1910s brass-and-wood candlestick telephone resting on an ornate mahogany side table in an Edwardian drawing room, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q08",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş tepsi üzerindeki akşam yemeği zili ve hizmetçi çıngırağı, Downton Abbey'deki hangi iki dünya arasındaki katı sınırı simgeler?",
+    "question_en": "The silver service bell board shown here symbolizes the strict Edwardian hierarchy between which two worlds at Downton Abbey?",
+    "options_tr": [
+      "Köy ve Şehir",
+      "Ordu ve Sivil hayat",
+      "İngiltere ve Amerika",
+      "'Yukarısı' (Aristokrat Crawley ailesi) ve 'Aşağısı' (Hizmetkarlar)"
+    ],
+    "options_en": [
+      "Village and City",
+      "Military and Civilian",
+      "England and America",
+      "'Upstairs' (the aristocratic Crawley family) and 'Downstairs' (the servants)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizi, Edwardian dönem İngiltere'sindeki 'upstairs/downstairs' (yukarısı/aşağısı) sınıf düzenini anlatır.",
+    "explanation_en": "The series chronicles the intertwined lives of the 'upstairs' Crawley family and their 'downstairs' domestic staff.",
+    "imageAsset": "assets/images/questions/show_055_q08.png",
+    "visualPrompt_en": "A row of numbered brass servant call bells mounted on a dark wooden board in a 1910s English manor basement hallway, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q09",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "John Lunn tarafından bestelenen bu görkemli, hızlı piyano arpejli ve yaylı orkestral açılış müziği ('Did I Make the Most of Loving You?') hangi sahneyi eşlik eder?",
+    "question_en": "This sweeping, rhythmic piano-and-strings orchestral theme by John Lunn accompanies which iconic Downton Abbey opening sequence?",
+    "options_tr": [
+      "Büyük bir malikane etrafında koşan köpek (Isis) ve uyanan hizmetkarlarla açılış jeneriği",
+      "Savaş sahneleri",
+      "Balo sahnesi",
+      "Tren istasyonu"
+    ],
+    "options_en": [
+      "The opening credits showing the dog running across the lawn and servants preparing the estate",
+      "Battle scenes",
+      "The ballroom scene",
+      "The train station"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "John Lunn'ın tema müziği, Lord Grantham'ın Labrador köpeği ve Highclere Şatosu'nun sabah hazırlıklarıyla bütünleşmiştir.",
+    "explanation_en": "John Lunn's sweeping theme ('Did I Make the Most of Loving You?') opens every episode over shots of the estate waking up.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_055_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated sweeping Edwardian orchestral strings over brisk, driving classical piano arpeggios."
+  },
+  {
+    "id": "show_055_q10",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu zarif ama iğneleyici yaşlı İngiliz hanımefendi tonlaması, Violet Crawley'nin Sir Richard Carlisle 'Bir daha görüşeceğimizi sanmıyorum' dediğinde verdiği hangi tek cümlelik yanıtı yansıtır?",
+    "question_en": "This polite yet razor-sharp aristocratic British tone delivers Violet Crawley's iconic comeback when Sir Richard Carlisle says 'I doubt we'll meet again'—what does she reply?",
+    "options_tr": [
+      "Ne yazık!",
+      "Söz veriyor musunuz? ('Do you promise?')",
+      "İyi yolculuklar!",
+      "Bizi unutmayın!"
+    ],
+    "options_en": [
+      "What a pity!",
+      "Do you promise?",
+      "Have a safe trip!",
+      "Don't forget us!"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Violet'in buz gibi 'Do you promise?' yanıtı, karakterin en sevilen laf sokmalarından biridir.",
+    "explanation_en": "Violet's icy 'Do you promise?' to Sir Richard Carlisle is one of Maggie Smith's most celebrated moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_055_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated poised, crisp elderly British aristocratic female voice asking 'Do you promise?'"
+  },
+  {
+    "id": "show_055_q11",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Violet Crawley'nin dönen sandalyeye (swivel chair) oturduğunda şaşırması ve Matthew'nun bunu Thomas Jefferson'ın icat ettiğini söylemesi üzerine Violet ne der?",
+    "question_en": "When Matthew tells Violet that Thomas Jefferson invented the swivel chair she is sitting on, how does Violet respond?",
+    "options_tr": [
+      "Ne büyük deha!",
+      "Bana başka sandalye getir",
+      "Neden her gün bir Amerikalıyla kavga etmek zorunda kalıyorum? ('Why does every day involve a fight with an American?')",
+      "Bu çok rahatmış"
+    ],
+    "options_en": [
+      "What a genius!",
+      "Bring me another chair",
+      "Why does every day involve a fight with an American?",
+      "It's quite comfortable"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Violet'in Amerikalılara ve Cora'nın annesi Martha Levinson'a karşı takındığı alaycı tavır dizinin en komik dinamiklerindendir.",
+    "explanation_en": "Violet's exasperated 'Why does every day involve a fight with an American?' captures her hilarious aversion to American modernity.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q12",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda ailenin en küçük kızı Lady Sybil Crawley, tüm aristokrat kurallarını yıkarak kimle evlenmeye karar verir?",
+    "question_en": "In Series 2, which household staff member does the youngest daughter, Lady Sybil Crawley, fall in love with and marry?",
+    "options_tr": [
+      "Mr. Bates",
+      "William Mason",
+      "Thomas Barrow",
+      "İrlandalı şoför Tom Branson"
+    ],
+    "options_en": [
+      "Mr. Bates",
+      "William Mason",
+      "Thomas Barrow",
+      "The Irish chauffeur, Tom Branson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sosyalist görüşlü İrlandalı şoför Tom Branson, Sybil'in ölümünden sonra bile Crawley ailesinin en güvendiği üyesi ve malikane kahyası olur.",
+    "explanation_en": "Irish socialist chauffeur Tom Branson marries Lady Sybil and later becomes the estate's trusted land agent.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q13",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Lady Grantham'ın hizmetçisi Miss O'Brien, işten atılacağını sanıp intikam almak için banyo küvetinin yanına ne bırakarak Cora'nın düşüp bebeğini kaybetmesine yol açar?",
+    "question_en": "In Series 1, believing she is about to be fired, what does Miss O'Brien leave on the bathroom floor, causing Lady Grantham to slip and miscarry?",
+    "options_tr": [
+      "Bir kalıp sabun ('Her ladyship's soap')",
+      "Islak havlu",
+      "Cam şişe",
+      "Terlik"
+    ],
+    "options_en": [
+      "A bar of soap ('Her ladyship's soap')",
+      "A wet towel",
+      "A glass bottle",
+      "A slipper"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "O'Brien'in küvetin yanına bilerek bıraktığı sabun ('Her ladyship's soap') sonraki sezonlarda da ona karşı şantaj/tehdit olarak kullanılır.",
+    "explanation_en": "O'Brien kicks a bar of soap under the tub, causing Cora to fall—a secret later referenced with 'Her ladyship's soap.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q14",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Downton Abbey'de gece Mary'nin odasında kalp krizinden ölen Türk diplomatın adı nedir (ki bu skandal yıllarca Mary'nin peşini bırakmaz)?",
+    "question_en": "What is the name of the Turkish diplomat who unexpectedly dies in Lady Mary's bed in Series 1 Episode 3?",
+    "options_tr": [
+      "Kemal Atatürk",
+      "Kemal Pamuk",
+      "Enver Bey",
+      "Halil Paşa"
+    ],
+    "options_en": [
+      "Kemal Atatürk",
+      "Kemal Pamuk",
+      "Enver Bey",
+      "Halil Pasha"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kemal Pamuk skandalı, Cora ve Anna'nın cesedi taşıması ve Sir Richard Carlisle'ın şantajıyla ilk iki sezona damga vurur.",
+    "explanation_en": "Turkish diplomat Kemal Pamuk's sudden death in Mary's bed creates a scandal that haunts her for years.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q15",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cora'nın (Lady Grantham) varlığının aile servetini kurtarmış olmasına rağmen tüm malikanenin sadece erkek varise geçmesini zorunlu kılan hukuki sistemin adı nedir?",
+    "question_en": "What is the name of the British legal restriction that binds the Downton estate and Cora's fortune exclusively to a male heir?",
+    "options_tr": [
+      "Magna Carta",
+      "Primogeniture Tax",
+      "Entail (Fee tail)",
+      "Crown Lease"
+    ],
+    "options_en": [
+      "Magna Carta",
+      "Primogeniture Tax",
+      "The entail (fee tail)",
+      "Crown Lease"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizinin ilk üç sezonundaki temel çatışma, Lord Grantham'ın 'entail'i bozup Cora'nın parasını kızlarına bırakıp bırakmayacağıdır.",
+    "explanation_en": "Much of the early series revolves around whether Lord Grantham can or should break 'the entail' so Mary can inherit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q16",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Violet Crawley ile sık sık sosyal reformlar ve hastane yönetimi konusunda tatlı-sert atışan, Matthew Crawley'nin annesi kimdir?",
+    "question_en": "Who is Matthew Crawley's reform-minded mother who frequently spars wittily with Violet Crawley?",
+    "options_tr": [
+      "Lady Rosamund",
+      "Cora Crawley",
+      "Martha Levinson",
+      "Isobel Crawley"
+    ],
+    "options_en": [
+      "Lady Rosamund",
+      "Cora Crawley",
+      "Martha Levinson",
+      "Isobel Crawley"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Penelope Wilton'ın oynadığı Isobel Crawley ve Violet, dizinin en sevilen dost-düşman (frenemies) ikilisidir.",
+    "explanation_en": "Played by Penelope Wilton, Isobel Crawley's constant sparring with Violet is one of the show's comedic highlights.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q17",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Aşçı Mrs. Patmore'un mutfaktaki yardımcısı Daisy'ye neredeyse her bölümde kızdığında kurduğu abartılı mutfak benzetmeleri arasında hangisi en bilinenlerdendir?",
+    "question_en": "When cook Mrs. Patmore scolds kitchen maid Daisy in Series 1 for taking too long to fetch water, what sarcastic remark does she make?",
+    "options_tr": [
+      "Sana bir bardak su al dedim, Nil Nehri'ne yolculuk yap demedim!",
+      "Suyun dondu mu?",
+      "Kuyuya mı düştün?",
+      "Tuz mu arıyordun?"
+    ],
+    "options_en": [
+      "'I said you could go for a drink of water, not a trip up the Nile!'",
+      "Did the water freeze?",
+      "Did you fall in the well?",
+      "Were you looking for salt?"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mrs. Patmore ve Daisy'nin mutfaktaki anne-kız ilişkisi dizinin kalbini oluşturur.",
+    "explanation_en": "Mrs. Patmore's sharp-tongued yet loving scoldings of Daisy are a beloved staple of the downstairs scenes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q18",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki düğün pastası ve arsenikli tart, 2. sezonda Lord Grantham'ın uşağı John Bates'in idam cezasına çarptırılmasına yol açan hangi cinayet/intihar suçlamasını simgeler?",
+    "question_en": "The pie and poison vial shown here symbolize which Series 2 scandal that sends valet John Bates to prison on death row?",
+    "options_tr": [
+      "Carson'ın zehirlenmesi",
+      "Eski eşi Vera Bates'in arsenikli tart yiyerek intihar edip suçu John Bates'in üzerine yıkması",
+      "Thomas'ın tuzağı",
+      "Mary'nin skandalı"
+    ],
+    "options_en": [
+      "Poisoning Mr. Carson",
+      "His estranged wife Vera Bates committing suicide with an arsenic pie and framing John Bates",
+      "Thomas's trap",
+      "Mary's scandal"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "John Bates masum olduğu halde asılmaya mahkum edilir; cezası ömür boyu hapse çevrilir ve Anna'nın bulduğu kanıtla 3. sezonda kurtulur.",
+    "explanation_en": "Vera Bates poisons herself with an arsenic pie to frame John Bates, who is sentenced to death before Anna clears his name.",
+    "imageAsset": "assets/images/questions/show_055_q18.png",
+    "visualPrompt_en": "A rustic baked meat pie resting on a Victorian kitchen table beside a tiny dark green glass poison bottle, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q19",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 1920'ler yarış arabası, 3. sezonun Noel özel bölümünde Matthew Crawley'nin başına gelen hangi şoke edici trajediyi simgeler?",
+    "question_en": "The vintage 1920s open-top roadster shown here represents which shocking Series 3 finale tragedy?",
+    "options_tr": [
+      "Matthew'nun yarış kazanması",
+      "Tom Branson'ın kaçışı",
+      "Matthew Crawley'nin yeni doğan oğlu George'u gördükten sonra eve dönerken trafik kazasında ölmesi",
+      "Mary'nin İskoçya'ya gitmesi"
+    ],
+    "options_en": [
+      "Matthew winning a race",
+      "Tom Branson fleeing",
+      "Matthew Crawley dying in a car crash on his way home after seeing his newborn son George",
+      "Mary moving to Scotland"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dan Stevens'ın diziden ayrılmak istemesi üzerine Matthew Crawley 2012 Noel özel bölümünün son sahnesinde araba kazasında hayatını kaybetmiştir.",
+    "explanation_en": "Following Dan Stevens's decision to leave the show, Matthew dies in a sudden car crash at the end of the 2012 Christmas special.",
+    "imageAsset": "assets/images/questions/show_055_q19.png",
+    "visualPrompt_en": "A vintage 1920s British open-top green touring roadster parked on a misty Yorkshire country lane beside stone walls, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q20",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki daktilo, 1. sezonda hizmetçi Gwen Dawson'ın (Rose Leslie) Mr. Carson'a yakalanmamak için gizlice neye hazırlandığını simgeler?",
+    "question_en": "The vintage typewriter shown here represents which maid's secret ambition in Series 1 to leave domestic service?",
+    "options_tr": [
+      "Roman yazarı olmak",
+      "Mektup arkadaşı bulmak",
+      "Gazeteci olmak",
+      "Sekreterlik kursuna hazırlanıp ofis işine girmek (Lady Sybil'in yardımıyla)"
+    ],
+    "options_en": [
+      "Becoming a novelist",
+      "Finding a pen pal",
+      "Becoming a journalist",
+      "Studying shorthand and typing to become a secretary (with Lady Sybil's help)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Game of Thrones'ta Ygritte'i oynayacak olan Rose Leslie'nin canlandırdığı Gwen, 6. sezonda başarılı bir konuk olarak Downton'a geri döner.",
+    "explanation_en": "Played by Rose Leslie, Gwen secretly practices typing to become a secretary, returning years later as a successful guest in Series 6.",
+    "imageAsset": "assets/images/questions/show_055_q20.png",
+    "visualPrompt_en": "A heavy black 1910s mechanical typewriter tucked inside a wooden servant's bedroom wardrobe under folded aprons, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q21",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1910'lar/1920'ler gramofon vals müziği, 2. sezonda Matthew ve Mary'nin birbirlerine olan aşklarını itiraf edip dans ederken İspanyol gribine yakalanmış hangi karakter tarafından gizlice izlenmelerini simgeler?",
+    "question_en": "This vintage phonograph waltz plays as Matthew and Mary admit their love while dancing in Series 2—who overhears them from the stairs?",
+    "options_tr": [
+      "Lavinia Swire (Matthew'nun nişanlısı)",
+      "Violet Crawley",
+      "Sir Richard Carlisle",
+      "Lady Edith"
+    ],
+    "options_en": [
+      "Lavinia Swire (Matthew's fiancée)",
+      "Violet Crawley",
+      "Sir Richard Carlisle",
+      "Lady Edith"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lavinia ikisini öpüşürken görür ve kısa süre sonra İspanyol gribinden ölerek Matthew ile Mary'yi büyük bir vicdan azabıyla baş başa bırakır.",
+    "explanation_en": "Matthew's fiancée Lavinia Swire overhears them confessing their love shortly before dying of the Spanish flu.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_055_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated crackling 1918 phonograph gramophone playing a delicate English parlor waltz."
+  },
+  {
+    "id": "show_055_q22",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu şakacı ama otoriter 'Don't be defeatist, dear, it's very middle class!' çıkışı, Violet Crawley'nin kime ve hangi özelliğiyle alay etmek için söylediği klasik sözüdür?",
+    "question_en": "This crisp aristocratic remark—'Don't be defeatist, dear, it's very middle class!'—reflects Violet Crawley's attitude toward...",
+    "options_tr": [
+      "Hizmetkarların maaşı",
+      "Aile üyelerinin karamsarlığa kapılması ve orta sınıf değerleri",
+      "Yemek menüsü",
+      "Hava durumu"
+    ],
+    "options_en": [
+      "Servants' wages",
+      "Her family members being pessimistic or overly emotional like the middle class",
+      "The dinner menu",
+      "The weather"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Maggie Smith bu rolüyle üç Emmy Ödülü, bir Altın Küre ve bir SAG Ödülü kazanmıştır.",
+    "explanation_en": "Maggie Smith's caustic wit as Violet Crawley won her three Emmys, a Golden Globe, and a SAG Award.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_055_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated dry, posh elderly British female voice saying 'Don't be defeatist, dear, it's very middle class.'"
+  },
+  {
+    "id": "show_055_q23",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonda Lady Edith Crawley, Sir Anthony Strallan ile evlenmek üzereyken kilisede hangi kalp kırıcı olayı yaşar?",
+    "question_en": "In Series 3, what devastating event happens to Lady Edith Crawley at the altar during her wedding to Sir Anthony Strallan?",
+    "options_tr": [
+      "Lord Grantham düğünü basar",
+      "Edith vazgeçer",
+      "Sir Anthony yaş farkı ve sakat kolu yüzünden Edith'in hayatını mahvetmemek için nikahı terk edip kaçar",
+      "Kilise yanar"
+    ],
+    "options_en": [
+      "Lord Grantham stops the ceremony",
+      "Edith changes her mind",
+      "Sir Anthony calls off the wedding at the altar and flees, leaving Edith jilted",
+      "A storm cancels it"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Edith mihrapta terk edildikten sonra gazete yazarlığına başlar ve kendi dergi şirketinin başına geçer.",
+    "explanation_en": "After being jilted at the altar, Edith turns to journalism and eventually takes over Michael Gregson's publishing company.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q24",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonda Lady Sybil'in doğum sırasında hayatını kaybetmesine neden olan ve Dr. Clarkson ile seçkin Londra doktoru Sir Philip Tapsell arasında büyük tartışma yaratan tıbbi durum nedir?",
+    "question_en": "In Series 3, what medical condition causes Lady Sybil's tragic death shortly after childbirth, sparking a bitter dispute between Dr. Clarkson and Sir Philip?",
+    "options_tr": [
+      "İspanyol gribi",
+      "Verem",
+      "Apandisit",
+      "Eklampsi (Eclampsia / gebelik zehirlenmesi)"
+    ],
+    "options_en": [
+      "Spanish flu",
+      "Tuberculosis",
+      "Appendicitis",
+      "Eclampsia"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dr. Clarkson eklampsi uyarısı yapıp sezaryen önermiş, ancak Lord Grantham'ın güvendiği Sir Philip bunu reddetmiştir.",
+    "explanation_en": "Dr. Clarkson warned of eclampsia and urged a C-section, but Sir Philip Tapsell dismissed it until it was too late.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q25",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Lady Edith'in aşık olduğu ve evli ama akıl hastanesinde yatan karısından boşanabilmek için vatandaşlık almak üzere Almanya'ya giden dergi editörü kimdir?",
+    "question_en": "Who is the magazine editor Lady Edith falls in love with in Series 4, who goes to Germany for citizenship to divorce his institutionalized wife?",
+    "options_tr": [
+      "Michael Gregson",
+      "Bertie Pelham",
+      "Anthony Foyle",
+      "Charles Blake"
+    ],
+    "options_en": [
+      "Michael Gregson",
+      "Bertie Pelham",
+      "Anthony Foyle",
+      "Charles Blake"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Michael Gregson, 1923'te Münih'teki Birahane Darbesi (Beer Hall Putsch) sırasında Nazilerle yaşadığı arbedede öldürülür ve kızı Marigold doğar.",
+    "explanation_en": "Michael Gregson disappears and is killed in Munich during the 1923 Beer Hall Putsch, leaving Edith pregnant with Marigold.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q26",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dizinin 1–6. sezonlarında Robert Crawley (Lord Grantham) ve ailesinin başına gelen mali krizlerde servetlerinin büyük kısmını kaybetmelerine yol açan 3. sezondaki yanlış yatırımı neydi?",
+    "question_en": "In Series 3, what reckless financial investment wipes out most of the Crawley family's fortune (including Cora's dowry)?",
+    "options_tr": [
+      "Petrol kuyuları",
+      "Grand Trunk Railway (Kanada demiryolu) hisseleri",
+      "Titanic şirketi",
+      "Altın madenleri"
+    ],
+    "options_en": [
+      "Oil wells",
+      "The Grand Trunk Railway",
+      "The White Star Line",
+      "South African gold mines"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Aileyi iflastan kurtaran şey, Matthew Crawley'nin Lavinia'nın babasından kalan mirası malikaneye yatırması olur.",
+    "explanation_en": "Robert loses the fortune investing in the Grand Trunk Railway, until Matthew's inheritance from Reggie Swire saves Downton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q27",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Downton Abbey, 2011 yılında Guinness Dünya Rekorları'na (Guinness World Records) hangi unvanla girmiştir?",
+    "question_en": "In 2011, what Guinness World Record did Downton Abbey earn?",
+    "options_tr": [
+      "En pahalı kostüm draması",
+      "En çok izlenen İngiliz dizisi",
+      "Eleştirmenlerden en yüksek puanı alan İngilizce TV dizisi ('Highest critical review ratings for a TV show')",
+      "En hızlı çekilen dönem dizisi"
+    ],
+    "options_en": [
+      "Most expensive costume drama",
+      "Most-watched UK drama",
+      "Highest critical review ratings for a TV show (Metacritic score of 91)",
+      "Fastest-filmed period piece"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İlk sezonu Metacritic'te 91 puan alan dizi, Guinness Rekorlar Kitabı'na bu unvanla girmiştir.",
+    "explanation_en": "With a Metacritic score of 91 for its first series, Downton Abbey entered the Guinness World Records.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q28",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "6. ve final sezonunun yılbaşı gecesinde (1925) geçen final bölümünde, Carson'ın hastalığı nedeniyle emekli olmasının ardından Downton'ın yeni başkahyası (butler) kim olur?",
+    "question_en": "In the Series 6 finale, after Mr. Carson retires due to palsy, who happily returns to Downton Abbey to become the new butler?",
+    "options_tr": [
+      "Mr. Molesley",
+      "John Bates",
+      "Andy Parker",
+      "Thomas Barrow"
+    ],
+    "options_en": [
+      "Mr. Molesley",
+      "John Bates",
+      "Andy Parker",
+      "Thomas Barrow"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizi boyunca entrikalarıyla bilinen ama sonunda iyileşen Thomas Barrow, Downton'ı gerçek evi olarak görüp başkahya olur.",
+    "explanation_en": "After turning over a new leaf, Thomas Barrow returns to Downton Abbey as its new butler.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q29",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş tepsi ve mektup, 4. sezonun Noel özel bölümünde hırsız Sampson'ın çaldığı ve tüm Crawley ailesinin geri almak için seferber olduğu hangi kraliyet skandalını simgeler?",
+    "question_en": "The stolen royal monogrammed letter shown here is at the center of the Series 4 Christmas special—whose love letter must the Crawleys recover?",
+    "options_tr": [
+      "Galler Prensi (geleceğin Kral VIII. Edward'ı) ile metresi Freda Dudley Ward arasındaki mektup",
+      "Kral V. George",
+      "Lord Grantham",
+      "Winston Churchill"
+    ],
+    "options_en": [
+      "The Prince of Wales (future King Edward VIII) to his mistress Freda Dudley Ward",
+      "King George V",
+      "Lord Grantham",
+      "Winston Churchill"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mektubu hırsız Sampson'ın paltosundan ustalıkla geri alan kişi yine eski hırsızlık geçmişini kullanan John Bates olur.",
+    "explanation_en": "John Bates deftly pickpockets the Prince of Wales's stolen letter back from card-sharp Sampson's overcoat.",
+    "imageAsset": "assets/images/questions/show_055_q29.png",
+    "visualPrompt_en": "A cream wax-sealed envelope with a royal crest tucked inside the pocket of a gentleman's wool overcoat at a 1920s London party, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q30",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Grandma' veya 'Lady Grantham' değil; İskoçya'daki Duneagle Şatosu'nu simgeleyen bu kareli kumaş ve geyik başı, hangi karakterin 2012 Noel özel bölümünde malikanesinin iflas ettiğini itiraf ettiği kuzenini simgeler?",
+    "question_en": "The Scottish Highlands castle and tartan shown here represent which cousin's bankrupt estate visited by the Crawleys in the 2012 Christmas special?",
+    "options_tr": [
+      "Lord Merton",
+      "Hugh 'Shrimpie' MacClare (Marquess of Flintshire — Duneagle Castle)",
+      "Bertie Pelham",
+      "Lord Sinderby"
+    ],
+    "options_en": [
+      "Lord Merton",
+      "Hugh 'Shrimpie' MacClare, Marquess of Flintshire (Duneagle Castle)",
+      "Bertie Pelham",
+      "Lord Sinderby"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Inveraray Şatosu'nda çekilen Duneagle ziyaretinde Shrimpie, modernleşemedikleri için iflas ettiklerini Lord Grantham'a itiraf eder.",
+    "explanation_en": "At Duneagle Castle (filmed at Inveraray Castle), Shrimpie confides to Robert that his estate is bankrupt because he failed to modernize.",
+    "imageAsset": "assets/images/questions/show_055_q30.png",
+    "visualPrompt_en": "A misty Scottish Highland stone castle beside a loch with subtle red tartan cloth draped over a wooden hunting chair, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q31",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli ve zarif 1920'ler caz/ragtime dans müziği, 4. sezonda Downton'a gelen ve Rose ile yakınlaşan gerçek hayattan esinlenilmiş siyah caz şarkıcısı kimdir?",
+    "question_en": "This 1920s jazz band groove evokes the Series 4 storyline of Jack Ross, the Black jazz singer invited to Downton—who does he briefly romance?",
+    "options_tr": [
+      "Lady Mary",
+      "Lady Edith",
+      "Lady Rose MacClare",
+      "Daisy"
+    ],
+    "options_en": [
+      "Lady Mary",
+      "Lady Edith",
+      "Lady Rose MacClare",
+      "Daisy"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lady Rose, 1920'lerin Londra caz kulüplerinden Jack Ross ile yakınlaşır; Violet ise caz müzisyenlerini görünce 'Birbirlerinin ne çaldığını bildiklerini sanıyor musun?' diye sorar.",
+    "explanation_en": "Lady Rose romances jazz bandleader Jack Ross, prompting Violet to ask if the jazz musicians know what the others are playing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_055_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated lively 1920s British ballroom foxtrot jazz ensemble."
+  },
+  {
+    "id": "show_055_q32",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu şakacı ama ciddi 'I do hope I'm interrupting something' veya 'Principles are like prayers; noble of course, but awkward at a party' sözleri, hangi sahne ortamının klasiğidir?",
+    "question_en": "This dry, cutting aristocratic delivery belongs to Violet Crawley—what does she compare 'principles' to in one of her sharpest quotes?",
+    "options_tr": [
+      "Eski kıyafetlere",
+      "Trene",
+      "Vergilere",
+      "Dualara ('Principles are like prayers. Noble of course, but awkward at a party.')"
+    ],
+    "options_en": [
+      "Old clothes",
+      "Trains",
+      "Taxes",
+      "Prayers ('Principles are like prayers. Noble of course, but awkward at a party.')"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Julian Fellowes'ın Violet Crawley için yazdığı aforizmalar dizinin en çok alıntılanan repliklerindendir.",
+    "explanation_en": "Julian Fellowes's razor-sharp epigrams for Violet Crawley are among the most quoted lines in British television.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_055_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated crisp, dry British dowager female voice saying 'Principles are like prayers; noble, but awkward at a party.'"
+  },
+  {
+    "id": "show_055_q33",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "ABD'de PBS kanalında yayınlanan Downton Abbey bölümlerinin başında Amerikalı izleyicilere 'entail' (miras bağı) gibi İngiliz kavramlarını açıklayan sunucu kimdi?",
+    "question_en": "On PBS Masterpiece Classic in the US, which actress served as host introducing Downton Abbey episodes and explaining terms like 'the entail'?",
+    "options_tr": [
+      "Laura Linney",
+      "Meryl Streep",
+      "Helen Mirren",
+      "Judi Dench"
+    ],
+    "options_en": [
+      "Laura Linney",
+      "Meryl Streep",
+      "Helen Mirren",
+      "Judi Dench"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Laura Linney'nin giriş açıklamaları bazı Amerikalı eleştirmenler tarafından fazla açıklayıcı bulunmuştu.",
+    "explanation_en": "Laura Linney hosted the PBS Masterpiece broadcasts, introducing British aristocratic customs to American audiences.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q34",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin ilk 2 sezonunda İskoçya'daki ITV temsilcisi STV kanalı, Downton Abbey'yi yayınlamak yerine hangi İskoç polisiye dizisini yayınlamayı tercih edip İskoç izleyicilerin tepkisini çekmişti?",
+    "question_en": "In Scotland, why did ITV franchisee STV initially face fierce viewer backlash over Downton Abbey?",
+    "options_tr": [
+      "Sadece haber yayınladığı için",
+      "Downton Abbey yerine yeni bir 'Taggart' serisi yayınlamayı seçip diziyi göstermediği için",
+      "Altyazı koymadığı için",
+      "Reklamları uzattığı için"
+    ],
+    "options_en": [
+      "Only airing news",
+      "STV opted out of airing Downton Abbey in favor of a new series of 'Taggart'",
+      "Missing subtitles",
+      "Too many commercials"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İzleyicilerin uydu üzerinden ITV London'a geçmesi üzerine STV, Temmuz 2011'de ilk iki sezonu yayınlayacağını duyurdu.",
+    "explanation_en": "Scottish viewers tuned into ITV London on satellite until STV reversed course and aired Series 1 and 2 in 2011.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q35",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Downton Abbey'nin dış mekan köy sahneleri (hastane, kilise, Isobel Crawley'nin evi) İngiltere'nin Oxfordshire kontluğundaki hangi gerçek köyde çekilmiştir?",
+    "question_en": "Which real-life village in Oxfordshire doubled as the fictional Yorkshire village of Downton (including the church, library hospital, and Crawley House)?",
+    "options_tr": [
+      "Bibury",
+      "Bourton-on-the-Water",
+      "Bampton",
+      "Lacock"
+    ],
+    "options_en": [
+      "Bibury",
+      "Bourton-on-the-Water",
+      "Bampton",
+      "Lacock"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Oxfordshire'daki Bampton köyü, kilisesi ve eski kütüphanesiyle Downton köyünün kalbi olmuştur.",
+    "explanation_en": "Bampton in Oxfordshire served as the filming location for Downton village, St Mary's Church, and the cottage hospital.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q36",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Julian Fellowes'ın Downton Abbey için yazdığı açılış tema müziği 'Did I Make the Most of Loving You?' sonradan kimin yazdığı sözlerle Mary-Jess Leaverland tarafından şarkı olarak da seslendirilmiştir?",
+    "question_en": "Who wrote the lyrics for the vocal version of Downton Abbey's theme, 'Did I Make the Most of Loving You?', performed by Mary-Jess Leaverland?",
+    "options_tr": [
+      "Tim Rice",
+      "Elton John",
+      "Andrew Lloyd Webber",
+      "Don Black"
+    ],
+    "options_en": [
+      "Tim Rice",
+      "Elton John",
+      "Andrew Lloyd Webber",
+      "Don Black"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Don Black'in sözlerini yazdığı parça, dizinin 2011 tarihli resmi soundtrack albümünde yer almıştır.",
+    "explanation_en": "Lyricist Don Black wrote the words to John Lunn's theme for the official 2011 soundtrack album.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q37",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizi 2015 yılında 6. sezonla sona erdikten sonra, hangi üç sinema filmiyle hikayesini sürdürmüştür (sonuncusu 2025'te vizyona girmiştir)?",
+    "question_en": "After ending in 2015, Downton Abbey continued as a trilogy of feature films—what is the title of the third and final 2025 film?",
+    "options_tr": [
+      "Downton Abbey: The Grand Finale",
+      "Downton Abbey: The Legacy",
+      "Downton Abbey: Forever",
+      "Downton Abbey: A New Dawn"
+    ],
+    "options_en": [
+      "Downton Abbey: The Grand Finale",
+      "Downton Abbey: The Legacy",
+      "Downton Abbey: Forever",
+      "Downton Abbey: A New Dawn"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "2019'daki ilk film ve 2022'deki 'A New Era'nın ardından üçlemenin son filmi 'Downton Abbey: The Grand Finale' 2025'te vizyona girdi.",
+    "explanation_en": "Following the 2019 film and 'A New Era' (2022), the trilogy concluded with 'Downton Abbey: The Grand Finale' in 2025.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q38",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah Labrador köpeği, 1. ve 5. sezonlar arasında Lord Grantham'ın sadık dostu olan ve 5. sezonda kanserden ölünce malikane mezarlığına gömülen hangi köpektir?",
+    "question_en": "The yellow Labrador retriever shown here is Lord Grantham's beloved dog who appears in the opening credits—what is her name?",
+    "options_tr": [
+      "Pharaoh",
+      "Isis",
+      "Tiaa",
+      "Betsy"
+    ],
+    "options_en": [
+      "Pharaoh",
+      "Isis",
+      "Tiaa",
+      "Betsy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1. sezonda Pharaoh, 2–5. sezonlarda Isis ve 6. sezonda ise Tiaa Lord Grantham'ın köpekleri olmuştur (hepsi Antik Mısır isimleridir).",
+    "explanation_en": "Lord Grantham's yellow Labrador Isis (named after the Egyptian goddess, like Pharaoh and Tiaa) appears throughout Series 2–5.",
+    "imageAsset": "assets/images/questions/show_055_q38.png",
+    "visualPrompt_en": "A loyal yellow Labrador retriever sitting patiently beside wooden walking boots on a grand stone English manor porch, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_055_q39",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1910'lar savaş siperi top ateşi ve patlama sesi, 2. sezonda Somme Muharebesi'nde Matthew ve kimin yan yana yaralanıp ardından ölüm döşeğinde evlendiği sahneyi hatırlatır?",
+    "question_en": "This WWI artillery shell explosion recalls the Battle of the Somme in Series 2—who shields Matthew Crawley and dies after a deathbed wedding to Daisy?",
+    "options_tr": [
+      "Thomas Barrow",
+      "Alfred Nugent",
+      "William Mason",
+      "Andy Parker"
+    ],
+    "options_en": [
+      "Thomas Barrow",
+      "Alfred Nugent",
+      "William Mason",
+      "Andy Parker"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İkinci uşak William Mason, Matthew'yu korumak için kendini feda eder ve ölmeden hemen önce mutfak yardımcısı Daisy ile evlenir.",
+    "explanation_en": "Second footman William Mason takes the brunt of the shell blast protecting Matthew and marries Daisy on his deathbed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_055_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated distant WWI artillery whistle followed by a muffled muddy trench explosion."
+  },
+  {
+    "id": "show_055_q40",
+    "showId": "show_055",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sert İskoç/Yorkshire aksanlı 'I am not foul, Mr. Carson!' ya da 'Carry on, Daisy, as we all must' tonlaması, 3. sezonda Sybil'in ölüm haberinin ardından Mr. Carson'ın mutfaktakilere verdiği hangi tepkiyi yansıtır?",
+    "question_en": "This stoic, trembling British butler voice saying 'Carry on, Daisy, as we all must' occurs after which devastating Series 3 tragedy?",
+    "options_tr": [
+      "Matthew'nun kazası",
+      "Bates'in tutuklanması",
+      "Titanic'in batması",
+      "Lady Sybil'in doğumdan hemen sonra hayatını kaybetmesi"
+    ],
+    "options_en": [
+      "Matthew's crash",
+      "Bates's arrest",
+      "The sinking of the Titanic",
+      "Lady Sybil's death shortly after giving birth"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Carson, Daisy'ye 'Carry on, Daisy, as we all must' dedikten sonra Mrs. Hughes'a onu doğduğundan beri tanıdığını söyleyip gözyaşlarını tutamaz.",
+    "explanation_en": "Carson tells Daisy 'Carry on, Daisy, as we all must,' before quietly breaking down to Mrs. Hughes because he knew Sybil since birth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_055_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated dignified, quietly grieving elderly British butler voice saying 'Carry on, as we all must.'"
+  }
+]

@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_005_q01",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction (1994) filminin yönetmeni ve baş senaristi kimdir?",
+    "question_en": "Who is the director and lead screenwriter of Pulp Fiction (1994)?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Guy Ritchie",
+      "David Fincher",
+      "Quentin Tarantino"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Guy Ritchie",
+      "David Fincher",
+      "Quentin Tarantino"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Pulp Fiction, Quentin Tarantino tarafından yazılmış ve yönetilmiştir.",
+    "explanation_en": "Pulp Fiction was written and directed by Quentin Tarantino.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q02",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Quentin Tarantino ile birlikte Pulp Fiction'ın hikayesini oluşturan isim kimdir?",
+    "question_en": "Who co-conceived the story of Pulp Fiction with Quentin Tarantino?",
+    "options_tr": [
+      "Lawrence Bender",
+      "Harvey Keitel",
+      "Robert Rodriguez",
+      "Roger Avary"
+    ],
+    "options_en": [
+      "Lawrence Bender",
+      "Harvey Keitel",
+      "Robert Rodriguez",
+      "Roger Avary"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tarantino hikayeyi Roger Avary ile birlikte oluşturmuştur.",
+    "explanation_en": "Tarantino conceived the story together with Roger Avary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q03",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction filminde Vincent Vega karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor portrayed Vincent Vega in Pulp Fiction?",
+    "options_tr": [
+      "Tim Roth",
+      "Bruce Willis",
+      "Samuel L. Jackson",
+      "John Travolta"
+    ],
+    "options_en": [
+      "Tim Roth",
+      "Bruce Willis",
+      "Samuel L. Jackson",
+      "John Travolta"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Vincent Vega rolünü John Travolta canlandırmıştır.",
+    "explanation_en": "John Travolta played the role of Vincent Vega.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q04",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jules Winnfield karakterine hayat veren oyuncu kimdir?",
+    "question_en": "Who portrayed Jules Winnfield in Pulp Fiction?",
+    "options_tr": [
+      "Morgan Freeman",
+      "Ving Rhames",
+      "Laurence Fishburne",
+      "Samuel L. Jackson"
+    ],
+    "options_en": [
+      "Morgan Freeman",
+      "Ving Rhames",
+      "Laurence Fishburne",
+      "Samuel L. Jackson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jules Winnfield'ı Samuel L. Jackson canlandırmıştır.",
+    "explanation_en": "Samuel L. Jackson portrayed Jules Winnfield.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q05",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mia Wallace rolüyle Oscar adaylığı kazanan oyuncu kimdir?",
+    "question_en": "Which actress earned an Oscar nomination for playing Mia Wallace?",
+    "options_tr": [
+      "Uma Thurman",
+      "Maria de Medeiros",
+      "Rosanna Arquette",
+      "Amanda Plummer"
+    ],
+    "options_en": [
+      "Uma Thurman",
+      "Maria de Medeiros",
+      "Rosanna Arquette",
+      "Amanda Plummer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Uma Thurman, Mia Wallace performansıyla En İyi Yardımcı Kadın Oyuncu Oscar'ına aday gösterilmiştir.",
+    "explanation_en": "Uma Thurman received an Oscar nomination for Best Supporting Actress for playing Mia Wallace.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q06",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction 1994 yılında hangi prestijli festivalde Altın Palmiye (Palme d'Or) kazanmıştır?",
+    "question_en": "At which prestigious 1994 festival did Pulp Fiction win the Palme d'Or?",
+    "options_tr": [
+      "Sundance Film Festivali",
+      "Venedik Film Festivali",
+      "Berlin Film Festivali",
+      "Cannes Film Festivali"
+    ],
+    "options_en": [
+      "Sundance Film Festival",
+      "Venice Film Festival",
+      "Berlin Film Festival",
+      "Cannes Film Festival"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 1994 Cannes Film Festivali'nde Altın Palmiye ödülünü kazanmıştır.",
+    "explanation_en": "The film won the Palme d'Or at the 1994 Cannes Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q07",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "67. Akademi Ödülleri'nde Pulp Fiction hangi kategoride Oscar kazanmıştır?",
+    "question_en": "At the 67th Academy Awards, in which category did Pulp Fiction win an Oscar?",
+    "options_tr": [
+      "En İyi Özgün Senaryo",
+      "En İyi Film",
+      "En İyi Kurgu",
+      "En İyi Yönetmen"
+    ],
+    "options_en": [
+      "Best Original Screenplay",
+      "Best Picture",
+      "Best Film Editing",
+      "Best Director"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film yedi adaylık arasından En İyi Özgün Senaryo Oscar'ını kazanmıştır.",
+    "explanation_en": "Out of seven nominations, the film won the Oscar for Best Original Screenplay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q08",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction hangi şehirde geçen iç içe dört suç hikayesini anlatır?",
+    "question_en": "In which city are the four intertwining crime tales of Pulp Fiction set?",
+    "options_tr": [
+      "Chicago",
+      "Los Angeles",
+      "New York",
+      "Miami"
+    ],
+    "options_en": [
+      "Chicago",
+      "Los Angeles",
+      "New York",
+      "Miami"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film Los Angeles'ta geçen dört iç içe hikayeyi konu alır.",
+    "explanation_en": "The film tells four intertwining tales of crime set in Los Angeles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q09",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Boksör Butch Coolidge karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor played the aging boxer Butch Coolidge?",
+    "options_tr": [
+      "Bruce Willis",
+      "Christopher Walken",
+      "Harvey Keitel",
+      "Eric Stoltz"
+    ],
+    "options_en": [
+      "Bruce Willis",
+      "Christopher Walken",
+      "Harvey Keitel",
+      "Eric Stoltz"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Butch Coolidge karakterini Bruce Willis canlandırmıştır.",
+    "explanation_en": "Bruce Willis portrayed Butch Coolidge.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q10",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jules ve Vincent'ın araba ve apartman sohbetinde Fransa'da Quarter Pounder hamburgerine ne dendiği konuşulur?",
+    "question_en": "In Jules and Vincent's famous dialogue, what is a Quarter Pounder with Cheese called in France?",
+    "options_tr": [
+      "Cheese Royale",
+      "Le Big Mac",
+      "Royale with Cheese",
+      "Paris Burger"
+    ],
+    "options_en": [
+      "Cheese Royale",
+      "Le Big Mac",
+      "Royale with Cheese",
+      "Paris Burger"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Metrik sistem nedeniyle Fransa'da bu hamburgerin adının 'Royale with Cheese' olduğu konuşulur.",
+    "explanation_en": "Due to the metric system, Vincent explains it is called a 'Royale with Cheese' in France.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q11",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mia Wallace'ın aşırı doz sonrası kalbine yapılan acil müdahale nedir?",
+    "question_en": "What emergency injection is given to Mia Wallace's heart after her overdose?",
+    "options_tr": [
+      "Adrenalin iğnesi",
+      "Penisilin",
+      "İnsülin iğnesi",
+      "Morfin iğnesi"
+    ],
+    "options_en": [
+      "An adrenaline shot",
+      "Penicillin",
+      "An insulin shot",
+      "A morphine shot"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mia Wallace'ın kalbine doğrudan adrenalin iğnesi vurulur.",
+    "explanation_en": "Mia Wallace is revived with an adrenaline shot directly to the heart.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q12",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction'ın sosyal medyada en çok paylaşılan GIF'lerinden 'Confused Travolta' hangi sahneden alınmıştır?",
+    "question_en": "From which character's scene does the viral 'Confused Travolta' GIF originate?",
+    "options_tr": [
+      "Winston Wolf'un araba yıkaması",
+      "Vincent Vega'nın Mia'nın evinde etrafa şaşkınca bakması",
+      "Butch'un saatini araması",
+      "Jules'un restoranda dua etmesi"
+    ],
+    "options_en": [
+      "Winston Wolfe cleaning the car",
+      "Vincent Vega looking around confused at Mia's house",
+      "Butch looking for his watch",
+      "Jules praying at the diner"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Vincent Vega'nın Mia Wallace'ın evinde interkom sesini duyup etrafa şaşkınca baktığı sahne 'Confused Travolta' GIF'ine dönüşmüştür.",
+    "explanation_en": "Vincent Vega looking around confused at Mia's house became the viral 'Confused Travolta' meme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q13",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Vincent Vega ve Mia Wallace'ın dans ettiği sahne özellikle hangi yıl ve hangi filmde aynı oyuncularla yeniden anılmıştır?",
+    "question_en": "Which 2005 film starring John Travolta and Uma Thurman paid direct homage to their Pulp Fiction dance scene?",
+    "options_tr": [
+      "Be Cool",
+      "Kill Bill",
+      "Get Shorty",
+      "From Paris with Love"
+    ],
+    "options_en": [
+      "Be Cool",
+      "Kill Bill",
+      "Get Shorty",
+      "From Paris with Love"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "2005 yapımı Be Cool filminde Travolta ve Thurman bu ikonik dansa doğrudan gönderme yapmıştır.",
+    "explanation_en": "The 2005 film Be Cool featured a direct homage with the same two actors.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q14",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jules'un apartman dairesinde Brett'e bağırdığı en ünlü repliklerden biri hangisidir?",
+    "question_en": "Which famous line does Jules shout at Brett in the apartment scene?",
+    "options_tr": [
+      "You talkin' to me?",
+      "Here's Johnny!",
+      "I smell a rat!",
+      "English, motherfucker, do you speak it?!"
+    ],
+    "options_en": [
+      "You talkin' to me?",
+      "Here's Johnny!",
+      "I smell a rat!",
+      "English, motherfucker, do you speak it?!"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jules, Brett'in sürekli 'What?' demesi üzerine 'English, motherfucker, do you speak it?!' diye bağırır.",
+    "explanation_en": "Jules yells 'English, motherfucker, do you speak it?!' after Brett keeps saying 'What?'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q15",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction ismini 20. yüzyıl ortasında popüler olan hangi yayın türünden alır?",
+    "question_en": "From what mid-20th-century publication format does Pulp Fiction take its title?",
+    "options_tr": [
+      "Süper kahraman çizgi romanları",
+      "Ucuz kağıtlı suç dergileri (pulp magazines)",
+      "Radyo tiyatroları",
+      "Günlük gazeteler"
+    ],
+    "options_en": [
+      "Superhero comic books",
+      "Pulp magazines and hardboiled crime novels",
+      "Radio dramas",
+      "Daily newspapers"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Başlık, sert ve çarpıcı diyaloglarıyla bilinen ucuz kağıtlı 'pulp' dergilerine gönderme yapar.",
+    "explanation_en": "The title refers to pulp magazines and hardboiled crime novels popular in the mid-20th century.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q16",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction'ın senaryosunu 'fazla akıl dışı/çılgınca' (too demented) bularak reddeden stüdyo hangisidir?",
+    "question_en": "Which studio turned down the Pulp Fiction script as 'too demented'?",
+    "options_tr": [
+      "Paramount Pictures",
+      "Universal Pictures",
+      "20th Century Fox",
+      "TriStar Pictures"
+    ],
+    "options_en": [
+      "Paramount Pictures",
+      "Universal Pictures",
+      "20th Century Fox",
+      "TriStar Pictures"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "TriStar Pictures senaryoyu 'too demented' diyerek reddetmiş, ardından Miramax filmi tamamen finanse etmiştir.",
+    "explanation_en": "TriStar Pictures rejected the script as 'too demented' before Miramax fully financed it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q17",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction hangi yapım şirketinin tek başına tamamen finanse ettiği ilk film olmuştur?",
+    "question_en": "Pulp Fiction became the first film fully financed by which company?",
+    "options_tr": [
+      "Miramax Films",
+      "Orion Pictures",
+      "New Line Cinema",
+      "A24"
+    ],
+    "options_en": [
+      "Miramax Films",
+      "Orion Pictures",
+      "New Line Cinema",
+      "A24"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Miramax Films'in tamamen kendi finanse ettiği ilk film Pulp Fiction'dır.",
+    "explanation_en": "It became the first film that Miramax Films fully financed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q18",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jules Winnfield karakteri senaryoda başlangıçta hangi saç stiliyle yazılmıştı?",
+    "question_en": "What hairstyle was Jules Winnfield originally scripted to have?",
+    "options_tr": [
+      "Büyük bir afro",
+      "Kısa asker tıraşı",
+      "Kazınmış kafa",
+      "Uzun at kuyruğu"
+    ],
+    "options_en": [
+      "A giant afro",
+      "A military buzzcut",
+      "A shaved head",
+      "A long ponytail"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jules senaryoda dev bir afro ile yazılmıştı; ancak asistan yanlışlıkla Jheri curl peruk alınca Jackson bunu kullanmaya ikna etmiştir.",
+    "explanation_en": "Jules was originally scripted with a giant afro, before a mistakenly bought Jheri curl wig was kept.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q19",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tarantino, Jules rolünü başlangıçta hangi oyuncu için yazmıştı ancak oyuncu rolü reddetti?",
+    "question_en": "Which actor did Tarantino originally write the role of Jules for, who turned it down?",
+    "options_tr": [
+      "Will Smith",
+      "Morgan Freeman",
+      "Laurence Fishburne",
+      "Denzel Washington"
+    ],
+    "options_en": [
+      "Will Smith",
+      "Morgan Freeman",
+      "Laurence Fishburne",
+      "Denzel Washington"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tarantino rolü Laurence Fishburne için yazmış ancak Fishburne rolü reddetmiştir.",
+    "explanation_en": "Tarantino wrote the role for Laurence Fishburne, who turned it down.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q20",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Butch Coolidge rolü ilk olarak kimin için yazılmıştı?",
+    "question_en": "For whom was the role of Butch Coolidge originally written?",
+    "options_tr": [
+      "Sylvester Stallone",
+      "Mel Gibson",
+      "Matt Dillon",
+      "Kurt Russell"
+    ],
+    "options_en": [
+      "Sylvester Stallone",
+      "Mel Gibson",
+      "Matt Dillon",
+      "Kurt Russell"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Butch rolü ilk olarak Matt Dillon için yazılmış, Dillon ve Mickey Rourke rolü geri çevirince Bruce Willis'e gitmiştir.",
+    "explanation_en": "The role was originally written for Matt Dillon, who turned it down.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q21",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Temizlikçi (cleaner) Winston Wolfe karakterini canlandıran ve Tarantino'nun 16 yaşından beri favori oyuncusu olan isim kimdir?",
+    "question_en": "Who played 'cleaner' Winston Wolfe, whom Tarantino called his favorite actor since age 16?",
+    "options_tr": [
+      "Harvey Keitel",
+      "Steve Buscemi",
+      "Christopher Walken",
+      "Ving Rhames"
+    ],
+    "options_en": [
+      "Harvey Keitel",
+      "Steve Buscemi",
+      "Christopher Walken",
+      "Ving Rhames"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tarantino, Winston Wolfe rolünü Rezervuar Köpekleri'nde de oynayan Harvey Keitel için yazmıştır.",
+    "explanation_en": "Tarantino wrote the part of Winston Wolfe for Harvey Keitel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q22",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Restoran soyguncusu Ringo ('Pumpkin') karakterini oynayan Tim Roth filmde hangi aksanla konuşur?",
+    "question_en": "Which accent does Tim Roth use as Ringo ('Pumpkin') in Pulp Fiction?",
+    "options_tr": [
+      "Teksas aksanı",
+      "Doğal Londra aksanı",
+      "İrlanda aksanı",
+      "Boston aksanı"
+    ],
+    "options_en": [
+      "A Texas accent",
+      "His natural London accent",
+      "An Irish accent",
+      "A Boston accent"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Reservoir Dogs'da Amerikan aksanı kullanan Tim Roth, Pulp Fiction'da doğal Londra aksanını kullanmıştır.",
+    "explanation_en": "Roth used his natural London accent in Pulp Fiction, unlike his American accent in Reservoir Dogs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q23",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yolanda ('Honey Bunny') karakterini kim canlandırmıştır?",
+    "question_en": "Who portrayed Yolanda ('Honey Bunny') in Pulp Fiction?",
+    "options_tr": [
+      "Holly Hunter",
+      "Meg Ryan",
+      "Amanda Plummer",
+      "Rosanna Arquette"
+    ],
+    "options_en": [
+      "Holly Hunter",
+      "Meg Ryan",
+      "Amanda Plummer",
+      "Rosanna Arquette"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Amanda Plummer, Tim Roth ile partner olarak Yolanda rolünü oynamıştır.",
+    "explanation_en": "Amanda Plummer played Yolanda opposite Tim Roth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q24",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Koons (Capt. Koons) rolünde altın saat monoloğunu yapan oyuncu kimdir?",
+    "question_en": "Which actor delivers the famous gold watch monologue as Capt. Koons?",
+    "options_tr": [
+      "Harvey Keitel",
+      "Frank Whaley",
+      "Christopher Walken",
+      "Eric Stoltz"
+    ],
+    "options_en": [
+      "Harvey Keitel",
+      "Frank Whaley",
+      "Christopher Walken",
+      "Eric Stoltz"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Christopher Walken, genç Butch'a babasının saatini verirken unutulmaz monoloğu yapar.",
+    "explanation_en": "Christopher Walken plays Capt. Koons and delivers the gold watch monologue.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q25",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Koons'un anlattığına göre Butch'un babası saati beş yıl boyunca nerede saklamıştır?",
+    "question_en": "According to Capt. Koons, where did Butch's father hide the watch for five long years?",
+    "options_tr": [
+      "Makadında (up his ass)",
+      "Matarasının içinde",
+      "Botunun tabanında",
+      "Toprağın altında"
+    ],
+    "options_en": [
+      "Up his ass",
+      "Inside his canteen",
+      "In the sole of his boot",
+      "Buried underground"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Koons monoloğunda saatin beş yıl boyunca esir kampında bu şekilde saklandığını anlatır.",
+    "explanation_en": "Koons famously recounts that he wore the watch up his ass for five years.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q26",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Arabada kazara yüzünden vurulan Marvin karakterini kim canlandırmıştır?",
+    "question_en": "Who played Marvin, the informant accidentally shot in the face in the car?",
+    "options_tr": [
+      "Phil LaMarr",
+      "Burr Steers",
+      "Paul Calderón",
+      "Quentin Tarantino"
+    ],
+    "options_en": [
+      "Phil LaMarr",
+      "Burr Steers",
+      "Paul Calderón",
+      "Quentin Tarantino"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Marvin rolünü Phil LaMarr canlandırmıştır.",
+    "explanation_en": "Phil LaMarr portrayed Marvin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q27",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Garajında kahve ikram eden Jimmie karakterini filmde kim oynamıştır?",
+    "question_en": "Who played Jimmie, the man whose garage Jules and Vincent use?",
+    "options_tr": [
+      "Eric Stoltz",
+      "Steve Buscemi",
+      "Quentin Tarantino",
+      "Roger Avary"
+    ],
+    "options_en": [
+      "Eric Stoltz",
+      "Steve Buscemi",
+      "Quentin Tarantino",
+      "Roger Avary"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jimmie karakterini bizzat yönetmen Quentin Tarantino oynamıştır.",
+    "explanation_en": "Director Quentin Tarantino himself played Jimmie.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q28",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jimmie'nin kahvesiyle ilgili ünlü monoloğunda 'Ben gurme pahalı kahve alırım çünkü...' dedikten sonra aklındaki asıl sorunun ne olduğunu söyler?",
+    "question_en": "In Jimmie's coffee monologue, what does he say is actually on his mind instead of the gourmet coffee?",
+    "options_tr": [
+      "Kırılan araba camı",
+      "Karısı Bonnie'nin eve dönüşü",
+      "Polis sirenleri",
+      "Garajındaki ceset"
+    ],
+    "options_en": [
+      "The broken car window",
+      "His wife Bonnie coming home",
+      "Police sirens",
+      "The dead body in his garage"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jimmie aklındaki şeyin mutfaktaki kahve değil, garajındaki ceset olduğunu söyler.",
+    "explanation_en": "Jimmie says what is on his mind is not the coffee in his kitchen, but the dead body in his garage.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q29",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sokak sanatçısı Banksy'nin 2007'de Londra'da boyanan ünlü duvar resminde Jules ve Vincent silah yerine ellerinde ne tutuyordu?",
+    "question_en": "In Banksy's famous Pulp Fiction mural painted over in London in 2007, what were Jules and Vincent clutching instead of guns?",
+    "options_tr": [
+      "Kahve kupası",
+      "Muz",
+      "Çiçek",
+      "Şemsiye"
+    ],
+    "options_en": [
+      "Coffee mugs",
+      "Bananas",
+      "Flowers",
+      "Umbrellas"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Banksy'nin duvar resminde Samuel L. Jackson ve John Travolta silah yerine muz tutuyordu.",
+    "explanation_en": "Banksy's mural depicted them clutching bananas instead of guns.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q30",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jules'un vurmadan önce okuduğu İncil ayeti hangi bölüm ve ayet olarak anılır?",
+    "question_en": "Which Bible verse does Jules famously recite before shooting someone?",
+    "options_tr": [
+      "Mezmurlar 23:4",
+      "Hezekiel 25:17 (Ezekiel 25:17)",
+      "Yaratılış 1:1",
+      "Yuhanna 3:16"
+    ],
+    "options_en": [
+      "Psalm 23:4",
+      "Ezekiel 25:17",
+      "Genesis 1:1",
+      "John 3:16"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jules, 'Ezekiel 25:17' olarak sunduğu tiradı okur.",
+    "explanation_en": "Jules recites his famous speech attributed to Ezekiel 25:17.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q31",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2014 yapımı Captain America: The Winter Soldier filminde Samuel L. Jackson'ın canlandırdığı Nick Fury'nin mezar taşında hangi Pulp Fiction göndermesi yazılıdır?",
+    "question_en": "In Captain America: The Winter Soldier (2014), what Pulp Fiction homage is inscribed on Nick Fury's gravestone?",
+    "options_tr": [
+      "\"The path of the righteous man...\" Ezekiel 25:17",
+      "\"Royale with Cheese\"",
+      "\"Be cool like Fonzies\"",
+      "\"Zed's dead, baby\""
+    ],
+    "options_en": [
+      "\"The path of the righteous man...\" Ezekiel 25:17",
+      "\"Royale with Cheese\"",
+      "\"Be cool like Fonzies\"",
+      "\"Zed's dead, baby\""
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Nick Fury'nin mezar taşında Ezekiel 25:17'den 'The path of the righteous man...' ifadesi yer alır.",
+    "explanation_en": "Nick Fury's gravestone reads 'The path of the righteous man...' Ezekiel 25:17.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q32",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Butch'un Fabienne'e motosikletle ayrılırken söylediği ünlü replik nedir?",
+    "question_en": "What famous line does Butch tell Fabienne when leaving on the chopper?",
+    "options_tr": [
+      "I'll be back.",
+      "Say what again.",
+      "We're leaving now.",
+      "Zed's dead, baby. Zed's dead."
+    ],
+    "options_en": [
+      "I'll be back.",
+      "Say what again.",
+      "We're leaving now.",
+      "Zed's dead, baby. Zed's dead."
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Butch, Fabienne'in Zed'in kim olduğunu sorması üzerine 'Zed's dead, baby. Zed's dead.' der.",
+    "explanation_en": "Butch replies, 'Zed's dead, baby. Zed's dead.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q33",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marsellus Wallace karakterini kim canlandırmıştır?",
+    "question_en": "Who portrayed crime boss Marsellus Wallace in Pulp Fiction?",
+    "options_tr": [
+      "Samuel L. Jackson",
+      "Paul Calderón",
+      "Ving Rhames",
+      "Frank Whaley"
+    ],
+    "options_en": [
+      "Samuel L. Jackson",
+      "Paul Calderón",
+      "Ving Rhames",
+      "Frank Whaley"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Marsellus Wallace rolünü Ving Rhames canlandırmıştır.",
+    "explanation_en": "Ving Rhames played Marsellus Wallace.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q34",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Restoranda garson 'Buddy Holly' kılığında görünen ünlü oyuncu kimdir?",
+    "question_en": "Which actor plays the 'Buddy Holly' waiter at Jack Rabbit Slim's?",
+    "options_tr": [
+      "Eric Stoltz",
+      "Tim Roth",
+      "Steve Buscemi",
+      "Harvey Keitel"
+    ],
+    "options_en": [
+      "Eric Stoltz",
+      "Tim Roth",
+      "Steve Buscemi",
+      "Harvey Keitel"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jack Rabbit Slim's restoranında Buddy Holly garsonunu Steve Buscemi oynamıştır.",
+    "explanation_en": "Steve Buscemi appeared as the Buddy Holly waiter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q35",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ekşi Şeyler incelemesine göre apartman sahnesinde Jules'un gerilimi kurma biçimi nedir?",
+    "question_en": "According to Ekşi Şeyler's analysis of the apartment scene, how does Jules dominate the room before shooting?",
+    "options_tr": [
+      "Televizyonu yüksek sesle açması",
+      "Işıkları kapatması",
+      "Silahları masaya dizmesi",
+      "El işaretiyle Brett'i oturtup üç kişinin yerinden kıpırdamamasını sağlaması"
+    ],
+    "options_en": [
+      "Turning the TV volume up",
+      "Turning off the lights",
+      "Lining guns up on the table",
+      "Motioning them to sit calmly so none of the three move from their spots"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ekşi Şeyler analizine göre Jules ayağa kalkmaya yeltenenleri sessizce oturtur ve sahne boyunca üç karakter de yerinden kıpırdamaz.",
+    "explanation_en": "As noted in Ekşi Şeyler, Jules calmly motions them to sit so none of the three move throughout the tension.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q36",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jules'un Ringo'ya restorandaki yüzleşmede 'gerçek şu ki...' diyerek kendini tanımladığı metafor nedir?",
+    "question_en": "In the diner confrontation, what metaphor does Jules use to describe himself while trying to change?",
+    "options_tr": [
+      "Karanlık bir gölge",
+      "Bir yargıç",
+      "Bir avcı",
+      "Kötü insanların zulmü / çoban olmaya çalışan biri"
+    ],
+    "options_en": [
+      "A dark shadow",
+      "A judge",
+      "A hunter",
+      "The tyranny of evil men, trying real hard to be the shepherd"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jules 'Sen zayıfsın, ben de kötü insanların zulmüyüm; ama çoban olmaya çalışıyorum' der.",
+    "explanation_en": "Jules says he is the tyranny of evil men, but is 'trying real hard to be the shepherd.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q37",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Winston Wolfe aceleci tavrını nasıl açıklar?",
+    "question_en": "How does Winston Wolfe explain his curt demeanor?",
+    "options_tr": [
+      "Kahvesi soğumaktadır",
+      "Zaman bir faktördür; hızlı düşünür, hızlı konuşur ve hızlı hareket etmelerini ister",
+      "Polis kapıdadır",
+      "İşi sevmediği için"
+    ],
+    "options_en": [
+      "His coffee is getting cold",
+      "Time is a factor; he thinks fast, talks fast, and needs them to act fast",
+      "Police are at the door",
+      "He dislikes the job"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Wolfe, 'Eğer size karşı sertsem zaman bir faktör olduğu içindir; hızlı düşünür, hızlı konuşurum' der.",
+    "explanation_en": "Wolfe says, 'If I'm curt with you, it's because time is a factor. I think fast, I talk fast...'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q38",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mia Wallace'ın 'biriyle gerçekten özel bir bağ kurduğunu ne zaman anlarsın?' sözünün devamı nedir?",
+    "question_en": "According to Mia Wallace, how do you know you've found someone really special?",
+    "options_tr": [
+      "Birlikte kahve içebildiğinde",
+      "Aynı şarkıda dans edebildiğinde",
+      "Bir dakika çeneni kapatıp rahatça sessizliği paylaşabildiğinde",
+      "Sırlarını hiç sormadığında"
+    ],
+    "options_en": [
+      "When you can drink coffee together",
+      "When you can dance to the same song",
+      "When you can just shut the fuck up for a minute and comfortably share silence",
+      "When they never ask secrets"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mia 'Bir dakika susup rahatça sessizliği paylaşabiliyorsan gerçekten özel birini bulmuşsundur' der.",
+    "explanation_en": "Mia says it is when you can shut up for a minute and comfortably share silence.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q39",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marsellus Wallace'ın Zed'e yönelttiği tehditte geçen ve popüler deyime dönüşen ifade hangisidir?",
+    "question_en": "Which threat spoken by Marsellus Wallace became a popular catchphrase?",
+    "options_tr": [
+      "Hasta la vista, baby",
+      "You're gonna need a bigger boat",
+      "Show me the money",
+      "I'm 'a get medieval on your ass"
+    ],
+    "options_en": [
+      "Hasta la vista, baby",
+      "You're gonna need a bigger boat",
+      "Show me the money",
+      "I'm 'a get medieval on your ass"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Marsellus'un 'I'm 'a get medieval on your ass' sözü popüler kültürde yaygın bir deyime dönüşmüştür.",
+    "explanation_en": "Marsellus's threat 'I'm 'a get medieval on your ass' became a popular catchphrase.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q40",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Butch'un gençliğini canlandıran oyuncu kimdir?",
+    "question_en": "Who played young Butch in Pulp Fiction?",
+    "options_tr": [
+      "Haley Joel Osment",
+      "Jaden Smith",
+      "Chandler Lindauer",
+      "Edward Furlong"
+    ],
+    "options_en": [
+      "Haley Joel Osment",
+      "Jaden Smith",
+      "Chandler Lindauer",
+      "Edward Furlong"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Genç Butch karakterini Chandler Lindauer canlandırmıştır.",
+    "explanation_en": "Chandler Lindauer portrayed young Butch.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q41",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction yaklaşık ne kadarlık bir bütçeyle ve kaç dakikalık bir süreyle çekilmiştir?",
+    "question_en": "Approximately what was Pulp Fiction's budget and runtime?",
+    "options_tr": [
+      "8–8,5 milyon dolar bütçe, 154 dakika",
+      "45 milyon dolar bütçe, 120 dakika",
+      "2 milyon dolar bütçe, 105 dakika",
+      "20 milyon dolar bütçe, 180 dakika"
+    ],
+    "options_en": [
+      "$8–8.5 million budget, 154 minutes",
+      "$45 million budget, 120 minutes",
+      "$2 million budget, 105 minutes",
+      "$20 million budget, 180 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film 8–8,5 milyon dolar civarında bir bütçeyle çekilmiş olup 154 dakika uzunluğundadır.",
+    "explanation_en": "The film had a budget of roughly $8–8.5 million and a runtime of 154 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q42",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tarantino, Butch'un görünümünü ve tavrını hangi iki klasik karakter/oyuncudan esinlenerek şekillendirmiştir?",
+    "question_en": "Upon which two classic inspirations did Tarantino model Butch's look and demeanor?",
+    "options_tr": [
+      "Seven Samurai'daki Toshiro Mifune ve Vertigo'daki James Stewart",
+      "The Godfather'daki Marlon Brando ve Taxi Driver'daki Robert De Niro",
+      "Nightfall'daki Aldo Ray ve Kiss Me Deadly'deki Ralph Meeker (Mike Hammer)",
+      "Casablanca'daki Humphrey Bogart ve Sunset Blvd.'daki William Holden"
+    ],
+    "options_en": [
+      "Toshiro Mifune in Seven Samurai and James Stewart in Vertigo",
+      "Marlon Brando in The Godfather and Robert De Niro in Taxi Driver",
+      "Aldo Ray in Nightfall and Ralph Meeker as Mike Hammer in Kiss Me Deadly",
+      "Humphrey Bogart in Casablanca and William Holden in Sunset Blvd."
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Butch'un görünümü Nightfall'daki Aldo Ray'den, tavrı ise Kiss Me Deadly'deki Ralph Meeker'dan esinlenilmiştir.",
+    "explanation_en": "Butch's look was modeled on Aldo Ray in Nightfall and his demeanor on Ralph Meeker in Kiss Me Deadly.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q43",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tarantino, Vincent ve Jules karakterlerini erken geliştirme aşamasında Tim Roth ve Gary Oldman ile nasıl yeniden yazmayı düşünmüştü?",
+    "question_en": "Early in development with Tim Roth and Gary Oldman in mind, how did Tarantino consider rewriting Vincent and Jules?",
+    "options_tr": [
+      "İki İtalyan kardeş olarak",
+      "İki İngiliz gangster olarak",
+      "İki eski polis olarak",
+      "İki boksör olarak"
+    ],
+    "options_en": [
+      "As two Italian brothers",
+      "As 'two English guys'",
+      "As two former cops",
+      "As two boxers"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tarantino erken aşamada Roth'u Vincent, Oldman'ı Jules yapıp karakterleri 'iki İngiliz' olarak yazmayı düşünmüştür.",
+    "explanation_en": "Tarantino had contemplated casting Roth and Oldman and rewriting the pair as 'two English guys'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q44",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ringo ve Yolanda karakterlerini birlikte yazmasının sebebi olarak Tim Roth, Tarantino'ya Amanda Plummer hakkında ne söylemiştir?",
+    "question_en": "What did Tim Roth tell Tarantino about Amanda Plummer that led to them being paired in Pulp Fiction?",
+    "options_tr": [
+      "Amanda'nın en iyi aksan koçu olduğunu",
+      "Senin filmlerinden birinde Amanda ile çalışmak istiyorum ama elinde çok büyük bir silah olmalı",
+      "Amanda'nın hiç konuşmayan bir rol istediğini",
+      "Amanda'nın dans sahnesinde oynaması gerektiğini"
+    ],
+    "options_en": [
+      "Amanda is the best accent coach",
+      "I want to work with Amanda in one of your films, but she has to have a really big gun",
+      "Amanda wants a silent role",
+      "Amanda should play in the dance scene"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Roth, Tarantino'ya Amanda Plummer ile çalışmak istediğini ama onun büyük bir silaha sahip olması gerektiğini söylemiştir.",
+    "explanation_en": "Roth told Tarantino he wanted to work with Amanda Plummer in one of his films, 'but she has to have a really big gun.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q45",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2019 yılında İngiltere Başbakanı Boris Johnson'ın danışmanı Dominic Cummings, Muhafazakar vekillere Jules'un hangi repliğini alıntılayarak seslenmiştir?",
+    "question_en": "In 2019, which Jules quote did UK political adviser Dominic Cummings tell Conservative MPs?",
+    "options_tr": [
+      "\"Be cool like Fonzies\"",
+      "\"English, motherfucker\"",
+      "\"Ezekiel 25:17\"",
+      "\"Royale with Cheese\""
+    ],
+    "options_en": [
+      "\"Be cool like Fonzies\"",
+      "\"English, motherfucker\"",
+      "\"Ezekiel 25:17\"",
+      "\"Royale with Cheese\""
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cummings, Brexit baskısı sırasında vekillere Jules'un 'be cool like Fonzies' sözünü alıntılamıştır.",
+    "explanation_en": "Dominic Cummings quoted Jules by telling MPs to 'be cool like Fonzies'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q46",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Wikipedia'ya göre Pulp Fiction'ın Ezekiel 25:17 metni hangi 1973 yapımı Japon filmindeki benzer ifadeden uyarlanmış sayılır?",
+    "question_en": "According to academic citations on Wikipedia, from which 1973 film does Jules's Ezekiel 25:17 speech partly originate?",
+    "options_tr": [
+      "Bodigaado Kiba (Bodyguard Kiba)",
+      "Seven Samurai",
+      "Harakiri",
+      "Lady Snowblood"
+    ],
+    "options_en": [
+      "Bodigaado Kiba (Bodyguard Kiba)",
+      "Seven Samurai",
+      "Harakiri",
+      "Lady Snowblood"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Araştırmacı Mark Conard, metnin 1973 yapımı Bodigaado Kiba (The Bodyguard) filmindeki bir ifadeden köken aldığını belirtir.",
+    "explanation_en": "Mark Conard notes the text originates from the 1973 film Bodigaado Kiba (Bodyguard Kiba).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q47",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction, ABD Kongre Kütüphanesi tarafından hangi yıl Ulusal Film Arşivi'ne (National Film Registry) seçilmiştir?",
+    "question_en": "In what year was Pulp Fiction selected for preservation in the U.S. National Film Registry?",
+    "options_tr": [
+      "2020",
+      "2004",
+      "2013",
+      "1999"
+    ],
+    "options_en": [
+      "2020",
+      "2004",
+      "2013",
+      "1999"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kongre Kütüphanesi filmi 2013 yılında Ulusal Film Arşivi'ne eklemiştir.",
+    "explanation_en": "The Library of Congress selected it for the National Film Registry in 2013.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q48",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction, 1994'te hangi İskandinav festivalinde 'Bronz At' (Bronze Horse) ödülünü kazanmıştır?",
+    "question_en": "At which festival did Pulp Fiction win the Bronze Horse award in 1994?",
+    "options_tr": [
+      "Kopenhag Film Festivali",
+      "Oslo Film Festivali",
+      "Göteborg Film Festivali",
+      "Stockholm Uluslararası Film Festivali"
+    ],
+    "options_en": [
+      "Copenhagen Film Festival",
+      "Oslo Film Festival",
+      "Gothenburg Film Festival",
+      "Stockholm International Film Festival"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 1994 Stockholm Uluslararası Film Festivali'nde En İyi Film (Bronze Horse) ödülünü almıştır.",
+    "explanation_en": "The film won the Bronze Horse at the 1994 Stockholm International Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q49",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Lance karakterini oynayan Eric Stoltz yerine TriStar yöneticilerinin tercih ettiği isimler kimlerdi?",
+    "question_en": "Which actors did TriStar executives prefer for the role of Ringo or Lance (per Wikipedia notes, Gary Oldman was preferred for Lance)?",
+    "options_tr": [
+      "Johnny Depp (Lance için)",
+      "Tom Cruise",
+      "Brad Pitt",
+      "Gary Oldman (Lance için)"
+    ],
+    "options_en": [
+      "Johnny Depp (for Lance)",
+      "Tom Cruise",
+      "Brad Pitt",
+      "Gary Oldman (for Lance)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "TriStar yöneticileri Lance rolü için Gary Oldman'ı tercih etmişti.",
+    "explanation_en": "TriStar executives' preferred choice for Lance was Gary Oldman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q50",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Pulp Fiction'ın açılış ve kapanışındaki restoran soyguncuları dışında filmde geçen dört hikayeyi birleştiren temel anlatı tekniği nedir?",
+    "question_en": "What primary narrative structure characterizes Pulp Fiction's four intertwining stories?",
+    "options_tr": [
+      "Tek plan kesintisiz çekim",
+      "Tersine kronoloji (sondan başa)",
+      "Kronolojik olmayan (nonlinear) anlatı",
+      "Epistolary mektup anlatımı"
+    ],
+    "options_en": [
+      "Single continuous take",
+      "Reverse chronology",
+      "Nonlinear narrative",
+      "Epistolary narration"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Pulp Fiction olayları kronolojik sıraya göre değil, doğrusal olmayan (nonlinear) bir yapıda sunar.",
+    "explanation_en": "The film's plot occurs out of chronological order in a nonlinear narrative.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_052_q01",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Boys dizisinde süper kahramanları ('Supes') birer ticari marka gibi yöneten dev şirketin adı nedir?",
+    "question_en": "What is the name of the powerful corporation that manages and monetizes the superheroes ('Supes') in The Boys?",
+    "options_tr": [
+      "Vought International",
+      "LexCorp",
+      "Oscorp",
+      "OmniCorp"
+    ],
+    "options_en": [
+      "Vought International",
+      "LexCorp",
+      "Oscorp",
+      "OmniCorp"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Vought International, The Seven ekibini yöneten, Compound V'yi üreten ve kahramanları pazarlayan dev şirkettir.",
+    "explanation_en": "Vought International manages The Seven, markets superhero franchises, and controls Compound V.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q02",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Karl Urban'ın canlandırdığı Billy Butcher'ın dizide neredeyse her duruma tepki olarak kullandığı meşhur iki kelimelik sloganı nedir?",
+    "question_en": "What is Karl Urban's Billy Butcher famous for saying throughout The Boys as his signature catchphrase?",
+    "options_tr": [
+      "Totally awesome!",
+      "Diabolical! (veya 'Oi!')",
+      "Let's roll!",
+      "Super bad!"
+    ],
+    "options_en": [
+      "Totally awesome!",
+      "Diabolical! (or 'Oi!')",
+      "Let's roll!",
+      "Super bad!"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Butcher'ın ilk bölümden itibaren kullandığı 'Diabolical!' ve İngiliz aksanlı 'Oi!' ünlemi dizinin simgesidir.",
+    "explanation_en": "Billy Butcher's 'Diabolical!' and gravelly 'Oi!' are his most iconic catchphrases from the very first episode.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q03",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin ilk bölümünde Hughie Campbell'ın kız arkadaşı Robin'i sokakta koşarken yanlışlıkla paramparça eden süper hızlı kahraman kimdir?",
+    "question_en": "In the premiere episode, which speedster member of The Seven accidentally runs straight through Hughie's girlfriend Robin?",
+    "options_tr": [
+      "The Deep",
+      "Homelander",
+      "A-Train",
+      "Translucent"
+    ],
+    "options_en": [
+      "The Deep",
+      "Homelander",
+      "A-Train",
+      "Translucent"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Compound V etkisindeki A-Train, Robin'e çarptıktan sonra 'I can't stop!' diyerek kaçar ve Hughie'nin The Boys'a katılmasına yol açar.",
+    "explanation_en": "High on Compound V, A-Train bursts through Robin yelling 'I can't stop!'—setting Hughie's entire journey in motion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q04",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Antony Starr'ın canlandırdığı The Seven lideri Homelander'ın gizli bir takıntısı olan ve 1. sezonda Madelyn Stillwell'in odasında sıkça görülen içecek nedir?",
+    "question_en": "What is Homelander's bizarre, recurring obsession throughout the series, notably seen with Madelyn Stillwell in Season 1?",
+    "options_tr": [
+      "Kırmızı şarap",
+      "Viski",
+      "Enerji içeceği",
+      "Anne sütü / Süt (Milk)"
+    ],
+    "options_en": [
+      "Red wine",
+      "Whiskey",
+      "Energy drinks",
+      "Milk (including breast milk)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Homelander'ın süt takıntısı hem Madelyn Stillwell sahnelerinde hem de sonraki sezonlarda hayran forumlarının en çok konuştuğu detaylardandır.",
+    "explanation_en": "Homelander's disturbing fixation on milk is one of the most talked-about character quirks in fan discussions.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q05",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Süper kahramanlara güçlerini veren, doğuştan değil Vought tarafından bebeklere enjekte edilen mavi sıvı serumun adı nedir?",
+    "question_en": "What is the name of the blue serum secretly injected into infants by Vought to give people superpowers?",
+    "options_tr": [
+      "Compound V",
+      "Serum X",
+      "Super Juice",
+      "Formula 7"
+    ],
+    "options_en": [
+      "Compound V",
+      "Serum X",
+      "Super Juice",
+      "Formula 7"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Compound V (V Bileşeni), süper kahramanların Tanrı vergisi değil laboratuvar ürünü olduğunun en büyük sırrıdır.",
+    "explanation_en": "Compound V is Vought's closely guarded secret proving Supes are created in a lab rather than born naturally.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q06",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1. sezonda The Seven ekibine katılan ve ilk gününde hayranı olduğu 'The Deep' tarafından ihanete uğradıktan sonra ekibin karanlık yüzünü gören genç kahraman kimdir?",
+    "question_en": "Who is the idealistic young superheroine who joins The Seven in Episode 1 and quickly discovers the corrupt reality behind Vought?",
+    "options_tr": [
+      "Queen Maeve",
+      "Annie January / Starlight",
+      "Stormfront",
+      "Kimiko"
+    ],
+    "options_en": [
+      "Queen Maeve",
+      "Annie January / Starlight",
+      "Stormfront",
+      "Kimiko"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Erin Moriarty'nin canlandırdığı Starlight, Believe Expo konuşmasıyla Vought'un sahte imajına ilk büyük darbeyi vurur.",
+    "explanation_en": "Played by Erin Moriarty, Annie January (Starlight) exposes Vought's hypocrisy during her Believe Expo speech.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q07",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki parlak mavi şırınga ve şişe, Vought'un dünyadan sakladığı hangi sırrı simgeler?",
+    "question_en": "The glowing blue vial and syringe shown here represent which closely guarded Vought secret?",
+    "options_tr": [
+      "Kriptonit",
+      "A-Train'in vitamini",
+      "Compound V (Süper güç serumu)",
+      "Temp V"
+    ],
+    "options_en": [
+      "Kryptonite",
+      "A-Train's vitamins",
+      "Compound V (the superpower serum)",
+      "Temp V"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Parlak mavi sıvı Compound V, sadece bebeklere değil 3. sezonda geçici güç veren 'Temp V' (yeşilimsi/V24) versiyonuna da temel olur.",
+    "explanation_en": "Compound V's glowing blue vials reveal that every Supe's powers were manufactured by Vought.",
+    "imageAsset": "assets/images/questions/show_052_q07.png",
+    "visualPrompt_en": "A sleek glass laboratory vial glowing with bright electric blue liquid beside a stainless steel syringe on a dark metal surface, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q08",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki ahtapot ve yunus figürü, The Seven'ın deniz canlılarıyla konuşabilen ama sürekli alay konusu olan hangi üyesini simgeler?",
+    "question_en": "The octopus and ocean motifs shown here belong to which ridiculed member of The Seven who can communicate with sea creatures?",
+    "options_tr": [
+      "A-Train",
+      "Soldier Boy",
+      "Black Noir",
+      "The Deep (Kevin Kohler)"
+    ],
+    "options_en": [
+      "A-Train",
+      "Soldier Boy",
+      "Black Noir",
+      "The Deep (Kevin Kohler)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Chace Crawford'ın canlandırdığı The Deep, yunus kurtarma operasyonunun felaketle bitmesi ve ahtapot Timothy sahnesiyle ünlüdür.",
+    "explanation_en": "Played by Chace Crawford, The Deep is notorious for his disastrous dolphin rescue and his attachment to Timothy the octopus.",
+    "imageAsset": "assets/images/questions/show_052_q08.png",
+    "visualPrompt_en": "A shiny emerald-green scaled superhero gauntlet resting beside a cute cartoon-free realistic purple octopus tentacle on a pier, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q09",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu yüksek gerilimli lazer ışını cızırtısı ve ardından gelen kalabalık alkışı, Homelander'ın 2. veya 3. sezonda kontrolünü kaybettiğinde yaptığı hangi imzayı yansıtır?",
+    "question_en": "This crackling high-energy heat-vision laser hum followed by cheers reflects which terrifying Homelander signature?",
+    "options_tr": [
+      "Kızıl lazer gözleriyle (Heat vision) kurbanlarını kesmesi",
+      "Uçuş kalkışı",
+      "Süper çığlık",
+      "Kalkan fırlatma"
+    ],
+    "options_en": [
+      "Homelander's crimson laser-eye heat vision",
+      "Flight takeoff",
+      "Sonic scream",
+      "Shield throw"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Homelander'ın gözlerinin kırmızı parlayıp lazer atması, Flight 37'den Madelyn Stillwell'e kadar dizinin en korkutucu anlarını yaratır.",
+    "explanation_en": "Homelander's glowing red laser eyes define the show's most terrifying moments, from Flight 37 to Stillwell's office.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_052_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated intense high-frequency energy beam hum building to a sharp searing laser zap."
+  },
+  {
+    "id": "show_052_q10",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu neşeli 1980'ler/1990'lar Billy Joel piyano pop melodisi, Hughie Campbell'ın Robin'e söylediği son sözlerde ve Butcher'la arasındaki dostlukta neden özel bir yere sahiptir?",
+    "question_en": "Why does upbeat Billy Joel-style piano rock hold special emotional weight for Hughie Campbell throughout The Boys?",
+    "options_tr": [
+      "Hughie müzisyendir",
+      "Robin'e son söylediği söz 'Don't you ever besmirch Billy Joel!' olmuştur ve Hughie stresliyken Billy Joel dinler",
+      "Annesinin en sevdiği şarkıcıdır",
+      "Vought'un tema müziğidir"
+    ],
+    "options_en": [
+      "Hughie is a musician",
+      "His last words to Robin were 'Don't you ever besmirch Billy Joel!', and he plays Billy Joel to calm down",
+      "It was his mother's favorite",
+      "It's Vought's theme song"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hughie, M.M.'e 'Robin'e son dediğim şey Don't you ever besmirch Billy Joel oldu' diye itiraf eder.",
+    "explanation_en": "Hughie confesses to M.M. that 'Don't you ever besmirch Billy Joel' was the last thing Robin ever heard before she died.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_052_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated upbeat 1980s piano-driven pop-rock chorus."
+  },
+  {
+    "id": "show_052_q11",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 2. bölümünde Billy Butcher, Anika'nın değil; Homelander'ın Crime Analytics odasındaki Anika'ya dönüp gücünü göstermek için hangi meşhur cümleyi söyler?",
+    "question_en": "In Season 1 Episode 2, what chilling line does Homelander say to Crime Analytics worker Anika when she hesitates to give him Translucent's location?",
+    "options_tr": [
+      "Ben senin patronunum",
+      "Vought benim",
+      "Ben Homelander'ım ve canım ne isterse onu yaparım (I'm the Homelander, and I can do whatever I want)",
+      "Bana itaat et"
+    ],
+    "options_en": [
+      "I am your boss",
+      "I own Vought",
+      "I'm the Homelander, and I can do whatever the fuck I want",
+      "Obey me"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Homelander'ın 'I'm the Homelander, and I can do whatever I want' sözü daha sonra 2. sezon finalindeki ikonik çatı sahnesiyle de hafızalara kazınmıştır.",
+    "explanation_en": "Homelander's declaration 'I'm the Homelander, and I can do whatever the fuck I want' is repeated both to Anika and on the rooftop in Season 2.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q12",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda derisi elmas kadar sert olduğu için dışarıdan öldürülemeyen görünmez kahraman Translucent'ı Frenchie ve Hughie nasıl öldürür?",
+    "question_en": "In Season 1, how do Frenchie and Hughie manage to kill Translucent, whose carbon skin is as hard as diamonds?",
+    "options_tr": [
+      "Boğarak",
+      "Dondurarak",
+      "Lazerle",
+      "İç organlarının yumuşak olduğunu fark edip vücuduna C4 patlayıcı yerleştirerek"
+    ],
+    "options_en": [
+      "By suffocating him",
+      "By freezing him",
+      "With a laser",
+      "Realizing his insides are soft like a turtle's, they plant C4 explosives inside him"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Frenchie 'Kabuğu sert ama içi yumuşak, tıpkı bir kaplumbağa gibi' diyerek patlayıcıyı yerleştirir; tetiğe ise Hughie basar.",
+    "explanation_en": "Frenchie compares Translucent to a turtle with soft insides, planting the explosive that Hughie ultimately detonates.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q13",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 4. bölümünde Homelander ve Queen Maeve'in kaçırılan Trans-Oceanic Flight 37 uçağındaki yolcuları neden kurtarmayıp ölüme terk etmesi dizinin en karanlık sahnelerinden biridir?",
+    "question_en": "In Season 1 Episode 4, why does Homelander refuse to save the passengers aboard hijacked Trans-Oceanic Flight 37?",
+    "options_tr": [
+      "Kontrol panelini kazara yaktıktan sonra uçağı kaldıramayacağını, sağ kalanların da bunu dünyaya anlatacağını düşündüğü için",
+      "Gücü yetmediği için",
+      "Zamanı olmadığı için",
+      "Yakıt bittiği için"
+    ],
+    "options_en": [
+      "After accidentally destroying the controls, he refuses to save anyone so no survivors can tell the world they abandoned the rest",
+      "He lacked the strength",
+      "He ran out of time",
+      "The plane ran out of fuel"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Homelander ardından enkaz başında ağlayarak suçu orduya atar ve süper kahramanların orduya alınması için propaganda yapar.",
+    "explanation_en": "Homelander then weeps on camera at the wreckage, using the tragedy to lobby for Supes in the military.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q14",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mother's Milk (M.M.) ve Frenchie'nin ilk karşılaştıklarında birbirlerine bıçak çekmelerinin arkasında yatan eski trajedi nedir?",
+    "question_en": "Why do Mother's Milk and Frenchie immediately pull knives on each other when they reunite in Season 1?",
+    "options_tr": [
+      "Para kavgası",
+      "Frenchie'nin yıllar önce Lamplighter'ı takip etme emrini ihmal etmesi sonucu Mallory'nin torunlarının yanarak ölmesi",
+      "Bir kadını paylaşamamaları",
+      "Araba kazası"
+    ],
+    "options_en": [
+      "A dispute over money",
+      "Frenchie failed to tail Lamplighter years ago, leading to Grace Mallory's grandchildren being burned alive",
+      "A romantic rivalry",
+      "A car crash"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Butcher araya girip 'Ayrıyken bir hiçiz, tıpkı Spice Girls gibi' diyerek tarihin en garip motivasyon konuşmasını yapar.",
+    "explanation_en": "Butcher breaks up the standoff with an absurd pep talk comparing the team to the Spice Girls.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q15",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda The Seven'a katılan, sosyal medya ustası ancak geçmişinde 1940'lardan kalma Nazi ideolojisine sahip olan kadın süper kahraman kimdir?",
+    "question_en": "Which social-media-savvy Supe joins The Seven in Season 2 and is revealed to be a Nazi from the 1940s originally named Clara Vought / Liberty?",
+    "options_tr": [
+      "Firecracker",
+      "Sister Sage",
+      "Stormfront",
+      "Crimson Countess"
+    ],
+    "options_en": [
+      "Firecracker",
+      "Sister Sage",
+      "Stormfront",
+      "Crimson Countess"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Aya Cash'in canlandırdığı Stormfront (çizgi romanda erkekti, dizide kadın yapıldı), Homelander'ın ilgi odağını çalarak onu çileden çıkarır.",
+    "explanation_en": "Played by Aya Cash, Stormfront was gender-swapped from the comics specifically to steal Homelander's spotlight.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q16",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonda Jensen Ackles tarafından canlandırılan ve 1940'larda II. Dünya Savaşı'nda savaşmış 'ilk süper kahraman' efsanesi kimdir?",
+    "question_en": "Which 1940s WWII-era 'first superhero', played by Jensen Ackles, is introduced in Season 3?",
+    "options_tr": [
+      "Gunpowder",
+      "Captain America",
+      "Blue Hawk",
+      "Soldier Boy"
+    ],
+    "options_en": [
+      "Gunpowder",
+      "Captain America",
+      "Blue Hawk",
+      "Soldier Boy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eric Kripke ile Supernatural'da da çalışmış olan Jensen Ackles, süper güçleri yok edebilen göğüs ışınlı Soldier Boy'u oynar.",
+    "explanation_en": "Supernatural alum Jensen Ackles plays Soldier Boy, the original Supe whose chest blast can burn Compound V out of other Supes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q17",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda Stormfront'un ve Vought'un karanlık yüzü açığa çıkarken Kimiko'nun kardeşi dahil pek çok kişinin karşılaştığı, kafaları uzaktan patlatabilen gizemli siyasetçi kimdir?",
+    "question_en": "Which Congresswoman introduced in Season 2 is secretly a Supe who can blow up people's heads from afar?",
+    "options_tr": [
+      "Victoria Neuman",
+      "Madelyn Stillwell",
+      "Ashley Barrett",
+      "Grace Mallory"
+    ],
+    "options_en": [
+      "Victoria Neuman",
+      "Madelyn Stillwell",
+      "Ashley Barrett",
+      "Grace Mallory"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Claudia Doumit'in canlandırdığı Victoria Neuman, Stan Edgar'ın evlatlık kızı Nadia Khayat olarak ortaya çıkar.",
+    "explanation_en": "Played by Claudia Doumit, Victoria Neuman is revealed to be Stan Edgar's adoptive daughter Nadia Khayat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q18",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yıldızlı kırmızı-mavi pelerin ve altın kartal omuzluklar, The Seven liderinin hangi sahte halkla ilişkiler imajını simgeler?",
+    "question_en": "The star-spangled cape and golden eagle pauldrons shown here represent the public image of which corrupt superhero leader?",
+    "options_tr": [
+      "Soldier Boy",
+      "Homelander",
+      "A-Train",
+      "Black Noir"
+    ],
+    "options_en": [
+      "Soldier Boy",
+      "Homelander",
+      "A-Train",
+      "Black Noir"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Homelander'ın Amerikan bayrağı temalı kostümü, Vought'un pazarladığı sahte vatanseverlik ve masumiyet maskesidir.",
+    "explanation_en": "Homelander's stars-and-stripes cape and eagle pauldrons embody Vought's manufactured patriotic image.",
+    "imageAsset": "assets/images/questions/show_052_q18.png",
+    "visualPrompt_en": "A vibrant American-flag patterned superhero cape draped over gleaming gold eagle-shaped shoulder pauldrons on a dark pedestal, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q19",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yeşil/mavi serum şişesi ve geçici güç saati, Butcher ve Hughie'nin 3. sezonda Supes ile eşit şartlarda dövüşmek için kullandığı hangi maddeyi simgeler?",
+    "question_en": "The green-tinted vial shown here represents which temporary Compound V variant used by Butcher and Hughie in Season 3?",
+    "options_tr": [
+      "Compound X",
+      "Soldier Serum",
+      "Temp V (V24 — 24 saatlik süper güç veren ama beyni eriten serum)",
+      "Blue V"
+    ],
+    "options_en": [
+      "Compound X",
+      "Soldier Serum",
+      "Temp V (V24 — grants powers for 24 hours but causes fatal brain lesions)",
+      "Blue V"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Temp V, 24 saatlik güç verir ancak birkaç dozdan sonra ölümcül beyin hasarına yol açar (Butcher'a ölümcül hastalık bırakır).",
+    "explanation_en": "Temp V (V24) grants powers for 24 hours, but repeated doses cause fatal brain lesions—leaving Butcher with months to live.",
+    "imageAsset": "assets/images/questions/show_052_q19.png",
+    "visualPrompt_en": "A small medical glass vial filled with glowing emerald-green serum next to a ticking wristwatch, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q20",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki fıstık ezmesi paketi veya bademli çikolata (Almond Joy), The Seven'ın sessiz suikastçısı Black Noir'ın hangi ölümcül zayıflığını simgeler?",
+    "question_en": "The nut-filled chocolate bar shown here represents which surprisingly mundane, near-fatal weakness of silent assassin Black Noir?",
+    "options_tr": [
+      "Süt alerjisi",
+      "Arı sokması",
+      "Gluten alerjisi",
+      "Şiddetli ağaç yemişi / fındık alerjisi (Tree nut allergy)"
+    ],
+    "options_en": [
+      "Milk allergy",
+      "Bee stings",
+      "Gluten allergy",
+      "Severe tree nut allergy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "2. sezonda Queen Maeve, Black Noir'ın ağzına Almond Joy sokup EpiPen'ini fırlatarak onu durdurur.",
+    "explanation_en": "In Season 2, Queen Maeve incapacitates Black Noir by shoving an Almond Joy into his mouth and tossing away his EpiPen.",
+    "imageAsset": "assets/images/questions/show_052_q20.png",
+    "visualPrompt_en": "An unwrapped chocolate bar studded with whole almonds beside a medical auto-injector pen on a dark floor, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q21",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli ve sahte samimi 'You guys are the real heroes!' alkışlı sahne konuşması, Homelander'ın kalabalıklara seslenirken sergilediği hangi ikiyüzlülüğü yansıtır?",
+    "question_en": "This cheerful, applause-backed 'You guys are the real heroes!' speech reflects Homelander's public hypocrisy—what is he known to mutter under his breath right after smiling at crowds?",
+    "options_tr": [
+      "Kameralar veya mikrofon kapalı sanıp kalabalığa hakaretler savurması",
+      "Çok yoruldum",
+      "Acıktım",
+      "Maeve'i çağırması"
+    ],
+    "options_en": [
+      "Muttering insults at the adoring crowd under his breath while smiling",
+      "I am so tired",
+      "I am hungry",
+      "Calling for Maeve"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "3. bölümde Homelander kalabalığa el sallayıp gülümserken kısık sesle 'Alright... you fucking cocksuckers' diye mırıldanır.",
+    "explanation_en": "In Season 1 Episode 3, Homelander smiles and waves at cheering fans while muttering profanities at them under his breath.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_052_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated booming, overly polished American superhero voice saying 'You guys are the real heroes!' over crowd applause."
+  },
+  {
+    "id": "show_052_q22",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu şakacı Fransız aksanlı 'Mon Coeur...' seslenişi, The Boys ekibinin kimya ve patlayıcı uzmanı Frenchie'nin kime hitap ederken kullandığı sevgi sözcüğüdür?",
+    "question_en": "This affectionate French phrase 'Mon Coeur' ('My Heart') is what Frenchie tenderly calls which silent, fiercely protective teammate?",
+    "options_tr": [
+      "Starlight",
+      "Kimiko Miyashiro (The Female)",
+      "Queen Maeve",
+      "Becca"
+    ],
+    "options_en": [
+      "Starlight",
+      "Kimiko Miyashiro (The Female)",
+      "Queen Maeve",
+      "Becca"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tomer Capone'un canlandırdığı Frenchie, Kimiko ile özel bir işaret dili ve derin bir bağ kurarak ona 'Mon Coeur' der.",
+    "explanation_en": "Frenchie calls Kimiko 'Mon Coeur' ('My Heart') as they develop a deep bond and learn to communicate.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_052_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated warm, gentle French-accented male voice softly saying 'Mon coeur.'"
+  },
+  {
+    "id": "show_052_q23",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Hughie'nin 1. sezonda Believe Expo'da esnek süper kahraman Ezekiel'e şantaj yapmaya çalışırken telefonu bozulunca doğaçlama uydurduğu ve Ezekiel'i şoke eden yalan nedir?",
+    "question_en": "In Season 1 Episode 5, when Hughie's phone breaks mid-blackmail at the Believe Expo, how does he improvise to scare stretchy Supe Ezekiel?",
+    "options_tr": [
+      "Polisi aradım der",
+      "Onu bıçakla tehdit eder",
+      "Ezekiel'in gizli kulüpte kendisine 'caz çalar gibi' dokunduğunu yüksek sesle iddia ederek onu vaftiz olmaya zorlar",
+      "Butcher'ı çağırır"
+    ],
+    "options_en": [
+      "He says he called the police",
+      "He pulls a knife",
+      "He loudly claims Ezekiel hooked up with him at a secret Supe club, forcing Ezekiel to talk",
+      "He calls Butcher"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "M.M., Hughie'nin bu çılgın doğaçlaması sonrası ona 'İnsanları alt etmenin Rain Man'i gibisin' der.",
+    "explanation_en": "Hughie's outrageous bluff works so well that M.M. calls him 'the Rain Man of fucking people over.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q24",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Çizgi romanda Hughie Campbell karakterinin görünüşü bizzat hangi İngiliz aktörden esinlenilerek çizilmiştir (ki o aktör dizide Hughie'nin babasını oynamıştır)?",
+    "question_en": "In the original comics, Hughie was drawn to resemble which British actor, who was later cast in the TV series as Hughie's father?",
+    "options_tr": [
+      "Nick Frost",
+      "Edgar Wright",
+      "Martin Freeman",
+      "Simon Pegg"
+    ],
+    "options_en": [
+      "Nick Frost",
+      "Edgar Wright",
+      "Martin Freeman",
+      "Simon Pegg"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çizer Darick Robertson çizgi romanda Hughie'yi 'Spaced' dizisindeki Simon Pegg'e benzetmişti; Pegg dizide rol için yaşı büyük olduğu için baba Hugh Campbell'ı oynadı.",
+    "explanation_en": "Artist Darick Robertson modeled comic-book Hughie after Simon Pegg, who was cast as Hughie's dad in the show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q25",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonun 1. bölümünde ('Payback') süper kahraman Termite'in küçülme gücünü kullanarak girdiği absürt ve şoke edici sahne sonrası onu kim nasıl yakalar?",
+    "question_en": "In the infamous opening of Season 3, how do Frenchie and Kimiko stop tiny shrinking Supe Termite after his mishap?",
+    "options_tr": [
+      "Frenchie onu kokain poşetinin (veya uyuşturucu paketinin) içine hapsedip yakalar",
+      "Elektrik vererek",
+      "Üstüne basarak",
+      "Suyla boğarak"
+    ],
+    "options_en": [
+      "Frenchie traps tiny Termite inside a bag of cocaine",
+      "By electrocuting him",
+      "By stepping on him",
+      "By drowning him"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Termite'in hapşırıp normal boyutuna dönmesiyle başlayan sahne dizinin en çok konuşulan açılışlarından biridir.",
+    "explanation_en": "Frenchie traps the shrunken Termite inside a plastic baggie during one of the show's most talked-about scenes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q26",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Butcher'ın eski CIA tanıdığı Joe Kessler'ı canlandıran aktör kimdir ve sezon sonunda Kessler'ın gerçek durumu ne çıkar?",
+    "question_en": "Who plays Butcher's old CIA acquaintance Joe Kessler in Season 4, and what is the twist about him?",
+    "options_tr": [
+      "Jensen Ackles / Bir hayalet",
+      "Jeffrey Dean Morgan / Butcher'ın beynindeki tümörün (Compound V kaynaklı) yarattığı bir halüsinasyon",
+      "Giancarlo Esposito / Klon",
+      "Antony Starr / Kardeşi"
+    ],
+    "options_en": [
+      "Jensen Ackles / A ghost",
+      "Jeffrey Dean Morgan / A tumor-induced hallucination inside Butcher's mind",
+      "Giancarlo Esposito / A clone",
+      "Antony Starr / His brother"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "4. sezonda Jeffrey Dean Morgan'ın oynadığı Joe Kessler'ın aslında Butcher'ın karanlık dürtülerini tetikleyen tümör halüsinasyonu olduğu ortaya çıkar.",
+    "explanation_en": "Jeffrey Dean Morgan plays Joe Kessler, revealed in Season 4 to be a hallucination caused by Butcher's V-fueled brain tumor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q27",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Vought'un CEO'su Stan Edgar (Giancarlo Esposito), 3. sezonda Homelander'a neden ondan korkmadığını açıklarken onu hangi sözlerle küçümser?",
+    "question_en": "In Season 3, why does Vought CEO Stan Edgar tell Homelander he isn't afraid of him, calling him 'bad product'?",
+    "options_tr": [
+      "Sen çok yaşlandın",
+      "Seni kovuyorum",
+      "Sen gerçek bir kahraman ya da tanrı değil, sadece kusurlu ve şımarık bir 'kötü ürün'sün ('You are simply bad product')",
+      "Soldier Boy senden güçlü"
+    ],
+    "options_en": [
+      "You are too old",
+      "You are fired",
+      "You are not a hero or a god—'You are simply bad product'",
+      "Soldier Boy is stronger"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Stan Edgar'ın buz gibi sakinlikle Homelander'a 'You are simply bad product' demesi dizinin en yüksek gerilimli diyaloglarındandır.",
+    "explanation_en": "Stan Edgar calmly tells Homelander to his face: 'You are not a god. You are simply bad product.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q28",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda A-Train ve Deep'in dahil olduğu, Vought'un ünlülere şantaj yapmak için kullandığı tarikat benzeri 'Church of the Collective'in lideri kimdir?",
+    "question_en": "Who is the leader of the 'Church of the Collective', the celebrity-recruiting cult that The Deep and A-Train join in Season 2?",
+    "options_tr": [
+      "Stan Edgar",
+      "Seth Reed",
+      "Ezekiel",
+      "Alastair Adana (Goran Višnjić)"
+    ],
+    "options_en": [
+      "Stan Edgar",
+      "Seth Reed",
+      "Ezekiel",
+      "Alastair Adana (played by Goran Višnjić)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Alastair Adana, sezon sonunda Victoria Neuman'ı aradıktan hemen sonra kafası patlatılarak öldürülür.",
+    "explanation_en": "Alastair Adana leads the Church of the Collective until Victoria Neuman blows up his head in the Season 2 finale.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q29",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dadı kameralı oyuncak ayı, 1. bölümde Billy Butcher'ın Hughie'nin dükkanına girip neden sallayarak 'İnsanları korkutursan her şeye inanırlar' dediği ilk sahneyi simgeler?",
+    "question_en": "The nanny-cam teddy bear shown here appears in Billy Butcher's very first scene at Hughie's store—what point does Butcher make by shaking it?",
+    "options_tr": [
+      "İnsanları yeterince korkutursan her saçmalığa milyarlarca dolar harcayacaklarını (Vought eleştirisi)",
+      "Oyuncakların tehlikeli olduğu",
+      "Kameraların bozuk olduğu",
+      "Bebeklerin ağladığı"
+    ],
+    "options_en": [
+      "The absurd things people will buy and believe if you get them scared enough",
+      "That toys are dangerous",
+      "That the cameras are broken",
+      "That babies cry too much"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Butcher ayıyı ketçap şişesi gibi sallayıp Vought'un korku ve kahramanlık üzerinden milyarlar kazandığını anlatır.",
+    "explanation_en": "Butcher shakes the bear like a ketchup bottle to illustrate how Vought sells billions by keeping the public afraid.",
+    "imageAsset": "assets/images/questions/show_052_q29.png",
+    "visualPrompt_en": "A brown plush teddy bear with tiny hidden glass camera lenses inside its plastic eyes sitting on an electronics shop counter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q30",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Vought on Ice' buz pateni figürü ve noel süsü, 4. sezonda müzik bestecisi Christopher Lennertz'in hangi hiciv şarkısına ilham vermiştir?",
+    "question_en": "The figure-skating ice show motif shown here belongs to 'Vought on Ice' in Season 4—what satirical holiday song is performed in that scene?",
+    "options_tr": [
+      "Jingle Supes",
+      "Let's Put the Christ Back in Christmas",
+      "Homelander's Holiday",
+      "Silent Vought"
+    ],
+    "options_en": [
+      "Jingle Supes",
+      "Let's Put the Christ Back in Christmas",
+      "Homelander's Holiday",
+      "Silent Vought"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Shoshana Bean, James Monroe Iglehart ve Andrew Rannells'ın seslendirdiği 'Let's Put the Christ Back in Christmas' 4. sezonun en absürt müzikal hicivlerindendir.",
+    "explanation_en": "'Let's Put the Christ Back in Christmas' is performed by the 'Vought on Ice' skaters in Season 4.",
+    "imageAsset": "assets/images/questions/show_052_q30.png",
+    "visualPrompt_en": "A pair of gleaming white figure skates on a spotlighted indoor ice rink surrounded by red-and-gold holiday stage curtains, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q31",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1970'ler/80'ler nostaljik pop baladı ('Never Truly Vanish'), 2. sezonda Translucent'ın cenazesinde kimin sesiyle seslendirilmiştir?",
+    "question_en": "This dramatic pop ballad ('Never Truly Vanish') is performed at Translucent's televised funeral in Season 2 by which actress/character?",
+    "options_tr": [
+      "Queen Maeve",
+      "Stormfront",
+      "Erin Moriarty (Starlight)",
+      "Madelyn Stillwell"
+    ],
+    "options_en": [
+      "Queen Maeve",
+      "Stormfront",
+      "Erin Moriarty (Starlight)",
+      "Madelyn Stillwell"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Erin Moriarty'nin bizzat söylediği 'Never Truly Vanish', Emmy'de En İyi Özgün Müzik ve Söz adaylığı almıştır.",
+    "explanation_en": "Erin Moriarty provided her own vocals for 'Never Truly Vanish', which earned a Primetime Emmy nomination.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_052_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated soaring, earnest pop-ballad piano and female vocalise tribute."
+  },
+  {
+    "id": "show_052_q32",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu derin ve sakin 'Girls get it done' stadyum sloganı, 2. sezonda Vought'un kadın kahramanları pazarlamak için kullandığı hangi sahte kurumsal feminizm kampanyasına aittir?",
+    "question_en": "This stadium-chanted slogan 'Girls get it done!' is Vought's cynical corporate-feminism marketing campaign in Season 2—what film project does it promote?",
+    "options_tr": [
+      "The Seven Rising",
+      "Vought Women",
+      "Starlight: The Movie",
+      "Dawn of the Seven"
+    ],
+    "options_en": [
+      "The Seven Rising",
+      "Vought Women",
+      "Starlight: The Movie",
+      "Dawn of the Seven"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Vought'un 'Dawn of the Seven' film setinde pazarladığı 'Girls get it done' sloganı Hollywood'un sahte feminizm pazarlamasıyla dalga geçer.",
+    "explanation_en": "Vought markets 'Dawn of the Seven' with the hollow corporate slogan 'Girls get it done'—which gets hilariously subverted when Stormfront is beaten up.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_052_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated upbeat corporate movie-trailer announcer voice saying 'Girls get it done!'"
+  },
+  {
+    "id": "show_052_q33",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "4. sezon finalinin başlangıçta 'Assassination Run' olan adı, yayınlanmasından sadece beş gün önce yaşanan hangi gerçek dünya olayı nedeniyle 'Season Four Finale' olarak değiştirilmiştir?",
+    "question_en": "Why was the Season 4 finale's title changed from 'Assassination Run' to 'Season Four Finale' just days before release in July 2024?",
+    "options_tr": [
+      "Donald Trump'a yönelik suikast girişimi (5 gün önce gerçekleştiği için)",
+      "Aktör grevi",
+      "Seçim yasakları",
+      "Telif sorunu"
+    ],
+    "options_en": [
+      "The attempted assassination of Donald Trump five days earlier",
+      "Actors' strike",
+      "Election broadcast rules",
+      "Copyright issue"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Amazon ve Sony Pictures Television, bölüm başına da izleyici uyarısı ekleyerek gerçek dünya olaylarıyla benzerliklerin tesadüfi olduğunu açıklamıştır.",
+    "explanation_en": "Following the attempted assassination of Donald Trump, the producers retitled the episode and added a viewer discretion disclaimer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q34",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Boys dizisi New York'ta geçmesine rağmen çekimlerin tamamı ağırlıklı olarak hangi Kanada şehrinde ve çevresinde gerçekleştirilmiştir?",
+    "question_en": "Although set in New York City, where is The Boys primarily filmed (using CGI to transform landmarks into Vought Tower)?",
+    "options_tr": [
+      "Vancouver",
+      "Toronto ve Hamilton, Ontario",
+      "Montreal",
+      "Calgary"
+    ],
+    "options_en": [
+      "Vancouver",
+      "Toronto and Hamilton, Ontario",
+      "Montreal",
+      "Calgary"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Roy Thomson Hall ve Sankofa (Yonge-Dundas) Square gibi Toronto mekanları CGI ile New York ve Seven Tower olarak dönüştürülmüştür.",
+    "explanation_en": "Toronto landmarks like Roy Thomson Hall are digitally altered to stand in for New York City and Vought Tower.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q35",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Boys, 73. Primetime Emmy Ödülleri'nde 2. sezonuyla En İyi Drama Dizisi (Outstanding Drama Series) dalında aday gösterilerek televizyon tarihinde hangi ilki başarmıştır?",
+    "question_en": "With its Season 2 nomination for Outstanding Drama Series at the 73rd Primetime Emmys, what television history milestone did The Boys achieve?",
+    "options_tr": [
+      "İlk Amazon dizisi",
+      "En yüksek bütçeli aday",
+      "Bu kategoride aday gösterilen ilk çizgi roman uyarlaması TV dizisi",
+      "En çok adaylık alan dizi"
+    ],
+    "options_en": [
+      "First Amazon series",
+      "Highest-budget nominee",
+      "The first-ever comic book television series adaptation nominated for Outstanding Drama Series",
+      "Most nominations in one year"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "The Boys, Emmy tarihinde En İyi Drama Dizisi adaylığı alan ilk çizgi roman uyarlaması dizi olmuştur.",
+    "explanation_en": "The Boys became the first comic-book adaptation ever nominated for the Primetime Emmy Award for Outstanding Drama Series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q36",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Eric Kripke'nin 5. ve final sezonun 2026'da yayınlanacağını açıklarken, daha önce kendi yarattığı hangi dizide de 5 sezonluk plan yapıp dizinin onsuz 15 sezona uzamasıyla dalga geçmiştir?",
+    "question_en": "When discussing his five-season plan for The Boys, Eric Kripke joked about his track record on which earlier show he created that ran for 15 seasons?",
+    "options_tr": [
+      "Revolution",
+      "Gen V",
+      "Timeless",
+      "Supernatural"
+    ],
+    "options_en": [
+      "Revolution",
+      "Gen V",
+      "Timeless",
+      "Supernatural"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kripke, Supernatural'da da 5 sezon planladığını ama dizinin 15 sezon sürdüğünü hatırlatıp Jared Padalecki'yi de 5. sezona getirerek 'Supernatural Pokémon' koleksiyonunu tamamlamıştır.",
+    "explanation_en": "Kripke joked about Supernatural running 10 seasons past his 5-season plan, and brought Jared Padalecki into Season 5 to complete his 'Supernatural Pokémon' set.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q37",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin 3. sezonundaki 'Barbary Coast' bölümünde bir CGI ahtapot kullanıldığı için hangi hayvan hakları örgütü The Boys'a 'Tech, Not Terror' ödülü vermiştir?",
+    "question_en": "In 2022, which organization awarded The Boys' Season 3 episode 'Barbary Coast' its 'Tech, Not Terror' Award for using a CGI octopus?",
+    "options_tr": [
+      "PETA",
+      "WWF",
+      "Greenpeace",
+      "ASPCA"
+    ],
+    "options_en": [
+      "PETA",
+      "WWF",
+      "Greenpeace",
+      "ASPCA"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "PETA, gerçek bir ahtapot yerine CGI kullandığı için yapım ekibini ödüllendirmiştir.",
+    "explanation_en": "PETA honored the episode with its 'Tech, Not Terror' Award for depicting the octopus via CGI rather than using a live animal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q38",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki alevli tekne ve dev balina silüeti, 2. sezonun 3. bölümünde Billy Butcher'ın The Deep'in kurtarmaya çalıştığı balinaya sürat teknesiyle tam ortasından daldığı hangi sahneyi simgeler?",
+    "question_en": "The speedboat and giant whale silhouette shown here symbolize which outrageous Season 2 scene involving Billy Butcher and The Deep?",
+    "options_tr": [
+      "Balinayı yakalamaları",
+      "Butcher'ın The Deep'in yolunu kesen dev sperm balinasının (Lucy) içinden sürat teknesiyle geçmesi",
+      "Balinanın tekneyi yutması",
+      "Denizaltı savaşı"
+    ],
+    "options_en": [
+      "Capturing the whale",
+      "Butcher ramming a speedboat straight through the beached whale (Lucy) that The Deep summoned",
+      "The whale swallowing the boat",
+      "A submarine battle"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "The Deep'in 'Lucy' adlı dev balinayla yolu kesmesinin ardından Butcher tam gaz balinanın karnına dalıp içinden çıkar.",
+    "explanation_en": "After The Deep summons a whale named Lucy to block their boat, Butcher floors the throttle and rams straight through her.",
+    "imageAsset": "assets/images/questions/show_052_q38.png",
+    "visualPrompt_en": "A sleek black speedboat speeding across dark ocean waves toward the massive silhouette of a breaching whale at dusk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_052_q39",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu çarpık, gürültülü ve rahatsız edici elektro-gitar / endüstriyel vuruş tarzı, besteciler Christopher Lennertz ve Matt Bowen'ın The Boys'taki şiddet sahnelerini nasıl yorumlama tercihini yansıtır?",
+    "question_en": "This distorted, off-kilter industrial percussion cue reflects composers Christopher Lennertz and Matt Bowen's scoring philosophy for The Boys' violence—what is it?",
+    "options_tr": [
+      "Klasik opera çalmak",
+      "Tamamen sessiz bırakmak",
+      "Şiddeti yüceltmek yerine bozulmuş (distortion) sesler ve tuhaf enstrümanlarla şiddet üzerine alaycı yorum yapmak",
+      "Caz kullanmak"
+    ],
+    "options_en": [
+      "Playing classical opera",
+      "Leaving scenes silent",
+      "Commenting on the violence using heavy distortion and off-kilter instruments rather than glorifying it",
+      "Using smooth jazz"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Matt Bowen, şiddet sahnelerinde müziğin bozulmuş ve çarpık enstrümanlarla ekrandaki vahşeti yorumladığını belirtmiştir.",
+    "explanation_en": "Matt Bowen explained that the score comments on the violence using distortion and off-kilter instruments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_052_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated distorted industrial electric guitar crunch and off-kilter metallic percussion."
+  },
+  {
+    "id": "show_052_q40",
+    "showId": "show_052",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu korkunç ve tiz kalp atışı / kan basıncı artışı ile ardından gelen ani kesilme sesi, Victoria Neuman güçlerini kullandığında kurbanlarında ilk olarak hangi belirtiyle ortaya çıkar?",
+    "question_en": "This rapid, muffled heartbeat and rising ear-ringing pressure sound signals Victoria Neuman using her powers—what happens first to her victims?",
+    "options_tr": [
+      "Gözleri kızarır",
+      "Görünmez olurlar",
+      "Uyuya kalırlar",
+      "Burunlarından kan gelir veya gözleri beyazlaşır ve hemen ardından kafaları patlar"
+    ],
+    "options_en": [
+      "Their eyes turn red",
+      "They turn invisible",
+      "They fall asleep",
+      "Their eyes cloud over or their noses bleed right before their heads explode"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Neuman'ın gözleri süt beyazına döndüğünde kurbanın burnu kanamaya başlar ve saniyeler içinde kafası patlar.",
+    "explanation_en": "When Neuman's eyes turn milky white, her target typically gets a nosebleed moments before their head explodes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_052_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated tense rising high-pitched ear-ringing tinnitus hum and rapid muffled heartbeat."
+  }
+]

@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_042_q01",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Mandalorian dizisinde Mandaloryalıların birbirlerinin kararlarını ve inanç kurallarını onaylarken söyledikleri ünlü dört kelimelik slogan nedir?",
+    "question_en": "What is the iconic four-word Mandalorian creed repeated throughout The Mandalorian?",
+    "options_tr": [
+      "'Yol Budur.' ('This is the Way.')",
+      "'Güç Seninle Olsun.'",
+      "'Ben Konuştum.'",
+      "'Beskar Sonsuzdur.'"
+    ],
+    "options_en": [
+      "'This is the Way.'",
+      "'May the Force be with you.'",
+      "'I have spoken.'",
+      "'Beskar is forever.'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Din Djarin ve klanı, kask çıkarmama ve buluntuları koruma kurallarını 'This is the Way' diyerek mühürler.",
+    "explanation_en": "'This is the Way' is the ritual creed spoken by Din Djarin and his covert.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q02",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İzleyicilerin ilk sezonda 'Baby Yoda' lakabını taktığı, 50 yaşındaki Güç'e duyarlı bebeğin 2. sezonda Ahsoka Tano tarafından açıklanan gerçek adı nedir?",
+    "question_en": "What is the real name of 'The Child' (colloquially known as 'Baby Yoda'), revealed by Ahsoka Tano in Season 2?",
+    "options_tr": [
+      "Yaddle",
+      "Grogu",
+      "Kelleran",
+      "Ragnar"
+    ],
+    "options_en": [
+      "Yaddle",
+      "Grogu",
+      "Kelleran",
+      "Ragnar"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ahsoka Tano, 'Chapter 13: The Jedi' bölümünde bebeğin adının Grogu olduğunu ve Coruscant'taki Jedi Tapınağı'nda yetiştiğini söyler.",
+    "explanation_en": "Ahsoka Tano reveals the Child's name is Grogu in 'Chapter 13: The Jedi.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q03",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Mandalorian'ın başrolü Din Djarin'i canlandıran ve seslendiren oyuncu kimdir?",
+    "question_en": "Which actor portrays and voices the title character, Din Djarin, in The Mandalorian?",
+    "options_tr": [
+      "Giancarlo Esposito",
+      "Carl Weathers",
+      "Pedro Pascal",
+      "Temuera Morrison"
+    ],
+    "options_en": [
+      "Giancarlo Esposito",
+      "Carl Weathers",
+      "Pedro Pascal",
+      "Temuera Morrison"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Pedro Pascal, Din Djarin rolünde başrolü üstlenirken dublör performanslarında Brendan Wayne ve Lateef Crowder da yer almıştır.",
+    "explanation_en": "Pedro Pascal stars as Din Djarin, with stunt performers Brendan Wayne and Lateef Crowder also in the suit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q04",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İlk sezonda Din Djarin'e yardım eden Ugnaught çiftçi Kuiil, tartışmaya yer bırakmamak için her sözünün sonunu hangi cümleyle bitirir?",
+    "question_en": "In Season 1, what three-word phrase does Ugnaught farmer Kuiil use to end his statements without room for argument?",
+    "options_tr": [
+      "'Bu bir emirdir.'",
+      "'Yol budur.'",
+      "'İyi şanslar.'",
+      "'Ben konuştum.' ('I have spoken.')"
+    ],
+    "options_en": [
+      "'That is an order.'",
+      "'This is the Way.'",
+      "'Good luck.'",
+      "'I have spoken.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Nick Nolte'nin seslendirdiği Kuiil, her kararının sonuna 'I have spoken' ekleyerek tartışmayı kapatır.",
+    "explanation_en": "Voiced by Nick Nolte, Kuiil ends discussions decisively with 'I have spoken.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q05",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Din Djarin'in zırhının ve 2. sezondaki mızrağının dövüldüğü çok değerli ve ışın kılıcına bile dayanıklı metalin adı nedir?",
+    "question_en": "What precious, lightsaber-resistant Mandalorian metal is Din Djarin's armor forged from?",
+    "options_tr": [
+      "Beskar",
+      "Kyber",
+      "Cortosis",
+      "Durasteel"
+    ],
+    "options_en": [
+      "Beskar",
+      "Kyber",
+      "Cortosis",
+      "Durasteel"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Büyük Arınma'da İmparatorluk tarafından yağmalanan Beskar çubukları, Armorer tarafından zırha ve Whistling Birds'e dönüştürülür.",
+    "explanation_en": "Din Djarin's armor is forged from pure Beskar steel by the Armorer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q06",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Mandalorian hikayesi, hangi Star Wars filminin olaylarından yaklaşık 5 yıl sonra başlar?",
+    "question_en": "How long after which Star Wars film do the events of The Mandalorian begin?",
+    "options_tr": [
+      "A New Hope'tan 10 yıl sonra",
+      "Return of the Jedi (1983) filminden 5 yıl sonra",
+      "The Phantom Menace'tan hemen sonra",
+      "The Force Awakens'tan 5 yıl sonra"
+    ],
+    "options_en": [
+      "Ten years after A New Hope",
+      "Five years after Return of the Jedi (1983)",
+      "Right after The Phantom Menace",
+      "Five years after The Force Awakens"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizi, Galaktik İmparatorluk'un çöküşünden sonraki kanunsuz Dış Halka'da (Outer Rim) geçer.",
+    "explanation_en": "The series begins five years after Return of the Jedi, following the fall of the Galactic Empire.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q07",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş zırhlı T-vizörlü kask ve minik yeşil kulaklı bebek silüeti, dizinin hangi iki ana karakterini temsil eder?",
+    "question_en": "Which iconic duo from The Mandalorian does this beskar helmet and tiny green-eared child represent?",
+    "options_tr": [
+      "Bo-Katan ve Paz Vizsla",
+      "Boba Fett ve Fennec Shand",
+      "Din Djarin (Mando) ve Grogu",
+      "Luke Skywalker ve R2-D2"
+    ],
+    "options_en": [
+      "Bo-Katan and Paz Vizsla",
+      "Boba Fett and Fennec Shand",
+      "Din Djarin (Mando) and Grogu",
+      "Luke Skywalker and R2-D2"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ödül avcısı Din Djarin ve koruduğu Güç'e duyarlı bebek Grogu 'iki kişilik bir klan' (clan of two) olur.",
+    "explanation_en": "Armorer formally adopts Grogu into Mando's care, declaring them 'a clan of two.'",
+    "imageAsset": "assets/images/questions/show_042_q07.png",
+    "visualPrompt_en": "Polished silver Mandalorian T-visor helmet beside a small floating hovering pod with two long pointed green ears peeking out, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q08",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük metalik vites topuzu küresi, Razor Crest gemisinde Grogu'nun sürekli söküp oynamaya çalıştığı hangi en sevdiği oyuncağıdır?",
+    "question_en": "Which favorite 'toy' of Grogu's from the cockpit of the Razor Crest is illustrated here?",
+    "options_tr": [
+      "Termal patlayıcı",
+      "Beskar küpü",
+      "Moff Gideon'ın madalyonu",
+      "Kumanda kolunun ucundaki gümüş kontrol topu"
+    ],
+    "options_en": [
+      "A thermal detonator",
+      "A Beskar cube",
+      "Moff Gideon's medallion",
+      "The silver control knob unscrewed from the Razor Crest's lever"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mando 'O bir oyuncak değil' dese de Razor Crest yıkıldığında enkazdan kurtulan tek hatıralardan biri bu gümüş top olur.",
+    "explanation_en": "Grogu loves unscrewing the shiny silver ball from the Razor Crest's cockpit lever, which even survives the ship's destruction.",
+    "imageAsset": "assets/images/questions/show_042_q08.png",
+    "visualPrompt_en": "Small shiny spherical silver metal control knob resting on a weathered starship dashboard, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q09",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, besteci Ludwig Göransson'ın bas blokflüt (bass recorder) üzerine elektronik ve orkestra öğeleri ekleyerek yarattığı hangi ünlü tema müziğini simgeler?",
+    "question_en": "Who composed The Mandalorian's distinctive space-Western main theme, starting by experimenting on a bass recorder?",
+    "options_tr": [
+      "Ludwig Göransson",
+      "John Williams",
+      "Kevin Kiner",
+      "Michael Giacchino"
+    ],
+    "options_en": [
+      "Ludwig Göransson",
+      "John Williams",
+      "Kevin Kiner",
+      "Michael Giacchino"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ludwig Göransson, John Williams'ın klasik tarzından farklı olarak bas blokflüt, gitar ve 70 kişilik orkestrayı birleştirmiştir.",
+    "explanation_en": "Ludwig Göransson created the gritty main theme starting with a bass recorder, guitars, and a 70-piece orchestra.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_042_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated mysterious bass recorder melody over sparse western percussion."
+  },
+  {
+    "id": "show_042_q10",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. bölümde suikast droidi IG-11'in bebeği öldürmek üzereyken Din Djarin tarafından vurulmasını ve sonra Kuiil tarafından hangi yeni göreve programlanmasını simgeler?",
+    "question_en": "After Din Djarin blasts assassin droid IG-11 in Chapter 1, what new role does Kuiil painstakingly reprogram IG-11 for?",
+    "options_tr": [
+      "Gemi pilotu",
+      "Bakıcı ve koruyucu droid (Nurse droid)",
+      "Zırh ustası",
+      "Ödül avcıları loncası başkanı"
+    ],
+    "options_en": [
+      "Starship pilot",
+      "Nurse and protector droid",
+      "Armorer",
+      "Bounty hunter guild leader"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Taika Waititi'nin seslendirdiği IG-11, çay servisi yapan ve Grogu'yu canı pahasına koruyan bir bakıcı droid olur.",
+    "explanation_en": "Voiced by Taika Waititi, IG-11 is rebuilt by Kuiil with patience into a gentle nurse droid.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_042_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated metallic droid servo whirr followed by a delicate porcelain teacup clink."
+  },
+  {
+    "id": "show_042_q11",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. bölümde Stormtrooper'lar etrafını sarıp 'Sana karşı dörde biriz!' dediğinde Din Djarin'in verdiği meşhur soğukkanlı yanıt nedir?",
+    "question_en": "In Chapter 1, when a Stormtrooper shouts 'We have you four to one!', what is The Mandalorian's cool response?",
+    "options_tr": [
+      "'Ben sadece bebeği istiyorum.'",
+      "'Asla teslim olmam.'",
+      "'Bu oranları sevdim.' ('I like those odds.')",
+      "'Yol budur.'"
+    ],
+    "options_en": [
+      "'I just want the baby.'",
+      "'I never surrender.'",
+      "'I like those odds.'",
+      "'This is the Way.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bu replik, karakterin daha ilk bölümden kovboy/western havasını belirleyen ikonik sözlerinden biri oldu.",
+    "explanation_en": "Mando's deadpan 'I like those odds' immediately established the show's space-Western tone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q12",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mandaloryalıların zırh omuzluğuna işlenen sembol ('Signet') konusunda Din Djarin, Armorer'ın kendisine hangi yaratığın sembolünü dövmesini hak eder?",
+    "question_en": "Which ferocious creature does Din Djarin earn as his clan Signet on his Beskar pauldron?",
+    "options_tr": [
+      "Rancor",
+      "Krayt Ejderhası",
+      "Mythosaur",
+      "Çamurboynuz (Mudhorn)"
+    ],
+    "options_en": [
+      "The Rancor",
+      "The Krayt Dragon",
+      "The Mythosaur",
+      "The Mudhorn"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Grogu'nun Güç ile havaya kaldırdığı Mudhorn'u öldürdükten sonra Armorer ikisini 'iki kişilik klan' ilan edip Mudhorn mührünü işler.",
+    "explanation_en": "After Grogu uses the Force to help Mando defeat a Mudhorn, the Armorer forges the Mudhorn signet for their clan of two.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q13",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Chapter 16: The Rescue' finalinde, Moff Gideon'ın kruvazöründeki Kara Birlikler'i (Dark Troopers) tek başına yok edip Grogu'yu eğitmek için almaya gelen Jedi kimdir?",
+    "question_en": "In the Season 2 finale 'Chapter 16: The Rescue,' which Jedi arrives in a single X-wing to destroy the Dark Troopers and take Grogu for training?",
+    "options_tr": [
+      "Luke Skywalker",
+      "Obi-Wan Kenobi",
+      "Mace Windu",
+      "Cal Kestis"
+    ],
+    "options_en": [
+      "Luke Skywalker",
+      "Obi-Wan Kenobi",
+      "Mace Windu",
+      "Cal Kestis"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mark Hamill'in canlandırdığı Luke Skywalker ve R2-D2'nun gelişi üzerine Mando, vedalaşırken Grogu'nun yüzüne dokunması için kaskını çıkarır.",
+    "explanation_en": "Luke Skywalker arrives with R2-D2; Din Djarin removes his helmet so Grogu can touch his face before leaving.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q14",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Din Djarin'in Moff Gideon'ı düelloda yenip kazandığı ve ancak savaşta kazanılarak sahibine geçebilen kadim siyah ışın kılıcının adı nedir?",
+    "question_en": "What is the name of the ancient black-bladed lightsaber Din Djarin wins from Moff Gideon, which can only be claimed in combat?",
+    "options_tr": [
+      "Gölge Kılıç (Shadowblade)",
+      "Kara Kılıç (Darksaber)",
+      "Beskar Kılıcı",
+      "Mandalore Kılıcı"
+    ],
+    "options_en": [
+      "The Shadowblade",
+      "The Darksaber",
+      "The Beskar Saber",
+      "The Mandalore Blade"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Moff Gideon 'Kılıcın gücü yoktur, hikayenin gücü vardır' diyerek Bo-Katan'ın kılıcı teslim almasını engeller.",
+    "explanation_en": "Moff Gideon explains to Bo-Katan that the Darksaber cannot be given freely—it must be won in combat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q15",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonun açılış bölümünde ('The Marshal') Mos Pelgo kasabasının şerifi Cobb Vanth'ın Jawa'lardan satın alıp giydiği zırh aslında kime aitti?",
+    "question_en": "In the Season 2 premiere 'The Marshal,' whose iconic armor did Marshal Cobb Vanth buy from Jawas?",
+    "options_tr": [
+      "Sabine Wren",
+      "Jango Fett",
+      "Boba Fett",
+      "Pre Vizsla"
+    ],
+    "options_en": [
+      "Sabine Wren",
+      "Jango Fett",
+      "Boba Fett",
+      "Pre Vizsla"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Timothy Olyphant'ın oynadığı Cobb Vanth, Krayt Ejderhası'nı öldürmeye yardım etmesi karşılığında Boba Fett'in zırhını Mando'ya verir.",
+    "explanation_en": "Cobb Vanth wore Boba Fett's salvaged armor until trading it back to Din Djarin after slaying the Krayt dragon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q16",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "5. bölümde ('The Gunslinger') bir ödül avcısı Mando'ya 'Seni sıcak da götürebilirim, soğuk da' deyince Mando ne yanıt verir?",
+    "question_en": "In Chapter 5 ('The Gunslinger'), when a young bounty hunter tells Mando, 'I can bring you in warm, or I can bring you in cold,' what does Mando reply?",
+    "options_tr": [
+      "'Yol budur.'",
+      "'Soğuk olsun.'",
+      "'Bana yaklaşma.'",
+      "'Bu benim repliğim.' ('That's my line.')"
+    ],
+    "options_en": [
+      "'This is the Way.'",
+      "'Make it cold.'",
+      "'Stay back.'",
+      "'That's my line.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mando 1. bölümde kendi kullandığı bu meşhur ödül avcısı sözünü genç Toro Calican'dan duyunca kısa keser.",
+    "explanation_en": "Mando had used that exact line in Chapter 1, so he simply tells the rookie, 'That's my line.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q17",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonda Din Djarin, kaskını çıkardığı için işlediği günahtan arınmak üzere Mandalore gezegenindeki hangi kutsal sulara girmek zorundadır?",
+    "question_en": "In Season 3, where must Din Djarin bathe on Mandalore to be redeemed for removing his helmet?",
+    "options_tr": [
+      "Mandalore Madenleri altındaki Yaşayan Sular (The Living Waters)",
+      "Nevarro Lav Nehri",
+      "Tython Taşı Şelalesi",
+      "Coruscant Tapınak Havuzu"
+    ],
+    "options_en": [
+      "The Living Waters beneath the Mines of Mandalore",
+      "The Nevarro Lava River",
+      "The Tython Waterfall",
+      "The Coruscant Temple Pool"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mando Yaşayan Sular'a daldığında Bo-Katan onu kurtarır ve suyun derinliklerinde efsanevi bir Mythosaur görür.",
+    "explanation_en": "Din Djarin bathes in the Living Waters beneath Sundari, where Bo-Katan rescues him and spots a living Mythosaur.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q18",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah ışınlı, beyaz kenarlı kılıç, Mandalore tahtı üzerindeki hak iddiasını belirleyen hangi silahı temsil eder?",
+    "question_en": "Which legendary weapon that determines the rightful ruler of Mandalore does this black-bladed lightsaber represent?",
+    "options_tr": [
+      "Kylo Ren'in kılıcı",
+      "Kara Kılıç (Darksaber)",
+      "Ahsoka'nın beyaz kılıçları",
+      "Luke Skywalker'ın yeşil kılıcı"
+    ],
+    "options_en": [
+      "Kylo Ren's crossguard saber",
+      "The Darksaber",
+      "Ahsoka's white sabers",
+      "Luke Skywalker's green saber"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tarre Vizsla tarafından yapılan Kara Kılıç, 2. ve 3. sezonların ana güç sembolüdür.",
+    "explanation_en": "The Darksaber is the ancient Mandalorian weapon wielded by Moff Gideon, Din Djarin, and Bo-Katan Kryze.",
+    "imageAsset": "assets/images/questions/show_042_q18.png",
+    "visualPrompt_en": "Sleek flat-edged black lightsaber blade glowing with a crisp white outer aura held above a dark metal hilt, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q19",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük sırt roketi (jetpack) ve 'Bunu sadece eğitimli olanlar kullanabilir' uyarısı, Armorer'ın 1. sezon finalinde Mando'ya verdiği hangi ekipmanı simgeler?",
+    "question_en": "Which piece of Mandalorian gear does the Armorer gift to Din Djarin in 'Chapter 8: Redemption,' telling him he has trained in the 'Rising Phoenix'?",
+    "options_tr": [
+      "Karanlık Mızrak",
+      "Alev Silahı",
+      "Beskar Sırt Roketi (Jetpack)",
+      "Razor Crest motoru"
+    ],
+    "options_en": [
+      "A Beskar Spear",
+      "A Wrist Flamethrower",
+      "A Beskar Jetpack",
+      "A Razor Crest thruster"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Armorer 'Rising Phoenix eğitimi aldın mı? Öyleyse bu seni tamamlayacak' diyerek Mando'ya jetpack verir.",
+    "explanation_en": "The Armorer asks if Mando trained in the Rising Phoenix, then completes his armor with a jetpack.",
+    "imageAsset": "assets/images/questions/show_042_q19.png",
+    "visualPrompt_en": "Brushed silver Beskar jetpack with dual thrusters resting on a stone forge anvil, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q20",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki minik yeşil kurbağa ve iki küçük tamir droidi, Tatooine'de Mando'nun gemisini tamir eden ve Grogu'ya bakıcılık yapan hangi neşeli mekanikçiyi simgeler?",
+    "question_en": "Which Tatooine mechanic—famous for her pit droids and affectionate babysitting of Grogu—does this hangar wrench and droid trio represent?",
+    "options_tr": [
+      "Omera",
+      "Cara Dune",
+      "Fennec Shand",
+      "Peli Motto (Amy Sedaris)"
+    ],
+    "options_en": [
+      "Omera",
+      "Cara Dune",
+      "Fennec Shand",
+      "Peli Motto (Amy Sedaris)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Amy Sedaris'in canlandırdığı Peli Motto, Mando'nun 'droidlerden nefret etmesini' sürekli tiye alır ve ona N-1 Starfighter'ı toplar.",
+    "explanation_en": "Amy Sedaris's Peli Motto runs Hangar 3-5 on Tatooine, teasing Mando about his hatred of droids.",
+    "imageAsset": "assets/images/questions/show_042_q20.png",
+    "visualPrompt_en": "Small orange pit droid holding a hydrospanner beside a dusty Naboo starfighter nosecone in a desert hangar, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q21",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 3. sezonda küçük Anzellan droid tamircilerinin Grogu onları kucaklamak için uzandığında bağırarak söylediği hangi komik repliği simgeler?",
+    "question_en": "In Season 3, what hilarious warning do the tiny Anzellan droidsmiths yell when Grogu tries to hug and squeeze one of them?",
+    "options_tr": [
+      "'Sıkıştırma yok! Kötü bebek!' ('No squeezie! Bad baby!')",
+      "'Bize Beskar ver!'",
+      "'Droidlere dokunma!'",
+      "'Yol budur!'"
+    ],
+    "options_en": [
+      "'No squeezie! Bad baby!'",
+      "'Give us Beskar!'",
+      "'Don't touch the droids!'",
+      "'This is the Way!'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Babu Frik ile aynı türden olan Anzellan tamircinin 'No squeezie! Bad baby!' tepkisi 3. sezonun en sevilen komik anlarındandır.",
+    "explanation_en": "The tiny Anzellan yells 'No squeezie!' and 'Bad baby!' as Din tries to pull Grogu away.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_042_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated high-pitched squeaky creature voice protesting playfully."
+  },
+  {
+    "id": "show_042_q22",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Din Djarin'in bilekliğinden fırlayan ve tek seferde birden fazla hedefi kilitlenip vuran o minik ölümcül silahı simgeler; bu silahın adı nedir?",
+    "question_en": "What is the name of the tiny guided wrist-launched munitions forged from Beskar that emit a distinctive whistling sound before striking multiple targets?",
+    "options_tr": [
+      "Beskar Darts",
+      "Whistling Birds (Islık Çalan Kuşlar)",
+      "Mando Missiles",
+      "Seeker Bolts"
+    ],
+    "options_en": [
+      "Beskar Darts",
+      "Whistling Birds",
+      "Mando Missiles",
+      "Seeker Bolts"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Armorer, Mando'nun Mudhorn mührünü reddettiği fazla Beskar ile ona Whistling Birds döver.",
+    "explanation_en": "The Armorer forges Whistling Birds from the excess Beskar Mando brings in Chapter 3.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_042_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated rapid high-pitched whistling darts followed by tiny crisp pops."
+  },
+  {
+    "id": "show_042_q23",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Chapter 15: The Believer' bölümünde Din Djarin, Grogu'nun koordinatlarını alabilmek için İmparatorluk yemekhanesinde kaskını çıkarmak zorunda kalınca Migs Mayfield (Bill Burr) ona neden 'Yüzünü hiç görmedim' der?",
+    "question_en": "In Season 2's 'The Believer,' after Din Djarin removes his helmet at the Imperial terminal to save Grogu, why does Migs Mayfield tell him 'I never saw your face'?",
+    "options_tr": [
+      "Kaskı karanlıkta görmediği için",
+      "Gözleri kamaştığı için",
+      "Mando'nun kuralını çiğnediği için duyduğu suçluluğu hafifletip aralarındaki dayanışmayı göstermek için",
+      "İmparatorluk kamerasını kapattığı için"
+    ],
+    "options_en": [
+      "Because it was too dark",
+      "Because his eyes were blinded",
+      "To honor Mando's sacrifice and ease his guilt over breaking his Creed to save Grogu",
+      "Because he deleted the camera footage"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bölüm boyunca Mando'nun kurallarıyla dalga geçen Mayfield, sonunda kendi travmasını aşarak Mando'nun sırrını korur.",
+    "explanation_en": "After teasing Mando's helmet rule all episode, Mayfield respects his sacrifice and vows he never saw his face.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q24",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Aynı yemekhane sahnesinde Migs Mayfield, İmparatorluk subayı Valin Hess'i neden aniden vurup öldürür?",
+    "question_en": "In that same mess hall scene in 'The Believer,' why does Migs Mayfield suddenly shoot Imperial officer Valin Hess?",
+    "options_tr": [
+      "Para anlaşması bozulduğu için",
+      "Hess kaskını çıkarmasını istediği için",
+      "Yeni Cumhuriyet askerleri geldiği için",
+      "Hess'in 'Operation Cinder' sırasında Burnin Konn'da ölen binlerce asker ve sivil için 'Küçük bir fedakarlıktı' diyerek övünmesi üzerine"
+    ],
+    "options_en": [
+      "Because a payment fell through",
+      "Because Hess asked him to remove his helmet",
+      "Because New Republic troops arrived",
+      "Because Hess dismisses the thousands of troops and civilians killed at Burnin Konn in Operation Cinder as a 'small sacrifice'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mayfield'ın 'O ölenler için iyi miydi?' diye sorup ardından Hess'i vurması karakterin en güçlü dramatik anıdır.",
+    "explanation_en": "Hess's callous praise of Operation Cinder's destruction of Burnin Konn pushes Mayfield to shoot him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q25",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1. sezonun 'Chapter 8: Redemption' bölümünde, Moff Gideon dışarıdan seslendiğinde Din Djarin'in çocukluğundan beri duymadığı gerçek adını söylemesi neden şoke edicidir?",
+    "question_en": "In 'Chapter 8: Redemption,' when Moff Gideon calls out 'Din Djarin' from outside, why is Mando shocked?",
+    "options_tr": [
+      "Çocukluğundan beri gerçek adını kimsenin söylemediğini ve Gideon'ın Mandalorya tarihini bildiğini anladığı için",
+      "Adının Luke olduğunu sandığı için",
+      "Gideon'ın babası olduğunu düşündüğü için",
+      "Ödül listesinde adının silindiğini sandığı için"
+    ],
+    "options_en": [
+      "He hasn't heard his birth name spoken since he was a child, proving Gideon knows his past",
+      "He thought his name was Luke",
+      "He thought Gideon was his father",
+      "He thought his bounty file was erased"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bu sahnede Cara Dune 'Mandaloryalı bir ırk değildir' der, Mando ise 'Bir inançtır (It's a Creed)' diye tamamlar.",
+    "explanation_en": "Mando admits he hasn't heard his name since childhood, leading to the line: 'Mandalorian isn't a race. It's a Creed.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q26",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Chapter 11: The Heiress' bölümünde Bo-Katan Kryze ve ekibi kasklarını çıkardığında Din Djarin onları neden sahtekarlıkla suçlar; Bo-Katan ise onun grubunu nasıl tanımlar?",
+    "question_en": "In 'The Heiress,' when Bo-Katan Kryze and her team remove their helmets, what does Bo-Katan call Din Djarin's sect?",
+    "options_tr": [
+      "'Death Watch'un son üyeleri",
+      "'Children of the Watch' (Nöbetin Çocukları—eski yolu yeniden kurmaya çalışan köktenci bir tarikat)",
+      "'Yeni Cumhuriyet avcıları",
+      "'Beskar Muhafızları'"
+    ],
+    "options_en": [
+      "'The last of Death Watch'",
+      "'Children of the Watch' (a cult of religious zealots who broke away from Mandalorian society)",
+      "'New Republic hunters'",
+      "'The Beskar Guard'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Böylece kask çıkarmama kuralının tüm Mandaloryalılara değil, Din'in yetiştiği 'Children of the Watch' grubuna özgü olduğu ortaya çıkar.",
+    "explanation_en": "Bo-Katan reveals that the strict no-helmet-removal rule belongs to the 'Children of the Watch' sect.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q27",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezon finalinde Moff Gideon'ın kendi gizli üssünde üretmeye çalıştığı klon ordusunun temel özelliği neydi?",
+    "question_en": "In Season 3, what was Moff Gideon trying to create with his secret cloning project on Mandalore?",
+    "options_tr": [
+      "Yeni Ölüm Yıldızı mühendisleri",
+      "Milyonlarca IG-11 droidi",
+      "Kendisi gibi Beskar zırhlı ve Güç'e duyarlı (Force-sensitive) klonlar",
+      "Dev Krayt ejderhaları"
+    ],
+    "options_en": [
+      "New Death Star engineers",
+      "Millions of IG-11 droids",
+      "Force-sensitive clones of himself",
+      "Giant Krayt dragons"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dr. Pershing'in Grogu'dan aldığı 'M-count' (midi-chlorian) kan örnekleri, Gideon'ın Güç kullanabilen klonlar yaratma planının parçasıydı.",
+    "explanation_en": "Gideon sought Grogu's high M-count blood to engineer Force-sensitive clones of himself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q28",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dizinin görsel efektlerinde devrim yaratan ve dev 360 derece LED ekranlarla oyuncuları sanal setin içine koyan Industrial Light & Magic teknolojisinin adı nedir?",
+    "question_en": "What is the name of the revolutionary 360-degree LED video wall virtual production technology developed by ILM for The Mandalorian?",
+    "options_tr": [
+      "Skywalker Engine",
+      "HoloDeck",
+      "BlueScreen Pro",
+      "StageCraft (Volume)"
+    ],
+    "options_en": [
+      "Skywalker Engine",
+      "HoloDeck",
+      "BlueScreen Pro",
+      "StageCraft (the Volume)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Epic Games'in Unreal Engine altyapısıyla çalışan StageCraft, oyunculara gerçek zamanlı ışık yansıması (özellikle parlak Beskar zırhında) sağlamıştır.",
+    "explanation_en": "StageCraft renders real-time Unreal Engine environments on a 360-degree LED 'Volume,' giving authentic reflections on Mando's armor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q29",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki alevler içindeki 'Razor Crest' enkazı, 2. sezonun 'Chapter 14: The Tragedy' bölümünde hangi iki önemli sonucun doğduğu savaşı simgeler?",
+    "question_en": "In Season 2's 'Chapter 14: The Tragedy,' what happens right after Moff Gideon's cruiser destroys the Razor Crest?",
+    "options_tr": [
+      "Dark Troopers Grogu'yu kaçırır; Boba Fett ise zırhındaki zincir kodunu (chain code) gösterip geminin enkazında Mando'ya borçlanır",
+      "Luke Skywalker gemiyi tamir eder",
+      "Cara Dune Mandalorya'ya gider",
+      "Bo-Katan Darksaber'ı alır"
+    ],
+    "options_en": [
+      "Dark Troopers kidnap Grogu, and Boba Fett shows his chain code and pledges to help rescue him",
+      "Luke Skywalker repairs the ship",
+      "Cara Dune leaves for Mandalore",
+      "Bo-Katan claims the Darksaber"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Razor Crest'in enkazından yalnızca Grogu'nun sevdiği gümüş top ve Beskar mızrak sağ çıkar.",
+    "explanation_en": "Only Grogu's metal ball and the Beskar spear survive the Razor Crest's destruction, while Dark Troopers capture Grogu.",
+    "imageAsset": "assets/images/questions/show_042_q29.png",
+    "visualPrompt_en": "Charred metallic starship wreckage in rocky desert hills beside a single gleaming silver spear and tiny metal sphere, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q30",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sarı/turuncu N-1 Starfighter motoru ve şeffaf cam kubbe, Mando'nun Razor Crest yok olduktan sonra 3. sezonda kullandığı yeni gemiyi simgeler; bu gemiyi kiminle toplar?",
+    "question_en": "With whom does Din Djarin rebuild this sleek modified Naboo N-1 Starfighter after losing the Razor Crest?",
+    "options_tr": [
+      "Nevarro'da Greef Karga ile",
+      "Tatooine'de Peli Motto ile",
+      "Coruscant'ta Dr. Pershing ile",
+      "Corvus'ta Ahsoka Tano ile"
+    ],
+    "options_en": [
+      "With Greef Karga on Nevarro",
+      "With Peli Motto on Tatooine",
+      "With Dr. Pershing on Coruscant",
+      "With Ahsoka Tano on Corvus"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Eski R2 droid yuvası Grogu için şeffaf bir cam baloncuğa dönüştürülen Naboo N-1 Starfighter, Mando'nun yeni gemisi olur.",
+    "explanation_en": "Peli Motto helps Mando rebuild an old Naboo N-1 Starfighter with a custom bubble cockpit for Grogu.",
+    "imageAsset": "assets/images/questions/show_042_q30.png",
+    "visualPrompt_en": "Sleek chrome-and-yellow Naboo N-1 starfighter silhouette with a small clear bubble canopy behind the main cockpit, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q31",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 'Chapter 8: Redemption' bölümünde IG-11'in lav tünelinin çıkışındaki Stormtrooper'lara doğru yürürken söylediği fedakarlık repliğini simgeler; IG-11 neden kendini feda eder?",
+    "question_en": "In 'Chapter 8: Redemption,' why does IG-11 insist on walking through the lava river to self-destruct against the Stormtroopers?",
+    "options_tr": [
+      "Mando'dan intikam almak için",
+      "Bataryası bittiği için",
+      "Üretici protokolü gereği ele geçirilemeyeceğini ve ancak Grogu güvende olursa görevinin tamamlanacağını söyleyerek",
+      "Moff Gideon onu hacklediği için"
+    ],
+    "options_en": [
+      "To take revenge on Mando",
+      "Because his battery died",
+      "Because his manufacturer's protocol forbids capture, and saving the Child fulfills his new secondary command",
+      "Because Gideon hacked him"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mando 'Üzgün değilim' dediğinde IG-11 'Evet öylesin, ben bakıcı droidim, sesini analiz ettim' diyerek lavlara yürür.",
+    "explanation_en": "IG-11 tells an emotional Mando 'I have never been alive' and detonates himself to clear the lava tunnel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_042_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated slow heavy metallic footsteps wading through bubbling lava."
+  },
+  {
+    "id": "show_042_q32",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezondan 2. sezona kadar Grogu'nun ne zaman sıkılsa çıkardığı o sevimli mırıltıyı simgeler; 2. sezonun 'Chapter 10: The Passenger' bölümünde Grogu bu sesi çıkarırken gizlice ne yiyip durur?",
+    "question_en": "In Season 2's 'Chapter 10: The Passenger,' what forbidden cargo does Grogu keep sneaking and swallowing while traveling on the Razor Crest?",
+    "options_tr": [
+      "Jawa hurdalarını",
+      "Blue Macarons kurabiyelerini",
+      "Kemik suyunu",
+      "Kurbağa Hanım'ın (Frog Lady) son nesil döllenmemiş yumurtalarını"
+    ],
+    "options_en": [
+      "Jawa scrap",
+      "Blue Macarons",
+      "Bone broth",
+      "Frog Lady's last surviving eggs"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mando'nun defalarca 'Hayır!' demesine rağmen Grogu kavanozdaki Kurbağa Hanım yumurtalarını tek tek yutar.",
+    "explanation_en": "Despite Mando's constant scolding, Grogu keeps snacking on the Frog Lady's precious eggs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_042_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated adorable baby-like soft cooing sound followed by a quick gulp."
+  },
+  {
+    "id": "show_042_q33",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Jon Favreau'nun The Mandalorian ve Grogu dinamiğini yaratırken en çok etkilendiği, bir samuray savaşçı ile küçük oğlunu anlatan klasik Japon mangası/serisi hangisidir?",
+    "question_en": "Which classic Japanese manga about a lone samurai warrior and his young son did Jon Favreau cite as a major influence on Mando and Grogu?",
+    "options_tr": [
+      "Lone Wolf and Cub",
+      "Vagabond",
+      "Berserk",
+      "Rurouni Kenshin"
+    ],
+    "options_en": [
+      "Lone Wolf and Cub",
+      "Vagabond",
+      "Berserk",
+      "Rurouni Kenshin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Favreau, 'Disney Gallery: The Mandalorian'da Lone Wolf and Cub etkisini açıkça paylaşmıştır.",
+    "explanation_en": "Jon Favreau acknowledged Lone Wolf and Cub as a direct inspiration in 'Disney Gallery: The Mandalorian.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q34",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Chapter 13: The Jedi' bölümünün sonunda Ahsoka Tano, düşmanı Morgan Elsbeth'in boğazına ışın kılıcını dayayıp kimin yerini sorar?",
+    "question_en": "At the end of 'Chapter 13: The Jedi,' after defeating Morgan Elsbeth, whom does Ahsoka Tano demand the location of?",
+    "options_tr": [
+      "İmparator Palpatine",
+      "Büyük Amiral Thrawn (Grand Admiral Thrawn)",
+      "Moff Gideon",
+      "Boba Fett"
+    ],
+    "options_en": [
+      "Emperor Palpatine",
+      "Grand Admiral Thrawn",
+      "Moff Gideon",
+      "Boba Fett"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ahsoka'nın 'Ustan nerede? Büyük Amiral Thrawn nerede?' sorusu kendi spin-off dizisi Ahsoka'nın temelini atar.",
+    "explanation_en": "Ahsoka asks Morgan Elsbeth, 'Where is your master? Where is Grand Admiral Thrawn?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q35",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "3. sezonun sonunda Din Djarin, Grogu'yu resmen evlat edinip onun eğitimine başladığında Armorer'ın söylediği yeni unvanı ne olur?",
+    "question_en": "At the end of Season 3, when Din Djarin formally adopts Grogu as his apprentice, what full Mandalorian name is Grogu given?",
+    "options_tr": [
+      "Grogu Kryze",
+      "Grogu Vizsla",
+      "Din Grogu",
+      "Din Djarin Jr."
+    ],
+    "options_en": [
+      "Grogu Kryze",
+      "Grogu Vizsla",
+      "Din Grogu",
+      "Din Djarin Jr."
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Artık bir çırak (apprentice) olan Grogu, Din Djarin'in soyadını alarak 'Din Grogu' olur ve Nevarro'daki kulübeye yerleşirler.",
+    "explanation_en": "Grogu is formally adopted as Din Djarin's apprentice under the name Din Grogu.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q36",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Başlangıçta 4. sezon olarak yazılan senaryolar, Lucasfilm'in strateji değişikliğiyle sinemaya taşınınca Mayıs 2026'da vizyona girmesi planlanan devam filminin adı ne oldu?",
+    "question_en": "After Lucasfilm pivoted away from a fourth season to continue the story on the big screen, what is the title of the 2026 feature film?",
+    "options_tr": [
+      "The New Republic",
+      "Heir to the Empire",
+      "The Way of Mandalore",
+      "The Mandalorian and Grogu"
+    ],
+    "options_en": [
+      "The New Republic",
+      "Heir to the Empire",
+      "The Way of Mandalore",
+      "The Mandalorian and Grogu"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jon Favreau'nun yönettiği 'The Mandalorian and Grogu' filmi dizinin sinema devamı olarak geliştirilmiştir.",
+    "explanation_en": "Jon Favreau directed 'The Mandalorian and Grogu' as a theatrical continuation of the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q37",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1. sezonun 'Chapter 6: The Prisoner' bölümünde Mando kaskını hiç çıkarmayınca Bill Burr'ün oynadığı Migs Mayfield onunla nasıl dalga geçer?",
+    "question_en": "In 'Chapter 6: The Prisoner,' how does Migs Mayfield mock Din Djarin for refusing to take off his helmet?",
+    "options_tr": [
+      "'Belki de bir Gungan'dır. Bu yüzden mi yüzünü göstermek istemiyorsun?'",
+      "'Belki de kafası yoktur.'",
+      "'Belki de bir Jawa'dır.'",
+      "'Belki de klon askeridir.'"
+    ],
+    "options_en": [
+      "'Maybe he's a Gungan. Is that why yousa don't wanna show your face?'",
+      "'Maybe he has no head.'",
+      "'Maybe he's a Jawa.'",
+      "'Maybe he's a clone trooper.'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mayfield, Jar Jar Binks'in türü olan Gungan taklidi yaparak ('yousa') Mando'yu kızdırmaya çalışır.",
+    "explanation_en": "Mayfield jokes that Mando might be a Gungan hiding his face.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q38",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Bounty Tracking Fob' (ödül izleme cihazı) ve Beskar külçe damgası, 1. sezonun 'Chapter 3: The Sin' bölümünde Paz Vizsla'nın Mando'ya öfkelenmesine neden olan hangi damgayı simgeler?",
+    "question_en": "In 'Chapter 3: The Sin,' why does Paz Vizsla angrily confront Din Djarin over the Beskar bars he brings to the covert?",
+    "options_tr": [
+      "Külçeler sahte çıktığı için",
+      "Külçelerin üzerinde Galaktik İmparatorluk amblemi bulunduğu ve 'Büyük Arınma' ganimeti oldukları için",
+      "Grogu'yu sakladığı için",
+      "Ödülünü paylaşmadığı için"
+    ],
+    "options_en": [
+      "Because the bars were fake",
+      "Because the Beskar bars bear the Imperial crest—spoils of the Great Purge",
+      "Because he hid Grogu",
+      "Because he didn't share his bounty"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Paz Vizsla İmparatorluk mühürlü Beskar'ı görünce Mando'yu korkaklıkla suçlar; Armorer ise ikisini 'This is the Way' diyerek ayırır.",
+    "explanation_en": "Paz Vizsla fumes that the Beskar was cast in an Imperial smelter during the Great Purge before the Armorer intervenes.",
+    "imageAsset": "assets/images/questions/show_042_q38.png",
+    "visualPrompt_en": "Brushed silver Beskar metal ingot bar stamped with an Imperial gear-like emblem beside a small blinking tracking fob, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_042_q39",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Chapter 1: The Mandalorian' bölümünün sonunda Din Djarin'in 'Hayır, onu canlı getireceğiz' diyerek IG-11'i tek atışla vurduğu anı simgeler; Mando'nun bu karanlık kararı almasındaki ilk etken neydi?",
+    "question_en": "At the end of Chapter 1, why does Din Djarin shoot IG-11 to save the 50-year-old green infant?",
+    "options_tr": [
+      "Greef Karga'nın telsizden emir vermesi",
+      "Bebeğin ona Beskar vermesi",
+      "IG-11'in 'varlık imha edilecek' emriyle bebeğe silah doğrultup ateş etmek üzere olması",
+      "IG-11'in gemisini çalması"
+    ],
+    "options_en": [
+      "Greef Karga orders him to",
+      "The baby gives him Beskar",
+      "IG-11 aims his blaster to terminate the Child under his commission's orders",
+      "IG-11 tries to steal his ship"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mando, kendi çocukluğundaki yetim kalma travmasının da etkisiyle bebeği infaz edilmekten kurtarır.",
+    "explanation_en": "When IG-11 insists the asset must be terminated and aims at the baby, Mando blasts the droid.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_042_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated crisp sci-fi blaster shot followed by a heavy metallic thud."
+  },
+  {
+    "id": "show_042_q40",
+    "showId": "show_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 3. sezonun 'Chapter 20: The Foundling' bölümünde Bo-Katan Kryze'ın Armorer'a 'Eğer Mandalore'un Yaşayan Suları'nın altında gerçek bir tane gördüğümü söylesem ne derdin?' diye sorduğu sahneyi simgeler; Bo-Katan ne görmüştür?",
+    "question_en": "In Season 3's 'The Foundling,' what legendary creature does Bo-Katan Kryze tell the Armorer she saw alive beneath the Living Waters?",
+    "options_tr": [
+      "Zillo Canavarı",
+      "Krayt Ejderhası",
+      "Purrgil (Uzay Balinası)",
+      "Efsanevi Mythosaur"
+    ],
+    "options_en": [
+      "A Zillo Beast",
+      "A Krayt Dragon",
+      "A Purrgil",
+      "A real Mythosaur"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mandaloryalıların kafatası ambleminin kaynağı olan efsanevi Mythosaur'un hala hayatta olduğu ortaya çıkar.",
+    "explanation_en": "Bo-Katan reveals she saw a real Mythosaur beneath the Living Waters, though the Armorer initially takes it as a spiritual vision.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_042_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated deep underwater rumble and distant primordial beast groan."
+  }
+]

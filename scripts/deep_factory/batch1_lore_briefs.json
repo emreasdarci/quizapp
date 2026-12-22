@@ -1,0 +1,1526 @@
+{
+  "quotas": {
+    "perTarget": 40,
+    "difficulty": {
+      "1": 10,
+      "2": 12,
+      "3": 10,
+      "4": 8
+    },
+    "type": {
+      "text": 24,
+      "image_clue": 8,
+      "audio_clue": 8
+    }
+  },
+  "confidenceLegend": {
+    "high": "doğrulanmış genel bilgi",
+    "verify_before_writing": "yazmadan önce kaynakla doğrula; emin olunamazsa soruyu üretme"
+  },
+  "targets": [
+    {
+      "targetId": "tr_005",
+      "scope": "single_show",
+      "showId": "tr_005",
+      "title": "Leyla ile Mecnun",
+      "collections": [
+        "turkish_tv_series"
+      ],
+      "genres": [
+        "comedy",
+        "fantasy",
+        "drama"
+      ],
+      "rules": "single_show: asla hangi dizi/film diye sorma.",
+      "topics": [
+        {
+          "topicId": "tr_005_t01",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Mecnun ile Leyla'nın hikâyesinin başlangıcı",
+          "verifiedFact": "Aynı hastanede doğan iki bebek yan yana yatırılır ve beşik kertmesi yapılır.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t02",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Mecnun'un soyadı ve oyuncu",
+          "verifiedFact": "Mecnun Çınar (Ali Atay).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t03",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Dizinin geçtiği mahalle",
+          "verifiedFact": "Kireçburnu.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t04",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "İskender Çınar'ın mesleği",
+          "verifiedFact": "Taksi şoförü (Ahmet Mümtaz Taylan).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t05",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "İsmail Abi'nin hayali",
+          "verifiedFact": "Babasının gemisinin gelmesini bekler (Serkan Keskin).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t06",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Mahallenin bakkalı",
+          "verifiedFact": "Erdal Bakkal (Cengiz Bozkurt).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t07",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Mecnun'un rüyalarına giren karakter",
+          "verifiedFact": "Ak Sakallı Dede (Köksal Engür).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t08",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Yavuz Hırsız'ın kendini tanıtışı",
+          "verifiedFact": "Kendini hırsız değil \"performans sanatçısı\" olarak görür (Osman Sonant).",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t09",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Dizinin senaristi",
+          "verifiedFact": "Burak Aksak.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t10",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Dizinin ilk yayın kanalı ve yılı",
+          "verifiedFact": "TRT 1, 9 Şubat 2011.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t11",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Leyla Yılmaz'ı oynayan oyuncu",
+          "verifiedFact": "Ezgi Asaroğlu.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t12",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Mecnun'un üniversite sorunu",
+          "verifiedFact": "Matematik sınavlarında takılır.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t13",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Dizinin ana yönetmeni",
+          "verifiedFact": "Onur Ünlü (başlıca yönetmenlerden).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t14",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Exxen devam sezonları",
+          "verifiedFact": "2021-2023 arasında Exxen'de yeni sezonlar yayınlandı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t15",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Sedef karakteri",
+          "verifiedFact": "Zeynep Çamcı oyunculuğunda.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t16",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Şirin karakteri oyuncusu",
+          "verifiedFact": "Müge Boz.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t17",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Erdal Bakkal'ın soyadı/replik",
+          "verifiedFact": "Şimbilli — repliği doğrulanmalı.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t18",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Pakize Çınar rolü",
+          "verifiedFact": "Mecnun'un annesi.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t19",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Dizideki gerçeküstü/absürt unsurlar",
+          "verifiedFact": "Fantastik ve felsefi unsurlarla harmanlanan absürt komedi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t20",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Nurten karakteri",
+          "verifiedFact": "Erdal Bakkal'ın eşi (Nalan Kuruçim).",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t21",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Kaan karakteri",
+          "verifiedFact": "Mahalleden çocuk (Ege Tanman).",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t22",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Metin Yılmaz",
+          "verifiedFact": "Leyla Yılmaz'ın babası (İştar Gökseven).",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t23",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Sevim Yılmaz",
+          "verifiedFact": "Leyla'nın annesi (Ayşe Selen).",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t24",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Toplam bölüm sayısı",
+          "verifiedFact": "TRT 1'de 104; Exxen ile 144 bölüme ulaşır.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t25",
+          "type": "image_clue",
+          "difficulty": 1,
+          "assignedTo": "visual-director",
+          "topic": "Mahalle bakkalı dükkânı",
+          "verifiedFact": "Erdal Bakkal'ın dükkânı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t26",
+          "type": "image_clue",
+          "difficulty": 1,
+          "assignedTo": "visual-director",
+          "topic": "Sarı taksi",
+          "verifiedFact": "İskender'in taksisi.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t27",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "İsmail Abi sahilde gemi bekliyor",
+          "verifiedFact": "İsmail'in deniz kenarı bekleyişi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t28",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Ak Sakallı Dede",
+          "verifiedFact": "Beyaz sakallı dede.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "tr_005_t29",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Yavuz Hırsız maskeli hırsız silüeti",
+          "verifiedFact": "Yavuz Hırsız.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t30",
+          "type": "image_clue",
+          "difficulty": 3,
+          "assignedTo": "visual-director",
+          "topic": "Pizza kutusu ve kuryenin motosikleti",
+          "verifiedFact": "Sedef karakteri (pizza dağıtımcısı).",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t31",
+          "type": "image_clue",
+          "difficulty": 3,
+          "assignedTo": "visual-director",
+          "topic": "Mecnun'un matematik defteri",
+          "verifiedFact": "Üniversite sorunu.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t32",
+          "type": "image_clue",
+          "difficulty": 4,
+          "assignedTo": "visual-director",
+          "topic": "Kireçburnu sokak tabelası",
+          "verifiedFact": "Mahalle detayı.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t33",
+          "type": "audio_clue",
+          "difficulty": 1,
+          "assignedTo": "audio-director",
+          "topic": "Dizi jeneriği",
+          "verifiedFact": "Jenerik müziği.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t34",
+          "type": "audio_clue",
+          "difficulty": 1,
+          "assignedTo": "audio-director",
+          "topic": "İsmail Abi'nin repliği",
+          "verifiedFact": "\"Laappss\" benzeri — doğrulanmalı.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t35",
+          "type": "audio_clue",
+          "difficulty": 2,
+          "assignedTo": "audio-director",
+          "topic": "Erdal Bakkal repliği",
+          "verifiedFact": "\"Bakgalım ben, bakgal!\"",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t36",
+          "type": "audio_clue",
+          "difficulty": 2,
+          "assignedTo": "audio-director",
+          "topic": "Ak Sakallı Dede'nin sesi",
+          "verifiedFact": "Dede sesi.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t37",
+          "type": "audio_clue",
+          "difficulty": 3,
+          "assignedTo": "audio-director",
+          "topic": "Mecnun'un aşk itirafı repliği",
+          "verifiedFact": "Replik doğrulanmalı.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t38",
+          "type": "audio_clue",
+          "difficulty": 3,
+          "assignedTo": "audio-director",
+          "topic": "İskender'in taksi radyosu",
+          "verifiedFact": "Sahne doğrulanmalı.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t39",
+          "type": "audio_clue",
+          "difficulty": 4,
+          "assignedTo": "audio-director",
+          "topic": "Final sezon müziği",
+          "verifiedFact": "Doğrulanmalı.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "tr_005_t40",
+          "type": "audio_clue",
+          "difficulty": 4,
+          "assignedTo": "audio-director",
+          "topic": "Mahalle ortam sesi",
+          "verifiedFact": "Doğrulanmalı.",
+          "confidence": "verify_before_writing"
+        }
+      ]
+    },
+    {
+      "targetId": "show_001",
+      "scope": "single_show",
+      "showId": "show_001",
+      "title": "Breaking Bad",
+      "collections": [
+        "imdb_top_100_shows"
+      ],
+      "genres": [
+        "crime_thriller",
+        "drama"
+      ],
+      "rules": "single_show: asla hangi dizi/film diye sorma.",
+      "topics": [
+        {
+          "topicId": "show_001_t01",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Walter White hangi lisede ne öğretmenidir?",
+          "verifiedFact": "Walter White lise kimya öğretmenidir (pilot).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t02",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Walter White'ın metamfetamin dünyasındaki takma adı",
+          "verifiedFact": "Takma ad: Heisenberg.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t03",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Walter'ın pilot bölümde aldığı teşhis",
+          "verifiedFact": "Akciğer kanseri teşhisi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t04",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Walt'ın ürettiği ürünün ayırt edici rengi",
+          "verifiedFact": "Mavi renkli kristal; %99.1 saflık vurgusu.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t05",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Jesse Pinkman'ın Walt'ın ortağı olarak mesleği/rolü",
+          "verifiedFact": "Eski öğrencisi, ortağı ve dağıtımcı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t06",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Walt'ın kayınbiraderi Hank hangi kurumda çalışır?",
+          "verifiedFact": "Hank Schrader DEA ajanıdır.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t07",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Saul Goodman'ın mesleği",
+          "verifiedFact": "Avukat (Jimmy McGill alias Saul Goodman).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t08",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Gus Fring'in cephe işletmesi",
+          "verifiedFact": "Los Pollos Hermanos tavuk restoranı zinciri.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t09",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Walter Jr.'ın sağlık durumu ve takma adı",
+          "verifiedFact": "Serebral palsi; kendini \"Flynn\" diye tanıtır.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t10",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Skyler White'ın pilot sonrası işi/kara para aklama aracı",
+          "verifiedFact": "Skyler muhasebecidir; araba yıkama (A1A Car Wash) satın alınır.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t11",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Hank'in hobisi",
+          "verifiedFact": "Mineral toplamak ve kendi bira yapımı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t12",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Tuco Salamanca'nın Walt'ı götürdüğü yer",
+          "verifiedFact": "Tuco, Walt ve Jesse'yi çölde sığınağına/Tuco'nun amcası Hector'a götürür.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "show_001_t13",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Mike Ehrmantraut'un görevi",
+          "verifiedFact": "Gus'ın ve sonra Walt'ın \"fixer\"ı; eski polis.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t14",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "\"Fly\" bölümü (S3B10) tek mekan konsepti",
+          "verifiedFact": "Walt laboratuvarda bir sinek yüzünden saplantı yapar; bottle episode; Rian Johnson yönetti.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t15",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Gale Boetticher'ın Walt'a hediye kitabı",
+          "verifiedFact": "Walt Whitman \"Leaves of Grass\" (Çimen Yaprakları).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t16",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Hector Salamanca'nın iletişim yolu",
+          "verifiedFact": "Zil (bell) ile Mors/evet-hayır iletişimi; tekerlekli sandalye.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t17",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "S2 boyunca açılan \"Seven Thirty-Seven\" gibi bölüm başlıklarının bulmaca",
+          "verifiedFact": "S2 bölüm başlıkları (Seven Thirty-Seven, Down, Over, ABQ) bir cümle oluşturur: \"737 Down Over ABQ\".",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t18",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "\"Face/Off\" bölümünün sonu: Gus Fring'in akıbeti",
+          "verifiedFact": "Gus, Hector'un bombası patladığında ölür; yarı yüzü yok olur.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t19",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Walt'ın pizzayı çatıya atması",
+          "verifiedFact": "Skyler ile ayrılık sürecinde Walt pizzayı çatıya fırlatır (Seven Thirty-Seven?/\"Caballo sin Nombre\" sonrası) — bölüm doğrulanmalı.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "show_001_t20",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Todd Alquist'in ilk kez göründüğü iş",
+          "verifiedFact": "Vamonos Pest ile çalışır; tren soygunu bölümünde (\"Dead Freight\") çocuğu vurur.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t21",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Lydia'nın kahve/çay içeceğine konulan zehir",
+          "verifiedFact": "Walt, Lydia'nın Stevia paketine hint hintyağı bitkisinden ricin koyar.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t22",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Brock'ın zehirlenmesi",
+          "verifiedFact": "Jesse'nin sandığı gibi ricin değil; Walt'ın kullandığı Lily of the Valley (vadi zambağı) bitkisi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t23",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Gale'in Walt'a kitapta yazdığı ithaf",
+          "verifiedFact": "\"To the other W.W. It's an honor working with you. Yours, G.B.\"",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t24",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Hank'in son sözleri/son sahnesi",
+          "verifiedFact": "Hank, Jack ile pazarlıkta \"My name is ASAC Schrader, and you can go f--- yourself\" der.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t25",
+          "type": "image_clue",
+          "difficulty": 1,
+          "assignedTo": "visual-director",
+          "topic": "Sarı koruyucu tulum ve gaz maskesi görseli",
+          "verifiedFact": "Walt ve Jesse'nin laboratuvar kıyafeti.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t26",
+          "type": "image_clue",
+          "difficulty": 1,
+          "assignedTo": "visual-director",
+          "topic": "Los Pollos Hermanos logosu/tavuk karakteri",
+          "verifiedFact": "Gus Fring'in restoranı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t27",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Walter'ın siyah şapkası ve gözlüğü (Heisenberg)",
+          "verifiedFact": "Pork pie hat + gözlük.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t28",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Eski kamp karavanı (RV)",
+          "verifiedFact": "İlk laboratuvar karavanı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t29",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Pontiac Aztek",
+          "verifiedFact": "Walt'ın ilk arabası; ikonik Aztek.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t30",
+          "type": "image_clue",
+          "difficulty": 3,
+          "assignedTo": "visual-director",
+          "topic": "Pembe oyuncak ayı gözü (yüzen)",
+          "verifiedFact": "S2 boyunca havuzda yüzen pembe ayı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t31",
+          "type": "image_clue",
+          "difficulty": 3,
+          "assignedTo": "visual-director",
+          "topic": "Saul'ün ofisi: Anayasa bayrak dekoru",
+          "verifiedFact": "Saul'ün ofisinde Özgürlük Heykeli/kolonlu dekor.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "show_001_t32",
+          "type": "image_clue",
+          "difficulty": 4,
+          "assignedTo": "visual-director",
+          "topic": "Walt'ın ricin sigarası/ sigara paketi",
+          "verifiedFact": "Ricin saklanan sigara.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t33",
+          "type": "audio_clue",
+          "difficulty": 1,
+          "assignedTo": "audio-director",
+          "topic": "Ana jenerik müziği (Dave Porter)",
+          "verifiedFact": "Dizinin tema müziği.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t34",
+          "type": "audio_clue",
+          "difficulty": 1,
+          "assignedTo": "audio-director",
+          "topic": "\"Say my name.\" — \"Heisenberg.\" — \"You're goddamn right.\"",
+          "verifiedFact": "Walt/Declan sahnesi (Gray Matter? \"Say My Name\" S5E7).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t35",
+          "type": "audio_clue",
+          "difficulty": 2,
+          "assignedTo": "audio-director",
+          "topic": "Badfinger — Baby Blue",
+          "verifiedFact": "Final bölümü (Felina) sonu şarkısı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t36",
+          "type": "audio_clue",
+          "difficulty": 2,
+          "assignedTo": "audio-director",
+          "topic": "\"I am the one who knocks\" repliği",
+          "verifiedFact": "Walt'ın Skyler'a konuşması (S4E6 \"Cornered\").",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t37",
+          "type": "audio_clue",
+          "difficulty": 3,
+          "assignedTo": "audio-director",
+          "topic": "Peter Schilling — Major Tom (Coming Home) karaoke",
+          "verifiedFact": "Gale'in karaoke videosu.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t38",
+          "type": "audio_clue",
+          "difficulty": 3,
+          "assignedTo": "audio-director",
+          "topic": "Los Cuates de Sinaloa — Negro y Azul",
+          "verifiedFact": "Heisenberg hakkında narcocorrido; S5 finalinde.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t39",
+          "type": "audio_clue",
+          "difficulty": 4,
+          "assignedTo": "audio-director",
+          "topic": "Tommy James & the Shondells — Crystal Blue Persuasion",
+          "verifiedFact": "S5 montajında.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "show_001_t40",
+          "type": "audio_clue",
+          "difficulty": 4,
+          "assignedTo": "audio-director",
+          "topic": "Hector'un zil sesi",
+          "verifiedFact": "Zil sesi (Gus'a karşı).",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "targetId": "crt_023",
+      "scope": "single_show",
+      "showId": "crt_023",
+      "title": "SüngerBob KareŞort / SpongeBob SquarePants",
+      "collections": [
+        "nostalgic_cartoons"
+      ],
+      "genres": [
+        "comedy"
+      ],
+      "rules": "single_show: asla hangi dizi/film diye sorma.",
+      "topics": [
+        {
+          "topicId": "crt_023_t01",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "SüngerBob'un yaşadığı yer",
+          "verifiedFact": "Ananas evi, Bikini Bottom.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t02",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "SüngerBob'un en iyi arkadaşı",
+          "verifiedFact": "Patrick Star.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t03",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "SüngerBob'un işi",
+          "verifiedFact": "Krusty Krab'de aşçı (Krabby Patty).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t04",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Squidward'ın çaldığı enstrüman",
+          "verifiedFact": "Klarnet.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t05",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "SüngerBob'un evcil hayvanı",
+          "verifiedFact": "Gary, miyavlayan salyangoz.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t06",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Krusty Krab'in sahibi",
+          "verifiedFact": "Bay Krabs (Mr. Krabs).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t07",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Plankton'ın restoranı ve bilgisayar eşi",
+          "verifiedFact": "Chum Bucket; eşi Karen.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t08",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Sandy Cheeks'in memleketi",
+          "verifiedFact": "Teksas; su altında hava dolu kubbede yaşar.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t09",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "SüngerBob'un sürücü kursu hocası",
+          "verifiedFact": "Bayan Puff (Mrs. Puff).",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t10",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Hayat kurtarıcı kahramanlar",
+          "verifiedFact": "Mermaid Man ve Barnacle Boy.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t11",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Krabby Patty gizli formülü",
+          "verifiedFact": "Bay Krabs'in kasasında saklı gizli formül.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t12",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Pearl'ün kimliği",
+          "verifiedFact": "Bay Krabs'in kızı, bir balina.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t13",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Hayalet gemi",
+          "verifiedFact": "Flying Dutchman.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t14",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "\"Band Geeks\" bölümünde Squidward'ın grubu",
+          "verifiedFact": "Squidward ve Bikini Bottom grubu final performansı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t15",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "\"Pizza Delivery\"",
+          "verifiedFact": "Squidward ve SüngerBob pizza teslimatı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t16",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "\"Pickles\"",
+          "verifiedFact": "Bay Krabs'ın salatalık turşusu bölümü.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t17",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "\"Rock Bottom\"",
+          "verifiedFact": "SüngerBob otobüsle Rock Bottom'a gider.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t18",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "\"Krusty Krab Training Video\"",
+          "verifiedFact": "SüngerBob eğitim videosu bölümü.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t19",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Dizi yaratıcısı",
+          "verifiedFact": "Stephen Hillenburg.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t20",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "İlk yayın tarihi",
+          "verifiedFact": "1 Mayıs 1999, Nickelodeon.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t21",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Dizinin ilk bölümü",
+          "verifiedFact": "\"Help Wanted\".",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t22",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "\"Sweet Victory\" şarkısı",
+          "verifiedFact": "Band Geeks' bölümünde David Glen Eisley.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t23",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Painty the Pirate",
+          "verifiedFact": "Jenerik anlatıcısı Pat Pinney.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "crt_023_t24",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Bubble Bass",
+          "verifiedFact": "Bay Krabs'ın şikayetçi müşterisi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t25",
+          "type": "image_clue",
+          "difficulty": 1,
+          "assignedTo": "visual-director",
+          "topic": "Ananas ev",
+          "verifiedFact": "SüngerBob'un evi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t26",
+          "type": "image_clue",
+          "difficulty": 1,
+          "assignedTo": "visual-director",
+          "topic": "Krabby Patty burgeri",
+          "verifiedFact": "Hamburger.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t27",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Squidward'ın klarneti",
+          "verifiedFact": "Klarnet.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t28",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Plankton'ın Chum Bucket",
+          "verifiedFact": "Restoran.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t29",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Patrick'in taşı",
+          "verifiedFact": "Taş evi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t30",
+          "type": "image_clue",
+          "difficulty": 3,
+          "assignedTo": "visual-director",
+          "topic": "Sandy'nin kubbe evi",
+          "verifiedFact": "Treedome.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t31",
+          "type": "image_clue",
+          "difficulty": 3,
+          "assignedTo": "visual-director",
+          "topic": "Gary'nin kabuğu",
+          "verifiedFact": "Salyangoz.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t32",
+          "type": "image_clue",
+          "difficulty": 4,
+          "assignedTo": "visual-director",
+          "topic": "Krusty Krab kasası",
+          "verifiedFact": "Gizli formül.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "crt_023_t33",
+          "type": "audio_clue",
+          "difficulty": 1,
+          "assignedTo": "audio-director",
+          "topic": "Jenerik şarkısı",
+          "verifiedFact": "\"Who lives in a pineapple under the sea?\"",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t34",
+          "type": "audio_clue",
+          "difficulty": 1,
+          "assignedTo": "audio-director",
+          "topic": "SüngerBob'un gülüşü",
+          "verifiedFact": "Sünger kahkaha.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t35",
+          "type": "audio_clue",
+          "difficulty": 2,
+          "assignedTo": "audio-director",
+          "topic": "Gary'nin miyavlaması",
+          "verifiedFact": "Miyav.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t36",
+          "type": "audio_clue",
+          "difficulty": 2,
+          "assignedTo": "audio-director",
+          "topic": "Squidward'ın klarnet çalması",
+          "verifiedFact": "Klarnet sesi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t37",
+          "type": "audio_clue",
+          "difficulty": 3,
+          "assignedTo": "audio-director",
+          "topic": "Sweet Victory",
+          "verifiedFact": "Band Geeks'ten.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t38",
+          "type": "audio_clue",
+          "difficulty": 3,
+          "assignedTo": "audio-director",
+          "topic": "F.U.N. Song",
+          "verifiedFact": "Plankton şarkısı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t39",
+          "type": "audio_clue",
+          "difficulty": 4,
+          "assignedTo": "audio-director",
+          "topic": "Campfire Song Song",
+          "verifiedFact": "Kamp şarkısı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "crt_023_t40",
+          "type": "audio_clue",
+          "difficulty": 4,
+          "assignedTo": "audio-director",
+          "topic": "Goofy Goober Rock",
+          "verifiedFact": "Şarkı.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "targetId": "cat_nostalgic_cartoons",
+      "scope": "category_pool",
+      "showId": "cat_nostalgic_cartoons",
+      "title": "90ler & Nostaljik Çizgi Filmler",
+      "collections": [
+        "nostalgic_cartoons"
+      ],
+      "genres": [
+        "comedy",
+        "fantasy"
+      ],
+      "rules": "category_pool: 3-4 sn jenerik/karakter sesi/obje ile hangi çizgi film sorularını öne çıkar.",
+      "topics": [
+        {
+          "topicId": "cat_nostalgic_t01",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Tom ve Jerry",
+          "verifiedFact": "Kedi-fare ikilisi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t02",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Pokémon: başlangıç Pokémon'u",
+          "verifiedFact": "Ash'in Pikachu'su.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t03",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Şirinler'in kötü büyücüsü",
+          "verifiedFact": "Gargamel.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t04",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Garfield sevdiği yemek",
+          "verifiedFact": "Lazanya.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t05",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Scooby-Doo'nun yemeği",
+          "verifiedFact": "Scooby Snacks.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t06",
+          "type": "text",
+          "difficulty": 1,
+          "assignedTo": "text-writer",
+          "topic": "Pembe Panter",
+          "verifiedFact": "Pembe panter.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t07",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Dexter'ın Laboratuvarı",
+          "verifiedFact": "Dexter ve kız kardeşi Dee Dee.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t08",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Powerpuff Girls",
+          "verifiedFact": "Çiçek, Kabarcık, Cıvıl.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "cat_nostalgic_t09",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Johnny Bravo",
+          "verifiedFact": "Johnny Bravo kıyafeti.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t10",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Kaptan Tsubasa",
+          "verifiedFact": "Futbol çizgi filmi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t11",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Ninja Kaplumbağalar",
+          "verifiedFact": "Leonardo, Donatello, Michelangelo, Raphael.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t12",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Pinky ve Brain",
+          "verifiedFact": "Dünyayı ele geçirme planı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t13",
+          "type": "text",
+          "difficulty": 2,
+          "assignedTo": "text-writer",
+          "topic": "Rugrats",
+          "verifiedFact": "Tommy Pickles.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t14",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Cow and Chicken",
+          "verifiedFact": "İnek ve Tavuk.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t15",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Ed, Edd n Eddy",
+          "verifiedFact": "Üç çocuk, jawbreaker.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t16",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Courage the Cowardly Dog",
+          "verifiedFact": "Cesur Köpek.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t17",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Hey Arnold!",
+          "verifiedFact": "Arnold.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t18",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Animaniacs",
+          "verifiedFact": "Warner kardeşler.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t19",
+          "type": "text",
+          "difficulty": 3,
+          "assignedTo": "text-writer",
+          "topic": "Captain Planet",
+          "verifiedFact": "Gezegenin kahramanı.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t20",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Johnny Test benzeri doğrulanmalı",
+          "verifiedFact": "Doğrulama gerekir.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "cat_nostalgic_t21",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Ren & Stimpy",
+          "verifiedFact": "Çizgi film.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t22",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Rocko's Modern Life",
+          "verifiedFact": "Rocko.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t23",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Dragon Ball Z",
+          "verifiedFact": "Goku.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t24",
+          "type": "text",
+          "difficulty": 4,
+          "assignedTo": "text-writer",
+          "topic": "Sailor Moon",
+          "verifiedFact": "Usagi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t25",
+          "type": "image_clue",
+          "difficulty": 1,
+          "assignedTo": "visual-director",
+          "topic": "Pikachu silueti",
+          "verifiedFact": "Pokémon.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t26",
+          "type": "image_clue",
+          "difficulty": 1,
+          "assignedTo": "visual-director",
+          "topic": "Tom ve Jerry eşyası",
+          "verifiedFact": "Peynir ve fare deliği.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t27",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Scooby-Doo Mystery Machine",
+          "verifiedFact": "Minibüs.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t28",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Garfield",
+          "verifiedFact": "Turuncu kedi.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t29",
+          "type": "image_clue",
+          "difficulty": 2,
+          "assignedTo": "visual-director",
+          "topic": "Dexter laboratuvarı",
+          "verifiedFact": "Lab.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t30",
+          "type": "image_clue",
+          "difficulty": 3,
+          "assignedTo": "visual-director",
+          "topic": "Cow and Chicken",
+          "verifiedFact": "Silüet.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t31",
+          "type": "image_clue",
+          "difficulty": 3,
+          "assignedTo": "visual-director",
+          "topic": "Ed Edd n Eddy",
+          "verifiedFact": "Jawbreaker.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t32",
+          "type": "image_clue",
+          "difficulty": 4,
+          "assignedTo": "visual-director",
+          "topic": "Courage'ın pembe başı",
+          "verifiedFact": "Köpek.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t33",
+          "type": "audio_clue",
+          "difficulty": 1,
+          "assignedTo": "audio-director",
+          "topic": "Pokémon jeneriği",
+          "verifiedFact": "\"Gotta catch 'em all\".",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t34",
+          "type": "audio_clue",
+          "difficulty": 1,
+          "assignedTo": "audio-director",
+          "topic": "Tom ve Jerry",
+          "verifiedFact": "Müzik.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t35",
+          "type": "audio_clue",
+          "difficulty": 2,
+          "assignedTo": "audio-director",
+          "topic": "Scooby-Doo havlaması",
+          "verifiedFact": "Ses.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t36",
+          "type": "audio_clue",
+          "difficulty": 2,
+          "assignedTo": "audio-director",
+          "topic": "Pembe Panter teması",
+          "verifiedFact": "Henry Mancini.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t37",
+          "type": "audio_clue",
+          "difficulty": 3,
+          "assignedTo": "audio-director",
+          "topic": "Dexter'ın Laboratuvarı",
+          "verifiedFact": "Replik/ses.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t38",
+          "type": "audio_clue",
+          "difficulty": 3,
+          "assignedTo": "audio-director",
+          "topic": "Powerpuff Girls jeneriği",
+          "verifiedFact": "Ses.",
+          "confidence": "high"
+        },
+        {
+          "topicId": "cat_nostalgic_t39",
+          "type": "audio_clue",
+          "difficulty": 4,
+          "assignedTo": "audio-director",
+          "topic": "Cow and Chicken sesi",
+          "verifiedFact": "Ses.",
+          "confidence": "verify_before_writing"
+        },
+        {
+          "topicId": "cat_nostalgic_t40",
+          "type": "audio_clue",
+          "difficulty": 4,
+          "assignedTo": "audio-director",
+          "topic": "Captain Planet jeneriği",
+          "verifiedFact": "Ses.",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

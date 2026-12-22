@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_030_q01",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ruhların Kaçışı (Spirited Away, 2001) filminin yazarı ve yönetmeni kimdir?",
+    "question_en": "Who wrote and directed Spirited Away (2001)?",
+    "options_tr": [
+      "Isao Takahata",
+      "Makoto Shinkai",
+      "Hayao Miyazaki",
+      "Satoshi Kon"
+    ],
+    "options_en": [
+      "Isao Takahata",
+      "Makoto Shinkai",
+      "Hayao Miyazaki",
+      "Satoshi Kon"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Spirited Away, Hayao Miyazaki tarafından yazılıp yönetilmiştir.",
+    "explanation_en": "Spirited Away was written and directed by Hayao Miyazaki.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q02",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Spirited Away hangi ünlü Japon animasyon stüdyosu tarafından yapılmıştır?",
+    "question_en": "Which famous Japanese animation studio produced Spirited Away?",
+    "options_tr": [
+      "Toei Animation",
+      "Madhouse",
+      "Kyoto Animation",
+      "Studio Ghibli"
+    ],
+    "options_en": [
+      "Toei Animation",
+      "Madhouse",
+      "Kyoto Animation",
+      "Studio Ghibli"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Studio Ghibli yapımıdır.",
+    "explanation_en": "The film was animated by Studio Ghibli.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q03",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin 10 yaşındaki ana karakteri Chihiro Ogino'ya hamamda çalışırken Yubaba hangi yeni adı verir?",
+    "question_en": "What new name does Yubaba give 10-year-old Chihiro Ogino when she signs the work contract?",
+    "options_tr": [
+      "Sen",
+      "Rin",
+      "Boh",
+      "Haku"
+    ],
+    "options_en": [
+      "Sen",
+      "Rin",
+      "Boh",
+      "Haku"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yubaba, Chihiro'nun adındaki ikinci kanjiyi alarak onu 'Sen' (Bin) olarak yeniden adlandırır.",
+    "explanation_en": "Yubaba takes away the second kanji in Chihiro's name, renaming her Sen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q04",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ruhlar dünyasındaki hamamda Chihiro'nun anne ve babası yemek yedikten sonra hangi hayvana dönüşürler?",
+    "question_en": "Into what animals are Chihiro's parents transformed after eating food in the spirit world?",
+    "options_tr": [
+      "Kurbağa",
+      "Domuz",
+      "Fare",
+      "Kuş"
+    ],
+    "options_en": [
+      "Frogs",
+      "Pigs",
+      "Mice",
+      "Birds"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Chihiro'nun anne ve babası, açgözlülükle yemekleri yedikten sonra cadı Yubaba tarafından domuza dönüştürülür.",
+    "explanation_en": "Chihiro's parents are transformed into pigs by the witch Yubaba after eating the food.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q05",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Spirited Away filminin müziklerini hangi ünlü besteci bestelemiştir?",
+    "question_en": "Who composed the music for Spirited Away?",
+    "options_tr": [
+      "Ryuichi Sakamoto",
+      "Michio Mamiya",
+      "Joe Hisaishi",
+      "Yoko Kanno"
+    ],
+    "options_en": [
+      "Ryuichi Sakamoto",
+      "Michio Mamiya",
+      "Joe Hisaishi",
+      "Yoko Kanno"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin müzikleri Hayao Miyazaki'nin daimi işbirlikçisi Joe Hisaishi tarafından bestelenmiştir.",
+    "explanation_en": "The score was composed by Joe Hisaishi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q06",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Spirited Away, 75. Akademi Ödülleri'nde hangi kategoride Oscar kazanmıştır?",
+    "question_en": "Which Oscar did Spirited Away win at the 75th Academy Awards?",
+    "options_tr": [
+      "En İyi Yabancı Dilde Film",
+      "En İyi Sanat Yönetimi",
+      "En İyi Özgün Müzik",
+      "En İyi Animasyon Filmi"
+    ],
+    "options_en": [
+      "Best Foreign Language Film",
+      "Best Art Direction",
+      "Best Original Score",
+      "Best Animated Feature"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Spirited Away, En İyi Animasyon Filmi Oscar'ını kazanan ilk elle çizilmiş ve İngilizce olmayan animasyon filmidir.",
+    "explanation_en": "Spirited Away became the first hand-drawn, non-English-language animated film to win the Academy Award for Best Animated Feature.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q07",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Spirited Away, 2002 Berlin Uluslararası Film Festivali'nde hangi büyük ödülü paylaşmıştır?",
+    "question_en": "Which top prize did Spirited Away co-win at the 2002 Berlin International Film Festival?",
+    "options_tr": [
+      "Altın Ayı (Golden Bear)",
+      "Altın Palmiye",
+      "Altın Aslan",
+      "Gümüş Ayı"
+    ],
+    "options_en": [
+      "Golden Bear",
+      "Palme d'Or",
+      "Golden Lion",
+      "Silver Bear"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, 2002 Berlin Film Festivali'nde 'Bloody Sunday' ile birlikte Altın Ayı ödülünü kazanmıştır.",
+    "explanation_en": "Spirited Away was a co-recipient of the Golden Bear at the 2002 Berlin International Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q08",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Chihiro'ya hamamda yardım eden ve gerçekte bir nehir ruhu olan gizemli çocuk kimdir?",
+    "question_en": "Who is the mysterious boy who helps Chihiro at the bathhouse and is actually a river spirit?",
+    "options_tr": [
+      "Kamaji",
+      "Haku",
+      "Boh",
+      "Aogaeru"
+    ],
+    "options_en": [
+      "Kamaji",
+      "Haku",
+      "Boh",
+      "Aogaeru"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Haku, aslında Kohaku Nehri'nin ruhu (Nigihayami Kohakunushi) olan bir ejderhadır.",
+    "explanation_en": "Haku is actually a dragon and the spirit of the Kohaku River.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q09",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Chihiro'nun hamama davet ettiği, altın üreten ve başlangıçta konuşmayan maskeli ruhun adı nedir?",
+    "question_en": "What is the name of the silent masked spirit Chihiro invites into the bathhouse who produces gold?",
+    "options_tr": [
+      "Nehir Ruhu",
+      "Turp Ruhu",
+      "Yüzsüz (No-Face / Kaonashi)",
+      "Kamaji"
+    ],
+    "options_en": [
+      "River Spirit",
+      "Radish Spirit",
+      "No-Face (Kaonashi)",
+      "Kamaji"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzsüz (Kaonashi / No-Face), Chihiro'nun içeri davet ettiği sessiz ruh karakteridir.",
+    "explanation_en": "No-Face (Kaonashi) is the silent spirit Chihiro invites inside, believing him to be a customer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q10",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Hamamı yöneten cadı Yubaba'nın ikiz kız kardeşinin adı nedir?",
+    "question_en": "What is the name of Yubaba's twin sister?",
+    "options_tr": [
+      "Lin",
+      "Yūko",
+      "Chichiyaku",
+      "Zeniba"
+    ],
+    "options_en": [
+      "Lin",
+      "Yūko",
+      "Chichiyaku",
+      "Zeniba"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yubaba'nın ikiz kız kardeşinin adı Zeniba'dır ('para ninesi' anlamına gelir).",
+    "explanation_en": "Yubaba's twin sister is Zeniba.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q11",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Spirited Away'in Japonca orijinal adı olan 'Sen to Chihiro no Kamikakushi' kelimesindeki 'kamikakushi' ne anlama gelir?",
+    "question_en": "What does 'kamikakushi' in the Japanese title 'Sen to Chihiro no Kamikakushi' literally mean?",
+    "options_tr": [
+      "Tanrılar tarafından saklanmak / ruhlar tarafından kaçırılmak",
+      "Ejderha uçuşu",
+      "Altın hamam",
+      "Kayıp nehir"
+    ],
+    "options_en": [
+      "Hidden by gods / spirited away",
+      "Flight of the dragon",
+      "Golden bathhouse",
+      "Lost river"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kamikakushi, Japon folklorunda kelimenin tam anlamıyla 'tanrılar tarafından saklanmış' demektir.",
+    "explanation_en": "Kamikakushi literally means 'hidden by gods' in Japanese folklore.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q12",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hamamın kazan dairesini yöneten çok kollu yōkai ruhunun adı nedir?",
+    "question_en": "What is the name of the bathhouse's boiler-man yōkai spirit?",
+    "options_tr": [
+      "Aniyaku",
+      "Kamaji",
+      "Aogaeru",
+      "Oshira-sama"
+    ],
+    "options_en": [
+      "Aniyaku",
+      "Kamaji",
+      "Aogaeru",
+      "Oshira-sama"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kazan dairesinin yaşlı yöneticisi Kamaji'dir ('kazan dedesi').",
+    "explanation_en": "The bathhouse's boiler-man is Kamaji.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q13",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yubaba, insanları nasıl kontrolü altında tutar?",
+    "question_en": "How does Yubaba control people who work for her?",
+    "options_tr": [
+      "Onları zehirleyerek",
+      "Altınla rüşvet vererek",
+      "Gerçek isimlerini ellerinden alarak",
+      "Ayaklarına zincir vurarak"
+    ],
+    "options_en": [
+      "By poisoning them",
+      "By bribing them with gold",
+      "By taking their real names",
+      "By chaining their feet"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Haku, Yubaba'nın insanların isimlerini çalarak onları kontrol ettiğini; gerçek adını tamamen unutursa Chihiro'nun asla dönemeyeceğini açıklar.",
+    "explanation_en": "Haku explains that Yubaba controls people by taking their names; if Chihiro forgets hers completely, she can never leave.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q14",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chihiro'nun hamamdaki ilk müşterisi olan kirli nehir ruhu, temizlendikten sonra ona teşekkür olarak ne verir?",
+    "question_en": "What does the polluted river spirit give Chihiro as a token of gratitude after she cleans him?",
+    "options_tr": [
+      "Bir altın sikke",
+      "Sihirli bir saç tokası",
+      "Bir tren bileti",
+      "Sihirli bir kusturucu köfte/hamur topu (emetic dumpling)"
+    ],
+    "options_en": [
+      "A gold coin",
+      "A magic hairband",
+      "A train ticket",
+      "A magic emetic dumpling"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Temizlenen nehir ruhu, Chihiro'ya sihirli bir kusturucu hamur topu (emetic dumpling) verir.",
+    "explanation_en": "After she cleans him, the river spirit gives Chihiro a magic emetic dumpling.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q15",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Haku, Zeniba'dan ne çaldığı için ölümcül bir lanete maruz kalır?",
+    "question_en": "What does Haku steal from Zeniba that carries a deadly curse?",
+    "options_tr": [
+      "Sihirli bir altın mühür (golden seal)",
+      "Altın bir taç",
+      "Bir ejderha pulu",
+      "Uçan bir süpürge"
+    ],
+    "options_en": [
+      "A magic golden seal",
+      "A gold crown",
+      "A dragon scale",
+      "A flying broom"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Haku, Zeniba'nın ölümcül lanet taşıyan sihirli altın mührünü çalmıştır.",
+    "explanation_en": "Haku has stolen a magic golden seal from Zeniba that carries a deadly curse.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q16",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Zeniba, Yubaba'nın dev bebeği Boh'u neye dönüştürür?",
+    "question_en": "Into what creature does Zeniba transform Yubaba's baby, Boh?",
+    "options_tr": [
+      "Kurbağaya",
+      "Fareye",
+      "Kuşa",
+      "Kediye"
+    ],
+    "options_en": [
+      "A frog",
+      "A mouse",
+      "A bird",
+      "A cat"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Zeniba, Boh'u küçük bir fareye dönüştürür ve yerine sahte bir kopyasını bırakır.",
+    "explanation_en": "Zeniba turns Yubaba's son, Boh, into a mouse and creates a false copy of him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q17",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chihiro, Yüzsüz ve fareye dönüşen Boh, Zeniba'yı görmeye gitmek için nasıl yolculuk yaparlar?",
+    "question_en": "How do Chihiro, No-Face, and Boh travel to see Zeniba?",
+    "options_tr": [
+      "Ejderha sırtında uçarak",
+      "Kayıkla kürek çekerek",
+      "Kamaji'nin verdiği tren biletleriyle su üzerindeki trenle",
+      "Yürüyerek"
+    ],
+    "options_en": [
+      "Flying on a dragon",
+      "Rowing a boat",
+      "Using train tickets from Kamaji on the train across the water",
+      "On foot"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kamaji'nin verdiği biletlerle su üzerindeki efsanevi tren yolculuğunu yaparlar.",
+    "explanation_en": "They travel using train tickets from Kamaji on the iconic train over the water.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q18",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chihiro, uçuş sırasında Haku'nun gerçek kimliğini nasıl hatırlar?",
+    "question_en": "How does Chihiro discover Haku's true identity mid-flight?",
+    "options_tr": [
+      "Yubaba söylediği için",
+      "Müfrü inceleyerek",
+      "Zeniba'nın kitabından okuyarak",
+      "Yıllar önce Kohaku Nehri'ne düştüğünde onu kıyıya çıkaranın Haku olduğunu hatırlayarak"
+    ],
+    "options_en": [
+      "Yubaba tells her",
+      "Inspecting the seal",
+      "Reading Zeniba's book",
+      "She recalls falling into the Kohaku River years earlier and being washed safely ashore"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Chihiro, küçükken Kohaku Nehri'ne düştüğünü ve nehrin kendisini güvenle kıyıya çıkardığını hatırlar; Haku'nun Kohaku Nehri'nin ruhu olduğunu bilmesiyle Haku hafızasını geri kazanır.",
+    "explanation_en": "Chihiro recalls falling into the Kohaku River years earlier and guesses Haku is the river's spirit, restoring his memory.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q19",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Yubaba, Chihiro'yu serbest bırakmak için ona nasıl bir son sınav uygular?",
+    "question_en": "What final test does Yubaba give Chihiro to earn her parents' freedom?",
+    "options_tr": [
+      "Bir grup domuzun içinden anne ve babasını seçmesini ister",
+      "Altınları saymasını ister",
+      "Hamamı tek başına temizlemesini ister",
+      "Adını tersten yazmasını ister"
+    ],
+    "options_en": [
+      "Identify her parents among a group of pigs",
+      "Count the gold",
+      "Clean the bathhouse alone",
+      "Write her name backwards"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yubaba bir grup domuz arasından anne ve babasını bulmasını ister; Chihiro ise hiçbirinin anne ve babası olmadığını doğru bilerek sınavı geçer.",
+    "explanation_en": "Yubaba asks her to identify her parents among a group of pigs; Chihiro correctly answers that none of them are her parents.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q20",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Zeniba, Chihiro'ya veda ederken ona ne hediye eder?",
+    "question_en": "What does Zeniba make and give to Chihiro as a farewell gift?",
+    "options_tr": [
+      "Bir altın sikke",
+      "Sihirli ve koruyucu bir saç tokası/bandı (hairband)",
+      "Bir tren bileti",
+      "Bir kitap"
+    ],
+    "options_en": [
+      "A gold coin",
+      "A magical protective hairband",
+      "A train ticket",
+      "A book"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Zeniba, arkadaşlarının dokuduğu sihirli ve koruyucu bir saç bandını Chihiro'ya hediye eder.",
+    "explanation_en": "Zeniba makes Chihiro a magical protective hairband.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q21",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Japonya'da 2001 yılında vizyona giren Spirited Away, gişede 19 yıl boyunca hangi rekoru elinde tutmuştur?",
+    "question_en": "Which record did Spirited Away hold in Japan for 19 years until 2020?",
+    "options_tr": [
+      "En uzun animasyon filmi",
+      "En çok izlenen çocuk filmi",
+      "Japonya tarihinin en yüksek hasılat yapan filmi (¥31.68 milyar)",
+      "En pahalı animasyon"
+    ],
+    "options_en": [
+      "Longest animated film",
+      "Most watched children's film",
+      "Highest-grossing film in Japanese history (¥31.68 billion)",
+      "Most expensive animation"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, ¥31.68 milyar hasılatla 19 yıl boyunca Japonya tarihinin en çok hasılat yapan filmi olmuş, 2020'de Demon Slayer tarafından geçilmiştir.",
+    "explanation_en": "It became the highest-grossing film in Japanese history (¥31.68 billion), holding the record for 19 years until Demon Slayer in 2020.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q22",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Spirited Away dünya genelinde gişede yaklaşık ne kadar hasılat elde etmiştir?",
+    "question_en": "Approximately how much did Spirited Away gross worldwide?",
+    "options_tr": [
+      "150 milyon dolar",
+      "250 milyon dolar",
+      "550 milyon dolar",
+      "396 milyon dolar"
+    ],
+    "options_en": [
+      "$150 million",
+      "$250 million",
+      "$550 million",
+      "$396 million"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film dünya çapında yaklaşık 396 milyon ABD doları hasılat elde etmiştir.",
+    "explanation_en": "Spirited Away grossed US$396 million at the worldwide box office.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q23",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Hayao Miyazaki, Chihiro karakterini oluştururken gerçek hayatta kimden ilham almıştır?",
+    "question_en": "Who inspired Hayao Miyazaki when creating the character of Chihiro?",
+    "options_tr": [
+      "Yapımcı arkadaşı Seiji Okuda'nın her yaz evine ziyarete gelen 10 yaşındaki kızından",
+      "Kendi kızından",
+      "Bir okul öğretmeninden",
+      "Ünlü bir ses sanatçısından"
+    ],
+    "options_en": [
+      "The 10-year-old daughter of his associate producer friend Seiji Okuda",
+      "His own daughter",
+      "A schoolteacher",
+      "A famous voice actress"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Miyazaki, senaryoyu her yaz evine gelen arkadaşı Seiji Okuda'nın 10 yaşındaki kızına dayanarak yazmıştır.",
+    "explanation_en": "Miyazaki based the film on the ten-year-old daughter of his friend Seiji Okuda, the film's associate producer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q24",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Spirited Away'in İngilizce uyarlamasının baş yapımcılığını üstlenip Disney'i dağıtım haklarını almaya ikna eden Pixar/Disney yöneticisi kimdir?",
+    "question_en": "Who convinced Walt Disney Studios to buy the North American distribution rights and served as executive producer of the English dub?",
+    "options_tr": [
+      "Pete Docter",
+      "John Lasseter",
+      "Brad Bird",
+      "Andrew Stanton"
+    ],
+    "options_en": [
+      "Pete Docter",
+      "John Lasseter",
+      "Brad Bird",
+      "Andrew Stanton"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Miyazaki'nin hayranı ve dostu John Lasseter, Disney'i hakları almaya ikna etmiş ve İngilizce dublajın baş yapımcılığını üstlenmiştir.",
+    "explanation_en": "John Lasseter, a fan and friend of Miyazaki, convinced Disney to buy the rights and served as executive producer of the English dub.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q25",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin Japonca seslendirme kadrosunda Chihiro ve Haku'yu kimler seslendirmiştir?",
+    "question_en": "Who voiced Chihiro and Haku in the original Japanese cast?",
+    "options_tr": [
+      "Ayano Shiraishi ve Tsutomu Tatsumi",
+      "Mari Natsuki ve Bunta Sugawara",
+      "Rumi Hiiragi ve Miyu Irino",
+      "Yoomi Tamai ve Ryunosuke Kamiki"
+    ],
+    "options_en": [
+      "Ayano Shiraishi and Tsutomu Tatsumi",
+      "Mari Natsuki and Bunta Sugawara",
+      "Rumi Hiiragi and Miyu Irino",
+      "Yoomi Tamai and Ryunosuke Kamiki"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Japonca versiyonda Chihiro'yu Rumi Hiiragi, Haku'yu ise Miyu Irino seslendirmiştir.",
+    "explanation_en": "In the Japanese voice cast, Rumi Hiiragi voiced Chihiro and Miyu Irino voiced Haku.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q26",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "İngilizce dublajda Yubaba ve Zeniba'yı seslendiren ve 2008'de vefat etmeden önceki son film rolünü oynayan oyuncu kimdir?",
+    "question_en": "Who voiced both Yubaba and Zeniba in the English dub in her final film role?",
+    "options_tr": [
+      "Susan Egan",
+      "Tara Strong",
+      "Lauren Holly",
+      "Suzanne Pleshette"
+    ],
+    "options_en": [
+      "Susan Egan",
+      "Tara Strong",
+      "Lauren Holly",
+      "Suzanne Pleshette"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Suzanne Pleshette, 2008'deki vefatından önceki son film rolünde Yubaba ve Zeniba'yı seslendirmiştir.",
+    "explanation_en": "Suzanne Pleshette voiced Yubaba and Zeniba in the English dub, her final film role before her death in 2008.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q27",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Spirited Away'deki hamam mekanı, Hayao Miyazaki'nin çocukluğundaki hangi anısından ilham almıştır?",
+    "question_en": "What childhood memory inspired the bathhouse setting in Spirited Away?",
+    "options_tr": [
+      "Memleketindeki bir hamamda küvetin yanındaki küçük kapının arkasında ne olduğunu hep merak etmesi",
+      "Bir tapınak festivali",
+      "Bir tren yolculuğu",
+      "Bir balıkçı köyü"
+    ],
+    "options_en": [
+      "A bathhouse in his hometown where he was always curious about what was behind a small door next to a bathtub",
+      "A temple festival",
+      "A train journey",
+      "A fishing village"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Miyazaki, memleketindeki hamamda küvetin yanındaki küçük kapının ardında ne olduğunu hep merak ettiğini ve bunun filme ilham verdiğini söylemiştir.",
+    "explanation_en": "Miyazaki was inspired by a bathhouse in his hometown, where he was always curious about what was behind a small door next to a bathtub.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q28",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "No-Face'in (Yüzsüz) Chihiro'yu kovaladığı veya kosplay yapıldığı meme, Know Your Meme'de hangi yıl popülerleşen fotoğraflara dayanmaktadır?",
+    "question_en": "The 'No Face Chasing Chihiro' meme originated from cosplay photos tweeted by students in which year?",
+    "options_tr": [
+      "2005",
+      "2016",
+      "2010",
+      "2021"
+    ],
+    "options_en": [
+      "2005",
+      "2016",
+      "2010",
+      "2021"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Meme, 3 Ekim 2016'da Japonya'daki bir okul festivalinde No-Face ve Chihiro cosplayi yapan öğrencilerin Twitter'da paylaşılan fotoğraflarından doğmuştur.",
+    "explanation_en": "The meme originated from photos of students cosplaying No Face and Chihiro tweeted on October 3, 2016.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q29",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hamamda Chihiro'ya rehberlik eden ve ona yardım eden kadın çalışanın adı nedir?",
+    "question_en": "What is the name of the female bathhouse worker who helps and guides Chihiro?",
+    "options_tr": [
+      "Yūko",
+      "Zeniba",
+      "Lin",
+      "Aogaeru"
+    ],
+    "options_en": [
+      "Yūko",
+      "Zeniba",
+      "Lin",
+      "Aogaeru"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lin (Rin), hamamda Chihiro'yu Yubaba'ya götüren ve ona destek olan çalışandır.",
+    "explanation_en": "Lin (Rin) takes Chihiro to Yubaba and helps her throughout her stay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q30",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chihiro, Zeniba'nın evinden ayrılırken Yüzsüz (No-Face) ne yapmaya karar verir?",
+    "question_en": "What does No-Face decide to do when Chihiro leaves Zeniba's house?",
+    "options_tr": [
+      "Hamama geri dönmeye",
+      "Nehre atlamaya",
+      "Chihiro ile insan dünyasına gitmeye",
+      "Zeniba'nın yanında kalmaya"
+    ],
+    "options_en": [
+      "Return to the bathhouse",
+      "Jump into the river",
+      "Go to the human world with Chihiro",
+      "Stay with Zeniba"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzsüz, Zeniba'nın yanında kalmaya karar verir; Haku ise ejderha formunda Chihiro ve Boh'u geri uçurur.",
+    "explanation_en": "No-Face decides to stay with Zeniba, while Haku flies Chihiro and Boh back.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q31",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Spirited Away'in kurgusunu kim yapmıştır?",
+    "question_en": "Who edited Spirited Away?",
+    "options_tr": [
+      "Takeshi Seyama",
+      "Hayao Miyazaki",
+      "Toshio Suzuki",
+      "Atsushi Okui"
+    ],
+    "options_en": [
+      "Takeshi Seyama",
+      "Hayao Miyazaki",
+      "Toshio Suzuki",
+      "Atsushi Okui"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin kurgusu Takeshi Seyama tarafından yapılmıştır.",
+    "explanation_en": "Spirited Away was edited by Takeshi Seyama.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q32",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin yapımcısı kimdir?",
+    "question_en": "Who produced Spirited Away?",
+    "options_tr": [
+      "Isao Takahata",
+      "Toshio Suzuki",
+      "Seiji Okuda",
+      "John Lasseter"
+    ],
+    "options_en": [
+      "Isao Takahata",
+      "Toshio Suzuki",
+      "Seiji Okuda",
+      "John Lasseter"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin yapımcılığını Studio Ghibli'den Toshio Suzuki üstlenmiştir.",
+    "explanation_en": "The film was produced by Toshio Suzuki.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q33",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Spirited Away'in Japonya'daki ilk vizyon tarihi nedir?",
+    "question_en": "When was Spirited Away released in Japan?",
+    "options_tr": [
+      "16 Nisan 1988",
+      "12 Ağustos 2002",
+      "20 Temmuz 2001",
+      "5 Mayıs 2000"
+    ],
+    "options_en": [
+      "April 16, 1988",
+      "August 12, 2002",
+      "July 20, 2001",
+      "May 5, 2000"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Japonya'da 20 Temmuz 2001'de vizyona girmiştir.",
+    "explanation_en": "Spirited Away was released in Japan on July 20, 2001.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q34",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Spirited Away'in süresi kaç dakikadır?",
+    "question_en": "What is the running time of Spirited Away?",
+    "options_tr": [
+      "89 dakika",
+      "108 dakika",
+      "145 dakika",
+      "124 dakika"
+    ],
+    "options_en": [
+      "89 minutes",
+      "108 minutes",
+      "145 minutes",
+      "124 minutes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin süresi 124 dakikadır.",
+    "explanation_en": "The running time of Spirited Away is 124 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q35",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yubaba'nın hamamdaki çalışanlarının sade Japon tarzı odalarına karşılık kendisinin Batılı tarzda giyinmesi ve Avrupa dekoru içinde yaşaması hangi temayı simgeler?",
+    "question_en": "What theme does Yubaba's Western dress and European décor—in contrast to her employees' minimalist Japanese quarters—symbolize?",
+    "options_tr": [
+      "Batı tüketimciliği ve kapitalizmin geleneksel Japon kültürü üzerindeki etkisini",
+      "Tarihi samuray geleneğini",
+      "Uzay çağını",
+      "Denizcilik tarihini"
+    ],
+    "options_en": [
+      "Western consumerism and capitalist influence on traditional Japanese culture",
+      "Samurai tradition",
+      "The space age",
+      "Maritime history"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Akademik yorumlarda Yubaba'nın Batılı tarzı ve isimleri değere indirgemesi, Batı tüketimciliği ve kapitalizmin etkisini simgeler.",
+    "explanation_en": "It symbolizes the effect of greed and Western consumerism/capitalism on traditional Japanese culture.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q36",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Spirited Away, Sight and Sound dergisinin 2022 'Tüm Zamanların En İyi 100 Filmi' anketinde kaçıncı sırada yer almıştır?",
+    "question_en": "At what rank did Spirited Away place in Sight and Sound's 2022 '100 Greatest Films of All Time' poll?",
+    "options_tr": [
+      "#25",
+      "#75",
+      "#50",
+      "#99"
+    ],
+    "options_en": [
+      "#25",
+      "#75",
+      "#50",
+      "#99"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 2022 Sight and Sound anketinde 75. sırada yer almıştır.",
+    "explanation_en": "Spirited Away placed #75 on Sight and Sound's 2022 '100 Greatest Films of All Time' poll.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q37",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzsüz, hamam çalışanlarını yuttuktan sonra onları nasıl geri çıkarır?",
+    "question_en": "How is No-Face forced to regurgitate the swallowed bathhouse workers?",
+    "options_tr": [
+      "Haku'nun ateşiyle",
+      "Yubaba'nın büyüsüyle",
+      "Chihiro'nun ona sihirli kusturucu hamur topunun kalanını yedirmesiyle",
+      "Tuzlu su içerek"
+    ],
+    "options_en": [
+      "By Haku's fire",
+      "By Yubaba's spell",
+      "Chihiro feeds him the rest of the magic emetic dumpling",
+      "Drinking salt water"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Chihiro, nehir ruhunun verdiği sihirli kusturucu hamur topunun kalanını Yüzsüz'e yedirerek çalışanları kurtarır.",
+    "explanation_en": "Chihiro confronts No-Face and feeds him the rest of the emetic dumpling, forcing him to regurgitate the workers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q38",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chihiro, Zeniba'ya doğru yola çıkmadan önce hamamın neresinde çalışan Haku'ya da aynı köfteden yedirip mührü ve sülüğü kusturur?",
+    "question_en": "Where do Chihiro and Haku fall when she feeds him part of the emetic dumpling?",
+    "options_tr": [
+      "Çatı katına",
+      "Yubaba'nın ofisine",
+      "Nehir kıyısına",
+      "Kazan dairesine (boiler room)"
+    ],
+    "options_en": [
+      "The attic",
+      "Yubaba's office",
+      "The riverbank",
+      "The boiler room"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Chihiro ve Haku kazan dairesine düşerler; Chihiro ona köftenin bir kısmını yedirince Haku mührü ve Yubaba'nın onu kontrol etmek için kullandığı sülüğü kusar.",
+    "explanation_en": "Chihiro and Haku fall into the boiler room, where she feeds him part of the dumpling, causing him to vomit up the seal and a slug.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q39",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin Japonca adındaki 'Sen' karakteri ne anlama gelir?",
+    "question_en": "What does 'Sen' (千) literally mean?",
+    "options_tr": [
+      "Bin (one thousand)",
+      "Yüz",
+      "Bir",
+      "Sonsuz"
+    ],
+    "options_en": [
+      "One thousand",
+      "One hundred",
+      "One",
+      "Infinite"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sen (千), kelimenin tam anlamıyla 'bin' (one thousand) anlamına gelir.",
+    "explanation_en": "Sen (千) literally means 'one thousand.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q40",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chihiro ile anne ve babasının ruhlar dünyasına girdiği yer filmin başında nasıl görünür?",
+    "question_en": "What does the spirit world initially appear to be when Chihiro and her parents enter the tunnel?",
+    "options_tr": [
+      "Büyük bir orman",
+      "Terk edilmiş bir tatil kasabası / tema parkı (abandoned resort town)",
+      "Buzul dağı",
+      "Modern bir gökdelen"
+    ],
+    "options_en": [
+      "A dense forest",
+      "An abandoned resort town",
+      "A glacial mountain",
+      "A modern skyscraper"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tünelin ötesinde terk edilmiş bir tatil kasabası gibi görünen bir yere çıkarlar.",
+    "explanation_en": "They arrive at what appears to be an abandoned resort town.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q41",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chihiro ve ailesinin yeni taşındıkları yere giderken yanlışlıkla girdikleri tünelin ötesindeki nehir neden geri dönemezler?",
+    "question_en": "Why can Chihiro and her parents not cross back over the riverbed after sunset?",
+    "options_tr": [
+      "Köprü yıkıldığı için",
+      "Kapı kilitlendiği için",
+      "Nehir sularla dolup taştığı (flooded) için",
+      "Haku izin vermediği için"
+    ],
+    "options_en": [
+      "The bridge collapsed",
+      "The gate is locked",
+      "The river is now flooded",
+      "Haku forbids it"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hava kararıp ruhlar ortaya çıkınca nehir sularla dolar ve Chihiro karşıya geçemez.",
+    "explanation_en": "Spirits begin to appear and Chihiro discovers she cannot cross the now-flooded river.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q42",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kamaji, Chihiro'ya doğrudan iş vermek yerine onu Yubaba'ya götürmesi için kimden yardım ister?",
+    "question_en": "Whom does Kamaji ask to bring Chihiro to Yubaba?",
+    "options_tr": [
+      "Haku'dan",
+      "Boh'tan",
+      "Aogaeru'dan",
+      "Lin'den (Rin)"
+    ],
+    "options_en": [
+      "Haku",
+      "Boh",
+      "Aogaeru",
+      "Lin (Rin)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kamaji, hamam çalışanı Lin'den Chihiro'yu Yubaba'nın yanına çıkarmasını ister.",
+    "explanation_en": "Kamaji asks a worker named Lin to bring Chihiro to Yubaba.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q43",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzsüz (No-Face), hamam çalışanlarına ne vererek karşılığında yiyecek talep eder?",
+    "question_en": "What does No-Face give the bathhouse workers in exchange for food?",
+    "options_tr": [
+      "Altın (gold)",
+      "Elmas",
+      "Sihirli taşlar",
+      "Tren biletleri"
+    ],
+    "options_en": [
+      "Gold",
+      "Diamonds",
+      "Magic stones",
+      "Train tickets"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüzsüz, çalışanlara altın dağıtarak yiyecek ister; ancak Chihiro altını reddeder.",
+    "explanation_en": "No-Face demands food from the bathhouse workers, giving them gold in exchange.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q44",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Haku'nun ejderha formundayken peşinden saldırıp yaralayan kağıttan varlıklar nelerdir?",
+    "question_en": "What attacks the dragon-form Haku in mid-air?",
+    "options_tr": [
+      "Ateş kuşları",
+      "Kağıt shikigami ruhları",
+      "Siyah gölgeler",
+      "Kurbağa askerler"
+    ],
+    "options_en": [
+      "Firebirds",
+      "Paper shikigami spirits",
+      "Black shadows",
+      "Frog soldiers"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Chihiro, kağıttan yapılmış shikigami ruhlarının ejderha formundaki Haku'ya saldırdığını görür.",
+    "explanation_en": "Chihiro sees paper shikigami spirits attacking a dragon and recognizes it as Haku.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q45",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chihiro, Yubaba'nın çatı katına giderken sırtına gizlice yapışan kağıt shikigami kime dönüşür?",
+    "question_en": "Who does the stowaway paper shikigami shapeshift into upstairs?",
+    "options_tr": [
+      "Kamaji'ye",
+      "Nehir ruhuna",
+      "Yubaba'nın ikiz kız kardeşi Zeniba'ya",
+      "Chihiro'nun annesine"
+    ],
+    "options_en": [
+      "Kamaji",
+      "The River Spirit",
+      "Yubaba's twin sister Zeniba",
+      "Chihiro's mother"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Chihiro'nun sırtına gizlenen shikigami, Yubaba'nın ikiz kız kardeşi Zeniba'ya dönüşür.",
+    "explanation_en": "A shikigami that stowed away on her back shapeshifts into Yubaba's twin sister Zeniba.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q46",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chihiro, Haku'nun kustuğu ve Yubaba'nın onu kontrol etmek için kullandığı şeyi ne yapar?",
+    "question_en": "What does Chihiro do to the slug Haku vomits up?",
+    "options_tr": [
+      "Kutuya koyar",
+      "Kazana atar",
+      "Zeniba'ya verir",
+      "Ezip öldürür"
+    ],
+    "options_en": [
+      "Puts it in a box",
+      "Throws it in the boiler",
+      "Gives it to Zeniba",
+      "Kills it (squashes it)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Chihiro, Haku'nun kustuğu mührü alır ve sülüğü ezerek öldürür.",
+    "explanation_en": "She feeds him part of the emetic dumpling, causing him to vomit up the seal and a slug, which Chihiro kills.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q47",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Haku'nun tam ruh adı (Kohaku Nehri'nin ruhu olarak) nedir?",
+    "question_en": "What is Haku's full spirit name as the Spirit of the Kohaku River?",
+    "options_tr": [
+      "Nigihayami Kohakunushi",
+      "Kamajii",
+      "Kaonashi",
+      "Oshira-sama"
+    ],
+    "options_en": [
+      "Nigihayami Kohakunushi",
+      "Kamajii",
+      "Kaonashi",
+      "Oshira-sama"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Haku'nun gerçek adı 'Nigihayami Kohakunushi'dir.",
+    "explanation_en": "Haku's full spirit name is Nigihayami Kohakunushi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q48",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Spirited Away'in Japonya'daki bütçesi yaklaşık ne kadardı?",
+    "question_en": "What was the approximate budget of Spirited Away?",
+    "options_tr": [
+      "500 milyon yen",
+      "2 milyar yen (15 milyon ABD doları)",
+      "10 milyar yen",
+      "5 milyar yen"
+    ],
+    "options_en": [
+      "¥500 million",
+      "¥2 billion (US$15 million)",
+      "¥10 billion",
+      "¥5 billion"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin yapım bütçesi 2 milyar yen (yaklaşık 15 milyon dolar) idi.",
+    "explanation_en": "Spirited Away was produced on a budget of ¥2 billion (US$15 million).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q49",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "İngilizce dublajda Chihiro'yu ve Haku'yu kimler seslendirmiştir?",
+    "question_en": "Who voiced Chihiro and Haku in the English-dubbed version of Spirited Away?",
+    "options_tr": [
+      "Susan Egan ve David Ogden Stiers",
+      "Tara Strong ve John Ratzenberger",
+      "Daveigh Chase ve Jason Marsden",
+      "Lauren Holly ve Michael Chiklis"
+    ],
+    "options_en": [
+      "Susan Egan and David Ogden Stiers",
+      "Tara Strong and John Ratzenberger",
+      "Daveigh Chase and Jason Marsden",
+      "Lauren Holly and Michael Chiklis"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İngilizce dublajda Chihiro'yu Daveigh Chase, Haku'yu ise Jason Marsden seslendirmiştir.",
+    "explanation_en": "In the English dub, Daveigh Chase voiced Chihiro and Jason Marsden voiced Haku.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_030_q50",
+    "showId": "movie_030",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Spirited Away'in dağıtımını Japonya'da hangi şirket üstlenmiştir?",
+    "question_en": "Which company distributed Spirited Away in Japan?",
+    "options_tr": [
+      "Shochiku",
+      "Disney Japan",
+      "Kadokawa",
+      "Toho"
+    ],
+    "options_en": [
+      "Shochiku",
+      "Disney Japan",
+      "Kadokawa",
+      "Toho"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film Japonya'da Toho tarafından dağıtılmıştır.",
+    "explanation_en": "Spirited Away was distributed in Japan by Toho.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_025_q01",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yeşil Yol (The Green Mile, 1999) filminin yönetmeni ve senaristi kimdir?",
+    "question_en": "Who wrote and directed The Green Mile (1999)?",
+    "options_tr": [
+      "Robert Zemeckis",
+      "Frank Darabont",
+      "Steven Spielberg",
+      "Martin Scorsese"
+    ],
+    "options_en": [
+      "Robert Zemeckis",
+      "Frank Darabont",
+      "Steven Spielberg",
+      "Martin Scorsese"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Esaretin Bedeli'ni de yöneten Frank Darabont tarafından yazılıp yönetilmiştir.",
+    "explanation_en": "The Green Mile was written and directed by Frank Darabont.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q02",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yeşil Yol hangi ünlü yazarın aynı adlı romanından uyarlanmıştır?",
+    "question_en": "Which famous author wrote the novel on which The Green Mile is based?",
+    "options_tr": [
+      "Tom Clancy",
+      "John Grisham",
+      "Michael Crichton",
+      "Stephen King"
+    ],
+    "options_en": [
+      "Tom Clancy",
+      "John Grisham",
+      "Michael Crichton",
+      "Stephen King"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Stephen King'in 1996 tarihli romanından uyarlanmıştır.",
+    "explanation_en": "The film is adapted from the novel by Stephen King.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q03",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Cold Mountain Hapishanesi'nin idam koğuşu başgardiyanı Paul Edgecomb'u kim canlandırmıştır?",
+    "question_en": "Who portrayed head death-row guard Paul Edgecomb at Cold Mountain Penitentiary?",
+    "options_tr": [
+      "Tom Hanks",
+      "Kevin Costner",
+      "Tim Robbins",
+      "Morgan Freeman"
+    ],
+    "options_en": [
+      "Tom Hanks",
+      "Kevin Costner",
+      "Tim Robbins",
+      "Morgan Freeman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Paul Edgecomb rolünü Tom Hanks canlandırmıştır.",
+    "explanation_en": "Tom Hanks played Paul Edgecomb.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q04",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İki küçük kızı öldürmekle suçlanarak idama mahkum edilen devasa cüsseli, doğaüstü iyileştirme gücüne sahip John Coffey'yi kim oynamıştır?",
+    "question_en": "Who portrayed John Coffey, the gentle giant on death row with miraculous healing powers?",
+    "options_tr": [
+      "Ving Rhames",
+      "Michael Clarke Duncan",
+      "Samuel L. Jackson",
+      "Djimon Hounsou"
+    ],
+    "options_en": [
+      "Ving Rhames",
+      "Michael Clarke Duncan",
+      "Samuel L. Jackson",
+      "Djimon Hounsou"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "John Coffey rolünü Michael Clarke Duncan oynamış ve Oscar'a aday gösterilmiştir.",
+    "explanation_en": "Michael Clarke Duncan portrayed John Coffey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q05",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin adı olan 'Yeşil Yol' (The Green Mile) neyi ifade etmektedir?",
+    "question_en": "What does the title 'The Green Mile' refer to?",
+    "options_tr": [
+      "Hapishane bahçesindeki çimenliği",
+      "Mahkumların kaçış tünelini",
+      "Eyalet valisinin konağındaki yolu",
+      "İdam mahkumlarının hücrelerinden elektrikli sandalyeye yürüdüğü yeşil linolyum zeminli koridoru"
+    ],
+    "options_en": [
+      "The prison yard grass",
+      "An escape tunnel",
+      "The road to the governor's mansion",
+      "The green linoleum-floored corridor leading from death row cells to the electric chair"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İdam mahkumlarının son yürüyüşünü yaptığı yeşil zeminli koridor 'Yeşil Yol' olarak adlandırılır.",
+    "explanation_en": "It refers to the green-floored corridor leading to the electric chair.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q06",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "John Coffey elektrikli sandalyeye oturtulduğunda yüzünün örtülmemesini isteyerek söylediği yürek burkan replik nedir?",
+    "question_en": "What heartbreaking line does John Coffey say when asking not to have the hood placed over his face in the electric chair?",
+    "options_tr": [
+      "Tanrı sizi affetsin.",
+      "Lütfen patron, o şeyi yüzüme kapatma. Karanlıktan korkarım. (I'm afraid of the dark.)",
+      "Bana bir bardak su verin.",
+      "Ben masumum!"
+    ],
+    "options_en": [
+      "May God forgive you.",
+      "Please boss, don't put that thing over my face. I'm afraid of the dark.",
+      "Give me a glass of water.",
+      "I am innocent!"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "John Coffey 'I'm afraid of the dark' (Karanlıktan korkarım) diyerek izleyicileri gözyaşlarına boğar.",
+    "explanation_en": "John Coffey pleads not to be put in the dark because he is afraid of the dark.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q07",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "John Coffey'nin Paul Edgecomb'a dokunarak iyileştirdiği rahatsızlık nedir?",
+    "question_en": "What painful condition does John Coffey cure in Paul Edgecomb by touching him?",
+    "options_tr": [
+      "Kalp krizi",
+      "Şiddetli idrar yolu enfeksiyonu",
+      "Körlük",
+      "Kırık bacak"
+    ],
+    "options_en": [
+      "A heart attack",
+      "A severe urinary tract infection",
+      "Blindness",
+      "A broken leg"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Coffey, Paul Edgecomb'un dayanılmaz ağrılara yol açan idrar yolu enfeksiyonunu iyileştirir.",
+    "explanation_en": "Coffey cures Paul Edgecomb's painful urinary tract infection.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q08",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İdam koğuşundaki mahkum Eduard Delacroix'nın evcilleştirdiği zeki farenin adı nedir?",
+    "question_en": "What is the name of the intelligent pet mouse befriended by inmate Eduard Delacroix?",
+    "options_tr": [
+      "Remy",
+      "Mr. Jingles (Bay Jingles)",
+      "Stuart",
+      "Jerry"
+    ],
+    "options_en": [
+      "Remy",
+      "Mr. Jingles",
+      "Stuart",
+      "Jerry"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Delacroix'nın makaralarla oyunlar öğrettiği farenin adı Mr. Jingles'tır.",
+    "explanation_en": "The mouse's name is Mr. Jingles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q09",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mahkumlara ve Mr. Jingles'a zalimce davranan, valinin yeğeni olan sadist gardiyan kimdir?",
+    "question_en": "Who is the sadistic guard—related to the governor's wife—who abuses inmates and steps on Mr. Jingles?",
+    "options_tr": [
+      "Percy Wetmore",
+      "Harry Terwilliger",
+      "Brutus Howell",
+      "Dean Stanton"
+    ],
+    "options_en": [
+      "Percy Wetmore",
+      "Harry Terwilliger",
+      "Brutus Howell",
+      "Dean Stanton"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Percy Wetmore karakterini Doug Hutchison canlandırmıştır.",
+    "explanation_en": "Percy Wetmore is the sadistic guard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q10",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film hangi tarihsel dönemde geçmektedir?",
+    "question_en": "During which historical era is the main story of The Green Mile set?",
+    "options_tr": [
+      "1920'ler İçki Yasağı dönemi",
+      "1960'lar Vietnam Savaşı dönemi",
+      "1980'ler Soğuk Savaş sonu",
+      "1935 yılı, Büyük Buhran dönemi"
+    ],
+    "options_en": [
+      "The 1920s Prohibition era",
+      "The 1960s Vietnam War era",
+      "The late 1980s",
+      "1935, during the Great Depression"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hikaye Büyük Buhran döneminin ortasında, 1935 yılında Louisiana'da geçer.",
+    "explanation_en": "The main story is set in 1935 during the Great Depression.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q11",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yeşil Yol, 72. Akademi Ödülleri'nde kaç dalda Oscar'a aday gösterilmiştir?",
+    "question_en": "How many Academy Award nominations did The Green Mile receive?",
+    "options_tr": [
+      "7",
+      "1",
+      "10",
+      "4 (En İyi Film ve En İyi Yardımcı Erkek Oyuncu dahil)"
+    ],
+    "options_en": [
+      "7",
+      "1",
+      "10",
+      "4 (including Best Picture and Best Supporting Actor)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 4 dalda Oscar adayı olmuştur.",
+    "explanation_en": "The Green Mile received 4 Academy Award nominations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q12",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "John Coffey, hapishaneden gizlice çıkarılıp kimin beyin tümörünü iyileştirmiştir?",
+    "question_en": "Whom does John Coffey heal of a brain tumor after being smuggled out of prison?",
+    "options_tr": [
+      "Hapishane müdürü Hal Moores'un eşi Melinda Moores'u",
+      "Paul'un annesini",
+      "Eyalet valisini",
+      "Percy'nin kız kardeşini"
+    ],
+    "options_en": [
+      "Melinda Moores, the prison warden's wife",
+      "Paul's mother",
+      "The state governor",
+      "Percy's sister"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gardiyanlar Coffey'yi gizlice müdür Hal Moores'un evine götürerek eşi Melinda'yı iyileştirmesini sağlar.",
+    "explanation_en": "Coffey heals Warden Hal Moores's wife, Melinda.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q13",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "John Coffey, neden insanların kötülüğünden bıktığını ifade eden o ünlü 'yağmurdaki serçe' repliğini söyler?",
+    "question_en": "What famous metaphor does John Coffey use when explaining why he is tired of the world's cruelty?",
+    "options_tr": [
+      "Yollarda, yağmurdaki bir serçe kadar yalnız olmaktan yoruldum",
+      "Fırtınada sürüklenen bir yaprak gibiyim",
+      "Karanlıkta kalmış bir mum gibiyim",
+      "Kafesteki bir aslan gibiyim"
+    ],
+    "options_en": [
+      "I'm tired of being on the road, lonely as a sparrow in the rain",
+      "I am like a leaf in a storm",
+      "I am like a candle in the dark",
+      "I am like a lion in a cage"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Coffey, dünyadaki acıları hissetmekten yorulduğunu 'yağmurdaki bir serçe kadar yalnız olmaktan yoruldum' sözleriyle anlatır.",
+    "explanation_en": "Coffey says he is tired of being 'lonely as a sparrow in the rain.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q14",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İki küçük kızı öldüren gerçek katil kimdir?",
+    "question_en": "Who is the real murderer of the two young girls?",
+    "options_tr": [
+      "Eduard Delacroix",
+      "Wharton ('Wild Bill' / Vahşi Bill)",
+      "John Coffey",
+      "Arlen Bitterbuck"
+    ],
+    "options_en": [
+      "Eduard Delacroix",
+      "William 'Wild Bill' Wharton",
+      "John Coffey",
+      "Arlen Bitterbuck"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gerçek katil, koğuşa sonradan gelen psikopat mahkum 'Wild Bill' Wharton'dır.",
+    "explanation_en": "The real killer is William 'Wild Bill' Wharton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q15",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "John Coffey'nin isminin baş harfleri (J.C.) edebiyatta ve sinemada neye gönderme olarak yorumlanır?",
+    "question_en": "What figure are John Coffey's initials (J.C.) widely interpreted as symbolizing?",
+    "options_tr": [
+      "John Constantine",
+      "James Cagney",
+      "Julius Caesar",
+      "İsa Mesih (Jesus Christ)"
+    ],
+    "options_en": [
+      "John Constantine",
+      "James Cagney",
+      "Julius Caesar",
+      "Jesus Christ"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "J.C. baş harfleri, mucizeler gerçekleştiren ve masumken idam edilen bir Mesih figürüne gönderme yapar.",
+    "explanation_en": "His initials J.C. and miraculous healing symbolize a Christ-like figure.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q16",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Percy Wetmore, Eduard Delacroix'nın idamında intikam almak için neyi bilerek yapmaz?",
+    "question_en": "What cruel act does Percy Wetmore deliberately commit during Eduard Delacroix's execution?",
+    "options_tr": [
+      "Gardiyanları kilitler",
+      "Elektriği tamamen keser",
+      "Sandalyeyi kırar",
+      "İletken süngeri ıslatmaz ve kurbanın yanarak ölmesine yol açar"
+    ],
+    "options_en": [
+      "He locks the guards out",
+      "He cuts the power",
+      "He breaks the chair",
+      "He intentionally fails to wet the sponge, causing a horrific burning execution"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Percy süngeri ıslatmadığı için Delacroix'nın idamı korkunç bir işkenceye dönüşür.",
+    "explanation_en": "Percy refuses to wet the sponge, causing Delacroix to suffer horribly.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q17",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Paul Edgecomb'un sağ kolu olan iri yarı, iyi kalpli gardiyan 'Brutal' (Brutus Howell) karakterini kim oynamıştır?",
+    "question_en": "Who played 'Brutal' (Brutus Howell), Paul's loyal and kind-hearted second-in-command?",
+    "options_tr": [
+      "Jeffrey DeMunn",
+      "Barry Pepper",
+      "James Cromwell",
+      "David Morse"
+    ],
+    "options_en": [
+      "Jeffrey DeMunn",
+      "Barry Pepper",
+      "James Cromwell",
+      "David Morse"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Brutus Howell rolünü David Morse canlandırmıştır.",
+    "explanation_en": "David Morse portrayed Brutus 'Brutal' Howell.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q18",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Coffey, hapishane müdürünün eşinden çektiği hastalığı (kötülüğü) daha sonra kimin ağzına üfleyerek Wild Bill'i vurdurtur?",
+    "question_en": "Into whom does John Coffey transfer the dark illness he absorbed from Melinda, causing that person to shoot Wild Bill?",
+    "options_tr": [
+      "Paul Edgecomb",
+      "Percy Wetmore",
+      "Brutus Howell",
+      "Harry Terwilliger"
+    ],
+    "options_en": [
+      "Paul Edgecomb",
+      "Percy Wetmore",
+      "Brutus Howell",
+      "Harry Terwilliger"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Coffey kötülüğü Percy'nin içine üfler; Percy de Wild Bill'i vurup ardından akıl hastanesine kapatılır.",
+    "explanation_en": "Coffey transfers it into Percy Wetmore, who shoots Wild Bill and goes catatonic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q19",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hapishane müdürü Hal Moores karakterini canlandıran ünlü aktör kimdir?",
+    "question_en": "Which actor portrayed prison warden Hal Moores?",
+    "options_tr": [
+      "Sam Rockwell",
+      "Harry Dean Stanton",
+      "James Cromwell",
+      "Gary Sinise"
+    ],
+    "options_en": [
+      "Sam Rockwell",
+      "Harry Dean Stanton",
+      "James Cromwell",
+      "Gary Sinise"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Müdür Hal Moores rolünü James Cromwell oynamıştır.",
+    "explanation_en": "James Cromwell played Warden Hal Moores.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q20",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Psikopat mahkum 'Wild Bill' Wharton karakterini kim canlandırmıştır?",
+    "question_en": "Who played the psychotic inmate William 'Wild Bill' Wharton?",
+    "options_tr": [
+      "Michael Jeter",
+      "Barry Pepper",
+      "Doug Hutchison",
+      "Sam Rockwell"
+    ],
+    "options_en": [
+      "Michael Jeter",
+      "Barry Pepper",
+      "Doug Hutchison",
+      "Sam Rockwell"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Wild Bill' Wharton rolünü Sam Rockwell canlandırmıştır.",
+    "explanation_en": "Sam Rockwell played 'Wild Bill' Wharton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q21",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Eduard Delacroix rolünü canlandıran oyuncu kimdir?",
+    "question_en": "Who portrayed inmate Eduard Delacroix?",
+    "options_tr": [
+      "Michael Jeter",
+      "Graham Greene",
+      "Brent Briscoe",
+      "Sam Rockwell"
+    ],
+    "options_en": [
+      "Michael Jeter",
+      "Graham Greene",
+      "Brent Briscoe",
+      "Sam Rockwell"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Delacroix karakterini Michael Jeter canlandırmıştır.",
+    "explanation_en": "Michael Jeter portrayed Eduard Delacroix.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q22",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yaşlı Paul Edgecomb, 1999 yılında huzurevinde kimlere 1935'teki hikayesini anlatmaktadır?",
+    "question_en": "In the 1999 framing story at the nursing home, to whom does elderly Paul Edgecomb tell his story?",
+    "options_tr": [
+      "Polis dedektifine",
+      "Arkadaşı Elaine Connelly'ye",
+      "Torununa",
+      "Bir gazeteciye"
+    ],
+    "options_en": [
+      "A police detective",
+      "His friend Elaine Connelly",
+      "His grandson",
+      "A journalist"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yaşlı Paul, huzurevinde arkadaşı Elaine'e (ve izleyiciye) 1935'teki olayları anlatır.",
+    "explanation_en": "Elderly Paul tells the story to his friend Elaine Connelly.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q23",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Paul Edgecomb ve farenin (Mr. Jingles) John Coffey'nin dokunuşundan sonra kazandığı olağanüstü özellik nedir?",
+    "question_en": "What extraordinary side effect do both Paul Edgecomb and Mr. Jingles experience after being healed by John Coffey?",
+    "options_tr": [
+      "Görünmezlik",
+      "Zihin okuma",
+      "Olağanüstü derecede uzun bir ömür (Paul 108 yaşına ulaşır, fare de yıllarca yaşar)",
+      "Uçabilme"
+    ],
+    "options_en": [
+      "Invisibility",
+      "Telepathy",
+      "Unnaturally long life (Paul reaches 108, and Mr. Jingles lives for decades)",
+      "Flight"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Coffey'nin iyileştirmesi Paul'un ve farenin yaşlanmasını büyük ölçüde yavaşlatarak uzun yaşamalarına neden olur.",
+    "explanation_en": "Both experience extraordinarily extended lifespans.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q24",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yaşlı Paul'un 'Yeşil Yol çok uzun görünüyordu' diyerek bitirdiği film kaç yaşında olduğunu vurgular?",
+    "question_en": "At the end of the film, how old is Paul Edgecomb revealed to be?",
+    "options_tr": [
+      "82 yaşında",
+      "108 yaşında",
+      "75 yaşında",
+      "90 yaşında"
+    ],
+    "options_en": [
+      "82 years old",
+      "108 years old",
+      "75 years old",
+      "90 years old"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Paul, 108 yaşında olduğunu ve sevdiklerinin ölümünü izlemek zorunda kalmanın bir ceza olabileceğini söyler.",
+    "explanation_en": "Paul reveals he is 108 years old.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q25",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Coffey idamından önce son isteği olarak ne izlemek ister?",
+    "question_en": "What is John Coffey's final wish before his execution?",
+    "options_tr": [
+      "Denizi görmek",
+      "Ailesiyle vedalaşmak",
+      "Daha önce hiç görmediği bir sinema filmi izlemek (Top Hat)",
+      "Bir konser dinlemek"
+    ],
+    "options_en": [
+      "To see the ocean",
+      "To say goodbye to his family",
+      "To watch a movie (Top Hat), having never seen one before",
+      "To attend a concert"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Coffey hiç film izlemediği için gardiyanlar ona 1935 yapımı Top Hat filmini izletir.",
+    "explanation_en": "Gardens screen the 1935 Fred Astaire film Top Hat for him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q26",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde idam edilen Kızılderili mahkum Arlen Bitterbuck'ı kim canlandırmıştır?",
+    "question_en": "Who played Native American inmate Arlen Bitterbuck?",
+    "options_tr": [
+      "Russell Means",
+      "Adam Beach",
+      "Graham Greene",
+      "Wes Studi"
+    ],
+    "options_en": [
+      "Russell Means",
+      "Adam Beach",
+      "Graham Greene",
+      "Wes Studi"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Arlen Bitterbuck rolünü Graham Greene oynamıştır.",
+    "explanation_en": "Graham Greene played Arlen Bitterbuck.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q27",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gardiyanlardan Dean Stanton karakterini canlandıran oyuncu kimdir?",
+    "question_en": "Which actor played guard Dean Stanton?",
+    "options_tr": [
+      "Jeffrey DeMunn",
+      "Barry Pepper",
+      "James Cromwell",
+      "David Morse"
+    ],
+    "options_en": [
+      "Jeffrey DeMunn",
+      "Barry Pepper",
+      "James Cromwell",
+      "David Morse"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dean Stanton rolünü Barry Pepper (Er Ryan'ı Kurtarmak'taki keskin nişancı) oynamıştır.",
+    "explanation_en": "Barry Pepper portrayed Dean Stanton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q28",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin müziklerini besteleyen ünlü besteci kimdir?",
+    "question_en": "Who composed the musical score for The Green Mile?",
+    "options_tr": [
+      "Thomas Newman",
+      "Howard Shore",
+      "John Williams",
+      "Hans Zimmer"
+    ],
+    "options_en": [
+      "Thomas Newman",
+      "Howard Shore",
+      "John Williams",
+      "Hans Zimmer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin duygusal müzikleri Thomas Newman tarafından bestelenmiştir.",
+    "explanation_en": "Thomas Newman composed the score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q29",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Coffey'nin gardiyanlara sıkça sorduğu ve kendi adını hecelediği meşhur ifade nedir?",
+    "question_en": "How does John Coffey introduce himself by spelling his last name?",
+    "options_tr": [
+      "John Coffey, nehir gibi",
+      "John Coffey, kahve (coffee) gibi ama yazılışı farklı",
+      "John Coffey, taş gibi",
+      "John Coffey, ateş gibi"
+    ],
+    "options_en": [
+      "John Coffey, like the river",
+      "John Coffey, like the drink, only not spelled the same",
+      "John Coffey, like stone",
+      "John Coffey, like fire"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Coffey adını 'kahve gibi ama yazılışı farklı' diyerek tanıtır.",
+    "explanation_en": "He says, 'Like the drink, only not spelled the same.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q30",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yeşil Yol'da elektrikli sandalyeye mahkumların taktığı alaycı lakap nedir?",
+    "question_en": "What nickname do the guards and inmates give to the electric chair?",
+    "options_tr": [
+      "Old Sparky (Eski Kıvılcım)",
+      "Iron Maiden",
+      "Big Bertha",
+      "The Thunder"
+    ],
+    "options_en": [
+      "Old Sparky",
+      "Iron Maiden",
+      "Big Bertha",
+      "The Thunder"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Elektrikli sandalye filmde 'Old Sparky' olarak anılır.",
+    "explanation_en": "The electric chair is nicknamed 'Old Sparky.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q31",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Frank Darabont'un yönettiği bu film, onun daha önce yönettiği hangi Stephen King uyarlamasının ardından gelmiştir?",
+    "question_en": "The Green Mile was Frank Darabont's second Stephen King prison adaptation after which 1994 classic?",
+    "options_tr": [
+      "Cinnet (The Shining)",
+      "Esaretin Bedeli (The Shawshank Redemption)",
+      "Stand by Me",
+      "Sis (The Mist)"
+    ],
+    "options_en": [
+      "The Shining",
+      "The Shawshank Redemption",
+      "Stand by Me",
+      "The Mist"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Darabont 1994'te Esaretin Bedeli'ni, 1999'da ise Yeşil Yol'u yönetmiştir.",
+    "explanation_en": "Darabont previously directed The Shawshank Redemption (1994).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q32",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "72. Akademi Ödülleri'nde Yeşil Yol hangi dört dalda aday gösterilmiştir?",
+    "question_en": "Which four Academy Award categories did The Green Mile receive nominations in?",
+    "options_tr": [
+      "En İyi Erkek Oyuncu (Hanks), En İyi Görüntü, En İyi Makyaj, En İyi Şarkı",
+      "En İyi Film, En İyi Yardımcı Erkek Oyuncu (Duncan), En İyi Uyarlama Senaryo, En İyi Ses",
+      "En İyi Görsel Efekt, En İyi Sanat Yönetimi, En İyi Film, En İyi Müzik",
+      "En İyi Yönetmen, En İyi Kurgu, En İyi Müzik, En İyi Kostüm"
+    ],
+    "options_en": [
+      "Best Actor (Hanks), Best Cinematography, Best Makeup, Best Song",
+      "Best Picture, Best Supporting Actor (Duncan), Best Adapted Screenplay, Best Sound",
+      "Best VFX, Best Art Direction, Best Picture, Best Score",
+      "Best Director, Best Editing, Best Score, Best Costume"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film En İyi Film, Yardımcı Erkek Oyuncu, Uyarlama Senaryo ve Ses dallarında aday oldu.",
+    "explanation_en": "It was nominated for Best Picture, Best Supporting Actor, Best Adapted Screenplay, and Best Sound.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q33",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "John Coffey'nin hapishanedeki hücresinin dışında bulunan ve Paul'un ona 'ölüm anında yanında olacağım' sözü verdiği atmosfer nasıldır?",
+    "question_en": "How does John Coffey react when Paul offers to let him escape because he knows Coffey is innocent?",
+    "options_tr": [
+      "Hemen kaçmayı kabul eder",
+      "Kaçmayı reddeder; dünyadaki insanların birbirine verdiği acıyı sürekli hissetmekten yorulduğunu söyler",
+      "Valiye mektup yazar",
+      "Percy'yi rehin alır"
+    ],
+    "options_en": [
+      "He accepts immediately",
+      "He refuses to escape, saying he is tired of feeling all the pain people inflict on each other",
+      "He writes to the governor",
+      "He takes Percy hostage"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Coffey, insanların birbirine yaptığı kötülükleri hissetmekten bıktığı için ölmek ister.",
+    "explanation_en": "Coffey refuses to flee because he is exhausted by feeling human cruelty.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q34",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Paul Edgecomb, John Coffey'nin kendisine elini uzatıp gerçek katili gösterdiğinde nasıl anlar?",
+    "question_en": "How does Paul Edgecomb learn for certain that John Coffey is innocent and Wild Bill is the killer?",
+    "options_tr": [
+      "Polis parmak izi bulur",
+      "Bir görgü tanığı ortaya çıkar",
+      "Wild Bill itiraf mektubu yazar",
+      "Coffey, Paul'un elini tutup doğaüstü bir vizyonla gerçeği doğrudan zihnine aktarır"
+    ],
+    "options_en": [
+      "Police find fingerprints",
+      "An eyewitness comes forward",
+      "Wild Bill writes a confession",
+      "Coffey grasps Paul's hand and telepathically transfers a vision of the truth"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Coffey kendi gücünün bir kısmını Paul'a aktararak cinayeti Wild Bill'in işlediğini gösterir.",
+    "explanation_en": "Coffey transfers a vision of the real crime to Paul by touching his hand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q35",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Eduard Delacroix'nın idamından hemen önce Mr. Jingles'ı nereye göndereceğine inandırılır?",
+    "question_en": "Where do the guards tell Delacroix that Mr. Jingles will be sent to perform after he is gone?",
+    "options_tr": [
+      "Deniz aşırı bir adaya",
+      "Paris'teki bir restorana",
+      "Valinin sarayına",
+      "Mouseville (Fare Kasabası) adlı bir fare sirkine"
+    ],
+    "options_en": [
+      "An overseas island",
+      "A restaurant in Paris",
+      "The governor's mansion",
+      "Mouseville, a trained mouse circus"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gardiyanlar Delacroix'yı rahatlatmak için farenin Mouseville sirkine gideceğini söyler.",
+    "explanation_en": "They comfort Delacroix by saying Mr. Jingles will perform at 'Mouseville.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q36",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Percy Wetmore'un koğuşta kalma nedeni ve diğer gardiyanların onu kovamamasının sebebi nedir?",
+    "question_en": "Why are the guards unable to easily fire Percy Wetmore despite his cruelty?",
+    "options_tr": [
+      "Müdürün öz oğlu olması",
+      "Tüm mahkumların ondan korkması",
+      "Eyalet valisinin eşinin yeğeni olması (siyasi torpil)",
+      "Hapishanenin en eski gardiyanı olması"
+    ],
+    "options_en": [
+      "He is the warden's son",
+      "All inmates love him",
+      "He is the nephew of the state governor's wife",
+      "He is the most senior guard"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Percy, valinin eşinin yeğeni olduğu için diğer gardiyanlar ona katlanmak zorunda kalır.",
+    "explanation_en": "Percy's aunt is married to the state governor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q37",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gardiyanlar Percy'nin Delacroix'yı idam etmesinden sonra onu nasıl cezalandırıp koğuştan uzaklaşmaya zorlar?",
+    "question_en": "How do the guards punish Percy after his cruelty during Delacroix's execution?",
+    "options_tr": [
+      "Hemen hapse atarlar",
+      "Onu deli gömleğine sarıp ses geçirmeyen izolasyon hücresine kapatırlar ve ardından Briar Ridge'e tayinini isterler",
+      "Maaşını keserler",
+      "Valiye şikayet mektubu yazarlar"
+    ],
+    "options_en": [
+      "They arrest him immediately",
+      "They put him in a straitjacket in the padded cell and force him to transfer to Briar Ridge",
+      "They cut his pay",
+      "They write to the governor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gardiyanlar Percy'yi bir gece deli gömleğiyle hücreye kapatarak Delacroix'dan sonra Briar Ridge'e gitmeye zorlar.",
+    "explanation_en": "They lock him in the padded cell and force his transfer to Briar Ridge.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q38",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Paul Edgecomb, John Coffey'nin idamından sonra kariyerinde ne yapar?",
+    "question_en": "What career change does Paul Edgecomb make after John Coffey's execution?",
+    "options_tr": [
+      "Avukatlığa döner",
+      "Dedektif olur",
+      "Eyalet valisi olur",
+      "Hapishaneden ayrılıp çocuk ıslahevinde çalışmaya başlar"
+    ],
+    "options_en": [
+      "He becomes a lawyer",
+      "He becomes a detective",
+      "He becomes state governor",
+      "He leaves the prison and takes a job in the juvenile system"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Paul ve Brutus, Coffey'nin idamından sonra bir daha idam gerçekleştirmemek için çocuk ıslahevine geçer.",
+    "explanation_en": "Paul and Brutus transfer out of death row to the juvenile system.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q39",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "John Coffey'nin mahkum olduğu eyaletin adı nedir?",
+    "question_en": "In which US state is Cold Mountain Penitentiary located?",
+    "options_tr": [
+      "Alabama",
+      "Teksas",
+      "Louisiana",
+      "Georgia"
+    ],
+    "options_en": [
+      "Alabama",
+      "Texas",
+      "Louisiana",
+      "Georgia"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hikaye 1935 yılında Louisiana'da geçmektedir.",
+    "explanation_en": "The film is set in Louisiana.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q40",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Michael Clarke Duncan'ın fiziksel olarak Tom Hanks'ten çok daha iri görünmesi için çekimlerde hangi sinematografik hile kullanılmıştır?",
+    "question_en": "What filmmaking technique was used to make Michael Clarke Duncan appear even larger than Tom Hanks?",
+    "options_tr": [
+      "Minyatür mobilyalar",
+      "Tamamen CGI vücut",
+      "Zorunlu perspektif (forced perspective) ve kamera açıları",
+      "Yüksek topuklu ayakkabılar"
+    ],
+    "options_en": [
+      "Miniature furniture",
+      "Full CGI body",
+      "Forced perspective and camera angles",
+      "Platform shoes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Duncan zaten çok iriydi ancak kamera açıları ve zorunlu perspektif ile boy farkı daha da vurgulanmıştır.",
+    "explanation_en": "Forced perspective and clever camera angles emphasized his towering stature.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q41",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Stephen King'in romanı ilk olarak 1996'da nasıl yayımlanmıştı?",
+    "question_en": "How was Stephen King's novel The Green Mile originally published in 1996?",
+    "options_tr": [
+      "Tek bir kalın cilt olarak",
+      "Sadece sesli kitap olarak",
+      "6 bölümlük aylık tefrika (fasikül) halinde",
+      "Gazete eki olarak"
+    ],
+    "options_en": [
+      "As a single hardcover volume",
+      "Only as an audiobook",
+      "As a six-part monthly serial novel",
+      "As a newspaper supplement"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Roman 1996'da 6 aylık fasikül halinde yayımlanmıştır.",
+    "explanation_en": "It was originally published as a six-part serial novel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q42",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "John Coffey, iki küçük kızı kurtarmaya çalışırken neden kanlar içinde yakalanmıştır?",
+    "question_en": "Why was John Coffey found holding the two murdered girls covered in blood?",
+    "options_tr": [
+      "Hastaneye götürüyordu",
+      "Onlarla oyun oynuyordu",
+      "Onları iyileştirip geri getirmeye çalışmış ama artık çok geç olduğu için ağlamıştır",
+      "Polisten saklanıyordu"
+    ],
+    "options_en": [
+      "He was taking them to a hospital",
+      "He was playing with them",
+      "He tried to heal them and bring them back, weeping because it was too late",
+      "He was hiding from police"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Coffey 'Geri almaya çalıştım ama çok geçti' diyerek onları diriltmeye çalıştığını anlatır.",
+    "explanation_en": "Coffey tried to heal them, saying 'I tried to take it back, but it was too late.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q43",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin süresi yaklaşık kaç dakikadır?",
+    "question_en": "Approximately how long is The Green Mile?",
+    "options_tr": [
+      "142 dakika",
+      "220 dakika",
+      "189 dakika (3 saat 9 dakika)",
+      "120 dakika"
+    ],
+    "options_en": [
+      "142 minutes",
+      "220 minutes",
+      "189 minutes (3 hours 9 minutes)",
+      "120 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yeşil Yol, 189 dakikalık uzun ve etkileyici bir dramadır.",
+    "explanation_en": "The Green Mile has a runtime of 189 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q44",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yeşil Yol'daki 'kötü şeyleri dışarı üflediğinde' John Coffey'nin ağzından çıkan şey görsel olarak neye benzer?",
+    "question_en": "What do the dark illnesses John Coffey absorbs and exhales visually resemble?",
+    "options_tr": [
+      "Altın toza",
+      "Mavi şimşeklere",
+      "Siyah böceklere/sineklere benzeyen karanlık bir duman bulutuna",
+      "Kırmızı alevlere"
+    ],
+    "options_en": [
+      "Golden dust",
+      "Blue lightning",
+      "A swarm of black insects/flies that dissolve into smoke",
+      "Red flames"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Coffey kötülüğü çektiğinde ağzından siyah sinekleri andıran karanlık bir bulut çıkar.",
+    "explanation_en": "He exhales a swarm of black insects that dissolve.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q45",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yaşlı Paul'un kulübede sakladığı ve hâlâ hayatta olan şey nedir?",
+    "question_en": "What does elderly Paul show Elaine living in a small shed behind the nursing home?",
+    "options_tr": [
+      "Bir kaplumbağa",
+      "Bir baykuş",
+      "Bir köpek",
+      "Mr. Jingles (fare)"
+    ],
+    "options_en": [
+      "A turtle",
+      "An owl",
+      "A dog",
+      "Mr. Jingles the mouse"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Coffey'nin dokunduğu fare Mr. Jingles, 60 yılı aşkın süredir hâlâ hayattadır.",
+    "explanation_en": "Mr. Jingles the mouse is still alive decades later.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q46",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Paul Edgecomb rolündeki yaşlı aktör Dabbs Greer'in bu filmle ilgili kariyer notu nedir?",
+    "question_en": "What is notable about actor Dabbs Greer, who played the elderly Paul Edgecomb?",
+    "options_tr": [
+      "Filmin müziklerini de yapmıştır",
+      "Bu film onun son sinema filmi olmuştur",
+      "Oscar kazanmıştır",
+      "İlk sinema filmidir"
+    ],
+    "options_en": [
+      "He also composed the score",
+      "It was his final feature film role",
+      "He won an Oscar",
+      "It was his film debut"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dabbs Greer, Yeşil Yol'daki yaşlı Paul rolüyle son sinema performansını vermiştir.",
+    "explanation_en": "The Green Mile was Dabbs Greer's final feature film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q47",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "John Coffey'nin gardiyanlarla son akşam yemeğinde ne yediği gösterilir?",
+    "question_en": "What does John Coffey request for his last meal?",
+    "options_tr": [
+      "Deniz ürünleri",
+      "Sadece meyve",
+      "Mısır ekmeği, et köftesi, patates püresi ve sos",
+      "Biftek ve şarap"
+    ],
+    "options_en": [
+      "Seafood",
+      "Only fruit",
+      "Meatloaf, mashed potatoes, gravy, and cornbread",
+      "Steak and wine"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Son akşam yemeğinde tüm koğuşla birlikte mısır ekmeği ve et köftesi yer.",
+    "explanation_en": "He shares meatloaf, mashed potatoes, and cornbread.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q48",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Paul'un eşi Jan Edgecomb'u canlandıran oyuncu kimdir?",
+    "question_en": "Who portrayed Paul's wife, Jan Edgecomb?",
+    "options_tr": [
+      "Bonnie Hunt",
+      "Patricia Clarkson",
+      "Julianne Moore",
+      "Laura Linney"
+    ],
+    "options_en": [
+      "Bonnie Hunt",
+      "Patricia Clarkson",
+      "Julianne Moore",
+      "Laura Linney"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jan Edgecomb rolünü Bonnie Hunt canlandırmıştır.",
+    "explanation_en": "Bonnie Hunt played Jan Edgecomb.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q49",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Müdürün eşi Melinda Moores'u canlandıran ünlü oyuncu kimdir?",
+    "question_en": "Who portrayed the warden's wife, Melinda Moores?",
+    "options_tr": [
+      "Meryl Streep",
+      "Bonnie Hunt",
+      "Patricia Clarkson",
+      "Frances McDormand"
+    ],
+    "options_en": [
+      "Meryl Streep",
+      "Bonnie Hunt",
+      "Patricia Clarkson",
+      "Frances McDormand"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Melinda Moores rolünü Patricia Clarkson oynamıştır.",
+    "explanation_en": "Patricia Clarkson portrayed Melinda Moores.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_025_q50",
+    "showId": "movie_025",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Paul Edgecomb, John Coffey'nin idamından duyduğu vicdan azabını ve uzun ömrünü nasıl bir cümleyle özetler?",
+    "question_en": "How does elderly Paul reflect on his long life and having to execute God's miracle, John Coffey?",
+    "options_tr": [
+      "Tanrı'nın mucizelerinden birini öldürdüğümüz için bu uzun ömür benim cezam olabilir",
+      "Artık hiçbir şey hatırlamıyorum",
+      "Hayat sadece bir oyundur",
+      "Bu benim en büyük ödülüm"
+    ],
+    "options_en": [
+      "Perhaps my long life is my punishment for killing one of God's miracles",
+      "I remember nothing anymore",
+      "Life is just a game",
+      "It is my greatest reward"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Paul, John Coffey'yi öldürmek zorunda kalmanın bedeli olarak sevdiklerinin gidişini izlemeye mahkum edildiğini düşünür.",
+    "explanation_en": "Paul wonders if his long life is penance for executing 'one of God's miracles.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

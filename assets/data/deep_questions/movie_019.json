@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_019_q01",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Guguk Kuşu (One Flew Over the Cuckoo's Nest, 1975) filminin yönetmeni kimdir?",
+    "question_en": "Who directed One Flew Over the Cuckoo's Nest (1975)?",
+    "options_tr": [
+      "Sidney Lumet",
+      "Francis Ford Coppola",
+      "Miloš Forman",
+      "Robert Altman"
+    ],
+    "options_en": [
+      "Sidney Lumet",
+      "Francis Ford Coppola",
+      "Miloš Forman",
+      "Robert Altman"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Çek asıllı yönetmen Miloš Forman tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Miloš Forman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q02",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film hangi yazarın 1962 tarihli aynı adlı romanından uyarlanmıştır?",
+    "question_en": "From whose 1962 novel was the film adapted?",
+    "options_tr": [
+      "Ken Kesey",
+      "Kurt Vonnegut",
+      "Joseph Heller",
+      "Stephen King"
+    ],
+    "options_en": [
+      "Ken Kesey",
+      "Kurt Vonnegut",
+      "Joseph Heller",
+      "Stephen King"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Ken Kesey'nin 1962 yılında yayımlanan romanından uyarlanmıştır.",
+    "explanation_en": "The film is based on the 1962 novel by Ken Kesey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q03",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Akıl hastanesine yeni gelen asi hasta Randle Patrick McMurphy'yi kim canlandırmıştır?",
+    "question_en": "Who played rebellious patient Randle Patrick McMurphy?",
+    "options_tr": [
+      "Danny DeVito",
+      "Kirk Douglas",
+      "Jack Nicholson",
+      "Brad Dourif"
+    ],
+    "options_en": [
+      "Danny DeVito",
+      "Kirk Douglas",
+      "Jack Nicholson",
+      "Brad Dourif"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "McMurphy rolünü Jack Nicholson canlandırmıştır.",
+    "explanation_en": "Jack Nicholson played Randle McMurphy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q04",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Katı ve baskıcı Başhemşire Ratched'i (Nurse Ratched) hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actress played the authoritarian Head Nurse Ratched?",
+    "options_tr": [
+      "Faye Dunaway",
+      "Diane Keaton",
+      "Meryl Streep",
+      "Louise Fletcher"
+    ],
+    "options_en": [
+      "Faye Dunaway",
+      "Diane Keaton",
+      "Meryl Streep",
+      "Louise Fletcher"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hemşire Ratched rolünü Louise Fletcher oynamış ve En İyi Kadın Oyuncu Oscar'ını kazanmıştır.",
+    "explanation_en": "Louise Fletcher played Nurse Ratched, winning the Oscar for Best Actress.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q05",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Guguk Kuşu, Akademi Ödülleri tarihinde hangi nadir başarıya imza atmıştır?",
+    "question_en": "What rare Academy Awards feat did One Flew Over the Cuckoo's Nest accomplish?",
+    "options_tr": [
+      "'Big Five' (En İyi Film, Yönetmen, Erkek Oyuncu, Kadın Oyuncu, Uyarlama Senaryo) ödüllerinin tamamını kazandı",
+      "11 dalda aday olup hiç kazanamadı",
+      "Yabancı Dilde En İyi Film seçildi",
+      "Sadece teknik dallarda ödül aldı"
+    ],
+    "options_en": [
+      "Won all 'Big Five' Oscars (Picture, Director, Actor, Actress, Screenplay)",
+      "Was nominated for 11 and won none",
+      "Won Best Foreign Film",
+      "Won only technical awards"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film 48. Oscar Ödülleri'nde beş büyük ödülün tamamını kazanan tarihteki ikinci film olmuştur.",
+    "explanation_en": "It became the second film in history to win all 'Big Five' Academy Awards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q06",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Guguk Kuşu dışında 'Big Five' Oscar başarısını elde eden diğer iki film hangileridir?",
+    "question_en": "Which are the only other two films to win the 'Big Five' Academy Awards?",
+    "options_tr": [
+      "The Godfather ve Casablanca",
+      "It Happened One Night (1934) ve The Silence of the Lambs (1991)",
+      "Ben-Hur ve Schindler's List",
+      "Gone with the Wind ve Titanic"
+    ],
+    "options_en": [
+      "The Godfather and Casablanca",
+      "It Happened One Night (1934) and The Silence of the Lambs (1991)",
+      "Ben-Hur and Schindler's List",
+      "Gone with the Wind and Titanic"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "It Happened One Night'tan sonra, The Silence of the Lambs'den önce bu başarıyı elde eden tek filmdir.",
+    "explanation_en": "The other two are 'It Happened One Night' (1934) and 'The Silence of the Lambs' (1991).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q07",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film gerçekte nerede çekilmiştir?",
+    "question_en": "Where was One Flew Over the Cuckoo's Nest actually filmed?",
+    "options_tr": [
+      "New York'taki bir stüdyoda",
+      "Alcatraz Adası'nda",
+      "Oregon Eyalet Hastanesi'nde (Oregon State Hospital - gerçek bir psikiyatri hastanesi)",
+      "Kaliforniya'daki bir üniversitede"
+    ],
+    "options_en": [
+      "On a New York soundstage",
+      "On Alcatraz Island",
+      "On location at Oregon State Hospital, an actual psychiatric hospital",
+      "At a California university"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yapımcılar filmi doğrudan romanın da geçtiği gerçek Oregon State Hospital'da çekmiştir.",
+    "explanation_en": "It was shot at the real Oregon State Hospital in Salem, Oregon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q08",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "McMurphy'nin ağır mermer hidroterapi lavabosunu yerinden sökmeye çalıştığı ancak başaramayıp söylediği unutulmaz replik nedir?",
+    "question_en": "What memorable line does McMurphy say after failing to lift the heavy hydrotherapy control panel?",
+    "options_tr": [
+      "Kimse buradan çıkamaz",
+      "Bu hastaneyi yıkacağım",
+      "Hepiniz delisiniz",
+      "Ama denedim, lanet olsun! En azından denedim! (But I tried, didn't I? Goddammit, at least I did that!)"
+    ],
+    "options_en": [
+      "No one can leave",
+      "I will tear this place down",
+      "You are all crazy",
+      "But I tried, didn't I? Goddammit, at least I did that!"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "McMurphy yapamasa da 'En azından denedim!' diyerek hastalar için bir umut kıvılcımı yakar.",
+    "explanation_en": "McMurphy yells, 'But I tried, didn't I? Goddammit, at least I did that!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q09",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin finalinde McMurphy'nin lobotomi sonrası halini görüp onu yastıkla boğarak acısına son veren ve ardından lavaboyu kırıp hastaneden kaçan karakter kimdir?",
+    "question_en": "Who suffocates the lobotomized McMurphy out of mercy and escapes by throwing the control panel through the window?",
+    "options_tr": [
+      "Martini",
+      "Harding",
+      "Şef Bromden (Chief)",
+      "Billy Bibbit"
+    ],
+    "options_en": [
+      "Martini",
+      "Harding",
+      "Chief Bromden",
+      "Billy Bibbit"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Devasa Kızılderili hasta Şef Bromden, McMurphy'nin öğrettiği gibi lavaboyu söküp camı kırarak özgürlüğe koşar.",
+    "explanation_en": "Chief Bromden frees McMurphy from his vegetative state and escapes using the heavy control panel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q10",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Şef Bromden (Chief) karakterini canlandıran ve daha önce hiç oyunculuk deneyimi olmayan kişi kimdir?",
+    "question_en": "Who played Chief Bromden, having had no prior acting experience?",
+    "options_tr": [
+      "Christopher Lloyd",
+      "Danny DeVito",
+      "Sydney Lassick",
+      "Will Sampson"
+    ],
+    "options_en": [
+      "Christopher Lloyd",
+      "Danny DeVito",
+      "Sydney Lassick",
+      "Will Sampson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Will Sampson daha önce hiç oyunculuk yapmamışken Şef rolünde unutulmaz bir performans sergilemiştir.",
+    "explanation_en": "Will Sampson played Chief Bromden in his acting debut.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q11",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "McMurphy'nin hastalar için televizyonda izlemek istediği ancak Hemşire Ratched'ın izin vermediği spor etkinliği nedir?",
+    "question_en": "Which sporting event does McMurphy campaign to watch on TV, leading to a ward vote?",
+    "options_tr": [
+      "Beyzbol Dünya Serisi (World Series)",
+      "Wimbledon",
+      "Super Bowl",
+      "NBA Finalleri"
+    ],
+    "options_en": [
+      "The Baseball World Series",
+      "Wimbledon",
+      "The Super Bowl",
+      "The NBA Finals"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "McMurphy Dünya Serisi beyzbol maçlarını izlemek ister; izin çıkmayınca boş ekrana bakıp maçı kendisi anlatır.",
+    "explanation_en": "McMurphy wants to watch the Baseball World Series, eventually narrating an imaginary game at a blank TV.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q12",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Hastalardan Martini karakterini hangi ünlü komedi/dram oyuncusu canlandırmıştır?",
+    "question_en": "Which well-known actor played the patient Martini?",
+    "options_tr": [
+      "Danny DeVito",
+      "Jack Nicholson",
+      "Christopher Lloyd",
+      "Brad Dourif"
+    ],
+    "options_en": [
+      "Danny DeVito",
+      "Jack Nicholson",
+      "Christopher Lloyd",
+      "Brad Dourif"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Martini rolünü Danny DeVito canlandırmıştır.",
+    "explanation_en": "Danny DeVito portrayed Martini.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q13",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kekeme ve çekingen genç hasta Billy Bibbit rolüyle Oscar'a aday gösterilen oyuncu kimdir?",
+    "question_en": "Who earned an Oscar nomination for playing stuttering patient Billy Bibbit?",
+    "options_tr": [
+      "Will Sampson",
+      "Brad Dourif",
+      "Christopher Lloyd",
+      "Sydney Lassick"
+    ],
+    "options_en": [
+      "Will Sampson",
+      "Brad Dourif",
+      "Christopher Lloyd",
+      "Sydney Lassick"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İlk sinema filminde Billy Bibbit'i oynayan Brad Dourif En İyi Yardımcı Erkek Oyuncu Oscar'ına aday oldu.",
+    "explanation_en": "Brad Dourif received a Best Supporting Actor Oscar nomination for playing Billy Bibbit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q14",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Taber karakteriyle ilk sinema filminde rol alan ve sonradan 'Geleceğe Dönüş'ün Doc Brown'ı olarak ünlenen oyuncu kimdir?",
+    "question_en": "Which future Back to the Future star made his feature-film debut as patient Max Taber?",
+    "options_tr": [
+      "Danny DeVito",
+      "Michael J. Fox",
+      "Will Sampson",
+      "Christopher Lloyd"
+    ],
+    "options_en": [
+      "Danny DeVito",
+      "Michael J. Fox",
+      "Will Sampson",
+      "Christopher Lloyd"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Christopher Lloyd bu filmle ilk uzun metrajlı sinema deneyimini yaşamıştır.",
+    "explanation_en": "Christopher Lloyd made his feature-film debut as Max Taber.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q15",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Romanın haklarını 1962'de satın alan ve filmi yapmak için 13 yıl uğraştıktan sonra yapımcılığı oğlu Michael Douglas'a devreden efsanevi aktör kimdir?",
+    "question_en": "Which legendary actor originally bought the rights in 1962 and passed producing duties to his son Michael Douglas?",
+    "options_tr": [
+      "Burt Lancaster",
+      "Kirk Douglas",
+      "Paul Newman",
+      "Henry Fonda"
+    ],
+    "options_en": [
+      "Burt Lancaster",
+      "Kirk Douglas",
+      "Paul Newman",
+      "Henry Fonda"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kirk Douglas 1963'te tiyatroda McMurphy'yi oynamış, film projesini ise oğlu Michael Douglas (Saul Zaentz ile) hayata geçirmiştir.",
+    "explanation_en": "Kirk Douglas originally bought the rights and passed producing duties to his son Michael Douglas.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q16",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Michael Douglas ile birlikte filmin yapımcılığını üstlenen ve En İyi Film Oscar'ını alan isim kimdir?",
+    "question_en": "Who co-produced One Flew Over the Cuckoo's Nest alongside Michael Douglas?",
+    "options_tr": [
+      "Jerry Bruckheimer",
+      "Harvey Weinstein",
+      "Robert Evans",
+      "Saul Zaentz"
+    ],
+    "options_en": [
+      "Jerry Bruckheimer",
+      "Harvey Weinstein",
+      "Robert Evans",
+      "Saul Zaentz"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Saul Zaentz ve Michael Douglas yapımcılığında çekilmiştir.",
+    "explanation_en": "Saul Zaentz co-produced the film with Michael Douglas.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q17",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin En İyi Uyarlama Senaryo Oscar'ını kazanan senaristleri kimlerdir?",
+    "question_en": "Who won the Academy Award for Best Adapted Screenplay for One Flew Over the Cuckoo's Nest?",
+    "options_tr": [
+      "Paul Schrader ve Robert Towne",
+      "Ken Kesey ve Miloš Forman",
+      "Mario Puzo ve Coppola",
+      "Lawrence Hauben ve Bo Goldman"
+    ],
+    "options_en": [
+      "Paul Schrader and Robert Towne",
+      "Ken Kesey and Miloš Forman",
+      "Mario Puzo and Coppola",
+      "Lawrence Hauben and Bo Goldman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lawrence Hauben ve Bo Goldman En İyi Uyarlama Senaryo Oscar'ını kazanmıştır.",
+    "explanation_en": "Lawrence Hauben and Bo Goldman won Best Adapted Screenplay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q18",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "McMurphy'nin hastaları otobüsle kaçırıp götürdüğü ve herkesi 'doktor' olarak tanıttığı eğlence gezisi nerede geçer?",
+    "question_en": "Where does McMurphy take the patients after hijacking the hospital bus?",
+    "options_tr": [
+      "Las Vegas'a",
+      "Bir stadyuma",
+      "Balık tutma teknesine (Depoe Bay, Oregon kıyısı)",
+      "Bir gece kulübüne"
+    ],
+    "options_en": [
+      "To Las Vegas",
+      "To a stadium",
+      "On a deep-sea fishing boat trip (Depoe Bay)",
+      "To a nightclub"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hastaları Depoe Bay limanından bir balıkçı teknesine çıkararak onlara özgürlük yaşatır.",
+    "explanation_en": "He hijacks the bus and takes them on a fishing boat trip out of Depoe Bay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q19",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "McMurphy'nin hastaneye girmesine neden olan ilk suçlama ve oraya geliş sebebi nedir?",
+    "question_en": "Why is Randle McMurphy transferred to the psychiatric hospital at the beginning of the film?",
+    "options_tr": [
+      "Çiftlik hapishanesinde çalışmaktan kaçmak için deli taklidi yapması",
+      "Ailesini aramak için",
+      "Hemşire Ratched ile tanışmak için",
+      "Bir banka soygunundan saklanmak için"
+    ],
+    "options_en": [
+      "He feigned insanity to avoid hard labor at a prison work farm",
+      "To look for his family",
+      "To meet Nurse Ratched",
+      "To hide from a bank heist"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "McMurphy hapishanedeki ağır işlerden kurtulmak için akli dengesi bozuk numarası yapar.",
+    "explanation_en": "McMurphy fakes mental illness to escape forced labor at a prison work farm.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q20",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Billy Bibbit'in sonunu getiren olay, Hemşire Ratched'ın onu neyle tehdit etmesi üzerine yaşanır?",
+    "question_en": "What threat from Nurse Ratched leads to Billy Bibbit's tragic suicide?",
+    "options_tr": [
+      "Onu başka eyalete göndermekle",
+      "Elektroşok vermekle",
+      "Polise teslim etmekle",
+      "Gece yaşanan parti ve kızla birlikteliğini annesine söyleyeceğini söylemesi"
+    ],
+    "options_en": [
+      "Threatening to transfer him",
+      "Ordering electroshock",
+      "Calling the police",
+      "Threatening to tell his mother about the night's party and girl"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hemşire Ratched bunu annesine söyleyeceğini söyleyince Billy panikler ve intihar eder.",
+    "explanation_en": "Ratched threatens to tell Billy's overbearing mother, pushing him to take his own life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q21",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin özgün müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the musical score for One Flew Over the Cuckoo's Nest?",
+    "options_tr": [
+      "Jack Nitzsche",
+      "John Williams",
+      "Lalo Schifrin",
+      "Jerry Goldsmith"
+    ],
+    "options_en": [
+      "Jack Nitzsche",
+      "John Williams",
+      "Lalo Schifrin",
+      "Jerry Goldsmith"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin rahatsız edici derecede sıradışı müzikleri Jack Nitzsche'ye aittir.",
+    "explanation_en": "The score was composed by Jack Nitzsche.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q22",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guguk Kuşu, United Artists stüdyosu için gişede ne gibi bir rekor kırmıştır (1976 Variety verilerine göre)?",
+    "question_en": "What box-office milestone did the film achieve for distributor United Artists?",
+    "options_tr": [
+      "Televizyonda yayınlanan ilk UA filmi oldu",
+      "Sadece 1 milyon dolar kazandı",
+      "Tarihin en düşük hasılatlı Oscar filmi oldu",
+      "163 milyon doları aşarak UA'nın o tarihe kadarki en yüksek hasılatlı filmi oldu"
+    ],
+    "options_en": [
+      "First UA film on TV",
+      "Made only $1 million",
+      "Lowest grossing Oscar winner",
+      "Grossing over $163 million, becoming UA's highest-grossing film up to that time"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dünya genelinde 163.250.000 dolar kazanarak United Artists'in o güne kadarki en yüksek hasılatlı filmi olmuştur.",
+    "explanation_en": "It grossed $163,250,000 worldwide, becoming United Artists' highest-grossing film up to that time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q23",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guguk Kuşu hangi yıl ABD Kongre Kütüphanesi tarafından Ulusal Film Arşivi'ne seçilmiştir?",
+    "question_en": "In what year was One Flew Over the Cuckoo's Nest inducted into the National Film Registry?",
+    "options_tr": [
+      "1993",
+      "2001",
+      "1985",
+      "2010"
+    ],
+    "options_en": [
+      "1993",
+      "2001",
+      "1985",
+      "2010"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film 1993 yılında Ulusal Film Arşivi'ne alınmıştır.",
+    "explanation_en": "It was selected for preservation in the National Film Registry in 1993.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q24",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2007 AFI's 100 Years...100 Movies (10. Yıl) listesinde Guguk Kuşu kaçıncı sırada yer almıştır?",
+    "question_en": "What rank did One Flew Over the Cuckoo's Nest hold on the AFI's updated 2007 100 Greatest Movies list?",
+    "options_tr": [
+      "85. sıra",
+      "12. sıra",
+      "33. sıra",
+      "1. sıra"
+    ],
+    "options_en": [
+      "85th",
+      "12th",
+      "33rd",
+      "1st"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film AFI 2007 listesinde 33. sırada yer almıştır.",
+    "explanation_en": "It was ranked #33 on AFI's updated 2007 list.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q25",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin ünlü görüntü yönetmeni kimdir (ve 93 yaşında vefat etmiş Oscar ödüllü isimdir)?",
+    "question_en": "Who was the Oscar-winning cinematographer of One Flew Over the Cuckoo's Nest?",
+    "options_tr": [
+      "Haskell Wexler",
+      "Vittorio Storaro",
+      "Conrad Hall",
+      "Gordon Willis"
+    ],
+    "options_en": [
+      "Haskell Wexler",
+      "Vittorio Storaro",
+      "Conrad Hall",
+      "Gordon Willis"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Görüntü yönetmenliğini Haskell Wexler (Bill Butler ile birlikte) üstlenmiştir.",
+    "explanation_en": "Haskell Wexler served as cinematographer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q26",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şef Bromden'ın başlangıçta koğuştaki herkes tarafından ne olduğu sanılıyordu?",
+    "question_en": "What did everyone at the hospital initially believe about Chief Bromden?",
+    "options_tr": [
+      "İngilizce bilmediği",
+      "Sağır ve dilsiz olduğu",
+      "Süper güçleri olduğu",
+      "Eski bir doktor olduğu"
+    ],
+    "options_en": [
+      "That he spoke no English",
+      "That he was deaf and mute",
+      "That he had superpowers",
+      "That he was a former doctor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Şef kimseyle konuşmadığı için sağır ve dilsiz sanılır; ancak McMurphy ona sakız verince 'Ah, Juicy Fruit' diyerek konuşur.",
+    "explanation_en": "Everyone thinks Chief is deaf and mute until McMurphy offers him gum and he says, 'Juicy Fruit.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q27",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "McMurphy'nin hastalar arasında kurduğu kart oyununda para yerine ne ile bahis oynanır?",
+    "question_en": "In McMurphy's ward poker/blackjack games, what do the patients eventually bet with instead of money?",
+    "options_tr": [
+      "Çikolata",
+      "İlaç hapları",
+      "Sigara",
+      "Çoraplar"
+    ],
+    "options_en": [
+      "Chocolate",
+      "Pills",
+      "Cigarettes",
+      "Socks"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hastalar hemşirenin kilitlediği sigaralar üzerinden bahis oynarlar.",
+    "explanation_en": "They bet with cigarettes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q28",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Dr. Spivey karakterini kim oynamıştır (Oregon State Hospital'ın gerçek başhekimi miydi)?",
+    "question_en": "Who played Dr. John Spivey in the film?",
+    "options_tr": [
+      "Ken Kesey",
+      "Michael Douglas",
+      "Miloš Forman",
+      "Oregon Eyalet Hastanesi'nin gerçek başhekimi Dr. Dean Brooks"
+    ],
+    "options_en": [
+      "Ken Kesey",
+      "Michael Douglas",
+      "Miloš Forman",
+      "Dr. Dean Brooks, the real superintendent of Oregon State Hospital"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hastanenin gerçek müdürü Dr. Dean Brooks filmde bizzat Dr. Spivey'yi canlandırmıştır.",
+    "explanation_en": "Dr. Dean Brooks, the hospital's real-life superintendent, played Dr. Spivey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q29",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hastaneden kaçamayan diğer hastalar McMurphy'nin gece koğuşta verdiği gizli Noel/veda partisinde ne yaparlar?",
+    "question_en": "What happens during the secret nighttime party McMurphy throws in the ward?",
+    "options_tr": [
+      "Hastaneyi ateşe verirler",
+      "Hemşire Ratched'ı kilitlerler",
+      "Televizyonu camdan atarlar",
+      "McMurphy'nin kız arkadaşlarını içeri alıp alkol içerler ve Billy'yi bir kadınla baş başa bırakırlar"
+    ],
+    "options_en": [
+      "They set the hospital on fire",
+      "They lock Nurse Ratched in a closet",
+      "They throw the TV out the window",
+      "They sneak in women and alcohol, and Billy spends time with Candy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "McMurphy Candy ve arkadaşı Rose'u gizlice içeri alır; eğlence sabah hemşirenin gelmesiyle kabusa döner.",
+    "explanation_en": "McMurphy sneaks in Candy and Rose with liquor, leading to morning disaster when Ratched arrives.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q30",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "McMurphy neden hastaneden kolayca çıkamaz, neden 'gönüllü' yatmadığını öğrenir?",
+    "question_en": "Why is McMurphy shocked when he learns why most of the other patients don't just leave?",
+    "options_tr": [
+      "Çoğu hastanın hastanede gönüllü olarak kaldığını, kendisinin ise mahkeme kararıyla tutulup doktorların onayı olmadan çıkamayacağını öğrenir",
+      "Parası olmadığı için çıkamaz",
+      "Kapıların elektrikli olduğunu öğrenir",
+      "Dışarıda savaş olduğunu sanır"
+    ],
+    "options_en": [
+      "He learns most others are there voluntarily, while he is committed by court order and must be discharged by doctors",
+      "He has no money",
+      "Doors are electrified",
+      "He thinks there's a war outside"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Diğer hastalar gönüllü olarak kendi korkularından oradadır; McMurphy ise yargı kararıyla tutulduğunu geç fark eder.",
+    "explanation_en": "Most patients are voluntary, whereas McMurphy is committed and can't leave until doctors say so.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q31",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ken Kesey film uyarlaması hakkında neden hoşnutsuzdu ve filmi hiç izlemediğini söylemişti?",
+    "question_en": "Why did author Ken Kesey notoriously clash with the film adaptation?",
+    "options_tr": [
+      "Roman Şef Bromden'ın birinci tekil şahıs anlatımıyla yazılmıştı, film ise bu bakış açısını çıkardı",
+      "Jack Nicholson'ı beğenmedi",
+      "Film çok kısaydı",
+      "Müzikleri sevmedi"
+    ],
+    "options_en": [
+      "Because the novel was narrated from Chief Bromden's first-person perspective, which the film omitted",
+      "He disliked Jack Nicholson",
+      "The movie was too short",
+      "He hated the music"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Roman Şef'in halüsinatif bakış açısıyla ilerlerken film üçüncü şahıs gerçekçi bir anlatımı seçmiştir.",
+    "explanation_en": "Kesey objected because the film dropped Chief Bromden's first-person narration.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q32",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film hangi yılda geçmektedir (Wikipedia kategorilerine göre)?",
+    "question_en": "In what year is the film One Flew Over the Cuckoo's Nest set?",
+    "options_tr": [
+      "1975",
+      "1955",
+      "1963",
+      "1980"
+    ],
+    "options_en": [
+      "1975",
+      "1955",
+      "1963",
+      "1980"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film 1963 yılında Oregon'da geçmektedir.",
+    "explanation_en": "The film is set in 1963.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q33",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "48. Akademi Ödülleri'nde McMurphy'nin arkadaşları arasında En İyi Yardımcı Erkek Oyuncu adaylığı alan Brad Dourif ödülü kime kaybetmiştir?",
+    "question_en": "At the 48th Oscars, Brad Dourif lost Best Supporting Actor, while the film swept the Big Five; how did Dourif perform?",
+    "options_tr": [
+      "Oscar'ı kazandı",
+      "Hiç aday gösterilmedi",
+      "İlk sinema filminde adaylık aldı ve BAFTA ile Altın Küre kazandı (Oscar'ı George Burns aldı)",
+      "Adaylıktan çekildi"
+    ],
+    "options_en": [
+      "He won the Oscar",
+      "He was not nominated",
+      "Nominated for his debut role (losing the Oscar to George Burns)",
+      "He withdrew"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Brad Dourif aday gösterildi ancak Oscar'ı The Sunshine Boys ile George Burns kazandı.",
+    "explanation_en": "Dourif was nominated for his debut performance.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q34",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Çekimler Oregon State Hospital'da kaç ay sürmüştür?",
+    "question_en": "How long did filming on location in Salem, Oregon and Depoe Bay last?",
+    "options_tr": [
+      "Bir yıl",
+      "Altı ay",
+      "Üç ay (Ocak 1975'ten itibaren)",
+      "İki hafta"
+    ],
+    "options_en": [
+      "One year",
+      "Six months",
+      "Three months (starting January 1975)",
+      "Two weeks"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Çekimler Ocak 1975'te başlamış ve üç ay sürmüştür.",
+    "explanation_en": "Filming began in January 1975 and lasted three months.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q35",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Akira Kurosawa'nın en sevdiği 100 film listesinde Guguk Kuşu yer almış mıdır (Wikipedia referanslarına göre)?",
+    "question_en": "According to Wikipedia references, did Akira Kurosawa include One Flew Over the Cuckoo's Nest on his list of 100 favorite films?",
+    "options_tr": [
+      "Sadece romanı övdü",
+      "Hayır, hiç izlemediğini söyledi",
+      "Listesi sadece Japon filmlerindendi",
+      "Evet"
+    ],
+    "options_en": [
+      "He only praised the novel",
+      "No, he said he never watched it",
+      "His list had only Japanese films",
+      "Yes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Far Out Magazine verilerine göre Akira Kurosawa en sevdiği 100 film arasında bu yapıma da yer vermiştir.",
+    "explanation_en": "Yes, Akira Kurosawa named it among his top 100 favourite films of all time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q36",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "McMurphy, Hemşire Ratched'ın sigara karnesi kuralını ve hap saatlerini protesto ettikten sonra ona uygulanan iki ağır tıbbi müdahale sırasıyla nelerdir?",
+    "question_en": "After McMurphy rebels and attacks Nurse Ratched, what two medical procedures are inflicted on him?",
+    "options_tr": [
+      "Hipnoz",
+      "Önce elektroşok tedavisi (ECT), ardından finalde lobotomi",
+      "Önce ilaç kürü, ardından taburcu",
+      "Sadece karantina"
+    ],
+    "options_en": [
+      "Hypnosis",
+      "First electroconvulsive therapy (ECT), and later a lobotomy",
+      "First medication, then discharge",
+      "Only solitary confinement"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Önce elektroşok verilir, Billy'nin ölümü sonrası Ratched'a saldırdığında ise lobotomi uygulanır.",
+    "explanation_en": "He is first subjected to electroshock therapy and later lobotomized after attacking Ratched.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q37",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "McMurphy'nin 'Yolumdan çekil oğlum, benim oksijenimi kullanıyorsun' veya koğuşta söylediği diğer isyankar sözlerle temsil ettiği temel tema nedir?",
+    "question_en": "What central conflict does McMurphy's rebellion against Nurse Ratched represent?",
+    "options_tr": [
+      "Bireysel özgürlük ve insan ruhunun katı kurumsal bürokrasiyle çatışması",
+      "Aile içi miras kavgası",
+      "Savaş karşıtlığı",
+      "Ekonomik kriz"
+    ],
+    "options_en": [
+      "Individual freedom versus oppressive institutional bureaucracy",
+      "Family inheritance dispute",
+      "Anti-war protest",
+      "Economic crisis"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film bireyin katı kurumsal sisteme ve otoriteye karşı mücadelesini işler.",
+    "explanation_en": "It depicts individual freedom clashing with rigid institutional bureaucracy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q38",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmdeki Billy Bibbit ve McMurphy'nin koğuşa gizlice getirdiği sarışın kadının adı nedir?",
+    "question_en": "What is the name of the woman McMurphy sneaks into the hospital ward?",
+    "options_tr": [
+      "Daisy",
+      "Mary Jane",
+      "Candy Starr",
+      "Lola"
+    ],
+    "options_en": [
+      "Daisy",
+      "Mary Jane",
+      "Candy Starr",
+      "Lola"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "McMurphy'nin çağırdığı kadın Candy Starr'dır.",
+    "explanation_en": "Her name is Candy Starr.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q39",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Hastalardan Harding karakterini (entellektüel, ellerini sürekli saklayan hasta) kim canlandırmıştır?",
+    "question_en": "Who played Dale Harding, the articulate patient leader?",
+    "options_tr": [
+      "Vincent Schiavelli",
+      "Scatman Crothers",
+      "Sydney Lassick",
+      "William Redfield"
+    ],
+    "options_en": [
+      "Vincent Schiavelli",
+      "Scatman Crothers",
+      "Sydney Lassick",
+      "William Redfield"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dale Harding rolünü William Redfield oynamıştır.",
+    "explanation_en": "William Redfield played Dale Harding.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q40",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2020 yılında Netflix'te yayımlanan ve Hemşire Ratched'ın geçmişini anlatan yan dizi (spin-off) hangisidir?",
+    "question_en": "Which spin-off series about Nurse Ratched's backstory is linked on Wikipedia?",
+    "options_tr": [
+      "The Ward",
+      "Ratched",
+      "Oregon 1963",
+      "Cuckoo's Nest"
+    ],
+    "options_en": [
+      "The Ward",
+      "Ratched",
+      "Oregon 1963",
+      "Cuckoo's Nest"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ryan Murphy'nin 2020 dizisi 'Ratched' bu karakterin kökenini konu alır.",
+    "explanation_en": "The spin-off series is titled 'Ratched.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q41",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Guguk Kuşu hangi dalda Altın Küre (Golden Globe) kazanmıştır?",
+    "question_en": "Which major Golden Globe Award did One Flew Over the Cuckoo's Nest win?",
+    "options_tr": [
+      "En İyi Film – Dram (ayrıca Yönetmen, Erkek Oyuncu, Kadın Oyuncu, Senaryo)",
+      "En İyi Müzikal",
+      "En İyi Animasyon",
+      "Sadece En İyi Müzik"
+    ],
+    "options_en": [
+      "Best Motion Picture – Drama (plus Director, Actor, Actress, Screenplay)",
+      "Best Musical",
+      "Best Animation",
+      "Only Best Score"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film Altın Küre'de de En İyi Drama Filmi dahil büyük ödülleri toplamıştır.",
+    "explanation_en": "It won Best Motion Picture – Drama at the Golden Globes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q42",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Şef Bromden'ın hastaneden kaçarken kırdığı pencerenin hemen öncesinde McMurphy'ye söylediği duygusal veda cümlesi nedir?",
+    "question_en": "Before suffocating the lobotomized McMurphy, what does Chief Bromden whisper to him?",
+    "options_tr": [
+      "Seni hiç unutmam",
+      "Sen olmadan gitmem, ama seninle de böyle gidemem ('I'm not going without you... I wouldn't leave you this way')",
+      "Beni bekle",
+      "Elveda dostum"
+    ],
+    "options_en": [
+      "I will never forget you",
+      "'I'm not going without you... I wouldn't leave you this way'",
+      "Wait for me",
+      "Goodbye my friend"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Şef, McMurphy'nin ruhunun zaten öldüğünü görerek onu bu halde bırakmayacağını söyler.",
+    "explanation_en": "Chief whispers he feels McMurphy is already gone and won't leave him in that state.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q43",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "McMurphy'nin 'Ben bu yerin kralıyım' tavrıyla başlattığı basketbol maçında Şef Bromden'ı nasıl oyuna dahil eder?",
+    "question_en": "How does McMurphy get silent giant Chief Bromden to participate in the ward basketball game?",
+    "options_tr": [
+      "Hemşireyi korkutarak",
+      "Ellerini havaya kaldırıp topu potaya atmayı öğreterek",
+      "Ona para vererek",
+      "Onu hakem yaparak"
+    ],
+    "options_en": [
+      "Scaring the nurse",
+      "By teaching him to raise his hands and shoot the ball into the hoop",
+      "By paying him",
+      "Making him referee"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "McMurphy Şef'in ellerini yukarı kaldırmasını sağlayarak ona özgüven ve takım ruhu kazandırır.",
+    "explanation_en": "McMurphy gets Chief to raise his hands and score, bringing him out of his shell.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q44",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmdeki koğuş hademesi Turkle karakterini kim canlandırmıştır?",
+    "question_en": "Which actor played the night orderly Mr. Turkle (who later played Hallorann in The Shining)?",
+    "options_tr": [
+      "Scatman Crothers",
+      "Will Sampson",
+      "Morgan Freeman",
+      "Ted Danson"
+    ],
+    "options_en": [
+      "Scatman Crothers",
+      "Will Sampson",
+      "Morgan Freeman",
+      "Ted Danson"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gece görevlisi Turkle'ı, The Shining'de de oynayan Scatman Crothers canlandırmıştır.",
+    "explanation_en": "Scatman Crothers played the night orderly Turkle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q45",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Guguk Kuşu hangi yıl BAFTA En İyi Film ödülünü kazanmıştır?",
+    "question_en": "In which ceremony year did One Flew Over the Cuckoo's Nest win the BAFTA Award for Best Film?",
+    "options_tr": [
+      "1971",
+      "1974",
+      "1980",
+      "1977 (1975 yapımı film olarak)"
+    ],
+    "options_en": [
+      "1971",
+      "1974",
+      "1980",
+      "1977"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 1977 BAFTA Ödülleri'nde En İyi Film ödülünü kazanmıştır.",
+    "explanation_en": "It won the BAFTA Award for Best Film in 1977.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q46",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Roger Ebert 1975 incelemesinde filmi överken hangi konuda ufak bir eleştiri getirmiştir?",
+    "question_en": "In his 1975 review, what reservation did Roger Ebert express about One Flew Over the Cuckoo's Nest?",
+    "options_tr": [
+      "Jack Nicholson'ın yaşlı kalmasını",
+      "Sonlara doğru hikayenin taşıyabileceğinden büyük mesajlar vermeye çalışıp karakterlerin insani yönünün gölgelenmesini",
+      "Süresinin çok kısa olmasını",
+      "Müziklerin çok gürültülü olmasını"
+    ],
+    "options_en": [
+      "Nicholson being too old",
+      "Insisting on making larger allegorical points at the end so characters' human qualities get lost",
+      "Runtime being too short",
+      "Music being too loud"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ebert, filmin sonlara doğru alegorik mesajlara fazla yüklenmesini eleştirmiştir.",
+    "explanation_en": "Ebert felt it insisted on making points larger than its story at the end.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q47",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Miloš Forman bu filmi çekmeden önce hangi ülkeden ABD'ye göç etmişti?",
+    "question_en": "From which country had director Miloš Forman emigrated before directing One Flew Over the Cuckoo's Nest?",
+    "options_tr": [
+      "Polonya",
+      "Yugoslavya",
+      "Çekoslovakya",
+      "Macaristan"
+    ],
+    "options_en": [
+      "Poland",
+      "Yugoslavia",
+      "Czechoslovakia",
+      "Hungary"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Miloš Forman Çekoslovakya doğumlu olup Prag Baharı sonrası ABD'ye yerleşmiştir.",
+    "explanation_en": "Miloš Forman emigrated from Czechoslovakia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q48",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Jack Nicholson, McMurphy rolüyle kazandığı Oscar'ı kariyerinde kaçıncı Oscar olarak almıştır?",
+    "question_en": "Which Academy Award win was One Flew Over the Cuckoo's Nest for Jack Nicholson?",
+    "options_tr": [
+      "İlk Oscar'ı",
+      "Üçüncü Oscar'ı",
+      "Dördüncü Oscar'ı",
+      "İkinci Oscar'ı"
+    ],
+    "options_en": [
+      "His first Oscar",
+      "His third Oscar",
+      "His fourth Oscar",
+      "His second Oscar"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jack Nicholson dört adaylığın ardından ilk Oscar ödülünü bu filmle kazanmıştır.",
+    "explanation_en": "It was Jack Nicholson's first Academy Award win.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q49",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "McMurphy'nin hastalarla balık teknesine çıktığında tekne kaptanına hastaları nasıl tanıttığı sahne komiktir?",
+    "question_en": "How does McMurphy introduce the mental patients to the boat captain during their fishing trip?",
+    "options_tr": [
+      "Her birinin ünlü doktorlar ve profesörler olduğunu söyleyerek",
+      "Film ekibi olduklarını söyleyerek",
+      "FBI ajanları olduklarını söyleyerek",
+      "Ünlü bir beyzbol takımı olduklarını söyleyerek"
+    ],
+    "options_en": [
+      "Introducing them as prominent doctors and professors",
+      "Saying they are a film crew",
+      "Saying they are FBI agents",
+      "Saying they are a baseball team"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "McMurphy hastaları saygın doktorlar olarak tanıtarak tekneyi kiralar.",
+    "explanation_en": "McMurphy passes the patients off as distinguished doctors.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_019_q50",
+    "showId": "movie_019",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "İngilizce 'One Flew Over the Cuckoo's Nest' adı nereden gelmektedir?",
+    "question_en": "Where does the title 'One Flew Over the Cuckoo's Nest' come from?",
+    "options_tr": [
+      "Bir çocuk sayışmacasından ('...one flew east, one flew west, one flew over the cuckoo's nest')",
+      "Shakespeare'in Hamlet oyunundan",
+      "Bir İncil ayetinden",
+      "Oregon eyalet marşından"
+    ],
+    "options_en": [
+      "From a children's folk counting rhyme",
+      "From Shakespeare's Hamlet",
+      "From a Bible verse",
+      "From Oregon's state anthem"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Başlık, üç kazın uçtuğu geleneksel çocuk tekerlemesinden gelir (doğuya, batıya ve guguk kuşunun yuvasının üzerinden).",
+    "explanation_en": "The title comes from a traditional children's counting rhyme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "auth": {
+    "login_title": "Giriş Yap",
+    "email_label": "E-posta",
+    "password_label": "Şifre",
+    "sign_in_email": "E-posta ile Giriş Yap",
+    "sign_up_email": "Kayıt Ol",
+    "sign_in_google": "Google ile Devam Et",
+    "sign_in_apple": "Apple ile Devam Et",
+    "auth_error": "Giriş yapılamadı. Lütfen tekrar deneyin."
+  },
+  "home": {
+    "title": "QuiZapp",
+    "categories": "Kategoriler",
+    "shows": "Diziler & Filmler",
+    "create_room": "Oda Kur",
+    "join_room": "Odaya Katıl"
+  },
+  "room": {
+    "waiting_players": "Oyuncular bekleniyor...",
+    "time_left": "Kalan Süre",
+    "answer_submitted": "Cevabın gönderildi",
+    "time_up": "Süre doldu!",
+    "correct": "Doğru!",
+    "wrong": "Yanlış!",
+    "score": "Puan",
+    "streak": "Seri"
+  },
+  "chat": {
+    "placeholder": "Mesaj yaz...",
+    "send": "Gönder",
+    "rate_limit": "Çok hızlı mesaj gönderiyorsunuz.",
+    "report_message": "Mesajı Şikayet Et",
+    "report_sent": "Şikayetiniz iletildi."
+  },
+  "profile": {
+    "title": "Profil",
+    "coins": "Jeton",
+    "points": "Toplam Puan",
+    "language": "Dil",
+    "logout": "Çıkış Yap"
+  },
+  "account_deletion": {
+    "button": "Hesabı Kalıcı Olarak Sil",
+    "confirm_title": "Hesabını silmek istediğine emin misin?",
+    "confirm_body": "Profilin ve giriş bilgilerin kalıcı olarak silinecektir. Bu işlem geri alınamaz.",
+    "confirm_action": "Evet, Sil",
+    "cancel": "Vazgeç",
+    "success": "Hesabınız silindi."
+  },
+  "ads": {
+    "watch_rewarded": "Reklam İzle ve Jeton Kazan",
+    "loading": "Reklam yükleniyor...",
+    "not_ready": "Reklam şu an hazır değil.",
+    "reward_pending": "Ödülünüz sunucu doğrulaması sonrası hesabınıza yansıyacaktır."
+  }
+}

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_033_q01",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Pianist (Piyanist, 2002) filminin yönetmeni kimdir?",
+    "question_en": "Who directed The Pianist (2002)?",
+    "options_tr": [
+      "Roman Polanski",
+      "Steven Spielberg",
+      "Roberto Benigni",
+      "Miloš Forman"
+    ],
+    "options_en": [
+      "Roman Polanski",
+      "Steven Spielberg",
+      "Roberto Benigni",
+      "Miloš Forman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "The Pianist, Roman Polanski tarafından yönetilmiştir.",
+    "explanation_en": "The Pianist was directed by Roman Polanski.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q02",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Polonyalı Yahudi piyanist Władysław Szpilman'ı kim canlandırmıştır?",
+    "question_en": "Who starred as Polish-Jewish pianist Władysław Szpilman in The Pianist?",
+    "options_tr": [
+      "Joseph Fiennes",
+      "Adrien Brody",
+      "Thomas Kretschmann",
+      "Ed Stoppard"
+    ],
+    "options_en": [
+      "Joseph Fiennes",
+      "Adrien Brody",
+      "Thomas Kretschmann",
+      "Ed Stoppard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Adrien Brody, Władysław Szpilman rolüyle En İyi Erkek Oyuncu Oscar'ını kazanmıştır.",
+    "explanation_en": "Adrien Brody starred as Władysław Szpilman, winning the Academy Award for Best Actor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q03",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Pianist, 2002 Cannes Film Festivali'nde hangi en büyük ödülü kazanmıştır?",
+    "question_en": "Which top prize did The Pianist win at the 2002 Cannes Film Festival?",
+    "options_tr": [
+      "Jüri Büyük Ödülü",
+      "En İyi Yönetmen",
+      "Altın Palmiye (Palme d'Or)",
+      "En İyi Senaryo"
+    ],
+    "options_en": [
+      "Grand Prix",
+      "Best Director",
+      "Palme d'Or",
+      "Best Screenplay"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, 2002 Cannes Film Festivali'nde Altın Palmiye'yi (Palme d'Or) kazanmıştır.",
+    "explanation_en": "The Pianist won the Palme d'Or at the 2002 Cannes Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q04",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Harabeler arasında saklanan Szpilman'ı bulan ve ona yiyecek getiren Alman subayı Yüzbaşı Wilm Hosenfeld'i kim oynamıştır?",
+    "question_en": "Who portrayed German Captain Wilm Hosenfeld, who discovers and helps Szpilman?",
+    "options_tr": [
+      "Christoph Waltz",
+      "Til Schweiger",
+      "Daniel Brühl",
+      "Thomas Kretschmann"
+    ],
+    "options_en": [
+      "Christoph Waltz",
+      "Til Schweiger",
+      "Daniel Brühl",
+      "Thomas Kretschmann"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzbaşı Wilm Hosenfeld'i Alman oyuncu Thomas Kretschmann canlandırmıştır.",
+    "explanation_en": "Captain Wilm Hosenfeld was played by Thomas Kretschmann.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q05",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Szpilman, harabeler içindeki evde Yüzbaşı Hosenfeld'in önünde piyanoda hangi bestecinin eserini çalar?",
+    "question_en": "Which composer's piece does Szpilman play on the piano when confronted by Captain Hosenfeld?",
+    "options_tr": [
+      "Frédéric Chopin (Ballade No. 1 in G minor)",
+      "Beethoven",
+      "Mozart",
+      "Bach"
+    ],
+    "options_en": [
+      "Frédéric Chopin (Ballade No. 1 in G minor)",
+      "Beethoven",
+      "Mozart",
+      "Bach"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Szpilman, Hosenfeld'in önünde Chopin'in Sol minör 1. Balad'ını (Ballade No. 1 in G minor) çalar.",
+    "explanation_en": "Szpilman plays Frédéric Chopin's 'Ballade No. 1 in G minor' for Hosenfeld.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q06",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "75. Akademi Ödülleri'nde The Pianist hangi 3 dalda Oscar kazanmıştır?",
+    "question_en": "Which 3 Academy Awards did The Pianist win at the 75th Oscars?",
+    "options_tr": [
+      "En İyi Film, En İyi Müzik, En İyi Kurgu",
+      "En İyi Yönetmen (Polanski), En İyi Uyarlama Senaryo (Harwood) ve En İyi Erkek Oyuncu (Brody)",
+      "En İyi Görüntü, En İyi Ses, En İyi Kostüm",
+      "En İyi Yabancı Film, En İyi Makyaj, En İyi Efekt"
+    ],
+    "options_en": [
+      "Best Picture, Best Score, Best Editing",
+      "Best Director (Polanski), Best Adapted Screenplay (Harwood), and Best Actor (Brody)",
+      "Best Cinematography, Best Sound, Best Costume",
+      "Best Foreign Film, Best Makeup, Best Effects"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film; En İyi Yönetmen, En İyi Uyarlama Senaryo ve En İyi Erkek Oyuncu dallarında 3 Oscar kazanmıştır.",
+    "explanation_en": "The Pianist won Best Director (Polanski), Best Adapted Screenplay (Harwood), and Best Actor (Brody).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q07",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin senaryosunu Władysław Szpilman'ın 1946 tarihli anılarından kim uyarlamıştır?",
+    "question_en": "Who adapted the screenplay from Władysław Szpilman's 1946 memoir?",
+    "options_tr": [
+      "Tom Stoppard",
+      "Eric Roth",
+      "Ronald Harwood",
+      "Christopher Hampton"
+    ],
+    "options_en": [
+      "Tom Stoppard",
+      "Eric Roth",
+      "Ronald Harwood",
+      "Christopher Hampton"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Senaryo Ronald Harwood tarafından uyarlanmıştır.",
+    "explanation_en": "The screenplay was adapted by Ronald Harwood.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q08",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Savaş sonrası kurtuluşta Polonya askerleri Szpilman'ı neden Alman sanıp ateş açmaya kalkışır?",
+    "question_en": "Why do Polish soldiers mistake Szpilman for a German after liberation?",
+    "options_tr": [
+      "Almanca konuştuğu için",
+      "Alman tankının içinden çıktığı için",
+      "Elinde Alman silahı olduğu için",
+      "Yüzbaşı Hosenfeld'in verdiği Alman subay paltosunu giydiği için"
+    ],
+    "options_en": [
+      "He speaks German",
+      "He exits a German tank",
+      "He holds a German rifle",
+      "Because he is wearing Captain Hosenfeld's German greatcoat"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Szpilman, Hosenfeld'in soğuktan korunması için bıraktığı Alman paltosunu giydiği için 'Üşüyorum' diyerek kendini açıklar.",
+    "explanation_en": "Szpilman is wearing Hosenfeld's German greatcoat; when asked why, he famously replies, 'I'm cold.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q09",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Pianist filminde olaylar ağırlıklı olarak hangi şehirde geçmektedir?",
+    "question_en": "In which city does The Pianist primarily take place?",
+    "options_tr": [
+      "Varşova (Warsaw)",
+      "Kraków",
+      "Berlin",
+      "Prag"
+    ],
+    "options_en": [
+      "Warsaw",
+      "Kraków",
+      "Berlin",
+      "Prague"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, II. Dünya Savaşı sırasında işgal altındaki Varşova'da geçmektedir.",
+    "explanation_en": "The film is set in Warsaw during World War II.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q10",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin açılış sahnesinde Eylül 1939'da Szpilman Polonya Radyosu'nda canlı yayında Chopin'in hangi eserini çalarken bina bombalanır?",
+    "question_en": "In the opening scene, which piece is Szpilman playing live on Warsaw radio when the station is bombed?",
+    "options_tr": [
+      "Ballade No. 1",
+      "Nocturne in C-sharp minor, Op. posth.",
+      "Grande Polonaise brillante",
+      "Ay Işığı Sonatı"
+    ],
+    "options_en": [
+      "Ballade No. 1",
+      "Nocturne in C-sharp minor, Op. posth.",
+      "Grande Polonaise brillante",
+      "Moonlight Sonata"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin başında Chopin'in Do diyez minör Noktürn'ünü (Nocturne in C-sharp minor) çalarken radyo binası bombalanır.",
+    "explanation_en": "At the beginning of the film, Szpilman is playing Chopin's Nocturne in C-sharp minor when the radio station is bombed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q11",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman'ın ailesi 1942'de hangi ölüm kampına giden trene bindirilir?",
+    "question_en": "To which extermination camp are Szpilman's family members deported on trains in August 1942?",
+    "options_tr": [
+      "Auschwitz",
+      "Sobibor",
+      "Treblinka",
+      "Majdanek"
+    ],
+    "options_en": [
+      "Auschwitz",
+      "Sobibor",
+      "Treblinka",
+      "Majdanek"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Szpilman'ın ailesi Ağustos 1942'de Treblinka imha kampına gönderilir.",
+    "explanation_en": "His family is sent on a train headed to the Treblinka extermination camp in August 1942.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q12",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman, ailesiyle birlikte Treblinka trenine binmekten son anda kimin yardımıyla kurtulur?",
+    "question_en": "Who separates Szpilman from his family at the railhead, allowing him to escape the train to Treblinka?",
+    "options_tr": [
+      "Bir Alman generali",
+      "Kardeşi Henryk",
+      "Babası Samuel",
+      "Tanıdığı bir Yahudi Getto Polisi üyesi (Itzhak Heller)"
+    ],
+    "options_en": [
+      "A German general",
+      "His brother Henryk",
+      "His father Samuel",
+      "A member of the Jewish Ghetto Police whom Szpilman knows"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tanıdığı bir Yahudi Getto Polisi görevlisi, onu sıradan çekip çıkararak trenin dışında bırakır.",
+    "explanation_en": "A member of the Jewish Ghetto Police whom Szpilman knows separates him from his family at the railhead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q13",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman'ın filmin sonunda büyük bir konser salonunda orkestra eşliğinde çaldığı Chopin eseri hangisidir?",
+    "question_en": "Which Chopin piece does Szpilman perform with an orchestra in a concert hall at the end of the film?",
+    "options_tr": [
+      "Grande Polonaise brillante, Op. 22",
+      "Nocturne in C-sharp minor",
+      "Ballade No. 1",
+      "Devrim Etüdü"
+    ],
+    "options_en": [
+      "Grande Polonaise brillante, Op. 22",
+      "Nocturne in C-sharp minor",
+      "Ballade No. 1",
+      "Revolutionary Étude"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Szpilman, savaş sonrası kariyerine Chopin'in 'Grande Polonaise brillante' eseriyle devam eder.",
+    "explanation_en": "Szpilman resumes his career performing Chopin's 'Grande Polonaise brillante' with an orchestra.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q14",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman'ın tavan arasında saklandığı terk edilmiş evde duyduğu ve daha sonra Hosenfeld'in çaldığı anlaşılan eser nedir?",
+    "question_en": "What piece is heard being played in the abandoned house when Szpilman hides in the attic (played by Hosenfeld)?",
+    "options_tr": [
+      "Bach - Çello Süiti No. 1",
+      "Beethoven - Ay Işığı Sonatı (Piano Sonata No. 14)",
+      "Chopin - Balad No. 1",
+      "Mozart - Requiem"
+    ],
+    "options_en": [
+      "Bach - Cello Suite No. 1",
+      "Beethoven - Piano Sonata No. 14 (Moonlight Sonata)",
+      "Chopin - Ballade No. 1",
+      "Mozart - Requiem"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Alman subay Hosenfeld, evde Beethoven'ın 14. Piyano Sonatı'nı (Ay Işığı Sonatı) çalmaktadır.",
+    "explanation_en": "The piece heard in the abandoned house is Beethoven's Piano Sonata No. 14 (Moonlight Sonata), played by Hosenfeld.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q15",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman'a saklanması için yardım eden eski romantik ilgisi Dorota'yı kim canlandırmıştır?",
+    "question_en": "Who played Dorota, Szpilman's former romantic interest who helps him?",
+    "options_tr": [
+      "Julia Rayner",
+      "Maureen Lipman",
+      "Emilia Fox",
+      "Ruth Platt"
+    ],
+    "options_en": [
+      "Julia Rayner",
+      "Maureen Lipman",
+      "Emilia Fox",
+      "Ruth Platt"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dorota rolünü Emilia Fox canlandırmıştır.",
+    "explanation_en": "Dorota was portrayed by Emilia Fox.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q16",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Wilm Hosenfeld'e savaş sonrasında ne olmuştur?",
+    "question_en": "What happened to Captain Wilm Hosenfeld after the war?",
+    "options_tr": [
+      "Amerika'ya göç etti",
+      "Almanya'da yargılandı",
+      "Szpilman ile konser verdi",
+      "1952 yılında bir Sovyet savaş esiri kampında öldü"
+    ],
+    "options_en": [
+      "Emigrated to America",
+      "Was tried in Germany",
+      "Performed with Szpilman",
+      "He died in a Soviet prisoner-of-war camp in 1952"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin kapanış yazısına göre Yüzbaşı Wilm Hosenfeld 1952 yılında bir Sovyet esir kampında hayatını kaybetmiştir.",
+    "explanation_en": "The closing captions state that Captain Wilm Hosenfeld died in a Soviet prisoner-of-war camp in 1952.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q17",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gerçek Władysław Szpilman kaç yaşına kadar yaşamıştır?",
+    "question_en": "Until what age did the real Władysław Szpilman live?",
+    "options_tr": [
+      "88 (6 Temmuz 2000'e kadar)",
+      "76",
+      "65",
+      "94"
+    ],
+    "options_en": [
+      "88 (until 6 July 2000)",
+      "76",
+      "65",
+      "94"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Szpilman, 6 Temmuz 2000 tarihinde 88 yaşında vefat edene dek Varşova'da yaşamıştır.",
+    "explanation_en": "Władysław Szpilman continued to live in Warsaw until his death on 6 July 2000 at age 88.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q18",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Adrien Brody'nin piyanoda ellerinin yakın çekimlerini aslında hangi Polonyalı klasik piyanist çalmıştır?",
+    "question_en": "Which Polish classical pianist performed the close-up shots of Szpilman's hands playing the piano?",
+    "options_tr": [
+      "Krystian Zimerman",
+      "Janusz Olejniczak",
+      "Rafał Blechacz",
+      "Martha Argerich"
+    ],
+    "options_en": [
+      "Krystian Zimerman",
+      "Janusz Olejniczak",
+      "Rafał Blechacz",
+      "Martha Argerich"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yakın çekim piyano sahnelerini ve film müziklerindeki piyano kayıtlarını Polonyalı piyanist Janusz Olejniczak çalmıştır.",
+    "explanation_en": "Close-up shots of Szpilman's hands and the soundtrack recordings were performed by Polish classical pianist Janusz Olejniczak.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q19",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Pianist'in müziklerini besteleyen besteci kimdir?",
+    "question_en": "Who composed the original score for The Pianist?",
+    "options_tr": [
+      "Zbigniew Preisner",
+      "Jan A. P. Kaczmarek",
+      "Wojciech Kilar",
+      "Ennio Morricone"
+    ],
+    "options_en": [
+      "Zbigniew Preisner",
+      "Jan A. P. Kaczmarek",
+      "Wojciech Kilar",
+      "Ennio Morricone"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin özgün müzikleri Wojciech Kilar tarafından bestelenmiştir.",
+    "explanation_en": "The film's original music was composed by Wojciech Kilar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q20",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Pianist'in görüntü yönetmeni kimdir?",
+    "question_en": "Who was the cinematographer of The Pianist?",
+    "options_tr": [
+      "Janusz Kamiński",
+      "Piotr Sobociński",
+      "Sławomir Idziak",
+      "Paweł Edelman"
+    ],
+    "options_en": [
+      "Janusz Kamiński",
+      "Piotr Sobociński",
+      "Sławomir Idziak",
+      "Paweł Edelman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin görüntü yönetmenliğini Paweł Edelman yapmıştır.",
+    "explanation_en": "The cinematography was by Paweł Edelman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q21",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Roman Polanski'nin başrol için ilk tercihi olan ancak tiyatro taahhüdü nedeniyle rolü reddeden oyuncu kimdir?",
+    "question_en": "Who was Polanski's first choice for the lead role of Szpilman before turning it down for a theatrical commitment?",
+    "options_tr": [
+      "Joseph Fiennes",
+      "Ralph Fiennes",
+      "Jude Law",
+      "Ewan McGregor"
+    ],
+    "options_en": [
+      "Joseph Fiennes",
+      "Ralph Fiennes",
+      "Jude Law",
+      "Ewan McGregor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Polanski ilk olarak Joseph Fiennes'i düşünmüş, Fiennes tiyatro oyunu nedeniyle reddedince Londra'da 1.400'den fazla oyuncu seçmeye katılmıştır.",
+    "explanation_en": "Joseph Fiennes was Polanski's first choice, but he turned it down due to a theatrical commitment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q22",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Roman Polanski, Adrien Brody'ye başrolü teklif etmeye hangi 2000 yapımı filmi izledikten sonra karar vermiştir?",
+    "question_en": "Which 2000 film did Roman Polanski watch before deciding to offer Adrien Brody the lead role?",
+    "options_tr": [
+      "The Thin Red Line",
+      "Harrison's Flowers",
+      "Summer of Sam",
+      "Liberty Heights"
+    ],
+    "options_en": [
+      "The Thin Red Line",
+      "Harrison's Flowers",
+      "Summer of Sam",
+      "Liberty Heights"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Polanski, 'Harrison's Flowers' (2000) filmini izledikten sonra Paris'teki ilk görüşmede Adrien Brody'ye rolü teklif etmiştir.",
+    "explanation_en": "After watching 'Harrison's Flowers' (2000), Polanski offered Adrien Brody the leading role during their first meeting in Paris.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q23",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Roman Polanski çocukluğunda bizzat hangi gettodan kaçarak hayatta kalmıştır?",
+    "question_en": "From which ghetto did director Roman Polanski himself escape as a child?",
+    "options_tr": [
+      "Varşova Gettosu",
+      "Łódź Gettosu",
+      "Kraków Gettosu",
+      "Vilnius Gettosu"
+    ],
+    "options_en": [
+      "Warsaw Ghetto",
+      "Łódź Ghetto",
+      "Kraków Ghetto",
+      "Vilnius Ghetto"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Polanski çocukken annesinin ölümünün ardından Kraków Gettosu'ndan kaçıp Polonyalı bir çiftçinin ahırında saklanarak hayatta kalmıştır.",
+    "explanation_en": "Polanski escaped from the Kraków Ghetto as a child after the death of his mother.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q24",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin çekimlerinde Varşova Gettosu ve yıkılmış şehir görüntüleri Almanya'daki hangi stüdyonun açık alanında yeniden yaratılmıştır?",
+    "question_en": "At which German studio's backlot were the Warsaw Ghetto and ruined city recreated?",
+    "options_tr": [
+      "Bavaria Film",
+      "MMC Stüdyoları",
+      "UFA Stüdyoları",
+      "Babelsberg Stüdyosu (Potsdam)"
+    ],
+    "options_en": [
+      "Bavaria Film",
+      "MMC Studios",
+      "UFA Studios",
+      "Babelsberg Studio (Potsdam)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çekimler Potsdam'daki Babelsberg Stüdyosu'nun açık alanında ve yıkılacak eski Sovyet ordusu kışlalarında başlamıştır.",
+    "explanation_en": "The Warsaw Ghetto and ruined city were recreated on the backlot of Babelsberg Studio in Potsdam, Germany.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q25",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Varşova'da çekimler sırasında dönem binalarının bolluğu nedeniyle seçilen ilçe hangisidir?",
+    "question_en": "Which rundown district in Warsaw was chosen for filming because of its abundance of original buildings?",
+    "options_tr": [
+      "Praga",
+      "Mokotów",
+      "Wola",
+      "Żoliborz"
+    ],
+    "options_en": [
+      "Praga",
+      "Mokotów",
+      "Wola",
+      "Żoliborz"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Orijinal binaların fazlalığı nedeniyle Varşova'nın Praga bölgesi çekim için seçilmiştir.",
+    "explanation_en": "The rundown district of Praga in Warsaw was chosen for filming because of its abundance of original buildings.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q26",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Pianist, 2003 BAFTA Ödülleri'nde hangi iki büyük ödülü kazanmıştır?",
+    "question_en": "Which two major BAFTA Awards did The Pianist win in 2003?",
+    "options_tr": [
+      "En İyi Erkek Oyuncu ve En İyi Senaryo",
+      "En İyi Film ve En İyi Yönetmen",
+      "En İyi Müzik ve En İyi Kurgu",
+      "En İyi Görüntü ve En İyi Ses"
+    ],
+    "options_en": [
+      "Best Actor and Best Screenplay",
+      "Best Film and Best Direction",
+      "Best Music and Best Editing",
+      "Best Cinematography and Best Sound"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 2003 BAFTA Ödülleri'nde En İyi Film ve En İyi Yönetmen ödüllerini kazanmıştır.",
+    "explanation_en": "It won the BAFTA Award for Best Film and Best Direction in 2003.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q27",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fransa'nın César Ödülleri'nde The Pianist toplam kaç ödül kazanmıştır?",
+    "question_en": "How many French César Awards did The Pianist win?",
+    "options_tr": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "options_en": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film; En İyi Film, En İyi Yönetmen ve En İyi Erkek Oyuncu dahil 7 César ödülü kazanmıştır.",
+    "explanation_en": "The film won seven French César Awards, including Best Picture, Best Director, and Best Actor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q28",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin kurgucusu kimdir?",
+    "question_en": "Who edited The Pianist?",
+    "options_tr": [
+      "Sam O'Steen",
+      "Thelma Schoonmaker",
+      "Simona Paggi",
+      "Hervé de Luze"
+    ],
+    "options_en": [
+      "Sam O'Steen",
+      "Thelma Schoonmaker",
+      "Simona Paggi",
+      "Hervé de Luze"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin kurgusu Hervé de Luze tarafından yapılmıştır.",
+    "explanation_en": "The Pianist was edited by Hervé de Luze.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q29",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Pianist'in süresi kaç dakikadır?",
+    "question_en": "What is the running time of The Pianist?",
+    "options_tr": [
+      "149 dakika",
+      "132 dakika",
+      "118 dakika",
+      "168 dakika"
+    ],
+    "options_en": [
+      "149 minutes",
+      "132 minutes",
+      "118 minutes",
+      "168 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin süresi 149 dakikadır.",
+    "explanation_en": "The running time of The Pianist is 149 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q30",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Szpilman'ın babası Samuel ve annesi Edwarda'yı kimler canlandırmıştır?",
+    "question_en": "Who played Szpilman's parents, Samuel and Edwarda Szpilman?",
+    "options_tr": [
+      "Ben Kingsley ve Meryl Streep",
+      "Frank Finlay ve Maureen Lipman",
+      "Ian Holm ve Judi Dench",
+      "Albert Finney ve Helen Mirren"
+    ],
+    "options_en": [
+      "Ben Kingsley and Meryl Streep",
+      "Frank Finlay and Maureen Lipman",
+      "Ian Holm and Judi Dench",
+      "Albert Finney and Helen Mirren"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Baba Samuel Szpilman'ı Frank Finlay, anne Edwarda Szpilman'ı Maureen Lipman canlandırmıştır.",
+    "explanation_en": "Frank Finlay played Samuel Szpilman and Maureen Lipman played Edwarda Szpilman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q31",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin ortasında Dorota'nın çello ile çaldığı klasik eser hangisidir?",
+    "question_en": "Which cello piece is heard in the middle of the film, played by Dorota?",
+    "options_tr": [
+      "Elgar - Çello Konçertosu",
+      "Dvořák - Çello Konçertosu",
+      "Bach - 1. Çello Süiti'nden Prelüd (Prelude from Cello Suite No. 1)",
+      "Saint-Saëns - Kuğu"
+    ],
+    "options_en": [
+      "Elgar - Cello Concerto",
+      "Dvořák - Cello Concerto",
+      "Bach - Prelude from Cello Suite No. 1",
+      "Saint-Saëns - The Swan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dorota'nın çaldığı çello eseri Bach'ın 1. Çello Süiti'nden Prelüd'dür.",
+    "explanation_en": "The cello piece played by Dorota is the Prelude from Bach's Cello Suite No. 1.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q32",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Pianist hangi dört ülkenin ortak yapımıdır?",
+    "question_en": "The Pianist was a co-production of which four countries?",
+    "options_tr": [
+      "ABD, İngiltere, İtalya, Polonya",
+      "Almanya, Avusturya, Polonya, ABD",
+      "Polonya, Rusya, Fransa, İsviçre",
+      "Fransa, Almanya, Polonya ve Birleşik Krallık"
+    ],
+    "options_en": [
+      "USA, UK, Italy, Poland",
+      "Germany, Austria, Poland, USA",
+      "Poland, Russia, France, Switzerland",
+      "France, Germany, Poland, and the United Kingdom"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film; Fransa, Almanya, Polonya ve Birleşik Krallık ortak yapımıdır.",
+    "explanation_en": "The film was a co-production by France, the United Kingdom, Germany, and Poland.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q33",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman ailesi 1939'da Varşova'yı terk etmekten neden vazgeçer?",
+    "question_en": "Why do Szpilman and his family decide to stay in Warsaw in 1939 instead of fleeing?",
+    "options_tr": [
+      "İngiltere ve Fransa'nın Almanya'ya savaş ilan ettiğini duyup rahatladıkları için",
+      "Trenler iptal olduğu için",
+      "Paraları yetmediği için",
+      "Babası hastalandığı için"
+    ],
+    "options_en": [
+      "Because they are relieved to learn Britain and France have declared war on Germany",
+      "Trains were canceled",
+      "They lacked money",
+      "His father fell ill"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İngiltere ve Fransa'nın Almanya'ya savaş ilan ettiğini duyunca rahatlayıp Varşova'da kalırlar.",
+    "explanation_en": "Relieved to learn that Britain and France have declared war on Germany, Szpilman stays in Warsaw with his family.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q34",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Alman işgali altındaki Varşova'da Yahudiler kollarına ne takmaya zorlanır?",
+    "question_en": "What are Jews forced to wear under Nazi occupation in Warsaw?",
+    "options_tr": [
+      "Kırmızı şapka",
+      "Mavi Davut Yıldızı (Star of David) kol bandı",
+      "Siyah ceket",
+      "Yeşil rozet"
+    ],
+    "options_en": [
+      "Red hats",
+      "Blue Star of David armbands",
+      "Black coats",
+      "Green badges"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yahudiler, mavi Davut Yıldızı (Star of David) taşıyan kol bantları takmaya zorlanırlar.",
+    "explanation_en": "Jews are forced to wear blue Star of David armbands.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q35",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "BBC'nin 2016 yılında hazırladığı '21. Yüzyılın En İyi 100 Filmi' listesinde yer alan The Pianist, Rotten Tomatoes'da yüzde kaç eleştirmen puanına sahiptir?",
+    "question_en": "What approval rating does The Pianist hold on Rotten Tomatoes?",
+    "options_tr": [
+      "%82",
+      "%89",
+      "%95",
+      "%100"
+    ],
+    "options_en": [
+      "82%",
+      "89%",
+      "95%",
+      "100%"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Rotten Tomatoes'da 186 eleştirmen yorumunun %95'inden olumlu puan almıştır.",
+    "explanation_en": "On Rotten Tomatoes, 95% of 186 critics' reviews are positive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q36",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Pianist dünya çapında gişede ne kadar hasılat elde etmiştir?",
+    "question_en": "How much did The Pianist gross worldwide?",
+    "options_tr": [
+      "45 milyon dolar",
+      "80 milyon dolar",
+      "210 milyon dolar",
+      "120.1 milyon dolar"
+    ],
+    "options_en": [
+      "$45 million",
+      "$80 million",
+      "$210 million",
+      "$120.1 million"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "35 milyon dolar bütçeli film, dünya genelinde 120.1 milyon dolar hasılat elde etmiştir.",
+    "explanation_en": "On a $35 million budget, The Pianist grossed $120.1 million worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q37",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman ve ailesi geçinebilmek için ilk başta hangi değerli eşyalarını satmak zorunda kalır?",
+    "question_en": "What prized possession do Szpilman and his family sell to survive?",
+    "options_tr": [
+      "Büyük piyanosunu (grand piano)",
+      "Aile yadigarı mücevherleri",
+      "Keman koleksiyonunu",
+      "Antika tabloları"
+    ],
+    "options_en": [
+      "His grand piano",
+      "Family jewelry",
+      "A violin collection",
+      "Antique paintings"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Szpilman ve ailesi hayatta kalabilmek için büyük piyanosu dahil eşyalarını satarlar.",
+    "explanation_en": "Szpilman and his family sell their belongings, including his grand piano, in order to survive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q38",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hosenfeld savaş sonrası esir kampında geçerken başka bir tutuklunun kendisine ne olduğunu duyar ve Szpilman'a haber yollamaya çalışır?",
+    "question_en": "In the Soviet POW camp, what former profession does a passing former camp inmate lament losing, prompting Hosenfeld to ask if he knows Szpilman?",
+    "options_tr": [
+      "Ressam",
+      "Kemancı (violinist)",
+      "Yazar",
+      "Doktor"
+    ],
+    "options_en": [
+      "Painter",
+      "Violinist",
+      "Writer",
+      "Doctor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kariyerini kaybetmiş bir kemancıya Szpilman'ı tanıyıp tanımadığını sorar ve kendisi için referans getirmesini ister, ancak geri döndüklerinde kamp artık boştur.",
+    "explanation_en": "One passing inmate laments losing his career as a violinist; Hosenfeld asks if he knows Szpilman to bring him as a character reference.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q39",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Szpilman'ın gizlenmesine yardım eden Polonya direnişi üyesi çift kimlerdir?",
+    "question_en": "Who are the Polish resistance couple who help Szpilman go into hiding?",
+    "options_tr": [
+      "Henryk ve Halina",
+      "Marek Gębczyński ve Dorota",
+      "Andrzej Bogucki ve Janina Godlewska",
+      "Jurek ve Regina"
+    ],
+    "options_en": [
+      "Henryk and Halina",
+      "Marek Gębczyński and Dorota",
+      "Andrzej Bogucki and Janina Godlewska",
+      "Jurek and Regina"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Szpilman, Polonya direnişindeki arkadaşları Andrzej Bogucki ve eşi Janina Godlewska'nın yardımıyla saklanır.",
+    "explanation_en": "Szpilman goes into hiding with help from his friends Andrzej Bogucki and his wife Janina Godlewska.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q40",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman, Almanların çekilmesinin ardından kurtarılan Varşova'da hayatta kalırken Yüzbaşı Hosenfeld ona giderken ne bırakır?",
+    "question_en": "What does Captain Hosenfeld leave Szpilman before the Germans retreat from Warsaw in January 1945?",
+    "options_tr": [
+      "Bir silah ve pasaport",
+      "Altın saat",
+      "Bir piyano",
+      "Büyük miktarda yiyecek ve kendi Alman paltosunu (greatcoat)"
+    ],
+    "options_en": [
+      "A gun and a passport",
+      "A gold watch",
+      "A piano",
+      "A large supply of food and his greatcoat"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hosenfeld, savaştan sonra Szpilman'ı Polonya Radyosu'nda dinleyeceğine söz verir ve ona bolca yiyecek ile paltosunu bırakır.",
+    "explanation_en": "Hosenfeld promises to listen to him on Polish Radio after the war and leaves him a large supply of food and his greatcoat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q41",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman'ın babası, annesi ve kardeşleri dışında Warsaw Ghetto'da yaşadığı korkunç olaylardan biri nedir?",
+    "question_en": "What brutal SS raid do Szpilman and his family witness from their window in the Warsaw Ghetto?",
+    "options_tr": [
+      "Tekerlekli sandalyedeki bir adamın balkondan aşağı atılması",
+      "Bir tren patlaması",
+      "Bir tiyatro yangını",
+      "Bir banka soygunu"
+    ],
+    "options_en": [
+      "A man in a wheelchair being thrown off a balcony to his death",
+      "A train explosion",
+      "A theater fire",
+      "A bank robbery"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Szpilman ailesi, karşı apartmana yapılan SS baskınında tekerlekli sandalyedeki yaşlı bir adamın balkondan atıldığını görür.",
+    "explanation_en": "They witness an SS raid opposite them, during which a man who uses a wheelchair is thrown off the balcony.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q42",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman'ın erkek kardeşi Henryk ile kız kardeşleri Regina ve Halina'yı kimler canlandırmıştır?",
+    "question_en": "Who played Szpilman's siblings Henryk, Regina, and Halina?",
+    "options_tr": [
+      "Adrien Brody, Emilia Fox ve Ruth Platt",
+      "Ed Stoppard, Julia Rayner ve Jessica Kate Meyer",
+      "Thomas Kretschmann, Maureen Lipman ve Frank Finlay",
+      "Michał Żebrowski, Daniel Caltagirone ve Roy Smiles"
+    ],
+    "options_en": [
+      "Adrien Brody, Emilia Fox, and Ruth Platt",
+      "Ed Stoppard, Julia Rayner, and Jessica Kate Meyer",
+      "Thomas Kretschmann, Maureen Lipman, and Frank Finlay",
+      "Michał Żebrowski, Daniel Caltagirone, and Roy Smiles"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Henryk'i Ed Stoppard, Regina'yı Julia Rayner ve Halina'yı Jessica Kate Meyer oynamıştır.",
+    "explanation_en": "Ed Stoppard played Henryk, Julia Rayner played Regina, and Jessica Kate Meyer played Halina.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q43",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman 1943'teki Varşova Gettosu Ayaklanması'nı nereden izler?",
+    "question_en": "From where does Szpilman watch the April 1943 Warsaw Ghetto Uprising unfold?",
+    "options_tr": [
+      "Radyo binasından",
+      "Treblinka'dan",
+      "Getto dışındaki saklandığı yerden",
+      "Bir hastaneden"
+    ],
+    "options_en": [
+      "From the radio station",
+      "From Treblinka",
+      "From his hiding place outside the ghetto",
+      "From a hospital"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Szpilman, Nisan 1943'teki getto ayaklanmasını saklandığı daireden izler.",
+    "explanation_en": "Szpilman watches the uprising unfold and fail in April 1943 from his hiding place.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q44",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Szpilman Alman bölgesindeki yeni saklandığı yerde neden hiç piyano çalamaz?",
+    "question_en": "Why can Szpilman not play the piano in the apartment in the German quarter?",
+    "options_tr": [
+      "Piyano bozuk olduğu için",
+      "Anahtarı olmadığı için",
+      "Parmakları kırıldığı için",
+      "Karşısındaki Alman polis (Schutzpolizei) karakolunun dikkatini çekmekten korktuğu için"
+    ],
+    "options_en": [
+      "The piano is broken",
+      "It has no keys",
+      "His fingers are broken",
+      "For fear of drawing attention opposite a German Schutzpolizei station"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Daire bir Alman polis istasyonunun tam karşısında olduğu için yakalanma korkusuyla piyano çalamaz.",
+    "explanation_en": "The new apartment is opposite a German Schutzpolizei station, so he cannot play for fear of drawing attention.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q45",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Alman birlikleri 1944 Varşova Ayaklanması sırasında Szpilman'ın saklandığı apartmana neyle ateş açar?",
+    "question_en": "What do German troops use to destroy Szpilman's apartment block during the 1944 Warsaw Uprising?",
+    "options_tr": [
+      "Bir tank (tank)",
+      "Sadece el bombaları",
+      "Denizaltı",
+      "Topçu bataryası"
+    ],
+    "options_en": [
+      "A tank",
+      "Only grenades",
+      "A submarine",
+      "Artillery"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Alman birlikleri direnişçilerin mevzilendiği apartmanı bir tankla vurarak yıkar.",
+    "explanation_en": "German troops destroy his apartment with a tank.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q46",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin ikinci yarısında Alman subay Hosenfeld gelmeden önce Szpilman terk edilmiş evde hangi hastalığa yakalanıp zayıf düşmüştür?",
+    "question_en": "Which illness and condition does Szpilman suffer from while neglected by his handler in the German quarter?",
+    "options_tr": [
+      "Tifo",
+      "Yetersiz beslenme ve sarılık (malnourishment and jaundice)",
+      "Zatürre",
+      "Kızamık"
+    ],
+    "options_en": [
+      "Typhus",
+      "Malnourishment and jaundice",
+      "Pneumonia",
+      "Measles"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Szpilman, kendisiyle ilgilenmesi gereken kişi tarafından ihmal edilince yetersiz beslenme ve sarılığa (jaundice) yakalanır.",
+    "explanation_en": "Szpilman suffers from malnourishment and jaundice after being neglected and exploited by his handler.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q47",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Szpilman ve ailesinin Treblinka'ya gönderilmek üzere bekletildiği Umschlagplatz sahnesi Varşova'da nerede çekilmiştir?",
+    "question_en": "Where in Warsaw was the Umschlagplatz deportation scene filmed?",
+    "options_tr": [
+      "Varşova Tren Garı'nda",
+      "Kraków Meydanı'nda",
+      "Varşova Ulusal Savunma Üniversitesi'nde (National Defence University of Warsaw)",
+      "Babelsberg Stüdyosu'nda"
+    ],
+    "options_en": [
+      "Warsaw Central Station",
+      "Kraków Square",
+      "At the National Defence University of Warsaw",
+      "Babelsberg Studio"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Umschlagplatz sahnesi Varşova Ulusal Savunma Üniversitesi alanında çekilmiştir.",
+    "explanation_en": "The Umschlagplatz scene was filmed at the National Defence University of Warsaw.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q48",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Alman askerlerinin hastaneyi alev makineleriyle (flamethrowers) yaktığı sahneler Almanya'da nerede çekilmiştir?",
+    "question_en": "Where in Germany were the scenes of German soldiers burning the hospital with flamethrowers filmed?",
+    "options_tr": [
+      "Münih'te",
+      "Frankfurt'ta",
+      "Hamburg limanında",
+      "Beelitz'deki terk edilmiş bir Sovyet askeri hastanesinde"
+    ],
+    "options_en": [
+      "In Munich",
+      "In Frankfurt",
+      "At Hamburg port",
+      "At an abandoned Soviet military hospital in Beelitz"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hastane yangını sahneleri Beelitz'deki terk edilmiş bir Sovyet askeri hastanesinde çekilmiştir.",
+    "explanation_en": "Those scenes were filmed at an abandoned Soviet military hospital in Beelitz, Germany.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q49",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Pianist, 2023 yılında orijinal negatifinden hangi formatta tamamen restore edilmiştir?",
+    "question_en": "In what format was The Pianist released in 2023 after being completely restored from the original negative?",
+    "options_tr": [
+      "4K UHD",
+      "DVD",
+      "VHS",
+      "LaserDisc"
+    ],
+    "options_en": [
+      "4K UHD",
+      "DVD",
+      "VHS",
+      "LaserDisc"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Görüntü yönetmeni Paweł Edelman'ın desteğiyle restore edilen film 2023'te 4K UHD olarak yayınlanmıştır.",
+    "explanation_en": "Restored with the assistance of Paweł Edelman, it was released on 4K UHD in 2023.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_033_q50",
+    "showId": "movie_033",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Pianist'in ilk gösterimi hangi tarihte Cannes Film Festivali'nde yapılmıştır?",
+    "question_en": "When did The Pianist premiere at the Cannes Film Festival?",
+    "options_tr": [
+      "6 Eylül 2002",
+      "24 Mayıs 2002",
+      "4 Aralık 2002",
+      "24 Ocak 2003"
+    ],
+    "options_en": [
+      "6 September 2002",
+      "24 May 2002",
+      "4 December 2002",
+      "24 January 2003"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film ilk olarak 24 Mayıs 2002'de Cannes Film Festivali'nde gösterilmiştir.",
+    "explanation_en": "The Pianist premiered at the 2002 Cannes Film Festival on 24 May 2002.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

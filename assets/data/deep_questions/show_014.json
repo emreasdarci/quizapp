@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_014_q01",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1990 yılında PBS'te yayınlanan dokuz bölümlük belgesel mini dizi The Civil War'un yönetmeni ve yaratıcısı kimdir?",
+    "question_en": "Who created and directed the 1990 nine-part PBS documentary miniseries The Civil War?",
+    "options_tr": [
+      "Oliver Stone",
+      "Steven Spielberg",
+      "Martin Scorsese",
+      "Ken Burns"
+    ],
+    "options_en": [
+      "Oliver Stone",
+      "Steven Spielberg",
+      "Martin Scorsese",
+      "Ken Burns"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "The Civil War, Ken Burns tarafından yaratılıp yönetilmiş ve uzun soluklu televizyon belgeselciliğini yeniden şekillendirmiştir.",
+    "explanation_en": "The Civil War was created and directed by Ken Burns, reshaping long-form television documentary filmmaking.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q02",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Civil War (1990) belgeselinin ana anlatıcısı (narrator) kimdir?",
+    "question_en": "Who served as the primary narrator of The Civil War (1990)?",
+    "options_tr": [
+      "Sam Waterston",
+      "Morgan Freeman",
+      "David McCullough",
+      "Jason Robards"
+    ],
+    "options_en": [
+      "Sam Waterston",
+      "Morgan Freeman",
+      "David McCullough",
+      "Jason Robards"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ünlü tarihçi ve yazar David McCullough, belgeselin tamamının ana anlatımını üstlenmiştir.",
+    "explanation_en": "Historian and author David McCullough served as the primary narrator of the miniseries.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q03",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Civil War (1990) belgeseli toplam kaç bölümden oluşmaktadır ve ilk yayınında kaç gece üst üste yayınlanmıştır?",
+    "question_en": "How many episodes does The Civil War (1990) have, and over how many consecutive nights did it originally air on PBS?",
+    "options_tr": [
+      "6 bölüm, 3 gece",
+      "5 bölüm, 5 gece",
+      "10 bölüm, 10 gece",
+      "9 bölüm, 5 gece"
+    ],
+    "options_en": [
+      "6 episodes, 3 nights",
+      "5 episodes, 5 nights",
+      "10 episodes, 10 nights",
+      "9 episodes, 5 nights"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "9 bölümden oluşan belgesel, 23–27 Eylül 1990 tarihleri arasında PBS'te beş gece üst üste yayınlanmıştır.",
+    "explanation_en": "The nine-episode series originally aired on PBS over five consecutive nights from September 23 to 27, 1990.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q04",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Civil War'da Abraham Lincoln'ün sözlerini ve mektuplarını hangi oyuncu seslendirmiştir?",
+    "question_en": "Which actor voiced the quotes and writings of Abraham Lincoln in The Civil War?",
+    "options_tr": [
+      "Arthur Miller",
+      "Jason Robards",
+      "Morgan Freeman",
+      "Sam Waterston"
+    ],
+    "options_en": [
+      "Arthur Miller",
+      "Jason Robards",
+      "Morgan Freeman",
+      "Sam Waterston"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sam Waterston Abraham Lincoln'ü, Jason Robards Ulysses S. Grant'i ve Morgan Freeman Frederick Douglass'ı seslendirmiştir.",
+    "explanation_en": "Sam Waterston voiced Abraham Lincoln, while Jason Robards voiced Ulysses S. Grant and Morgan Freeman voiced Frederick Douglass.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q05",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ken Burns'ün bu belgeselde tarihi sabit fotoğraflar üzerinde yavaşça yakınlaşma ve kaydırma yapma tekniğine sonradan ne ad verilmiştir?",
+    "question_en": "What name was later given to the technique of slowly zooming and panning across still photographs used extensively in The Civil War?",
+    "options_tr": [
+      "Mathew Brady efekti",
+      "Still-motion efekti",
+      "PBS geçişi",
+      "Ken Burns efekti"
+    ],
+    "options_en": [
+      "The Mathew Brady effect",
+      "The still-motion effect",
+      "The PBS pan",
+      "The Ken Burns effect"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "16.000'e yakın dönem fotoğrafı ve tablosu üzerinde uygulanan yavaş yakınlaşma ve kaydırma tekniği 'Ken Burns efekti' olarak adlandırılmıştır.",
+    "explanation_en": "The series' slow zooming and panning across still archival photographs was later termed the 'Ken Burns effect'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q06",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Civil War belgeselinde 1861'den 1865'e uzanan savaşın ilk ve son bölümlerinin adları sırasıyla nelerdir?",
+    "question_en": "What are the titles of the first (1861) and ninth/final (1865) episodes of The Civil War?",
+    "options_tr": [
+      "'Forever Free' ve 'Appomattox'",
+      "'A Very Bloody Affair' ve 'War Is All Hell'",
+      "'The Cause' ve 'The Better Angels of Our Nature'",
+      "'Simply Murder' ve 'Most Hallowed Ground'"
+    ],
+    "options_en": [
+      "'Forever Free' and 'Appomattox'",
+      "'A Very Bloody Affair' and 'War Is All Hell'",
+      "'The Cause' and 'The Better Angels of Our Nature'",
+      "'Simply Murder' and 'Most Hallowed Ground'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1. bölüm 'The Cause' (1861), 9. ve final bölümü ise 'The Better Angels of Our Nature' (1865) adını taşır.",
+    "explanation_en": "Episode 1 is titled 'The Cause' (1861) and Episode 9 is titled 'The Better Angels of Our Nature' (1865).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q07",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Ken Burns'e The Civil War belgeselini yapma ilhamını veren, savaş dönemine ait binlerce tarihi fotoğrafın ünlü fotoğrafçısı kimdir?",
+    "question_en": "Whose historic 19th-century photographs inspired Ken Burns to create The Civil War?",
+    "options_tr": [
+      "Dorothea Lange",
+      "Ansel Adams",
+      "Mathew Brady",
+      "Walker Evans"
+    ],
+    "options_en": [
+      "Dorothea Lange",
+      "Ansel Adams",
+      "Mathew Brady",
+      "Walker Evans"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "19. yüzyıl fotoğrafçısı Mathew Brady'nin İç Savaş fotoğrafları Ken Burns'e bu belgeseli yapma ilhamını vermiştir.",
+    "explanation_en": "Mathew Brady's contemporary Civil War photographs inspired Ken Burns to make the series.",
+    "imageAsset": "assets/images/questions/show_014_q07.png",
+    "visualPrompt_en": "A vintage 1860s wooden wet-plate bellows field camera mounted on a brass-fitted tripod beside glass negative plates on a grassy hillside, sepia-toned warm lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q08",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "The Civil War belgeselinin 5. bölümü olan 'The Universe of Battle' hangi 1863 muharebesinin üç gününü ayrıntılı biçimde ele alır?",
+    "question_en": "Episode 5, 'The Universe of Battle' (1863), focuses extensively on the three days of which pivotal battle?",
+    "options_tr": [
+      "Antietam",
+      "Appomattox",
+      "Shiloh",
+      "Gettysburg"
+    ],
+    "options_en": [
+      "Antietam",
+      "Appomattox",
+      "Shiloh",
+      "Gettysburg"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "5. bölüm 'The Universe of Battle'; 'Gettysburg: The First Day', 'The Second Day' ve 'The Third Day' alt başlıklarıyla 1863 Gettysburg Muharebesi'ni işler.",
+    "explanation_en": "Episode 5 covers the first, second, and third days of the 1863 Battle of Gettysburg alongside the siege of Vicksburg.",
+    "imageAsset": "assets/images/questions/show_014_q08.png",
+    "visualPrompt_en": "A misty 19th-century stone wall along a gentle rolling green ridge with an antique brass field cannon silhouette at dawn, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q09",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Belgesel boyunca tam 25 kez çalınan ve sıkça 19. yüzyıl İç Savaş şarkısı sanılsa da aslında Jay Ungar tarafından 1982'de bestelenen tema müziğinin adı nedir?",
+    "question_en": "Heard twenty-five times in the series and often mistaken for a 19th-century song, what is the title of this theme composed by Jay Ungar in 1982?",
+    "options_tr": [
+      "Battle Cry of Freedom",
+      "When Johnny Comes Marching Home",
+      "Shenandoah",
+      "Ashokan Farewell"
+    ],
+    "options_en": [
+      "Battle Cry of Freedom",
+      "When Johnny Comes Marching Home",
+      "Shenandoah",
+      "Ashokan Farewell"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jay Ungar'ın 1982'de bestelediği 'Ashokan Farewell', belgeseldeki tek modern müzik parçasıdır ve 25 kez çalınır.",
+    "explanation_en": "Composed by Jay Ungar in 1982, 'Ashokan Farewell' is the only modern piece of music in the film and is heard twenty-five times.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_014_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second wistful acoustic solo fiddle waltz melody with gentle acoustic guitar accompaniment."
+  },
+  {
+    "id": "show_014_q10",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Belgeselde 'We Are Climbing Jacob's Ladder' adlı ilahiyi akapella olarak seslendiren Afrikalı-Amerikalı şarkıcı ve akademisyen kimdir?",
+    "question_en": "Who performed the a cappella vocal version of the spiritual 'We Are Climbing Jacob's Ladder' in The Civil War?",
+    "options_tr": [
+      "Aretha Franklin",
+      "Odetta",
+      "Mahalia Jackson",
+      "Bernice Johnson Reagon"
+    ],
+    "options_en": [
+      "Aretha Franklin",
+      "Odetta",
+      "Mahalia Jackson",
+      "Bernice Johnson Reagon"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Şarkıcı, akademisyen ve aktivist Bernice Johnson Reagon, diğer kadın vokallerle birlikte 'We Are Climbing Jacob's Ladder'ı akapella seslendirmiştir.",
+    "explanation_en": "Bernice Johnson Reagon and several other female voices performed 'We Are Climbing Jacob's Ladder' a cappella.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_014_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second soulful a cappella female vocal harmony spiritual refrain."
+  },
+  {
+    "id": "show_014_q11",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Civil War belgeselinde 19. yüzyıla ait marşları piyano ağıtlarına dönüştüren düzenlemeleriyle müzikologların övgüsünü kazanan piyanist kimdir?",
+    "question_en": "Which pianist earned critical acclaim for rearranging rousing 19th-century Civil War marches into lyrical piano lamentations for the series?",
+    "options_tr": [
+      "Molly Mason",
+      "Clara Schumann",
+      "Jacqueline Schwab",
+      "Ronnie Gilbert"
+    ],
+    "options_en": [
+      "Molly Mason",
+      "Clara Schumann",
+      "Jacqueline Schwab",
+      "Ronnie Gilbert"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Piyanist Jacqueline Schwab'ın 'Bonnie Blue Flag' ve 'Battle Cry of Freedom' gibi marşlara yaptığı lirik piyano düzenlemeleri büyük beğeni toplamıştır.",
+    "explanation_en": "Pianist Jacqueline Schwab rearranged songs like 'Bonnie Blue Flag' and 'Battle Cry of Freedom' into lyrical piano lamentations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q12",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Civil War'da diğer tüm yorumculardan daha fazla ekran süresi alan yazar ve tarihçi kimdir?",
+    "question_en": "Which writer and Civil War commentator received more screen time in The Civil War than any other interviewee?",
+    "options_tr": [
+      "Ed Bearss",
+      "Barbara J. Fields",
+      "Shelby Foote",
+      "Stephen Oates"
+    ],
+    "options_en": [
+      "Ed Bearss",
+      "Barbara J. Fields",
+      "Shelby Foote",
+      "Stephen Oates"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Gazeteci ve romancı Shelby Foote, belgeseldeki tüm yorumcular arasında en fazla ekran süresine sahip isimdir.",
+    "explanation_en": "Writer and novelist Shelby Foote was given more screen time than any other commentator in the documentary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q13",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Belgeselde eski bir kölenin 104 yaşındaki kızı olan ve şiirleri yapımda önemli yer tutan görüşmeci kimdir?",
+    "question_en": "Who was the 104-year-old daughter of a former slave interviewed by Ken Burns, whose poetry features prominently in the series?",
+    "options_tr": [
+      "Mary Boykin Chesnut",
+      "Sojourner Truth",
+      "Harriet Tubman",
+      "Daisy Turner"
+    ],
+    "options_en": [
+      "Mary Boykin Chesnut",
+      "Sojourner Truth",
+      "Harriet Tubman",
+      "Daisy Turner"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Burns, 1988'de vefat eden 104 yaşındaki sözlü tarihçi Daisy Turner ile röportaj yapmış ve şiirlerine belgeselde yer vermiştir.",
+    "explanation_en": "Burns interviewed Daisy Turner, a 104-year-old daughter of a former slave, whose poetry features prominently in the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q14",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Civil War'un senaryosunu Ken Burns ve kardeşi Ric Burns ile birlikte kim yazmıştır?",
+    "question_en": "Who co-wrote the script for The Civil War alongside Ken Burns and his brother Ric Burns?",
+    "options_tr": [
+      "David McCullough",
+      "Shelby Foote",
+      "Geoffrey C. Ward",
+      "Paul Barnes"
+    ],
+    "options_en": [
+      "David McCullough",
+      "Shelby Foote",
+      "Geoffrey C. Ward",
+      "Paul Barnes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Senaryo Geoffrey C. Ward ve Ric Burns tarafından Ken Burns ile birlikte kaleme alınmıştır.",
+    "explanation_en": "The documentary was written by Geoffrey C. Ward and Ric Burns with Ken Burns.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q15",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Civil War, ilk yayınlandığında ortalama 14 milyondan fazla izleyici ve en az bir bölümünü izleyen 39 milyondan fazla kişiyle hangi rekoru kırmıştır?",
+    "question_en": "With over 39 million viewers tuning in to at least one episode, what viewership milestone did The Civil War achieve?",
+    "options_tr": [
+      "Sadece kablolu TV rekorunu kırdı",
+      "ABD tarihinin en yüksek reytingli dizisi oldu",
+      "PBS tarihinin en çok izlenen programı oldu",
+      "BBC'de yılın en çok izlenen programı oldu"
+    ],
+    "options_en": [
+      "Broke only the cable TV record",
+      "Became the highest-rated drama in US history",
+      "Became the most-watched program ever to air on PBS",
+      "Became the most-watched program on BBC"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "The Civil War, akşam başına ortalama 14 milyonun üzerinde izleyiciyle PBS'te o güne kadar yayınlanan en çok izlenen program olmuştur.",
+    "explanation_en": "Averaging over 14 million viewers each evening, it became the most-watched program ever to air on PBS.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q16",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Belgeselde General William Tecumseh Sherman'ın sözlerini seslendiren ünlü Amerikalı oyun yazarı kimdir?",
+    "question_en": "Which famous American playwright voiced General William Tecumseh Sherman in The Civil War?",
+    "options_tr": [
+      "Tennessee Williams",
+      "Edward Albee",
+      "David Mamet",
+      "Arthur Miller"
+    ],
+    "options_en": [
+      "Tennessee Williams",
+      "Edward Albee",
+      "David Mamet",
+      "Arthur Miller"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ünlü oyun yazarı Arthur Miller, General William Tecumseh Sherman ve diğer bazı tarihi figürleri seslendirmiştir.",
+    "explanation_en": "Playwright Arthur Miller voiced William Tecumseh Sherman and others in the documentary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q17",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Civil War'un kendine özgü anlatım ve görsel üslubunu 2012 yılında 'Pillows and Blankets' adlı bölümüyle parodi haline getiren NBC sitcomu hangisidir?",
+    "question_en": "Which NBC sitcom parodied The Civil War's distinct documentary style in its 2012 episode 'Pillows and Blankets'?",
+    "options_tr": [
+      "Parks and Recreation",
+      "30 Rock",
+      "The Office",
+      "Community"
+    ],
+    "options_en": [
+      "Parks and Recreation",
+      "30 Rock",
+      "The Office",
+      "Community"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Community dizisinin 2012 yapımı 'Pillows and Blankets' bölümü, The Civil War'un üslubunun birebir parodisidir.",
+    "explanation_en": "The 2012 Community episode 'Pillows and Blankets' is a direct parody of The Civil War's style.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q18",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "9. bölüm olan 'The Better Angels of Our Nature'ın son sekansında 'Ashokan Farewell' eşliğinde okunan ünlü mektup hangi Birlik subayına aittir?",
+    "question_en": "Featured in the closing sequence accompanied by 'Ashokan Farewell', whose famous 1861 farewell letter to his wife Sarah is read in the series?",
+    "options_tr": [
+      "Joshua Lawrence Chamberlain",
+      "Sullivan Ballou",
+      "Elisha Hunt Rhodes",
+      "Sam Watkins"
+    ],
+    "options_en": [
+      "Joshua Lawrence Chamberlain",
+      "Sullivan Ballou",
+      "Elisha Hunt Rhodes",
+      "Sam Watkins"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Paul Roebling tarafından seslendirilen Binbaşı Sullivan Ballou'nun eşi Sarah'ya yazdığı dokunaklı mektup, belgeselin en ünlü anlarından biridir.",
+    "explanation_en": "Major Sullivan Ballou's poignant letter to his wife Sarah, voiced by Paul Roebling over 'Ashokan Farewell', is a signature moment of the series.",
+    "imageAsset": "assets/images/questions/show_014_q18.png",
+    "visualPrompt_en": "An aged cream-colored 1861 handwritten fountain-pen letter resting on a dark walnut desk beside a brass pocket watch and a small sepia daguerreotype locket, warm candlelight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q19",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "2. bölüm 'A Very Bloody Affair'da 'Ironclads' alt başlığıyla anlatılan ve 1862'de deniz savaşlarını değiştiren çatışma hangi iki zırhlı gemi arasındadır?",
+    "question_en": "Covered in Episode 2 under the vignette 'Ironclads', which revolutionary 1862 naval clash changed maritime warfare?",
+    "options_tr": [
+      "USS Maine ve CSS Alabama",
+      "HMS Victory ve USS Constitution",
+      "USS Monitor ve CSS Virginia",
+      "USS Enterprise ve HMS Dreadnought"
+    ],
+    "options_en": [
+      "USS Maine and CSS Alabama",
+      "HMS Victory and USS Constitution",
+      "USS Monitor and CSS Virginia",
+      "USS Enterprise and HMS Dreadnought"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1862'de zırhlı savaş gemileri (ironclads) Hampton Roads'ta karşı karşıya gelerek ahşap donanma çağını kapatmıştır.",
+    "explanation_en": "Episode 2 features the 'Ironclads' vignette detailing the historic 1862 clash of iron-armored warships.",
+    "imageAsset": "assets/images/questions/show_014_q19.png",
+    "visualPrompt_en": "A low-profile iron-plated 1860s steam warship with a rotating cylindrical gun turret floating across smoky calm coastal waters toward a sloped ironclad vessel, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q20",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "1. bölüm 'The Cause'da yer alan '4:30 a.m. April 12, 1861' alt başlığı Amerikan İç Savaşı'nı başlatan hangi olayı anlatır?",
+    "question_en": "In Episode 1, 'The Cause', what event is depicted in the vignette titled '4:30 a.m. April 12, 1861'?",
+    "options_tr": [
+      "Bull Run Muharebesi",
+      "Gettysburg Konuşması",
+      "Fort Sumter'ın bombalanması",
+      "Appomattox Teslimiyeti"
+    ],
+    "options_en": [
+      "The Battle of Bull Run",
+      "The Gettysburg Address",
+      "The bombardment of Fort Sumter",
+      "The surrender at Appomattox"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "12 Nisan 1861 sabaha karşı 04:30'da Fort Sumter'a açılan ateş Amerikan İç Savaşı'nı resmen başlatmıştır.",
+    "explanation_en": "The vignette '4:30 a.m. April 12, 1861' covers the opening bombardment of Fort Sumter that began the Civil War.",
+    "imageAsset": "assets/images/questions/show_014_q20.png",
+    "visualPrompt_en": "A brick coastal fortress on an island in Charleston harbor under a pre-dawn indigo sky with glowing orange mortar arcs streaking across the water, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q21",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Belgeselde 'Battle Hymn of the Republic' parçasının yeniden yorumlanan (reprise) versiyonunu hangi koro seslendirmiştir?",
+    "question_en": "Which choir performed the reprise of 'Battle Hymn of the Republic' on The Civil War soundtrack?",
+    "options_tr": [
+      "Fisk Jubilee Singers",
+      "Abyssinian Baptist Choir",
+      "Mormon Tabernacle Choir",
+      "Harlem Boys Choir"
+    ],
+    "options_en": [
+      "Fisk Jubilee Singers",
+      "Abyssinian Baptist Choir",
+      "Mormon Tabernacle Choir",
+      "Harlem Boys Choir"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Soundtrack albümünün 27. parçası olan 'Battle Hymn of the Republic (reprise)' Abyssinian Baptist Choir tarafından seslendirilmiştir.",
+    "explanation_en": "Track 27 on the soundtrack, 'Battle Hymn of the Republic (reprise)', was performed by the Abyssinian Baptist Choir.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_014_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second solemn gospel choir vocal swell in traditional 19th-century hymn harmony."
+  },
+  {
+    "id": "show_014_q22",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Belgeselin ses tasarımında dönemin bando marşlarını otantik biçimde çalan gruplardan biri olan ve 'Drums of War' ile 'Yankee Doodle'ı çalan topluluk hangisidir?",
+    "question_en": "Which brass band performed 'Drums of War', 'Yankee Doodle', and 'When Johnny Comes Marching Home' for The Civil War soundtrack?",
+    "options_tr": [
+      "United States Marine Band",
+      "Boston Pops Orchestra",
+      "Old Bethpage Brass Band",
+      "Fiddle Fever"
+    ],
+    "options_en": [
+      "United States Marine Band",
+      "Boston Pops Orchestra",
+      "Old Bethpage Brass Band",
+      "Fiddle Fever"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Old Bethpage Brass Band ve New American Brass Band, belgeseldeki otantik 19. yüzyıl bando marşlarını seslendirmiştir.",
+    "explanation_en": "The Old Bethpage Brass Band performed 'Drums of War', 'Yankee Doodle', and 'When Johnny Comes Marching Home' on the soundtrack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_014_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second crisp 19th-century field snare drum roll and period brass fife cadence."
+  },
+  {
+    "id": "show_014_q23",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Civil War belgeselinin yapım süreci toplam kaç yıl sürmüştür?",
+    "question_en": "How many years did the production of The Civil War take to complete?",
+    "options_tr": [
+      "2 yıl",
+      "5 yıl",
+      "8 yıl",
+      "10 yıl"
+    ],
+    "options_en": [
+      "2 years",
+      "5 years",
+      "8 years",
+      "10 years"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ken Burns ve ekibinin yaklaşık 16.000 fotoğraf ve belgeyi tarayarak tamamladığı yapım süreci beş yıl sürmüştür.",
+    "explanation_en": "Production of The Civil War ran for five years before its 1990 broadcast.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q24",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Civil War belgeselinde 40'tan fazla ödül kazanılmış; bunlar arasında iki Emmy ve iki Grammy dışında hangi prestijli tarih ödülü de yer almıştır?",
+    "question_en": "Among over 40 major honors including two Emmys and two Grammys, what $50,000 history prize was awarded to The Civil War?",
+    "options_tr": [
+      "Pulitzer Ödülü",
+      "Lincoln Ödülü (Lincoln Prize)",
+      "Bancroft Ödülü",
+      "National Book Award"
+    ],
+    "options_en": [
+      "Pulitzer Prize",
+      "The $50,000 Lincoln Prize",
+      "Bancroft Prize",
+      "National Book Award"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizi 2 Emmy, 2 Grammy, Peabody, duPont-Columbia ve D.W. Griffith ödüllerinin yanı sıra 50.000 dolarlık Lincoln Ödülü'nü kazanmıştır.",
+    "explanation_en": "The series won more than forty major honors, including two Emmys, two Grammys, a Peabody Award, and the $50,000 Lincoln Prize.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q25",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Birçok tarihçi The Civil War'u hangi iki temel tarih yazımı kusuru nedeniyle eleştirmiştir?",
+    "question_en": "For which two major historiographical shortcomings have academic historians criticized The Civil War?",
+    "options_tr": [
+      "Sadece deniz savaşlarına odaklanması ve Abraham Lincoln'ü hiç anmaması",
+      "Shelby Foote'un 'Lost Cause' (Kayıp Dava) bakışını öne çıkarması ve Yeniden İnşa (Reconstruction) dönemini işlememesi",
+      "Fotoğrafları renklendirmesi ve müzik kullanmaması",
+      "Sadece 1865 yılına odaklanması"
+    ],
+    "options_en": [
+      "Focusing only on naval battles and omitting Abraham Lincoln",
+      "Presenting Shelby Foote's Lost Cause views and neglecting the Reconstruction era",
+      "Colorizing archival photos and omitting music",
+      "Focusing exclusively on the year 1865"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tarihçiler, belgeselin Shelby Foote'un 'uzlaşılamama' çerçevesini (Lost Cause) öne çıkarmasını ve ırksal gerilimli Reconstruction dönemine girmemesini eleştirmiştir.",
+    "explanation_en": "Historians have criticized the film for presenting Shelby Foote's Lost Cause framing and for not delving into the subsequent Reconstruction era.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q26",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Civil War'un 25. yıl dönümü olan 2015'te yapılan 4K dijital restorasyonu hangi kurumun arşivindeki orijinal 16mm negatifler üzerinden gerçekleştirilmiştir?",
+    "question_en": "In 2015, for its 25th anniversary, where were the original 16mm camera negatives preserved that were used to create The Civil War's 4K restoration?",
+    "options_tr": [
+      "Smithsonian Enstitüsü",
+      "George Eastman House",
+      "Kongre Kütüphanesi",
+      "Ulusal Arşivler (NARA)"
+    ],
+    "options_en": [
+      "Smithsonian Institution",
+      "George Eastman House",
+      "Library of Congress",
+      "National Archives"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "2015'teki 4K HD restorasyon, orijinal 16mm kamera negatiflerinin korunduğu George Eastman House iş birliğiyle yapılmıştır.",
+    "explanation_en": "The 2015 4K restoration was carried out in association with the George Eastman House, where the original 16mm negatives are preserved.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q27",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Civil War'un 1994 yılının Haziran ayındaki tekrar yayını, Ken Burns'ün hangi bir sonraki büyük belgesel serisine hazırlık (lead-up) olarak ekrana getirilmiştir?",
+    "question_en": "The June 1994 rebroadcast of The Civil War served as a lead-up to which subsequent Ken Burns documentary series?",
+    "options_tr": [
+      "Jazz",
+      "Baseball",
+      "The West",
+      "The War"
+    ],
+    "options_en": [
+      "Jazz",
+      "Baseball",
+      "The West",
+      "The War"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizi Haziran 1994'te Ken Burns'ün bir sonraki büyük serisi olan 'Baseball'a hazırlık olarak yeniden yayınlanmıştır.",
+    "explanation_en": "The series was rebroadcast in June 1994 as a lead-up to Ken Burns's next series, Baseball.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q28",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Civil War'un 1.5 saatten uzun süren anlatım ve seslendirme kadrosunda, jenerikte 'Larry Fishburne' adıyla anılan ünlü oyuncu kimdir?",
+    "question_en": "Which famous actor appeared in the voice cast of The Civil War credited as 'Larry Fishburne'?",
+    "options_tr": [
+      "Laurence Fishburne",
+      "Samuel L. Jackson",
+      "Danny Glover",
+      "Denzel Washington"
+    ],
+    "options_en": [
+      "Laurence Fishburne",
+      "Samuel L. Jackson",
+      "Danny Glover",
+      "Denzel Washington"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Laurence Fishburne, 1990 yapımı belgeselin seslendirme kadrosunda dönemin kredisiyle 'Larry Fishburne' olarak yer almıştır.",
+    "explanation_en": "Laurence Fishburne was part of the extensive voice cast, credited at the time as 'Larry Fishburne'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q29",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "8. bölüm 'War Is All Hell'de Sherman'ın Yürüyüşü'nün ardından savaşın sonunu getiren ve 1865'teki teslimiyetin gerçekleştiği mekan hangisidir?",
+    "question_en": "Featured as the culminating vignette of Episode 8, 'War Is All Hell', where did the 1865 surrender depicted in the series take place?",
+    "options_tr": [
+      "Appomattox",
+      "Gettysburg",
+      "Vicksburg",
+      "Antietam"
+    ],
+    "options_en": [
+      "Appomattox",
+      "Gettysburg",
+      "Vicksburg",
+      "Antietam"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "8. bölüm 'War Is All Hell'; Sherman's March, Richmond ve finalde Appomattox teslimiyeti alt başlıklarıyla 1865 yılını anlatır.",
+    "explanation_en": "Episode 8 concludes with 'Appomattox', depicting the 1865 surrender following Sherman's March and the fall of Richmond.",
+    "imageAsset": "assets/images/questions/show_014_q29.png",
+    "visualPrompt_en": "A quiet 1865 two-story red-brick Virginia courthouse parlor with two antique wooden desks facing each other near a sunlit window and two folded military kepis, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q30",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Belgeselde Joshua Lawrence Chamberlain, Sullivan Ballou ve Oliver Wendell Holmes'u seslendiren oyuncu Paul Roebling'in yanında, General Robert E. Lee'yi hangi oyuncu seslendirmiştir?",
+    "question_en": "While Paul Roebling voiced figures like Joshua Lawrence Chamberlain and Sullivan Ballou, who voiced Confederate General Robert E. Lee?",
+    "options_tr": [
+      "George Black",
+      "Horton Foote",
+      "Jody Powell",
+      "Studs Terkel"
+    ],
+    "options_en": [
+      "George Black",
+      "Horton Foote",
+      "Jody Powell",
+      "Studs Terkel"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "George Black Robert E. Lee'yi, Horton Foote Jefferson Davis'i, Jody Powell ise Stonewall Jackson'ı seslendirmiştir.",
+    "explanation_en": "George Black voiced Robert E. Lee, while Horton Foote voiced Jefferson Davis and Jody Powell voiced Stonewall Jackson.",
+    "imageAsset": "assets/images/questions/show_014_q30.png",
+    "visualPrompt_en": "An antique 1860s brass-hilted cavalry saber resting across a folded gray wool Confederate officer's coat and leather field map case, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q31",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Jay Ungar 'Ashokan Farewell' parçasını hangi etkinlik sona erdikten sonraki 'kayıp ve özlem duygusundan' ilham alarak bestelemiştir?",
+    "question_en": "Out of what sense of loss and longing did Jay Ungar compose 'Ashokan Farewell' in 1982?",
+    "options_tr": [
+      "Yıllık Ashokan Müzik ve Dans Kamplarının sona ermesi",
+      "Vietnam Savaşı anması",
+      "Babası için yazdığı ağıt",
+      "New York'tan ayrılışı"
+    ],
+    "options_en": [
+      "The end of the annual Ashokan Music & Dance Camps",
+      "A Vietnam War memorial",
+      "An elegy for his father",
+      "Leaving New York City"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jay Ungar, 1982'de yıllık Ashokan Müzik ve Dans Kampları bittiğinde hissettiği kayıp ve özlem duygusuyla bu parçayı bestelediğini açıklamıştır.",
+    "explanation_en": "Jay Ungar described 'Ashokan Farewell' as coming out of 'a sense of loss and longing' after the annual Ashokan Music & Dance Camps ended.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_014_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second melancholic solo violin phrase fading into soft autumn wind."
+  },
+  {
+    "id": "show_014_q32",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "'Ashokan Farewell' parçası, albümünü yayımlayan Elektra Nonesuch plak şirketi için nasıl bir yayın rekoru kırmıştır?",
+    "question_en": "What milestone did 'Ashokan Farewell' achieve for the Elektra Nonesuch record label when the soundtrack was released?",
+    "options_tr": [
+      "Şirketin tarihindeki ilk tekli (single) yayını oldu",
+      "Dünyanın en uzun süren plak kaydı oldu",
+      "Sadece kaset formatında basıldı",
+      "Hiçbir radyoda çalınmadı"
+    ],
+    "options_en": [
+      "It became the label's first-ever single release",
+      "It became the longest vinyl recording ever",
+      "It was issued only on cassette",
+      "It was banned from radio play"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Ashokan Farewell', dizinin soundtrack albümünü çıkaran Elektra Nonesuch plak şirketinin tarihindeki ilk tekli (single) yayını olmuştur.",
+    "explanation_en": "'Ashokan Farewell' became the first-ever single release for the Elektra Nonesuch label, which released the soundtrack album.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_014_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second warm acoustic violin and piano duet cadence in 3/4 waltz time."
+  },
+  {
+    "id": "show_014_q33",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1996 yılında Robert Brent Toplin tarafından yayımlanan ve akademik tarihçilerin The Civil War belgeseline yönelik eleştirileri ile Ken Burns'ün yanıtlarını içeren kitabın adı nedir?",
+    "question_en": "What is the title of the 1996 book edited by Robert Brent Toplin featuring critical essays by academic historians and responses from Ken Burns?",
+    "options_tr": [
+      "The Civil War: An Illustrated History",
+      "Ken Burns's The Civil War: Historians Respond",
+      "Ashokan: Music of the Civil War",
+      "Shadow of the Lost Cause"
+    ],
+    "options_en": [
+      "The Civil War: An Illustrated History",
+      "Ken Burns's The Civil War: Historians Respond",
+      "Ashokan: Music of the Civil War",
+      "Shadow of the Lost Cause"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1996'da Robert Brent Toplin tarafından derlenen 'Ken Burns's The Civil War: Historians Respond', tarihçilerin eleştirilerini ve Burns'ün yanıtlarını bir araya getirir.",
+    "explanation_en": "Robert Brent Toplin's 1996 book 'Ken Burns's The Civil War: Historians Respond' gathered academic historians' critiques alongside Ken Burns's replies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q34",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Civil War belgeselinin 2002 yılındaki 12. yıl dönümü remaster çalışmasında 16mm filmlerin renk düzeltme ve dijital aktarımını yöneten baş kurgucu kimdir?",
+    "question_en": "Who was the main editor and post-production supervisor who oversaw the 2002 Spirit DataCine 12th-anniversary remastering of The Civil War?",
+    "options_tr": [
+      "Paul Barnes",
+      "Buddy Squires",
+      "Allen Moore",
+      "Tricia Reidy"
+    ],
+    "options_en": [
+      "Paul Barnes",
+      "Buddy Squires",
+      "Allen Moore",
+      "Tricia Reidy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Baş kurgucu Paul Barnes, 1989'da dar bütçe ve takvimle bitirilen filmin 2002'deki Spirit DataCine dijital remaster sürecini yönetmiştir.",
+    "explanation_en": "Main editor Paul Barnes oversaw the 2002 12th-anniversary remastering using a Spirit DataCine to eliminate dust and improve color.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q35",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Belgeselde 'Grant' ve 'Lee' dışında hangi ünlü Amerikalı şair, romancı ve eleştirmenler görüşmeci (interviewee) olarak yer almıştır?",
+    "question_en": "Which American poet, novelist, and literary critic—besides historians Ed Bearss, Barbara J. Fields, and Stephen Oates—was featured as an on-camera interviewee?",
+    "options_tr": [
+      "Robert Penn Warren",
+      "Kurt Vonnegut",
+      "Gore Vidal",
+      "Norman Mailer"
+    ],
+    "options_en": [
+      "Robert Penn Warren",
+      "Kurt Vonnegut",
+      "Gore Vidal",
+      "Norman Mailer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Pulitzer ödüllü şair, romancı ve edebiyat eleştirmeni Robert Penn Warren belgeselde görüşülen isimlerden biridir; Kurt Vonnegut ise seslendirme kadrosunda yer almıştır.",
+    "explanation_en": "Poet and literary critic Robert Penn Warren appeared as an interviewee, whereas Kurt Vonnegut was part of the voice cast.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q36",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Civil War belgeselinde 'The Kingdom of Jones' ve 'Northern Lights' alt başlıkları kaçıncı bölümde (1863) yer almaktadır?",
+    "question_en": "In which episode of The Civil War (1863) do the vignettes 'Northern Lights' and 'The Kingdom of Jones' appear?",
+    "options_tr": [
+      "3. Bölüm: Forever Free",
+      "4. Bölüm: Simply Murder",
+      "6. Bölüm: Valley of the Shadow of Death",
+      "7. Bölüm: Most Hallowed Ground"
+    ],
+    "options_en": [
+      "Episode 3: Forever Free",
+      "Episode 4: Simply Murder",
+      "Episode 6: Valley of the Shadow of Death",
+      "Episode 7: Most Hallowed Ground"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "4. bölüm olan 'Simply Murder' (1863); Northern Lights, Oh! Be Joyful, The Kingdom of Jones, Under the Shade of the Trees ve A Dust-Covered Man alt bölümlerinden oluşur.",
+    "explanation_en": "Episode 4, 'Simply Murder' (1863), contains the vignettes 'Northern Lights', 'Oh! Be Joyful', 'The Kingdom of Jones', 'Under the Shade of the Trees', and 'A Dust-Covered Man'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q37",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Belgeselde Konfederasyon Başkanı Jefferson Davis ve General Stonewall Jackson'ı sırasıyla hangi iki isim seslendirmiştir?",
+    "question_en": "Who voiced Confederate President Jefferson Davis and General Stonewall Jackson in The Civil War respectively?",
+    "options_tr": [
+      "Horton Foote ve Jody Powell",
+      "George Plimpton ve Philip Bosco",
+      "Studs Terkel ve Charley McDowell",
+      "Derek Jacobi ve Jeremy Irons"
+    ],
+    "options_en": [
+      "Horton Foote and Jody Powell",
+      "George Plimpton and Philip Bosco",
+      "Studs Terkel and Charley McDowell",
+      "Derek Jacobi and Jeremy Irons"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ünlü senarist Horton Foote Jefferson Davis'i, eski Beyaz Saray basın sözcüsü Jody Powell ise Stonewall Jackson'ı seslendirmiştir.",
+    "explanation_en": "Horton Foote voiced Jefferson Davis and Jody Powell voiced Stonewall Jackson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q38",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "7. bölüm 'Most Hallowed Ground'da yer alan 'The Crater' ve 'Nathan Bedford Forrest' bölümlerinin ardından, 9. bölümün kapanış alt başlığı hangi soruyu sorar?",
+    "question_en": "Following Episode 7's 'Most Hallowed Ground', what rhetorical question serves as the final vignette title of the entire miniseries in Episode 9?",
+    "options_tr": [
+      "Are We Free?",
+      "Was It Not Real?",
+      "Can Those Be Men?",
+      "All Night Forever?"
+    ],
+    "options_en": [
+      "Are We Free?",
+      "Was It Not Real?",
+      "Can Those Be Men?",
+      "All Night Forever?"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "9. ve final bölümü 'The Better Angels of Our Nature'; Assassination, Useless Useless, The Picklocks of Biographers ve son olarak 'Was It Not Real?' alt başlığıyla biter.",
+    "explanation_en": "Episode 9 concludes with the vignettes 'Assassination', 'Useless, Useless', 'The Picklocks of Biographers', and finally 'Was It Not Real?'.",
+    "imageAsset": "assets/images/questions/show_014_q38.png",
+    "visualPrompt_en": "A quiet sunlit 1865 white marble cemetery hillside with rows of simple arched headstones stretching into soft morning mist under oak trees, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_014_q39",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "The Civil War soundtrack albümünde 'Dixie (reprise, lament)' parçasını hangi sanatçı seslendirmiştir?",
+    "question_en": "Which artist performed 'Dixie (reprise, lament)' on The Civil War soundtrack album?",
+    "options_tr": [
+      "Bobby Horton",
+      "Jay Ungar",
+      "John Hartford",
+      "Hoyt Axton"
+    ],
+    "options_en": [
+      "Bobby Horton",
+      "Jay Ungar",
+      "John Hartford",
+      "Hoyt Axton"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Soundtrack listesinin 13. parçası olan 'Dixie (reprise, lament)' Bobby Horton tarafından icra edilmiştir.",
+    "explanation_en": "Track 13 on the soundtrack, 'Dixie (reprise, lament)', was performed by Bobby Horton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_014_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second slow, mournful solo acoustic guitar and harmonica lament in 19th-century folk style."
+  },
+  {
+    "id": "show_014_q40",
+    "showId": "show_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Belgeselde 'Oliver Wendell Holmes' adlı 32 saniyelik ikinci parçayı seslendiren ve aynı zamanda Joshua Lawrence Chamberlain'e sesini veren oyuncu kimdir?",
+    "question_en": "Who delivered the 32-second track 'Oliver Wendell Holmes' on the soundtrack and also voiced Joshua Lawrence Chamberlain?",
+    "options_tr": [
+      "Paul Roebling",
+      "Christopher Murney",
+      "Charley McDowell",
+      "Terry Courier"
+    ],
+    "options_en": [
+      "Paul Roebling",
+      "Christopher Murney",
+      "Charley McDowell",
+      "Terry Courier"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Paul Roebling belgeselde Joshua Lawrence Chamberlain, Sullivan Ballou, Washington Roebling ve Oliver Wendell Holmes'u seslendirmiştir.",
+    "explanation_en": "Paul Roebling voiced Oliver Wendell Holmes, Joshua Lawrence Chamberlain, Sullivan Ballou, and Washington Roebling.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_014_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second dignified 19th-century literary reading voice in measured American cadence."
+  }
+]

@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_036_q01",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Lion King (Aslan Kral, 1994) filminin yönetmenleri kimlerdir?",
+    "question_en": "Who directed The Lion King (1994)?",
+    "options_tr": [
+      "John Musker ve Ron Clements",
+      "Gary Trousdale ve Kirk Wise",
+      "Roger Allers ve Rob Minkoff",
+      "Brad Bird ve Andrew Stanton"
+    ],
+    "options_en": [
+      "John Musker and Ron Clements",
+      "Gary Trousdale and Kirk Wise",
+      "Roger Allers and Rob Minkoff",
+      "Brad Bird and Andrew Stanton"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1994 yapımı Disney klasiği Roger Allers ve Rob Minkoff tarafından yönetilmiştir.",
+    "explanation_en": "The Lion King (1994) was directed by Roger Allers and Rob Minkoff.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q02",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yetişkin Simba karakterini İngilizce orijinalinde kim seslendirmiştir?",
+    "question_en": "Who voiced adult Simba in The Lion King (1994)?",
+    "options_tr": [
+      "Jonathan Taylor Thomas",
+      "Jason Weaver",
+      "Nathan Lane",
+      "Matthew Broderick"
+    ],
+    "options_en": [
+      "Jonathan Taylor Thomas",
+      "Jason Weaver",
+      "Nathan Lane",
+      "Matthew Broderick"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yetişkin Simba'yı Matthew Broderick seslendirmiştir.",
+    "explanation_en": "Matthew Broderick voiced adult Simba.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q03",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kral Mufasa'yı İngilizce orijinalinde hangi efsanevi ses sanatçısı seslendirmiştir?",
+    "question_en": "Who voiced King Mufasa in The Lion King (1994)?",
+    "options_tr": [
+      "James Earl Jones",
+      "Morgan Freeman",
+      "Keith David",
+      "Samuel L. Jackson"
+    ],
+    "options_en": [
+      "James Earl Jones",
+      "Morgan Freeman",
+      "Keith David",
+      "Samuel L. Jackson"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kral Mufasa'yı James Earl Jones seslendirmiştir.",
+    "explanation_en": "James Earl Jones voiced King Mufasa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q04",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kötü kalpli amca Scar'ı İngilizce orijinalinde kim seslendirmiştir?",
+    "question_en": "Who voiced Scar in The Lion King (1994)?",
+    "options_tr": [
+      "Alan Rickman",
+      "Jeremy Irons",
+      "Tim Curry",
+      "Christopher Lee"
+    ],
+    "options_en": [
+      "Alan Rickman",
+      "Jeremy Irons",
+      "Tim Curry",
+      "Christopher Lee"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Scar karakterini Jeremy Irons seslendirmiştir.",
+    "explanation_en": "Scar was voiced by Jeremy Irons.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q05",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Scar'ın, ağabeyi Mufasa'yı uçurumdan aşağı antilop sürüsünün içine atarken söylediği ünlü replik nedir?",
+    "question_en": "What famous line does Scar whisper to Mufasa right before throwing him into the stampede?",
+    "options_tr": [
+      "'Hakuna Matata'",
+      "'Remember who you are'",
+      "'Long live the king'",
+      "'Be prepared'"
+    ],
+    "options_en": [
+      "'Hakuna Matata'",
+      "'Remember who you are'",
+      "'Long live the king'",
+      "'Be prepared'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Scar, Mufasa'yı uçurumdan atarken 'Long live the king' ('Kral çok yaşa') der.",
+    "explanation_en": "Scar betrays Mufasa with the famous line, 'Long live the king.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q06",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Timon ve Pumbaa'nın benimsediği Swahili dilindeki 'endişelenme / dert etme' anlamına gelen yaşam felsefesi nedir?",
+    "question_en": "What is Timon and Pumbaa's carefree Swahili motto meaning 'no worries'?",
+    "options_tr": [
+      "Asante Sana",
+      "Simba",
+      "Rafiki",
+      "Hakuna Matata"
+    ],
+    "options_en": [
+      "Asante Sana",
+      "Simba",
+      "Rafiki",
+      "Hakuna Matata"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Timon ve Pumbaa'nın mottosu 'Hakuna Matata'dır.",
+    "explanation_en": "Their motto is 'Hakuna Matata,' meaning 'no worries' in Swahili.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q07",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin özgün orkestral müziklerini (score) kim bestelemiştir?",
+    "question_en": "Who composed the Oscar-winning original score for The Lion King (1994)?",
+    "options_tr": [
+      "Hans Zimmer",
+      "Alan Menken",
+      "John Williams",
+      "Randy Newman"
+    ],
+    "options_en": [
+      "Hans Zimmer",
+      "Alan Menken",
+      "John Williams",
+      "Randy Newman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin müziklerini Hans Zimmer bestelemiş ve En İyi Özgün Müzik Oscar'ını kazanmıştır.",
+    "explanation_en": "The score was composed by Hans Zimmer, winning the Academy Award for Best Original Score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q08",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin beş özgün şarkısını kimler yazmıştır?",
+    "question_en": "Who wrote the five original songs for The Lion King (1994)?",
+    "options_tr": [
+      "Hans Zimmer ve Lebo M",
+      "Elton John (müzik) ve Tim Rice (sözler)",
+      "Phil Collins",
+      "Alan Menken ve Howard Ashman"
+    ],
+    "options_en": [
+      "Hans Zimmer and Lebo M",
+      "Elton John (music) and Tim Rice (lyrics)",
+      "Phil Collins",
+      "Alan Menken and Howard Ashman"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Şarkıların müziklerini Elton John, sözlerini ise Tim Rice yazmıştır.",
+    "explanation_en": "Elton John wrote the music and Tim Rice wrote the lyrics for the five original songs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q09",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Lion King'in Oscar kazanan şarkısı hangisidir?",
+    "question_en": "Which song from The Lion King won the Academy Award for Best Original Song?",
+    "options_tr": [
+      "Circle of Life",
+      "Hakuna Matata",
+      "Can You Feel the Love Tonight",
+      "Be Prepared"
+    ],
+    "options_en": [
+      "Circle of Life",
+      "Hakuna Matata",
+      "Can You Feel the Love Tonight",
+      "Be Prepared"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'Can You Feel the Love Tonight', En İyi Özgün Şarkı Oscar'ını kazanmıştır.",
+    "explanation_en": "'Can You Feel the Love Tonight' won the Academy Award for Best Original Song.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q10",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mufasa'nın geveze yardımcısı boynuzgaga kuşu Zazu'yu kim seslendirmiştir?",
+    "question_en": "Who voiced Zazu, Mufasa's hornbill majordomo?",
+    "options_tr": [
+      "John Cleese",
+      "Stephen Fry",
+      "Hugh Laurie",
+      "Rowan Atkinson"
+    ],
+    "options_en": [
+      "John Cleese",
+      "Stephen Fry",
+      "Hugh Laurie",
+      "Rowan Atkinson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Zazu'yu ünlü İngiliz komedyen Rowan Atkinson seslendirmiştir.",
+    "explanation_en": "Rowan Atkinson voiced Zazu.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q11",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Çocuk Simba'nın konuşma sesini ve şarkı söyleme sesini kimler seslendirmiştir?",
+    "question_en": "Who voiced young Simba's speaking and singing voices?",
+    "options_tr": [
+      "Jonathan Taylor Thomas (konuşma) ve Jason Weaver (şarkı)",
+      "Matthew Broderick ve Elton John",
+      "Haley Joel Osment ve Justin Timberlake",
+      "Elijah Wood ve Aaron Carter"
+    ],
+    "options_en": [
+      "Jonathan Taylor Thomas (speaking) and Jason Weaver (singing)",
+      "Matthew Broderick and Elton John",
+      "Haley Joel Osment and Justin Timberlake",
+      "Elijah Wood and Aaron Carter"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Genç Simba'yı Jonathan Taylor Thomas seslendirmiş, şarkılarını ise Jason Weaver söylemiştir.",
+    "explanation_en": "Jonathan Taylor Thomas voiced young Simba, while Jason Weaver provided the cub's singing voice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q12",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Timon ve Pumbaa karakterlerini kimler seslendirmiştir?",
+    "question_en": "Who voiced Timon and Pumbaa?",
+    "options_tr": [
+      "Billy Crystal ve John Goodman",
+      "Nathan Lane ve Ernie Sabella",
+      "Robin Williams ve Danny DeVito",
+      "Eddie Murphy ve Mike Myers"
+    ],
+    "options_en": [
+      "Billy Crystal and John Goodman",
+      "Nathan Lane and Ernie Sabella",
+      "Robin Williams and Danny DeVito",
+      "Eddie Murphy and Mike Myers"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mirket Timon'ı Nathan Lane, yaban domuzu Pumbaa'yı ise Ernie Sabella seslendirmiştir.",
+    "explanation_en": "Nathan Lane voiced Timon and Ernie Sabella voiced Pumbaa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q13",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sırtlan üçlüsü Shenzi, Banzai ve Ed'i kimler seslendirmiştir?",
+    "question_en": "Who voiced the three spotted hyena leaders Shenzi, Banzai, and Ed?",
+    "options_tr": [
+      "Queen Latifah, Antonio Banderas ve Mel Blanc",
+      "Oprah Winfrey, Danny Trejo ve Frank Welker",
+      "Whoopi Goldberg, Cheech Marin ve Jim Cummings",
+      "Angela Bassett, George Lopez ve Mark Hamill"
+    ],
+    "options_en": [
+      "Queen Latifah, Antonio Banderas, and Mel Blanc",
+      "Oprah Winfrey, Danny Trejo, and Frank Welker",
+      "Whoopi Goldberg, Cheech Marin, and Jim Cummings",
+      "Angela Bassett, George Lopez, and Mark Hamill"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Shenzi'yi Whoopi Goldberg, Banzai'yi Cheech Marin, Ed'i ise Jim Cummings seslendirmiştir.",
+    "explanation_en": "Whoopi Goldberg voiced Shenzi, Cheech Marin voiced Banzai, and Jim Cummings voiced Ed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q14",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeremy Irons'ın 'Be Prepared' şarkısının bir kısmını seslendirememesi üzerine Scar'ın şarkı sesinin bir bölümünü kim tamamlamıştır?",
+    "question_en": "Who partially provided Scar's singing voice for the song 'Be Prepared'?",
+    "options_tr": [
+      "James Earl Jones",
+      "Elton John",
+      "Nathan Lane",
+      "Jim Cummings"
+    ],
+    "options_en": [
+      "James Earl Jones",
+      "Elton John",
+      "Nathan Lane",
+      "Jim Cummings"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jim Cummings, 'Be Prepared' şarkısında Jeremy Irons'ın yerine Scar'ın şarkı sesinin bir kısmını seslendirmiştir.",
+    "explanation_en": "Jim Cummings partially provided Scar's singing voice for the song 'Be Prepared.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q15",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Krallığın yaşlı mandril şamanı ve danışmanı Rafiki'yi kim seslendirmiştir?",
+    "question_en": "Who voiced Rafiki, the elderly mandrill shaman and advisor?",
+    "options_tr": [
+      "Robert Guillaume",
+      "Sidney Poitier",
+      "Harry Belafonte",
+      "Louis Gossett Jr."
+    ],
+    "options_en": [
+      "Robert Guillaume",
+      "Sidney Poitier",
+      "Harry Belafonte",
+      "Louis Gossett Jr."
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Rafiki karakterini Robert Guillaume seslendirmiştir.",
+    "explanation_en": "Robert Guillaume voiced Rafiki.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q16",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Simba'nın çocukluk arkadaşı ve ilerideki eşi Nala'yı kim seslendirmiştir?",
+    "question_en": "Who voiced adult Nala?",
+    "options_tr": [
+      "Jodi Benson",
+      "Moira Kelly",
+      "Paige O'Hara",
+      "Lea Salonga"
+    ],
+    "options_en": [
+      "Jodi Benson",
+      "Moira Kelly",
+      "Paige O'Hara",
+      "Lea Salonga"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nala'yı Moira Kelly seslendirmiştir.",
+    "explanation_en": "Moira Kelly voiced Nala.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q17",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Simba'nın annesi Kraliçe Sarabi'yi kim seslendirmiştir?",
+    "question_en": "Who voiced Queen Sarabi, Simba's mother?",
+    "options_tr": [
+      "Phylicia Rashad",
+      "Whoopi Goldberg",
+      "Madge Sinclair",
+      "Cicely Tyson"
+    ],
+    "options_en": [
+      "Phylicia Rashad",
+      "Whoopi Goldberg",
+      "Madge Sinclair",
+      "Cicely Tyson"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kraliçe Sarabi'yi Madge Sinclair seslendirmiştir.",
+    "explanation_en": "Madge Sinclair voiced Queen Sarabi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q18",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hans Zimmer'ın film müziklerine geleneksel Afrika müziği ve koro öğeleri eklemesine kim yardımcı olmuştur?",
+    "question_en": "Who arranged the traditional native African music and choir elements supplementing Hans Zimmer's score?",
+    "options_tr": [
+      "Youssou N'Dour",
+      "Ladysmith Black Mambazo",
+      "Miriam Makeba",
+      "Lebo M"
+    ],
+    "options_en": [
+      "Youssou N'Dour",
+      "Ladysmith Black Mambazo",
+      "Miriam Makeba",
+      "Lebo M"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Geleneksel Afrika müziği ve koro düzenlemeleri Lebo M tarafından yapılmıştır.",
+    "explanation_en": "Hans Zimmer supplemented the score with traditional African music and choir elements arranged by Lebo M.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q19",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Scar, küçük Simba ve Nala'yı kandırıp hangi tehlikeli yere gitmelerini sağlar?",
+    "question_en": "Where does Scar manipulate Simba and Nala into exploring?",
+    "options_tr": [
+      "Fil Mezarlığı'na (elephants' graveyard)",
+      "Karanlık Orman'a",
+      "Büyük Kanyon'a",
+      "Terk edilmiş mağaraya"
+    ],
+    "options_en": [
+      "The elephants' graveyard",
+      "The Dark Forest",
+      "The Grand Canyon",
+      "The abandoned cave"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Scar, Simba'yı Onur Toprakları dışındaki Fil Mezarlığı'na gitmeye ikna eder.",
+    "explanation_en": "Scar manipulates Simba into exploring an elephants' graveyard beyond the Pride Lands.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q20",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filin sonunda Simba uçurumdan Scar'ı aşağı attıktan sonra Scar nasıl ölür?",
+    "question_en": "How does Scar die at the end of The Lion King after Simba throws him off the ledge?",
+    "options_tr": [
+      "Düşerek ölür",
+      "İhanetini duyan sırtlanlar tarafından parçalanarak öldürülür",
+      "Yıldırım çarpar",
+      "Yanarak ölür"
+    ],
+    "options_en": [
+      "From the fall",
+      "Mauled to death by the hyenas who overheard his betrayal",
+      "Struck by lightning",
+      "Burned in the fire"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Scar düşüşten sağ kurtulur ancak onun kendilerine ihanet ettiğini duyan sırtlanlar tarafından öldürülür.",
+    "explanation_en": "Although Scar survives the fall, the hyenas, having overheard his betrayal, maul him to death.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q21",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Lion King'in süresi kaç dakikadır?",
+    "question_en": "What is the running time of The Lion King (1994)?",
+    "options_tr": [
+      "75 dakika",
+      "102 dakika",
+      "88 dakika",
+      "115 dakika"
+    ],
+    "options_en": [
+      "75 minutes",
+      "102 minutes",
+      "88 minutes",
+      "115 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin süresi 88 dakikadır.",
+    "explanation_en": "The running time of The Lion King is 88 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q22",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Lion King dünya genelinde gişede yaklaşık ne kadar hasılat elde etmiştir?",
+    "question_en": "How much did The Lion King (1994) gross worldwide?",
+    "options_tr": [
+      "400 milyon dolar",
+      "650 milyon dolar",
+      "1.5 milyar dolar",
+      "979 milyon dolar"
+    ],
+    "options_en": [
+      "$400 million",
+      "$650 million",
+      "$1.5 billion",
+      "$979 million"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "45 milyon dolar bütçeli film dünya çapında 979 milyon dolar hasılat elde etmiştir.",
+    "explanation_en": "On a $45 million budget, the film grossed $979 million worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q23",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Lion King, 52. Altın Küre Ödülleri'nde hangi büyük ödülü kazanmıştır?",
+    "question_en": "Which major award did The Lion King win at the 52nd Golden Globe Awards?",
+    "options_tr": [
+      "En İyi Film – Müzikal veya Komedi",
+      "En İyi Drama Filmi",
+      "En İyi Yönetmen",
+      "En İyi Senaryo"
+    ],
+    "options_en": [
+      "Best Motion Picture – Musical or Comedy",
+      "Best Motion Picture – Drama",
+      "Best Director",
+      "Best Screenplay"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, 52. Altın Küre'de En İyi Film – Müzikal veya Komedi ödülünü kazanmıştır.",
+    "explanation_en": "The Lion King won the Golden Globe Award for Best Motion Picture – Musical or Comedy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q24",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gece gökyüzünde beliren Mufasa'nın ruhu, yetişkin Simba'ya hangi ünlü sözle görevini hatırlatır?",
+    "question_en": "What famous phrase does Mufasa's spirit remind Simba in the night sky?",
+    "options_tr": [
+      "'Hakuna Matata'",
+      "'Kim olduğunu hatırla' ('Remember who you are')",
+      "'Asla geri dönme'",
+      "'Sadece hayatta kal'"
+    ],
+    "options_en": [
+      "'Hakuna Matata'",
+      "'Remember who you are'",
+      "'Never go back'",
+      "'Just survive'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mufasa'nın ruhu Simba'ya 'Kim olduğunu hatırla' diyerek gerçek kral olarak tahtına dönmesi gerektiğini söyler.",
+    "explanation_en": "Mufasa's spirit tells Simba to 'Remember who you are' and take his place as the rightful king.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q25",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Lion King'in senaryosunu kimler yazmıştır?",
+    "question_en": "Who wrote the screenplay for The Lion King (1994)?",
+    "options_tr": [
+      "Joss Whedon ve Andrew Stanton",
+      "Ted Elliott ve Terry Rossio",
+      "Irene Mecchi, Jonathan Roberts ve Linda Woolverton",
+      "John Lasseter ve Pete Docter"
+    ],
+    "options_en": [
+      "Joss Whedon and Andrew Stanton",
+      "Ted Elliott and Terry Rossio",
+      "Irene Mecchi, Jonathan Roberts, and Linda Woolverton",
+      "John Lasseter and Pete Docter"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Senaryo Irene Mecchi, Jonathan Roberts ve Linda Woolverton tarafından yazılmıştır.",
+    "explanation_en": "The screenplay was written by Irene Mecchi, Jonathan Roberts, and Linda Woolverton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q26",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin yapımcısı kimdir?",
+    "question_en": "Who produced The Lion King (1994)?",
+    "options_tr": [
+      "Jeffrey Katzenberg",
+      "Peter Schneider",
+      "Roy E. Disney",
+      "Don Hahn"
+    ],
+    "options_en": [
+      "Jeffrey Katzenberg",
+      "Peter Schneider",
+      "Roy E. Disney",
+      "Don Hahn"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin yapımcılığını Don Hahn üstlenmiştir.",
+    "explanation_en": "The Lion King was produced by Don Hahn.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q27",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Simba doğduğunda onu Pride Rock (Onur Kayası) ucunda tüm hayvanlara kim havaya kaldırıp gösterir?",
+    "question_en": "Who presents newborn Simba to the gathered animals at Pride Rock?",
+    "options_tr": [
+      "Rafiki",
+      "Zazu",
+      "Scar",
+      "Timon"
+    ],
+    "options_en": [
+      "Rafiki",
+      "Zazu",
+      "Scar",
+      "Timon"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yaşlı şaman Rafiki, yeni doğan Simba'yı tüm hayvanlara sunar.",
+    "explanation_en": "Newborn Simba is presented to the gathered animals by Rafiki.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q28",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mufasa'nın ölümüne neden olan izdihamı (stampede) hangi hayvan sürüsü oluşturur?",
+    "question_en": "Which animals stampede through the gorge, leading to Mufasa's death?",
+    "options_tr": [
+      "Filler",
+      "Gnu / Afrika antilopları (wildebeest)",
+      "Zebralar",
+      "Zürafalar"
+    ],
+    "options_en": [
+      "Elephants",
+      "Wildebeest",
+      "Zebras",
+      "Giraffes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Scar'ın işaretiyle sırtlanlar büyük bir gnu (wildebeest) sürüsünü kanyona sürer.",
+    "explanation_en": "Scar signals the hyenas to drive a large herd of wildebeest into a stampede.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q29",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Scar, Mufasa öldükten sonra küçük Simba'yı neye inandırarak krallıktan kovar?",
+    "question_en": "What does Scar deceive young Simba into believing so that he will leave the kingdom?",
+    "options_tr": [
+      "Annesinin öldüğüne",
+      "Sırtlanların onu yiyeceğine",
+      "Mufasa'nın ölümünün kendi suçu olduğuna",
+      "Nala'nın kaybolduğuna"
+    ],
+    "options_en": [
+      "His mother died",
+      "The hyenas would eat him",
+      "That Mufasa's death was his fault",
+      "Nala was missing"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Scar, Simba'yı babasının ölümünden kendisinin sorumlu olduğuna inandırarak kaçmasını söyler.",
+    "explanation_en": "Scar deceives Simba into believing that Mufasa's death was his fault and tells him to leave and never return.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q30",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Lion King'in ABD genelindeki vizyon tarihi nedir?",
+    "question_en": "When was The Lion King released across the United States?",
+    "options_tr": [
+      "4 Temmuz 1995",
+      "15 Aralık 1994",
+      "10 Mayıs 1993",
+      "24 Haziran 1994"
+    ],
+    "options_en": [
+      "July 4, 1995",
+      "December 15, 1994",
+      "May 10, 1993",
+      "June 24, 1994"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 15 Haziran'da galasını yaptıktan sonra 24 Haziran 1994'te ABD'de vizyona girmiştir.",
+    "explanation_en": "After a June 15 premiere, it was released in the United States on June 24, 1994.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q31",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Timon ve Pumbaa tür olarak sırasıyla hangi hayvanlardır?",
+    "question_en": "What species are Timon and Pumbaa respectively?",
+    "options_tr": [
+      "Mirket (meerkat) ve yaban domuzu (warthog)",
+      "Rakun ve ayı",
+      "Çakal ve sırtlan",
+      "Gelincik ve su aygırı"
+    ],
+    "options_en": [
+      "Meerkat and warthog",
+      "Raccoon and bear",
+      "Jackal and hyena",
+      "Weasel and hippo"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Timon bir mirket, Pumbaa ise bir yaban domuzudur.",
+    "explanation_en": "Timon is a meerkat and Pumbaa is a warthog.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q32",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Simba'nın krallığı nerededir?",
+    "question_en": "Where are the Pride Lands located?",
+    "options_tr": [
+      "Batı Afrika'da",
+      "Doğu Afrika'da (Eastern Africa)",
+      "Güney Amerika'da",
+      "Hindistan'da"
+    ],
+    "options_en": [
+      "Western Africa",
+      "Eastern Africa",
+      "South America",
+      "India"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hikaye Doğu Afrika'daki Onur Toprakları'nda (Pride Lands) geçer.",
+    "explanation_en": "The story is set in the Pride Lands of Eastern Africa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q33",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mufasa, Simba ve Nala'nın Fil Mezarlığı'nda sırtlanların saldırısına uğradığını kimden öğrenip onları kurtarır?",
+    "question_en": "Who alerts Mufasa that Simba and Nala are in danger at the elephants' graveyard?",
+    "options_tr": [
+      "Rafiki",
+      "Sarabi",
+      "Zazu",
+      "Timon"
+    ],
+    "options_en": [
+      "Rafiki",
+      "Sarabi",
+      "Zazu",
+      "Timon"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mufasa'nın başyardımcısı boynuzgaga Zazu haber verir ve Mufasa yavruları kurtarır.",
+    "explanation_en": "Mufasa is alerted by his majordomo, the hornbill Zazu, and rescues the cubs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q34",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yıllar sonra yetişkin Simba ile Nala nasıl yeniden karşılaşırlar?",
+    "question_en": "How do adult Simba and Nala reunite years later?",
+    "options_tr": [
+      "Pride Rock'ta buluşarak",
+      "Bir nehir kenarında yüzerek",
+      "Rafiki'nin mektubuyla",
+      "Simba'nın Timon ve Pumbaa'yı aç bir dişi aslandan kurtarmasıyla"
+    ],
+    "options_en": [
+      "Meeting at Pride Rock",
+      "Swimming at a river",
+      "A message from Rafiki",
+      "Simba rescues Timon and Pumbaa from a hungry lioness, who turns out to be Nala"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Simba, Timon ve Pumbaa'yı kovalayan aç dişi aslanla dövüşür ve onun çocukluk arkadaşı Nala olduğunu anlar.",
+    "explanation_en": "An adult Simba rescues Timon and Pumbaa from a hungry lioness, who is revealed to be Nala.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q35",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Scar, Simba'yı Onur Kayası'nın ucunda yakalayıp aşağı atmak üzereyken ona hangi gerçeği fısıldar?",
+    "question_en": "What secret does Scar whisper to Simba when nearly pushing him off the cliff at Pride Rock?",
+    "options_tr": [
+      "Mufasa'yı kendisinin öldürdüğünü",
+      "Annesinin kaçtığını",
+      "Nala'nın kendisini sevmediğini",
+      "Kral olmayacağını"
+    ],
+    "options_en": [
+      "That he was the one who killed Mufasa",
+      "His mother fled",
+      "Nala doesn't love him",
+      "He will never be king"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Scar, Mufasa'yı öldürenin kendisi olduğunu fısıldayınca öfkelenen Simba onu sürüye itiraf etmeye zorlar.",
+    "explanation_en": "Scar whispers that he was the one who killed Mufasa, enraging Simba to fight back and force a confession.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q36",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin beş özgün şarkısı arasında yer alan ve Simba'nın çocukken söylediği neşeli şarkı hangisidir?",
+    "question_en": "Which of the five original songs is sung by young Simba about eagerly awaiting his turn to rule?",
+    "options_tr": [
+      "Circle of Life",
+      "I Just Can't Wait to Be King",
+      "Be Prepared",
+      "Can You Feel the Love Tonight"
+    ],
+    "options_en": [
+      "Circle of Life",
+      "I Just Can't Wait to Be King",
+      "Be Prepared",
+      "Can You Feel the Love Tonight"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Beş özgün şarkı: 'Circle of Life', 'I Just Can't Wait to Be King', 'Be Prepared', 'Hakuna Matata' ve 'Can You Feel the Love Tonight'dır.",
+    "explanation_en": "The five original songs are 'Circle of Life', 'I Just Can't Wait to Be King', 'Be Prepared', 'Hakuna Matata', and 'Can You Feel the Love Tonight.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q37",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Scar'ın sırtlanlarla birlikte plan yaparken söylediği şarkının adı nedir?",
+    "question_en": "What is the name of the villain song Scar sings with the hyenas?",
+    "options_tr": [
+      "Hakuna Matata",
+      "Circle of Life",
+      "Be Prepared",
+      "I Just Can't Wait to Be King"
+    ],
+    "options_en": [
+      "Hakuna Matata",
+      "Circle of Life",
+      "Be Prepared",
+      "I Just Can't Wait to Be King"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Scar'ın sırtlanlarla birlikte söylediği şarkının adı 'Be Prepared'dır.",
+    "explanation_en": "Scar's song with the hyenas is 'Be Prepared.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q38",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Lion King hangi animasyon şirketi tarafından üretilmiştir?",
+    "question_en": "Which studio produced The Lion King (1994)?",
+    "options_tr": [
+      "Pixar",
+      "Studio Ghibli",
+      "DreamWorks",
+      "Walt Disney Feature Animation"
+    ],
+    "options_en": [
+      "Pixar",
+      "Studio Ghibli",
+      "DreamWorks",
+      "Walt Disney Feature Animation"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Walt Disney Feature Animation tarafından üretilmiştir.",
+    "explanation_en": "The Lion King was produced by Walt Disney Feature Animation.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q39",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "67. Akademi Ödülleri'nde (Oscar) The Lion King hangi iki kategoride ödül kazanmıştır?",
+    "question_en": "Which two Academy Awards did The Lion King win at the 67th Oscars?",
+    "options_tr": [
+      "En İyi Özgün Müzik (Hans Zimmer) ve En İyi Özgün Şarkı ('Can You Feel the Love Tonight')",
+      "En İyi Film ve En İyi Kurgu",
+      "En İyi Animasyon ve En İyi Ses",
+      "En İyi Senaryo ve En İyi Görsel Efekt"
+    ],
+    "options_en": [
+      "Best Original Score (Hans Zimmer) and Best Original Song ('Can You Feel the Love Tonight')",
+      "Best Picture and Best Editing",
+      "Best Animated Feature and Best Sound",
+      "Best Screenplay and Best Visual Effects"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Hans Zimmer ile En İyi Özgün Müzik ve Elton John/Tim Rice ile En İyi Özgün Şarkı Oscar'larını kazanmıştır.",
+    "explanation_en": "It won Best Original Score (Hans Zimmer) and Best Original Song ('Can You Feel the Love Tonight').",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q40",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin bütçesi ne kadardı?",
+    "question_en": "What was the budget of The Lion King (1994)?",
+    "options_tr": [
+      "15 milyon dolar",
+      "45 milyon dolar",
+      "90 milyon dolar",
+      "120 milyon dolar"
+    ],
+    "options_en": [
+      "$15 million",
+      "$45 million",
+      "$90 million",
+      "$120 million"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "The Lion King'in yapım bütçesi 45 milyon dolardı.",
+    "explanation_en": "The budget of The Lion King was $45 million.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q41",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Simba'nın Timon ve Pumbaa ile büyüdüğü yer neresidir?",
+    "question_en": "Where does Simba grow up with Timon and Pumbaa?",
+    "options_tr": [
+      "Çölde",
+      "Büyük bir mağarada",
+      "Onların vahasında (oasis)",
+      "Dağ tepesinde"
+    ],
+    "options_en": [
+      "In the desert",
+      "In a big cave",
+      "In their oasis",
+      "On a mountaintop"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Çölde bayılan Simba, Timon ve Pumbaa tarafından kurtarılır ve onların yemyeşil vahasında büyür.",
+    "explanation_en": "Simba is rescued in the desert and grows up with Timon and Pumbaa in their oasis.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q42",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Scar, Mufasa ile akrabalık bağı olarak Simba'nın nesidir?",
+    "question_en": "What is Scar's family relationship to Simba?",
+    "options_tr": [
+      "Kuzeni",
+      "Ağabeyi",
+      "Dedesi",
+      "Amcası (Mufasa'nın küçük kardeşi)"
+    ],
+    "options_en": [
+      "Cousin",
+      "Older brother",
+      "Grandfather",
+      "Uncle (Mufasa's younger brother)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Scar, Kral Mufasa'nın küçük kardeşi ve Simba'nın amcasıdır.",
+    "explanation_en": "Scar is Mufasa's younger brother and Simba's uncle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q43",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rafiki karakteri hangi maymun türüdür?",
+    "question_en": "What type of primate is Rafiki?",
+    "options_tr": [
+      "Mandril (mandrill)",
+      "Şempanze",
+      "Goril",
+      "Orangutan"
+    ],
+    "options_en": [
+      "Mandrill",
+      "Chimpanzee",
+      "Gorilla",
+      "Orangutan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Rafiki, yaşlı bir mandril (mandrill) şamanıdır.",
+    "explanation_en": "Rafiki is an elderly mandrill who serves as the kingdom's shaman and advisor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q44",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Zazu karakteri hangi kuş türüdür?",
+    "question_en": "What type of bird is Zazu?",
+    "options_tr": [
+      "Papağan",
+      "Boynuzgaga (hornbill)",
+      "Kartal",
+      "Tukan"
+    ],
+    "options_en": [
+      "Parrot",
+      "Hornbill",
+      "Eagle",
+      "Toucan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Zazu, kralın başyardımcısı olan bir boynuzgaga kuşudur (hornbill).",
+    "explanation_en": "Zazu is a hornbill who serves as Mufasa's majordomo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q45",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin açılışında çalan ve yaşam döngüsünü anlatan ikonik şarkının adı nedir?",
+    "question_en": "What is the title of the iconic opening song?",
+    "options_tr": [
+      "Hakuna Matata",
+      "Be Prepared",
+      "Circle of Life",
+      "Can You Feel the Love Tonight"
+    ],
+    "options_en": [
+      "Hakuna Matata",
+      "Be Prepared",
+      "Circle of Life",
+      "Can You Feel the Love Tonight"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Açılış sahnesinde 'Circle of Life' şarkısı çalar.",
+    "explanation_en": "The iconic opening song is 'Circle of Life.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q46",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kral Mufasa'nın eşinin adı nedir?",
+    "question_en": "What is the name of King Mufasa's queen (Simba's mother)?",
+    "options_tr": [
+      "Nala",
+      "Kiara",
+      "Shenzi",
+      "Sarabi"
+    ],
+    "options_en": [
+      "Nala",
+      "Kiara",
+      "Shenzi",
+      "Sarabi"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Simba'nın annesi ve Mufasa'nın eşi Kraliçe Sarabi'dir.",
+    "explanation_en": "Mufasa's queen and Simba's mother is Sarabi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q47",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Scar, küçük Simba'yı kanyona (gorge) neden götürür?",
+    "question_en": "Why does Scar lure young Simba into a gorge?",
+    "options_tr": [
+      "Sırtlanlara antilop sürüsünü üzerine sürme işareti verip onu ve Mufasa'yı tuzağa düşürmek için",
+      "Ona avlanmayı öğretmek için",
+      "Hazine göstermek için",
+      "Nala ile oyun oynaması için"
+    ],
+    "options_en": [
+      "To signal the hyenas to drive a wildebeest stampede into the gorge",
+      "To teach him hunting",
+      "To show him treasure",
+      "To play with Nala"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Scar, Simba'yı kanyona çekip sırtlanlara gnu sürüsünü sürme işareti verir, ardından Mufasa'yı çağırarak onu tuzağa düşürür.",
+    "explanation_en": "Scar lures Simba into a gorge and signals the hyenas to drive a wildebeest stampede to trample him and trap Mufasa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q48",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Simba'nın kükreyişi ve Mufasa'yı kurtarma çabaları dışında, yetişkin Simba Onur Kayası'na dönerken kimlerin yardımıyla sırtlanları aşar?",
+    "question_en": "Who helps Simba sneak past the hyenas at Pride Rock?",
+    "options_tr": [
+      "Zazu ve Sarabi",
+      "Arkadaşları (Nala, Timon ve Pumbaa)",
+      "Fil sürüsü",
+      "Lebo M"
+    ],
+    "options_en": [
+      "Zazu and Sarabi",
+      "His friends (Nala, Timon, and Pumbaa)",
+      "A herd of elephants",
+      "Lebo M"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Simba, arkadaşları Nala, Timon ve Pumbaa'nın yardımıyla sırtlanları aşarak Pride Rock'ta Scar'la yüzleşir.",
+    "explanation_en": "With the help of his friends, Simba sneaks past the hyenas at Pride Rock and confronts Scar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q49",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "67. Oscar töreninde En İyi Özgün Şarkı ödülünü kazanan 'Can You Feel the Love Tonight' şarkısının bestecisi ve söz yazarı kimlerdir?",
+    "question_en": "Who won the Best Original Song Oscar for 'Can You Feel the Love Tonight'?",
+    "options_tr": [
+      "Hans Zimmer ve Tim Rice",
+      "Elton John ve Hans Zimmer",
+      "Elton John (müzik) ve Tim Rice (sözler)",
+      "Don Hahn ve Roger Allers"
+    ],
+    "options_en": [
+      "Hans Zimmer and Tim Rice",
+      "Elton John and Hans Zimmer",
+      "Elton John (music) and Tim Rice (lyrics)",
+      "Don Hahn and Roger Allers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Elton John bestesiyle ve Tim Rice sözleriyle En İyi Özgün Şarkı Oscar'ını kazanmıştır.",
+    "explanation_en": "The award went to Elton John (music) and Tim Rice (lyrics).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_036_q50",
+    "showId": "movie_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Lion King (1994) hangi klasik sahneyle sinema tarihinin en çok taklit edilen anlarından birine sahiptir?",
+    "question_en": "Which opening scene from The Lion King became one of the most parodied moments in cinema?",
+    "options_tr": [
+      "Scar'ın uçurumdan düşüşü",
+      "Zazu'nun uçuşu",
+      "Timon'ın dansı",
+      "Rafiki'nin bebek Simba'yı Onur Kayası'nda havaya kaldırması"
+    ],
+    "options_en": [
+      "Scar falling",
+      "Zazu flying",
+      "Timon dancing",
+      "Rafiki lifting baby Simba on Pride Rock"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Rafiki'nin yeni doğan Simba'yı Onur Kayası'nın ucunda tüm hayvanlara doğru havaya kaldırması en ikonik sahnelerden biridir.",
+    "explanation_en": "Rafiki lifting newborn Simba on Pride Rock is one of the most iconic and parodied scenes in film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_026_q01",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tanrı Kent (City of God / Cidade de Deus, 2002) hangi ülkenin yapımıdır?",
+    "question_en": "From which country does the 2002 crime drama City of God originate?",
+    "options_tr": [
+      "Arjantin",
+      "İspanya",
+      "Brezilya",
+      "Meksika"
+    ],
+    "options_en": [
+      "Argentina",
+      "Spain",
+      "Brazil",
+      "Mexico"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tanrı Kent (Cidade de Deus), Brezilya yapımı epik bir suç filmidir.",
+    "explanation_en": "City of God is a Brazilian epic crime film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q02",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin iki yönetmeni kimlerdir?",
+    "question_en": "Who are the two directors of City of God?",
+    "options_tr": [
+      "Fernando Meirelles ve Kátia Lund",
+      "Walter Salles ve José Padilha",
+      "Alejandro González Iñárritu ve Alfonso Cuarón",
+      "Pedro Almodóvar ve Guillermo del Toro"
+    ],
+    "options_en": [
+      "Fernando Meirelles and Kátia Lund",
+      "Walter Salles and José Padilha",
+      "Alejandro González Iñárritu and Alfonso Cuarón",
+      "Pedro Almodóvar and Guillermo del Toro"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Fernando Meirelles ve Kátia Lund tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Fernando Meirelles and Kátia Lund.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q03",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film, Brezilya'nın hangi şehrindeki favela (gecekondu) mahallesinde geçmektedir?",
+    "question_en": "In which Brazilian city's favela is City of God set?",
+    "options_tr": [
+      "São Paulo",
+      "Brasília",
+      "Salvador",
+      "Rio de Janeiro"
+    ],
+    "options_en": [
+      "São Paulo",
+      "Brasília",
+      "Salvador",
+      "Rio de Janeiro"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Rio de Janeiro'nun Cidade de Deus adlı banliyösündeki organize suçun yükselişini anlatır.",
+    "explanation_en": "It is set in the Cidade de Deus suburb of Rio de Janeiro.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q04",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin anlatıcısı olan ve suç dünyasına bulaşmak yerine fotoğrafçı olmayı hayal eden başkarakterin lakabı nedir?",
+    "question_en": "What is the nickname of the film's narrator, who dreams of becoming a photographer rather than a gangster?",
+    "options_tr": [
+      "Benny (Bené)",
+      "Knockout Ned (Mané Galinha)",
+      "Lil' Zé (Zé Pequeno)",
+      "Rocket (Buscapé)"
+    ],
+    "options_en": [
+      "Benny (Bené)",
+      "Knockout Ned (Mané Galinha)",
+      "Lil' Zé (Zé Pequeno)",
+      "Rocket (Buscapé)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Anlatıcı karakter Buscapé (İngilizce: Rocket), Alexandre Rodrigues tarafından canlandırılmıştır.",
+    "explanation_en": "The narrator is Buscapé, known in English as Rocket.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q05",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin başlangıcında tüm mahallenin peşinden koştuğu açılış sahnesi neyin kovalamacasıdır?",
+    "question_en": "What frantic chase opens City of God?",
+    "options_tr": [
+      "Bir polis arabasının takibi",
+      "Banka soygunu kaçışı",
+      "Kesilmekten kaçan bir tavuğun kovalanması",
+      "Bir futbol maçı kavgası"
+    ],
+    "options_en": [
+      "A police car chase",
+      "A bank heist getaway",
+      "A chicken escaping slaughter chased through the favela",
+      "A soccer brawl"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, bıçak bilenip kesilmek üzereyken kaçan bir tavuğun dar sokaklardaki nefes kesici kovalamacasıyla açılır.",
+    "explanation_en": "The film opens with a fast-paced chase after an escaped chicken.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q06",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Küçük yaşta acımasız bir katile dönüşen ve 'Benim adım artık Zé Pequeno!' (Lil' Zé) diye haykıran çete lideri kimdir?",
+    "question_en": "Which ruthless crime lord yells 'Dadinho é o caralho, meu nome agora é Zé Pequeno!' (My name is Lil' Zé now!)?",
+    "options_tr": [
+      "Shaggy",
+      "Lil' Zé (Zé Pequeno / eskiden Lil' Dice)",
+      "Benny",
+      "Carrot"
+    ],
+    "options_en": [
+      "Shaggy",
+      "Lil' Zé (Zé Pequeno, formerly Lil' Dice)",
+      "Benny",
+      "Carrot"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Eski lakabı Dadinho (Lil' Dice) olan karakter büyüyünce acımasız çete lideri Zé Pequeno (Lil' Zé) olur.",
+    "explanation_en": "Lil' Dice grows up to become the ruthless kingpin Lil' Zé.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q07",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmdeki çoğu oyuncunun oyunculuk geçmişi hakkında bilinen en çarpıcı gerçek nedir?",
+    "question_en": "What is a striking fact about most of the cast members in City of God?",
+    "options_tr": [
+      "Hepsi Hollywood'dan transfer edilmiştir",
+      "Yalnızca 3 oyuncu tüm rolleri oynamıştır",
+      "Çoğu gerçek favelalarda yaşayan amatör/profesyonel olmayan gençlerden seçilmiştir",
+      "Hepsi aynı tiyatro okulundan mezundur"
+    ],
+    "options_en": [
+      "All were Hollywood stars",
+      "Only 3 actors played every role",
+      "Most were non-professional actors recruited from real favelas",
+      "All graduated from the same drama school"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yönetmenler gerçekçiliği yakalamak için favelalardan amatör gençleri seçip atölyelerde eğitmiştir.",
+    "explanation_en": "Most of the cast were non-professional actors living in favelas.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q08",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tanrı Kent, 76. Akademi Ödülleri'nde (2004) kaç dalda Oscar'a aday gösterilmiştir?",
+    "question_en": "How many Academy Award nominations did City of God receive at the 76th Oscars?",
+    "options_tr": [
+      "Hiç aday gösterilmedi",
+      "1",
+      "8",
+      "4 (En İyi Yönetmen, Uyarlama Senaryo, Görüntü Yönetimi, Kurgu)"
+    ],
+    "options_en": [
+      "None",
+      "1",
+      "8",
+      "4 (Best Director, Adapted Screenplay, Cinematography, Film Editing)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 2004'te En İyi Yönetmen dahil 4 dalda Oscar'a aday gösterilmiştir.",
+    "explanation_en": "It received four Oscar nominations, including Best Director.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q09",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Lil' Zé'nin fotoğraf çektirmek istediği için Rocket ile yollarının kesiştiği ikonik sahnede Lil' Zé neden poz verir?",
+    "question_en": "Why does Lil' Zé repeatedly pose for Rocket's camera?",
+    "options_tr": [
+      "Düğün albümü için",
+      "Polis kimliği çıkarmak için",
+      "Annesine göndermek için",
+      "Gazetede rakibi Carrot'un değil kendi fotoğrafının çıkmasını ve meşhur olmayı ister"
+    ],
+    "options_en": [
+      "For a wedding album",
+      "For a police ID",
+      "To send to his mother",
+      "He wants his own photo in the newspaper instead of his rival Carrot's"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lil' Zé şöhret arzusuyla Rocket'a çetesinin fotoğraflarını çektirir ve bu fotoğraflar Rocket'ın kariyerini başlatır.",
+    "explanation_en": "Lil' Zé wants to be famous in the newspaper.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q10",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Lil' Zé'nin en yakın arkadaşı olan, çetenin daha sempatik ve barışçıl yüzü kimdir?",
+    "question_en": "Who is Lil' Zé's best friend, known as the cooler, more charismatic half of their partnership?",
+    "options_tr": [
+      "Benny (Bené)",
+      "Carrot",
+      "Clipper",
+      "Shaggy"
+    ],
+    "options_en": [
+      "Benny (Bené)",
+      "Carrot",
+      "Clipper",
+      "Shaggy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Benny (Bené), çeteyi terk edip sevgilisiyle sakin bir hayat kurmak isterken veda partisinde öldürülür.",
+    "explanation_en": "Benny (Bené) is Lil' Zé's charismatic best friend.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q11",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film hangi yazarın yarı-otobiyografik romanından uyarlanmıştır?",
+    "question_en": "City of God is based on a 1997 semi-autobiographical novel by which author?",
+    "options_tr": [
+      "Jorge Amado",
+      "Clarice Lispector",
+      "Paulo Lins",
+      "Paulo Coelho"
+    ],
+    "options_en": [
+      "Jorge Amado",
+      "Clarice Lispector",
+      "Paulo Lins",
+      "Paulo Coelho"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Senaryo, Paulo Lins'in 1997 tarihli Cidade de Deus romanından Bráulio Mantovani tarafından uyarlanmıştır.",
+    "explanation_en": "It is based on the novel by Paulo Lins.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q12",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sevgilisi tecavüze uğrayıp ailesi öldürüldükten sonra Lil' Zé'den intikam almak için çete savaşına katılan eski keskin nişancı otobüs biletçisi kimdir?",
+    "question_en": "Who is the former military sharpshooter and bus conductor who joins Carrot's gang to take revenge on Lil' Zé?",
+    "options_tr": [
+      "Shaggy",
+      "Steak-and-Fries",
+      "Knockout Ned (Mané Galinha)",
+      "Goose"
+    ],
+    "options_en": [
+      "Shaggy",
+      "Steak-and-Fries",
+      "Knockout Ned (Mané Galinha)",
+      "Goose"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Knockout Ned (Mané Galinha), Lil' Zé'ye karşı Carrot ile birleşen karizmatik intikam figürüdür.",
+    "explanation_en": "Knockout Ned joins the gang war for revenge against Lil' Zé.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q13",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin senaryosunu uyarlayan ve Oscar'a aday gösterilen senarist kimdir?",
+    "question_en": "Who wrote the Oscar-nominated adapted screenplay for City of God?",
+    "options_tr": [
+      "Fernando Meirelles",
+      "Paulo Lins",
+      "Bráulio Mantovani",
+      "Kátia Lund"
+    ],
+    "options_en": [
+      "Fernando Meirelles",
+      "Paulo Lins",
+      "Bráulio Mantovani",
+      "Kátia Lund"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Uyarlama senaryo Bráulio Mantovani tarafından yazılmıştır.",
+    "explanation_en": "Bráulio Mantovani wrote the adapted screenplay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q14",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tanrı Kent'te çocuk yaştaki çete 'The Runts' (Küçükler) filmin sonunda kime karşı harekete geçer?",
+    "question_en": "At the end of City of God, who ambushes and kills Lil' Zé?",
+    "options_tr": [
+      "Ellerinden veya ayaklarından vurduğu küçük çocuklar çetesi (The Runts)",
+      "Rocket",
+      "Brezilya ordusu",
+      "Benny'nin ailesi"
+    ],
+    "options_en": [
+      "The Runts, the young street kids he previously humiliated and shot",
+      "Rocket",
+      "The Brazilian army",
+      "Benny's family"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Daha önce ayaklarından vurup aşağıladığı küçük çocuk çetesi finalde Lil' Zé'yi kurşun yağmuruna tutar.",
+    "explanation_en": "The Runts ambush and kill Lil' Zé at the end.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q15",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rocket'ın ağabeyi Goose (Marreco) hangi 1960'lar soygun çetesinin (Tender Trio) bir üyesiydi?",
+    "question_en": "Rocket's older brother Goose was part of which trio of young thieves in the 1960s?",
+    "options_tr": [
+      "Samba Boys",
+      "Golden Trio",
+      "The Runts",
+      "Tender Trio (Şefkatli Üçlü: Shaggy, Clipper ve Goose)"
+    ],
+    "options_en": [
+      "The Samba Boys",
+      "The Golden Trio",
+      "The Runts",
+      "The Tender Trio (Shaggy, Clipper, and Goose)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "1960'larda mahallede soygunlar yapan grup Tender Trio olarak anılır.",
+    "explanation_en": "Goose belonged to the Tender Trio.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q16",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Açılış sahnesinde tavuğu kovalayan kalabalık tam hangi iki grup arasında sıkışıp kalır?",
+    "question_en": "In the opening scene, between which two forces does Rocket find himself trapped while chasing the chicken?",
+    "options_tr": [
+      "İki futbol taraftarı grubu arasında",
+      "İtfaiye ve ambulans arasında",
+      "Lil' Zé'nin silahlı çetesi ile polis güçleri arasında",
+      "Karnaval korteji ile otobüs arasında"
+    ],
+    "options_en": [
+      "Between two soccer fan clubs",
+      "Between fire trucks and ambulances",
+      "Between Lil' Zé's armed gang and the police",
+      "Between a carnival parade and a bus"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rocket bir yanda Lil' Zé'nin çetesi, diğer yanda polislerin ortasında kalır ve film buradan geçmişe döner.",
+    "explanation_en": "Rocket is caught between Lil' Zé's gang and the police.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q17",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin başında küçük Lil' Dice'ın bir motelde herkesi katlettiği sahne neyin başlangıcıdır?",
+    "question_en": "What does young Lil' Dice's massacre at a motel mark in the story?",
+    "options_tr": [
+      "Rocket'ın gazetecilik kariyeri",
+      "Lil' Zé'nin mahalledeki suç imparatorluğunun kanlı doğuşu",
+      "Polisin mahalleden çekilişi",
+      "Tender Trio'nun kurtuluşu"
+    ],
+    "options_en": [
+      "Rocket's journalism career",
+      "The bloody birth of Lil' Zé's criminal empire",
+      "The police leaving the favela",
+      "The Tender Trio's salvation"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tender Trio'nun planladığı motel soygununda Lil' Dice herkesi soğukkanlılıkla öldürür.",
+    "explanation_en": "Lil' Dice's motel massacre marks the rise of his ruthless reign.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q18",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tanrı Kent hangi ünlü film eleştirmeni/ödül kurumlarından 'En İyi Yabancı Film' ödülleri kazanmıştır?",
+    "question_en": "Which critics' groups awarded City of God Best Foreign Language Film in 2003?",
+    "options_tr": [
+      "New York, Chicago, Toronto ve Vancouver Film Eleştirmenleri Birlikleri",
+      "Sadece Cannes Altın Palmiye",
+      "Berlin Altın Ayı",
+      "Venedik Altın Aslan"
+    ],
+    "options_en": [
+      "New York, Chicago, Toronto, and Vancouver Film Critics Associations",
+      "Only Cannes Palme d'Or",
+      "Berlin Golden Bear",
+      "Venice Golden Lion"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film 2003 yılında NYFCC, CFCA, TFCA ve VFCC dahil pek çok eleştirmen birliğinden ödül almıştır.",
+    "explanation_en": "It won Best Foreign Film from NYFCC, CFCA, TFCA, VFCC, and Satellite Awards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q19",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin kurgusuyla Oscar'a aday gösterilen ve dinamik ritmi yaratan kurgucu kimdir?",
+    "question_en": "Who was nominated for an Oscar for the film's kinetic editing?",
+    "options_tr": [
+      "Thelma Schoonmaker",
+      "Daniel Rezende",
+      "Walter Murch",
+      "Pietro Scalia"
+    ],
+    "options_en": [
+      "Thelma Schoonmaker",
+      "Daniel Rezende",
+      "Walter Murch",
+      "Pietro Scalia"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Daniel Rezende, filmin hızlı ve çarpıcı kurgusuyla Oscar'a aday olmuştur.",
+    "explanation_en": "Daniel Rezende earned an Oscar nomination for Film Editing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q20",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin görüntü yönetmeni César Charlone hangi sahnelerde el kamerası ve sıcak renk paletleri kullanmıştır?",
+    "question_en": "Who earned an Oscar nomination for City of God's cinematography?",
+    "options_tr": [
+      "Roger Deakins",
+      "Vittorio Storaro",
+      "Emmanuel Lubezki",
+      "César Charlone"
+    ],
+    "options_en": [
+      "Roger Deakins",
+      "Vittorio Storaro",
+      "Emmanuel Lubezki",
+      "César Charlone"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Görüntü yönetmeni César Charlone Oscar'a aday gösterilmiştir.",
+    "explanation_en": "César Charlone was nominated for Best Cinematography.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q21",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Lil' Zé'nin küçükken ayaklarına veya ellerine ateş ederek bir seçim yapmaya zorladığı çocuk kimdir?",
+    "question_en": "In a notorious scene, how does Lil' Zé torment a young member of 'The Runts'?",
+    "options_tr": [
+      "Denize atar",
+      "Köpeklere yem eder",
+      "Çocuğa elinden mi yoksa ayağından mı vurulmak istediğini sorar ve ayağından vurur",
+      "Saçını kazıtır"
+    ],
+    "options_en": [
+      "He throws him in the ocean",
+      "He feeds him to dogs",
+      "He forces the boy to choose between being shot in the hand or the foot, then shoots his foot",
+      "He shaves his head"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lil' Zé'nin çocuğu 'elin mi ayağın mı' diye seçime zorlaması filmin en sarsıcı sahnelerindendir.",
+    "explanation_en": "Lil' Zé makes the child choose between his hand and his foot.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q22",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Benny (Bené) öldürülmeden hemen önce hangi yeni hayatı kurmayı planlıyordu?",
+    "question_en": "What new life was Benny planning just before he was killed at his farewell party?",
+    "options_tr": [
+      "Suç dünyasını bırakıp sevgilisi Angélica ile bir çiftliğe yerleşmek",
+      "Fotoğraf stüdyosu açmak",
+      "Avrupa'ya futbolcu olarak gitmek",
+      "Polis memuru olmak"
+    ],
+    "options_en": [
+      "Leaving crime behind to move to a farm with his girlfriend Angélica",
+      "Opening a photo studio",
+      "Playing soccer in Europe",
+      "Becoming a police officer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Benny, Angélica ile sakin bir çiftlik hayatı kurmak için veda partisi düzenlerken yanlışlıkla vurulur.",
+    "explanation_en": "Benny planned to move to a farm with Angélica.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q23",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lil' Zé'nin rakibi olan ve savaşa girdiği diğer uyuşturucu baronu kimdir?",
+    "question_en": "Who is Lil' Zé's main rival drug lord in the favela war?",
+    "options_tr": [
+      "Blacky",
+      "Carrot (Cenoura)",
+      "Goose",
+      "Shaggy"
+    ],
+    "options_en": [
+      "Blacky",
+      "Carrot (Cenoura)",
+      "Goose",
+      "Shaggy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Carrot (Cenoura), Lil' Zé'nin kontrol edemediği tek rakip bölge lideridir.",
+    "explanation_en": "Carrot (Cenoura) is Lil' Zé's chief rival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q24",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rocket'ın gazeteye fotoğrafçı olarak kabul edilmesini sağlayan olay nedir?",
+    "question_en": "What event secures Rocket's job as a photographer at the newspaper?",
+    "options_tr": [
+      "Başkanın portresini çekmesi",
+      "Lil' Zé'nin ölü bedeninin ve polislerin fotoğraflarını çekip teslim etmesi",
+      "Bir futbol maçı fotoğrafı",
+      "Karnaval kraliçesini çekmesi"
+    ],
+    "options_en": [
+      "Photographing the president",
+      "Submitting his photos of Lil' Zé's dead body and corrupt police",
+      "A soccer match photo",
+      "A carnival queen portrait"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Rocket, hem Lil' Zé'nin son anlarını hem de polislerin rüşvet sahnesini fotoğraflayarak gazetede iş bulur.",
+    "explanation_en": "His photos of Lil' Zé's death and police corruption land him the newspaper job.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q25",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2024 yılında HBO/Max'te yayımlanmaya başlayan 'City of God: The Fight Rages On' dizisi neyi konu alır?",
+    "question_en": "What is the 2024 HBO/Max series 'City of God: The Fight Rages On'?",
+    "options_tr": [
+      "1960'ların öncesini anlatan çizgi film",
+      "Filmin İngilizce yeniden çekimi",
+      "Bir belgesel",
+      "Filmden yaklaşık 20 yıl sonrasını anlatan devam dizisi"
+    ],
+    "options_en": [
+      "A 1960s animated prequel",
+      "An English remake",
+      "A documentary",
+      "A sequel series set roughly 20 years after the events of the film"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "2024'te Max'te yayımlanan dizi, filmden yıllar sonraki olayları konu alan bir devam yapımıdır.",
+    "explanation_en": "It is a sequel series continuing the story decades later.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q26",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin İngilizce adı 'City of God', Portekizce hangi ifadenin doğrudan çevirisidir?",
+    "question_en": "The English title 'City of God' is a direct translation of which Portuguese name?",
+    "options_tr": [
+      "Terra Prometida",
+      "Favela do Sol",
+      "Rio de Janeiro",
+      "Cidade de Deus"
+    ],
+    "options_en": [
+      "Terra Prometida",
+      "Favela do Sol",
+      "Rio de Janeiro",
+      "Cidade de Deus"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cidade de Deus, Rio'da 1960'larda kurulan konut projesinin ve filmin gerçek adıdır.",
+    "explanation_en": "It translates Cidade de Deus, the real-life housing project in Rio.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q27",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rocket karakteri filmde çocukluğunu oynayan oyuncu dışında gençlik/yetişkinlik döneminde kim tarafından canlandırılmıştır?",
+    "question_en": "Who portrayed the teenage/young adult Rocket (Buscapé)?",
+    "options_tr": [
+      "Leandro Firmino",
+      "Phellipe Haagensen",
+      "Douglas Silva",
+      "Alexandre Rodrigues"
+    ],
+    "options_en": [
+      "Leandro Firmino",
+      "Phellipe Haagensen",
+      "Douglas Silva",
+      "Alexandre Rodrigues"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Genç Rocket'ı Alexandre Rodrigues oynamıştır.",
+    "explanation_en": "Alexandre Rodrigues played Rocket.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q28",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yetişkin Lil' Zé (Zé Pequeno) karakterine hayat veren oyuncu kimdir?",
+    "question_en": "Who portrayed the adult Lil' Zé?",
+    "options_tr": [
+      "Matheus Nachtergaele",
+      "Seu Jorge",
+      "Leandro Firmino",
+      "Alexandre Rodrigues"
+    ],
+    "options_en": [
+      "Matheus Nachtergaele",
+      "Seu Jorge",
+      "Leandro Firmino",
+      "Alexandre Rodrigues"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yetişkin Lil' Zé'yi Leandro Firmino canlandırmıştır.",
+    "explanation_en": "Leandro Firmino portrayed adult Lil' Zé.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q29",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Knockout Ned (Mané Galinha) karakterini canlandıran ünlü Brezilyalı müzisyen ve aktör kimdir?",
+    "question_en": "Which famous Brazilian musician and actor played Knockout Ned (Mané Galinha)?",
+    "options_tr": [
+      "Caetano Veloso",
+      "Wagner Moura",
+      "Rodrigo Santoro",
+      "Seu Jorge"
+    ],
+    "options_en": [
+      "Caetano Veloso",
+      "Wagner Moura",
+      "Rodrigo Santoro",
+      "Seu Jorge"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Knockout Ned rolünü müzisyen ve oyuncu Seu Jorge oynamıştır.",
+    "explanation_en": "Brazilian musician Seu Jorge played Knockout Ned.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q30",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin kurgusu boyunca sıkça kullanılan 'bir karakterin geçmişinin hızlı kesmelerle özetlenmesi' tekniği hangi hikayede doruğa çıkar?",
+    "question_en": "Which story in City of God uses a famous rapid-cut montage showing an apartment's changing owners?",
+    "options_tr": [
+      "'Gazetenin Hikayesi'",
+      "'Apartmanın Hikayesi' (The Story of the Apartment)",
+      "'Tavuğun Hikayesi'",
+      "'Polis Karakolunun Hikayesi'"
+    ],
+    "options_en": [
+      "'The Story of the Newspaper'",
+      "'The Story of the Apartment'",
+      "'The Story of the Chicken'",
+      "'The Story of the Police Station'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dona Zélia'nın dairesinin el değiştirmesini gösteren hızlı kurgu bölümü filmin en ünlü sekanslarındandır.",
+    "explanation_en": "The montage of the apartment changing hands is one of the film's signature sequences.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q31",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tanrı Kent neden 2003 değil de 2004 (76.) Akademi Ödülleri'nde 4 dalda aday gösterilebilmiştir?",
+    "question_en": "Why was City of God eligible for four major Oscars at the 76th Academy Awards (2004) after failing to be nominated for Best Foreign Film the year before?",
+    "options_tr": [
+      "Cannes'da Altın Palmiye aldığı için",
+      "Film İngilizce dublajla yeniden çekildiği için",
+      "Yönetmenler ABD vatandaşı olduğu için",
+      "Brezilya'nın 2003'te Yabancı Film adayı olarak seçilmesinin ardından 2003'te ABD'de ticari vizyona girmesiyle diğer dallarda yarışabilmiştir"
+    ],
+    "options_en": [
+      "It won the Palme d'Or",
+      "It was reshot in English",
+      "The directors were US citizens",
+      "After being Brazil's Foreign Language submission the previous year, its 2003 US theatrical release qualified it for main categories"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "2002'de Brezilya'nın Yabancı Film adayı seçilen film, 2003 ABD vizyonu sayesinde 2004'te Yönetmen, Senaryo, Görüntü ve Kurgu dallarında aday oldu.",
+    "explanation_en": "Its 2003 US release made it eligible for general Oscar categories in 2004.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q32",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Çocuk Lil' Dice (Dadinho) karakterini canlandıran ve sonrasında 'City of Men' dizisinde de rol alan oyuncu kimdir?",
+    "question_en": "Who played young Lil' Dice (Dadinho)?",
+    "options_tr": [
+      "Roberta Rodrigues",
+      "Jonathan Haagensen",
+      "Darlan Cunha",
+      "Douglas Silva"
+    ],
+    "options_en": [
+      "Roberta Rodrigues",
+      "Jonathan Haagensen",
+      "Darlan Cunha",
+      "Douglas Silva"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Küçük Dadinho'yu Douglas Silva canlandırmıştır.",
+    "explanation_en": "Douglas Silva played young Lil' Dice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q33",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rocket'ın gazetede beğendiği kadın gazeteci kimdir?",
+    "question_en": "Who is the female journalist at the newspaper whom Rocket admires and connects with?",
+    "options_tr": [
+      "Marina Cintra",
+      "Lúcia",
+      "Berenice",
+      "Angélica"
+    ],
+    "options_en": [
+      "Marina Cintra",
+      "Lúcia",
+      "Berenice",
+      "Angélica"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gazeteci Marina Cintra, Rocket'ın fotoğraflarını yayımlamasına yardımcı olur.",
+    "explanation_en": "Marina Cintra is the journalist who helps Rocket.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q34",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rocket'ın filmin başında 'Cidade de Deus'un lanetli olduğunu söylerken bahsettiği temel sorun nedir?",
+    "question_en": "According to Rocket's narration, why did people feel trapped in Cidade de Deus?",
+    "options_tr": [
+      "Deniz seviyesinin altında olması",
+      "Yabancı işgali altında olması",
+      "Elektrik ve asfaltın olmadığı, şehirden izole edilmiş bir yoksulluk bölgesine atılmış olmaları",
+      "Sürekli depremler yaşanması"
+    ],
+    "options_en": [
+      "Being below sea level",
+      "Foreign occupation",
+      "They were relocated to an isolated suburb lacking electricity, paved roads, and basic infrastructure",
+      "Constant earthquakes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1960'larda sel felaketzedelerinin ve yoksulların şehirden uzak bu konutlara yerleştirilmesiyle çeteleşme başlamıştır.",
+    "explanation_en": "It began as a neglected 1960s housing project far from Rio's center.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q35",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Knockout Ned, çeteye katılırken çocukları ve masum insanları öldürmemeye yemin etse de bu ilkesini kim bozar?",
+    "question_en": "Although Knockout Ned vows not to kill innocent people, who in his own gang eventually turns his war into chaos?",
+    "options_tr": [
+      "Rocket",
+      "Benny",
+      "Genç ve kontrolsüz çete üyeleri (özellikle Otto'nun babasının intikamı / küçük savaşçılar)",
+      "Polis şefi"
+    ],
+    "options_en": [
+      "Rocket",
+      "Benny",
+      "Young, reckless gang members and the escalating cycle of revenge",
+      "The police chief"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ned'in kendi tarafındaki çocuklar bile intikam sarmalında acımasızlaşır ve Ned de bu şiddet döngüsünde öldürülür.",
+    "explanation_en": "The escalating cycle of revenge among young gang members consumes Ned as well.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q36",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin yapımında yardımcı yönetmen olarak görev alan ve daha sonra 'City of Men' projesini de yürüten yönetmen kimdir?",
+    "question_en": "Who co-directed City of God alongside Fernando Meirelles?",
+    "options_tr": [
+      "Susanne Bier",
+      "Sofia Coppola",
+      "Kátia Lund",
+      "Lucrecia Martel"
+    ],
+    "options_en": [
+      "Susanne Bier",
+      "Sofia Coppola",
+      "Kátia Lund",
+      "Lucrecia Martel"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kátia Lund, Meirelles ile birlikte filmin eş yönetmenidir.",
+    "explanation_en": "Kátia Lund co-directed the film with Meirelles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q37",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Shaggy (Cabeleira) karakteri polisten kaçarken kimin yanına sığınır?",
+    "question_en": "In the 1960s section, with whom does Shaggy (Cabeleira) try to start a new life before being killed?",
+    "options_tr": [
+      "Sevgilisi Berenice ile birlikte şehirden kaçmaya çalışırken öldürülür",
+      "Carrot ile",
+      "Rocket ile",
+      "Büyükannesiyle"
+    ],
+    "options_en": [
+      "His girlfriend Berenice, while trying to flee the city",
+      "Carrot",
+      "Rocket",
+      "His grandmother"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Shaggy, Berenice ile kaçmak üzereyken polis tarafından vurulur.",
+    "explanation_en": "Shaggy is killed while trying to flee with Berenice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q38",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tanrı Kent'in uluslararası dağıtım haklarını satın alan stüdyo hangisiydi?",
+    "question_en": "Which studio acquired the US/international distribution rights to City of God?",
+    "options_tr": [
+      "Universal",
+      "20th Century Fox",
+      "Miramax",
+      "Sony Classics"
+    ],
+    "options_en": [
+      "Universal",
+      "20th Century Fox",
+      "Miramax",
+      "Sony Classics"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin dağıtımı Miramax tarafından üstlenilmiştir.",
+    "explanation_en": "Miramax distributed City of God.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q39",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Brezilya Sinema Akademisi'nin (Grande Prêmio do Cinema Brasileiro) 2003 ödüllerinde film nasıl bir başarı göstermiştir?",
+    "question_en": "How did City of God perform at the 2003 Brazilian Cinema Academy Awards?",
+    "options_tr": [
+      "En İyi Film ve yönetmen dahil pek çok dalda büyük ödülleri topladı",
+      "Yasaklandı",
+      "Hiç aday olamadı",
+      "Sadece kostüm ödülü aldı"
+    ],
+    "options_en": [
+      "It swept major categories including Best Film and Supporting/Technical awards",
+      "It was banned",
+      "It received zero nominations",
+      "It only won Costume Design"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film Brezilya Sinema Akademisi ödüllerinde aday olduğu dalların çoğunu kazanmıştır.",
+    "explanation_en": "It dominated the 2003 Brazilian Cinema Academy Awards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q40",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda 'The Runts' çetesi birbirleriyle ne üzerine konuşmaktadır?",
+    "question_en": "In the final scene of City of God, what are the young boys of 'The Runts' casually discussing as they walk away?",
+    "options_tr": [
+      "Futbol turnuvasını",
+      "Rio'dan taşınmayı",
+      "Öldürülecek yeni hedeflerin listesini çıkarmayı",
+      "Okula geri dönmeyi"
+    ],
+    "options_en": [
+      "A soccer tournament",
+      "Moving away from Rio",
+      "Making a new list of people to kill to take over the drug trade",
+      "Going back to school"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, şiddet döngüsünün bitmediğini göstererek küçük çocukların yeni bir ölüm listesi yapmasıyla son bulur.",
+    "explanation_en": "They casually plan a new hit list, showing the cycle of violence continues.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q41",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rocket karakteri filmde fotoğraf çekme tutkusunu ilk olarak hangi olaydan sonra ciddiye alır?",
+    "question_en": "What motivates Rocket to pursue photography seriously in the 1970s?",
+    "options_tr": [
+      "Samba okuluna katılmak",
+      "Bir gazetede fotoğrafçı olabilme şansı ve Benny'nin ona verdiği fotoğraf makinesi",
+      "Babasının balıkçı teknesini satmak",
+      "Polis akademisine girmek"
+    ],
+    "options_en": [
+      "Joining a samba school",
+      "Being given a camera by Benny and seeing a chance to work at a newspaper",
+      "Selling his father's fishing boat",
+      "Entering the police academy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Benny'nin ona hediye ettiği kamera, Rocket'ın fotoğrafçılığa adım atmasını sağlar.",
+    "explanation_en": "Benny gifts Rocket a camera, sparking his path out of the favela.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q42",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the original score for City of God?",
+    "options_tr": [
+      "Antônio Pinto ve Ed Cortês",
+      "Ennio Morricone",
+      "Alberto Iglesias",
+      "Gustavo Santaolalla"
+    ],
+    "options_en": [
+      "Antônio Pinto and Ed Cortês",
+      "Ennio Morricone",
+      "Alberto Iglesias",
+      "Gustavo Santaolalla"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin müzikleri Antônio Pinto ve Ed Cortês tarafından yapılmıştır.",
+    "explanation_en": "The score was composed by Antônio Pinto and Ed Cortês.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q43",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Rocket'ın babası ne iş yapmaktadır?",
+    "question_en": "What is Rocket's father's profession?",
+    "options_tr": [
+      "Balıkçı (balık satıcısı)",
+      "Taksici",
+      "Polis memuru",
+      "Otobüs şoförü"
+    ],
+    "options_en": [
+      "Fisherman / fishmonger",
+      "Taxi driver",
+      "Police officer",
+      "Bus driver"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Rocket'ın babası balıkçılık yapmaktadır ve Rocket bir süre onun yanında çalışmayı reddeder.",
+    "explanation_en": "Rocket's father is a fishmonger.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q44",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1970'lerde Benny ve çetesinin katıldığı disko sahneleri Brezilya'da hangi müzik/kültür akımını yansıtır?",
+    "question_en": "What 1970s musical/cultural movement is prominently featured in the disco scenes with Benny?",
+    "options_tr": [
+      "Grunge rock",
+      "Black Rio (Soul ve Funk müzik akımı)",
+      "Elektronik tekno",
+      "Klasik opera"
+    ],
+    "options_en": [
+      "Grunge rock",
+      "Black Rio (Soul and Funk)",
+      "Electronic techno",
+      "Classical opera"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1970'ler Rio'sunun soul ve funk kültürü filmdeki disko sahnelerinde öne çıkar.",
+    "explanation_en": "The film showcases 1970s Brazilian soul and funk culture.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q45",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin 10. yılı (2013) ve sonrasında BBC gibi mecralarda yapılan haberlerde gerçek favela oyuncularının hayatına dair ne vurgulanmıştır?",
+    "question_en": "In 10-year retrospective reports (such as BBC News in 2013), what was noted about the real-life cast?",
+    "options_tr": [
+      "Hepsinin doktor olduğu",
+      "Bazı oyuncuların uluslararası kariyer yaparken bazılarının favela yaşamına geri döndüğü ve zorluklarla karşılaştığı",
+      "Hiçbirinin bulunamadığı",
+      "Hepsinin milyarder olduğu"
+    ],
+    "options_en": [
+      "All became doctors",
+      "Some launched acting careers while others returned to favela life and faced ongoing struggles",
+      "None could be located",
+      "All became billionaires"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "BBC'nin 10. yıl haberinde oyuncuların farklılaşan yaşam öyküleri ele alınmıştır.",
+    "explanation_en": "Retrospectives highlighted the contrasting fates of the non-professional actors.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q46",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Rocket'ın ilk fotoğraf makinesiyle çektiği kareler neden gazete editörünün dikkatini çeker?",
+    "question_en": "Why do Rocket's photos immediately catch the newspaper editor's attention?",
+    "options_tr": [
+      "Çok pahalı bir stüdyoda çekildiği için",
+      "Renkli filtreler kullandığı için",
+      "Diğer gazetecilerin giremediği favelanın içinden, Lil' Zé ve çetesinin gerçekçi karelerini yakaladığı için",
+      "Sadece manzara fotoğrafı olduğu için"
+    ],
+    "options_en": [
+      "They were shot in an expensive studio",
+      "They used color filters",
+      "Because he captured authentic, close-up shots inside the favela where no outsider reporters could go",
+      "They were landscape photos"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dışarıdan gazetecilerin giremediği bölgeye erişebilmesi Rocket'ı eşsiz kılar.",
+    "explanation_en": "His insider access inside the favela made his photos invaluable.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q47",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin 1960'lar, 1970'ler ve 1980'ler bölümleri görsel olarak nasıl birbirinden ayrılır?",
+    "question_en": "How are the 1960s, 1970s, and 1980s eras visually distinguished in City of God?",
+    "options_tr": [
+      "Her dönem farklı ekran oranındadır",
+      "Tamamı siyah-beyazdır",
+      "Sadece yazı ile belirtilir",
+      "1960'lar sıcak altın/sarı tonlarla, 1970'ler daha renkli ve 1980'ler soğuk, gri-mavi ve sert ışıkla çekilmiştir"
+    ],
+    "options_en": [
+      "Each era uses a different aspect ratio",
+      "It is entirely black-and-white",
+      "Only through title cards",
+      "The 1960s use warm golden tones, the 1970s vibrant colors, and the 1980s cold, gritty tones"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Renk paleti ve kamera stili on yıllar ilerledikçe sıcaktan soğuğa ve kaosa doğru değişir.",
+    "explanation_en": "The color palette shifts from warm 1960s sunlight to cold 1980s grit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q48",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Lil' Zé'nin 'Dadinho' iken neden bir anda acımasız bir katile dönüştüğü filmde nasıl anlatılır?",
+    "question_en": "How does the film portray young Lil' Dice's transformation into a killer?",
+    "options_tr": [
+      "Daha çocukken gücü ve silahı tatmaktan keyif alan sosyopatik bir kişilik olarak",
+      "Polis olmak isterken reddedilince",
+      "Ailesini kaybettikten sonra intikam için",
+      "Yanlışlıkla birini vurunca"
+    ],
+    "options_en": [
+      "As having a sadistic delight in violence and power from early childhood",
+      "After being rejected by the police",
+      "Out of revenge after losing his family",
+      "After an accidental shooting"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dadinho henüz küçük bir çocukken bile silah kullanmaktan ve öldürmekten zevk alır.",
+    "explanation_en": "Even as a child, Lil' Dice takes sadistic pleasure in violence.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q49",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Satellite Ödülleri'nde (2003) Tanrı Kent hangi ödülü kazanmıştır?",
+    "question_en": "Which Satellite Award did City of God win for 2003?",
+    "options_tr": [
+      "En İyi Müzikal",
+      "En İyi Yabancı Film (Best Foreign Language Film)",
+      "En İyi Görsel Efekt",
+      "En İyi Animasyon"
+    ],
+    "options_en": [
+      "Best Musical",
+      "Best Foreign Language Film",
+      "Best Visual Effects",
+      "Best Animated Film"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tanrı Kent, Satellite Ödülleri'nde En İyi Yabancı Film ödülünü kazanmıştır.",
+    "explanation_en": "It won the Satellite Award for Best Foreign Language Film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_026_q50",
+    "showId": "movie_026",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tanrı Kent'in sonunda Rocket, polisin yaptığı rüşvet anlaşmasını fotoğraflamasına rağmen neden yalnızca Lil' Zé'nin fotoğrafını basmayı tercih eder?",
+    "question_en": "At the end, why does Rocket choose to publish the photo of Lil' Zé's body rather than the photo of corrupt police?",
+    "options_tr": [
+      "Editör izin vermediği için",
+      "Yozlaşmış polisleri ifşa etmenin kendi hayatını tehlikeye atacağını bildiği için hayatta kalmayı seçer",
+      "Fotoğraf makinesi bozulduğu için",
+      "Polisler akrabası olduğu için"
+    ],
+    "options_en": [
+      "The editor forbade it",
+      "He realizes exposing corrupt cops would get him killed, choosing survival and his new career",
+      "His camera broke",
+      "The cops were his relatives"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Rocket hayatta kalmak ve fotoğrafçılık kariyerine başlamak için stratejik bir tercih yapar.",
+    "explanation_en": "Rocket chooses survival over exposing the corrupt police.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

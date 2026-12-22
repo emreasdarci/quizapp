@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_056_q01",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mindhunter dizisinde FBI'ın Davranış Bilimleri Birimi'ni (BSU) kuran iki ana ajanın adları nelerdir?",
+    "question_en": "What are the names of the two main FBI agents who pioneer the Behavioral Science Unit (BSU) in Mindhunter?",
+    "options_tr": [
+      "Holden Ford ve Bill Tench",
+      "Fox Mulder ve Dana Scully",
+      "Rust Cohle ve Marty Hart",
+      "Will Graham ve Jack Crawford"
+    ],
+    "options_en": [
+      "Holden Ford and Bill Tench",
+      "Fox Mulder and Dana Scully",
+      "Rust Cohle and Marty Hart",
+      "Will Graham and Jack Crawford"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jonathan Groff'un oynadığı Holden Ford (John E. Douglas'tan esinli) ve Holt McCallany'nin oynadığı Bill Tench (Robert Ressler'dan esinli) birimi kurar.",
+    "explanation_en": "Jonathan Groff plays Holden Ford and Holt McCallany plays Bill Tench, modeled after real FBI pioneers John Douglas and Robert Ressler.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q02",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1. sezonda Holden Ford'un ilk görüştüğü, son derece zeki, konuşkan ve 'Co-ed Killer' lakaplı gerçek seri katil kimdir?",
+    "question_en": "Who is the towering, articulate 'Co-ed Killer' whom Holden Ford interviews first in Season 1?",
+    "options_tr": [
+      "Charles Manson",
+      "Edmund Kemper",
+      "Jeffrey Dahmer",
+      "Ted Bundy"
+    ],
+    "options_en": [
+      "Charles Manson",
+      "Edmund Kemper",
+      "Jeffrey Dahmer",
+      "Ted Bundy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cameron Britton'ın Emmy adaylığı getiren performansıyla canlandırdığı Ed Kemper, Holden'a katil psikolojisini anlamada ilk kapıyı açar.",
+    "explanation_en": "Played to Emmy-nominated acclaim by Cameron Britton, Edmund Kemper gives Holden his first major insights into serial killers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q03",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Boston Üniversitesi'nden gelip FBI'ın yeni kurduğu BSU ekibine bilimsel ve akademik metodoloji kazandıran psikoloji profesörü kimdir?",
+    "question_en": "Who is the Boston University psychology professor who joins the FBI's Behavioral Science Unit to formalize their research?",
+    "options_tr": [
+      "Debbie Mitford",
+      "Nancy Tench",
+      "Dr. Wendy Carr",
+      "Annaliese Stilman"
+    ],
+    "options_en": [
+      "Debbie Mitford",
+      "Nancy Tench",
+      "Dr. Wendy Carr",
+      "Annaliese Stilman"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Anna Torv tarafından canlandırılan Dr. Wendy Carr, gerçek hayattaki adli hemşirelik ve psikoloji öncüsü Ann Wolbert Burgess'tan esinlenmiştir.",
+    "explanation_en": "Played by Anna Torv, Dr. Wendy Carr is based on pioneering researcher Ann Wolbert Burgess.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q04",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin baş yapımcısı olan, birçok bölümünü yöneten ve yaratıcı sürecini fiilen yöneten (de facto showrunner) ünlü sinema yönetmeni kimdir?",
+    "question_en": "Which acclaimed film director served as executive producer, frequent director, and de facto showrunner of Mindhunter?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Denis Villeneuve",
+      "Christopher Nolan",
+      "David Fincher"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Denis Villeneuve",
+      "Christopher Nolan",
+      "David Fincher"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "David Fincher, 1. sezonun ilk iki ve son iki bölümü ile 2. sezonun ilk üç bölümünü yönetmiştir.",
+    "explanation_en": "David Fincher directed seven episodes across both seasons and oversaw the entire production's meticulous tone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q05",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1. ve 2. sezonların açılışında kısa ama ürpertici sahnelerde gördüğümüz, Wichita'lı ADT güvenlik sistemi teknisyeni gerçekte hangi seri katildir?",
+    "question_en": "In the eerie opening vignettes throughout Seasons 1 and 2, who does the Wichita ADT serviceman turn out to be?",
+    "options_tr": [
+      "Dennis Rader (BTK Katili)",
+      "Zodiac Katili",
+      "Son of Sam",
+      "Green River Katili"
+    ],
+    "options_en": [
+      "Dennis Rader (the BTK Strangler)",
+      "The Zodiac Killer",
+      "Son of Sam",
+      "The Green River Killer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sonny Valicenti tarafından canlandırılan ADT teknisyeni, Bind-Torture-Kill (BTK) lakaplı Dennis Rader'dır.",
+    "explanation_en": "Played by Sonny Valicenti, the ADT serviceman is Dennis Rader, known as the BTK Strangler.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q06",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mindhunter'ın 2. sezonu 1980–1981 yıllarında ağırlıklı olarak hangi Amerikan şehrindeki trajik çocuk cinayetleri soruşturmasına odaklanır?",
+    "question_en": "Season 2 of Mindhunter primarily focuses on the investigation of the 1979–1981 child murders in which US city?",
+    "options_tr": [
+      "Chicago",
+      "Atlanta",
+      "Detroit",
+      "Philadelphia"
+    ],
+    "options_en": [
+      "Chicago",
+      "Atlanta",
+      "Detroit",
+      "Philadelphia"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "2. sezonda Holden ve Bill, Atlanta Çocuk Cinayetleri'ni (Wayne Williams vakası) araştırmak üzere Georgia'ya gönderilir.",
+    "explanation_en": "Season 2 follows Ford and Tench as they investigate the Atlanta Child Murders of 1979–1981.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q07",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki makaralı/kasetli teyp kayıt cihazı ve sarı not defteri, Holden ve Bill'in BSU bodrumunda yürüttüğü hangi temel çalışmayı simgeler?",
+    "question_en": "The cassette tape recorder and yellow legal pad shown here represent what core activity of the Behavioral Science Unit?",
+    "options_tr": [
+      "Gizli telefon dinleme",
+      "Polis akademisi dersleri",
+      "Hapishanedeki seri katillerle yüz yüze görüşüp suçlu profili çıkarma araştırmaları",
+      "Radyo yayını"
+    ],
+    "options_en": [
+      "Secret wiretapping",
+      "Police academy lectures",
+      "Conducting prison interviews with serial killers to build criminal profiling data",
+      "Radio broadcasting"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Holden ve Bill, BSU bodrum katında kasetlere kaydettikleri mülakatlarla 'serial killer' (seri katil) terimini ve profilleme bilimini geliştirirler.",
+    "explanation_en": "Ford and Tench record prison interviews on cassette tapes in the Quantico basement to pioneer criminal profiling.",
+    "imageAsset": "assets/images/questions/show_056_q07.png",
+    "visualPrompt_en": "A vintage 1970s silver-and-black portable cassette tape recorder beside a yellow lined legal notepad and ballpoint pen on a basement metal desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q08",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kalın siyah kemik gözlükler ve sarı-siyah çizgili dev silüet değil; klasik 1970'ler büyük çerçeveli pilot gözlüğü ve sandviç kutusu, hangi katilin hapishane görüşmelerini simgeler?",
+    "question_en": "The oversized 1970s wire-rimmed glasses and towering silhouette in a prison visiting room symbolize which Mindhunter interviewee?",
+    "options_tr": [
+      "Charles Manson",
+      "Jerry Brudos",
+      "Richard Speck",
+      "Edmund Kemper"
+    ],
+    "options_en": [
+      "Charles Manson",
+      "Jerry Brudos",
+      "Richard Speck",
+      "Edmund Kemper"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "1.98 m (6'9\") boyundaki Edmund Kemper'ın dev cüssesi ve sakin, akademik konuşma tarzı Holden'ı hem büyüler hem dehşete düşürür.",
+    "explanation_en": "Standing 6'9\" tall with wire-rimmed glasses, Edmund Kemper's calm, scholarly demeanor chills Holden and Bill.",
+    "imageAsset": "assets/images/questions/show_056_q08.png",
+    "visualPrompt_en": "A pair of large 1970s wire-rimmed aviator eyeglasses resting on a plain prison table beside a glass of water and a paper cup, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q09",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu gergin, soğuk piyano notaları ve mekanik kaset tıkırtısı, Jason Hill tarafından bestelenen Mindhunter jeneriğinde hangi görsel detayla eşleşir?",
+    "question_en": "This sparse, chilling piano motif and tape-click sound from Jason Hill's score accompanies what unsettling visual detail in the opening credits?",
+    "options_tr": [
+      "Holden'ın teyp cihazını kurup çalıştırması ve arasına saliselik suç mahalli ceset karelerinin girmesi",
+      "Kanlı bıçaklar",
+      "Polis sirenleri",
+      "Mahkeme salonu"
+    ],
+    "options_en": [
+      "Close-ups of a tape recorder being set up, intercut with split-second flashes of crime-scene corpses",
+      "Bloody knives",
+      "Police sirens",
+      "A courtroom"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jenerikte kaset mekanizmasının netleşen yakın çekimleri arasına subliminal hızda korkunç fotoğraflar girer.",
+    "explanation_en": "The opening titles show close-ups of a tape recorder clicking into place, punctuated by split-second crime scene flashes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_056_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated cold, minimalist thriller piano notes with a crisp mechanical cassette-deck click."
+  },
+  {
+    "id": "show_056_q10",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sakin ama ürkütücü erkek sesi, 1. sezon finalinde Ed Kemper'ın hastane odasında Holden'a sarıldıktan hemen önce fısıldadığı hangi korkunç gerçeği yansıtır?",
+    "question_en": "This calm, chillingly polite baritone voice recalls Ed Kemper's Season 1 finale confrontation in the prison medical ward—what does he tell Holden?",
+    "options_tr": [
+      "Beni buradan çıkar",
+      "İstesem seni şu an burada öldürebilirim",
+      "Mektubumu aldın mı?",
+      "Anneni ara"
+    ],
+    "options_en": [
+      "Get me out of here",
+      "If I wanted to kill you right here, I could",
+      "Did you get my letter?",
+      "Call your mother"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kemper yataktan kalkıp Holden'a sarıldığında Holden panik atak geçirerek koridorda yere yığılır.",
+    "explanation_en": "When Kemper rises from his hospital bed and hugs Holden, Holden flees in terror and suffers a severe panic attack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_056_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated calm, polite, deep baritone male voice softly saying 'I could kill you right now if I wanted to.'"
+  },
+  {
+    "id": "show_056_q11",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Holden Ford'un 1. bölümde asansör benzetmesiyle Bill Tench'e anlattığı, insanların toplumsal kurallara uymayan kişilere neden rahatsız olduğunu gösteren örnek nedir?",
+    "question_en": "In the premiere episode, what elevator example does Holden Ford use to explain social norms and why people feel uneasy?",
+    "options_tr": [
+      "Asansörde şarkı söylemek",
+      "Tüm kat düğmelerine basmak",
+      "Kalabalık asansöre binip herkesin tersine, arka duvara dönüp durduğunda herkesin garipseyip rahatsız olması",
+      "Asansörde koşmak"
+    ],
+    "options_en": [
+      "Singing in an elevator",
+      "Pressing every floor button",
+      "Getting onto a crowded elevator and facing the back wall instead of the front, freaking everyone out",
+      "Jumping in the elevator"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Holden, 'Arkanı dönüp öne baktığında herkes rahatlar' diyerek suçlu davranışlarının da görünmeyen kuralları kırdığını anlatır.",
+    "explanation_en": "Holden explains that facing the wrong way in an elevator makes people uncomfortable for reasons they can't articulate.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q12",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Birim şefi Robert Shepard, Holden ve Bill'in Ed Kemper ile görüştüğünü öğrenince öfkelenir ama devam etmelerine izin verip onları Quantico'daki hangi kata sürer?",
+    "question_en": "In Episode 2, furious at their Kemper interviews yet intrigued, where does Unit Chief Shepard relocate Holden and Bill?",
+    "options_tr": [
+      "Çatı katına",
+      "Boston'a",
+      "Arşiv odasına",
+      "Davranış Bilimleri'nin altındaki bodrum katına (The Basement)"
+    ],
+    "options_en": [
+      "The attic",
+      "Boston",
+      "The archives",
+      "The basement beneath Behavioral Sciences"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "44 yaşındaki Bill Tench bodruma sürülünce 'The basement? I'm 44 years old!' diye tepki verir.",
+    "explanation_en": "Shepard orders them to relocate to the basement out of sight, prompting Tench to groan, 'The basement? I'm 44 years old.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q13",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Holden, Edmund Kemper'ı 'İnsanları doğramak fiziksel ve zihinsel olarak zor iş' derken hangi kelimeyi seçtiği için not defterine yazar?",
+    "question_en": "In Episode 2, what surprising word does Edmund Kemper use to describe his crimes—not a 'hobby'—that Holden immediately writes down?",
+    "options_tr": [
+      "Vocation (Meslek / Uğraş)",
+      "Sport (Spor)",
+      "Art (Sanat)",
+      "Duty (Görev)"
+    ],
+    "options_en": [
+      "Vocation",
+      "Sport",
+      "Art",
+      "Duty"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Holden 'Vocation' (meslek/çağrı) kelimesini ilginç bulduğunu söyleyince Kemper 'Ne diyeyim, hobi mi? Riskler çok yüksek' der.",
+    "explanation_en": "When Holden notes Kemper's use of 'vocation', Kemper replies: 'Well, what would you call it? A hobby?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q14",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda Charles Manson (Damon Herriman) ile yaptıkları görüşmede Bill Tench neden öfkelenip görüşmeyi erken bitirir?",
+    "question_en": "In Season 2 Episode 5, why does Bill Tench lose his temper and end the interview with Charles Manson early?",
+    "options_tr": [
+      "Manson şarkı söylediği için",
+      "Manson'ın cinayetlerin sorumluluğunu reddedip Bill'in kendi oğlu ve ebeveynliğiyle dalga geçmesi üzerine",
+      "Kaset bittiği için",
+      "Holden itiraz ettiği için"
+    ],
+    "options_en": [
+      "Manson started singing",
+      "Manson denies responsibility and needles Tench about children falling and Tench's own parenting pain",
+      "The tape ran out",
+      "Holden objected"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kendi evlatlık oğlu Brian'ın karıştığı trajediyle boğuşan Tench, Manson'a 'You fucking midget' deyip çıkar ve ona 'The guru of Munchkinland' der.",
+    "explanation_en": "Already grieving his own family crisis with Brian, Tench snaps when Manson lectures him about letting children fall.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q15",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 7. bölümünde ayakkabı fetişi olan seri katil Jerry Brudos'u konuşturmak için Holden Ford hapishaneye ne götürür?",
+    "question_en": "In Season 1 Episode 7, what item does Holden Ford bring to Oregon State Penitentiary to get serial killer Jerry Brudos talking?",
+    "options_tr": [
+      "Bir şişe viski",
+      "Dergi koleksiyonu",
+      "Ekstra büyük numara bir çift kadın ayakkabısı",
+      "Çikolata"
+    ],
+    "options_en": [
+      "A bottle of whiskey",
+      "A stack of magazines",
+      "An extra-large pair of women's high-heeled shoes",
+      "Chocolates"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Holden'ın ayakkabı fetişini kullanarak Brudos'un güvenini kazanması, Bill Tench ve Wendy Carr'da etik sınırların aşıldığı endişesi yaratır.",
+    "explanation_en": "Holden buys women's heels to exploit Brudos's fetish and get him talking, unsettling Tench and Carr.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q16",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Holden, sosyoloji yüksek lisans öğrencisi kız arkadaşı Debbie Mitford'un sosyolog Goffman'ın hangi teorisini kendi takım elbiselerine uyguladığını dinler?",
+    "question_en": "Which sociologist's theory does Debbie Mitford cite when discussing the 'masks' people wear in society and Holden's FBI suits?",
+    "options_tr": [
+      "Sigmund Freud",
+      "Émile Durkheim",
+      "Carl Jung",
+      "Erving Goffman (Sahne önü ve sahne arkası / Front stage vs. backstage)"
+    ],
+    "options_en": [
+      "Sigmund Freud",
+      "Émile Durkheim",
+      "Carl Jung",
+      "Erving Goffman (onstage vs. backstage masks)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Debbie 'Kimse bakmıyorken ne giyerdin?' diye sorduğunda Holden hiç tereddüt etmeden 'Takım elbisemi giyerdim' der.",
+    "explanation_en": "Debbie quotes Goffman's theory of social masks, and when she asks what Holden would wear if nobody were looking, he says 'I'd wear my suit.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q17",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Wendy Carr'ın yeni dairesinin çamaşır odasında konserve ton balığı bırakarak beslediği sokak kedisiyle ilgili gizemli detay nedir?",
+    "question_en": "In Season 1, what unsettling detail happens with the stray cat Dr. Wendy Carr feeds in her apartment building's laundry room?",
+    "options_tr": [
+      "Bir gün konserve yiyeceğin dokunulmamış ve karıncalarla kaplı kalması (bazı izleyiciler BTK/tehdit işareti sanmıştır; Fincher ise binadaki ilgisizliği yansıttığını belirtmiştir)",
+      "Kedi evine girer",
+      "Kedi yavrular",
+      "Komşu kediyi alır"
+    ],
+    "options_en": [
+      "One day the tuna is left untouched and swarming with ants, creating an eerie sense of abandonment/dread",
+      "The cat moves into her apartment",
+      "The cat has kittens",
+      "A neighbor adopts it"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Çamaşır odasındaki kedi sahneleri 1. sezonun en çok tartışılan atmosferik detaylarından biridir.",
+    "explanation_en": "The untouched, ant-covered tuna in the laundry room became one of Season 1's most debated eerie details among fans.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q18",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı kutulu gazoz (Big Red), 1. sezonun 4. bölümünde Holden ve Bill'in hangi genç seri katili konuşturmak için kullandığı küçük rüşvettir?",
+    "question_en": "The bottle of 'Big Red' soda shown here is used by Holden and Bill in Episode 4 to bribe which young Virginia serial killer into talking?",
+    "options_tr": [
+      "Edmund Kemper",
+      "Montie Rissell",
+      "Richard Speck",
+      "Jerry Brudos"
+    ],
+    "options_en": [
+      "Edmund Kemper",
+      "Montie Rissell",
+      "Richard Speck",
+      "Jerry Brudos"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Montie Rissell bir kutu Big Red gazoz karşılığında annesine duyduğu öfkeyi ve cinayetlerini anlatmaya başlar.",
+    "explanation_en": "Bribed with a bottle of Big Red soda, Montie Rissell opens up about his resentment toward his mother.",
+    "imageAsset": "assets/images/questions/show_056_q18.png",
+    "visualPrompt_en": "A cold glass soda bottle filled with bright cherry-red soda resting on a scratched steel interrogation table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q19",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bant rulosunun boş karton çekirdeği ve ip düğümleri, 1. sezon boyunca hangi karakterin ürkütücü hazırlıklarını simgeler?",
+    "question_en": "The empty electrical-tape cardboard core and practiced knots shown here belong to which hidden killer shown in the Season 1 cold opens?",
+    "options_tr": [
+      "Wayne Williams",
+      "David Berkowitz",
+      "Dennis Rader (BTK — ADT güvenlik görevlisi)",
+      "Montie Rissell"
+    ],
+    "options_en": [
+      "Wayne Williams",
+      "David Berkowitz",
+      "Dennis Rader (BTK, the ADT serviceman)",
+      "Montie Rissell"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "ADT görevlisi Dennis iş arkadaşından boş bant kartonunu ister, evinde düğüm atma pratiği yapar ve sadist çizimlerini yakar.",
+    "explanation_en": "The ADT serviceman (Dennis Rader) demands empty tape cores, practices tying knots, and burns sadistic drawings.",
+    "imageAsset": "assets/images/questions/show_056_q19.png",
+    "visualPrompt_en": "An empty cardboard core from a roll of black electrical tape beside a neatly tied nylon rope knot on a workbench, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q20",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el işi 'kırmızı haç' ve çocuk ayakkabısı detayı, 2. sezonda Bill Tench'in karısı Nancy'nin emlakçı olarak gösterdiği boş evde bulunan hangi korkunç sırrı simgeler?",
+    "question_en": "The wooden cross and suburban house keys shown here represent which horrifying Season 2 discovery involving Bill Tench's family?",
+    "options_tr": [
+      "Nancy'nin kaçırılması",
+      "Evin yanması",
+      "Eski bir katilin saklanması",
+      "Boş evde çarmıha gerilmiş gibi bulunan küçük çocuğun ölümünde Bill'in evlatlık oğlu Brian'ın da parmağı olması"
+    ],
+    "options_en": [
+      "Nancy being kidnapped",
+      "The house burning down",
+      "A killer hiding inside",
+      "A murdered toddler found tied to a cross in Nancy's listing, with Bill's adopted son Brian involved in placing him there"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bill'in sessiz (nonverbal) oğlu Brian'ın mahalledeki büyük çocuklara uyup cesedi haça koyması Tench ailesini paramparça eder.",
+    "explanation_en": "Discovering that their young son Brian helped place the dead toddler on the cross shatters Bill and Nancy's marriage.",
+    "imageAsset": "assets/images/questions/show_056_q20.png",
+    "visualPrompt_en": "A quiet 1980s suburban living room floor with a brass house key beside a small wooden cross shadow, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q21",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1970'ler tarzı gerilimli synthesizer ve bas vuruşu ('In the Light' veya 'Psycho Killer' havasında), Mindhunter'da özellikle hangi sahnelerin müzik dilini oluşturur?",
+    "question_en": "This pulsing 1970s-inspired synth-and-bass tension cue reflects Mindhunter's soundtrack—which classic 1977 Talking Heads song famously plays in the pilot?",
+    "options_tr": [
+      "Psycho Killer",
+      "Burning Down the House",
+      "Once in a Lifetime",
+      "Road to Nowhere"
+    ],
+    "options_en": [
+      "Psycho Killer",
+      "Burning Down the House",
+      "Once in a Lifetime",
+      "Road to Nowhere"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Talking Heads'in 1977 tarihli 'Psycho Killer' parçası, Holden'ın ilk bölümdeki yolculuğu ve araştırmasıyla mükemmel uyum sağlar.",
+    "explanation_en": "Talking Heads's 1977 hit 'Psycho Killer' memorably plays in the pilot episode.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_056_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated tense 1970s post-punk bassline and sparse nervous guitar chord."
+  },
+  {
+    "id": "show_056_q22",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sert ve alaycı 'You want truffles, you gotta get in the dirt with the pigs' sözü, Holden Ford'un hangi tepki çeken yöntemini savunmak için söylediği cümledir?",
+    "question_en": "Why does Holden Ford say 'You want truffles, you gotta get in the dirt with the pigs' in Season 1 Episode 9?",
+    "options_tr": [
+      "Çiftlikte araştırma yaparken",
+      "Richard Speck'i konuşturmak için kaba ve hakaret içeren dil kullanmasını OPR soruşturmasına karşı savunurken",
+      "Bütçe isterken",
+      "Bill'e kızdığında"
+    ],
+    "options_en": [
+      "During farm research",
+      "Defending his crude, provocative language during the Richard Speck interview against OPR scrutiny",
+      "Asking for funding",
+      "Arguing with Bill"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Holden, Richard Speck'i konuşturmak için kasten kaba bir dil kullanır, ardından ekip kaseti OPR'a vermemek için düzenleme yapar (ama Gregg gizlice orijinalini postalar).",
+    "explanation_en": "Holden defends using Speck's own vulgar language to get him talking, though Gregg secretly mails the unredacted tape to OPR.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_056_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated sharp, defensive young FBI agent voice saying 'You want truffles, you gotta get in the dirt with the pigs.'"
+  },
+  {
+    "id": "show_056_q23",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1. sezonda Holden Ford'un 'sekiz masum kurban...' hakkında Richard Speck'e söylediği kaba sözleri sansürleyip OPR'dan (Mesleki Sorumluluk Ofisi) saklamak isteyen ekibe ihanet edip orijinal kaseti gizlice postalayan kimdir?",
+    "question_en": "In Season 1 Episode 9, which junior BSU agent secretly mails the unredacted Richard Speck interview tape to OPR behind the team's back?",
+    "options_tr": [
+      "Jim Barney",
+      "Bill Tench",
+      "Gregg Smith",
+      "Ted Gunn"
+    ],
+    "options_en": [
+      "Jim Barney",
+      "Bill Tench",
+      "Gregg Smith",
+      "Ted Gunn"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Joe Tuttle'ın canlandırdığı Gregg Smith'in bu hareketi 1. sezon finalinde birimin soruşturma altına girmesine ve Shepard'ın emekli edilmesine yol açar.",
+    "explanation_en": "Gregg Smith secretly sends the original tape to OPR, triggering the inquiry that forces Unit Chief Shepard into retirement.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q24",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda David Berkowitz (Son of Sam) ile yapılan görüşmede Berkowitz, cinayetleri işlerken komşusunun köpeğinin ona emir verdiği (şeytan/sesler) hikayesi hakkında neyi itiraf eder?",
+    "question_en": "In Season 2 Episode 2, what does 'Son of Sam' killer David Berkowitz admit to Holden and Bill about the demon/dog voices he claimed made him kill?",
+    "options_tr": [
+      "Hala sesleri duyduğunu",
+      "Polislerin uydurduğunu",
+      "Köpeğin suçlu olduğunu",
+      "Bunun tamamen uydurma bir yalan olduğunu, gerçekte sesler duymadığını"
+    ],
+    "options_en": [
+      "That he still hears them",
+      "That police forced him",
+      "That the dog was guilty",
+      "That he completely made up the story about hearing voices and demons"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Berkowitz'in itirafı, ekibin organize/disorganize katil sınıflandırmasında devrim niteliğinde bir veri sağlar.",
+    "explanation_en": "Berkowitz admits he fabricated the demon-dog story, helping the BSU refine their classifications of killers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q25",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda Charles Manson'ı canlandıran Avustralyalı aktör Damon Herriman, aynı yıl (2019) hangi ünlü Quentin Tarantino filminde de Charles Manson rolünü oynamıştır?",
+    "question_en": "Australian actor Damon Herriman, who plays Charles Manson in Mindhunter Season 2, also portrayed Manson in which 2019 Quentin Tarantino film?",
+    "options_tr": [
+      "Once Upon a Time in Hollywood",
+      "Inglourious Basterds",
+      "The Hateful Eight",
+      "Pulp Fiction"
+    ],
+    "options_en": [
+      "Once Upon a Time in Hollywood",
+      "Inglourious Basterds",
+      "The Hateful Eight",
+      "Pulp Fiction"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Damon Herriman aynı yıl hem Mindhunter'da hem de Once Upon a Time in Hollywood'da Charles Manson'ı canlandırarak ilginç bir tesadüfe imza atmıştır.",
+    "explanation_en": "Damon Herriman played Charles Manson in both Mindhunter and 'Once Upon a Time in Hollywood' in 2019.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q26",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1. sezonda Holden'ın bir ilkokul müdürü olan Roger Wade'i çocukların ayaklarını gıdıklayıp onlara 5 sent (nickel) verdiği için kovdurması neden Bill Tench ve Wendy Carr ile arasını açar?",
+    "question_en": "In Season 1 Episode 8, why do Bill Tench and Wendy Carr strongly disagree with Holden's crusade to get elementary school principal Roger Wade fired?",
+    "options_tr": [
+      "Müdür masum olduğu için",
+      "Wade henüz bir suç işlememişken FBI'ın 'önleyici' (preemptive) ceza verme yetkisi olmadığını savundukları için",
+      "Okul çok uzak olduğu için",
+      "Müdür Holden'ın akrabası olduğu için"
+    ],
+    "options_en": [
+      "They think he's innocent",
+      "They argue the FBI's job is to solve crimes, not act preemptively against someone who hasn't committed a crime yet",
+      "The school is too far",
+      "He's Holden's relative"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Holden 'Henüz!' (Yet!) diye diretir ama Bill 'Biz FBI'ız Holden, henüz amacımız bu değil' yanıtını verir.",
+    "explanation_en": "Holden insists their goal should be preemptive, while Tench counters: 'We're the FBI, Holden. That is not our goal. Yet.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q27",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda Holden Ford, Atlanta Çocuk Cinayetleri katilinin kurbanların cesetlerini iz bırakmamak için nereye atacağını öngörür ve polislerle hangi noktalarda pusu kurar?",
+    "question_en": "In Season 2 Episode 8, where does Holden predict the Atlanta killer will dump bodies to wash away trace evidence, leading to a stakeout?",
+    "options_tr": [
+      "Ormanlık alan",
+      "Çöplük",
+      "Nehir / köprüler (Chattahoochee Nehri köprüleri)",
+      "Terk edilmiş fabrikalar"
+    ],
+    "options_en": [
+      "The woods",
+      "Landfills",
+      "Rivers / bridges (watching bridges over the Chattahoochee River)",
+      "Abandoned factories"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Köprülerde tutulan nöbet sırasında nehre bir şey atıldığı sesi duyulur ve Wayne Williams köprü üzerinde durdurulur.",
+    "explanation_en": "Holden's prediction leads the FBI and Atlanta police to stake out local bridges, where they eventually stop Wayne Williams.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q28",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun sonunda Wayne Williams yalnızca iki yetişkinin cinayetinden yargılanıp hüküm giyerken, Atlanta polisi ne yaparak kurban annesi Camille Bell'i ve Holden'ı hayal kırıklığına uğratır?",
+    "question_en": "At the end of Season 2, after Wayne Williams is convicted for two adult murders, why is Holden deeply troubled at the press conference?",
+    "options_tr": [
+      "Williams kaçar",
+      "Bill istifa eder",
+      "FBI kapatılır",
+      "Atlanta polisi diğer tüm çocuk cinayeti dosyalarını çözülmüş sayıp kapatır (hiçbiri için ayrı dava açılmadan)"
+    ],
+    "options_en": [
+      "Williams escapes",
+      "Bill resigns",
+      "The FBI is shut down",
+      "Atlanta police close all the unsolved child murder cases without ever trying Williams for any of them"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kapanış yazısı, katledilen çocukların hiçbirinin cinayeti için yargılama yapılmadığını ve dosyaların hala soru işareti taşıdığını vurgular.",
+    "explanation_en": "The closing text notes that Williams was never tried for any of the children's murders, leaving families without true closure.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q29",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Crime of the Century' (Yüzyılın Suçu) gazete kupürleri ve hemşire yurdu şeması, Holden'ın gençliğinden beri saplantılı olduğu hangi seri katille tanışmasını simgeler?",
+    "question_en": "The vintage 'Crime of the Century' newspaper clippings shown here belong to Holden's scrapbook—which killer is he starstruck to meet in Episode 9?",
+    "options_tr": [
+      "Richard Speck",
+      "Charles Manson",
+      "Ed Kemper",
+      "Ted Bundy"
+    ],
+    "options_en": [
+      "Richard Speck",
+      "Charles Manson",
+      "Ed Kemper",
+      "Ted Bundy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bill Tench, Richard Speck kupürlerini görünce Holden'a 'Holden ve ilk suçlu aşkı!' diyerek takılır.",
+    "explanation_en": "Seeing Holden's Richard Speck clippings from 1966, Tench teases him: 'Holden and his first criminal crush!'",
+    "imageAsset": "assets/images/questions/show_056_q29.png",
+    "visualPrompt_en": "Yellowed 1966 newspaper clippings pasted into a vintage scrapbook next to a stark black-and-white prison mugshot outline, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q30",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki masa üzerindeki küçük seramik kase ve çatal, 2. sezonda Charles Manson'ın görüşme sırasında koltuğun tepesine çıkıp oturmasıyla Holden'a nasıl bir psikolojik oyun oynadığını simgeler?",
+    "question_en": "The elevated chair and small wooden frame shown here recall Charles Manson's entrance in Season 2 Episode 5—what unusual thing does Manson immediately do?",
+    "options_tr": [
+      "Yere yatar",
+      "Masadaki normal sandalye yerine koltuğun sırt dayama kısmının tepesine çıkarak onlara yukarıdan bakar",
+      "Şarkı söyler",
+      "Gözlüğünü çıkarır"
+    ],
+    "options_en": [
+      "Lies on the floor",
+      "Perches on top of the backrest of the chair so he can look down on Holden and Tench",
+      "Starts singing",
+      "Takes off his glasses"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kısa boylu olan Manson, odadaki güç dengesini kurmak için doğrudan sandalyenin tepesine tünemiştir.",
+    "explanation_en": "To assert dominance despite his short stature, Manson immediately perches on the very top of the chair's backrest.",
+    "imageAsset": "assets/images/questions/show_056_q30.png",
+    "visualPrompt_en": "A stark fluorescent-lit prison interview room with a plain metal table and a vinyl armchair positioned slightly higher in the center, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q31",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1970'ler Roxy Music tarzı melankolik ve havalı art-rock şarkı atmosferi ('In Every Dream Home a Heartache'), 2. sezonun sonunda BTK Katili'nin hangi rahatsız edici sahnesine eşlik eder?",
+    "question_en": "This eerie, hypnotic 1970s art-rock sound (recalling Roxy Music's 'In Every Dream Home a Heartache') underscores the chilling final scene of Season 2—what is Dennis Rader doing?",
+    "options_tr": [
+      "Polise teslim oluyor",
+      "Ailesiyle yemek yiyor",
+      "Kurbanlarının fotoğrafları ve ehliyetleriyle çevrili halde kendine boğulma (autoerotic asphyxiation) uyguluyor",
+      "Kaset dinliyor"
+    ],
+    "options_en": [
+      "Turning himself in",
+      "Eating dinner with family",
+      "Engaging in autoerotic asphyxiation surrounded by his victims' driver's licenses and trophies",
+      "Listening to tapes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizinin bilinen son sahnesinde BTK'nın kurban hatıraları arasında sergilediği bu saplantı, 3. sezonun iptaliyle yarım kalan en büyük kanca olmuştur.",
+    "explanation_en": "The final scene of Season 2 shows the BTK killer surrounded by his victims' trophies, setting up a Season 3 that was never made.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_056_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated eerie, slow 1970s glam-art-rock organ and menacing electric guitar swell."
+  },
+  {
+    "id": "show_056_q32",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu hızlanan kalp atışı ve boğuk nefes sesi, Holden Ford'un 1. sezon finalinden 2. sezonun ilk bölümlerine kadar gizlemeye çalıştığı hangi sağlık sorununu simgeler?",
+    "question_en": "This racing heartbeat and muffled breathing sound represents which medical condition Holden Ford develops after Ed Kemper hugs him in Season 1's finale?",
+    "options_tr": [
+      "Astım",
+      "Migren",
+      "Kalp krizi",
+      "Panik atak / Panik bozukluk (Panic disorder)"
+    ],
+    "options_en": [
+      "Asthma",
+      "Migraine",
+      "Heart attack",
+      "Panic attacks / Panic disorder"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Holden hastaneden çıktıktan sonra Shepherd'ın kendi yüzünden emekli edildiğini öğrenince koridorda bir panik atak daha geçirir.",
+    "explanation_en": "After collapsing from his first panic attack in Season 1's finale, Holden suffers another panic attack when Shepard blames him for his forced retirement.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_056_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated rapid pounding heartbeat and shallow, echoing panicky breathing."
+  },
+  {
+    "id": "show_056_q33",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Mindhunter'ın 2009 yılındaki ilk geliştirme sürecinde projeyi David Fincher'a öneren ve kitabın haklarını alan yapımcı-oyuncu kimdir?",
+    "question_en": "Who originally gave John Douglas's book 'Mindhunter' to David Fincher in 2009 and served as an executive producer on the series?",
+    "options_tr": [
+      "Charlize Theron",
+      "Jodie Foster",
+      "Rooney Mara",
+      "Reese Witherspoon"
+    ],
+    "options_en": [
+      "Charlize Theron",
+      "Jodie Foster",
+      "Rooney Mara",
+      "Reese Witherspoon"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Charlize Theron kitabı David Fincher'a vermiş ve ardından House of Cards deneyiminden sonra Fincher televizyona dönmeye ikna olmuştur.",
+    "explanation_en": "Charlize Theron handed the book to David Fincher in 2009 and executive produced the series through Denver and Delilah Productions.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q34",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1. sezondaki hapishane görüşmelerindeki diyalogların büyük bir kısmı nasıl hazırlanmıştır?",
+    "question_en": "How were the prison interview dialogues with the serial killers in Mindhunter largely constructed?",
+    "options_tr": [
+      "Tamamen doğaçlama",
+      "Gerçek FBI sorgu ve mülakat kayıtlarının birebir transkriptlerinden alınarak",
+      "Oyuncuların kendi yazdığı metinlerle",
+      "Romanlardan uyarlanarak"
+    ],
+    "options_en": [
+      "Completely improvised",
+      "Taken directly from the actual historical interview transcripts with the real killers",
+      "Written by the actors",
+      "Adapted from horror novels"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ed Kemper, Jerry Brudos ve Richard Speck sahnelerindeki diyalogların çoğu gerçek ses ve deşifre kayıtlarına sadıktır.",
+    "explanation_en": "Much of the serial killers' prison dialogue was lifted directly from real historical interview transcripts.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q35",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "David Fincher başlangıçta Mindhunter için kaç sezonluk bir hikaye planlamıştı ve neden 2. sezonun ardından dizi süresiz olarak askıya alındı?",
+    "question_en": "How many seasons did David Fincher originally plan for Mindhunter, and why was it put on indefinite hold after Season 2?",
+    "options_tr": [
+      "3 sezon / Oyuncu ayrılığı",
+      "4 sezon / Senaryo krizi",
+      "5 sezon / Çok yüksek yapım maliyeti, izlenme sayılarının maliyeti karşılamaması ve Fincher'ın yorgunluğu",
+      "2 sezon / Zaten bitti"
+    ],
+    "options_en": [
+      "3 seasons / Cast departure",
+      "4 seasons / Writers' strike",
+      "5 seasons / High production costs relative to viewership and Fincher's creative exhaustion",
+      "2 seasons / Planned ending"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fincher 2020'de maliyeti karşılayacak izlenme oranına ulaşılamadığını ve çok yorulduğunu, 2023'te ise dizinin kesin olarak bittiğini açıklamıştır.",
+    "explanation_en": "Fincher planned five seasons, including the eventual capture of BTK, but cited high costs and exhaustion when putting the show to rest.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q36",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2. sezonda Dr. Wendy Carr'ın barmen Kay Manz ile yaşadığı romantik ilişki ve Kay'in eski eşiyle konuşurken Wendy'yi küçümsemesi üzerine ikilinin ilişkisi nasıl biter?",
+    "question_en": "In Season 2, why does Wendy Carr abruptly end her relationship with bartender Kay Manz?",
+    "options_tr": [
+      "Kay başka şehre taşınır",
+      "Annaliese geri döndüğü için",
+      "FBI yasakladığı için",
+      "Wendy, Kay'in eski kocasına ilişkilerinin 'ciddi veya önemli olmadığını' söylediğini kulak misafiri olup duyduğu için"
+    ],
+    "options_en": [
+      "Kay moves away",
+      "Annaliese returns",
+      "The FBI forbids it",
+      "Wendy overhears Kay telling her ex-husband that their relationship isn't serious or important"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kendi kimliğini gizlemek zorunda kalan Wendy, Kay'in kendisini önemsiz gibi göstermesi üzerine sessizce eşyalarını bırakıp ayrılır.",
+    "explanation_en": "Wendy overhears Kay downplaying their relationship to her ex-husband and quietly walks away for good.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q37",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Mindhunter'ın 1. sezonunun 9. bölümündeki Joliet Hapishanesi dışındaki ve içindeki çekimler gerçekte Batı Virginia'daki hangi tarihi cezaevinde yapılmıştır?",
+    "question_en": "Where were the prison scenes for Episode 9 of Season 1 (set at Joliet Correctional Center) actually filmed?",
+    "options_tr": [
+      "West Virginia State Penitentiary (Moundsville, Batı Virginia)",
+      "Alcatraz",
+      "Eastern State Penitentiary",
+      "Sing Sing"
+    ],
+    "options_en": [
+      "West Virginia State Penitentiary in Moundsville",
+      "Alcatraz",
+      "Eastern State Penitentiary",
+      "Sing Sing"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi genel olarak Pittsburgh, Pennsylvania merkezli çekilse de 9. bölümdeki hapishane sahneleri Moundsville'deki tarihi hapishanede çekilmiştir.",
+    "explanation_en": "While mostly filmed around Pittsburgh, Episode 9's prison scenes were shot at the historic West Virginia State Penitentiary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q38",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sarı çizgili tişörtlü ve kravatlı 'sadece düz renk' giyinme takıntısı, 1. sezonda Holden'ın kız arkadaşı Debbie'nin 'Üniforma giyiyorsun' diyerek eleştirdiği hangi alışkanlığını simgeler?",
+    "question_en": "The plain white dress shirt, dark suit, and solid tie shown here reflect Debbie's observation about Holden in Season 1—what does Holden say he never wears?",
+    "options_tr": [
+      "Kot pantolon",
+      "Desenli gömlekler ('I don't like patterns' — izin günlerinde bile takım elbise giyer)",
+      "Saat",
+      "Şapka"
+    ],
+    "options_en": [
+      "Jeans",
+      "Patterned shirts ('I don't like patterns' — he dresses the same off-duty as on-duty)",
+      "Watches",
+      "Hats"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Holden'ın izin günlerinde bile Quantico'daki takım elbisesini giymesi, işinin tüm kişiliğini ele geçirdiğinin göstergesidir.",
+    "explanation_en": "Debbie points out that Holden wears the exact same plain-clothes suit off-duty as on-duty because he 'doesn't like patterns.'",
+    "imageAsset": "assets/images/questions/show_056_q38.png",
+    "visualPrompt_en": "A crisp plain white dress shirt with a solid dark navy tie and charcoal suit jacket hanging neatly in a minimalist closet, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_056_q39",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1970'ler sonu Led Zeppelin / rock veya 'In the Light' tarzı karanlık ve ağır elektro gitar rifini değil; 1. sezon finalinin sonunda Ed Kemper'ın Holden'a mektubunda yazdığı hangi sözlerle birleşen gerilimi yansıtır?",
+    "question_en": "This heavy, brooding late-1970s rock crescendo evokes the Season 1 finale ('Episode 10')—what happens in the final seconds as Dennis Rader burns his drawings?",
+    "options_tr": [
+      "Holden tutuklanır",
+      "Bill istifa eder",
+      "Kemper ile karşılaşmasının ardından Holden koridorda panik atakla çöker ve BTK çizimlerini yakarken müzik yükselir",
+      "Wendy Boston'a döner"
+    ],
+    "options_en": [
+      "Holden is arrested",
+      "Bill resigns",
+      "Holden collapses in a panic attack after Kemper's hug, intercut with BTK burning his sadistic drawings",
+      "Wendy returns to Boston"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Led Zeppelin'in 'In the Light' şarkısının eşlik ettiği final montajı, Mindhunter'ın en unutulmaz sahne kapanışlarından biridir.",
+    "explanation_en": "The Season 1 finale closes with Holden's panic attack and BTK burning his drawings to a brooding late-1970s rock crescendo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_056_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated heavy, brooding 1970s progressive rock synthesizer drone and dramatic electric guitar swell."
+  },
+  {
+    "id": "show_056_q40",
+    "showId": "show_056",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu şaşkın ve sinirli 'The question is not only why did the killer do it, but...' cümlesi, Bill Tench'in 1. bölümde Holden'ın teorisine eklediği hangi temel profilleme sorusudur?",
+    "question_en": "This gruff, seasoned FBI-agent tone completes Bill Tench's foundational profiling question from Episode 1: 'The question is not only why did the killer do it, but...'",
+    "options_tr": [
+      "...ne zaman yapacak?",
+      "...nerede yaşıyor?",
+      "...kim yardım etti?",
+      "...katil bunu neden bu şekilde yaptı? ('...why did the killer do it this way?')"
+    ],
+    "options_en": [
+      "...when will he strike again?",
+      "...where does he live?",
+      "...who helped him?",
+      "...why did the killer do it this way?"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bill Tench'in 'why did the killer do it this way?' sorusu, seri katillerin imza (signature) ve yöntem (modus operandi) analizinin temelidir.",
+    "explanation_en": "Tench's question—'why did the killer do it this way?'—forms the cornerstone of the unit's behavioral signature analysis.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_056_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated gruff, gravelly 1970s detective male voice asking 'Why did the killer do it this way?'"
+  }
+]

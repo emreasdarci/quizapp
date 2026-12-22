@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_051_q01",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Twin Peaks (İkiz Tepeler) dizisinin ilk bölümünde Pete Martell'in göl kenarında bulduğu ceset hakkında telefonda söylediği efsanevi açılış repliği nedir?",
+    "question_en": "What is the iconic opening line Pete Martell says on the phone in the Twin Peaks pilot after finding Laura Palmer's body?",
+    "options_tr": [
+      "Ölmüş... Plastiğe sarılı (She's dead... Wrapped in plastic)",
+      "Bir cinayet işlendi",
+      "Şerifi hemen çağırın",
+      "Gölün kenarında bir kız var"
+    ],
+    "options_en": [
+      "She's dead... Wrapped in plastic",
+      "There's been a murder",
+      "Call the sheriff right now",
+      "There's a girl by the lake"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Pete Martell'in 'She's dead... Wrapped in plastic' repliği televizyon tarihinin en ünlü açılış cümlelerindendir.",
+    "explanation_en": "Pete Martell's 'She's dead... Wrapped in plastic' is one of television's most famous opening lines.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q02",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "FBI Özel Ajanı Dale Cooper'ın Twin Peaks kasabasına geldiğinden beri hayran kaldığı iki yiyecek/içecek hangileridir?",
+    "question_en": "Which two food and drink items is FBI Special Agent Dale Cooper famously obsessed with throughout Twin Peaks?",
+    "options_tr": [
+      "Çay ve kek",
+      "Siyah kahve ('a damn fine cup of coffee') ve vişneli turta (cherry pie)",
+      "Bira ve hamburger",
+      "Süt ve çörek"
+    ],
+    "options_en": [
+      "Tea and scones",
+      "Black coffee ('a damn fine cup of coffee') and cherry pie",
+      "Beer and burgers",
+      "Milk and bagels"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cooper'ın Double R Diner'daki vişneli turtası ve 'Damn fine cup of coffee!' repliği dizinin simgesidir.",
+    "explanation_en": "Agent Cooper's love for 'a damn fine cup of coffee' and Norma's cherry pie at the Double R Diner is iconic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q03",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dale Cooper'ın kasabadaki her gününü, harcamalarını ve düşüncelerini ses kayıt cihazına anlatarak hitap ettiği gizemli sekreteri kimdir?",
+    "question_en": "Who is the mysterious person Agent Cooper constantly addresses while speaking into his microcassette tape recorder?",
+    "options_tr": [
+      "Lucy",
+      "Audrey",
+      "Diane",
+      "Norma"
+    ],
+    "options_en": [
+      "Lucy",
+      "Audrey",
+      "Diane",
+      "Norma"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cooper her kayda 'Diane...' diyerek başlar; Diane karakteri ilk iki sezonda hiç görünmez, ancak 3. sezonda (The Return) Laura Dern tarafından canlandırılır.",
+    "explanation_en": "Cooper begins every tape entry with 'Diane...'—a character unseen until Laura Dern plays her in Season 3.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q04",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Laura Palmer cinayetiyle başlayan Twin Peaks dizisinin iki yaratıcısı kimlerdir?",
+    "question_en": "Who are the two co-creators of Twin Peaks?",
+    "options_tr": [
+      "Steven Spielberg ve Stephen King",
+      "Joel ve Ethan Coen",
+      "David Fincher ve Aaron Sorkin",
+      "David Lynch ve Mark Frost"
+    ],
+    "options_en": [
+      "Steven Spielberg and Stephen King",
+      "Joel and Ethan Coen",
+      "David Fincher and Aaron Sorkin",
+      "David Lynch and Mark Frost"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yönetmen David Lynch ve senarist Mark Frost, 1990 yılında Twin Peaks'i yaratmıştır.",
+    "explanation_en": "Director David Lynch and writer Mark Frost co-created Twin Peaks in 1990.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q05",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kasabanın her yerinde kucağında bir odun parçası taşıyan ve 'Bir gün odunumun söyleyecek bir şeyi olacak' diyen gizemli kadın karakter kimdir?",
+    "question_en": "Which mysterious Twin Peaks resident carries a piece of wood everywhere and says 'One day my log will have something to say about this'?",
+    "options_tr": [
+      "Margaret Lanterman (The Log Lady)",
+      "Sarah Palmer",
+      "Norma Jennings",
+      "Nadine Hurley"
+    ],
+    "options_en": [
+      "Margaret Lanterman (The Log Lady)",
+      "Sarah Palmer",
+      "Norma Jennings",
+      "Nadine Hurley"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Catherine E. Coulson'ın canlandırdığı Log Lady (Odunlu Kadın), her bölümün başında felsefi bir giriş konuşması yapar.",
+    "explanation_en": "Played by Catherine E. Coulson, the Log Lady delivers cryptic wisdom relayed from her log.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q06",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dale Cooper'ın kasabaya gelir gelmez konakladığı ve Şelale manzaralı ikonik otelin adı nedir?",
+    "question_en": "What is the name of the iconic waterfall-side hotel where Dale Cooper stays in Twin Peaks?",
+    "options_tr": [
+      "The Pine Lodge",
+      "The Great Northern Hotel",
+      "The Black Lodge Inn",
+      "The Double R Hotel"
+    ],
+    "options_en": [
+      "The Pine Lodge",
+      "The Great Northern Hotel",
+      "The Black Lodge Inn",
+      "The Double R Hotel"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Benjamin Horne'un sahibi olduğu Great Northern Hotel, dizinin merkez mekanlarından biridir.",
+    "explanation_en": "Owned by Benjamin Horne, the Great Northern Hotel is one of the show's primary locations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q07",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı kadife perdeler ve zikzak siyah-beyaz zemin, Cooper'ın rüyasında gördüğü hangi gerçeküstü mekanı simgeler?",
+    "question_en": "The red velvet curtains and chevron black-and-white floor shown here represent which surreal realm from Dale Cooper's dreams?",
+    "options_tr": [
+      "The White House",
+      "One-Eyed Jack's",
+      "The Red Room / Black Lodge",
+      "The Roadhouse"
+    ],
+    "options_en": [
+      "The White House",
+      "One-Eyed Jack's",
+      "The Red Room / Black Lodge",
+      "The Roadhouse"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kırmızı perdeli ve zikzak zeminli Kırmızı Oda (The Red Room), Twin Peaks mitolojisinin en ikonik görsel imgesidir.",
+    "explanation_en": "The Red Room with its red drapes and chevron floor is the most iconic visual motif in Twin Peaks.",
+    "imageAsset": "assets/images/questions/show_051_q07.png",
+    "visualPrompt_en": "Heavy crimson velvet curtains surrounding a bold black-and-white chevron zigzag patterned floor with an empty armchair, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q08",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki baykuş silüeti ve mesaj, 2. sezonun başında Dev'in (The Giant) yaralı Dale Cooper'a verdiği hangi meşhur şifreli uyarıyı hatırlatır?",
+    "question_en": "The owl motif shown here recalls which cryptic three-clue warning The Giant gives to an injured Dale Cooper in Season 2?",
+    "options_tr": [
+      "Baykuşlar uyanıyor",
+      "Gece baykuşları uçuyor",
+      "Ormanda baykuş arama",
+      "Baykuşlar göründükleri gibi değildir (The owls are not what they seem)"
+    ],
+    "options_en": [
+      "The owls are waking",
+      "Night owls are flying",
+      "Never look for owls in the woods",
+      "The owls are not what they seem"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'The owls are not what they seem' repliği Twin Peaks hayran kültürünün en bilinen gizem sloganıdır.",
+    "explanation_en": "'The owls are not what they seem' is one of the most quoted mystery lines in television history.",
+    "imageAsset": "assets/images/questions/show_051_q08.png",
+    "visualPrompt_en": "A mysterious stylized perched owl silhouette framed by dark Douglas fir pine branches under a pale moon, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q09",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Angelo Badalamenti'nin bestelediği bu hipnotik, derin bas gitar ve rüya gibi sentezleyici melodisi, Twin Peaks'in hangi meşhur müziğidir?",
+    "question_en": "Composed by Angelo Badalamenti, this hypnotic bass-and-synth melody is which signature Twin Peaks piece?",
+    "options_tr": [
+      "Twin Peaks Theme (Falling)",
+      "Laura Palmer's Theme",
+      "Audrey's Dance",
+      "Bookhouse Boys"
+    ],
+    "options_en": [
+      "Twin Peaks Theme (Falling)",
+      "Laura Palmer's Theme",
+      "Audrey's Dance",
+      "Bookhouse Boys"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Angelo Badalamenti'nin 'Twin Peaks Theme'i (sözlü hali Julee Cruise'un 'Falling' parçası) dizinin atmosferini tanımlar.",
+    "explanation_en": "Angelo Badalamenti's Twin Peaks Theme (also recorded with lyrics by Julee Cruise as 'Falling') defines the show's dreamy mood.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_051_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated dreamy 1990s twangy baritone electric guitar and lush warm synth pad."
+  },
+  {
+    "id": "show_051_q10",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu ters çevrilmiş (backmasking) garip konuşma ritmi, Kırmızı Oda'daki karakterlerin diyaloglarının stüdyoda nasıl kaydedildiğini gösterir?",
+    "question_en": "This eerie, backwards-sounding speech cadence demonstrates how dialogue in the Red Room was recorded—how did the actors do it?",
+    "options_tr": [
+      "Konuşurken su içtiler",
+      "Oyuncular repliklerini tersten ezberleyip söyledi, ardından ses kaydı ters çevrilerek düz okunur hale getirildi",
+      "Sadece ses efekti eklendi",
+      "Fısıltıyla konuştular"
+    ],
+    "options_en": [
+      "Drinking water while speaking",
+      "Actors learned and spoke their lines phonetically backwards, and the tape was then reversed",
+      "Digital reverb only",
+      "Whispering in slow motion"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Michael J. Anderson ve Kyle MacLachlan repliklerini fonetik olarak tersten söylemiş, kayıt tekrar ters çevrilince bu ürkütücü ton oluşmuştur.",
+    "explanation_en": "The cast spoke their lines phonetically backwards, and reversing the tape created the Red Room's haunting cadence.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_051_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated uncanny phonetic backwards-reversed male voice saying 'Let's rock.'"
+  },
+  {
+    "id": "show_051_q11",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kırmızı Oda'daki 'Başka Yerden Gelen Adam' (The Man from Another Place), ellerini çırpıp dans etmeye başlamadan önce Dale Cooper'a hangi iyi haberi verir?",
+    "question_en": "In the Red Room, what 'good news' does The Man from Another Place give Dale Cooper before clapping his hands and saying 'Let's rock!'?",
+    "options_tr": [
+      "Katili bulacaksın",
+      "Kahven hazır",
+      "Sevdiğin o sakız yeniden moda olacak (That gum you like is going to come back in style)",
+      "Laura yaşıyor"
+    ],
+    "options_en": [
+      "You will find the killer",
+      "Your coffee is ready",
+      "That gum you like is going to come back in style",
+      "Laura is alive"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Leland Palmer 2. sezonda bu repliği duyduğunda çocukluğunda çiğnediği en sevdiği sakızı hatırlar.",
+    "explanation_en": "'That gum you like is going to come back in style' is one of the Red Room's most iconic surreal lines.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q12",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Pete Martell'in 1. sezonun 2. bölümünde Dale Cooper ve Şerif Truman'a kahve ikram ettikten hemen sonra telaşla bağırdığı komik sebep nedir?",
+    "question_en": "In the second episode, why does Pete Martell suddenly yell 'Fellas, don't drink that coffee!' right after pouring it for Cooper and Truman?",
+    "options_tr": [
+      "Kahve çok acıymış",
+      "Tuz katmış",
+      "Sütü bozulmuş",
+      "Kahve süzgecinin (percolator) içinde bir balık varmış!"
+    ],
+    "options_en": [
+      "The coffee is too bitter",
+      "He added salt instead of sugar",
+      "The milk went sour",
+      "There was a fish in the percolator!"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Pete'in 'There was a fish in the percolator!' repliği dizinin tuhaf mizah anlayışının en sevilen örneklerindendir.",
+    "explanation_en": "Pete's panicked 'There was a fish in the percolator!' is a fan-favorite moment of Twin Peaks's quirky humor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q13",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dizinin ortak yaratıcısı David Lynch'in bizzat canlandırdığı, işitme cihazları sonuna kadar açık olduğu için sürekli avazı çıktığı kadar bağırarak konuşan FBI şefi kimdir?",
+    "question_en": "Which hard-of-hearing FBI Bureau Chief, played by co-creator David Lynch himself, shouts every line at top volume?",
+    "options_tr": [
+      "Gordon Cole",
+      "Albert Rosenfield",
+      "Phillip Jeffries",
+      "Windom Earle"
+    ],
+    "options_en": [
+      "Gordon Cole",
+      "Albert Rosenfield",
+      "Phillip Jeffries",
+      "Windom Earle"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gordon Cole, 'YOU'LL HAVE TO SPEAK UP. HEARING'S GONE!' ve 'COOPER, YOU REMIND ME TODAY OF A SMALL MEXICAN CHIHUAHUA' gibi bağırışlarıyla ünlüdür.",
+    "explanation_en": "David Lynch plays Gordon Cole, famous for shouting lines like 'YOU'LL HAVE TO SPEAK UP. HEARING'S GONE!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q14",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Asabi FBI adli tıp uzmanı Albert Rosenfield, Şerif Truman tarafından yumruklandıktan sonra şiddete karşı duruşunu açıklarken hangi ilginç yaşam felsefesini savunur?",
+    "question_en": "After Sheriff Truman punches him, how does abrasive FBI forensics expert Albert Rosenfield surprise everyone with his personal philosophy?",
+    "options_tr": [
+      "Polisleri şikayet edeceğini söyler",
+      "Gandhi ve Martin Luther King yolunda şiddeti reddettiğini, temelinin 'sevgi' olduğunu söyleyip 'I love you, Sheriff Truman' der",
+      "Silah çeker",
+      "Kasabayı terk eder"
+    ],
+    "options_en": [
+      "He threatens to sue the town",
+      "He declares he lives in the company of Gandhi and King, rejects violence, and tells Truman 'I love you, Sheriff Truman'",
+      "He draws his gun",
+      "He leaves town immediately"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Albert'ın 'The foundation of such a method... is love. I love you Sheriff Truman' çıkışı dizinin en beklenmedik anlarındandır.",
+    "explanation_en": "Albert shocks Truman by professing non-violence in the tradition of Gandhi and King, concluding 'I love you, Sheriff Truman.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q15",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tek Kollu Adam (MIKE / Phillip Gerard) ve Killer BOB'un aralarındaki bağı anlatan, dizide sıkça tekrarlanan uğursuz şiir hangi dizeyle biter?",
+    "question_en": "What ominous line concludes the famous poem recited by the One-Armed Man ('Through the darkness of future's past...')?",
+    "options_tr": [
+      "The owls are watching you",
+      "Laura is the one",
+      "Fire walk with me",
+      "See you in 25 years"
+    ],
+    "options_en": [
+      "The owls are watching you",
+      "Laura is the one",
+      "Fire walk with me",
+      "See you in 25 years"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1992 yapımı öncül film de adını bu 'Fire walk with me' dizesinden almıştır.",
+    "explanation_en": "The poem ends with 'One chants out between two worlds... Fire walk with me,' which also titled the 1992 prequel film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q16",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Laura Palmer'ın katilinin, Killer BOB tarafından ele geçirilmiş olan kendi babası olduğu 2. sezonda ortaya çıkar—babasının adı nedir?",
+    "question_en": "In Season 2, Laura Palmer's killer is revealed to be her own father, possessed by Killer BOB—what is his name?",
+    "options_tr": [
+      "Benjamin Horne",
+      "Hank Jennings",
+      "Leo Johnson",
+      "Leland Palmer"
+    ],
+    "options_en": [
+      "Benjamin Horne",
+      "Hank Jennings",
+      "Leo Johnson",
+      "Leland Palmer"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ray Wise tarafından canlandırılan Leland Palmer, BOB'un çocukluğundan beri içine girdiğini itiraf eder.",
+    "explanation_en": "Played by Ray Wise, Leland Palmer confesses that BOB entered him when he was a young boy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q17",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dale Cooper'ın 'Her gün, günde bir kez kendine bir hediye ver; planlama, bekleme, sadece olmasına izin ver' dediği hediyeler nelerdir?",
+    "question_en": "What examples does Dale Cooper give Sheriff Truman when advising him: 'Every day, once a day, give yourself a present'?",
+    "options_tr": [
+      "Yeni bir gömlek, ofis koltuğunda kısa bir şekerleme veya iki fincan güzel sıcak siyah kahve",
+      "Pahalı bir saat veya tatil",
+      "Bir buket çiçek",
+      "Yeni bir araba"
+    ],
+    "options_en": [
+      "A new shirt, a catnap in your office chair, or two cups of good hot black coffee",
+      "An expensive watch or vacation",
+      "A bouquet of flowers",
+      "A new car"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cooper'ın bu 'give yourself a present' repliği, dizinin en çok paylaşılan hayat tavsiyelerinden biridir.",
+    "explanation_en": "Cooper's 'give yourself a present' speech—mentioning a new shirt, a catnap, or two cups of black coffee—is a fan favorite.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q18",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki cam şişeler ve yeşil kara tahta, Dale Cooper'ın Tibet rüyasından öğrendiği hangi sıradışı dedektiflik yöntemini simgeler?",
+    "question_en": "The glass bottle and blackboard shown here represent which unconventional deductive method Dale Cooper learned from a dream about Tibet?",
+    "options_tr": [
+      "Parmak izi analizi",
+      "Şüphelilerin adını tahtaya yazıp taş fırlatarak şişeyi kıran ismi işaretleme",
+      "Hipnoz seansı",
+      "Rüya günlüğü tutma"
+    ],
+    "options_en": [
+      "Fingerprint analysis",
+      "Throwing rocks at a glass bottle while reading suspects' names from a blackboard",
+      "Hypnosis session",
+      "Keeping a dream journal"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Zen, or the Skill to Catch a Killer' bölümünde Cooper taş atarak 'J' harfli şüphelileri eler.",
+    "explanation_en": "In Episode 2, Cooper uses his Tibetan deductive technique—throwing stones at a bottle as names are read—to narrow suspects.",
+    "imageAsset": "assets/images/questions/show_051_q18.png",
+    "visualPrompt_en": "An empty green glass milk bottle resting on a wooden stump in front of a chalkboard in a forest clearing, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q19",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki ikiye bölünmüş altın kalp kolye, Laura Palmer'ın gizli hayatında kimler arasında bölüştürdüğü sırrı simgeler?",
+    "question_en": "The broken half-heart gold necklace shown here belonged to Laura Palmer—who held the other half in Season 1?",
+    "options_tr": [
+      "Bobby Briggs",
+      "Dale Cooper",
+      "James Hurley (ve ardından Donna Hayward)",
+      "Dr. Jacoby"
+    ],
+    "options_en": [
+      "Bobby Briggs",
+      "Dale Cooper",
+      "James Hurley (and later Donna Hayward)",
+      "Dr. Jacoby"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İkiye ayrılmış altın kalp kolye, Laura ve gizli sevgilisi James Hurley'nin sırrıdır.",
+    "explanation_en": "Laura and her secret boyfriend James Hurley shared the two halves of the gold heart necklace.",
+    "imageAsset": "assets/images/questions/show_051_q19.png",
+    "visualPrompt_en": "A vintage gold heart locket necklace split cleanly down the middle into two halves resting on dark velvet, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q20",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki plastik kaplı sarı-kırmızı günlük ve teyp kaseti, Dr. Lawrence Jacoby'nin Laura'dan aldığı ve gerçeği aydınlatan hangi eşyalardır?",
+    "question_en": "The cassette tapes and colorful 3D glasses shown here are associated with which eccentric Twin Peaks psychiatrist?",
+    "options_tr": [
+      "Dr. Hayward",
+      "Agent Rosenfield",
+      "Dr. Amp",
+      "Dr. Lawrence Jacoby"
+    ],
+    "options_en": [
+      "Dr. Hayward",
+      "Agent Rosenfield",
+      "Dr. Amp",
+      "Dr. Lawrence Jacoby"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bir camı kırmızı bir camı mavi gözlük takan Dr. Jacoby, Laura'nın kendisine kaydettiği gizli kasetleri saklar.",
+    "explanation_en": "Wearing red-and-blue lens glasses, psychiatrist Dr. Lawrence Jacoby kept Laura Palmer's secret audio cassette diaries.",
+    "imageAsset": "assets/images/questions/show_051_q20.png",
+    "visualPrompt_en": "A pair of retro eyeglasses with one red lens and one blue lens resting next to an audio cassette tape, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q21",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu yumuşak ve gizemli caz parmak şıklatma ritmi, Audrey Horne'un Double R Diner'daki müzik kutusunu açıp gözlerini kapatarak dans ettiği hangi ikonik müziği simgeler?",
+    "question_en": "This cool, finger-snapping lounge jazz groove recalls which character's famous dreamy solo dance scene at the Double R Diner?",
+    "options_tr": [
+      "Audrey Horne ('Audrey's Dance')",
+      "Shelly Johnson",
+      "Donna Hayward",
+      "Laura Palmer"
+    ],
+    "options_en": [
+      "Audrey Horne ('Audrey's Dance')",
+      "Shelly Johnson",
+      "Donna Hayward",
+      "Laura Palmer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sherilyn Fenn'in canlandırdığı Audrey Horne'un 'Audrey's Dance' sahnesi dizinin en unutulmaz anlarındandır.",
+    "explanation_en": "Audrey Horne's dreamy solo dance to 'Audrey's Dance' at the Double R Diner is one of the show's signature scenes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_051_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated sultry 1950s cool jazz vibraphone, upright bass, and crisp finger snaps."
+  },
+  {
+    "id": "show_051_q22",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sakin, neredeyse fısıltılı ve tekrar eden 'It is happening again' cümlesi, 2. sezonda Dev'in (The Giant) Cooper'a göründüğü hangi trajik sahnede söylenir?",
+    "question_en": "This quiet, echoing warning 'It is happening again' is spoken by The Giant to Dale Cooper during which tragic Season 2 episode?",
+    "options_tr": [
+      "Pilot",
+      "Episode 14 ('Lonely Souls' — Maddy Ferguson'ın öldürüldüğü gece)",
+      "Episode 29",
+      "Part 8"
+    ],
+    "options_en": [
+      "Pilot",
+      "Episode 14 ('Lonely Souls' — the night Maddy Ferguson is murdered)",
+      "Episode 29",
+      "Part 8"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Roadhouse'da Julee Cruise şarkı söylerken Dev sahnede belirir ve 'It is happening again' diyerek Maddy'nin ölümünü haber verir.",
+    "explanation_en": "In 'Lonely Souls', The Giant appears at the Roadhouse and warns Cooper 'It is happening again' as BOB murders Maddy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_051_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated deep, gentle, echoing older male voice calmly repeating 'It is happening again.'"
+  },
+  {
+    "id": "show_051_q23",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezon finali 'Beyond Life and Death'in sonunda Laura Palmer'ın ruhu Kırmızı Oda'da Dale Cooper'a ne sözü verir (ki 2017'deki 'The Return' de bu tarihe denk gelir)?",
+    "question_en": "In the 1991 Season 2 finale 'Beyond Life and Death', what promise does Laura Palmer make to Dale Cooper in the Red Room?",
+    "options_tr": [
+      "Seni hiç unutmayacağım",
+      "Katili bulacaksın",
+      "Seni 25 yıl sonra tekrar göreceğim ('I'll see you again in 25 years')",
+      "Twin Peaks'ten gitme"
+    ],
+    "options_en": [
+      "I will never forget you",
+      "You will find the killer",
+      "I'll see you again in 25 years",
+      "Don't leave Twin Peaks"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1991'deki finalden yaklaşık 25 yıl sonra, 2017'de 'Twin Peaks: The Return' yayınlanarak bu sözü gerçeğe dönüştürmüştür.",
+    "explanation_en": "Laura's 1991 line 'I'll see you again in 25 years' famously foreshadowed the 2017 revival 'Twin Peaks: The Return'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q24",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezon finalinin son sahnesinde Kırmızı Oda'dan çıkan Dale Cooper banyoda diş fırçalarken aynada kimin yüzünü görür ve 'How's Annie?' diye sorar?",
+    "question_en": "In the chilling final scene of Season 2, whose face does Dale Cooper see in the bathroom mirror while repeatedly asking 'How's Annie?'?",
+    "options_tr": [
+      "Leland Palmer",
+      "Gordon Cole",
+      "Windom Earle",
+      "Killer BOB"
+    ],
+    "options_en": [
+      "Leland Palmer",
+      "Gordon Cole",
+      "Windom Earle",
+      "Killer BOB"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cooper'ın kötü ikizi (doppelgänger) Kırmızı Oda'dan çıkmış ve aynada Killer BOB görünürken alnını aynaya vurmuştur.",
+    "explanation_en": "Cooper's doppelgänger emerges from the Black Lodge and smashes his head into the mirror, revealing Killer BOB's reflection.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q25",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda Dale Cooper'ın akli dengesini yitirmiş eski FBI ortağı Windom Earle, Cooper'a karşı başlattığı ölümcül oyunu hangi masa oyunu üzerinden yürütür?",
+    "question_en": "In Season 2, what board game does Cooper's mad former partner Windom Earle use to orchestrate his deadly game of murder?",
+    "options_tr": [
+      "Satranç (Her taş alındığında gerçek bir cinayet işleyerek)",
+      "Tavla",
+      "Dama",
+      "Monopoly"
+    ],
+    "options_en": [
+      "Chess (committing a real murder whenever a piece is captured)",
+      "Backgammon",
+      "Checkers",
+      "Monopoly"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cooper da satranç ustası Pete Martell'in yardımıyla taş kaybetmeden oyunu kilitlemeye çalışır.",
+    "explanation_en": "Cooper enlists chess expert Pete Martell to help him stalemate Windom Earle without losing any pieces.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q26",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "David Duchovny'nin 2. sezonda ve 2017'deki 'The Return'de canlandırdığı, DEA ajanı olarak Twin Peaks'e gelen trans kadın karakterin adı nedir?",
+    "question_en": "What is the name of the transgender DEA agent played by David Duchovny in Season 2 and The Return?",
+    "options_tr": [
+      "Diane Evans",
+      "Denise Bryson",
+      "Albert Rosenfield",
+      "Chester Desmond"
+    ],
+    "options_en": [
+      "Diane Evans",
+      "Denise Bryson",
+      "Albert Rosenfield",
+      "Chester Desmond"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Denise Bryson karakteri, 1990'lar televizyonunda olumlu ve saygı gören ilk trans karakterlerden biri olarak tarihe geçmiştir.",
+    "explanation_en": "David Duchovny's DEA Agent Denise Bryson became a celebrated cult icon in 1990s television.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q27",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dale Cooper'ın Twin Peaks'te her gün kahvaltı ve turta için gittiği Norma Jennings'in restoranının adı nedir?",
+    "question_en": "What is the name of Norma Jennings's iconic diner in Twin Peaks?",
+    "options_tr": [
+      "The Lamplighter Inn",
+      "The Bang Bang Bar",
+      "The Double R Diner",
+      "The Roadhouse"
+    ],
+    "options_en": [
+      "The Lamplighter Inn",
+      "The Bang Bang Bar",
+      "The Double R Diner",
+      "The Roadhouse"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Double R Diner, Twin Peaks'in vişneli turtası ve kahvesiyle ünlü buluşma noktasıdır.",
+    "explanation_en": "The Double R Diner, run by Norma Jennings, is famous for its cherry pie and coffee.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q28",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonun ('Twin Peaks: The Return') en çok konuşulan siyah-beyaz 8. bölümünde ('Part 8'), 1945 Trinity nükleer testi sırasında orman işçisi (Woodsman) radyo istasyonunu basıp hangi ünlü repliği tekrarlar?",
+    "question_en": "In the surreal black-and-white Season 3 episode 'Part 8', what eerie two-word question does the Woodsman repeatedly ask while crushing skulls?",
+    "options_tr": [
+      "Are you awake?",
+      "Is it future?",
+      "Who's there?",
+      "Gotta light?"
+    ],
+    "options_en": [
+      "Are you awake?",
+      "Is it future?",
+      "Who's there?",
+      "Gotta light?"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Gotta light?' sorusu ve 'This is the water, and this is the well...' şiiri Part 8'in unutulmaz korku anlarındandır.",
+    "explanation_en": "The Woodsman's chilling refrain 'Gotta light?' precedes his hypnotic radio broadcast in Part 8.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q29",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Dougie Jones' tarzı yeşil ceket ve altın kahve fincanı, 3. sezonda Cooper'ın 25 yıl sonra dünyaya döndüğünde içine sıkıştığı hangi komik ve trajik kimliği simgeler?",
+    "question_en": "The oversized lime-green blazer and coffee cup shown here symbolize which Las Vegas insurance agent identity Dale Cooper is trapped in for most of Season 3?",
+    "options_tr": [
+      "Dougie Jones",
+      "Mr. C",
+      "Richard",
+      "Phillip Jeffries"
+    ],
+    "options_en": [
+      "Dougie Jones",
+      "Mr. C",
+      "Richard",
+      "Phillip Jeffries"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cooper hafızasını kaybetmiş halde Dougie Jones'un bedeninde yaşarken sadece 'Coffee!', 'Cherry pie!' ve insanların son kelimelerini tekrarlayabilir.",
+    "explanation_en": "Trapped as Las Vegas insurance agent Dougie Jones, Cooper can only repeat phrases like 'Coffee!' and 'Hello-ooo!' for much of Season 3.",
+    "imageAsset": "assets/images/questions/show_051_q29.png",
+    "visualPrompt_en": "An oversized lime-green suit blazer with a coffee mug and a slot-machine jackpot cherry symbol on a Las Vegas office desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q30",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yeşil Baykuş Mağarası yüzüğü (Owl Cave Ring), Twin Peaks mitolojisinde takan kişiye ne getiren lanetli bir nesnedir?",
+    "question_en": "In Twin Peaks lore, what happens to the person who wears or puts on the green Owl Cave Ring shown here?",
+    "options_tr": [
+      "Görünmez olur",
+      "Öldüğünde ruhu doğrudan Black Lodge'a (Kırmızı Oda'ya) çekilir ve BOB tarafından ele geçirilemez",
+      "Geleceği görür",
+      "Zengin olur"
+    ],
+    "options_en": [
+      "They become invisible",
+      "Upon death, their soul is pulled into the Red Room/Black Lodge, preventing BOB from fully possessing them",
+      "They see the future",
+      "They gain wealth"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Laura Palmer, BOB'un içine girmesini engellemek için ölmeden önce bu yüzüğü parmağına takar.",
+    "explanation_en": "Laura Palmer puts on the Owl Cave Ring before her death so BOB cannot possess her, pulling her spirit into the Lodge.",
+    "imageAsset": "assets/images/questions/show_051_q30.png",
+    "visualPrompt_en": "A gold ring set with an oval dark-green stone bearing a minimalist geometric owl-like symbol resting on a mossy log, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q31",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hüzünlü ve yankılanan piyano akorları, Laura Palmer'ın fotoğrafı her göründüğünde veya trajik sırrı anıldığında çalan hangi tema müziğidir?",
+    "question_en": "These melancholic, cascading synth-piano chords form which iconic Twin Peaks character theme?",
+    "options_tr": [
+      "Audrey's Dance",
+      "Cooper's Theme",
+      "Laura Palmer's Theme",
+      "The Pink Room"
+    ],
+    "options_en": [
+      "Audrey's Dance",
+      "Cooper's Theme",
+      "Laura Palmer's Theme",
+      "The Pink Room"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Angelo Badalamenti'nin David Lynch yanındayken tek seferde doğaçlama bestelediği 'Laura Palmer's Theme' karanlıktan aydınlığa çıkıp tekrar karanlığa batar.",
+    "explanation_en": "Angelo Badalamenti famously improvised 'Laura Palmer's Theme' on the spot with David Lynch sitting beside him at the keyboard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_051_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated dark, mournful low synth strings rising into a shimmering, tragic high piano melody."
+  },
+  {
+    "id": "show_051_q32",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu şakacı ve abartılı 'Hello-ooo!' haykırışı, 3. sezonda Dougie Jones kılığındaki Dale Cooper'ın Las Vegas kumarhanesinde sürekli ne yaptığında söylenir?",
+    "question_en": "This joyful 'Hello-ooo!' exclamation is spoken by Dougie Jones (Dale Cooper) in Season 3 whenever what happens at the Silver Mustang Casino?",
+    "options_tr": [
+      "Kahve içtiğinde",
+      "Karısı Janey-E ile konuştuğunda",
+      "Polis gördüğünde",
+      "Oynadığı her slot makinesinden büyük ikramiye (jackpot) kazandığında"
+    ],
+    "options_en": [
+      "Drinking coffee",
+      "Talking to his wife Janey-E",
+      "Seeing the police",
+      "Hitting a jackpot on every single slot machine he plays"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dougie'nin 'Mr. Jackpots!' lakabını almasına sebep olan sahnede Cooper tam 30'a yakın makineden ikramiye kazanır.",
+    "explanation_en": "Guided by Lodge lights, Dougie hits jackpot after jackpot while cheering 'Hello-ooo!', earning the nickname 'Mr. Jackpots'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_051_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated deadpan-cheerful male voice calling out 'Hello-ooo!' over distant casino chimes."
+  },
+  {
+    "id": "show_051_q33",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Killer BOB karakterini canlandıran Frank Silva, aslında dizi setinde hangi teknik görevde çalışırken David Lynch tarafından tesadüfen keşfedilip oyuncu yapılmıştır?",
+    "question_en": "Before David Lynch famously cast him as Killer BOB, what was Frank Silva's actual job on the Twin Peaks set?",
+    "options_tr": [
+      "Set dekoratörü (Set dresser)",
+      "Ses teknisyeni",
+      "Kameraman",
+      "Makyaj sanatçısı"
+    ],
+    "options_en": [
+      "Set dresser",
+      "Sound technician",
+      "Cameraman",
+      "Makeup artist"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Laura'nın odasında mobilyaları taşırken Lynch onu görüp kameraya çekmiş, ardından aynadaki yansıması kazara kadraja girince BOB karakteri doğmuştur.",
+    "explanation_en": "Frank Silva was a set dresser; Lynch noticed him moving furniture and later accidentally caught his reflection in Sarah Palmer's mirror.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q34",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Twin Peaks'in 1990'lardaki 2. sezonunda kanalın (ABC) reyting kaygısıyla Lynch ve Frost'a dayattığı ve dizinin gizemini erken bozduğuna inanılan karar neydi?",
+    "question_en": "What network-mandated decision by ABC during Season 2 did David Lynch and Mark Frost feel prematurely ruined the show's central mystery?",
+    "options_tr": [
+      "Dale Cooper'ı öldürmek",
+      "Laura Palmer'ın katilinin kim olduğunu erken açıklamak zorunda bırakılmaları",
+      "Audrey'yi diziden çıkarmak",
+      "Bölüm süresini 30 dakikaya indirmek"
+    ],
+    "options_en": [
+      "Killing off Dale Cooper",
+      "Forcing them to reveal who killed Laura Palmer early in Season 2",
+      "Writing Audrey out",
+      "Cutting episodes to 30 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lynch katilin asla açıklanmamasını istemişti; ABC baskısıyla katil 2. sezonun 7. bölümünde ('Lonely Souls') açıklanınca reytingler düştü ve dizi iptal edildi.",
+    "explanation_en": "Lynch never wanted to reveal Laura's killer, and ABC's insistence on solving the murder mid-Season 2 led to a steep ratings decline.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q35",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Laura Palmer'ın kuzeni Maddy Ferguson rolünü de tıpkı Laura gibi hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actress played both Laura Palmer and her dark-haired cousin Maddy Ferguson?",
+    "options_tr": [
+      "Lara Flynn Boyle",
+      "Mädchen Amick",
+      "Sheryl Lee",
+      "Heather Graham"
+    ],
+    "options_en": [
+      "Lara Flynn Boyle",
+      "Mädchen Amick",
+      "Sheryl Lee",
+      "Heather Graham"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lynch, yalnızca ceset rolü için seçtiği Sheryl Lee'nin oyunculuğunu o kadar beğendi ki ona dizide kuzen Maddy rolünü yazdı.",
+    "explanation_en": "Originally cast only to play Laura's corpse, Sheryl Lee impressed Lynch so much that he created the role of cousin Maddy for her.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q36",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2017 tarihli 'Twin Peaks: The Return'ün son bölümünde ('Part 18') Dale Cooper ve Laura Palmer (Carrie Page) Twin Peaks'teki Palmer evine gittiklerinde evin şimdiki sahibinin adı nedir ve Cooper en sonunda hangi dehşet verici soruyu sorar?",
+    "question_en": "In the final moments of 'Twin Peaks: The Return' (Part 18), what haunting question does Dale Cooper ask outside the Palmer house right before Laura screams?",
+    "options_tr": [
+      "Laura nerede?",
+      "Burası Twin Peaks mi?",
+      "Ben kimim?",
+      "Şimdi hangi yıldayız? ('What year is this?')"
+    ],
+    "options_en": [
+      "Where is Laura?",
+      "Is this Twin Peaks?",
+      "Who am I?",
+      "What year is this?"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Evin sahibinin 'Alice Tremond' olduğunu öğrenen Cooper 'What year is this?' diye sorar ve Laura'nın çığlığıyla ışıklar söner.",
+    "explanation_en": "After discovering the house belongs to Alice Tremond, Cooper asks 'What year is this?' before Laura lets out a blood-curdling scream.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q37",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin 14. bölümünde ('Lonely Souls') Leland/BOB aynanın karşısında dururken ekranda yer alan ve kimliğini açığa çıkaran o unutulmaz sahne sırasında, Roadhouse barında şarkı söyleyen sanatçı kimdir?",
+    "question_en": "Who is the real-life singer performing at the Roadhouse in 'Lonely Souls' as the Giant warns 'It is happening again'?",
+    "options_tr": [
+      "Julee Cruise",
+      "Chrysta Bell",
+      "Lana Del Rey",
+      "Sharon Van Etten"
+    ],
+    "options_en": [
+      "Julee Cruise",
+      "Chrysta Bell",
+      "Lana Del Rey",
+      "Sharon Van Etten"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "David Lynch ve Angelo Badalamenti'nin uzun süreli iş ortağı Julee Cruise, Roadhouse sahnesinde 'The World Spins' şarkısını söyler.",
+    "explanation_en": "Julee Cruise performs 'The World Spins' at the Roadhouse during the devastating climax of 'Lonely Souls'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q38",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kremalı mısır kasesi, Twin Peaks mitolojisinde Black Lodge sakinlerinin beslendiği acı ve kederi simgeleyen hangi gizemli 'madde'dir?",
+    "question_en": "The bowl of creamed corn shown here represents which mysterious substance in Twin Peaks lore, known in the Black Lodge as 'Garmonbozia'?",
+    "options_tr": [
+      "Büyü iksiri",
+      "Acı ve keder (Pain and sorrow)",
+      "Zaman tozu",
+      "Kahve özü"
+    ],
+    "options_en": [
+      "Magic potion",
+      "Pain and sorrow (Garmonbozia)",
+      "Time dust",
+      "Coffee essence"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Log Lady'nin 'Where does creamed corn figure into the workings of the universe?' diye sorduğu Garmonbozia, acı ve kederin fiziksel halidir.",
+    "explanation_en": "Referred to as 'Garmonbozia' in Fire Walk with Me, creamed corn physically represents pain and sorrow consumed by Lodge spirits.",
+    "imageAsset": "assets/images/questions/show_051_q38.png",
+    "visualPrompt_en": "A small white diner bowl filled with golden creamed corn sitting on a checkered formica counter beside a red curtain shadow, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_051_q39",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu mekanik tıkırtı ve kağıt yırtılma sesi değil; 3. sezonda ('The Return') Dale Cooper'ın eski eşi veya asistanı değil, gizemli 'The Experiment'in cam kutudan çıktığı sahnedeki hangi ses tasarımını yansıtır?",
+    "question_en": "This eerie metallic hum and electrical crackle recalls the ominous sound design around which recurring symbol in 'Twin Peaks: The Return'?",
+    "options_tr": [
+      "Double R kahve makinesi",
+      "Ormandaki tren düdüğü",
+      "Elektrik direkleri ve prizlerdeki doğaüstü geçitler (Electricity)",
+      "Otel asansörü"
+    ],
+    "options_en": [
+      "The Double R coffee machine",
+      "Train whistles in the woods",
+      "Electricity, power lines, and electrical outlets as supernatural portals",
+      "The hotel elevator"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "David Lynch evreninde elektrik (power poles ve prizler), Lodge varlıklarının dünyalar arası geçiş yaptığı ana kanaldır.",
+    "explanation_en": "Throughout Twin Peaks (especially The Return), crackling electricity and power outlets serve as portals between worlds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_051_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated ominous high-voltage electrical transformer hum and static crackle."
+  },
+  {
+    "id": "show_051_q40",
+    "showId": "show_051",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu yavaş ve hüzünlü 'I have no idea where this will lead us...' ses tonlaması, Dale Cooper'ın Şelale önünde veya ormanda söylediği hangi ünlü felsefi repliğin devamıdır?",
+    "question_en": "This calm, hopeful tone completes which famous Dale Cooper quote: 'I have no idea where this will lead us, but I have a definite feeling it will be...'?",
+    "options_tr": [
+      "...çok tehlikeli bir yer",
+      "...kayıp bir kasaba",
+      "...sonumuz",
+      "...hem harika hem de tuhaf bir yer ('...a place both wonderful and strange')"
+    ],
+    "options_en": [
+      "...a very dangerous place",
+      "...a lost town",
+      "...our final destination",
+      "...a place both wonderful and strange"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cooper'ın 2. sezondaki 'a place both wonderful and strange' sözü, tüm Twin Peaks deneyiminin özeti sayılır.",
+    "explanation_en": "Cooper's line 'a place both wonderful and strange' from Episode 25 sums up the entire Twin Peaks experience.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_051_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated earnest, slightly awestruck 1990s FBI-agent male voice saying 'A place both wonderful and strange.'"
+  }
+]

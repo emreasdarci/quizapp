@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_012_q01",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Stark Hanesi'nin tüm Westeros'ta bilinen ünlü sözü (mottosu) nedir?",
+    "question_en": "What are the famous house words of House Stark?",
+    "options_tr": [
+      "Kış Geliyor (Winter Is Coming)",
+      "Ateş ve Kan",
+      "Kükreyişimi Duy",
+      "Biz Ekmeyiz"
+    ],
+    "options_en": [
+      "Winter Is Coming",
+      "Fire and Blood",
+      "Hear Me Roar",
+      "We Do Not Sow"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Winter Is Coming' (Kış Geliyor), Kuzey'in koruyucusu Stark Hanesi'nin uyarı niteliğindeki sözüdür.",
+    "explanation_en": "'Winter Is Coming' is the cautionary motto of House Stark of Winterfell.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q02",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Daenerys Targaryen'in yumurtadan çıkardığı üç ejderhadan en büyüğünün adı nedir?",
+    "question_en": "What is the name of the largest of Daenerys Targaryen's three dragons?",
+    "options_tr": [
+      "Rhaegal",
+      "Drogon",
+      "Viserion",
+      "Balerion"
+    ],
+    "options_en": [
+      "Rhaegal",
+      "Drogon",
+      "Viserion",
+      "Balerion"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Siyah ve kırmızı pullu Drogon, adını Khal Drogo'dan alır ve üç ejderhanın en büyüğüdür.",
+    "explanation_en": "Named after Khal Drogo, Drogon is the largest and fiercest of Daenerys's three dragons.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q03",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yedi Krallık'ın hükümdarının oturduğu ikonik tahtın adı nedir?",
+    "question_en": "What is the name of the iconic seat of the ruler of the Seven Kingdoms?",
+    "options_tr": [
+      "Kuzey Tahtı",
+      "Ejderha Tahtı",
+      "Demir Taht (Iron Throne)",
+      "Altın Taht"
+    ],
+    "options_en": [
+      "The Northern Throne",
+      "The Dragon Throne",
+      "The Iron Throne",
+      "The Golden Throne"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Demir Taht, fetih sırasında yenilen düşmanların kılıçlarının ejderha ateşiyle eritilmesiyle dövülmüştür.",
+    "explanation_en": "The Iron Throne was forged from the swords of surrendered enemies using dragonfire.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q04",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jon Snow'un sadık beyaz ulukurdunun adı nedir?",
+    "question_en": "What is the name of Jon Snow's loyal white direwolf?",
+    "options_tr": [
+      "Gri Rüzgâr",
+      "Nymeria",
+      "Yaz (Summer)",
+      "Hayalet (Ghost)"
+    ],
+    "options_en": [
+      "Grey Wind",
+      "Nymeria",
+      "Summer",
+      "Ghost"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sessiz ve bembeyaz tüylü ulukurt Ghost (Hayalet), Jon Snow'un yanından ayrılmaz.",
+    "explanation_en": "The silent albino direwolf Ghost is Jon Snow's devoted companion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q05",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kuzey sınırını Ak Gezenlerden koruyan devasa buz yapısının adı nedir?",
+    "question_en": "What is the name of the colossal ice structure guarding the northern border?",
+    "options_tr": [
+      "Duvar (The Wall)",
+      "Kışyarı Kalesi",
+      "Ejderha Kayası",
+      "Kızıl Kale"
+    ],
+    "options_en": [
+      "The Wall",
+      "Winterfell",
+      "Dragonstone",
+      "The Red Keep"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gece Nöbetçileri'nin koruduğu Duvar (The Wall), yüzlerce metre yüksekliğinde dev bir buz seddidir.",
+    "explanation_en": "Guarded by the Night's Watch, The Wall is a towering barrier of solid ice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q06",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Lannister Hanesi'nin zekâsı ve keskin diliyle tanınan en küçük üyesi kimdir?",
+    "question_en": "Who is the sharp-witted youngest sibling of House Lannister?",
+    "options_tr": [
+      "Jaime Lannister",
+      "Tyrion Lannister",
+      "Tywin Lannister",
+      "Joffrey Baratheon"
+    ],
+    "options_en": [
+      "Jaime Lannister",
+      "Tyrion Lannister",
+      "Tywin Lannister",
+      "Joffrey Baratheon"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Peter Dinklage'ın canlandırdığı Tyrion Lannister, kıvrak zekâsıyla dizinin en sevilen karakterlerindendir.",
+    "explanation_en": "Played by Peter Dinklage, Tyrion Lannister relies on his wit and intellect to survive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q07",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki üç taşlaşmış pullu ejderha yumurtası 1. sezonda kime düğün hediyesi olarak verilmiştir?",
+    "question_en": "To whom were these three petrified dragon eggs gifted as a wedding present in Season 1?",
+    "options_tr": [
+      "Sansa Stark",
+      "Cersei Lannister",
+      "Daenerys Targaryen",
+      "Margaery Tyrell"
+    ],
+    "options_en": [
+      "Sansa Stark",
+      "Cersei Lannister",
+      "Daenerys Targaryen",
+      "Margaery Tyrell"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Magister Illyrio Mopatis, bu üç ejderha yumurtasını Daenerys'e düğün hediyesi olarak sunar.",
+    "explanation_en": "Illyrio Mopatis gifts the three petrified dragon eggs to Daenerys at her wedding.",
+    "imageAsset": "assets/images/questions/show_012_q07.png",
+    "visualPrompt_en": "Three ornate scaly petrified dragon eggs in dark green, cream, and crimson resting inside a wooden chest, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q08",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kurt başı kabzalı Valyria çeliği kılıç ('Uzunpençe') hangi karakterin silahıdır?",
+    "question_en": "Which character wields this wolf-pommeled Valyrian steel sword ('Longclaw')?",
+    "options_tr": [
+      "Ned Stark",
+      "Arya Stark",
+      "Jaime Lannister",
+      "Jon Snow"
+    ],
+    "options_en": [
+      "Ned Stark",
+      "Arya Stark",
+      "Jaime Lannister",
+      "Jon Snow"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lord Kumandan Jeor Mormont, hayatını kurtaran Jon Snow'a Valyria çeliğinden Uzunpençe'yi hediye eder.",
+    "explanation_en": "Lord Commander Jeor Mormont gifts the Valyrian steel bastard sword Longclaw to Jon Snow.",
+    "imageAsset": "assets/images/questions/show_012_q08.png",
+    "visualPrompt_en": "Medieval Valyrian steel longsword with a sculpted white wolf head pommel resting on dark stone, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q09",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır çello yaylıları ve davul ritmi hangi televizyon dünyasının açılış haritasına eşlik eder?",
+    "question_en": "This sweeping cello melody and booming drums accompany the clockwork map of which fantasy realm?",
+    "options_tr": [
+      "Westeros ve Essos",
+      "Orta Dünya",
+      "Narnia",
+      "Hogwarts"
+    ],
+    "options_en": [
+      "Westeros and Essos",
+      "Middle-earth",
+      "Narnia",
+      "Hogwarts"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ramin Djawadi'nin çello odaklı teması, mekanik Westeros ve Essos haritasıyla özdeşleşmiştir.",
+    "explanation_en": "Ramin Djawadi's cello-driven theme accompanies the spinning clockwork map of Westeros and Essos.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_012_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s dramatic dark cello ostinato with medieval war drums."
+  },
+  {
+    "id": "show_012_q10",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu üç kez üst üste çalınan derin savaş borusu sesi Duvar'da neyin yaklaştığını bildirir?",
+    "question_en": "On The Wall, what does three consecutive blasts of this deep war horn signify?",
+    "options_tr": [
+      "Gece Nöbetçilerinin dönüşü",
+      "Ak Gezenler (White Walkers)",
+      "Yabanılların saldırısı",
+      "Kralın gelişi"
+    ],
+    "options_en": [
+      "Rangers returning",
+      "White Walkers",
+      "Wildlings attacking",
+      "Arrival of the King"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bir boru dönen nöbetçiler, iki boru Yabanıllar, üç boru ise Ak Gezenler anlamına gelir.",
+    "explanation_en": "One blast means rangers returning, two means Wildlings, and three means White Walkers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_012_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s three resonant deep medieval horn blasts echoing in snow."
+  },
+  {
+    "id": "show_012_q11",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Arya Stark'ın Jon Snow tarafından hediye edilen ince kılıcının adı nedir?",
+    "question_en": "What does Arya Stark name the slender sword gifted to her by Jon Snow?",
+    "options_tr": [
+      "Yeminbozan",
+      "Buz (Ice)",
+      "İğne (Needle)",
+      "Gölge"
+    ],
+    "options_en": [
+      "Oathkeeper",
+      "Ice",
+      "Needle",
+      "Shadow"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Arya, dikiş işinden nefret ettiği için kılıcına ironik biçimde 'İğne' (Needle) adını verir.",
+    "explanation_en": "Arya names her thin Braavosi-style blade 'Needle' as an ironic nod to sewing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q12",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Westeros'ta 'Kral Katili' (Kingslayer) lakabıyla anılan şövalye kimdir?",
+    "question_en": "Which knight is infamously known across Westeros as the 'Kingslayer'?",
+    "options_tr": [
+      "Bronn",
+      "Sandor Clegane",
+      "Barristan Selmy",
+      "Jaime Lannister"
+    ],
+    "options_en": [
+      "Bronn",
+      "Sandor Clegane",
+      "Barristan Selmy",
+      "Jaime Lannister"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jaime Lannister, Deli Kral Aerys II Targaryen'i öldürdüğü için bu lakabı alır.",
+    "explanation_en": "Jaime Lannister earned the moniker after slaying the Mad King Aerys II Targaryen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q13",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Stark Hanesi'nin kadim kalesi ve Kuzey'in merkezi neresidir?",
+    "question_en": "What is the ancestral castle of House Stark and seat of the North?",
+    "options_tr": [
+      "Kışyarı (Winterfell)",
+      "Kralın Şehri",
+      "Casterly Kayası",
+      "Yüksek Bahçe"
+    ],
+    "options_en": [
+      "Winterfell",
+      "King's Landing",
+      "Casterly Rock",
+      "Highgarden"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kışyarı (Winterfell), binlerce yıldır Stark Hanesi'nin evi ve Kuzey'in kalbidir.",
+    "explanation_en": "Winterfell has been the ancestral stronghold of House Stark for millennia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q14",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kral Eli (Hand of the King) unvanını taşıyan kişi göğsünde neyi simgeleyen bir broş takar?",
+    "question_en": "What symbol is depicted on the brooch worn by the Hand of the King?",
+    "options_tr": [
+      "Bir taç",
+      "Bir el",
+      "Bir aslan",
+      "Bir kılıç"
+    ],
+    "options_en": [
+      "A crown",
+      "A hand",
+      "A lion",
+      "A sword"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kral'ın en yüksek danışmanı olan Kral Eli, altın veya bronz bir el broşu takar.",
+    "explanation_en": "The King's chief advisor wears a golden brooch shaped like a hand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q15",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Brienne of Tarth'ın koruma yemini ederek hizmet ettiği Stark kızları kimlerdir?",
+    "question_en": "Which Stark sisters does Brienne of Tarth swear an oath to protect?",
+    "options_tr": [
+      "Meera ve Gilly",
+      "Lyanna ve Catelyn",
+      "Sansa ve Arya",
+      "Yara ve Osha"
+    ],
+    "options_en": [
+      "Meera and Gilly",
+      "Lyanna and Catelyn",
+      "Sansa and Arya",
+      "Yara and Osha"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Brienne, Catelyn Stark'a verdiği sözü tutarak Sansa ve Arya'yı korumak için yollara düşer.",
+    "explanation_en": "Brienne honors her oath to Catelyn Stark by tracking down and protecting Sansa and Arya.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q16",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kuzey'de 'Hodor' dışında tek kelime edemeyen dev karakterin gerçek adı nedir?",
+    "question_en": "What is the real name of the gentle giant known only as 'Hodor'?",
+    "options_tr": [
+      "Podrick",
+      "Tormund",
+      "Gendry",
+      "Wylis"
+    ],
+    "options_en": [
+      "Podrick",
+      "Tormund",
+      "Gendry",
+      "Wylis"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "6. sezonda Hodor'un gençliğindeki gerçek adının Wylis olduğu ve 'Hold the door'dan türediği ortaya çıkar.",
+    "explanation_en": "Season 6 reveals his real name was Wylis, traumatized by the echo of 'Hold the door!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q17",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ak Gezenleri tek darbede parçalayabilen siyah volkanik camın Westeros'taki adı nedir?",
+    "question_en": "What is the Westerosi name for the black volcanic glass capable of shattering White Walkers?",
+    "options_tr": [
+      "Ejderhacamı (Dragonglass)",
+      "Çılgın Ateş",
+      "Gümüş Çelik",
+      "Buz Kristali"
+    ],
+    "options_en": [
+      "Dragonglass",
+      "Wildfire",
+      "Silversteel",
+      "Ice Crystal"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Obsidyen yani Ejderhacamı, Ejderha Kayası'nda bolca bulunur ve Ak Gezenlere karşı ölümcüldür.",
+    "explanation_en": "Obsidian, called Dragonglass, is mined at Dragonstone and instantly shatters White Walkers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q18",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki altın el broşu Westeros'ta hangi yüksek makamı temsil eder?",
+    "question_en": "Which high office in Westeros is represented by this golden hand-shaped pin?",
+    "options_tr": [
+      "Üstatlar Konseyi",
+      "Kral Eli (Hand of the King)",
+      "Gece Nöbeti Lord Kumandanı",
+      "Kral Muhafızı"
+    ],
+    "options_en": [
+      "Grand Maester",
+      "Hand of the King",
+      "Lord Commander of the Night's Watch",
+      "Kingsguard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kral Eli broşunu dizide Ned Stark, Tyrion Lannister ve Tywin Lannister gibi isimler takmıştır.",
+    "explanation_en": "Ned Stark, Tyrion Lannister, and Tywin Lannister all wore the Hand of the King pin.",
+    "imageAsset": "assets/images/questions/show_012_q18.png",
+    "visualPrompt_en": "Intricate medieval golden pin shaped like a slender hand inside a circular ring on dark velvet, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q19",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki parlak yeşil alevli cam şişeler Karasu Savaşı'nda hangi yıkıcı maddeyi simgeler?",
+    "question_en": "These glowing emerald-green glass flasks symbolize which volatile substance used at the Battle of the Blackwater?",
+    "options_tr": [
+      "Süt haşhaşı",
+      "Ejderha zehri",
+      "Çılgın Ateş (Wildfire)",
+      "Valyria yağı"
+    ],
+    "options_en": [
+      "Milk of the poppy",
+      "Dragon venom",
+      "Wildfire",
+      "Valyrian oil"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tyrion Lannister, Stannis Baratheon'un filosunu parlak yeşil Çılgın Ateş ile yok eder.",
+    "explanation_en": "Tyrion deploys glowing green Wildfire to obliterate Stannis's fleet at Blackwater Bay.",
+    "imageAsset": "assets/images/questions/show_012_q19.png",
+    "visualPrompt_en": "Medieval glass alchemist flask glowing brightly with vivid emerald green liquid flame, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q20",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki tek gözlü siyah kuzgun hangi kadim haberleşme yöntemini temsil eder?",
+    "question_en": "This black raven carrying a wax-sealed scroll represents Westeros's primary method of what?",
+    "options_tr": [
+      "Savaş ilanı töreni",
+      "Ejderha çağırma",
+      "Vergi toplama",
+      "Kaleler arası mesajlaşma"
+    ],
+    "options_en": [
+      "Tournament invitations",
+      "Summoning dragons",
+      "Tax collection",
+      "Long-distance messaging between castles"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Üstatlar, Westeros'un dört bir yanındaki kalelere eğitilmiş kuzgunlarla mesaj gönderir.",
+    "explanation_en": "Maesters rely on trained ravens to deliver sealed scrolls across the Seven Kingdoms.",
+    "imageAsset": "assets/images/questions/show_012_q20.png",
+    "visualPrompt_en": "Sleek black raven perched on stone with a tiny wax-sealed parchment scroll tied to its leg, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q21",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Utanç!' eşliğinde çalınan ağır pirinç el çanı hangi karakterin yürüyüşünü hatırlatır?",
+    "question_en": "This heavy brass handbell accompanying a 'Shame!' chant recalls which character's walk of atonement?",
+    "options_tr": [
+      "Cersei Lannister",
+      "Daenerys Targaryen",
+      "Sansa Stark",
+      "Melisandre"
+    ],
+    "options_en": [
+      "Cersei Lannister",
+      "Daenerys Targaryen",
+      "Sansa Stark",
+      "Melisandre"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Rahibe Unella, Cersei'nin Kefaret Yürüyüşü boyunca çanı çalıp 'Shame!' diye seslenir.",
+    "explanation_en": "Septa Unella rings the bell and chants 'Shame!' throughout Cersei's walk of atonement.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_012_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s heavy brass handbell ringing twice in a stone street."
+  },
+  {
+    "id": "show_012_q22",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kılıçların kınından sıyrılma ve Valyria çeliği çınlaması hangi suikastçı düzenin sloganı 'Valar Morghulis' ile örtüşür?",
+    "question_en": "Which Braavosi order uses the High Valyrian greeting 'Valar Morghulis' ('All men must die')?",
+    "options_tr": [
+      "Lekesizler",
+      "Yüzsüz Adamlar (Faceless Men)",
+      "İkinci Oğullar",
+      "Altın Kumpanya"
+    ],
+    "options_en": [
+      "The Unsullied",
+      "The Faceless Men",
+      "The Second Sons",
+      "The Golden Company"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jaqen H'ghar ve Siyah ve Beyaz Ev'in Yüzsüz Adamları 'Valar Morghulis / Valar Dohaeris' der.",
+    "explanation_en": "Jaqen H'ghar and the Faceless Men of Braavos greet each other with 'Valar Morghulis.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_012_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s crisp steel blade unsheathing and ringing softly."
+  },
+  {
+    "id": "show_012_q23",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezondaki şoke edici Kızıl Düğün (Red Wedding) katliamı hangi nehir kalesinde gerçekleşmiştir?",
+    "question_en": "At which fortress does the shocking Red Wedding massacre take place in Season 3?",
+    "options_tr": [
+      "Kartal Yuvası",
+      "Nehirova",
+      "İkizler (The Twins)",
+      "Harrenhal"
+    ],
+    "options_en": [
+      "The Eyrie",
+      "Riverrun",
+      "The Twins",
+      "Harrenhal"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Walder Frey, Robb Stark ve Catelyn Stark'ı İkizler (The Twins) kalesinde tuzağa düşürür.",
+    "explanation_en": "Walder Frey betrays Robb and Catelyn Stark during the feast at The Twins.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q24",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kızıl Düğün'de müzisyenlerin çalmaya başlamasıyla Catelyn Stark'ın ihaneti anladığı Lannister şarkısının adı nedir?",
+    "question_en": "Which Lannister song starts playing at the Red Wedding, alerting Catelyn Stark to the betrayal?",
+    "options_tr": [
+      "Hands of Gold",
+      "The Bear and the Maiden Fair",
+      "Jenny of Oldstones",
+      "The Rains of Castamere"
+    ],
+    "options_en": [
+      "Hands of Gold",
+      "The Bear and the Maiden Fair",
+      "Jenny of Oldstones",
+      "The Rains of Castamere"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tywin Lannister'ın acımasızlığını anlatan 'The Rains of Castamere' düğünün ölüm işareti olur.",
+    "explanation_en": "'The Rains of Castamere', recounting Tywin's ruthless victory, signals the impending slaughter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q25",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Arya Stark'a Braavos'ta yüz değiştirme ve suikast eğitimi veren gizemli tapınağın adı nedir?",
+    "question_en": "What is the name of the mysterious Braavosi temple where Arya trains to become 'No One'?",
+    "options_tr": [
+      "Siyah ve Beyaz Ev (House of Black and White)",
+      "Kızıl Tapınak",
+      "Hisar",
+      "Demir Banka"
+    ],
+    "options_en": [
+      "The House of Black and White",
+      "The Red Temple",
+      "The Citadel",
+      "The Iron Bank"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Arya, Siyah ve Beyaz Ev'de Çok Yüzlü Tanrı'ya hizmet etmek için eğitim alır.",
+    "explanation_en": "Arya trains at the House of Black and White in service of the Many-Faced God.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q26",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Daenerys Targaryen'in Astapor'da özgürleştirdiği disiplinli asker ordusunun adı nedir?",
+    "question_en": "What is the name of the disciplined army Daenerys frees in Astapor?",
+    "options_tr": [
+      "Dothrakiler",
+      "Lekesizler (The Unsullied)",
+      "Altın Pelerinliler",
+      "Gece Nöbetçileri"
+    ],
+    "options_en": [
+      "The Dothraki",
+      "The Unsullied",
+      "The Gold Cloaks",
+      "The Night's Watch"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Daenerys, 'Dracarys' emriyle Kraznys'i alt edip 8.000 Lekesiz'e özgürlüklerini verir.",
+    "explanation_en": "After commanding 'Dracarys', Daenerys frees all 8,000 Unsullied soldiers in Astapor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q27",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Jon Snow'un gerçek anne ve babası kimdir?",
+    "question_en": "Who are Jon Snow's true biological parents?",
+    "options_tr": [
+      "Robert Baratheon ve Lyanna Stark",
+      "Ned Stark ve Catelyn Stark",
+      "Rhaegar Targaryen ve Lyanna Stark",
+      "Benjen Stark ve Ashara Dayne"
+    ],
+    "options_en": [
+      "Robert Baratheon and Lyanna Stark",
+      "Ned Stark and Catelyn Stark",
+      "Rhaegar Targaryen and Lyanna Stark",
+      "Benjen Stark and Ashara Dayne"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jon Snow'un gerçek adı Aegon Targaryen'dir; Rhaegar Targaryen ile Lyanna Stark'ın oğludur.",
+    "explanation_en": "Jon Snow is actually Aegon Targaryen, the secret son of Rhaegar Targaryen and Lyanna Stark.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q28",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Samwell Tarly'nin üstat (maester) eğitimi almak için gittiği kadim bilgi merkezinin adı nedir?",
+    "question_en": "What is the name of the ancient center of learning where Samwell Tarly trains to become a Maester?",
+    "options_tr": [
+      "Yüksek Bahçe",
+      "Kızıl Kale",
+      "Kışyarı Kütüphanesi",
+      "Hisar (The Citadel — Oldtown)"
+    ],
+    "options_en": [
+      "Highgarden",
+      "The Red Keep",
+      "Winterfell Library",
+      "The Citadel in Oldtown"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Oldtown'daki Hisar (The Citadel), Westeros'un tüm üstatlarının yetiştiği dev kütüphanedir.",
+    "explanation_en": "The Citadel in Oldtown is the vast library and academy where Westerosi Maesters train.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q29",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki demir sikke ('Braavos demir parası') Arya'ya hangi gizemli karakter tarafından verilmiştir?",
+    "question_en": "Which mysterious character gave this worn iron coin to Arya Stark?",
+    "options_tr": [
+      "Jaqen H'ghar",
+      "Syrio Forel",
+      "Sandor Clegane",
+      "Varys"
+    ],
+    "options_en": [
+      "Jaqen H'ghar",
+      "Syrio Forel",
+      "Sandor Clegane",
+      "Varys"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jaqen H'ghar, Arya'ya Braavoslu herhangi birine göstermesi ve 'Valar Morghulis' demesi için bu sikkeyi verir.",
+    "explanation_en": "Jaqen H'ghar gives Arya the iron coin to grant her passage to Braavos.",
+    "imageAsset": "assets/images/questions/show_012_q29.png",
+    "visualPrompt_en": "Worn dark iron medieval coin engraved with a faceless silhouette resting on stone, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q30",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı yakut gerdanlık hangi rahibenin gerçek yaşını gizleyen büyülü eşyadır?",
+    "question_en": "This glowing ruby choker conceals the true ancient age of which Red Priestess?",
+    "options_tr": [
+      "Cersei Lannister",
+      "Melisandre",
+      "Olenna Tyrell",
+      "Ellaria Sand"
+    ],
+    "options_en": [
+      "Cersei Lannister",
+      "Melisandre",
+      "Olenna Tyrell",
+      "Ellaria Sand"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Işık Tanrısı'nın kızıl rahibesi Melisandre, yakut kolyesini çıkardığında yüzlerce yıllık gerçek hâline döner.",
+    "explanation_en": "When Melisandre removes her glowing ruby necklace, her centuries-old true form is revealed.",
+    "imageAsset": "assets/images/questions/show_012_q30.png",
+    "visualPrompt_en": "Ornate antique gold choker necklace holding a large glowing crimson hexagonal ruby gem, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q31",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır piyano ve yaylılarla yükselen gerilim müziği ('Light of the Seven') 6. sezon finalinde hangi yapının yıkılışını haber verir?",
+    "question_en": "This haunting piano-and-strings crescendo ('Light of the Seven') foreshadows the destruction of which landmark in Season 6?",
+    "options_tr": [
+      "Ejderha Kayası",
+      "Kışyarı Kalesi",
+      "Baelor'un Büyük Septi",
+      "Duvar"
+    ],
+    "options_en": [
+      "Dragonstone",
+      "Winterfell",
+      "The Great Sept of Baelor",
+      "The Wall"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cersei, Baelor'un Büyük Septi'nin altındaki Çılgın Ateş'i patlatarak rakiplerini yok eder.",
+    "explanation_en": "Cersei ignites Wildfire beneath the Great Sept of Baelor during this iconic piano build-up.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_012_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s tense solo piano arpeggio building into dark strings."
+  },
+  {
+    "id": "show_012_q32",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kükreyen ejderha nefesi ve alev sesi Yüksek Valyria dilinde hangi tek kelimelik komutla tetiklenir?",
+    "question_en": "Which single High Valyrian command triggers this roaring dragonfire sound?",
+    "options_tr": [
+      "Mhysa",
+      "Valar",
+      "Khaleesi",
+      "Dracarys"
+    ],
+    "options_en": [
+      "Mhysa",
+      "Valar",
+      "Khaleesi",
+      "Dracarys"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Dracarys' Yüksek Valyria dilinde 'ejderha ateşi' anlamına gelir ve Daenerys'in saldırı komutudur.",
+    "explanation_en": "'Dracarys' means 'dragonfire' in High Valyrian and is Daenerys's signature command.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_012_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s deep mythical creature roar followed by rushing fire blast SFX."
+  },
+  {
+    "id": "show_012_q33",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Arya Stark'ın 1. sezonda Kralın Şehri'nde 'Su Dansı' kılıç dersi aldığı Braavoslu eğitmeni kimdir?",
+    "question_en": "Who is the Braavosi 'Water Dancing' sword master who trains Arya in Season 1?",
+    "options_tr": [
+      "Syrio Forel",
+      "Jaqen H'ghar",
+      "Oberyn Martell",
+      "Beric Dondarrion"
+    ],
+    "options_en": [
+      "Syrio Forel",
+      "Jaqen H'ghar",
+      "Oberyn Martell",
+      "Beric Dondarrion"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Braavos'un Eski Birinci Kılıcı Syrio Forel, Arya'ya 'Ölüm tanrısına ne deriz? Bugün değil!' sözünü öğretir.",
+    "explanation_en": "Former First Sword of Braavos Syrio Forel teaches Arya: 'What do we say to the god of death? Not today.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q34",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Olenna Tyrell, ölmeden hemen önce Jaime Lannister'a hangi kralı zehirlediğini itiraf eder?",
+    "question_en": "Just before her death, which king does Olenna Tyrell confess to Jaime Lannister that she poisoned?",
+    "options_tr": [
+      "Robert Baratheon",
+      "Joffrey Baratheon",
+      "Tommen Baratheon",
+      "Aerys Targaryen"
+    ],
+    "options_en": [
+      "Robert Baratheon",
+      "Joffrey Baratheon",
+      "Tommen Baratheon",
+      "Aerys Targaryen"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Olenna Tyrell, 'Cersei'ye söyle, benim yaptığımı bilsin' diyerek Mor Düğün'deki zehirlemeyi üstlenir.",
+    "explanation_en": "Olenna delivers her legendary parting shot: 'Tell Cersei. I want her to know it was me.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q35",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Gece Kralı'nı (Night King) Kışyarı'ndaki Tanrı Korusu'nda Valyria çeliği hançerle alt eden karakter kimdir?",
+    "question_en": "Which character slays the Night King in the Winterfell Godswood with a Valyrian steel dagger?",
+    "options_tr": [
+      "Bran Stark",
+      "Jon Snow",
+      "Arya Stark",
+      "Jaime Lannister"
+    ],
+    "options_en": [
+      "Bran Stark",
+      "Jon Snow",
+      "Arya Stark",
+      "Jaime Lannister"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Arya, Catspaw hançerini diğer eline düşürerek Gece Kralı'nı tek hamlede yok eder.",
+    "explanation_en": "Arya drops the Valyrian steel Catspaw dagger to her other hand and shatters the Night King.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q36",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Final bölümünde Altı Krallık'ın yeni kralı olarak seçilen karakter kimdir?",
+    "question_en": "Who is elected King of the Six Kingdoms in the series finale?",
+    "options_tr": [
+      "Gendry Baratheon",
+      "Jon Snow",
+      "Tyrion Lannister",
+      "Bran Stark (Bran the Broken)"
+    ],
+    "options_en": [
+      "Gendry Baratheon",
+      "Jon Snow",
+      "Tyrion Lannister",
+      "Bran Stark (Bran the Broken)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tyrion'ın önerisiyle 'en iyi hikâyeye sahip kişi' olan Bran Stark kral seçilir; Kuzey ise Sansa ile bağımsız olur.",
+    "explanation_en": "On Tyrion's nomination, Bran Stark is crowned king while Sansa rules an independent North.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q37",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Serçeparmak'ın (Petyr Baelish) kaosu tanımladığı ünlü repliği nedir?",
+    "question_en": "How does Petyr 'Littlefinger' Baelish famously describe chaos?",
+    "options_tr": [
+      "Kaos bir merdivendir (Chaos is a ladder)",
+      "Kaos bir nehirdir",
+      "Kaos bir tahttır",
+      "Kaos bir ateştir"
+    ],
+    "options_en": [
+      "Chaos is a ladder",
+      "Chaos is a river",
+      "Chaos is a throne",
+      "Chaos is a fire"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Littlefinger, Varys'e 'Chaos isn't a pit. Chaos is a ladder.' diyerek kendi iktidar felsefesini özetler.",
+    "explanation_en": "Littlefinger tells Varys: 'Chaos isn't a pit. Chaos is a ladder.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q38",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı yapraklı beyaz büklüm ağacı (Weirwood) Kışyarı'nda hangi kutsal alanda bulunur?",
+    "question_en": "In which sacred grove at Winterfell does this white-barked, red-leaved Weirwood heart tree stand?",
+    "options_tr": [
+      "Kriptler",
+      "Tanrı Korusu (Godswood)",
+      "Avlu",
+      "Büyük Salon"
+    ],
+    "options_en": [
+      "The Crypts",
+      "The Godswood",
+      "The Courtyard",
+      "The Great Hall"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kızıl yapraklı Weirwood ağacı, Kuzey'in Eski Tanrıları'na adanmış Tanrı Korusu'nun merkezindedir.",
+    "explanation_en": "The white-barked, crimson-leaved Weirwood stands at the heart of Winterfell's Godswood.",
+    "imageAsset": "assets/images/questions/show_012_q38.png",
+    "visualPrompt_en": "Ancient pale white-barked tree with vivid crimson leaves standing in a snowy stone grove, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_012_q39",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kılıçların çarpışması ve alev alan kılıç ('vuuuş') sesi Işık Tanrısı'nın hangi savaşçısını çağrıştırır?",
+    "question_en": "This igniting flaming-sword sound recalls which resurrected warrior of the Lord of Light?",
+    "options_tr": [
+      "Jorah Mormont",
+      "Bronn",
+      "Beric Dondarrion",
+      "Daario Naharis"
+    ],
+    "options_en": [
+      "Jorah Mormont",
+      "Bronn",
+      "Beric Dondarrion",
+      "Daario Naharis"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sancaksız Kardeşlik'in lideri Beric Dondarrion, savaşta kılıcını alevlendirerek dövüşür.",
+    "explanation_en": "Brotherhood Without Banners leader Beric Dondarrion ignites his blade with fire in battle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_012_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s metallic sword draw instantly bursting into roaring flame SFX."
+  },
+  {
+    "id": "show_012_q40",
+    "showId": "show_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu buz kırılması ve fırtına rüzgârı eşliğindeki donuk çatırtı sesi hangi orduyu simgeler?",
+    "question_en": "This freezing wind and cracking ice sound symbolizes the march of which army?",
+    "options_tr": [
+      "Demir Doğumlular",
+      "Lannister Ordusu",
+      "Dothraki Süvarileri",
+      "Ölüler Ordusu (Ak Gezenler)"
+    ],
+    "options_en": [
+      "The Ironborn",
+      "The Lannister Army",
+      "The Dothraki Horde",
+      "The Army of the Dead (White Walkers)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dondurucu fırtına ve buz çatırtısı, Gece Kralı ile Ölüler Ordusu'nun yaklaştığının işareti olur.",
+    "explanation_en": "Freezing winds and cracking ice herald the arrival of the Night King and the Army of the Dead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_012_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s howling arctic blizzard wind with sharp cracking ice SFX."
+  }
+]

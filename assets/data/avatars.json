@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "av_001",
+    "name": "Agâh Beyoğlu",
+    "show": "Şahsiyet",
+    "group": "turkish",
+    "prop": "cat_mask",
+    "c1": "#2A0A14",
+    "acc": "#F43F5E",
+    "assetPath": "assets/images/avatars/av_001.jpg"
+  },
+  {
+    "id": "av_002",
+    "name": "Prens",
+    "show": "Prens",
+    "group": "turkish",
+    "prop": "crown",
+    "c1": "#2E1065",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_002.jpg"
+  },
+  {
+    "id": "av_003",
+    "name": "Yılmaz",
+    "show": "Gibi",
+    "group": "turkish",
+    "prop": "glasses_beard",
+    "c1": "#1F1B12",
+    "acc": "#F97316",
+    "assetPath": "assets/images/avatars/av_003.jpg"
+  },
+  {
+    "id": "av_004",
+    "name": "İlkkan",
+    "show": "Gibi",
+    "group": "turkish",
+    "prop": "collar",
+    "c1": "#0F172A",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_004.jpg"
+  },
+  {
+    "id": "av_005",
+    "name": "Ersoy",
+    "show": "Gibi",
+    "group": "turkish",
+    "prop": "sweater",
+    "c1": "#14291E",
+    "acc": "#34D399",
+    "assetPath": "assets/images/avatars/av_005.jpg"
+  },
+  {
+    "id": "av_006",
+    "name": "İsmail Abi",
+    "show": "Leyla ile Mecnun",
+    "group": "turkish",
+    "prop": "sequins",
+    "c1": "#0B192C",
+    "acc": "#EC4899",
+    "assetPath": "assets/images/avatars/av_006.jpg"
+  },
+  {
+    "id": "av_007",
+    "name": "Mecnun Çınar",
+    "show": "Leyla ile Mecnun",
+    "group": "turkish",
+    "prop": "scarf",
+    "c1": "#1E1B4B",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_007.jpg"
+  },
+  {
+    "id": "av_008",
+    "name": "Erdal Bakkal",
+    "show": "Leyla ile Mecnun",
+    "group": "turkish",
+    "prop": "mustache",
+    "c1": "#2A1508",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_008.jpg"
+  },
+  {
+    "id": "av_009",
+    "name": "Aksakallı Dede",
+    "show": "Leyla ile Mecnun",
+    "group": "turkish",
+    "prop": "wizard_beard",
+    "c1": "#0F172A",
+    "acc": "#E2E8F0",
+    "assetPath": "assets/images/avatars/av_009.jpg"
+  },
+  {
+    "id": "av_010",
+    "name": "Behzat Ç.",
+    "show": "Behzat Ç.",
+    "group": "turkish",
+    "prop": "detective",
+    "c1": "#180B18",
+    "acc": "#FB7185",
+    "assetPath": "assets/images/avatars/av_010.jpg"
+  },
+  {
+    "id": "av_011",
+    "name": "Ercüment Çözer",
+    "show": "Behzat Ç.",
+    "group": "turkish",
+    "prop": "suit_tie",
+    "c1": "#111827",
+    "acc": "#EF4444",
+    "assetPath": "assets/images/avatars/av_011.jpg"
+  },
+  {
+    "id": "av_012",
+    "name": "Ramiz Dayı",
+    "show": "Ezel",
+    "group": "turkish",
+    "prop": "mustache",
+    "c1": "#270A10",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_012.jpg"
+  },
+  {
+    "id": "av_013",
+    "name": "Ezel Bayraktar",
+    "show": "Ezel",
+    "group": "turkish",
+    "prop": "suit_tie",
+    "c1": "#0F172A",
+    "acc": "#F43F5E",
+    "assetPath": "assets/images/avatars/av_013.jpg"
+  },
+  {
+    "id": "av_014",
+    "name": "Polat Alemdar",
+    "show": "Kurtlar Vadisi",
+    "group": "turkish",
+    "prop": "suit_tie",
+    "c1": "#18181B",
+    "acc": "#EF4444",
+    "assetPath": "assets/images/avatars/av_014.jpg"
+  },
+  {
+    "id": "av_015",
+    "name": "Memati Baş",
+    "show": "Kurtlar Vadisi",
+    "group": "turkish",
+    "prop": "sunglasses",
+    "c1": "#1C1917",
+    "acc": "#F97316",
+    "assetPath": "assets/images/avatars/av_015.jpg"
+  },
+  {
+    "id": "av_016",
+    "name": "Burhan Altıntop",
+    "show": "Avrupa Yakası",
+    "group": "turkish",
+    "prop": "bowtie",
+    "c1": "#3B0A2A",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_016.jpg"
+  },
+  {
+    "id": "av_017",
+    "name": "Gaffur",
+    "show": "Avrupa Yakası",
+    "group": "turkish",
+    "prop": "stripes",
+    "c1": "#082F49",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_017.jpg"
+  },
+  {
+    "id": "av_018",
+    "name": "Bihter Ziyagil",
+    "show": "Aşk-ı Memnu",
+    "group": "turkish",
+    "prop": "glam",
+    "c1": "#2D0A1E",
+    "acc": "#FB7185",
+    "assetPath": "assets/images/avatars/av_018.jpg"
+  },
+  {
+    "id": "av_019",
+    "name": "Behlül Haznedar",
+    "show": "Aşk-ı Memnu",
+    "group": "turkish",
+    "prop": "sunglasses",
+    "c1": "#1E1B4B",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_019.jpg"
+  },
+  {
+    "id": "av_020",
+    "name": "Hürrem Sultan",
+    "show": "Muhteşem Yüzyıl",
+    "group": "turkish",
+    "prop": "crown",
+    "c1": "#2A0A14",
+    "acc": "#10B981",
+    "assetPath": "assets/images/avatars/av_020.jpg"
+  },
+  {
+    "id": "av_021",
+    "name": "Poyraz Karayel",
+    "show": "Poyraz Karayel",
+    "group": "turkish",
+    "prop": "detective",
+    "c1": "#0F172A",
+    "acc": "#60A5FA",
+    "assetPath": "assets/images/avatars/av_021.jpg"
+  },
+  {
+    "id": "av_022",
+    "name": "Mahmut Hoca",
+    "show": "Hababam Sınıfı",
+    "group": "turkish",
+    "prop": "glasses_beard",
+    "c1": "#2A1B0E",
+    "acc": "#FBBF24",
+    "assetPath": "assets/images/avatars/av_022.jpg"
+  },
+  {
+    "id": "av_023",
+    "name": "İnek Şaban",
+    "show": "Hababam Sınıfı",
+    "group": "turkish",
+    "prop": "smile",
+    "c1": "#14291E",
+    "acc": "#34D399",
+    "assetPath": "assets/images/avatars/av_023.jpg"
+  },
+  {
+    "id": "av_024",
+    "name": "Güdük Necmi",
+    "show": "Hababam Sınıfı",
+    "group": "turkish",
+    "prop": "cap",
+    "c1": "#1E1B4B",
+    "acc": "#F97316",
+    "assetPath": "assets/images/avatars/av_024.jpg"
+  },
+  {
+    "id": "av_025",
+    "name": "Badi Ekrem",
+    "show": "Hababam Sınıfı",
+    "group": "turkish",
+    "prop": "whistle",
+    "c1": "#270B14",
+    "acc": "#F43F5E",
+    "assetPath": "assets/images/avatars/av_025.jpg"
+  },
+  {
+    "id": "av_026",
+    "name": "Tosun Paşa",
+    "show": "Tosun Paşa",
+    "group": "turkish",
+    "prop": "turban",
+    "c1": "#2B1810",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_026.jpg"
+  },
+  {
+    "id": "av_027",
+    "name": "Kibar Feyzo",
+    "show": "Kibar Feyzo",
+    "group": "turkish",
+    "prop": "cap",
+    "c1": "#1C1917",
+    "acc": "#EAB308",
+    "assetPath": "assets/images/avatars/av_027.jpg"
+  },
+  {
+    "id": "av_028",
+    "name": "Arif Işık",
+    "show": "G.O.R.A.",
+    "group": "turkish",
+    "prop": "visor",
+    "c1": "#082F49",
+    "acc": "#22D3EE",
+    "assetPath": "assets/images/avatars/av_028.jpg"
+  },
+  {
+    "id": "av_029",
+    "name": "Komutan Logar",
+    "show": "G.O.R.A.",
+    "group": "turkish",
+    "prop": "helmet",
+    "c1": "#2E1065",
+    "acc": "#C084FC",
+    "assetPath": "assets/images/avatars/av_029.jpg"
+  },
+  {
+    "id": "av_030",
+    "name": "Erşan Kuneri",
+    "show": "Erşan Kuneri",
+    "group": "turkish",
+    "prop": "sunglasses",
+    "c1": "#3B0A2A",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_030.jpg"
+  },
+  {
+    "id": "av_031",
+    "name": "Meryem",
+    "show": "Bir Başkadır",
+    "group": "turkish",
+    "prop": "scarf",
+    "c1": "#0F172A",
+    "acc": "#A78BFA",
+    "assetPath": "assets/images/avatars/av_031.jpg"
+  },
+  {
+    "id": "av_032",
+    "name": "Önem Özülkü",
+    "show": "Mezarlık",
+    "group": "turkish",
+    "prop": "detective",
+    "c1": "#18181B",
+    "acc": "#F43F5E",
+    "assetPath": "assets/images/avatars/av_032.jpg"
+  },
+  {
+    "id": "av_033",
+    "name": "Lale Kıran",
+    "show": "Kuş Uçuşu",
+    "group": "turkish",
+    "prop": "glam",
+    "c1": "#1E1B4B",
+    "acc": "#FBBF24",
+    "assetPath": "assets/images/avatars/av_033.jpg"
+  },
+  {
+    "id": "av_034",
+    "name": "İdris Koçovalı",
+    "show": "Çukur",
+    "group": "turkish",
+    "prop": "mustache",
+    "c1": "#1C1917",
+    "acc": "#EF4444",
+    "assetPath": "assets/images/avatars/av_034.jpg"
+  },
+  {
+    "id": "av_035",
+    "name": "Yamaç Koçovalı",
+    "show": "Çukur",
+    "group": "turkish",
+    "prop": "hoodie",
+    "c1": "#111827",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_035.jpg"
+  },
+  {
+    "id": "av_036",
+    "name": "Heisenberg",
+    "show": "Breaking Bad",
+    "group": "foreign",
+    "prop": "heisenberg",
+    "c1": "#06281E",
+    "acc": "#10B981",
+    "assetPath": "assets/images/avatars/av_036.jpg"
+  },
+  {
+    "id": "av_037",
+    "name": "Jesse Pinkman",
+    "show": "Breaking Bad",
+    "group": "foreign",
+    "prop": "beanie",
+    "c1": "#2A1508",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_037.jpg"
+  },
+  {
+    "id": "av_038",
+    "name": "Saul Goodman",
+    "show": "Better Call Saul",
+    "group": "foreign",
+    "prop": "suit_tie",
+    "c1": "#2E1065",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_038.jpg"
+  },
+  {
+    "id": "av_039",
+    "name": "Gus Fring",
+    "show": "Breaking Bad",
+    "group": "foreign",
+    "prop": "glasses_tie",
+    "c1": "#172554",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_039.jpg"
+  },
+  {
+    "id": "av_040",
+    "name": "Tony Soprano",
+    "show": "The Sopranos",
+    "group": "foreign",
+    "prop": "suit_tie",
+    "c1": "#1F1510",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_040.jpg"
+  },
+  {
+    "id": "av_041",
+    "name": "Don Vito Corleone",
+    "show": "The Godfather",
+    "group": "foreign",
+    "prop": "rose_suit",
+    "c1": "#270A10",
+    "acc": "#E11D48",
+    "assetPath": "assets/images/avatars/av_041.jpg"
+  },
+  {
+    "id": "av_042",
+    "name": "Michael Corleone",
+    "show": "The Godfather",
+    "group": "foreign",
+    "prop": "fedora",
+    "c1": "#18181B",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_042.jpg"
+  },
+  {
+    "id": "av_043",
+    "name": "Batman",
+    "show": "The Dark Knight",
+    "group": "foreign",
+    "prop": "bat_cowl",
+    "c1": "#0B132B",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_043.jpg"
+  },
+  {
+    "id": "av_044",
+    "name": "Joker",
+    "show": "The Dark Knight",
+    "group": "foreign",
+    "prop": "joker",
+    "c1": "#2E1065",
+    "acc": "#22C55E",
+    "assetPath": "assets/images/avatars/av_044.jpg"
+  },
+  {
+    "id": "av_045",
+    "name": "Andy Dufresne",
+    "show": "Shawshank",
+    "group": "foreign",
+    "prop": "collar",
+    "c1": "#0F172A",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_045.jpg"
+  },
+  {
+    "id": "av_046",
+    "name": "Neo",
+    "show": "The Matrix",
+    "group": "foreign",
+    "prop": "sunglasses",
+    "c1": "#042214",
+    "acc": "#22C55E",
+    "assetPath": "assets/images/avatars/av_046.jpg"
+  },
+  {
+    "id": "av_047",
+    "name": "Morpheus",
+    "show": "The Matrix",
+    "group": "foreign",
+    "prop": "round_shades",
+    "c1": "#06281E",
+    "acc": "#34D399",
+    "assetPath": "assets/images/avatars/av_047.jpg"
+  },
+  {
+    "id": "av_048",
+    "name": "Gandalf",
+    "show": "Lord of the Rings",
+    "group": "foreign",
+    "prop": "wizard_hat",
+    "c1": "#1E1B4B",
+    "acc": "#E2E8F0",
+    "assetPath": "assets/images/avatars/av_048.jpg"
+  },
+  {
+    "id": "av_049",
+    "name": "Frodo Baggins",
+    "show": "Lord of the Rings",
+    "group": "foreign",
+    "prop": "ring_cloak",
+    "c1": "#14291E",
+    "acc": "#FBBF24",
+    "assetPath": "assets/images/avatars/av_049.jpg"
+  },
+  {
+    "id": "av_050",
+    "name": "Aragorn",
+    "show": "Lord of the Rings",
+    "group": "foreign",
+    "prop": "crown",
+    "c1": "#1C1917",
+    "acc": "#94A3B8",
+    "assetPath": "assets/images/avatars/av_050.jpg"
+  },
+  {
+    "id": "av_051",
+    "name": "Jon Snow",
+    "show": "Game of Thrones",
+    "group": "foreign",
+    "prop": "fur_cloak",
+    "c1": "#0F172A",
+    "acc": "#94A3B8",
+    "assetPath": "assets/images/avatars/av_051.jpg"
+  },
+  {
+    "id": "av_052",
+    "name": "Daenerys",
+    "show": "Game of Thrones",
+    "group": "foreign",
+    "prop": "crown",
+    "c1": "#270B14",
+    "acc": "#F97316",
+    "assetPath": "assets/images/avatars/av_052.jpg"
+  },
+  {
+    "id": "av_053",
+    "name": "Tyrion Lannister",
+    "show": "Game of Thrones",
+    "group": "foreign",
+    "prop": "goblet",
+    "c1": "#2A0A14",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_053.jpg"
+  },
+  {
+    "id": "av_054",
+    "name": "Sherlock Holmes",
+    "show": "Sherlock",
+    "group": "foreign",
+    "prop": "deerstalker",
+    "c1": "#0F172A",
+    "acc": "#818CF8",
+    "assetPath": "assets/images/avatars/av_054.jpg"
+  },
+  {
+    "id": "av_055",
+    "name": "Thomas Shelby",
+    "show": "Peaky Blinders",
+    "group": "foreign",
+    "prop": "flat_cap",
+    "c1": "#18181B",
+    "acc": "#94A3B8",
+    "assetPath": "assets/images/avatars/av_055.jpg"
+  },
+  {
+    "id": "av_056",
+    "name": "Michael Scott",
+    "show": "The Office",
+    "group": "foreign",
+    "prop": "suit_tie",
+    "c1": "#082F49",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_056.jpg"
+  },
+  {
+    "id": "av_057",
+    "name": "Dwight Schrute",
+    "show": "The Office",
+    "group": "foreign",
+    "prop": "glasses_tie",
+    "c1": "#2A1B0E",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_057.jpg"
+  },
+  {
+    "id": "av_058",
+    "name": "Sheldon Cooper",
+    "show": "Big Bang Theory",
+    "group": "foreign",
+    "prop": "flash_tee",
+    "c1": "#270A10",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_058.jpg"
+  },
+  {
+    "id": "av_059",
+    "name": "Joey Tribbiani",
+    "show": "Friends",
+    "group": "foreign",
+    "prop": "smile",
+    "c1": "#2E1065",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_059.jpg"
+  },
+  {
+    "id": "av_060",
+    "name": "Eleven",
+    "show": "Stranger Things",
+    "group": "foreign",
+    "prop": "retro",
+    "c1": "#270B14",
+    "acc": "#EC4899",
+    "assetPath": "assets/images/avatars/av_060.jpg"
+  },
+  {
+    "id": "av_061",
+    "name": "Rick Sanchez",
+    "show": "Rick and Morty",
+    "group": "foreign",
+    "prop": "spiky_hair",
+    "c1": "#052E16",
+    "acc": "#4ADE80",
+    "assetPath": "assets/images/avatars/av_061.jpg"
+  },
+  {
+    "id": "av_062",
+    "name": "Morty Smith",
+    "show": "Rick and Morty",
+    "group": "foreign",
+    "prop": "yellow_tee",
+    "c1": "#1E1B4B",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_062.jpg"
+  },
+  {
+    "id": "av_063",
+    "name": "Dexter Morgan",
+    "show": "Dexter",
+    "group": "foreign",
+    "prop": "detective",
+    "c1": "#270A10",
+    "acc": "#EF4444",
+    "assetPath": "assets/images/avatars/av_063.jpg"
+  },
+  {
+    "id": "av_064",
+    "name": "Ragnar Lothbrok",
+    "show": "Vikings",
+    "group": "foreign",
+    "prop": "viking",
+    "c1": "#0F172A",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_064.jpg"
+  },
+  {
+    "id": "av_065",
+    "name": "Beth Harmon",
+    "show": "Queen's Gambit",
+    "group": "foreign",
+    "prop": "chess",
+    "c1": "#1E1B4B",
+    "acc": "#F97316",
+    "assetPath": "assets/images/avatars/av_065.jpg"
+  },
+  {
+    "id": "av_066",
+    "name": "Homelander",
+    "show": "The Boys",
+    "group": "foreign",
+    "prop": "laser_eyes",
+    "c1": "#172554",
+    "acc": "#EF4444",
+    "assetPath": "assets/images/avatars/av_066.jpg"
+  },
+  {
+    "id": "av_067",
+    "name": "Darth Vader",
+    "show": "Star Wars",
+    "group": "foreign",
+    "prop": "vader",
+    "c1": "#09090B",
+    "acc": "#EF4444",
+    "assetPath": "assets/images/avatars/av_067.jpg"
+  },
+  {
+    "id": "av_068",
+    "name": "Yoda",
+    "show": "Star Wars",
+    "group": "foreign",
+    "prop": "yoda_ears",
+    "c1": "#06281E",
+    "acc": "#4ADE80",
+    "assetPath": "assets/images/avatars/av_068.jpg"
+  },
+  {
+    "id": "av_069",
+    "name": "The Mandalorian",
+    "show": "The Mandalorian",
+    "group": "foreign",
+    "prop": "mando",
+    "c1": "#18181B",
+    "acc": "#94A3B8",
+    "assetPath": "assets/images/avatars/av_069.jpg"
+  },
+  {
+    "id": "av_070",
+    "name": "Player 456",
+    "show": "Squid Game",
+    "group": "foreign",
+    "prop": "squid_track",
+    "c1": "#06281E",
+    "acc": "#EC4899",
+    "assetPath": "assets/images/avatars/av_070.jpg"
+  },
+  {
+    "id": "av_071",
+    "name": "Şirin Baba",
+    "show": "Şirinler",
+    "group": "cartoon_anime",
+    "prop": "smurf_red",
+    "c1": "#082F49",
+    "acc": "#EF4444",
+    "assetPath": "assets/images/avatars/av_071.jpg"
+  },
+  {
+    "id": "av_072",
+    "name": "Şirine",
+    "show": "Şirinler",
+    "group": "cartoon_anime",
+    "prop": "smurf_white",
+    "c1": "#082F49",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_072.jpg"
+  },
+  {
+    "id": "av_073",
+    "name": "Gargamel",
+    "show": "Şirinler",
+    "group": "cartoon_anime",
+    "prop": "hoodie",
+    "c1": "#18181B",
+    "acc": "#A78BFA",
+    "assetPath": "assets/images/avatars/av_073.jpg"
+  },
+  {
+    "id": "av_074",
+    "name": "Fred Çakmaktaş",
+    "show": "Taş Devri",
+    "group": "cartoon_anime",
+    "prop": "flintstone",
+    "c1": "#2A1508",
+    "acc": "#F97316",
+    "assetPath": "assets/images/avatars/av_074.jpg"
+  },
+  {
+    "id": "av_075",
+    "name": "Barney Moloztaş",
+    "show": "Taş Devri",
+    "group": "cartoon_anime",
+    "prop": "smile",
+    "c1": "#2A1B0E",
+    "acc": "#FBBF24",
+    "assetPath": "assets/images/avatars/av_075.jpg"
+  },
+  {
+    "id": "av_076",
+    "name": "George Jetgil",
+    "show": "Jetgiller",
+    "group": "cartoon_anime",
+    "prop": "visor",
+    "c1": "#082F49",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_076.jpg"
+  },
+  {
+    "id": "av_077",
+    "name": "Tom",
+    "show": "Tom ve Jerry",
+    "group": "cartoon_anime",
+    "prop": "cat_ears",
+    "c1": "#1E293B",
+    "acc": "#60A5FA",
+    "assetPath": "assets/images/avatars/av_077.jpg"
+  },
+  {
+    "id": "av_078",
+    "name": "Jerry",
+    "show": "Tom ve Jerry",
+    "group": "cartoon_anime",
+    "prop": "mouse_ears",
+    "c1": "#2B1810",
+    "acc": "#F59E0B",
+    "assetPath": "assets/images/avatars/av_078.jpg"
+  },
+  {
+    "id": "av_079",
+    "name": "Bugs Bunny",
+    "show": "Looney Tunes",
+    "group": "cartoon_anime",
+    "prop": "bunny_ears",
+    "c1": "#1E1B4B",
+    "acc": "#F97316",
+    "assetPath": "assets/images/avatars/av_079.jpg"
+  },
+  {
+    "id": "av_080",
+    "name": "Scooby-Doo",
+    "show": "Scooby-Doo",
+    "group": "cartoon_anime",
+    "prop": "dog_collar",
+    "c1": "#2A1508",
+    "acc": "#22D3EE",
+    "assetPath": "assets/images/avatars/av_080.jpg"
+  },
+  {
+    "id": "av_081",
+    "name": "Kaptan Tsubasa",
+    "show": "Kaptan Tsubasa",
+    "group": "cartoon_anime",
+    "prop": "headband",
+    "c1": "#172554",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_081.jpg"
+  },
+  {
+    "id": "av_082",
+    "name": "Pikachu",
+    "show": "Pokémon",
+    "group": "cartoon_anime",
+    "prop": "pikachu",
+    "c1": "#2A1F05",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_082.jpg"
+  },
+  {
+    "id": "av_083",
+    "name": "Ash Ketchum",
+    "show": "Pokémon",
+    "group": "cartoon_anime",
+    "prop": "cap",
+    "c1": "#270A10",
+    "acc": "#EF4444",
+    "assetPath": "assets/images/avatars/av_083.jpg"
+  },
+  {
+    "id": "av_084",
+    "name": "Naruto Uzumaki",
+    "show": "Naruto",
+    "group": "cartoon_anime",
+    "prop": "headband",
+    "c1": "#2A1508",
+    "acc": "#F97316",
+    "assetPath": "assets/images/avatars/av_084.jpg"
+  },
+  {
+    "id": "av_085",
+    "name": "Monkey D. Luffy",
+    "show": "One Piece",
+    "group": "cartoon_anime",
+    "prop": "straw_hat",
+    "c1": "#270A10",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_085.jpg"
+  },
+  {
+    "id": "av_086",
+    "name": "Goku",
+    "show": "Dragon Ball Z",
+    "group": "cartoon_anime",
+    "prop": "spiky_hair",
+    "c1": "#2A1508",
+    "acc": "#F97316",
+    "assetPath": "assets/images/avatars/av_086.jpg"
+  },
+  {
+    "id": "av_087",
+    "name": "Tanjiro",
+    "show": "Demon Slayer",
+    "group": "cartoon_anime",
+    "prop": "checkered",
+    "c1": "#06281E",
+    "acc": "#10B981",
+    "assetPath": "assets/images/avatars/av_087.jpg"
+  },
+  {
+    "id": "av_088",
+    "name": "Gojo Satoru",
+    "show": "Jujutsu Kaisen",
+    "group": "cartoon_anime",
+    "prop": "blindfold",
+    "c1": "#0F172A",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_088.jpg"
+  },
+  {
+    "id": "av_089",
+    "name": "Levi Ackerman",
+    "show": "Attack on Titan",
+    "group": "cartoon_anime",
+    "prop": "collar",
+    "c1": "#06281E",
+    "acc": "#94A3B8",
+    "assetPath": "assets/images/avatars/av_089.jpg"
+  },
+  {
+    "id": "av_090",
+    "name": "L (Lawliet)",
+    "show": "Death Note",
+    "group": "cartoon_anime",
+    "prop": "gothic_l",
+    "c1": "#111827",
+    "acc": "#E2E8F0",
+    "assetPath": "assets/images/avatars/av_090.jpg"
+  },
+  {
+    "id": "av_091",
+    "name": "Heidi",
+    "show": "Heidi",
+    "group": "cartoon_anime",
+    "prop": "alpine",
+    "c1": "#14291E",
+    "acc": "#FB7185",
+    "assetPath": "assets/images/avatars/av_091.jpg"
+  },
+  {
+    "id": "av_092",
+    "name": "Red Kit",
+    "show": "Red Kit",
+    "group": "cartoon_anime",
+    "prop": "cowboy",
+    "c1": "#2A1B0E",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_092.jpg"
+  },
+  {
+    "id": "av_093",
+    "name": "Müfettiş Gadget",
+    "show": "Müfettiş Gadget",
+    "group": "cartoon_anime",
+    "prop": "fedora",
+    "c1": "#1E293B",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_093.jpg"
+  },
+  {
+    "id": "av_094",
+    "name": "Leonardo",
+    "show": "Ninja Kaplumbağalar",
+    "group": "cartoon_anime",
+    "prop": "ninja_mask",
+    "c1": "#06281E",
+    "acc": "#38BDF8",
+    "assetPath": "assets/images/avatars/av_094.jpg"
+  },
+  {
+    "id": "av_095",
+    "name": "He-Man",
+    "show": "He-Man",
+    "group": "cartoon_anime",
+    "prop": "crown",
+    "c1": "#2A1508",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_095.jpg"
+  },
+  {
+    "id": "av_096",
+    "name": "Pembe Panter",
+    "show": "Pembe Panter",
+    "group": "cartoon_anime",
+    "prop": "cat_ears",
+    "c1": "#3B0A2A",
+    "acc": "#F472B6",
+    "assetPath": "assets/images/avatars/av_096.jpg"
+  },
+  {
+    "id": "av_097",
+    "name": "Temel Reis",
+    "show": "Temel Reis",
+    "group": "cartoon_anime",
+    "prop": "sailor",
+    "c1": "#082F49",
+    "acc": "#34D399",
+    "assetPath": "assets/images/avatars/av_097.jpg"
+  },
+  {
+    "id": "av_098",
+    "name": "Garfield",
+    "show": "Garfield",
+    "group": "cartoon_anime",
+    "prop": "cat_ears",
+    "c1": "#2A1508",
+    "acc": "#FB923C",
+    "assetPath": "assets/images/avatars/av_098.jpg"
+  },
+  {
+    "id": "av_099",
+    "name": "SüngerBob",
+    "show": "SüngerBob KareŞort",
+    "group": "cartoon_anime",
+    "prop": "sponge",
+    "c1": "#082F49",
+    "acc": "#FACC15",
+    "assetPath": "assets/images/avatars/av_099.jpg"
+  },
+  {
+    "id": "av_100",
+    "name": "Samuray Jack",
+    "show": "Samuray Jack",
+    "group": "cartoon_anime",
+    "prop": "samurai",
+    "c1": "#18181B",
+    "acc": "#F43F5E",
+    "assetPath": "assets/images/avatars/av_100.jpg"
+  }
+]

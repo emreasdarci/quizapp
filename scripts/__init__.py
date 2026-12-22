@@ -1,0 +1,1 @@
+"""QuiZapp project scripts package."""

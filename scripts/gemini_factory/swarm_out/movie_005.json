@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_005_q01",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1994 yapımı Ucuz Roman (Pulp Fiction) filminin yönetmeni ve senaristlerinden biri kimdir?",
+    "question_en": "Who directed and co-wrote the 1994 film Pulp Fiction?",
+    "options_tr": [
+      "Quentin Tarantino",
+      "Martin Scorsese",
+      "Guy Ritchie",
+      "Robert Rodriguez"
+    ],
+    "options_en": [
+      "Quentin Tarantino",
+      "Martin Scorsese",
+      "Guy Ritchie",
+      "Robert Rodriguez"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Quentin Tarantino, filmi yönetmiş ve Roger Avary ile birlikte En İyi Özgün Senaryo Oscar'ını kazanmıştır.",
+    "explanation_en": "Quentin Tarantino directed the film and won the Academy Award for Best Original Screenplay alongside Roger Avary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q02",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Amsterdam'dan yeni dönmüş olan tetikçi Vincent Vega karakterini kim canlandırmaktadır?",
+    "question_en": "Who portrays the hitman Vincent Vega, freshly returned from Amsterdam?",
+    "options_tr": [
+      "Bruce Willis",
+      "John Travolta",
+      "Harvey Keitel",
+      "Tim Roth"
+    ],
+    "options_en": [
+      "Bruce Willis",
+      "John Travolta",
+      "Harvey Keitel",
+      "Tim Roth"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "John Travolta, Vincent Vega rolüyle kariyerinde büyük bir geri dönüş yapmış ve Oscar'a aday gösterilmiştir.",
+    "explanation_en": "John Travolta revived his career as Vincent Vega, earning an Academy Award nomination for Best Actor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q03",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Vincent Vega'nın ortağı olan ve infazlardan önce İncil'den ayet okuyan Jules Winnfield karakterini kim canlandırır?",
+    "question_en": "Who plays Jules Winnfield, Vincent Vega's partner who recites scripture before executions?",
+    "options_tr": [
+      "Ving Rhames",
+      "Laurence Fishburne",
+      "Samuel L. Jackson",
+      "Morgan Freeman"
+    ],
+    "options_en": [
+      "Ving Rhames",
+      "Laurence Fishburne",
+      "Samuel L. Jackson",
+      "Morgan Freeman"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Samuel L. Jackson, Jules Winnfield performansıyla En İyi Yardımcı Erkek Oyuncu Oscar'ına aday gösterilmiştir.",
+    "explanation_en": "Samuel L. Jackson received an Academy Award nomination for Best Supporting Actor for playing Jules Winnfield.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q04",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mafya patronu Marsellus Wallace'ın eşi Mia Wallace karakterini hangi oyuncu canlandırmaktadır?",
+    "question_en": "Which actress portrays Mia Wallace, the wife of crime boss Marsellus Wallace?",
+    "options_tr": [
+      "Amanda Plummer",
+      "Rosanna Arquette",
+      "Maria de Medeiros",
+      "Uma Thurman"
+    ],
+    "options_en": [
+      "Amanda Plummer",
+      "Rosanna Arquette",
+      "Maria de Medeiros",
+      "Uma Thurman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Uma Thurman, siyah küt saçlı ikonik Mia Wallace rolüyle En İyi Yardımcı Kadın Oyuncu Oscar'ına aday olmuştur.",
+    "explanation_en": "Uma Thurman earned a Best Supporting Actress Oscar nomination for her iconic portrayal of Mia Wallace.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q05",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Marsellus Wallace'ın rüşvetini kabul edip beşinci rauntta yere düşmeyi reddeden boksörün adı nedir?",
+    "question_en": "What is the name of the boxer who takes Marsellus Wallace's bribe but refuses to throw his fight in the fifth round?",
+    "options_tr": [
+      "Butch Coolidge",
+      "Brett Wallace",
+      "Marvin Koons",
+      "Floyd Wilson"
+    ],
+    "options_en": [
+      "Butch Coolidge",
+      "Brett Wallace",
+      "Marvin Koons",
+      "Floyd Wilson"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bruce Willis'in canlandırdığı boksör Butch Coolidge, anlaşmayı bozarak maçı kazanır ve şehirden kaçmaya çalışır.",
+    "explanation_en": "Played by Bruce Willis, boxer Butch Coolidge double-crosses Marsellus by winning the bout and attempting to flee town.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q06",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Vincent ve Jules'un çalıştığı, gizemli çantanın sahibi olan mafya patronu kimdir?",
+    "question_en": "Who is the crime boss that Vincent and Jules work for and who owns the mysterious briefcase?",
+    "options_tr": [
+      "Winston Wolfe",
+      "Marsellus Wallace",
+      "Jimmie Dimmick",
+      "Captain Koons"
+    ],
+    "options_en": [
+      "Winston Wolfe",
+      "Marsellus Wallace",
+      "Jimmie Dimmick",
+      "Captain Koons"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ving Rhames tarafından canlandırılan Marsellus Wallace, Vincent ve Jules'un patronu ve Mia'nın eşidir.",
+    "explanation_en": "Portrayed by Ving Rhames, Marsellus Wallace is the crime boss who employs Vincent and Jules and is married to Mia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q07",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görselde içi açıldığında gizemli altın bir ışık saçan bu ikonik nesne kime aittir?",
+    "question_en": "Who owns this iconic object that emits a mysterious golden glow when opened?",
+    "options_tr": [
+      "Butch Coolidge",
+      "Lance",
+      "Marsellus Wallace",
+      "Winston Wolfe"
+    ],
+    "options_en": [
+      "Butch Coolidge",
+      "Lance",
+      "Marsellus Wallace",
+      "Winston Wolfe"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İçeriği film boyunca hiç gösterilmeyen ve açıldığında altın rengi ışık yayan siyah çanta Marsellus Wallace'a aittir.",
+    "explanation_en": "The black briefcase whose contents are never revealed and which radiates golden light belongs to Marsellus Wallace.",
+    "imageAsset": "assets/images/questions/movie_005_q07.png",
+    "visualPrompt_en": "An open black leather hard-shell briefcase on a dark table emitting a brilliant mysterious golden light from inside, dramatic lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q08",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Klasik üstü açık araba şeklinde oturma kabinlerine sahip bu 1950'ler temalı mekan hangisidir?",
+    "question_en": "Which 1950s-themed restaurant features booths shaped like classic convertible cars?",
+    "options_tr": [
+      "Hawthorne Grill",
+      "Big Kahuna Burger",
+      "Monster Joe's",
+      "Jack Rabbit Slim's"
+    ],
+    "options_en": [
+      "Hawthorne Grill",
+      "Big Kahuna Burger",
+      "Monster Joe's",
+      "Jack Rabbit Slim's"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Vincent Vega, patronunun eşi Mia Wallace'ı 1950'ler temalı Jack Rabbit Slim's restoranına yemeğe götürür.",
+    "explanation_en": "Vincent Vega takes Mia Wallace out for dinner at the 1950s-themed restaurant Jack Rabbit Slim's.",
+    "imageAsset": "assets/images/questions/movie_005_q08.png",
+    "visualPrompt_en": "A retro 1950s diner booth built from the body of a classic red convertible car with a tall vanilla milkshake and two straws on the table, neon diner glow, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q09",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Dinlediğiniz bu sakin ama tehditkar tonda intikam pasajı okuyan karakter kimdir?",
+    "question_en": "Which character speaks in this calm yet menacing tone while reciting a passage about vengeance?",
+    "options_tr": [
+      "Jules Winnfield",
+      "Vincent Vega",
+      "Marsellus Wallace",
+      "Butch Coolidge"
+    ],
+    "options_en": [
+      "Jules Winnfield",
+      "Vincent Vega",
+      "Marsellus Wallace",
+      "Butch Coolidge"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jules Winnfield, hedeflerini vurmadan önce soğukkanlı ve yükselen bir tonla ünlü konuşmasını yapar.",
+    "explanation_en": "Jules Winnfield delivers his famous speech in a calm, building cadence before executing his targets.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_005_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voice acting: deep, commanding male voice delivering a dramatic, measured line about righteous fury with subtle room reverb, no copyrighted dialogue."
+  },
+  {
+    "id": "movie_005_q10",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hızlı surf-rock elektro gitar melodisi filmde hangi ikonik anda devreye girer?",
+    "question_en": "At which iconic moment in the film does this fast surf-rock electric guitar melody kick in?",
+    "options_tr": [
+      "Butch'un boks maçından kaçışı",
+      "Açılış lokanta soygununun donduğu jenerik anı",
+      "Mia'nın adrenalin iğnesiyle uyanışı",
+      "Winston Wolfe'un arabayı temizletmesi"
+    ],
+    "options_en": [
+      "Butch's escape from the boxing match",
+      "The opening diner robbery freeze-frame into the title credits",
+      "Mia waking up from the adrenaline shot",
+      "Winston Wolfe cleaning the car"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Pumpkin ve Honey Bunny'nin lokantada silahlarını çekip bağırdığı an görüntü donar ve surf-rock gitarıyla açılış jeneriği başlar.",
+    "explanation_en": "Right as Pumpkin and Honey Bunny draw their guns in the diner, the frame freezes and the surf-rock guitar launches the opening credits.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_005_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio recording: fast, tremolo-picked 1960s surf-rock electric guitar riff with spring reverb and punchy drums."
+  },
+  {
+    "id": "movie_005_q11",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Vincent Vega'ya göre Paris'te 'Quarter Pounder with Cheese' hamburgerine metrik sistem nedeniyle ne ad verilir?",
+    "question_en": "According to Vincent Vega, what is a Quarter Pounder with Cheese called in Paris because of the metric system?",
+    "options_tr": [
+      "Le Big Mac",
+      "Parisian Cheese",
+      "Royale with Cheese",
+      "Grand Fromage"
+    ],
+    "options_en": [
+      "Le Big Mac",
+      "Parisian Cheese",
+      "Royale with Cheese",
+      "Grand Fromage"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vincent, Fransa'da metrik sistem kullanıldığı için çeyrek pound ifadesinin yerine 'Royale with Cheese' dendiğini anlatır.",
+    "explanation_en": "Vincent explains to Jules that because France uses the metric system, they call it a 'Royale with Cheese'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q12",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mia Wallace, Jack Rabbit Slim's restoranında sipariş ettiği hangi içeceğin 5 dolarlık fiyatıyla Vincent'ı şaşırtır?",
+    "question_en": "Which drink does Mia Wallace order at Jack Rabbit Slim's whose $5 price surprises Vincent?",
+    "options_tr": [
+      "Kirazlı kola",
+      "Çilekli soda",
+      "Sıcak çikolata",
+      "Vanilyalı milkshake"
+    ],
+    "options_en": [
+      "Cherry coke",
+      "Strawberry soda",
+      "Hot chocolate",
+      "Vanilla milkshake"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mia, 'Martin and Lewis' adında 5 dolarlık vanilyalı milkshake sipariş eder; Vincent içine burbon koyup koymadıklarını sorar.",
+    "explanation_en": "Mia orders a $5 'Martin and Lewis' vanilla milkshake, prompting Vincent to ask if they put bourbon in it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q13",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marvin'in arabada yanlışlıkla vurulmasının ardından kanlı aracı temizletmek için çağrılan sorun çözücü kimdir?",
+    "question_en": "Who is the fixer called in to help clean up the blood-soaked car after Marvin is accidentally shot?",
+    "options_tr": [
+      "Winston Wolfe",
+      "Jimmie Dimmick",
+      "Paul",
+      "Maynard"
+    ],
+    "options_en": [
+      "Winston Wolfe",
+      "Jimmie Dimmick",
+      "Paul",
+      "Maynard"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Harvey Keitel'ın canlandırdığı Winston Wolfe (The Wolf), dakik ve disiplinli şekilde krizin çözülmesini sağlar.",
+    "explanation_en": "Played by Harvey Keitel, Winston Wolfe ('The Wolf') calmly and methodically orchestrates the cleanup.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q14",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Butch Coolidge, hayatını riske atarak dairesine geri dönüp hangi aile yadigarını almaya çalışır?",
+    "question_en": "Which family heirloom does Butch Coolidge risk his life returning to his apartment to retrieve?",
+    "options_tr": [
+      "Babasının madalyası",
+      "Babasının altın kol saati",
+      "Dedesinin boks eldivenleri",
+      "Annesinin yüzüğü"
+    ],
+    "options_en": [
+      "His father's medal",
+      "His father's gold wristwatch",
+      "His grandfather's boxing gloves",
+      "His mother's ring"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fabienne altın saati moteldeki çantaya koymayı unutunca Butch, nesiller boyu aktarılan bu saati almak için dairesine döner.",
+    "explanation_en": "When Fabienne forgets to pack the heirloom gold watch, Butch sneaks back into his apartment to recover it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q15",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Vincent ve Mia, Jack Rabbit Slim's sahnesinde hangi dans yarışmasına katılırlar?",
+    "question_en": "Which dance contest do Vincent and Mia enter onstage at Jack Rabbit Slim's?",
+    "options_tr": [
+      "Tango yarışması",
+      "Salsa yarışması",
+      "Twist yarışması",
+      "Vals yarışması"
+    ],
+    "options_en": [
+      "Tango contest",
+      "Salsa contest",
+      "Twist contest",
+      "Waltz contest"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mia'nın ısrarıyla sahneye çıkan ikili, Chuck Berry'nin 'You Never Can Tell' şarkısı eşliğinde Twist yarışmasına katılır.",
+    "explanation_en": "At Mia's insistence, the pair take the stage to compete in the Twist contest to Chuck Berry's 'You Never Can Tell'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q16",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Vincent'ın eroinini kokain sanıp aşırı doz alan Mia Wallace nasıl hayata döndürülür?",
+    "question_en": "How is Mia Wallace revived after overdosing on Vincent's heroin, which she mistook for cocaine?",
+    "options_tr": [
+      "Hastaneye yetiştirilerek",
+      "Soğuk suya sokularak",
+      "Elektroşok uygulanarak",
+      "Kalbine doğrudan adrenalin iğnesi yapılarak"
+    ],
+    "options_en": [
+      "By rushing her to the hospital",
+      "By submerging her in ice water",
+      "By using a defibrillator",
+      "By injecting adrenaline straight into her heart"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Vincent, Mia'yı satıcı Lance'in evine götürür ve kalbinin üzerine kırmızı kalemle işaret koyup adrenalin şırıngasını saplar.",
+    "explanation_en": "Vincent rushes Mia to his dealer Lance's house and plunges an adrenaline needle directly into her chest.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q17",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Vincent ve Jules, kanlı arabayı sabah erken saatlerde hangi arkadaşlarının garajına çekerler?",
+    "question_en": "Into which friend's garage do Vincent and Jules pull their blood-spattered car early in the morning?",
+    "options_tr": [
+      "Jimmie Dimmick",
+      "Lance",
+      "Brett",
+      "Zed"
+    ],
+    "options_en": [
+      "Jimmie Dimmick",
+      "Lance",
+      "Brett",
+      "Zed"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Quentin Tarantino'nun canlandırdığı Jimmie Dimmick, eşi Bonnie işten dönmeden arabanın garajından çıkarılmasını ister.",
+    "explanation_en": "Played by Quentin Tarantino, Jimmie Dimmick insists they get the car and body out before his wife Bonnie gets home.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q18",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Bu büyük şırınga ve kırmızı keçe uçlu kalem filmdeki hangi gerilimli sahneyi simgeler?",
+    "question_en": "Which tense scene in the film is symbolized by this large syringe and red felt-tip marker?",
+    "options_tr": [
+      "Vincent'ın eroin satın alması",
+      "Mia Wallace'ın adrenalin iğnesiyle kurtarılması",
+      "Butch'un yaralarının sarılması",
+      "Jules'un elini sarması"
+    ],
+    "options_en": [
+      "Vincent buying heroin",
+      "Reviving Mia Wallace with an adrenaline shot",
+      "Bandaging Butch's wounds",
+      "Jules wrapping his hand"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lance, Mia'nın göğsüne kırmızı keçe kalemle hedef noktası çizer ve Vincent adrenalin iğnesini tam oraya uygular.",
+    "explanation_en": "Lance marks a target dot on Mia's chest with a red felt-tip pen so Vincent can plunge the adrenaline syringe into her heart.",
+    "imageAsset": "assets/images/questions/movie_005_q18.png",
+    "visualPrompt_en": "A large medical adrenaline syringe with a thick needle lying next to a red felt-tip marker on a dark wooden table, tense dramatic studio lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q19",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Küçük seramik kanguru heykelciğinin üzerinde duran bu altın kol saati kime aittir?",
+    "question_en": "To whom does this gold wristwatch resting on a small ceramic kangaroo figurine belong?",
+    "options_tr": [
+      "Vincent Vega",
+      "Winston Wolfe",
+      "Butch Coolidge",
+      "Marsellus Wallace"
+    ],
+    "options_en": [
+      "Vincent Vega",
+      "Winston Wolfe",
+      "Butch Coolidge",
+      "Marsellus Wallace"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Butch, babasından kalan altın saatini dairesindeki küçük kanguru heykelciğinin üzerinde bırakır ve geri dönüp onu alır.",
+    "explanation_en": "Butch leaves his father's heirloom gold watch on the little ceramic kangaroo figurine in his apartment and risks everything to retrieve it.",
+    "imageAsset": "assets/images/questions/movie_005_q19.png",
+    "visualPrompt_en": "A vintage gold wristwatch with a worn leather strap draped over a small ceramic kangaroo figurine on a bedside table, warm lamp lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q20",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Butch, rehin dükkanında çekiç, beyzbol sopası ve testereyi eledikten sonra Marsellus'u kurtarmak için görseldeki hangi silahı seçer?",
+    "question_en": "After passing over a hammer, baseball bat, and chainsaw in the pawn shop, which weapon shown here does Butch choose to rescue Marsellus?",
+    "options_tr": [
+      "Av tüfeği",
+      "Bıçak",
+      "Demir levye",
+      "Katana (Samuray kılıcı)"
+    ],
+    "options_en": [
+      "Shotgun",
+      "Hunting knife",
+      "Crowbar",
+      "Katana (Samurai sword)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Butch dükkandan kaçmak üzereyken geri dönmeye karar verir ve rafın üzerindeki Japon samuray kılıcını (katana) seçer.",
+    "explanation_en": "About to flee the pawn shop, Butch decides to go back for Marsellus and selects the Japanese katana sword.",
+    "imageAsset": "assets/images/questions/movie_005_q20.png",
+    "visualPrompt_en": "A traditional Japanese katana sword with a wrapped handle resting on a wooden display stand inside a cluttered antique pawn shop, dramatic spotlight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q21",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Hareket halindeki bir arabanın içinden gelen bu ani tek el silah sesi hangi beklenmedik olayı hatırlatır?",
+    "question_en": "Which sudden, shocking event is recalled by this single gunshot inside a moving car?",
+    "options_tr": [
+      "Marvin'in arka koltukta yanlışlıkla vurulması",
+      "Brett'in dairesindeki infaz",
+      "Lokantadaki soygunun başlaması",
+      "Butch'un Marsellus'a çarpması"
+    ],
+    "options_en": [
+      "Marvin being accidentally shot in the backseat",
+      "The execution in Brett's apartment",
+      "The start of the diner robbery",
+      "Butch hitting Marsellus with his car"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Vincent arka koltuktaki Marvin'e dönüp konuşurken silahı kazara ateş alır ve arabanın içi kanla kaplanır.",
+    "explanation_en": "While turning to talk to Marvin in the backseat, Vincent's gun accidentally goes off, creating a bloody mess in the car.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_005_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio SFX: steady interior car engine hum suddenly interrupted by a sharp, muffled handgun shot inside an enclosed cabin."
+  },
+  {
+    "id": "movie_005_q22",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli 1960'lar rock-and-roll ritmi filmdeki hangi unutulmaz sahneye eşlik eder?",
+    "question_en": "Which unforgettable scene in the film is accompanied by this upbeat 1960s rock-and-roll rhythm?",
+    "options_tr": [
+      "Jules ve Vincent'ın kahvaltı sahnesi",
+      "Vincent ve Mia'nın Jack Rabbit Slim's'teki dansı",
+      "Butch'un motosikletle kaçışı",
+      "Winston Wolfe'un kahve içmesi"
+    ],
+    "options_en": [
+      "Jules and Vincent's breakfast scene",
+      "Vincent and Mia's dance at Jack Rabbit Slim's",
+      "Butch escaping on the motorcycle",
+      "Winston Wolfe drinking coffee"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Vincent ve Mia, Jack Rabbit Slim's sahnesinde çıplak ayakla bu tempolu rock-and-roll ritmi eşliğinde twist yaparlar.",
+    "explanation_en": "Vincent and Mia perform their famous barefoot twist dance onstage at Jack Rabbit Slim's to an upbeat 1960s rock-and-roll track.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_005_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio recording: upbeat 1960s rock-and-roll piano and sax riff with a classic twist dance drum beat."
+  },
+  {
+    "id": "movie_005_q23",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin başında ve sonunda lokantayı soyan 'Pumpkin' ve 'Honey Bunny' lakaplı çiftin gerçek adları nedir?",
+    "question_en": "What are the real names of the diner-robbing couple nicknamed 'Pumpkin' and 'Honey Bunny'?",
+    "options_tr": [
+      "Lance ve Jody",
+      "Jimmie ve Bonnie",
+      "Ringo ve Yolanda",
+      "Butch ve Fabienne"
+    ],
+    "options_en": [
+      "Lance and Jody",
+      "Jimmie and Bonnie",
+      "Ringo and Yolanda",
+      "Butch and Fabienne"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lokanta soygunu sırasında Jules'un sakinleştirmeye çalıştığı çiftin gerçek adları Ringo (Tim Roth) ve Yolanda'dır (Amanda Plummer).",
+    "explanation_en": "During the diner standoff, Jules learns that Pumpkin and Honey Bunny's real names are Ringo (Tim Roth) and Yolanda (Amanda Plummer).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q24",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Jules, Brett'in dairesinde sorgu yaparken hangi kurgusal Hawaii temalı zincirin hamburgerinden bir ısırık alır?",
+    "question_en": "From which fictional Hawaiian-themed fast-food chain does Jules take a bite of a burger in Brett's apartment?",
+    "options_tr": [
+      "Jack Rabbit Slim's",
+      "Tiki Burger",
+      "Aloha Grill",
+      "Big Kahuna Burger"
+    ],
+    "options_en": [
+      "Jack Rabbit Slim's",
+      "Tiki Burger",
+      "Aloha Grill",
+      "Big Kahuna Burger"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jules, Brett'in kahvaltılık Big Kahuna Burger'inden bir ısırık alıp üzerine Sprite içer ve lezzetini över.",
+    "explanation_en": "Jules takes a bite of Brett's Big Kahuna Burger, washes it down with Sprite, and compliments it as a tasty burger.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q25",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Vincent Vega'nın Mia ile buluşmadan önce eroin satın aldığı satıcının adı nedir?",
+    "question_en": "What is the name of the drug dealer from whom Vincent Vega buys heroin before his evening with Mia?",
+    "options_tr": [
+      "Lance",
+      "Marvin",
+      "Maynard",
+      "Paul"
+    ],
+    "options_en": [
+      "Lance",
+      "Marvin",
+      "Maynard",
+      "Paul"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Eric Stoltz'un canlandırdığı Lance, Vincent'a yüksek kaliteli eroini satar ve sonrasında Mia'yı kurtarmasına yardım eder.",
+    "explanation_en": "Portrayed by Eric Stoltz, Lance sells Vincent the heroin and later helps him revive Mia at his house.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q26",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Küçük Butch'a babasının altın saatinin hikayesini anlatan Vietnam gazisi Yüzbaşı Koons'u kim canlandırır?",
+    "question_en": "Who portrays Captain Koons, the Vietnam veteran who delivers the gold watch monologue to young Butch?",
+    "options_tr": [
+      "Harvey Keitel",
+      "Christopher Walken",
+      "Steve Buscemi",
+      "Peter Greene"
+    ],
+    "options_en": [
+      "Harvey Keitel",
+      "Christopher Walken",
+      "Steve Buscemi",
+      "Peter Greene"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Christopher Walken, filmin en unutulmaz monologlarından birini Yüzbaşı Koons rolüyle gerçekleştirir.",
+    "explanation_en": "Christopher Walken delivers one of the film's most memorable monologues as Captain Koons.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q27",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Butch'un motelde bekleyen ve altın saati çantaya koymayı unutan Fransız sevgilisinin adı nedir?",
+    "question_en": "What is the name of Butch's French girlfriend who waits at the motel and forgets to pack the gold watch?",
+    "options_tr": [
+      "Esmeralda",
+      "Yolanda",
+      "Fabienne",
+      "Jody"
+    ],
+    "options_en": [
+      "Esmeralda",
+      "Yolanda",
+      "Fabienne",
+      "Jody"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Maria de Medeiros'un canlandırdığı Fabienne, Butch ile birlikte yeni bir hayata kaçmayı planlamaktadır.",
+    "explanation_en": "Played by Maria de Medeiros, Fabienne plans to flee with Butch after the fight but accidentally leaves his watch behind.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q28",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Jules, lokanta soygununda Ringo'dan çöp torbasının içindeki kendi cüzdanını bulmasını isterken üzerinde ne yazdığını söyler?",
+    "question_en": "During the diner robbery, what does Jules tell Ringo is written on his wallet so he can find it in the bag?",
+    "options_tr": [
+      "Ezekiel 25:17",
+      "Royale with Cheese",
+      "The Shepherd",
+      "Bad Mother F***er"
+    ],
+    "options_en": [
+      "Ezekiel 25:17",
+      "Royale with Cheese",
+      "The Shepherd",
+      "Bad Mother F***er"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jules'un kahverengi deri cüzdanının üzerinde işlemeli olarak 'Bad Mother F***er' yazmaktadır.",
+    "explanation_en": "Jules's brown leather wallet famously has 'Bad Mother F***er' embroidered on it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q29",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Lokanta tezgahında kahve fincanının yanında duran bu işlemeli kahverengi deri cüzdan kime aittir?",
+    "question_en": "Whose embroidered brown leather wallet is shown resting next to a coffee mug on a diner counter?",
+    "options_tr": [
+      "Jules Winnfield",
+      "Vincent Vega",
+      "Butch Coolidge",
+      "Ringo"
+    ],
+    "options_en": [
+      "Jules Winnfield",
+      "Vincent Vega",
+      "Butch Coolidge",
+      "Ringo"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lokanta soygunu sırasında Ringo'nun çantadan çıkarıp geri vermek zorunda kaldığı bu meşhur cüzdan Jules Winnfield'a aittir.",
+    "explanation_en": "This iconic embroidered brown leather wallet belongs to Jules Winnfield, who forces Ringo to hand it back during the diner holdup.",
+    "imageAsset": "assets/images/questions/movie_005_q29.png",
+    "visualPrompt_en": "A worn brown leather bifold wallet with decorative stitched border resting on a retro diner counter beside a white ceramic coffee mug, warm morning light, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q30",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Mutfak tezgahındaki bu tost makinesinin atması filmde hangi şok edici anı tetikler?",
+    "question_en": "Which shocking moment in the film is triggered when this kitchen toaster pops up?",
+    "options_tr": [
+      "Jimmie'nin kahve hazırlaması",
+      "Butch'un banyodan çıkan Vincent'ı vurması",
+      "Mia'nın kahvaltı hazırlaması",
+      "Lance'in evine baskın yapılması"
+    ],
+    "options_en": [
+      "Jimmie making coffee",
+      "Butch shooting Vincent as he exits the bathroom",
+      "Mia preparing breakfast",
+      "A raid on Lance's house"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Butch dairesinde tezgahın üstünde susturuculu makineli tüfeği bulur; tost makinesi tam attığı anda banyodan çıkan Vincent'ı vurur.",
+    "explanation_en": "After finding a silenced submachine gun on his kitchen counter, Butch is startled by the toaster popping up and shoots Vincent as he steps out of the bathroom.",
+    "imageAsset": "assets/images/questions/movie_005_q30.png",
+    "visualPrompt_en": "A chrome vintage pop-up toaster with two frosted pastries popping upward on a quiet apartment kitchen counter, crisp daylight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q31",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Smokin giymiş halde kahvesini yudumlarken dakik talimatlar veren bu otoriter ses hangi karaktere aittir?",
+    "question_en": "Which character speaks with this brisk, authoritative voice while sipping coffee in a tuxedo and giving timed instructions?",
+    "options_tr": [
+      "Marsellus Wallace",
+      "Jimmie Dimmick",
+      "Winston Wolfe",
+      "Captain Koons"
+    ],
+    "options_en": [
+      "Marsellus Wallace",
+      "Jimmie Dimmick",
+      "Winston Wolfe",
+      "Captain Koons"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Winston Wolfe, sabahın köründe smokiniyle Jimmie'nin evine gelir ve dakika hesabı yaparak temizlik operasyonunu yönetir.",
+    "explanation_en": "Winston Wolfe arrives at Jimmie's house early in the morning in a tuxedo and calmly directs the cleanup down to the minute.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_005_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voice acting: brisk, confident older male voice giving concise, polite yet commanding time-management instructions."
+  },
+  {
+    "id": "movie_005_q32",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Gergin bir sessizliği bozan bu metalik tost makinesi yay sesi hangi iki karakterin karşılaşmasında duyulur?",
+    "question_en": "During the encounter between which two characters does this metallic toaster spring pop break the tense silence?",
+    "options_tr": [
+      "Jules ve Ringo",
+      "Vincent ve Mia",
+      "Marsellus ve Zed",
+      "Butch ve Vincent"
+    ],
+    "options_en": [
+      "Jules and Ringo",
+      "Vincent and Mia",
+      "Marsellus and Zed",
+      "Butch and Vincent"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Butch dairesine döndüğünde mutfaktaki tost makinesi tam banyodan çıkan Vincent'la göz göze geldiği anda atar.",
+    "explanation_en": "When Butch sneaks back into his apartment, the toaster pops at the exact moment he locks eyes with Vincent exiting the bathroom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_005_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio SFX: quiet room tone followed by a sharp, sudden metallic pop of a spring-loaded kitchen toaster."
+  },
+  {
+    "id": "movie_005_q33",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Marsellus Wallace'ın gizemli çantasını açmak için girilen üç haneli şifre nedir?",
+    "question_en": "What is the three-digit combination code used to open Marsellus Wallace's mysterious briefcase?",
+    "options_tr": [
+      "666",
+      "777",
+      "007",
+      "420"
+    ],
+    "options_en": [
+      "666",
+      "777",
+      "007",
+      "420"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Vincent, Brett'in dairesinde çantayı açarken kilidin şifresini '666' olarak ayarlar.",
+    "explanation_en": "When Vincent opens the briefcase in Brett's apartment, he dials in the combination '666'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q34",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Mia Wallace'ın beş kadın gizli ajandan oluşan bir ekibi canlandırdığı başarısız televizyon pilot bölümünün adı nedir?",
+    "question_en": "What is the name of the failed television pilot Mia Wallace starred in about a five-woman secret agent squad?",
+    "options_tr": [
+      "Viper Squad",
+      "Fox Force Five",
+      "Deadly Five",
+      "Ketchup Angels"
+    ],
+    "options_en": [
+      "Viper Squad",
+      "Fox Force Five",
+      "Deadly Five",
+      "Ketchup Angels"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mia, 'Fox Force Five' adlı pilot bölümde bıçak uzmanı Raven McCoy karakterini canlandırdığını Vincent'a anlatır.",
+    "explanation_en": "Mia tells Vincent she played knife expert Raven McCoy in the unsold TV pilot 'Fox Force Five'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q35",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Butch Coolidge'in şike yapmayı reddedip ringde öldürdüğü rakip boksörün adı nedir?",
+    "question_en": "What is the name of the opposing boxer whom Butch Coolidge kills in the ring after refusing to throw the fight?",
+    "options_tr": [
+      "Maynard Wilson",
+      "Marvin Coolidge",
+      "Floyd Wilson",
+      "Brett Wilson"
+    ],
+    "options_en": [
+      "Maynard Wilson",
+      "Marvin Coolidge",
+      "Floyd Wilson",
+      "Brett Wilson"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Radyo haberlerinde Butch'un rakibi Floyd Wilson'ın maç sırasında aldığı darbeler sonucu hayatını kaybettiği duyurulur.",
+    "explanation_en": "A radio broadcast reveals that Butch's opponent, Floyd Wilson, died from the beating he suffered in the ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q36",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Butch'u boks arenasından alıp motele götüren Kolombiyalı taksi şoförünün adı nedir?",
+    "question_en": "What is the name of the Colombian taxi driver who drives Butch away from the boxing arena?",
+    "options_tr": [
+      "Fabienne Moreau",
+      "Yolanda Vega",
+      "Raquel Wolfe",
+      "Esmeralda Villalobos"
+    ],
+    "options_en": [
+      "Fabienne Moreau",
+      "Yolanda Vega",
+      "Raquel Wolfe",
+      "Esmeralda Villalobos"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Angela Jones'un canlandırdığı Esmeralda Villalobos, Butch'a bir insanı öldürmenin nasıl bir his olduğunu sorar.",
+    "explanation_en": "Played by Angela Jones, Esmeralda Villalobos drives Butch away and asks him what it feels like to kill a man.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q37",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Jules Winnfield'ın hedeflerini infaz etmeden önce ezbere okuduğu ayet hangi bölüm ve ayet numarasıyla anılır?",
+    "question_en": "Which Bible book and verse number does Jules Winnfield cite before executing his targets?",
+    "options_tr": [
+      "Hezekiel 25:17",
+      "İşaya 14:12",
+      "Vahiy 6:8",
+      "Mezmurlar 23:4"
+    ],
+    "options_en": [
+      "Ezekiel 25:17",
+      "Isaiah 14:12",
+      "Revelation 6:8",
+      "Psalm 23:4"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jules, film boyunca 'Ezekiel 25:17' (Hezekiel 25:17) olarak tanıttığı ikonik pasajı okur ve lokantada bunun anlamını sorgular.",
+    "explanation_en": "Jules repeatedly cites 'Ezekiel 25:17' as his signature passage and later reflects on its true meaning in the diner.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q38",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Butch'un Fabienne ile şehirden kaçmak için rehin dükkanının önünden aldığı bu özel chopper motosiklet kime aitti?",
+    "question_en": "Who owned this custom chopper motorcycle that Butch takes from outside the pawn shop to flee town with Fabienne?",
+    "options_tr": [
+      "Maynard",
+      "Zed",
+      "Marsellus Wallace",
+      "Vincent Vega"
+    ],
+    "options_en": [
+      "Maynard",
+      "Zed",
+      "Marsellus Wallace",
+      "Vincent Vega"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Butch, Fabienne'e bunun bir motosiklet değil bir 'chopper' olduğunu söyler ve 'Zed öldü bebeğim, Zed öldü' yanıtını verir.",
+    "explanation_en": "Butch tells Fabienne it's not a motorcycle, it's a chopper—and when she asks who Zed is, he replies, 'Zed's dead, baby. Zed's dead.'",
+    "imageAsset": "assets/images/questions/movie_005_q38.png",
+    "visualPrompt_en": "A sleek custom silver and black American chopper motorcycle with extended chrome forks parked outside a sunlit retro motel, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_005_q39",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Kolombiya aksanlı bu yumuşak ve meraklı kadın sesi, taksisine binen Butch'la konuşan hangi karaktere aittir?",
+    "question_en": "Which character speaks in this soft, curious Colombian-accented voice while driving Butch in her cab?",
+    "options_tr": [
+      "Fabienne",
+      "Jody",
+      "Esmeralda Villalobos",
+      "Yolanda"
+    ],
+    "options_en": [
+      "Fabienne",
+      "Jody",
+      "Esmeralda Villalobos",
+      "Yolanda"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Taksi şoförü Esmeralda Villalobos, radyodan boksörün öldüğünü duyunca Butch'a birini öldürmenin nasıl bir his olduğunu sorar.",
+    "explanation_en": "Cab driver Esmeralda Villalobos hears on the radio that the opponent died and asks Butch what it feels like to kill a man.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_005_q39.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voice acting: soft, intrigued female voice with a gentle Colombian accent asking a quiet question over subtle city night cab ambiance."
+  },
+  {
+    "id": "movie_005_q40",
+    "showId": "movie_005",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Motel önünde gürleyerek çalışan bu V-twin chopper motor sesi hangi iki karakterin şehirden ayrılışını simgeler?",
+    "question_en": "Which two characters' departure from town is marked by this deep V-twin chopper engine revving outside a motel?",
+    "options_tr": [
+      "Vincent ve Mia",
+      "Jules ve Vincent",
+      "Ringo ve Yolanda",
+      "Butch ve Fabienne"
+    ],
+    "options_en": [
+      "Vincent and Mia",
+      "Jules and Vincent",
+      "Ringo and Yolanda",
+      "Butch and Fabienne"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Butch ve Fabienne, Zed'in chopper motosikletine atlayıp motelden uzaklaşarak Los Angeles'tan ayrılırlar.",
+    "explanation_en": "Butch and Fabienne ride off from the motel on Zed's chopper, leaving Los Angeles behind for good.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_005_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio SFX: deep, throaty V-twin custom chopper motorcycle engine starting up and revving smoothly as it pulls away."
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_035_q01",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Gladiator (Gladyatör, 2000) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Gladiator (2000)?",
+    "options_tr": [
+      "Ridley Scott",
+      "James Cameron",
+      "Mel Gibson",
+      "Steven Spielberg"
+    ],
+    "options_en": [
+      "Ridley Scott",
+      "James Cameron",
+      "Mel Gibson",
+      "Steven Spielberg"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gladiator, Ridley Scott tarafından yönetilmiştir.",
+    "explanation_en": "Gladiator was directed by Ridley Scott.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q02",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Romalı general Maximus Decimus Meridius karakterini kim canlandırmıştır?",
+    "question_en": "Who portrayed Roman general Maximus Decimus Meridius in Gladiator?",
+    "options_tr": [
+      "Joaquin Phoenix",
+      "Russell Crowe",
+      "Oliver Reed",
+      "Djimon Hounsou"
+    ],
+    "options_en": [
+      "Joaquin Phoenix",
+      "Russell Crowe",
+      "Oliver Reed",
+      "Djimon Hounsou"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Russell Crowe, Maximus rolüyle En İyi Erkek Oyuncu Oscar'ını kazanmıştır.",
+    "explanation_en": "Russell Crowe portrayed Maximus and won the Academy Award for Best Actor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q03",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kendi babasını öldürüp tahta geçen İmparator Commodus'u kim canlandırmaktadır?",
+    "question_en": "Who plays Emperor Commodus, who assassinates his father to seize the throne?",
+    "options_tr": [
+      "Russell Crowe",
+      "Richard Harris",
+      "Joaquin Phoenix",
+      "Derek Jacobi"
+    ],
+    "options_en": [
+      "Russell Crowe",
+      "Richard Harris",
+      "Joaquin Phoenix",
+      "Derek Jacobi"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Commodus karakterini Joaquin Phoenix canlandırmıştır.",
+    "explanation_en": "Commodus is played by Joaquin Phoenix.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q04",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Maximus'un arenadaki ilk zaferinin ardından kılıcını atıp kalabalığa dönerek haykırdığı ünlü replik nedir?",
+    "question_en": "What famous line does Maximus shout to the crowd after throwing his sword in the arena?",
+    "options_tr": [
+      "'Strength and Honor!'",
+      "'For Rome!'",
+      "'My name is Maximus!'",
+      "'Are you not entertained?!'"
+    ],
+    "options_en": [
+      "'Strength and Honor!'",
+      "'For Rome!'",
+      "'My name is Maximus!'",
+      "'Are you not entertained?!'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Maximus'un 'Are you not entertained?!' ('Eğlenmediniz mi?!') haykırışı sinema tarihinin en viral repliklerindendir.",
+    "explanation_en": "Maximus shouts, 'Are you not entertained?!' after defeating his opponents.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q05",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Gladiator filminin unutulmaz müziklerini kimler bestelemiştir?",
+    "question_en": "Who composed the music for Gladiator (2000)?",
+    "options_tr": [
+      "Hans Zimmer ve Lisa Gerrard",
+      "John Williams ve Yo-Yo Ma",
+      "James Horner ve Enya",
+      "Howard Shore ve Annie Lennox"
+    ],
+    "options_en": [
+      "Hans Zimmer and Lisa Gerrard",
+      "John Williams and Yo-Yo Ma",
+      "James Horner and Enya",
+      "Howard Shore and Annie Lennox"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin müzikleri Hans Zimmer ve Lisa Gerrard tarafından bestelenmiştir.",
+    "explanation_en": "The music was composed by Hans Zimmer and Lisa Gerrard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q06",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Gladiator kaç Akademi Ödülü (Oscar) kazanmıştır?",
+    "question_en": "How many Academy Awards did Gladiator win?",
+    "options_tr": [
+      "2",
+      "5",
+      "3",
+      "7"
+    ],
+    "options_en": [
+      "2",
+      "5",
+      "3",
+      "7"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gladiator, En İyi Film ve En İyi Erkek Oyuncu dahil toplam 5 Oscar kazanmıştır.",
+    "explanation_en": "Gladiator won five Academy Awards, including Best Picture and Best Actor for Russell Crowe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q07",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Maximus'un kendisini satın alan ve eğiten gladyatör ustası Proximo'yu kim canlandırmıştır?",
+    "question_en": "Who played gladiator trainer Proximo?",
+    "options_tr": [
+      "Richard Harris",
+      "Derek Jacobi",
+      "Oliver Reed",
+      "Djimon Hounsou"
+    ],
+    "options_en": [
+      "Richard Harris",
+      "Derek Jacobi",
+      "Oliver Reed",
+      "Djimon Hounsou"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Proximo karakterini Oliver Reed canlandırmıştır.",
+    "explanation_en": "Proximo was portrayed by Oliver Reed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q08",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yaşlı İmparator Marcus Aurelius'u kim oynamıştır?",
+    "question_en": "Who played Emperor Marcus Aurelius?",
+    "options_tr": [
+      "Oliver Reed",
+      "Ian McKellen",
+      "Derek Jacobi",
+      "Richard Harris"
+    ],
+    "options_en": [
+      "Oliver Reed",
+      "Ian McKellen",
+      "Derek Jacobi",
+      "Richard Harris"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Marcus Aurelius rolünü Richard Harris oynamıştır.",
+    "explanation_en": "Emperor Marcus Aurelius was played by Richard Harris.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q09",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Maximus'un eski sevgilisi ve Commodus'un kız kardeşi Lucilla'yı kim canlandırmaktadır?",
+    "question_en": "Who plays Lucilla, Commodus' sister and Maximus' former lover?",
+    "options_tr": [
+      "Connie Nielsen",
+      "Cate Blanchett",
+      "Monica Bellucci",
+      "Rachel Weisz"
+    ],
+    "options_en": [
+      "Connie Nielsen",
+      "Cate Blanchett",
+      "Monica Bellucci",
+      "Rachel Weisz"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lucilla karakterini Connie Nielsen canlandırmıştır.",
+    "explanation_en": "Lucilla is portrayed by Connie Nielsen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q10",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Maximus'un Kolezyum'da miğferini çıkarıp Commodus'a kendini tanıttığı ünlü tiradı nasıl başlar?",
+    "question_en": "How does Maximus' famous speech begin when he removes his helmet before Commodus?",
+    "options_tr": [
+      "'I am the Spaniard'",
+      "'My name is Maximus Decimus Meridius...'",
+      "'You killed my father'",
+      "'Rome will fall'"
+    ],
+    "options_en": [
+      "'I am the Spaniard'",
+      "'My name is Maximus Decimus Meridius...'",
+      "'You killed my father'",
+      "'Rome will fall'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tiradı 'My name is Maximus Decimus Meridius, commander of the Armies of the North...' sözleriyle başlar.",
+    "explanation_en": "His speech begins, 'My name is Maximus Decimus Meridius...'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q11",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marcus Aurelius, oğlu Commodus yerine neden Maximus'u naip (regent) olarak seçmek ister?",
+    "question_en": "Why does Marcus Aurelius wish Maximus to succeed him as regent instead of Commodus?",
+    "options_tr": [
+      "Maximus kendi öz oğlu olduğu için",
+      "Commodus savaştan kaçtığı için",
+      "Commodus'u yönetmeye uygun görmediği ve Roma Cumhuriyeti'ni yeniden kurmak istediği için",
+      "Senato öyle istediği için"
+    ],
+    "options_en": [
+      "Maximus is his biological son",
+      "Commodus fled from battle",
+      "He deems Commodus unfit to rule and wants Maximus to restore the Roman Republic",
+      "The Senate demanded it"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Marcus Aurelius, Commodus'un yönetmeye uygun olmadığını söyler ve Maximus'un Roma Cumhuriyeti'ni yeniden kurmasını ister.",
+    "explanation_en": "Marcus Aurelius tells Maximus that Commodus is unfit to rule and wishes Maximus to restore the Roman Republic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q12",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus arenada dövüşürken kazandığı lakap nedir?",
+    "question_en": "What nickname does Maximus earn while fighting in the gladiator tournaments?",
+    "options_tr": [
+      "Kartacalı (The Carthaginian)",
+      "Merhametli (The Merciful)",
+      "Kuzeyli (The Northerner)",
+      "İspanyol (The Spaniard)"
+    ],
+    "options_en": [
+      "The Carthaginian",
+      "The Merciful",
+      "The Northerner",
+      "The Spaniard"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Maximus arenada 'İspanyol' (The Spaniard) lakabını alır.",
+    "explanation_en": "Maximus earns the nickname 'the Spaniard.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q13",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus'un dostluk kurduğu Kartacalı gladyatör arkadaşı Juba'yı kim canlandırmıştır?",
+    "question_en": "Who played Juba, Maximus' gladiator friend from Carthage?",
+    "options_tr": [
+      "Djimon Hounsou",
+      "Chiwetel Ejiofor",
+      "Idris Elba",
+      "Forest Whitaker"
+    ],
+    "options_en": [
+      "Djimon Hounsou",
+      "Chiwetel Ejiofor",
+      "Idris Elba",
+      "Forest Whitaker"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Juba karakterini Djimon Hounsou canlandırmıştır.",
+    "explanation_en": "Juba was played by Djimon Hounsou.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q14",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Proximo'nun geçmişte özgürlüğünü kimden aldığı ortaya çıkar?",
+    "question_en": "Who freed Proximo when he was a gladiator?",
+    "options_tr": [
+      "Commodus",
+      "Marcus Aurelius",
+      "Julius Caesar",
+      "Senatör Gracchus"
+    ],
+    "options_en": [
+      "Commodus",
+      "Marcus Aurelius",
+      "Julius Caesar",
+      "Senator Gracchus"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Proximo, bir zamanlar Marcus Aurelius tarafından özgür bırakılmış bir gladyatör olduğunu açıklar.",
+    "explanation_en": "Proximo reveals he was once a gladiator who was freed by Marcus Aurelius.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q15",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus, Kolezyum'daki ilk dövüşünde hangi tarihi savaşın yeniden canlandırmasında Kartacalı olarak savaşır?",
+    "question_en": "In his Colosseum debut, Maximus fights as a Carthaginian in a re-enactment of which historical battle?",
+    "options_tr": [
+      "Cannae Savaşı",
+      "Aktium Savaşı",
+      "Zama Savaşı (Battle of Zama)",
+      "Teutoburg Ormanı Savaşı"
+    ],
+    "options_en": [
+      "Battle of Cannae",
+      "Battle of Actium",
+      "Battle of Zama",
+      "Battle of Teutoburg Forest"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Maximus, Kartacalıların Roma'ya karşı savaştığı Zama Savaşı'nın canlandırmasında dövüşür.",
+    "explanation_en": "Maximus debuts in a re-enactment of the Battle of Zama.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q16",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Commodus'un Maximus ile dövüşmesi için ayarladığı yenilmez Galyalı gladyatör kimdir?",
+    "question_en": "Who is the undefeated gladiator from Gaul whom Commodus sets against Maximus (alongside tigers)?",
+    "options_tr": [
+      "Hagen",
+      "Spartacus",
+      "Quintus",
+      "Galyalı Tigris (Tigris of Gaul)"
+    ],
+    "options_en": [
+      "Hagen",
+      "Spartacus",
+      "Quintus",
+      "Tigris of Gaul"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Commodus, Maximus'u Galyalı Tigris ve kaplanlarla karşı karşıya getirir; Maximus Tigris'i yener ama canını bağışlar.",
+    "explanation_en": "Commodus arranges a duel between Maximus and Tigris of Gaul; Maximus prevails and spares his life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q17",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus, Galyalı Tigris'in canını bağışladığında kalabalık ona ne diye tezahürat yapar?",
+    "question_en": "What does the crowd chant when Maximus spares Tigris of Gaul?",
+    "options_tr": [
+      "'Merhametli Maximus!' ('Maximus the Merciful')",
+      "'Yaşa İspanyol!'",
+      "'Ölüm Commodus'a!'",
+      "'Roma'nın Kralı!'"
+    ],
+    "options_en": [
+      "'Maximus the Merciful'",
+      "'Long live the Spaniard!'",
+      "'Death to Commodus!'",
+      "'King of Rome!'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kalabalık 'Maximus the Merciful' (Merhametli Maximus) diyerek tezahürat yapar.",
+    "explanation_en": "In response, the crowd chants 'Maximus the Merciful.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q18",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Commodus, final düellosunda avantaj sağlamak için maçtan önce Maximus'a ne yapar?",
+    "question_en": "What does Commodus do to Maximus before their Colosseum duel to gain an advantage?",
+    "options_tr": [
+      "Zehirli içki içirir",
+      "Onu bıçaklar (stabs him)",
+      "Kılıcını kırar",
+      "Zırhını alır"
+    ],
+    "options_en": [
+      "Poisons his drink",
+      "Stabs him before the match",
+      "Breaks his sword",
+      "Takes his armor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Commodus, maçtan önce Maximus'u bıçaklayarak yaralar ancak yarasına rağmen Maximus onu yener ve öldürür.",
+    "explanation_en": "Commodus stabs him before the match to gain an advantage, yet Maximus still overpowers and kills him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q19",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Juba, Kolezyum'a giderek Maximus'un öldüğü yere ne gömer?",
+    "question_en": "What does Juba bury at the spot in the Colosseum where Maximus died?",
+    "options_tr": [
+      "Maximus'un kılıcını",
+      "Bir kese altın",
+      "Maximus'un eşi ve oğlunun küçük figürlerini (figurines)",
+      "Marcus Aurelius'un yüzüğünü"
+    ],
+    "options_en": [
+      "Maximus's sword",
+      "A pouch of gold",
+      "Figurines of Maximus's wife and son",
+      "Marcus Aurelius's ring"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "O gece Juba Kolezyum'a gider ve Maximus'un eşi ile oğlunun figürlerini toprağa gömer.",
+    "explanation_en": "That night, Juba visits the Colosseum and buries figurines of Maximus' wife and son.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q20",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Proximo'yu oynayan Oliver Reed tüm sahnelerini tamamlayamadan kalp krizinden vefat edince yapım ekibi kalan sahneleri nasıl tamamladı?",
+    "question_en": "How did the filmmakers complete Proximo's remaining scenes after Oliver Reed died of a heart attack on May 2?",
+    "options_tr": [
+      "Başka bir oyuncuyla baştan çektiler",
+      "Sadece ses kaydı kullandılar",
+      "Karakteri tamamen sildiler",
+      "Bir dublör kullanıp post-prodüksiyonda Reed'in yüzünü dijital olarak dublörün vücuduna yerleştirdiler"
+    ],
+    "options_en": [
+      "Reshot with a new actor",
+      "Used only audio",
+      "Deleted the character completely",
+      "Used a body double and digitally attached Reed's face in post-production"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Senaryo Proximo'nun ölümü eklenecek şekilde değiştirildi ve bir dublörün vücuduna dijital olarak Oliver Reed'in yüzü eklendi. Film Reed'e ithaf edilmiştir.",
+    "explanation_en": "A body double was used and Reed's face was digitally attached in post-production; the film is dedicated to Reed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q21",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Joaquin Phoenix'in sette doğaçlama (ad-lib) olarak söylediği ünlü Commodus repliği hangisidir?",
+    "question_en": "Which Commodus line was ad-libbed on the spot by Joaquin Phoenix?",
+    "options_tr": [
+      "'Am I not merciful?'",
+      "'Kill him!'",
+      "'I am the Emperor!'",
+      "'Busy little bee'"
+    ],
+    "options_en": [
+      "'Am I not merciful?'",
+      "'Kill him!'",
+      "'I am the Emperor!'",
+      "'Busy little bee'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Commodus'un 'Am I not merciful?' ('Merhametli değil miyim?') repliği Joaquin Phoenix tarafından doğaçlama söylenmiştir.",
+    "explanation_en": "Commodus' line 'Am I not merciful?' was ad-libbed by Joaquin Phoenix.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q22",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Russell Crowe'un türettiği 'Strength and Honor' (Güç ve Onur) sloganı neyden uyarlanmıştır?",
+    "question_en": "What was Russell Crowe's invented phrase 'Strength and Honor' modified from?",
+    "options_tr": [
+      "Roma Senatosu yasalarından",
+      "Crowe'un lisesinin Latince sloganı 'Veritate et Virtute'den (Hakikat ve Erdem)",
+      "Shakespeare'in Julius Caesar oyunundan",
+      "Marcus Aurelius'un kitabından"
+    ],
+    "options_en": [
+      "Roman Senate laws",
+      "The Latin motto of Crowe's high school, 'Veritate et Virtute' (Truth and Virtue)",
+      "Shakespeare's Julius Caesar",
+      "Marcus Aurelius's Meditations"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Crowe bu ifadeyi lisesinin Latince sloganı 'Veritate et Virtute'den (Hakikat ve Erdem) uyarlamıştır.",
+    "explanation_en": "Crowe invented 'Strength and Honor' as a modified version of his high school's Latin motto, 'Veritate et Virtute.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q23",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus, ölmek üzereyken son nefesinde nelerin yapılmasını ister?",
+    "question_en": "What does Maximus ask for just before succumbing to his injuries?",
+    "options_tr": [
+      "İmparator olarak gömülmeyi",
+      "Commodus'un heykelinin dikilmesini",
+      "Siyasi reformlar, gladyatör müttefiklerinin özgürlüğü ve Senatör Gracchus'un görevine iadesini",
+      "İspanya'ya dönmeyi"
+    ],
+    "options_en": [
+      "To be buried as emperor",
+      "A statue of Commodus",
+      "Political reforms, the emancipation of his gladiator allies, and the reinstatement of Gracchus as senator",
+      "To return to Spain"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Maximus siyasi reformlar, gladyatör arkadaşlarının özgür bırakılması ve Gracchus'un senatörlüğe iadesini ister.",
+    "explanation_en": "Maximus asks for political reforms, the emancipation of his gladiator allies, and the reinstatement of Gracchus as a senator.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q24",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gladiator'ın 2024 yılında vizyona giren devam filminin adı nedir?",
+    "question_en": "What is the title of Gladiator's 2024 sequel?",
+    "options_tr": [
+      "Gladiator: Rise of Rome",
+      "Empire of Blood",
+      "Maximus",
+      "Gladiator II"
+    ],
+    "options_en": [
+      "Gladiator: Rise of Rome",
+      "Empire of Blood",
+      "Maximus",
+      "Gladiator II"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Devam filmi 'Gladiator II', 2024 yılında vizyona girmiştir.",
+    "explanation_en": "A sequel, 'Gladiator II,' was released in 2024.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q25",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gladiator'ın bütçesi ve dünya genelindeki gişe hasılatı ne kadardır?",
+    "question_en": "What were Gladiator's budget and worldwide box office gross?",
+    "options_tr": [
+      "103 milyon dolar bütçe, 466 milyon dolar hasılat",
+      "50 milyon dolar bütçe, 200 milyon dolar hasılat",
+      "150 milyon dolar bütçe, 700 milyon dolar hasılat",
+      "80 milyon dolar bütçe, 310 milyon dolar hasılat"
+    ],
+    "options_en": [
+      "$103 million budget, $466 million gross",
+      "$50 million budget, $200 million gross",
+      "$150 million budget, $700 million gross",
+      "$80 million budget, $310 million gross"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "103 milyon dolar bütçeli film dünya çapında 466 milyon dolar gişe hasılatı yapmıştır.",
+    "explanation_en": "On a $103 million budget, Gladiator grossed $466 million worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q26",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin süresi kaç dakikadır?",
+    "question_en": "What is the theatrical running time of Gladiator (2000)?",
+    "options_tr": [
+      "125 dakika",
+      "155 dakika",
+      "178 dakika",
+      "139 dakika"
+    ],
+    "options_en": [
+      "125 minutes",
+      "155 minutes",
+      "178 minutes",
+      "139 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin süresi 155 dakikadır.",
+    "explanation_en": "The running time of Gladiator is 155 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q27",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus'un ölüm anında gözünde canlanan ve filmin en çok paylaşılan görsel sahnelerinden biri olan hayal nedir?",
+    "question_en": "What does Maximus envision as he dies?",
+    "options_tr": [
+      "Roma'nın yanmasını",
+      "Yeni bir ordu kurmayı",
+      "Buğday tarlasında (afterlife) eşi ve oğluyla yeniden kavuşmayı",
+      "Senato'da konuşma yapmayı"
+    ],
+    "options_en": [
+      "Rome burning",
+      "Raising a new army",
+      "Reuniting with his wife and son in the afterlife (wheat field)",
+      "Speaking in the Senate"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Maximus ölürken buğday tarlasında eşi ve oğluyla kavuştuğunu hayal eder.",
+    "explanation_en": "As he dies, Maximus envisions reuniting with his wife and son in the afterlife.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q28",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gladiator'ın kurgucusu ve görüntü yönetmeni kimlerdir?",
+    "question_en": "Who were the cinematographer and editor of Gladiator (2000)?",
+    "options_tr": [
+      "Robert Richardson ve Thelma Schoonmaker",
+      "Roger Deakins ve Lee Smith",
+      "Wally Pfister ve Tom Cross",
+      "John Mathieson ve Pietro Scalia"
+    ],
+    "options_en": [
+      "Robert Richardson and Thelma Schoonmaker",
+      "Roger Deakins and Lee Smith",
+      "Wally Pfister and Tom Cross",
+      "John Mathieson and Pietro Scalia"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Görüntü yönetmeni John Mathieson, kurgucusu ise Pietro Scalia'dır.",
+    "explanation_en": "The cinematography was by John Mathieson and the editing by Pietro Scalia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q29",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin açılışındaki Roma ordusunun zaferi hangi yılda ve nerede gerçekleşmektedir?",
+    "question_en": "In what year and near where does the opening Roman victory against Germanic tribes take place?",
+    "options_tr": [
+      "MS 180, Vindobona yakınlarında",
+      "MÖ 44, Galya'da",
+      "MS 100, Kartaca'da",
+      "MS 210, Britanya'da"
+    ],
+    "options_en": [
+      "180 AD, near Vindobona",
+      "44 BC, in Gaul",
+      "100 AD, in Carthage",
+      "210 AD, in Britain"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film MS 180 yılında Vindobona yakınlarında Germen kabilelerine karşı kazanılan zaferle başlar.",
+    "explanation_en": "In 180 AD, Maximus leads the Roman army to victory against Germanic tribes near Vindobona.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q30",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Proximo, Maximus'u köle tüccarlarından hangi Kuzey Afrika şehrinde (eyaletinde) satın alır?",
+    "question_en": "Where do slave traders take Maximus and sell him to Proximo?",
+    "options_tr": [
+      "İskenderiye",
+      "Zuccabar",
+      "Kartaca",
+      "Tunus"
+    ],
+    "options_en": [
+      "Alexandria",
+      "Zuccabar",
+      "Carthage",
+      "Tunis"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Köle tüccarları yaralı Maximus'u Zuccabar'a götürüp Proximo'ya satarlar.",
+    "explanation_en": "Slave traders take him to Zuccabar and sell him to Proximo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q31",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gladiator'ın senaryosunu yazan üç isim kimdir?",
+    "question_en": "Who wrote the screenplay for Gladiator (2000)?",
+    "options_tr": [
+      "Christopher Nolan ve Jonathan Nolan",
+      "Ridley Scott ve Russell Crowe",
+      "David Franzoni, John Logan ve William Nicholson",
+      "Eric Roth ve Aaron Sorkin"
+    ],
+    "options_en": [
+      "Christopher Nolan and Jonathan Nolan",
+      "Ridley Scott and Russell Crowe",
+      "David Franzoni, John Logan, and William Nicholson",
+      "Eric Roth and Aaron Sorkin"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hikayesi David Franzoni'ye ait olan filmin senaryosunu David Franzoni, John Logan ve William Nicholson yazmıştır.",
+    "explanation_en": "The screenplay was written by David Franzoni, John Logan, and William Nicholson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q32",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus'un İspanya'daki evi hangi antik bölge/şehir yakınlarındadır?",
+    "question_en": "Near which place is Maximus's home in Spain located?",
+    "options_tr": [
+      "Kartaca",
+      "Zuccabar",
+      "Vindobona",
+      "Turgalium"
+    ],
+    "options_en": [
+      "Carthage",
+      "Zuccabar",
+      "Vindobona",
+      "Turgalium"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Maximus yaralı halde Turgalium yakınlarındaki evine döner ancak eşini ve oğlunu öldürülmüş bulur.",
+    "explanation_en": "Wounded, Maximus rides for his home near Turgalium, where he finds his wife and son murdered.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q33",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus'un Germen kökenli gladyatör arkadaşı kimdir?",
+    "question_en": "Who is the gladiator from Germania whom Maximus befriends alongside Juba?",
+    "options_tr": [
+      "Hagen",
+      "Tigris",
+      "Quintus",
+      "Cassius"
+    ],
+    "options_en": [
+      "Hagen",
+      "Tigris",
+      "Quintus",
+      "Cassius"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Maximus, Kartacalı Juba ve Germenyalı Hagen ile dostluk kurar.",
+    "explanation_en": "Maximus befriends Juba, a gladiator from Carthage, and Hagen, a gladiator from Germania.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q34",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus'u tutuklayan Praetorian Muhafızları'nın başındaki komutan kimdir?",
+    "question_en": "Who leads the Praetorian Guards who arrest Maximus after Marcus Aurelius's death?",
+    "options_tr": [
+      "Gracchus",
+      "Quintus",
+      "Falco",
+      "Lucius"
+    ],
+    "options_en": [
+      "Gracchus",
+      "Quintus",
+      "Falco",
+      "Lucius"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Maximus, Commodus'a sadakat yemini etmeyi reddedince Quintus komutasındaki Praetorian Muhafızları tarafından tutuklanır.",
+    "explanation_en": "Maximus is arrested by Praetorian Guards led by Quintus.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q35",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Proximo, Maximus'a özgürlüğünü kazanması için arenada nasıl bir tavsiye verir?",
+    "question_en": "What advice does Proximo give Maximus on how to gain his freedom?",
+    "options_tr": [
+      "'Rakiplerini hemen öldür'",
+      "'İmparatora yalvar'",
+      "'Kalabalığı kazan (win the crowd)'",
+      "'Kaçış tüneli kaz'"
+    ],
+    "options_en": [
+      "'Kill opponents quickly'",
+      "'Beg the Emperor'",
+      "'Win the crowd'",
+      "'Dig an escape tunnel'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Proximo, Maximus'a 'Kalabalığı kazan, o zaman özgürlüğünü kazanırsın' tavsiyesini verir.",
+    "explanation_en": "Proximo advises Maximus to 'win the crowd' to gain his freedom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q36",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lucilla'nın oğlunun (Commodus'un yeğeninin) adı nedir?",
+    "question_en": "What is the name of Lucilla's son?",
+    "options_tr": [
+      "Maximus",
+      "Gaius",
+      "Tiberius",
+      "Lucius"
+    ],
+    "options_en": [
+      "Maximus",
+      "Gaius",
+      "Tiberius",
+      "Lucius"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lucilla, genç Lucius'un annesidir.",
+    "explanation_en": "Lucilla is the mother of Lucius.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q37",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gladiator'ın diğer önemli oyuncuları arasında Senatör Gracchus'u kim canlandırmıştır?",
+    "question_en": "Which acclaimed British actor portrayed Senator Gracchus in Gladiator?",
+    "options_tr": [
+      "Derek Jacobi",
+      "Ian Holm",
+      "Anthony Hopkins",
+      "Michael Gambon"
+    ],
+    "options_en": [
+      "Derek Jacobi",
+      "Ian Holm",
+      "Anthony Hopkins",
+      "Michael Gambon"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Senatör Gracchus'u Derek Jacobi canlandırmıştır.",
+    "explanation_en": "Derek Jacobi starred as Senator Gracchus.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q38",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus'un arenada söylediği ve Türkçe çevirisi de çok paylaşılan meşhur sözü nedir?",
+    "question_en": "What famous philosophical line by Maximus translates to 'Bu hayatta yaptıklarımız sonsuzlukta yankılanır'?",
+    "options_tr": [
+      "'Strength and honor'",
+      "'What we do in life echoes in eternity'",
+      "'Win the crowd'",
+      "'Death smiles at us all'"
+    ],
+    "options_en": [
+      "'Strength and honor'",
+      "'What we do in life echoes in eternity'",
+      "'Win the crowd'",
+      "'Death smiles at us all'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Maximus'un 'What we do in life echoes in eternity' sözü filmin en ünlü alıntılarındandır.",
+    "explanation_en": "Maximus' line 'What we do in life echoes in eternity' is one of the film's most quoted lines.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q39",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gladiator'ın dünya prömiyeri 1 Mayıs 2000 tarihinde nerede yapılmıştır?",
+    "question_en": "Where did Gladiator have its world premiere on May 1, 2000?",
+    "options_tr": [
+      "Roma",
+      "Londra",
+      "Los Angeles, Kaliforniya",
+      "Cannes"
+    ],
+    "options_en": [
+      "Rome",
+      "London",
+      "Los Angeles, California",
+      "Cannes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin dünya prömiyeri 1 Mayıs 2000'de Los Angeles'ta yapılmıştır.",
+    "explanation_en": "Gladiator had its world premiere in Los Angeles, California, on May 1, 2000.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q40",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Commodus, babası Marcus Aurelius'u nasıl öldürür?",
+    "question_en": "How does Commodus become the new emperor?",
+    "options_tr": [
+      "Zehirleyerek",
+      "Babası eceliyle ölünce",
+      "Düelloda yenerek",
+      "Babasını gizlice öldürerek (boğarak / suikastla)"
+    ],
+    "options_en": [
+      "By poisoning him",
+      "After his father dies naturally",
+      "In a duel",
+      "By secretly assassinating his father"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Marcus Aurelius'un kendisini uygun görmediğini öğrenen Commodus, öfkeyle babasını gizlice öldürür.",
+    "explanation_en": "Angered by Marcus Aurelius's decision, Commodus secretly assassinates his father.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q41",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus'un Kolezyum'daki ilk maçında kullandığı kask neden yüzünü gizliyordu?",
+    "question_en": "How does Maximus disguise himself during his Colosseum debut?",
+    "options_tr": [
+      "Maskeli bir miğfer (masked helmet) takarak",
+      "Peçe takarak",
+      "Yüzünü boyayarak",
+      "Sakal bırakarak"
+    ],
+    "options_en": [
+      "Disguised in a masked helmet",
+      "Wearing a veil",
+      "Painting his face",
+      "Growing a beard"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Maximus maskeli bir miğfer takarak dövüşür, zaferin ardından Commodus'un önünde miğferini çıkarır.",
+    "explanation_en": "Disguised in a masked helmet, Maximus debuts in the arena before removing it to confront Commodus.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q42",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Commodus, Kolezyum'da Maximus'un kimliğini öğrendiğinde onu neden hemen öldüremez?",
+    "question_en": "Why is Commodus unable to kill Maximus immediately after Maximus reveals himself in the Colosseum?",
+    "options_tr": [
+      "Muhafızlar izin vermediği için",
+      "Kalabalığın Maximus'un yaşamasını istemesi nedeniyle",
+      "Kılıcı kırıldığı için",
+      "Lucilla araya girdiği için"
+    ],
+    "options_en": [
+      "Guards refuse",
+      "He is compelled by the crowd to let Maximus live",
+      "His sword breaks",
+      "Lucilla steps in"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kalabalık Maximus'un yaşaması yönünde tezahürat yapınca Commodus halkın tepkisinden çekinerek onu öldüremez.",
+    "explanation_en": "Commodus is compelled by the crowd to let Maximus live.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q43",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tigris of Gaul ile yapılan dövüşte arenaya hangi vahşi hayvanlar salınır?",
+    "question_en": "Which wild animals are set upon Maximus during his duel with Tigris of Gaul?",
+    "options_tr": [
+      "Aslanlar",
+      "Ayılar",
+      "Kaplanlar (several tigers)",
+      "Kurtlar"
+    ],
+    "options_en": [
+      "Lions",
+      "Bears",
+      "Several tigers",
+      "Wolves"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Düello sırasında arenadaki tuzak kapılardan Maximus'un üzerine birkaç kaplan salınır.",
+    "explanation_en": "Several tigers are set upon Maximus during the duel with Tigris of Gaul.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q44",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gladiator'ın yapımcıları arasında kimler yer almaktadır?",
+    "question_en": "Who produced Gladiator (2000)?",
+    "options_tr": [
+      "Joel Silver ve Gale Anne Hurd",
+      "Jerry Bruckheimer ve Ridley Scott",
+      "Steven Spielberg ve Kathleen Kennedy",
+      "Douglas Wick, David Franzoni ve Branko Lustig"
+    ],
+    "options_en": [
+      "Joel Silver and Gale Anne Hurd",
+      "Jerry Bruckheimer and Ridley Scott",
+      "Steven Spielberg and Kathleen Kennedy",
+      "Douglas Wick, David Franzoni, and Branko Lustig"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin yapımcıları Douglas Wick, David Franzoni ve Branko Lustig'dir.",
+    "explanation_en": "Gladiator was produced by Douglas Wick, David Franzoni, and Branko Lustig.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q45",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Maximus'un Roma ordusundan önce köle tüccarları tarafından yakalanıp satıldığı sıradaki mesleği neydi?",
+    "question_en": "What was Maximus's rank in the Roman army before being enslaved?",
+    "options_tr": [
+      "Roma generali (Roman general)",
+      "Senatör",
+      "Yüzbaşı",
+      "Okçu"
+    ],
+    "options_en": [
+      "Roman general",
+      "Senator",
+      "Centurion",
+      "Archer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Maximus Decimus Meridius, kuzey ordularını yöneten saygın bir Roma generaliydi.",
+    "explanation_en": "Maximus was a respected Roman general.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q46",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Commodus neden Maximus ile Kolezyum'da bizzat dövüşmeye karar verir?",
+    "question_en": "Why does Commodus challenge Maximus to a duel in the Colosseum?",
+    "options_tr": [
+      "Kaçtığını sandığı için",
+      "Halkın desteğini / onayını geri kazanmak için",
+      "Senato emrettiği için",
+      "Lucilla istediği için"
+    ],
+    "options_en": [
+      "He thinks Maximus escaped",
+      "To win back public approval",
+      "The Senate ordered it",
+      "Lucilla asked him to"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Commodus, halkın gözünde yeniden itibar ve onay kazanmak için Maximus'a meydan okur.",
+    "explanation_en": "Commodus challenges Maximus to a duel in the Colosseum to win back public approval.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q47",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus'un Kolezyum'da Commodus'a karşı kullandığı dövüş sonunda imparatora ne olur?",
+    "question_en": "What happens to Commodus in the final duel against Maximus?",
+    "options_tr": [
+      "Sürgüne gönderilir",
+      "Kaçar",
+      "Silahsız bırakılır ve Maximus tarafından öldürülür",
+      "Affedilir"
+    ],
+    "options_en": [
+      "Exiled",
+      "Escapes",
+      "Disarmed, overpowered, and killed by Maximus",
+      "Pardoned"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yaralı olmasına rağmen Maximus Commodus'u silahsız bırakıp alt eder ve öldürür.",
+    "explanation_en": "Despite his injury, Maximus disarms, overpowers, and kills Commodus.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q48",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Maximus'un ailesi kimler tarafından öldürülmüştür?",
+    "question_en": "Who murdered Maximus's wife and son?",
+    "options_tr": [
+      "Germen kabileleri",
+      "Tigris of Gaul",
+      "Köle tüccarları",
+      "Commodus'un emriyle gönderilen askerler"
+    ],
+    "options_en": [
+      "Germanic tribes",
+      "Tigris of Gaul",
+      "Slave traders",
+      "Soldiers sent on Commodus' orders"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Commodus, Maximus'un evine asker göndererek eşini ve oğlunu öldürtmüştür.",
+    "explanation_en": "Commodus had Maximus's wife and son murdered while Maximus was escaping his arrest.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q49",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ridley Scott'ın filmi Gladiator'ın görsel ve işitsel başarısı Oscar gecesinde En İyi Film ve En İyi Erkek Oyuncu dışında toplam kaç ödülle taçlanmıştır?",
+    "question_en": "Besides Best Picture and Best Actor, how many other Oscars did Gladiator win (for a total of 5)?",
+    "options_tr": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "options_en": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gladiator toplam 5 Oscar kazanmıştır (En İyi Film ve En İyi Erkek Oyuncu dahil, yani ek 3 ödül).",
+    "explanation_en": "Gladiator won five Academy Awards in total (Best Picture, Best Actor, and 3 others).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_035_q50",
+    "showId": "movie_035",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Maximus'un gladyatör olmadan önce geri dönmeyi arzuladığı memleketi neresidir?",
+    "question_en": "To which country does Maximus intend to return home after defeating the Germanic tribes?",
+    "options_tr": [
+      "Britanya",
+      "İspanya (Hispania / Turgalium)",
+      "Mısır",
+      "Yunanistan"
+    ],
+    "options_en": [
+      "Britain",
+      "Spain (near Turgalium)",
+      "Egypt",
+      "Greece"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Maximus, İspanya'daki çiftliğine ve ailesine dönmek istemektedir.",
+    "explanation_en": "Maximus intends to return to his home near Turgalium in Spain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

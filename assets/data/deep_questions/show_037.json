@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_037_q01",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "It's Always Sunny in Philadelphia dizisinde 'The Gang' (Çete) olarak bilinen beş arkadaşın işlettiği İrlanda barının adı nedir?",
+    "question_en": "What is the name of the South Philadelphia Irish bar run by 'The Gang' in It's Always Sunny in Philadelphia?",
+    "options_tr": [
+      "Paddy's Pub",
+      "MacLaren's Pub",
+      "Moe's Tavern",
+      "Cheers"
+    ],
+    "options_en": [
+      "Paddy's Pub",
+      "MacLaren's Pub",
+      "Moe's Tavern",
+      "Cheers"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Charlie, Dennis, Mac, Dee ve Frank'in tüm tuhaf planlarının merkezi Güney Philadelphia'daki Paddy's Pub'dır.",
+    "explanation_en": "Paddy's Pub in South Philadelphia is the dive bar owned and run by The Gang.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q02",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "2. sezonda kadroya Frank Reynolds rolüyle katılan ve Dennis ile Dee'nin babasını canlandıran efsanevi oyuncu kimdir?",
+    "question_en": "Which iconic actor joined the cast in Season 2 as Frank Reynolds, father of Dennis and Dee?",
+    "options_tr": [
+      "Christopher Lloyd",
+      "Danny DeVito",
+      "Kelsey Grammer",
+      "Bill Murray"
+    ],
+    "options_en": [
+      "Christopher Lloyd",
+      "Danny DeVito",
+      "Kelsey Grammer",
+      "Bill Murray"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Danny DeVito'nun 2. sezonda Frank Reynolds olarak katılması dizinin kaotik enerjisini bambaşka bir seviyeye taşıdı.",
+    "explanation_en": "Danny DeVito joined in Season 2 as Frank Reynolds, elevating the show's chaotic dynamics.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q03",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "It's Always Sunny in Philadelphia'nın yaratıcısı ve aynı zamanda Ronald 'Mac' McDonald karakterini canlandıran kişi kimdir?",
+    "question_en": "Who created It's Always Sunny in Philadelphia and also stars as Ronald 'Mac' McDonald?",
+    "options_tr": [
+      "Charlie Day",
+      "Glenn Howerton",
+      "Rob McElhenney",
+      "David Hornsby"
+    ],
+    "options_en": [
+      "Charlie Day",
+      "Glenn Howerton",
+      "Rob McElhenney",
+      "David Hornsby"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rob McElhenney diziyi yaratmış, Glenn Howerton ile geliştirmiş ve Mac karakterini canlandırmıştır.",
+    "explanation_en": "Rob McElhenney created the series, co-developed it with Glenn Howerton, and plays Mac.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q04",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin jeneriğinde çalan neşeli klasik enstrümantal parçanın adı nedir?",
+    "question_en": "What is the name of the cheerful vintage instrumental piece used as the opening theme of It's Always Sunny in Philadelphia?",
+    "options_tr": [
+      "The Entertainer",
+      "Yakety Sax",
+      "Green Onions",
+      "Temptation Sensation"
+    ],
+    "options_en": [
+      "The Entertainer",
+      "Yakety Sax",
+      "Green Onions",
+      "Temptation Sensation"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Heinz Kiessling tarafından bestelenen 'Temptation Sensation', Çetenin karanlık şakalarıyla tezat oluşturan ironik açılış müziğidir.",
+    "explanation_en": "Composed by Heinz Kiessling, 'Temptation Sensation' provides ironic cheerfulness against The Gang's dark schemes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q05",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Charlie Kelly'nin dizide en sevdiği tuhaf yemek kombinasyonu olarak bilinen 'Milk Steak'in yanında garnitür olarak ne istenir?",
+    "question_en": "What bizarre side dish does Charlie Kelly famously order alongside his 'Milk Steak'?",
+    "options_tr": [
+      "En kaliteli çiğ jöle şekerler (raw jelly beans)",
+      "Haşlanmış turşu",
+      "Kızarmış kedi maması",
+      "Reçelli patates"
+    ],
+    "options_en": [
+      "Your finest jelly beans, raw",
+      "Boiled pickles",
+      "Fried cat food",
+      "Jam-covered fries"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Charlie, 'Milk steak, boiled over hard, and your finest jelly beans, raw' diyerek dizinin en bilinen absürt repliklerinden birini söyler.",
+    "explanation_en": "Charlie famously asks for 'milk steak, boiled over hard, and a side of your finest jelly beans, raw.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q06",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kaitlin Olson'ın canlandırdığı Deandra 'Sweet Dee' Reynolds'a Çetenin geri kalanı alay etmek için sık sık hangi hayvana benzetme yapar?",
+    "question_en": "Which animal do the rest of The Gang constantly compare Deandra 'Sweet Dee' Reynolds to in order to insult her?",
+    "options_tr": [
+      "Kediye",
+      "Dev bir kuşa (devekuşu/kuş)",
+      "Foka",
+      "Sıçana"
+    ],
+    "options_en": [
+      "A cat",
+      "A giant bird (like an ostrich)",
+      "A seal",
+      "A rat"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mac, Dennis ve Charlie, Dee'nin uzun boylu ve ince yapısıyla dalga geçerek ona sürekli 'kuş' derler.",
+    "explanation_en": "The guys relentlessly mock Dee by calling her a bird.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q07",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yeşil yün çoraplı kedi patisi, Charlie Kelly'nin 5. sezonda fuara yetiştirmeye çalıştığı hangi absürt icadını simgeler?",
+    "question_en": "Which absurd Paddy's Pub product invented by Charlie Kelly in Season 5 do these little cat socks illustrate?",
+    "options_tr": [
+      "Feline Helmet (Kedi Kaskı)",
+      "Cat-apult (Kedi Fırlatıcı)",
+      "Kitten Mittens (Sessiz Kedi Eldiveni)",
+      "Meow-Mop (Kedi Paspası)"
+    ],
+    "options_en": [
+      "Feline Helmet",
+      "Cat-apult",
+      "Kitten Mittens",
+      "Meow-Mop"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Charlie 'Kediniz çok mu gürültü yapıyor? Kitten Mittens ile daha sessiz bir kedi yapıyorum!' diyerek meşhur reklam videosunu çeker.",
+    "explanation_en": "Charlie pitches 'Kitten Mittens' ('Is your cat making too much noise all the time?!') in 'Paddy's Pub: Original Kitten Mittens.'",
+    "imageAsset": "assets/images/questions/show_037_q07.png",
+    "visualPrompt_en": "Four tiny mismatched striped wool socks sized for cat paws beside a roll of duct tape on a bar counter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q08",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki süt dolu bir tabak et ve renkli jöle şekerler, Charlie Kelly'nin çevrimiçi flört profilinde en sevdiği yemek olarak yazdığı hangi ikiliyi temsil eder?",
+    "question_en": "Which iconic Charlie Kelly culinary obsession does this plate of boiled steak in milk and colorful jelly beans represent?",
+    "options_tr": [
+      "Grilled Charlie ve Turşu",
+      "Rum Ham ve Peynir",
+      "Fight Milk ve Kraker",
+      "Milk Steak ve çiğ Jelly Beans"
+    ],
+    "options_en": [
+      "Grilled Charlie and Pickles",
+      "Rum Ham and Cheese",
+      "Fight Milk and Crackers",
+      "Milk Steak and raw Jelly Beans"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Charlie çöpçatanlık profilinde en sevdiği yemeğin 'Milk Steak', hobilerinin ise 'Mıknatıslar' ve 'Küçük yeşil gulyabaniler' olduğunu yazar.",
+    "explanation_en": "Charlie's dating profile lists 'Milk Steak' as his favorite food alongside raw jelly beans.",
+    "imageAsset": "assets/images/questions/show_037_q08.png",
+    "visualPrompt_en": "White ceramic plate holding a steak submerged in white milk with colorful jelly beans scattered beside it, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q09",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Charlie'nin bodrumdaki farelerle başa çıkmak için kullandığı ve diğerlerinin ona doğum gününde yenisini yaptığı hangi 'fare sopası' sahnesini temsil eder?",
+    "question_en": "Which Charlie Kelly chore at Paddy's Pub does this audio clue represent?",
+    "options_tr": [
+      "Fare ezme sopası (Rat Stick) ile bodrumda fare avlaması",
+      "Bira fıçılarını kırması",
+      "Buzdolabını tamir etmesi",
+      "Mutfakta tabak kırması"
+    ],
+    "options_en": [
+      "Bashing rats in the basement with his 'rat stick'",
+      "Smashing beer kegs",
+      "Fixing the fridge",
+      "Breaking dishes in the kitchen"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Charlie bodrumdaki fareleri çivili sopasıyla avlar; doğum gününde ekip ona daha havalı yeni bir 'rat stick' hediye eder.",
+    "explanation_en": "Charlie's signature 'Charlie Work' includes bashing rats in the basement with his nail-studded rat stick.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_037_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated wooden club thudding heavily on a concrete basement floor."
+  },
+  {
+    "id": "show_037_q10",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Dizinin her bölüm başında siyah ekranda büyük beyaz yazıyla bölüm adının belirdiği anın hemen öncesinde ya da sonrasında duyulan bu neşeli yaylı/üflemeli jenerik müziğinin ironik işlevi nedir?",
+    "question_en": "What is the signature comedic function of the upbeat theme music playing right as each episode's title card slams onto a black screen?",
+    "options_tr": [
+      "Reklam arasına girildiğini duyurması",
+      "Karakterlerin az önce söyledikleri kendinden emin sözün tam tersi bir felaket başlığıyla çelişmesi",
+      "Bölümün müzikale dönüştüğünü göstermesi",
+      "Yeni bir karakterin barı satın alması"
+    ],
+    "options_en": [
+      "To signal a commercial break",
+      "To undercut a character's confident claim with an immediately contradictory episode title card",
+      "To introduce a musical number",
+      "To announce a new bar owner"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Örneğin Dennis'in 'Asla bağımlı olmayız' demesinin hemen ardından 'Dennis and Dee Go on Welfare' başlığının çıkması dizinin klasik şakasıdır.",
+    "explanation_en": "A character makes a bold declaration, and the upbeat music hits right as the title card reveals the exact opposite disaster.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_037_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated jaunty 1950s-style light orchestral string and flute melody."
+  },
+  {
+    "id": "show_037_q11",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dennis Reynolds'ın, tekneyle açık denize çıkardıkları kadınların korkudan hayır diyemeyeceğini savunduğu meşhur teorisinin adı nedir?",
+    "question_en": "What single-word phrase does Dennis Reynolds repeatedly use to explain why women won't say no when out on a boat in the open ocean?",
+    "options_tr": [
+      "'Çekim' ('The Attraction')",
+      "'Zorunluluk' ('The Obligation')",
+      "'İma' ('The Implication')",
+      "'Anlaşma' ('The Contract')"
+    ],
+    "options_en": [
+      "'The Attraction'",
+      "'The Obligation'",
+      "'The Implication'",
+      "'The Contract'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'The Gang Buys a Boat' bölümünde Mac dehşete düşerken Dennis 'Because of the implication' repliğini soğukkanlılıkla savunur.",
+    "explanation_en": "In 'The Gang Buys a Boat,' Dennis disturbs Mac by insisting women won't refuse him 'because of the implication.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q12",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Charlie Kelly'nin yazdığı müzikalde, geceleri odasına sızan 'Nightman'e karşı savaşan ve güneşin ustası olan kahramanın adı nedir?",
+    "question_en": "In Charlie Kelly's rock opera musical, who is the champion of the sun and master of karate who fights the 'Nightman'?",
+    "options_tr": [
+      "Green Man",
+      "Sunboy",
+      "Golden God",
+      "Dayman"
+    ],
+    "options_en": [
+      "Green Man",
+      "Sunboy",
+      "Golden God",
+      "Dayman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Dayman (ah-ah-ah), fighter of the Nightman (ah-ah-ah)' şarkısı dizinin en ikonik müzikal parçasıdır.",
+    "explanation_en": "In 'The Nightman Cometh,' 'Dayman' is the champion of the sun and master of karate and friendship for everyone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q13",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'The Gang Goes to the Jersey Shore' bölümünde Frank Reynolds'ın denize düşürüp 'Rum Ham!' diye ağladığı yiyecek nedir?",
+    "question_en": "In 'The Gang Goes to the Jersey Shore,' what soaked food item does Frank Reynolds lose into the ocean, yelling 'Rum Ham!'?",
+    "options_tr": [
+      "Romalı/rom emdirilmiş jambon (Rum Ham)",
+      "Biralı sosis",
+      "Votkalı karpuz",
+      "Viskili hindi"
+    ],
+    "options_en": [
+      "A ham soaked in rum (Rum Ham)",
+      "Beer-battered sausage",
+      "Vodka watermelon",
+      "Whiskey turkey"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Frank, sarhoş olmak için içine rom enjekte ettiği jambonu şişme bottan düşürünce 'Rum Ham! Özür dilerim Rum Ham!' diye yas tutar.",
+    "explanation_en": "Frank mourns his rum-soaked ham ('I'm sorry, Rum Ham!') after it floats away in the Atlantic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q14",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Charlie ve Mac'in bodyguard'lar için ürettiği ve içinde karga yumurtası ile votka bulunan 'Fight Milk' içeceğinin sloganı nedir?",
+    "question_en": "What is the pitch for 'Fight Milk,' the alcoholic dairy-based protein drink created by Mac and Charlie?",
+    "options_tr": [
+      "'Güneş gibi parla'",
+      "'Bodyguard'lar için, bodyguard'lar tarafından' ('For bodyguards, by bodyguards')",
+      "'Sadece şampiyonlar için'",
+      "'Karga gücüyle uç'"
+    ],
+    "options_en": [
+      "'Shine like the sun'",
+      "'For bodyguards, by bodyguards'",
+      "'For champions only'",
+      "'Fly with crow power'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İçinde karga yumurtası, süt ve votka bulunan Fight Milk'in reklamında Mac ve Charlie 'Karga gibi dövüş!' diye bağırır.",
+    "explanation_en": "Made with crow's eggs, milk, and vodka, Fight Milk is pitched 'for bodyguards, by bodyguards.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q15",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dennis Reynolds'ın kadınları kendine bağlamak için kullandığını iddia ettiği 6 adımlı manipülasyon sisteminin adı nedir?",
+    "question_en": "What is the name of the six-step seduction and manipulation system created by Dennis Reynolds?",
+    "options_tr": [
+      "G.O.L.D.E.N. Sistemi",
+      "P.A.D.D.Y. Sistemi",
+      "D.E.N.N.I.S. Sistemi",
+      "M.A.C. Sistemi"
+    ],
+    "options_en": [
+      "The G.O.L.D.E.N. System",
+      "The P.A.D.D.Y. System",
+      "The D.E.N.N.I.S. System",
+      "The M.A.C. System"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Demonstrate Value, Engage Physically, Nurture Dependence, Neglect Emotionally, Inspire Hope, Separate Entirely.",
+    "explanation_en": "D.E.N.N.I.S. stands for Demonstrate Value, Engage Physically, Nurture Dependence, Neglect Emotionally, Inspire Hope, Separate Entirely.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q16",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Paddy's Pub'ın düzenli olarak başına bela açtıkları ve her seferinde hayatı daha da kararan eski rahip karakterin lakabı nedir?",
+    "question_en": "What is the nickname of the former priest whose life repeatedly spirals downward due to his encounters with The Gang?",
+    "options_tr": [
+      "Artemis",
+      "The Waiter",
+      "Ben the Soldier",
+      "Rickety Cricket (Matthew Mara)"
+    ],
+    "options_en": [
+      "Artemis",
+      "The Waiter",
+      "Ben the Soldier",
+      "Rickety Cricket (Matthew Mara)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "David Hornsby'nin canlandırdığı Matthew Mara ('Rickety Cricket'), Dee'ye olan aşkı yüzünden rahipliği bırakıp her sezonda daha perişan hale gelir.",
+    "explanation_en": "Played by David Hornsby, former priest Matthew Mara—nicknamed Rickety Cricket—suffers escalating misfortunes whenever he crosses The Gang.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q17",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Frank Reynolds'ın, Charlie ve kendisine ait tuhaflıklar arasında 'uyuyabilmek için neden yatmadan önce kedi maması yediğini' açıkladığı sahnedeki gerekçesi nedir?",
+    "question_en": "Why do Charlie and Frank eat cat food right before bed, as Charlie explains to Dee?",
+    "options_tr": [
+      "Kedi maması, bira ve yapıştırıcı birleşince mideyi bulandırıp hızlıca uykuya daldırıyor (dışarıdaki kedileri bastırmak için)",
+      "Gece rüya görmemek için",
+      "Ucuz akşam yemeği olduğu için",
+      "Kedilerle iletişim kurmak için"
+    ],
+    "options_en": [
+      "Combining cat food, beer, and glue makes you sick enough to fall asleep despite the howling cats outside",
+      "To prevent nightmares",
+      "Because it's a cheap dinner",
+      "To bond with stray cats"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Charlie, sokaktaki elli kedinin miyavlamasından uyuyabilmek için kedi maması yiyip bira içerek kendini bayılttığını anlatır.",
+    "explanation_en": "Charlie explains to Dee that huffing glue, drinking beer, and eating cat food makes him sick enough to sleep through the alley cats.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q18",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yeşil tam vücut spandex kostümü, Charlie Kelly'nin maçlara ve sokaklara çıktığı hangi maskot kimliğini simgeler?",
+    "question_en": "Which alter-ego of Charlie Kelly does this bright green full-body spandex suit represent?",
+    "options_tr": [
+      "Dayman",
+      "Green Man",
+      "The Troll",
+      "The Aluminum Monster"
+    ],
+    "options_en": [
+      "Dayman",
+      "Green Man",
+      "The Troll",
+      "The Aluminum Monster"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Charlie, Philadelphia Eagles seçmelerinde LSD aldıktan sonra 'Green Man' kostümüyle dans etmeye başlar ve bu karakter ikonikleşir.",
+    "explanation_en": "Charlie debuts 'Green Man' during Eagles tryouts and brings back the green spandex suit for chaotic events.",
+    "imageAsset": "assets/images/questions/show_037_q18.png",
+    "visualPrompt_en": "Bright neon green full-body spandex morphsuit laid out flat beside a green Philadelphia baseball cap, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q19",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki parlak siyah karga şişesi ve yumurta, Mac ile Charlie'nin 'Bodyguard'lar için' ürettiği hangi içeceği simgeler?",
+    "question_en": "Which protein drink created by Mac and Charlie does this bottle featuring a black crow beside an egg symbolize?",
+    "options_tr": [
+      "Riot Punch",
+      "Wolf Cola",
+      "Fight Milk",
+      "Nickelschlager"
+    ],
+    "options_en": [
+      "Riot Punch",
+      "Wolf Cola",
+      "Fight Milk",
+      "Nickelschlager"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fight Milk, karga yumurtası ve votka karışımıyla üretilen sahte 'crowtein' içeceğidir.",
+    "explanation_en": "Fight Milk is their crow-egg-and-vodka 'crowtein' concoction for bodyguards.",
+    "imageAsset": "assets/images/questions/show_037_q19.png",
+    "visualPrompt_en": "Dark glass bottle with a glossy black crow silhouette icon next to a speckled egg and a small protein shaker, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q20",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı iplerle dolu mantar pano, 'Sweet Dee Has a Heart Attack' bölümünde Charlie'nin posta odasında çıldırarak hangi hayali kişiyi aradığı sahneyi simgeler?",
+    "question_en": "Which legendary post-room meltdown scene from 'Sweet Dee Has a Heart Attack' does this red-yarn conspiracy corkboard represent?",
+    "options_tr": [
+      "Dee'nin oyunculuk ajanslarını listelemesi",
+      "Mac'in Frank'in vergilerini incelemesi",
+      "Dennis'in kayıp kızını araması",
+      "Charlie'nin 'Pepe Silvia'yı araması"
+    ],
+    "options_en": [
+      "Dee listing acting agencies",
+      "Mac auditing Frank's taxes",
+      "Dennis tracking a missing date",
+      "Charlie ranting about 'Pepe Silvia' in the mailroom"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Charlie, 'Bu kutuların hepsi Pepe Silvia'ya! Ama Pepe Silvia diye biri yok!' diyerek dizinin en ünlü internet meme'ine dönüşen repliğini söyler.",
+    "explanation_en": "Charlie chain-smokes and points at the mailroom board, ranting to Mac that 'there is no Pepe Silvia!'",
+    "imageAsset": "assets/images/questions/show_037_q20.png",
+    "visualPrompt_en": "Corkboard covered in white envelopes, index cards, and crisscrossing red yarn beside an overflowing ashtray and coffee mug, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q21",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'The Nightman Cometh' müzikalinde Frank Reynolds'ın 'Troll Toll' şarkısında çocuk ruhu için ne ödenmesi gerektiğini söylediği meşhur sahneyi simgeler; trol ne ister?",
+    "question_en": "In 'The Nightman Cometh' musical, what does Frank Reynolds's troll character demand in the 'Troll Toll' song?",
+    "options_tr": [
+      "'Bu çocuğun ruhuna/deliğine girmek için Troll Toll ödemelisin!'",
+      "'Bir şişe Wolf Cola vermelisin!'",
+      "'Paddy's Dollars ödemelisin!'",
+      "'Kitten Mittens giymelisin!'"
+    ],
+    "options_en": [
+      "'You gotta pay the Troll Toll to get into this boy's soul/hole!'",
+      "'You gotta hand over a Wolf Cola!'",
+      "'You gotta pay in Paddy's Dollars!'",
+      "'You gotta wear Kitten Mittens!'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Frank'ın 'boy's soul' yerine sürekli 'boy's hole' gibi telaffuz etmesi Charlie'yi sahnede çileden çıkarır.",
+    "explanation_en": "Frank's pronunciation of 'boy's soul' as 'boy's hole' drives Charlie crazy during rehearsals and the live show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_037_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated quirky off-key upright piano accompaniment from a small stage musical."
+  },
+  {
+    "id": "show_037_q22",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'The Gang Solves the North Korea Situation' bölümünde Charlie'nin bar kapısındaki 'Pirates' (Korsanlar) yazısını nasıl yanlış okuyup kapıyı açtığını simgeler; kapıda aslında ne yazıyordur?",
+    "question_en": "In 'The Gang Solves the North Korea Situation,' Charlie sees a door marked 'Private' and thinks it says what?",
+    "options_tr": [
+      "'Parties' (Partiler)",
+      "'Pirates' (Korsanlar)",
+      "'Puppies' (Yavru köpekler)",
+      "'Pistols' (Tabancalar)"
+    ],
+    "options_en": [
+      "'Parties'",
+      "'Pirates'",
+      "'Puppies'",
+      "'Pistols'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Okuma yazma sorunu yaşayan Charlie, 'Private' kapısını 'Burada korsan mı yaşıyor?' diye açar.",
+    "explanation_en": "Illiterate Charlie misreads the 'Private' door sign and asks Dennis if a pirate lives behind it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_037_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated confused high-pitched male voice asking about a sign on a wooden door."
+  },
+  {
+    "id": "show_037_q23",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'The Gang Tries Desperately to Win an Award' bölümünde Charlie, Paddy's Pub'ın ödül almak için bestelediği şarkıda piyano başında hayranların en çok güldüğü hangi öfke patlamasını yaşar?",
+    "question_en": "In 'The Gang Tries Desperately to Win an Award,' what unexpected lyrical outburst does Charlie deliver during his piano song for the bar?",
+    "options_tr": [
+      "Mac'in babasını över",
+      "Barın vergi borcunu sayar",
+      "Örümceklerin beyninin derinliklerinde yaşadığını ve tüm konuklara 'Go f*** yourselves!' dediğini söyler",
+      "Garson kıza evlenme teklif eder"
+    ],
+    "options_en": [
+      "Praising Mac's dad",
+      "Listing the bar's tax debts",
+      "Singing about a spider deep in his soul and telling the crowd to 'Go f*** yourselves!'",
+      "Proposing to the Waitress"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Charlie'nin naif başlayan şarkısı 'There is a spider...' diye devam edip tükürmesiyle sonlanır.",
+    "explanation_en": "Charlie's sweet bar-anthem ballad turns dark as he sings about a spider deep in his soul and tells everyone off.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q24",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dennis Reynolds'ın kendisini sık sık tanımladığı, 5 yıldızlı bir adam olduğunu haykırdığı öfke patlamalarındaki ünlü unvanı nedir?",
+    "question_en": "What grandiose self-proclaimed title does Dennis Reynolds scream during his unhinged rants about being a 'five-star man'?",
+    "options_tr": [
+      "'Çetenin Beyni' ('The Brain')",
+      "'Kara Şövalye' ('The Dark Knight')",
+      "'Güneşin Kralı' ('The Sun King')",
+      "'Altın Tanrı' ('The Golden God')"
+    ],
+    "options_en": [
+      "'The Brain'",
+      "'The Dark Knight'",
+      "'The Sun King'",
+      "'The Golden God'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dennis özellikle Range Rover'ı satmaya çalışan adama ve lise buluşmasında 'Ben Altın Tanrıyım!' diye bağırır.",
+    "explanation_en": "Dennis screams 'I am untethered and my rage knows no bounds!' and calls himself 'The Golden God.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q25",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Mac'in D.E.N.N.I.S. sisteminden sonra devreye girdiğini söylediği kendi tek harfli sistemi nedir?",
+    "question_en": "What is the name of Mac's follow-up 'system' that he claims comes right after the D.E.N.N.I.S. System?",
+    "options_tr": [
+      "M.A.C. Sistemi (Move-in After Completion)",
+      "S.U.N. Sistemi",
+      "B.R.O. Sistemi",
+      "P.U.B. Sistemi"
+    ],
+    "options_en": [
+      "The M.A.C. System (Move-in After Completion)",
+      "The S.U.N. System",
+      "The B.R.O. System",
+      "The P.U.B. System"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mac 'Move-in After Completion' derken Frank ise 'I'm here for the scraps!' diyerek ikisini de gölgede bırakır.",
+    "explanation_en": "Mac uses 'Move-in After Completion,' while Frank chimes in saying he's just there 'for the scraps.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q26",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Frank Reynolds'ın kurduğu ve reklamında yanlışlıkla terör örgütü Boko Haram'ın içeceği gibi anılan içecek markasının adı nedir?",
+    "question_en": "What is the name of Frank Reynolds's beverage brand that accidentally becomes infamous as Boko Haram's drink of choice?",
+    "options_tr": [
+      "Fight Milk",
+      "Wolf Cola",
+      "Paddy's Ale",
+      "Crow Juice"
+    ],
+    "options_en": [
+      "Fight Milk",
+      "Wolf Cola",
+      "Paddy's Ale",
+      "Crow Juice"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Frank's Fluids şirketinin ürünü olan Wolf Cola, Boca Raton ile Boko Haram'ı karıştıran Frank yüzünden büyük bir PR krizine dönüşür.",
+    "explanation_en": "Wolf Cola, made by Frank's Fluids, becomes a PR disaster after Frank confuses Boca Raton with Boko Haram.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q27",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'Charlie Work' bölümünde sağlık müfettişinin denetiminden başarıyla geçebilmek için Charlie'nin barı tek seferde idare ettiği ünlü sahne nasıl çekilmiştir?",
+    "question_en": "How is the chaotic health-inspection sequence in 'Charlie Work' famously presented to highlight Charlie's frantic multitasking?",
+    "options_tr": [
+      "Animasyon olarak",
+      "Siyah-beyaz sessiz film olarak",
+      "Kesintisiz tek plan (long take) izlenimi veren uzun bir takip çekimiyle",
+      "Tamamen güvenlik kamerasından"
+    ],
+    "options_en": [
+      "As an animated sequence",
+      "As a black-and-white silent film",
+      "As a continuous-looking long tracking shot",
+      "Entirely through security cameras"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Charlie'nin bir yandan müfettişi oyalarken diğer yandan diğerlerinin et/tavuk hava yolu dolandırıcılığını gizlediği sahne tek plan gibi kurgulanmıştır.",
+    "explanation_en": "The sequence tracks Charlie nonstop as he juggles the health inspector and his friends' steak-and-airline-miles scam.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q28",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "17. sezonun açılış bölümü 'The Gang F***s Up Abbott Elementary' hangi popüler okul komedisiyle ortak bir crossover bölümüdür?",
+    "question_en": "The Season 17 premiere 'The Gang F***s Up Abbott Elementary' is a crossover with which popular network comedy?",
+    "options_tr": [
+      "Community",
+      "The Office",
+      "Brooklyn Nine-Nine",
+      "Abbott Elementary"
+    ],
+    "options_en": [
+      "Community",
+      "The Office",
+      "Brooklyn Nine-Nine",
+      "Abbott Elementary"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İki Philadelphia dizisi 17. sezonun ilk bölümünde bir araya gelerek Janine ve Gregory'nin Paddy's ekibiyle kaos yaşamasını işler.",
+    "explanation_en": "The two Philadelphia-set comedies crossed over in the Season 17 premiere.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q29",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sarı takım elbise ve sarı kravat, 'The Nightman Cometh' müzikalinde Charlie'nin piyano başında söyleyip sonunda büyük bir sürprizle kime evlenme teklif ettiği kostümdür?",
+    "question_en": "Which character does Charlie propose to at the end of 'The Nightman Cometh' while wearing this bright yellow suit?",
+    "options_tr": [
+      "Garson Kız (The Waitress)",
+      "Sweet Dee",
+      "Artemis",
+      "Maureen Ponderosa"
+    ],
+    "options_en": [
+      "The Waitress",
+      "Sweet Dee",
+      "Artemis",
+      "Maureen Ponderosa"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Charlie tüm müzikali Garson Kız'a evlenme teklif etmek için yazar; sahnede sarı takım elbisesiyle diz çöker ama yine reddedilir.",
+    "explanation_en": "Charlie writes the entire rock opera just to propose to The Waitress in his yellow suit—only to be rejected.",
+    "imageAsset": "assets/images/questions/show_037_q29.png",
+    "visualPrompt_en": "Bright canary-yellow three-piece suit and matching yellow tie on a theatrical stage beside an upright piano, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q30",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Bayan / Erkek' (Men / Women) kapı tabelalarının sökülüp yerine 'Animal Shithouse' yazılması yerine tek bir ortak kapı işareti koyan Çete, hangi bölümde tuvalet tartışması başlatır?",
+    "question_en": "In which episode does The Gang remove the 'Men' and 'Women' restroom signs at Paddy's Pub and spark a heated debate over bathroom labels?",
+    "options_tr": [
+      "The Gang Gets Quarantined",
+      "The Gang Solves the Bathroom Problem",
+      "Hero or Hate Crime?",
+      "Mac Finds His Pride"
+    ],
+    "options_en": [
+      "The Gang Gets Quarantined",
+      "The Gang Solves the Bathroom Problem",
+      "Hero or Hate Crime?",
+      "Mac Finds His Pride"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bölüm boyunca tuvalet kapısına ne yazacaklarını tartışan Çete, sonunda 'Animal Shithouse' tabelasında karar kılar.",
+    "explanation_en": "In 'The Gang Solves the Bathroom Problem,' The Gang debates signage until settling on 'Animal Shithouse.'",
+    "imageAsset": "assets/images/questions/show_037_q30.png",
+    "visualPrompt_en": "Two detached plastic restroom door signs lying on a bar table next to a screwdriver and a blank wooden plaque, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q31",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'The Gang Gets Analyzed' bölümünde Frank Reynolds'ın terapist masasında açılıp çocukluğundaki hangi kurgusal/travmatik 'kurbağa çocuk' arkadaşını ağlayarak anlattığı sahneyi simgeler?",
+    "question_en": "In 'The Gang Gets Analyzed,' who does Frank Reynolds break down crying about while confessing his childhood institutionalization?",
+    "options_tr": [
+      "'Rum Ham'",
+      "'Nikhil'",
+      "'Froggy' (Kurbağa Çocuk)",
+      "'Country Mac'"
+    ],
+    "options_en": [
+      "'Rum Ham'",
+      "'Nikhil'",
+      "'Froggy'",
+      "'Country Mac'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Frank terapistte birdenbire 'Froggy'yi hatırlayıp 'Onu kutuya koydular!' diyerek hıçkırıklara boğulur.",
+    "explanation_en": "Frank unexpectedly breaks down over his childhood 'frog kid' friend Froggy during therapy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_037_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated gruff older man suddenly sobbing dramatically in a quiet therapy room."
+  },
+  {
+    "id": "show_037_q32",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Mac Finds His Pride' (13. sezon finali) bölümünde Mac'in hapishanedeki babası Luther'a kimliğini anlatmak için yaptığı hangi etkileyici performansı simgeler?",
+    "question_en": "In the Season 13 finale 'Mac Finds His Pride,' what extraordinary performance does Mac deliver in prison to come out to his father Luther?",
+    "options_tr": [
+      "Stand-up gösterisi",
+      "Saksafon solosu",
+      "Boks maçı",
+      "Yağmur altında modern/çağdaş bale dansı"
+    ],
+    "options_en": [
+      "A stand-up routine",
+      "A saxophone solo",
+      "A boxing match",
+      "An emotional contemporary ballet dance in the rain"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mac'in dansı dizinin tüm alaycı tonunun dışına çıkıp Frank'ın 'Oh my God, I get it' diyerek ağlamasıyla sonlanır.",
+    "explanation_en": "Mac's deeply earnest interpretive dance leaves Frank in tears saying, 'Oh my God, I get it.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_037_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated emotional solo piano and swelling string cue with light rain ambience."
+  },
+  {
+    "id": "show_037_q33",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "It's Always Sunny in Philadelphia, 2021'de 15. sezonuyla yayınlanarak Amerikan televizyon tarihinde hangi rekoru kırmıştır?",
+    "question_en": "With its 15th season in 2021, what American television record did It's Always Sunny in Philadelphia break?",
+    "options_tr": [
+      "En uzun süre devam eden live-action komedi dizisi (The Adventures of Ozzie and Harriet'i geçerek)",
+      "En çok Emmy kazanan komedi dizisi",
+      "En yüksek bütçeli kablo dizisi",
+      "En çok konuk oyuncu ağırlayan sitcom"
+    ],
+    "options_en": [
+      "The longest-running live-action comedy series in American TV history",
+      "The most Emmy-winning comedy series",
+      "The highest-budget cable series",
+      "The sitcom with the most guest stars"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "15. sezonuyla Ozzie and Harriet'in 14 sezonluk rekorunu kırarak ABD TV tarihinin en uzun süren live-action komedisi oldu.",
+    "explanation_en": "Season 15 surpassed The Adventures of Ozzie and Harriet to become the longest-running live-action American sitcom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q34",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "7. sezonda Mac karakterinin ('Fat Mac') aniden 25 kilo almasının arkasında Rob McElhenney'nin hangi fikri vardı?",
+    "question_en": "Why did Rob McElhenney deliberately gain roughly 50–60 pounds to play 'Fat Mac' in Season 7?",
+    "options_tr": [
+      "Bir film rolü için kontrat gereği",
+      "Tipik sitcom karakterlerinin zamanla daha yakışıklı/bakımlı hale gelmesini tiye alıp karakterlerin aslında daha kötüye gitmesi gerektiğini göstermek için",
+      "Hastalık senaryosu yazıldığı için",
+      "Bahsi kaybettiği için"
+    ],
+    "options_en": [
+      "For a movie contract",
+      "To satirize how sitcom characters get more attractive over time instead of physically deteriorating",
+      "Because of an illness storyline",
+      "Because he lost a bet"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "McElhenney, diğer tüm oyuncuların da kilo almasını önermiş ama kimse yanaşmayınca tek başına kilo alıp sonra tekrar vermiştir.",
+    "explanation_en": "McElhenney wanted to subvert the sitcom trope of actors getting fitter and hotter as a show ages.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q35",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin 1. sezonundan beri hiç adı açıklanmayan, sadece 'The Waitress' (Garson Kız) olarak anılan karakteri gerçek hayatta kim canlandırır ve başrol oyuncularından hangisiyle evlidir?",
+    "question_en": "Who plays 'The Waitress,' and which of the main cast members is she married to in real life?",
+    "options_tr": [
+      "Lynne Marie Stewart; Danny DeVito ile evlidir",
+      "Artemis Pebdani; Glenn Howerton ile evlidir",
+      "Mary Elizabeth Ellis; Charlie Day ile evlidir",
+      "Sandy Martin; Rob McElhenney ile evlidir"
+    ],
+    "options_en": [
+      "Lynne Marie Stewart; married to Danny DeVito",
+      "Artemis Pebdani; married to Glenn Howerton",
+      "Mary Elizabeth Ellis; married to Charlie Day",
+      "Sandy Martin; married to Rob McElhenney"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizide Charlie'nin takıntılı olduğu ama kendisinden nefret eden Garson Kız'ı, Charlie Day'in gerçek hayattaki eşi Mary Elizabeth Ellis oynar.",
+    "explanation_en": "Mary Elizabeth Ellis plays The Waitress and is married to Charlie Day in real life (while Kaitlin Olson is married to Rob McElhenney).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q36",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "'The Gang Buys a Boat' bölümünde Dee, teknenin güvertesinde dans ederken hareketlerini neden 'P. Diddy tekne dansı'na ve şişme reklam adamlarına benzetir?",
+    "question_en": "In 'The Gang Buys a Boat,' what object on land inspires Dee's bizarre flailing dance moves on the boat?",
+    "options_tr": [
+      "Martı kanatları",
+      "Deniz feneri pervanesi",
+      "Yelken direği",
+      "Araba galerilerinin önündeki şişme kolları sallanan balon adam (Wacky Waving Inflatable Arm-Flailing Tube Man)"
+    ],
+    "options_en": [
+      "Seagull wings",
+      "A lighthouse beacon",
+      "A ship's mast",
+      "An inflatable arm-flailing tube man outside a car dealership"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dee, araba galerisi önündeki şişme balon adamdan harika dans figürleri öğrendiğini savunarak güvertede çılgınca sallanır.",
+    "explanation_en": "Dee enthusiastically copies the flailing motion of an inflatable tube man she spotted outside a dealership.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q37",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "'CharDee MacDennis: The Game of Games' adlı masa oyununda 2. seviye 'Mind, Body, Spirit' aşamalarından hangisinin kuralında küfür etmek yasaktır ve kuralları çiğneyen 'kafese' girer?",
+    "question_en": "In the gang's chaotic homemade board game 'CharDee MacDennis,' what happens to a player caught cheating or cursing during certain phases?",
+    "options_tr": [
+      "Köpek kafesinin (dog kennel) içine kilitlenir",
+      "Tüm Paddy's Dollars'ını kaybeder",
+      "Bir kova buzlu su içer",
+      "Dışarı atılır"
+    ],
+    "options_en": [
+      "They are locked inside a dog kennel",
+      "They lose all their Paddy's Dollars",
+      "They drink a bucket of ice water",
+      "They are kicked out of the bar"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Barın ortasına konulan köpek kafesi, kural ihlali yapanların cezalandırıldığı 'jail' alanıdır.",
+    "explanation_en": "The gang uses a literal dog kennel in the middle of the bar as the game's jail.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q38",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki üzerinde çiviler bulunan tahta oyun tahtası, şarap şişesi ve köpek kafesi detayı Çetenin icat ettiği hangi acımasız masa oyununu simgeler?",
+    "question_en": "Which chaotic homemade drinking-and-board game invented by The Gang does this nailed wooden board and wine bottle represent?",
+    "options_tr": [
+      "Kitten Mittens Monopoly",
+      "CharDee MacDennis: The Game of Games",
+      "Paddy's Poker",
+      "Nightman Risk"
+    ],
+    "options_en": [
+      "Kitten Mittens Monopoly",
+      "CharDee MacDennis: The Game of Games",
+      "Paddy's Poker",
+      "Nightman Risk"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Oyun tahtası öfkeden devrilmesin diye bar masasına çivilenmiştir; kartlar, şarap ve fiziksel işkence turları içerir.",
+    "explanation_en": "The board is literally nailed to the bar so Mac doesn't flip it over in anger during 'CharDee MacDennis.'",
+    "imageAsset": "assets/images/questions/show_037_q38.png",
+    "visualPrompt_en": "Homemade wooden board game nailed directly onto a scratched dark bar table with playing cards and a wine bottle nearby, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_037_q39",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Charlie Kelly: King of the Rats' bölümünde Charlie'nin rüyasında geçen ve 'Denim Chicken' ile birlikte çizdiği hangi absürt rüya nesnesini simgeler?",
+    "question_en": "In 'Charlie Kelly: King of the Rats,' what bizarre dream item does Charlie draw in his 'dream book' alongside 'Denim Chicken'?",
+    "options_tr": [
+      "Şarkı söyleyen kedi",
+      "Uçan bir sosis",
+      "Kuş dişli bir kuş (A bird with teeth) ve solucan şapkalı Hans Vermhat",
+      "Altın bir fare"
+    ],
+    "options_en": [
+      "A singing cat",
+      "A flying sausage",
+      "A bird with teeth and Hans Vermhat's worm hat",
+      "A golden rat"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ekip Charlie'nin rüya defterindeki 'Denim Chicken', 'Wermhat's Worm Hat' ve 'Bird with Teeth' çizimlerini gerçek hediyelere dönüştürür.",
+    "explanation_en": "The Gang brings Charlie's dream-book sketches—Denim Chicken, Wermhat's Worm Hat, and a bird with teeth—to life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_037_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated playful paper-sketching pencil scratch followed by a comedic bird chirp."
+  },
+  {
+    "id": "show_037_q40",
+    "showId": "show_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Hero or Hate Crime?' bölümünde Mac'in 14.000 dolarlık kazı kazan biletini bulup hakemlik yapması için çağırdıkları hakemlerin önünde Frank'in hangi tek kelimelik haykırışla piyango biletini kurtarmasını temsil eder?",
+    "question_en": "In 'Hero or Hate Crime?', during the arbitration over a $14,000 scratch-off ticket, how does Frank stop Mac from getting hit by a falling piano?",
+    "options_tr": [
+      "Işıkları kapatır",
+      "Polis düdüğü çalar",
+      "Charlie'yi üstüne atar",
+      "Kaba bir hakaret kelimesi bağırarak Mac'in dikkatini dağıtıp piyanodan kurtulmasını sağlar"
+    ],
+    "options_en": [
+      "He turns off the lights",
+      "He blows a police whistle",
+      "He tackles Charlie into him",
+      "He shouts a slur to distract Mac out of the path of a falling piano"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hakemler bunun nefret suçu mu yoksa kahramanlık mı olduğunu tartışırken olay ikisinin de birbirine girdiği absürt bir davaya dönüşür.",
+    "explanation_en": "Frank claims his offensive shout was heroic because it saved Mac from the falling piano, sparking an arbitration debate.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_037_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated wooden piano crashing onto pavement with dissonant chord resonance."
+  }
+]

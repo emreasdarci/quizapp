@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_036_q01",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Freaks and Geeks dizisinin açılış jeneriğinde çalan Joan Jett şarkısının adı nedir?",
+    "question_en": "What is the title of the Joan Jett song used as the opening theme for Freaks and Geeks?",
+    "options_tr": [
+      "Bad Reputation",
+      "I Love Rock 'n' Roll",
+      "Crimson and Clover",
+      "Cherry Bomb"
+    ],
+    "options_en": [
+      "Bad Reputation",
+      "I Love Rock 'n' Roll",
+      "Crimson and Clover",
+      "Cherry Bomb"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizinin okul yıllığı fotoğraflarının çekildiği açılış jeneriğine Joan Jett'in 'Bad Reputation' şarkısı eşlik eder.",
+    "explanation_en": "Joan Jett's 'Bad Reputation' plays over the yearbook photo shoot opening credits of the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q02",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Lindsay Weir, matematik olimpiyatları (Mathletes) grubunu bırakıp hangi lise arkadaş grubuna katılır?",
+    "question_en": "After quitting the Mathletes, which high school clique does Lindsay Weir start hanging out with?",
+    "options_tr": [
+      "Geeks (İnekler)",
+      "Freaks (Serseriler/Uyumsuzlar)",
+      "Amigo Kızlar",
+      "Futbol Takımı"
+    ],
+    "options_en": [
+      "The Geeks",
+      "The Freaks",
+      "The Cheerleaders",
+      "The Football Team"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lindsay, Daniel Desario, Nick Andopolis, Ken Miller ve Kim Kelly'den oluşan 'Freaks' grubuna katılır.",
+    "explanation_en": "Lindsay joins the 'Freaks'—Daniel Desario, Nick Andopolis, Ken Miller, and Kim Kelly.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q03",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Weir kardeşlerin babası Harold Weir, Lindsay ve Sam'i uyarmak için neredeyse her bölümde hangi karamsar hikayeyi anlatır?",
+    "question_en": "What morbid pattern of cautionary tales does father Harold Weir repeatedly tell Lindsay and Sam?",
+    "options_tr": [
+      "Detroit'in her yıl kar altında kaldığını",
+      "Üniversiteye gidenlerin iflas ettiğini",
+      "Kötü alışkanlıkları olan eski arkadaşlarının öldüğünü",
+      "Spor mağazasının soyulduğunu"
+    ],
+    "options_en": [
+      "How Detroit gets snowed in every year",
+      "How college graduates go bankrupt",
+      "How his old friends with bad habits all ended up dead",
+      "How his sporting goods store was robbed"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Harold 'Sigara içen bir arkadaşım vardı, ne yapıyor biliyor musun? Öldü!' gibi replikleriyle Sam'in 'Baba yaşayan arkadaşın var mı?' sorusuna yol açar.",
+    "explanation_en": "Harold's grim stories ('Know what he's doing now? He's dead') prompt Sam to ask, 'Dad, are any of your friends alive?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q04",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Freaks and Geeks, 1980–81 eğitim yılında Detroit banliyösündeki hangi kurgusal lisede geçer?",
+    "question_en": "In which fictional suburban Detroit high school is Freaks and Geeks set during the 1980–81 school year?",
+    "options_tr": [
+      "Shermer High School",
+      "Sunnydale High School",
+      "Bayside High School",
+      "William McKinley High School"
+    ],
+    "options_en": [
+      "Shermer High School",
+      "Sunnydale High School",
+      "Bayside High School",
+      "William McKinley High School"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lindsay ve Sam Weir, Chippewa kasabasındaki William McKinley Lisesi'ne devam eder.",
+    "explanation_en": "Lindsay and Sam Weir attend William McKinley High School in Chippewa, Michigan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q05",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jason Segel'in canlandırdığı Nick Andopolis karakterinin hayattaki en büyük tutkusu ve 'yaşama sebebi' olarak gördüğü şey nedir?",
+    "question_en": "What is Nick Andopolis's greatest passion in life, which he calls his 'reason for living'?",
+    "options_tr": [
+      "29 parçalık dev bateri seti (davul çalmak)",
+      "Basketbol koçluğu",
+      "Matematik yarışmaları",
+      "Fotoğrafçılık"
+    ],
+    "options_en": [
+      "His massive drum kit and playing drums",
+      "Basketball coaching",
+      "Math competitions",
+      "Photography"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Nick, Rush grubunun davulcusu Neil Peart'a hayrandır ve Lindsay'ye 'Sen de kendi dev bateri setini bulmalısın' der.",
+    "explanation_en": "Nick idolizes Rush drummer Neil Peart and tells Lindsay she needs to find her own 'big, gigantic drum kit.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q06",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sam Weir ve arkadaşları Neal Schweiber ile Bill Haverchuck okulda hangi grup olarak anılır?",
+    "question_en": "What label are Sam Weir and his friends Neal Schweiber and Bill Haverchuck given at school?",
+    "options_tr": [
+      "Jocks",
+      "Geeks",
+      "Preps",
+      "Punks"
+    ],
+    "options_en": [
+      "Jocks",
+      "Geeks",
+      "Preps",
+      "Punks"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Okul zorbası Alan'ın 'Geek' diye yaftaladığı Sam, Neal ve Bill dizinin ikinci ana grubunu oluşturur.",
+    "explanation_en": "Sam, Neal, and Bill form the 'Geeks,' contrasting with Lindsay's 'Freaks.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q07",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yeşil ordu ceketi (army jacket), Lindsay Weir'in dizideki hangi dönüşümünü simgeler?",
+    "question_en": "What personal transformation of Lindsay Weir does this olive-green army jacket symbolize throughout the series?",
+    "options_tr": [
+      "Babasının spor mağazasında çalışmaya başlamasını",
+      "Orduya katılma hayalini",
+      "Başarılı bir matematik öğrencisinden isyankar bir 'Freak'e dönüşmesini",
+      "Okul bandosuna girmesini"
+    ],
+    "options_en": [
+      "Starting work at her dad's sporting goods store",
+      "Her dream of joining the Army",
+      "Her shift from a star mathlete to a rebellious 'Freak'",
+      "Joining the school marching band"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Büyükannesinin ölümünün ardından sorgulamaya başlayan Lindsay, babasının eski ordu ceketini giyerek yeni kimliğini benimser.",
+    "explanation_en": "Following her grandmother's death, Lindsay adopts her father's olive army jacket as she breaks away from her old clique.",
+    "imageAsset": "assets/images/questions/show_036_q07.png",
+    "visualPrompt_en": "Vintage olive-green military field jacket hanging on a high school metal locker door, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q08",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki devasa davul seti, Nick Andopolis'in idolü olan hangi gerçek rock grubu davulcusunu geçmek için kurduğu hayali temsil eder?",
+    "question_en": "Which real-life rock drummer is Nick Andopolis trying to surpass with the massive drum kit illustrated here?",
+    "options_tr": [
+      "Ringo Starr (The Beatles)",
+      "John Bonham (Led Zeppelin)",
+      "Keith Moon (The Who)",
+      "Neil Peart (Rush)"
+    ],
+    "options_en": [
+      "Ringo Starr (The Beatles)",
+      "John Bonham (Led Zeppelin)",
+      "Keith Moon (The Who)",
+      "Neil Peart (Rush)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Pilot bölümde Nick, altı parça daha eklerse Rush'tan Neil Peart'ınkinden daha büyük bir sete sahip olacağını söyler.",
+    "explanation_en": "In the pilot, Nick boasts that six more pieces will give him a bigger drum kit than Neil Peart from Rush.",
+    "imageAsset": "assets/images/questions/show_036_q08.png",
+    "visualPrompt_en": "Enormous multi-tom rock drum kit with cymbals and twin gongs set up in a suburban basement, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q09",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Lindsay ve yeni arkadaşlarının hafta sonu partisinde Sam, Neal ve Bill'in gizlice yaptığı hangi kurnaz planı temsil eder?",
+    "question_en": "Which sneaky plan by Sam, Neal, and Bill at Lindsay's weekend party does this audio clue represent?",
+    "options_tr": [
+      "Gerçek bira fıçısını alkolsüz birayla değiştirmeleri",
+      "Partiye polis çağırmaları",
+      "Müziği kapatıp satranç oynamaları",
+      "Harold'a telefon açmaları"
+    ],
+    "options_en": [
+      "Switching the real beer keg with non-alcoholic beer",
+      "Calling the police on the party",
+      "Shutting off the music to play chess",
+      "Calling Harold"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Beers and Weirs' bölümünde çocuklar alkolsüz bira fıçısı koyar ama tüm 'Freaks' grubu plasebo etkisiyle sarhoş olduklarını sanır.",
+    "explanation_en": "In 'Beers and Weirs,' the geeks swap in a non-alcoholic keg, yet the teens act drunk anyway—while Bill accidentally drinks the real beer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_036_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated beer keg tap hiss and fizzing pour into a plastic cup."
+  },
+  {
+    "id": "show_036_q10",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Girlfriends and Boyfriends' bölümünde Nick Andopolis'in Lindsay'ye aşkını ilan etmek için kendi odasında çalıp söylediği hangi rock şarkısını simgeler?",
+    "question_en": "In 'Girlfriends and Boyfriends,' which rock ballad does Nick Andopolis sing to Lindsay in his bedroom to profess his love?",
+    "options_tr": [
+      "Journey – 'Don't Stop Believin''",
+      "Styx – 'Lady'",
+      "REO Speedwagon – 'Keep On Loving You'",
+      "Boston – 'More Than a Feeling'"
+    ],
+    "options_en": [
+      "Journey – 'Don't Stop Believin''",
+      "Styx – 'Lady'",
+      "REO Speedwagon – 'Keep On Loving You'",
+      "Boston – 'More Than a Feeling'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nick, Styx'in 'Lady' şarkısını 'Sen benim sabahımın hanımefendisisin' diyerek söyler ve Lindsay'yi iyice şaşkına çevirir.",
+    "explanation_en": "Nick serenades an increasingly bewildered Lindsay with Styx's 'Lady.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_036_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated earnest 1970s-style keyboard rock ballad chord progression."
+  },
+  {
+    "id": "show_036_q11",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Pilot bölümde Sam'in 'Baba yaşayan arkadaşın var mı?' sorusuna Harold Weir'ın verdiği tek kelimelik (iki kelimelik) esprili yanıt nedir?",
+    "question_en": "In the pilot episode, how does Harold Weir respond when Sam asks, 'Dad? Are any of your friends alive?'",
+    "options_tr": [
+      "'Hiçbiri.'",
+      "'Sadece ben kaldım.'",
+      "'Akıllı olanlar.' ('The smart ones.')",
+      "'Sadece annen.'"
+    ],
+    "options_en": [
+      "'None of them.'",
+      "'Only me.'",
+      "'The smart ones.'",
+      "'Only your mother.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Harold, ölüm hikayelerinden sonra Sam'in bu sorusuna soğukkanlılıkla 'Akıllı olanlar' yanıtını verir.",
+    "explanation_en": "After listing dead friends who smoked or used drugs, Harold deadpans, 'The smart ones.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q12",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Pilot bölümde Neal Schweiber, amigo kız Cindy Sanders'a çıkma teklif etmek isteyen Sam'e neden şansı olmadığını matematikle anlatır?",
+    "question_en": "In the pilot, how does Neal Schweiber use 'math' to explain to Sam why he shouldn't ask cheerleader Cindy Sanders to homecoming?",
+    "options_tr": [
+      "'Senin boyun ondan kısa'",
+      "'O lise son sınıf, sen daha ortaokuldasın'",
+      "'Onun babası okul müdürü'",
+      "'O bir amigo kız. Sen Star Wars'ı 27 kez izledin. Hesabı sen yap.'"
+    ],
+    "options_en": [
+      "'You're shorter than her'",
+      "'She's a senior and you're still in middle school'",
+      "'Her dad is the principal'",
+      "'She's a cheerleader. You've seen Star Wars 27 times. You do the math.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Neal'ın bu Star Wars esprisi, dizinin en çok alıntılanan Geek repliklerinden biridir.",
+    "explanation_en": "Neal's '27 times' Star Wars line is one of the Geeks' most quoted remarks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q13",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Looks and Books' bölümünde Sam, Cindy Sanders'ı etkilemek için aldığı toz mavi giysiyi ne diye savunur; Neal ise bu kıyafetin aslında ne olduğunu söyler?",
+    "question_en": "In 'Looks and Books,' what does Sam claim his powder-blue outfit is called, and what does Neal say it actually is?",
+    "options_tr": [
+      "Sam 'Parisian night suit' (Paris gece takımı) der; Neal ise yaşlıların giydiği bir tulum (jumpsuit) olduğunu söyler",
+      "Sam 'Disko smokini' der; Neal 'Pijama' der",
+      "Sam 'Uzay üniforması' der; Neal 'Eşofman' der",
+      "Sam 'İtalyan kesim' der; Neal 'Önlük' der"
+    ],
+    "options_en": [
+      "Sam calls it a 'Parisian night suit'; Neal says it's a jumpsuit worn by old men in Florida",
+      "Sam calls it a disco tux; Neal calls it pajamas",
+      "Sam calls it a space suit; Neal calls it sweatpants",
+      "Sam calls it Italian cut; Neal calls it coveralls"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bill 'Paris gece takımı' diye destek verse de Neal, büyükbabasının Florida'da pantolon giymeye üşendiği için bundan giydiğini söyler.",
+    "explanation_en": "Sam and Bill insist it is a 'Parisian night suit,' while Neal mocks it as a lazy-old-man jumpsuit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q14",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Carded and Discarded' bölümünde Lindsay ve Freaks ekibi, sahte kimlik alıp Feedback adlı grubu izlemeye bara gittiklerinde grubun solistinin kim olduğunu görüp şok olurlar?",
+    "question_en": "In 'Carded and Discarded,' when Lindsay and the Freaks use fake IDs to see the local band Feedback at a bar, who turns out to be the lead singer?",
+    "options_tr": [
+      "Beden hocası Koç Fredericks",
+      "Rehber öğretmenleri Mr. Rosso",
+      "Cebir öğretmeni Mr. Kowchevski",
+      "Harold Weir"
+    ],
+    "options_en": [
+      "Coach Ben Fredricks",
+      "Guidance counselor Jeff Rosso",
+      "Math teacher Mr. Kowchevski",
+      "Harold Weir"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Okulun havalı rehber öğretmeni Jeff Rosso, bara gittiklerinde Feedback grubunun solisti olarak karşılarına çıkar.",
+    "explanation_en": "School guidance counselor Jeff Rosso turns out to be the lead singer of Feedback.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q15",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'The Diary' bölümünde beden dersinde hep en sona seçilen ve sağ sahaya atılan Bill Haverchuck, Koç Fredericks'i protesto etmek için ne yapar?",
+    "question_en": "In 'The Diary,' tired of always being picked last in PE and stuck in deep right field, what does Bill Haverchuck do to Coach Fredricks?",
+    "options_tr": [
+      "Sınav kağıdını çalar",
+      "Lastiklerini indirir",
+      "Ona hakaret dolu iki telefon şakası yapar",
+      "Müdürlüğe dilekçe verir"
+    ],
+    "options_en": [
+      "Steals his clipboard",
+      "Slashes his tires",
+      "Makes two prank phone calls to him",
+      "Files a petition with the principal"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bill telefondan Koç'a 'Fredericks? Sen koca bir pisliksin...' diye saydırır; Koç ise buna rağmen Bill'i dinleyip sonraki maçta kaptan yapar.",
+    "explanation_en": "Bill makes prank calls calling Fredericks a 'stinky fat turd,' yet Fredericks ultimately listens and makes Bill softball captain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q16",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Discos and Dragons' (final) bölümünde ses/görüntü (A/V) kulübüne girmek zorunda kalan Daniel Desario, Geeks ekibiyle ne oynayıp 'Carlos the Dwarf' karakteriyle yıldızlaşır?",
+    "question_en": "In the finale 'Discos and Dragons,' forced to join the A/V club, what game does Daniel Desario play with the Geeks, excelling as 'Carlos the Dwarf'?",
+    "options_tr": [
+      "Satranç",
+      "Monopoly",
+      "Risk",
+      "Dungeons & Dragons"
+    ],
+    "options_en": [
+      "Chess",
+      "Monopoly",
+      "Risk",
+      "Dungeons & Dragons"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Başta soğuk duran Daniel, Dungeons & Dragons oyununda 'Carlos the Dwarf' karakteriyle gruba uyum sağlar ve ejderhayı öldürür.",
+    "explanation_en": "Daniel unexpectedly embraces Dungeons & Dragons as 'Carlos the Dwarf,' bonding with the Geeks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q17",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dizinin final sahnesinde Lindsay Weir, Michigan Üniversitesi'ndeki yaz programına gitmek için otobüse binmiş gibi yapıp aslında kimlerin peşinden yola çıkar?",
+    "question_en": "In the series finale, instead of attending the summer academic summit at the University of Michigan, what band's tour does Lindsay secretly join?",
+    "options_tr": [
+      "Grateful Dead",
+      "The Who",
+      "Led Zeppelin",
+      "Black Sabbath"
+    ],
+    "options_en": [
+      "The Grateful Dead",
+      "The Who",
+      "Led Zeppelin",
+      "Black Sabbath"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mr. Rosso'nun kendisine verdiği 'American Beauty' albümünden etkilenen Lindsay, Kim ve iki Deadhead ile Grateful Dead konserlerine gider.",
+    "explanation_en": "Inspired by Mr. Rosso's copy of 'American Beauty,' Lindsay hops off the bus to follow the Grateful Dead with Kim and two Deadheads.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q18",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'American Beauty' plağı ve kırık gitar penası motifi, final bölümünde Lindsay'ye bu albümü hediye edip 'Hayatını değiştirecek' diyen öğretmeni simgeler; bu kimdir?",
+    "question_en": "Which school staff member gifts Lindsay this classic folk-rock album in the series finale?",
+    "options_tr": [
+      "Koç Ben Fredricks",
+      "Rehber öğretmen Jeff Rosso",
+      "Mr. Kowchevski",
+      "Bayan Foote"
+    ],
+    "options_en": [
+      "Coach Ben Fredricks",
+      "Guidance counselor Jeff Rosso",
+      "Mr. Kowchevski",
+      "Miss Foote"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mr. Rosso, yaz akademisi baskısı altında bunalan Lindsay'ye kendi Grateful Dead – 'American Beauty' plağını hediye eder.",
+    "explanation_en": "Mr. Rosso gives Lindsay his copy of the Grateful Dead's 'American Beauty' when she confesses her stress.",
+    "imageAsset": "assets/images/questions/show_036_q18.png",
+    "visualPrompt_en": "1970s vinyl LP record sleeve with a red rose motif leaning against a vintage acoustic guitar in a school counselor's office, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q19",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 20 yüzlü zar ve karakter kağıdı, final bölümünde 'Selamlar prenses, ben Cüce Carlos' repliğiyle hatırlanan hangi sahneyi simgeler?",
+    "question_en": "Which finale scene remembered for the line 'Greetings princess. It is I, Carlos the Dwarf' does this 20-sided die represent?",
+    "options_tr": [
+      "Sam'in disko yarışmasına katılması",
+      "Bill'in okul maskotu olması",
+      "Daniel Desario'nun Geeks ekibiyle Dungeons & Dragons oynaması",
+      "Nick'in davul seçmesine girmesi"
+    ],
+    "options_en": [
+      "Sam entering a disco contest",
+      "Bill becoming the school mascot",
+      "Daniel Desario playing Dungeons & Dragons with the Geeks",
+      "Nick auditioning on drums"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Daniel, A/V kulübünde Geeks'in D&D masasına oturur ve cüce savaşçı 'Carlos' olarak oyuna damga vurur.",
+    "explanation_en": "Daniel joins the Geeks' D&D session as Carlos the Dwarf and slays the dragon.",
+    "imageAsset": "assets/images/questions/show_036_q19.png",
+    "visualPrompt_en": "Red twenty-sided polyhedral die resting on a hand-drawn fantasy dungeon map beside a wooden pencil, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q20",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki toz mavi tulum ve tarak, Sam Weir'ın Cindy'yi etkilemeye çalışırken başına gelen hangi komik bölümü hatırlatır?",
+    "question_en": "Which episode where Sam tries to reinvent his look to impress Cindy does this powder-blue jumpsuit represent?",
+    "options_tr": [
+      "Smooching and Mooching",
+      "Tricks and Treats",
+      "We've Got Spirit",
+      "Looks and Books"
+    ],
+    "options_en": [
+      "Smooching and Mooching",
+      "Tricks and Treats",
+      "We've Got Spirit",
+      "Looks and Books"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sam 'Looks and Books' bölümünde toz mavi disko tulumuyla okula gelir ve alay konusu olur.",
+    "explanation_en": "In 'Looks and Books,' Sam wears a powder-blue disco jumpsuit to school, only to be ridiculed.",
+    "imageAsset": "assets/images/questions/show_036_q20.png",
+    "visualPrompt_en": "1970s powder-blue polyester disco jumpsuit on a wooden hanger beside a black pocket comb, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q21",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'The Diary' bölümünde Bill Haverchuck'ın Koç Fredericks'i arayıp 'Fredericks? Sen koca bir pisliksin!' dediği sahnenin ardından Neal'ın ona söylediği hangi şakayı temsil eder?",
+    "question_en": "In 'The Diary,' after Bill makes a prank call insulting Coach Fredricks, what sarcastic nickname does Neal use for Bill?",
+    "options_tr": [
+      "'Aferin, Alexander Graham Bell!'",
+      "'İyi iş, Sherlock!'",
+      "'Bravo, Darth Vader!'",
+      "'Harika, Neil Peart!'"
+    ],
+    "options_en": [
+      "'Smooth move, Alexander Graham Bell.'",
+      "'Nice job, Sherlock.'",
+      "'Bravo, Darth Vader.'",
+      "'Great, Neil Peart.'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bill telefonu kapatıp panikleyince Neal alaycı bir şekilde 'Smooth move, Alexander Graham Bell' der.",
+    "explanation_en": "After Bill's clumsy prank call, Neal deadpans, 'Smooth move, Alexander Graham Bell.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_036_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated rotary telephone dial spin and harsh receiver slam."
+  },
+  {
+    "id": "show_036_q22",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Tests and Breasts' bölümünde disipline sevk edilen Daniel'ın, öğretmenleri etkilemek için yaptığı konuşmayı duyunca Lindsay'nin neden kahkahaya boğulduğunu simgeler?",
+    "question_en": "In 'Tests and Breasts,' why does Lindsay burst into laughter during Daniel's impassioned speech to the disciplinary committee?",
+    "options_tr": [
+      "Mr. Rosso'nun sandalyeden düşmesi",
+      "Daniel'ın kendisini kopya çekmeye ikna ederken kullandığı aynı duygu sömürüsü konuşmasını tekrarlaması",
+      "Sam'in koridordan geçmesi",
+      "Daniel'ın şarkı söylemeye başlaması"
+    ],
+    "options_en": [
+      "Mr. Rosso falls off his chair",
+      "Daniel uses the exact same 'pigeonholed as a dumb kid' speech he used to manipulate her",
+      "Sam walks past the window",
+      "Daniel starts singing"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Daniel, Lindsay'yi kopya vermeye ikna etmek için söylediği konuşmayı kelimesi kelimesine kurula okuyunca Lindsay dayanamayıp güler.",
+    "explanation_en": "Daniel repeats word-for-word the same speech he used to guilt Lindsay into stealing the test, making her crack up.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_036_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated teenage girl bursting into suppressed laughter in a quiet office."
+  },
+  {
+    "id": "show_036_q23",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'Chokin' and Tokin'' bölümünde ilk kez esrar içen Lindsay bebek bakıcılığına gitmek zorunda kalınca kimi yardıma çağırır ve o kişi kafası güzel Lindsay'yi nasıl tanır?",
+    "question_en": "In 'Chokin' and Tokin',' when Lindsay gets high right before babysitting, whom does she call for help, and how does that friend recognize she's high?",
+    "options_tr": [
+      "Kim Kelly; kokusundan bildiği için",
+      "Kardeşi Sam; gözlerinden anladığı için",
+      "Eski arkadaşı Millie Kentner; geçen yaz bir Seals and Crofts konserinde yüksek insanları gördüğü için",
+      "Annesi Jean; sesinden anladığı için"
+    ],
+    "options_en": [
+      "Kim Kelly; from the smell",
+      "Her brother Sam; from her eyes",
+      "Her former best friend Millie Kentner; she saw high people at a Seals and Crofts concert",
+      "Her mom Jean; from her voice"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dindar ve saf görünen Millie, Seals and Crofts konserine gittiğini söyleyerek Lindsay'ye göz kulak olur.",
+    "explanation_en": "Millie calmly takes care of the baby and Lindsay, explaining she knows what high people look like from a Seals and Crofts concert.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q24",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Aynı bölümde ('Chokin' and Tokin'') zorba Alan, Bill Haverchuck'ın ölümcül alerjisinin yalan olduğunu sanıp sandviçine gizlice ne koyar?",
+    "question_en": "In 'Chokin' and Tokin',' thinking Bill Haverchuck is lying about his deadly allergy, what does bully Alan secretly put into Bill's sandwich?",
+    "options_tr": [
+      "Yumurta",
+      "Süt tozu",
+      "Karides",
+      "Yer fıstığı"
+    ],
+    "options_en": [
+      "Egg",
+      "Milk powder",
+      "Shrimp",
+      "Peanuts"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bill yer fıstığı alerjisi yüzünden hastaneye kaldırılır; Alan vicdan azabıyla özür diler ve Bill uyanık olduğunu sonradan belli eder.",
+    "explanation_en": "Alan slips peanuts into Bill's sandwich, sending him to the hospital before apologizing to a seemingly unconscious Bill.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q25",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'The Garage Door' bölümünde Neal, babasının arabasında bulduğu yabancı garaj kumandasını mahallede bisikletle dolaşıp tıklayarak neyi keşfeder?",
+    "question_en": "In 'The Garage Door,' what does Neal discover by riding his bike around the neighborhood clicking an unfamiliar garage door remote from his father's car?",
+    "options_tr": [
+      "Babasının başka bir kadının evinde arabasını garaja park ettiğini (aldattığını)",
+      "Babasının gizlice Atari dükkanı açtığını",
+      "Sam'in bisikletinin çalındığını",
+      "Mr. Rosso'nun orada yaşadığını"
+    ],
+    "options_en": [
+      "That his father is having an affair and parking at another woman's house",
+      "That his father opened a secret Atari shop",
+      "That Sam's bike was stolen",
+      "That Mr. Rosso lives there"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sam ve Bill eve döndükten sonra tek başına kalan Neal, kumandanın açtığı garajda babasının arabasını görür.",
+    "explanation_en": "After Sam and Bill go home, Neal clicks the remote and watches a stranger's garage open to reveal his father's car.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q26",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'The Little Things' bölümünde okulu ziyaret eden Başkan Yardımcısı George Bush'a Lindsay'nin sorması için izin verilen sahte soru neydi, o ise gerçekte ne sordu?",
+    "question_en": "In 'The Little Things,' what safe question was Lindsay told to ask Vice President George Bush, and what did she ask instead?",
+    "options_tr": [
+      "En sevdiği ders sorulacaktı; o ise vergileri sordu",
+      "En sevdiği restoran sorulacaktı; o ise neden lise öğrencileriyle dürüstçe konuşmaktan korktuğunu sordu",
+      "Detroit ekonomisi sorulacaktı; o ise müziği sordu",
+      "Spor takımı sorulacaktı; o ise ödevleri sordu"
+    ],
+    "options_en": [
+      "Favorite subject; she asked about taxes",
+      "She was told to ask his favorite restaurant; instead she asked why he's scared of honest discourse with high-schoolers",
+      "Detroit economy; she asked about music",
+      "Sports team; she asked about homework"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bush'ın ekibi Lindsay'nin sorusunu sansürleyip restoran sormasını ister, ama Lindsay üçüncü bir soruyla çıkışı yapar.",
+    "explanation_en": "Bush's aides tell her to ask about his favorite restaurant, but Lindsay defies them to ask why he avoids honest discourse.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q27",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'Kim Kelly Is My Friend' bölümünde Kim Kelly, kendisine sürekli düşmanca davrandığı halde Lindsay'yi neden akşam yemeğine davet eder?",
+    "question_en": "In 'Kim Kelly Is My Friend,' why does the usually hostile Kim Kelly suddenly invite Lindsay to dinner at her house?",
+    "options_tr": [
+      "Daniel'ı kıskandırmak için",
+      "Matematik ödevini yaptırmak için",
+      "Ailesine 'düzgün' bir arkadaşı olduğunu gösterip teyzesinden kalan AMC Gremlin arabasını sattırmamaları için",
+      "Sam'e özür dilemek için"
+    ],
+    "options_en": [
+      "To make Daniel jealous",
+      "To make her do math homework",
+      "To show her parents she has a nice friend so they stop pressuring her to sell her inherited AMC Gremlin",
+      "To apologize to Sam"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kim'in evindeki şiddet ve gerginliği gören Lindsay, onunla birlikte Gremlin'e atlayıp kaçar.",
+    "explanation_en": "Kim needs a 'nice' friend to keep her abusive parents from forcing her to sell her AMC Gremlin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q28",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "NBC diziyi 15 bölüm yayınladıktan sonra iptal edince, yayınlanmayan son 3 bölüm ('Kim Kelly Is My Friend', 'Dead Dogs and Gym Teachers', 'Noshing and Moshing') ilk kez hangi kanalda gösterildi?",
+    "question_en": "After NBC canceled Freaks and Geeks with three episodes unaired, on which network did those final three episodes first air in 2000?",
+    "options_tr": [
+      "WB Network",
+      "MTV",
+      "Comedy Central",
+      "Fox Family Channel"
+    ],
+    "options_en": [
+      "The WB",
+      "MTV",
+      "Comedy Central",
+      "Fox Family Channel"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "NBC'nin yayınlamadığı 3 bölüm, Eylül ve Ekim 2000'de Fox Family Channel'da izleyiciyle buluştu.",
+    "explanation_en": "The three unaired episodes first aired on Fox Family Channel in September and October 2000.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q29",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki garaj kapısı kumandası ve bisiklet, 12. bölümde Neal Schweiber'ın hangi acı gerçeği öğrendiği geceyi simgeler?",
+    "question_en": "Which painful realization by Neal Schweiber in Episode 12 does this garage door opener and bicycle symbolize?",
+    "options_tr": [
+      "Babasının annesini aldattığını kendi gözleriyle görmesi",
+      "Kardeşi Barry'nin okulu bıraktığını öğrenmesi",
+      "Atari konsolunun bozulması",
+      "Ken'in gruptan ayrılması"
+    ],
+    "options_en": [
+      "Discovering his father's infidelity with his own eyes",
+      "Learning his brother Barry dropped out",
+      "His Atari breaking down",
+      "Ken leaving the group"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Neal bisikletiyle sokaklarda kumandaya basarak babasının arabasının saklandığı garajı bulur.",
+    "explanation_en": "Neal rides through the neighborhood clicking the remote until a stranger's garage opens onto his father's car.",
+    "imageAsset": "assets/images/questions/show_036_q29.png",
+    "visualPrompt_en": "Retro 1980s beige plastic garage door remote control beside a kid's bicycle handlebar on a suburban driveway at dusk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q30",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki vantrilok kuklası, 'Noshing and Moshing' bölümünde Neal'ın babasının ihanetini öğrenmesinin ardından sahnede ne yapmasına araç olur?",
+    "question_en": "In 'Noshing and Moshing,' how does Neal use this ventriloquist dummy on stage after learning about his father's affair?",
+    "options_tr": [
+      "Kuklayı okul müdürüne hediye eder",
+      "Partide kuklayı konuşturarak babası hakkında acımasız şakalar yapar",
+      "Bill'i korkutmak için kullanır",
+      "Cindy'ye aşkını ilan eder"
+    ],
+    "options_en": [
+      "He gifts the dummy to the principal",
+      "He performs a ventriloquist act making biting jokes about his father at the party",
+      "He uses it to scare Bill",
+      "He uses it to confess love to Cindy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Neal, babasının diş hekimliği müşterilerine verdiği partide kuklası üzerinden babasının ihanetini ima eden sert şakalar yapar.",
+    "explanation_en": "At his parents' party, Neal channels his anger through his ventriloquist act, making cutting jokes about his father.",
+    "imageAsset": "assets/images/questions/show_036_q30.png",
+    "visualPrompt_en": "Classic wooden ventriloquist dummy in a small bow tie sitting on a stool under a warm spotlight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q31",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Noshing and Moshing' bölümünde DJ'in 'Disko berbattır (Disco sucks)' diye bağıranlara çıkışması üzerine Ken Miller'ın verdiği hangi kısa yanıtı simgeler?",
+    "question_en": "In 'Noshing and Moshing,' when a DJ asks Ken if rock 'n' roll just teaches him to yell stuff, what does Ken shout back?",
+    "options_tr": [
+      "'Biz punk değiliz!'",
+      "'Sadece Neil Peart dinlerim!'",
+      "'Hayır, disko berbattır diye öğretiyor!' ('No, it teaches me that disco sucks!!')",
+      "'Burası McKinley Lisesi!'"
+    ],
+    "options_en": [
+      "'We're not punks!'",
+      "'I only listen to Neil Peart!'",
+      "'No, it teaches me that disco sucks!!'",
+      "'This is McKinley High!'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ken, DJ'in uzun azarlamasının ardından hiç bozuntuya vermeden 'Hayır, disko berbattır diye öğretiyor!' diye bağırır.",
+    "explanation_en": "After the DJ's rant, Ken simply yells back, 'No, it teaches me that disco sucks!!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_036_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated sarcastic young man yelling over faint 1970s disco music."
+  },
+  {
+    "id": "show_036_q32",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 14. bölümde ('Dead Dogs and Gym Teachers') Koç Fredericks'in Bill'in annesiyle çıkmaya başladıktan sonra Bill'in gönlünü almak için yaptığı hangi sahneyi temsil eder?",
+    "question_en": "In 'Dead Dogs and Gym Teachers,' what scene does this audio clue represent as Coach Fredricks tries to win over Bill after dating his mom?",
+    "options_tr": [
+      "Bill'i beyzbol takımına alması",
+      "Bill'e yeni bir televizyon alması",
+      "Okul bandosunu eve çağırması",
+      "Geeks ekibini go-kart sürmeye götürüp yanlışlıkla Bill'e çarpması"
+    ],
+    "options_en": [
+      "Drafting Bill to the baseball team",
+      "Buying Bill a new TV",
+      "Inviting the school band over",
+      "Taking the Geeks go-karting and accidentally crashing Bill"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Koç Fredericks, Bill'e go-kartta çarpıp kaza yaptırır ama ardından samimi bir konuşma yapar ve ikili TV başında yakınlaşır.",
+    "explanation_en": "Coach Fredricks accidentally crashes Bill during go-karting, then wins him over with an honest speech and TV time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_036_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated small go-kart engine revving followed by a rubber bumper thud."
+  },
+  {
+    "id": "show_036_q33",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Paul Feig'in pilot senaryoyu yazarken ilham aldığı kurgusal Detroit banliyösü 'Chippewa, Michigan' adı nereden gelmektedir?",
+    "question_en": "Where did series creator Paul Feig get the name of the fictional Detroit suburb 'Chippewa, Michigan'?",
+    "options_tr": [
+      "Kendi mezun olduğu Chippewa Valley Lisesi'nden",
+      "Michigan'daki bir gölden",
+      "Ünlü bir bateri markasından",
+      "Judd Apatow'un doğduğu kasabadan"
+    ],
+    "options_en": [
+      "From Chippewa Valley High School, which Paul Feig attended",
+      "From a lake in Michigan",
+      "From a famous drum brand",
+      "From Judd Apatow's hometown"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Paul Feig, kasabaya kendi okuduğu Chippewa Valley High School'un adını vermiştir.",
+    "explanation_en": "Paul Feig named the fictional town after Chippewa Valley High School, which he attended.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q34",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "DVD ve Blu-ray sürümünün yıllarca gecikmesinin en büyük sebebi neydi; yapımcılar Shout! Factory ile anlaşana kadar neden beklediler?",
+    "question_en": "Why was the home video release of Freaks and Geeks delayed for years until Shout! Factory stepped in?",
+    "options_tr": [
+      "NBC ana kasetleri kaybettiği için",
+      "Orijinal dönem rock müziklerinin (The Who, Rush, Billy Joel, Grateful Dead vb.) telif haklarını eksiksiz koruyacak bir şirket bulunana kadar bekledikleri için",
+      "Oyuncular telif davası açtığı için",
+      "Sansür kurulu onay vermediği için"
+    ],
+    "options_en": [
+      "NBC lost the master tapes",
+      "Creators refused to replace the expensive licensed period music (The Who, Rush, Grateful Dead) and waited for a company willing to clear it",
+      "The cast filed a royalty lawsuit",
+      "Censors blocked the release"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fox Family tekrarlarında müzikler değiştirilmişti; yaratıcılar DVD'de tüm orijinal şarkıların kalması için Shout! Factory ile anlaşana kadar bekledi.",
+    "explanation_en": "Creators insisted on keeping all original licensed songs intact for the DVD release, which Shout! Factory finally financed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q35",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin konuk oyuncuları arasında, okulun maskotu 'Herbert' rolünü canlandıran ve o dönem henüz kariyerinin başındaki ünlü aktör kimdir?",
+    "question_en": "Which then-up-and-coming actor appeared as a guest star playing the McKinley High school mascot Herbert?",
+    "options_tr": [
+      "Ben Stiller",
+      "Jason Schwartzman",
+      "Shia LaBeouf",
+      "Rashida Jones"
+    ],
+    "options_en": [
+      "Ben Stiller",
+      "Jason Schwartzman",
+      "Shia LaBeouf",
+      "Rashida Jones"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Shia LaBeouf okul maskotu Herbert'ı oynar; kolu kırılınca maskotluğu Sam Weir devralır.",
+    "explanation_en": "Shia LaBeouf played school mascot Herbert, whose broken arm leads Sam to take over the suit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q36",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "'The Little Things' bölümünde Ken Miller'ın kız arkadaşı Amy Andrews (Tuba Girl) kendisine hangi sırrını açıklar?",
+    "question_en": "In 'The Little Things,' what personal revelation does Ken Miller's girlfriend Amy Andrews ('Tuba Girl') share with him?",
+    "options_tr": [
+      "Okul bandosunu bıraktığını",
+      "Liseden mezun olup taşındığını",
+      "Mr. Rosso'nun kızı olduğunu",
+      "Doğuştan interseks (intersex) bir kadın olarak dünyaya geldiğini"
+    ],
+    "options_en": [
+      "That she quit the marching band",
+      "That she already graduated",
+      "That she is Mr. Rosso's daughter",
+      "That she was born an intersex woman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ken ilk başta bocalasa da tuvalette Sam ile konuştuktan sonra Amy'yi gerçekten sevdiğini fark eder ve ilişkisine sahip çıkar.",
+    "explanation_en": "After panicking briefly, a restroom talk with Sam helps Ken realize he genuinely cares for Amy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q37",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Paul Feig'in 2012'de Vanity Fair'a açıkladığı 'iptal edilmeyen 2. sezon' planlarına göre, Lindsay Weir Grateful Dead turnesinden yıllar sonra hangi mesleği seçecekti?",
+    "question_en": "According to Paul Feig's 2012 Vanity Fair interview on planned Season 2 storylines, what career would Lindsay Weir eventually pursue?",
+    "options_tr": [
+      "İnsan hakları avukatı",
+      "Müzik yapımcısı",
+      "Matematik profesörü",
+      "Lise rehber öğretmeni"
+    ],
+    "options_en": [
+      "Human rights lawyer",
+      "Music producer",
+      "Mathematics professor",
+      "High school guidance counselor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Feig, Lindsay'nin turnenin ardından insan hakları avukatı olacağını, Kim'in ise turnede hamile kalacağını planladıklarını anlatmıştır.",
+    "explanation_en": "Feig revealed that Lindsay would eventually become a human rights lawyer, while Bill would join the basketball team.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q38",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el yapımı kurabiye tepsisi ve kırık yumurta kabukları, 'Tricks and Treats' bölümünde Lindsay'nin annesini ekip arkadaşları için yüzüstü bıraktıktan sonra kazara kime yumurta fırlattığını simgeler?",
+    "question_en": "In 'Tricks and Treats,' after ditching her mom's Halloween cookie-handout to cruise with the Freaks, whom does Lindsay accidentally pelt with eggs?",
+    "options_tr": [
+      "Okul müdürüne",
+      "Kardeşi Sam Weir'a",
+      "Cindy Sanders'a",
+      "Bayan Kentner'a"
+    ],
+    "options_en": [
+      "The school principal",
+      "Her brother Sam Weir",
+      "Cindy Sanders",
+      "Mrs. Kentner"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cadılar Bayramı gecesi annesini bırakan Lindsay, arabayla gezerken farkında olmadan yürüyen kardeşi Sam'e yumurta atar.",
+    "explanation_en": "Cruising with the Freaks on Halloween night, Lindsay goes too far and accidentally pelts her own brother Sam with eggs.",
+    "imageAsset": "assets/images/questions/show_036_q38.png",
+    "visualPrompt_en": "Cracked raw eggshell beside a plate of untouched homemade Halloween cookies on a suburban porch step, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_036_q39",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Girlfriends and Boyfriends' bölümünde Bill Haverchuck'ın Sam'e Cindy hakkında yaptığı ve 'O bir vinil sandalye değildi!' diye savunduğu hangi komik sohbeti simgeler?",
+    "question_en": "In 'Girlfriends and Boyfriends,' what embarrassing claim about Cindy does Bill make to Sam, insisting 'It wasn't a squeak'?",
+    "options_tr": [
+      "Cindy'nin Sam'le alay ettiğini duyması",
+      "Cindy'nin sınavda kopya çektiğini söylemesi",
+      "Cindy'nin gaz çıkardığını ('She cut the cheese') ve suçu vinil sandalyeye attığını iddia etmesi",
+      "Cindy'nin müzik kulağının olmadığını söylemesi"
+    ],
+    "options_en": [
+      "Overhearing Cindy mock Sam",
+      "Claiming Cindy cheated on a test",
+      "Claiming Cindy farted ('cut the cheese') and blamed it on a vinyl chair",
+      "Saying Cindy is tone-deaf"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bill 'Sandalyeden gelen gıcırtı değildi, peynir kesme sesiydi' diyerek Sam'in Cindy hayranlığını sarsmaya çalışır.",
+    "explanation_en": "Bill insists Cindy 'cut the cheese' rather than the vinyl chair squeaking.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_036_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated faint vinyl chair squeak in a quiet school library."
+  },
+  {
+    "id": "show_036_q40",
+    "showId": "show_036",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'I'm with the Band' bölümünde Sam'in duş sonrası zorba Alan tarafından spor salonu dışına kilitlenmesiyle tüm okulun önünde nasıl bir duruma düştüğünü temsil eder?",
+    "question_en": "In 'I'm with the Band,' what humiliating situation does Alan lock Sam into after gym class?",
+    "options_tr": [
+      "Kızlar soyunma odasına girmesi",
+      "Beden hocasının düdüğünü yutması",
+      "Soyunma odasında sabaha kadar kilitli kalması",
+      "Üzerinde hiçbir kıyafet olmadan tüm okulun önünden çıplak koşmak zorunda kalması"
+    ],
+    "options_en": [
+      "Entering the girls' locker room",
+      "Swallowing the coach's whistle",
+      "Being locked in the locker room overnight",
+      "Being locked out naked and forced to streak in front of the entire school"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Duş almaktan kaçınan Sam'i Alan çırılçıplak kapı dışarı kilitleyince Sam koridorda tüm okulun önünden koşmak zorunda kalır.",
+    "explanation_en": "Alan locks a naked Sam out of the gym, forcing him to streak across the school hallways.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_036_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated heavy metal gym door slamming shut followed by echoing hallway footsteps and laughter."
+  }
+]

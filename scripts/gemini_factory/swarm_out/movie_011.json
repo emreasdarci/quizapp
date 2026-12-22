@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "movie_011_q01",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1966 yapımı bu spagetti western başyapıtının yönetmeni kimdir?",
+    "question_en": "Who directed this 1966 spaghetti western masterpiece?",
+    "options_tr": [
+      "Sergio Leone",
+      "Sergio Corbucci",
+      "John Ford",
+      "Sam Peckinpah"
+    ],
+    "options_en": [
+      "Sergio Leone",
+      "Sergio Corbucci",
+      "John Ford",
+      "Sam Peckinpah"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, İtalyan yönetmen Sergio Leone tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Italian filmmaker Sergio Leone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q02",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "'İyi' (Sarışın / Blondie) karakterini hangi oyuncu canlandırmaktadır?",
+    "question_en": "Which actor portrays 'The Good' (Blondie)?",
+    "options_tr": [
+      "John Wayne",
+      "Clint Eastwood",
+      "Henry Fonda",
+      "Charles Bronson"
+    ],
+    "options_en": [
+      "John Wayne",
+      "Clint Eastwood",
+      "Henry Fonda",
+      "Charles Bronson"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Clint Eastwood, filmde Tuco'nun 'Sarışın' (Blondie) diye hitap ettiği silahşoru canlandırır.",
+    "explanation_en": "Clint Eastwood plays the drifter whom Tuco nicknames 'Blondie'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q03",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "'Çirkin' lakaplı Meksikalı haydut Tuco karakterine kim hayat vermiştir?",
+    "question_en": "Who plays the Mexican bandit Tuco, known as 'The Ugly'?",
+    "options_tr": [
+      "Gian Maria Volonté",
+      "Franco Nero",
+      "Eli Wallach",
+      "Anthony Quinn"
+    ],
+    "options_en": [
+      "Gian Maria Volonté",
+      "Franco Nero",
+      "Eli Wallach",
+      "Anthony Quinn"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Eli Wallach, kurnaz ve geveze haydut Tuco rolüyle unutulmaz bir performans sergilemiştir.",
+    "explanation_en": "Eli Wallach delivered an iconic performance as the cunning and talkative bandit Tuco.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q04",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "'Kötü' olarak anılan acımasız kiralık katil Melek Göz (Angel Eyes) rolünü kim oynamıştır?",
+    "question_en": "Who portrays the ruthless mercenary Angel Eyes, known as 'The Bad'?",
+    "options_tr": [
+      "Jack Palance",
+      "James Coburn",
+      "Yul Brynner",
+      "Lee Van Cleef"
+    ],
+    "options_en": [
+      "Jack Palance",
+      "James Coburn",
+      "Yul Brynner",
+      "Lee Van Cleef"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lee Van Cleef, soğukkanlı ve acımasız Melek Göz karakterini canlandırmıştır.",
+    "explanation_en": "Lee Van Cleef portrayed the cold-blooded and ruthless Angel Eyes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q05",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin dünyaca ünlü müziklerini hangi besteci bestelemiştir?",
+    "question_en": "Which composer created the film's world-famous musical score?",
+    "options_tr": [
+      "Ennio Morricone",
+      "Nino Rota",
+      "Elmer Bernstein",
+      "Dimitri Tiomkin"
+    ],
+    "options_en": [
+      "Ennio Morricone",
+      "Nino Rota",
+      "Elmer Bernstein",
+      "Dimitri Tiomkin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ennio Morricone, ana tema ve 'The Ecstasy of Gold' dahil filmin tüm unutulmaz müziklerini bestelemiştir.",
+    "explanation_en": "Ennio Morricone composed the entire iconic score, including the main theme and 'The Ecstasy of Gold'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q06",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Üç ana karakter film boyunca neyin peşinde koşmaktadır?",
+    "question_en": "What are the three main characters hunting for throughout the film?",
+    "options_tr": [
+      "Çalınmış bir demiryolu tapusu",
+      "Gömülü 200.000 dolarlık Konfederasyon altını",
+      "Kayıp bir Meksika hazinesi haritası",
+      "Birlik ordusunun şifre defteri"
+    ],
+    "options_en": [
+      "A stolen railroad deed",
+      "$200,000 in buried Confederate gold",
+      "A lost Mexican treasure map",
+      "A Union Army cipher book"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Üçlü, bir mezarlığa gömülü olan 200.000 dolar değerindeki Konfederasyon altınını bulmak için yarışır.",
+    "explanation_en": "The trio races to find $200,000 worth of Confederate gold buried in a cemetery.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q07",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki desenli panço, geniş kenarlı şapka ve ince puro hangi karakterin simgesidir?",
+    "question_en": "The patterned poncho, wide-brimmed hat, and cigarillo shown in the image are the signature look of which character?",
+    "options_tr": [
+      "Melek Göz",
+      "Tuco",
+      "Sarışın (Blondie)",
+      "Bill Carson"
+    ],
+    "options_en": [
+      "Angel Eyes",
+      "Tuco",
+      "Blondie",
+      "Bill Carson"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sarışın, filmin son bölümünde bu ikonik pançoyu giyer ve ağzından ince purosunu eksik etmez.",
+    "explanation_en": "Blondie wears this iconic poncho in the final act and is rarely seen without his cigarillo.",
+    "imageAsset": "assets/images/questions/movie_011_q07.png",
+    "visualPrompt_en": "A woven olive-green patterned western poncho draped over a wooden fence beside a weathered brown wide-brimmed cowboy hat and a lit cigarillo resting on a saddlebag, warm desert sunset lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q08",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görselde eşmerkezli daireler halinde sıralanmış binlerce mezarın bulunduğu bu yerin adı nedir?",
+    "question_en": "What is the name of this vast cemetery arranged in concentric circles of thousands of graves?",
+    "options_tr": [
+      "Betterville Mezarlığı",
+      "Branston Tepesi",
+      "Santa Ana Mezarlığı",
+      "Sad Hill Mezarlığı"
+    ],
+    "options_en": [
+      "Betterville Cemetery",
+      "Branston Hill",
+      "Santa Ana Cemetery",
+      "Sad Hill Cemetery"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Altınların gömülü olduğu ve final düellosunun yaşandığı yer Sad Hill Mezarlığıdır.",
+    "explanation_en": "Sad Hill Cemetery is where the gold is buried and where the climactic showdown takes place.",
+    "imageAsset": "assets/images/questions/movie_011_q08.png",
+    "visualPrompt_en": "Aerial perspective of a vast circular western cemetery in a dry valley with thousands of wooden grave crosses arranged in concentric rings around a central stone-paved circular arena, golden afternoon sun, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q09",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Çakal ulumasını andıran bu iki notalık ikonik melodi filmin hangi müzik parçasına aittir?",
+    "question_en": "This iconic two-note motif resembling a coyote howl belongs to which piece of the film's score?",
+    "options_tr": [
+      "Filmin ana teması",
+      "Birlik ordusu marşı",
+      "Kiliseye giriş müziği",
+      "Tren kaçış müziği"
+    ],
+    "options_en": [
+      "The film's main theme",
+      "The Union Army march",
+      "The mission entrance theme",
+      "The train escape theme"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ennio Morricone'nin çakal ulumasından esinlendiği iki notalık motif, filmin ana temasının imzasıdır.",
+    "explanation_en": "Ennio Morricone's two-note motif inspired by a coyote howl is the signature of the film's main theme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_011_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio recreation of a two-note breathy flute/ocarina desert call motif with subtle electric guitar twang and dry reverb, 3 seconds."
+  },
+  {
+    "id": "movie_011_q10",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Uzak bir tüfek atışının ardından kopan ip sesi, Sarışın ve Tuco'nun hangi ortak planını hatırlatır?",
+    "question_en": "The sound of a distant rifle shot followed by a snapping rope recalls which joint scheme of Blondie and Tuco?",
+    "options_tr": [
+      "Banka soygunu planı",
+      "Ödül avcılığı dolandırıcılığı",
+      "Tren vagonu ayırma planı",
+      "Köprü yıkım planı"
+    ],
+    "options_en": [
+      "Their bank robbery scheme",
+      "Their bounty-hunting scam",
+      "Their train uncoupling plan",
+      "Their bridge demolition plan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sarışın, Tuco'yu ödül için teslim eder ve tam asılacağı anda uzaktan ipi vurarak onu kurtarır.",
+    "explanation_en": "Blondie turns Tuco in for the bounty and shoots the hangman's rope from afar just as Tuco is about to be hanged.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_011_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio foley: crisp distant rifle crack followed immediately by the taut snap of a heavy hemp rope breaking, 2 seconds."
+  },
+  {
+    "id": "movie_011_q11",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Film hangi tarihi savaş sırasında geçmektedir?",
+    "question_en": "During which historical war is the film set?",
+    "options_tr": [
+      "Meksika-Amerika Savaşı",
+      "Amerikan Bağımsızlık Savaşı",
+      "Amerikan İç Savaşı",
+      "İspanya-Amerika Savaşı"
+    ],
+    "options_en": [
+      "The Mexican-American War",
+      "The American Revolutionary War",
+      "The American Civil War",
+      "The Spanish-American War"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hikaye, Birlik ve Konfederasyon ordularının çarpıştığı Amerikan İç Savaşı'nın arka planında geçer.",
+    "explanation_en": "The story unfolds against the backdrop of the American Civil War between Union and Confederate forces.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q12",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ölmeden önce gömülü altının yerini Tuco ve Sarışın'a açıklayan Konfederasyon askerinin adı nedir?",
+    "question_en": "What is the name of the dying Confederate soldier who reveals the buried gold's location to Tuco and Blondie?",
+    "options_tr": [
+      "Arch Stanton",
+      "Yüzbaşı Clinton",
+      "Onbaşı Wallace",
+      "Bill Carson"
+    ],
+    "options_en": [
+      "Arch Stanton",
+      "Captain Clinton",
+      "Corporal Wallace",
+      "Bill Carson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çöldeki at arabasında ölmek üzere olan Bill Carson, mezarlığın adını Tuco'ya, mezarın adını ise Sarışın'a söyler.",
+    "explanation_en": "Dying in a desert stagecoach, Bill Carson tells Tuco the cemetery's name and Blondie the name on the grave.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q13",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarışın ve Tuco neden altınları bulana kadar birbirlerini öldüremezler?",
+    "question_en": "Why can Blondie and Tuco not kill each other until they reach the gold?",
+    "options_tr": [
+      "Tuco mezarlığın adını, Sarışın ise mezarın üzerindeki ismi bilmektedir",
+      "Harita iki parçaya bölünmüştür",
+      "İkisi de aynı kelepçeyle birbirine bağlıdır",
+      "Altın sandığının iki ayrı anahtarı vardır"
+    ],
+    "options_en": [
+      "Tuco knows the cemetery name, while Blondie knows the name on the grave",
+      "The treasure map is torn into two halves",
+      "They are handcuffed to each other",
+      "The gold chest requires two separate keys"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bill Carson mezarlığın adını Tuco'ya, mezarın adını ise Sarışın'a fısıldadığı için ikisi de birbirine muhtaç kalır.",
+    "explanation_en": "Because Bill Carson told Tuco the cemetery and Blondie the grave name, each needs the other alive to find the gold.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q14",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarışın, ortaklıklarını bozduktan sonra Tuco'yu çölde bırakır. Tuco intikam için Sarışın'ı yakaladığında ona ne yapar?",
+    "question_en": "After Blondie ends their partnership and leaves Tuco in the desert, what does Tuco force Blondie to do for revenge?",
+    "options_tr": [
+      "Onu bir trene bağlar",
+      "Susuz şekilde kızgın çölde yürütür",
+      "Birlik ordusuna esir olarak satar",
+      "Ellerini bağlayıp nehre atar"
+    ],
+    "options_en": [
+      "Ties him to a moving train",
+      "Forces him to march across the scorching desert without water",
+      "Sells him as a prisoner to the Union Army",
+      "Binds his hands and throws him in a river"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tuco, Sarışın'ı güneş altında susuz yürütürken kendisi şemsiye altında at üzerinde su içer.",
+    "explanation_en": "Tuco forces Blondie to march across the desert without water while riding behind him under a parasol.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q15",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Altınların aslında gömülü olduğu isimsiz mezarın hemen yanındaki mezarda kimin adı yazılıdır?",
+    "question_en": "Whose name is written on the grave right next to the unmarked grave where the gold is actually buried?",
+    "options_tr": [
+      "Bill Carson",
+      "Pablo Ramírez",
+      "Arch Stanton",
+      "Thomas Baker"
+    ],
+    "options_en": [
+      "Bill Carson",
+      "Pablo Ramírez",
+      "Arch Stanton",
+      "Thomas Baker"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tuco önce Arch Stanton'ın mezarını kazar; ancak altınlar hemen yanındaki 'Bilinmeyen' (Unknown) yazılı mezardadır.",
+    "explanation_en": "Tuco first digs up Arch Stanton's grave, but the gold is actually buried in the 'Unknown' grave right beside it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q16",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Melek Göz, Betterville esir kampında hangi kimlikle görev yapmaktadır?",
+    "question_en": "Under what role is Angel Eyes operating at the Betterville prisoner-of-war camp?",
+    "options_tr": [
+      "Konfederasyon generali",
+      "Kamp doktoru",
+      "Sivil tüccar",
+      "Birlik çavuşu"
+    ],
+    "options_en": [
+      "Confederate general",
+      "Camp doctor",
+      "Civilian merchant",
+      "Union sergeant"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Melek Göz, Betterville esir kampında Birlik ordusu çavuşu olarak görev yapmaktadır.",
+    "explanation_en": "Angel Eyes poses as a Union Army sergeant at the Betterville POW camp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q17",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarışın ve Tuco, Branston Köprüsü'nü neden havaya uçururlar?",
+    "question_en": "Why do Blondie and Tuco blow up Branston Bridge?",
+    "options_tr": [
+      "İki ordunun başka yere gitmesini sağlayıp Sad Hill'e geçebilmek için",
+      "Birlik komutanından para ödülü almak için",
+      "Melek Göz'ün trenini durdurmak için",
+      "Altınları nehir yatağında aramak için"
+    ],
+    "options_en": [
+      "To make both armies leave so they can cross safely to Sad Hill",
+      "To collect a cash reward from the Union commander",
+      "To stop Angel Eyes' supply train",
+      "To search the riverbed for the gold"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Köprü yıkılınca iki ordu da artık savaşacak bir hedef kalmadığı için bölgeden ayrılır ve ikili rahatça karşıya geçer.",
+    "explanation_en": "Once the bridge is destroyed, both armies have nothing left to fight over and withdraw, letting Blondie and Tuco cross.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q18",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dairesel taş meydanın ortasına bırakılan taşın altında ne yazılıdır?",
+    "question_en": "What is written on the underside of the stone placed at the center of the circular paved arena?",
+    "options_tr": [
+      "Altınların toplam tutarı",
+      "Doğru mezarın adı (aslında boş bırakılmıştır)",
+      "Bill Carson'ın vasiyeti",
+      "Sad Hill'in koordinatları"
+    ],
+    "options_en": [
+      "The total amount of the gold",
+      "The name of the true grave (actually left blank)",
+      "Bill Carson's will",
+      "The coordinates of Sad Hill"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sarışın mezarın adını taşa yazdığını söyler; aslında taşın altı boştur çünkü altınlar 'Bilinmeyen' (isimsiz) mezardadır.",
+    "explanation_en": "Blondie claims he wrote the grave's name on the stone, though it is actually blank because the gold is in an unmarked grave.",
+    "imageAsset": "assets/images/questions/movie_011_q18.png",
+    "visualPrompt_en": "A single flat pale desert rock resting at the exact center of a dusty circular stone-paved arena surrounded by distant wooden crosses, dramatic high-noon shadows, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q19",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Çölde başıboş ilerleyen bu at arabasında Tuco ve Sarışın kiminle karşılaşır?",
+    "question_en": "Whom do Tuco and Blondie encounter inside this runaway stagecoach in the desert?",
+    "options_tr": [
+      "Melek Göz ve çetesiyle",
+      "Tuco'nun kardeşi Rahip Pablo ile",
+      "Ölmek üzere olan Bill Carson ile",
+      "Birlik ordusu generali ile"
+    ],
+    "options_en": [
+      "Angel Eyes and his gang",
+      "Tuco's brother Father Pablo",
+      "The dying Bill Carson",
+      "A Union Army general"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ölü ve yaralı Konfederasyon askerleriyle dolu bu arabada ölmek üzere olan Bill Carson'ı bulurlar.",
+    "explanation_en": "Inside the carriage filled with dead and wounded Confederate soldiers, they find the dying Bill Carson.",
+    "imageAsset": "assets/images/questions/movie_011_q19.png",
+    "visualPrompt_en": "A weathered wooden 19th-century stagecoach halted in an arid sunlit desert with dusty gray Confederate uniforms and canteens visible near the open door, wide western landscape, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q20",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dinamitlerle döşenmiş bu ahşap köprü filmde hangi isimle anılır?",
+    "question_en": "By what name is this dynamite-rigged wooden bridge known in the film?",
+    "options_tr": [
+      "Betterville Köprüsü",
+      "Rio Grande Köprüsü",
+      "Santa Fe Köprüsü",
+      "Branston Köprüsü"
+    ],
+    "options_en": [
+      "Betterville Bridge",
+      "Rio Grande Bridge",
+      "Santa Fe Bridge",
+      "Branston Bridge"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Birlik ve Konfederasyon birliklerinin günlerce kanlı şekilde savaştığı bu köprü Branston Köprüsü'dür.",
+    "explanation_en": "This bridge, fought over senselessly by Union and Confederate troops, is Branston Bridge.",
+    "imageAsset": "assets/images/questions/movie_011_q20.png",
+    "visualPrompt_en": "A long timber-truss wooden bridge spanning a wide shallow river between rocky hills, wooden crates of dynamite stacked beneath the central support beams, Civil War era atmosphere, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q21",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "'Ateş etmen gerekiyorsa ateş et, konuşma!' repliğini Tuco hangi sahnede söyler?",
+    "question_en": "In which scene does Tuco deliver the line 'When you have to shoot, shoot. Don't talk'?",
+    "options_tr": [
+      "Küvetteyken kendisine uzun bir konuşma yapan tek kollu ödül avcısını vurduktan sonra",
+      "Finaldeki üçlü düelloda Melek Göz'e karşı",
+      "Betterville esir kampında Onbaşı Wallace'a karşı",
+      "Silah dükkanındaki satıcıya karşı"
+    ],
+    "options_en": [
+      "After shooting the one-armed bounty hunter who monologues at him in a bathtub",
+      "Against Angel Eyes during the final three-way standoff",
+      "To Corporal Wallace at the Betterville POW camp",
+      "To the gunsmith after assembling his revolver"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tek kollu ödül avcısı intikam konuşması yaparken Tuco köpüklerin altındaki tabancasıyla onu vurur ve bu ikonik sözü söyler.",
+    "explanation_en": "While the one-armed gunman delivers a revenge speech, Tuco shoots him through the bath suds and utters this famous line.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_011_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voice actor delivering a raspy, wry western bandit line: 'When you have to shoot, shoot. Don't talk.' with subtle splash echo, 3 seconds."
+  },
+  {
+    "id": "movie_011_q22",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Tuco'nun Sad Hill Mezarlığı'nda mezarlar arasında çılgınca koşarken çalan bu ünlü parçanın adı nedir?",
+    "question_en": "What is the title of this famous piece played as Tuco frantically runs among the graves at Sad Hill Cemetery?",
+    "options_tr": [
+      "The Story of a Soldier",
+      "The Ecstasy of Gold",
+      "The Sundown",
+      "The Strong"
+    ],
+    "options_en": [
+      "The Story of a Soldier",
+      "The Ecstasy of Gold",
+      "The Sundown",
+      "The Strong"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ennio Morricone'nin 'The Ecstasy of Gold' (L'estasi dell'oro) eseri, sinema tarihinin en ünlü sahnelerinden birine eşlik eder.",
+    "explanation_en": "Ennio Morricone's 'The Ecstasy of Gold' (L'estasi dell'oro) accompanies Tuco's frenzied search among the graves.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_011_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio orchestral crescendo with soaring wordless soprano vocal, galloping strings, and brass fanfare, 4 seconds."
+  },
+  {
+    "id": "movie_011_q23",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Sarışın'ın tedavi gördüğü manastırda Tuco'nun karşılaştığı ve tartışma yaşadığı kardeşi kimdir?",
+    "question_en": "Who is Tuco's brother, whom he encounters and argues with at the mission where Blondie recovers?",
+    "options_tr": [
+      "Şerif Mateo Ramírez",
+      "Albay Carlos Ramírez",
+      "Rahip Pablo Ramírez",
+      "Doktor Luis Ramírez"
+    ],
+    "options_en": [
+      "Sheriff Mateo Ramírez",
+      "Colonel Carlos Ramírez",
+      "Father Pablo Ramírez",
+      "Doctor Luis Ramírez"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tuco'nun kardeşi Rahip Pablo Ramírez, San Antonio Misyonu'nda görev yapan bir din adamıdır.",
+    "explanation_en": "Tuco's brother is Father Pablo Ramírez, a priest serving at the San Antonio Mission.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q24",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Finaldeki üçlü düello sırasında Tuco tetiği çektiğinde tabancası neden ateş almaz?",
+    "question_en": "Why does Tuco's revolver fail to fire when he pulls the trigger during the final three-way standoff?",
+    "options_tr": [
+      "Silahı çamura düştüğü için tutukluk yapmıştır",
+      "Mermileri köprü patlamasında ıslanmıştır",
+      "Melek Göz onun silahını değiştirmiştir",
+      "Sarışın bir gece önce Tuco'nun mermilerini gizlice boşaltmıştır"
+    ],
+    "options_en": [
+      "His gun jammed after falling in the mud",
+      "His ammunition got wet during the bridge explosion",
+      "Angel Eyes swapped his revolver",
+      "Blondie secretly unloaded Tuco's gun the night before"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sarışın, bir gece önce Tuco uyurken onun tabancasındaki tüm mermileri gizlice çıkararak düelloda avantaj sağlamıştır.",
+    "explanation_en": "Blondie secretly emptied Tuco's revolver the night before while Tuco was asleep, ensuring only Angel Eyes was a threat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q25",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Branston Köprüsü için yapılan anlamsız savaştan bıkan ve köprünün yıkılmasını isteyen alkolik Birlik subayının adı nedir?",
+    "question_en": "What is the name of the alcoholic Union officer who despises the senseless battle over Branston Bridge and wishes it destroyed?",
+    "options_tr": [
+      "Yüzbaşı Clinton",
+      "Binbaşı Stevens",
+      "Teğmen Harper",
+      "Albay Canby"
+    ],
+    "options_en": [
+      "Captain Clinton",
+      "Major Stevens",
+      "Lieutenant Harper",
+      "Colonel Canby"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aldo Giuffrè'nin canlandırdığı Yüzbaşı Clinton, askerlerinin bu köprü uğruna ölmesine dayanamaz ve köprü yıkılınca huzur içinde ölür.",
+    "explanation_en": "Played by Aldo Giuffrè, Captain Clinton hates seeing his men die for the bridge and dies peacefully upon hearing it destroyed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q26",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tuco, Betterville'den sonra kendisini götüren trenden kaçtıktan sonra Onbaşı Wallace ile arasındaki kelepçe zincirini nasıl koparır?",
+    "question_en": "After escaping the train from Betterville, how does Tuco sever the handcuff chain linking him to Corporal Wallace?",
+    "options_tr": [
+      "Bir demirciden çaldığı keskiyle",
+      "Zinciri tren rayının üzerine koyup geçen trenin kesmesini sağlayarak",
+      "Tabancasıyla zincire ateş ederek",
+      "Kelepçe anahtarını Wallace'ın çizmesinden bularak"
+    ],
+    "options_en": [
+      "With a chisel stolen from a blacksmith",
+      "By laying the chain across the railroad track for a passing train to sever",
+      "By shooting the chain with a revolver",
+      "By finding the key inside Wallace's boot"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tuco, baygın haldeki Onbaşı Wallace'ı rayların yanına sürükler ve zinciri rayın üzerine yerleştirerek geçen trenin kesmesini sağlar.",
+    "explanation_en": "Tuco drags the dead Corporal Wallace beside the tracks and positions the chain on the rail so a passing train snaps it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q27",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Melek Göz'ün Tuco'yu sorgulayıp dövdürdüğü Birlik esir kampının adı nedir?",
+    "question_en": "What is the name of the Union prisoner-of-war camp where Angel Eyes interrogates and has Tuco beaten?",
+    "options_tr": [
+      "Andersonville",
+      "Fort Sumner",
+      "Betterville",
+      "Camp Douglas"
+    ],
+    "options_en": [
+      "Andersonville",
+      "Fort Sumner",
+      "Betterville",
+      "Camp Douglas"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tuco ve Sarışın, Konfederasyon üniforması giydikleri için yakalanıp Betterville esir kampına götürülürler.",
+    "explanation_en": "Captured while wearing Confederate uniforms, Tuco and Blondie are taken to the Betterville POW camp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q28",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Bu film, Sergio Leone ve Clint Eastwood'un birlikte yaptığı hangi ünlü üçlemenin son filmidir?",
+    "question_en": "This film is the third and final installment of which famous trilogy by Sergio Leone and Clint Eastwood?",
+    "options_tr": [
+      "Bir Zamanlar Üçlemesi",
+      "Meksika Üçlemesi",
+      "Vahşi Batı Üçlemesi",
+      "Dolar Üçlemesi"
+    ],
+    "options_en": [
+      "The Once Upon a Time Trilogy",
+      "The Mexico Trilogy",
+      "The Wild West Trilogy",
+      "The Dollars Trilogy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 'Bir Avuç Dolar' ve 'Birkaç Dolar İçin' filmlerinin ardından Dolar Üçlemesi'nin üçüncü halkasıdır.",
+    "explanation_en": "Following 'A Fistful of Dollars' and 'For a Few Dollars More', it is the third film in the Dollars Trilogy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q29",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki farklı tabanca parçalarından tek bir özel silah birleştirme sahnesi hangi karaktere aittir?",
+    "question_en": "Which character assembles a custom revolver from parts of multiple guns as depicted in this image?",
+    "options_tr": [
+      "Tuco",
+      "Sarışın",
+      "Melek Göz",
+      "Onbaşı Wallace"
+    ],
+    "options_en": [
+      "Tuco",
+      "Blondie",
+      "Angel Eyes",
+      "Corporal Wallace"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tuco, bir silah dükkanında üç farklı tabancanın parçalarını dinleyerek ve deneyerek kendi silahını birleştirir.",
+    "explanation_en": "In a gunsmith's shop, Tuco expertly combines parts from three different revolvers to build his own custom weapon.",
+    "imageAsset": "assets/images/questions/movie_011_q29.png",
+    "visualPrompt_en": "Wooden counter of a 19th-century western gunsmith shop with disassembled revolver cylinders, barrels, and grips laid out neatly beside brass cartridges, warm indoor lamp light, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q30",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Betterville esir kampındaki bu esir orkestrası neden sürekli müzik çalmaya zorlanmaktadır?",
+    "question_en": "Why is this prisoner band at the Betterville POW camp forced to play music continuously?",
+    "options_tr": [
+      "Askerlerin moralini yükseltmek için",
+      "Barakada işkence gören esirlerin çığlıklarını bastırmak için",
+      "Kaçış tüneli kazma seslerini gizlemek için",
+      "Ziyaretçi generalleri karşılamak için"
+    ],
+    "options_en": [
+      "To boost the soldiers' morale",
+      "To drown out the screams of prisoners being beaten inside the barracks",
+      "To mask the sounds of an escape tunnel",
+      "To welcome visiting generals"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Melek Göz, Tuco'yu sorgulatırken çığlıklarının duyulmaması için esir orkestrasına 'The Story of a Soldier' parçasını çaldırır.",
+    "explanation_en": "Angel Eyes orders the prisoner band to play 'The Story of a Soldier' more loudly to drown out Tuco's screams during interrogation.",
+    "imageAsset": "assets/images/questions/movie_011_q30.png",
+    "visualPrompt_en": "A group of weary Civil War prisoners sitting on wooden benches outside a timber barracks playing brass horns, a fiddle, and an accordion in a dusty camp yard, muted earthy tones, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q31",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "'Dünyada iki tür insan vardır dostum: Silahı dolu olanlar ve kazanlar. Sen kazıyorsun.' sözünü kim kime söyler?",
+    "question_en": "Who says 'You see, in this world there's two kinds of people, my friend: those with loaded guns, and those who dig. You dig' — and to whom?",
+    "options_tr": [
+      "Melek Göz, Bill Carson'a",
+      "Tuco, Rahip Pablo'ya",
+      "Sarışın, Tuco'ya",
+      "Melek Göz, Sarışın'a"
+    ],
+    "options_en": [
+      "Angel Eyes to Bill Carson",
+      "Tuco to Father Pablo",
+      "Blondie to Tuco",
+      "Angel Eyes to Blondie"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Final düellosunda Melek Göz'ü öldürdükten sonra Sarışın, Tuco'ya küreği uzatıp bu ünlü repliği söyler.",
+    "explanation_en": "After killing Angel Eyes in the standoff, Blondie tosses Tuco a shovel and delivers this iconic line.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_011_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voice actor in a calm, gravelly low whisper: 'Those with loaded guns, and those who dig. You dig.' over dry desert wind, 3 seconds."
+  },
+  {
+    "id": "movie_011_q32",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Taş zeminde yankılanan çizmeler ve kılıfına uzanan ellerin gerilimli sesi filmin hangi zirve anına aittir?",
+    "question_en": "The tense crunch of boots on stone and hands hovering over holsters belongs to which climactic moment?",
+    "options_tr": [
+      "Açılış sahnesindeki çiftlik baskınına",
+      "Branston Köprüsü'ndeki topçu ateşine",
+      "Kasabadaki silah dükkanı soygununa",
+      "Sad Hill Mezarlığı'ndaki üçlü Meksika düellosuna"
+    ],
+    "options_en": [
+      "The farmhouse raid in the opening scene",
+      "The artillery barrage at Branston Bridge",
+      "The gunsmith shop holdup in town",
+      "The three-way Mexican standoff at Sad Hill Cemetery"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sarışın, Melek Göz ve Tuco'nun Sad Hill'in taş meydanındaki üçlü düellosu sinema tarihinin en ikonik final sahnelerindendir.",
+    "explanation_en": "The three-way Mexican standoff between Blondie, Angel Eyes, and Tuco in Sad Hill's circular arena is one of cinema's most iconic finales.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_011_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio foley: slow spurs jingling, dry gravel footsteps stopping, and leather holster creaking in tense silence, 2 seconds."
+  },
+  {
+    "id": "movie_011_q33",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Filmin çöl sahneleri ve Sad Hill Mezarlığı gerçekte ağırlıklı olarak hangi ülkede çekilmiştir?",
+    "question_en": "In which country were most of the film's desert scenes and Sad Hill Cemetery actually filmed?",
+    "options_tr": [
+      "İspanya",
+      "Meksika",
+      "ABD (Arizona)",
+      "Fas"
+    ],
+    "options_en": [
+      "Spain",
+      "Mexico",
+      "USA (Arizona)",
+      "Morocco"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dış çekimler ağırlıklı olarak İspanya'nın Almería çölünde ve Burgos eyaletindeki Sad Hill vadisinde gerçekleştirilmiştir.",
+    "explanation_en": "Exterior shooting took place primarily in Spain, including the Tabernas Desert in Almería and the Sad Hill valley in Burgos.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q34",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Filmin açılış bölümünde Melek Göz'ün Bill Carson hakkında bilgi almak için sorgulayıp öldürdüğü çiftçinin adı nedir?",
+    "question_en": "What is the name of the farmer whom Angel Eyes interrogates and kills in the opening sequence to learn about Bill Carson?",
+    "options_tr": [
+      "Harper",
+      "Stevens",
+      "Wallace",
+      "Stanton"
+    ],
+    "options_en": [
+      "Harper",
+      "Stevens",
+      "Wallace",
+      "Stanton"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Melek Göz, eski Konfederasyon askeri Stevens'ı evinde sorguladıktan sonra hem onu hem de oğlunu öldürür.",
+    "explanation_en": "Angel Eyes interrogates former Confederate soldier Stevens at his farmhouse before killing him and his son.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q35",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Stevens'ı öldürmesi için Melek Göz'ü tutan, ancak ardından Melek Göz tarafından öldürülen adamın adı nedir?",
+    "question_en": "What is the name of the man who hires Angel Eyes to kill Stevens, only to be killed by Angel Eyes himself?",
+    "options_tr": [
+      "Jackson",
+      "Clinton",
+      "Baker",
+      "Ramírez"
+    ],
+    "options_en": [
+      "Jackson",
+      "Clinton",
+      "Baker",
+      "Ramírez"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Baker, Stevens'ı öldürmesi için Melek Göz'e para öder; fakat Stevens da Baker'ı öldürmesi için para verince Melek Göz işi iki taraflı tamamlar.",
+    "explanation_en": "Baker hires Angel Eyes to kill Stevens, but Stevens pays Angel Eyes to kill Baker in return — and Angel Eyes always finishes a job he's paid for.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q36",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "İdam fermanlarında okunan Tuco'nun tam adı aşağıdakilerden hangisidir?",
+    "question_en": "Which of the following is Tuco's full name as read aloud on his arrest warrants?",
+    "options_tr": [
+      "Tuco Antonio Esteban Cruz Ramírez",
+      "Tuco Alejandro Felipe Diego Ramírez",
+      "Tuco Fernando Ignacio Miguel Ramírez",
+      "Tuco Benedicto Pacífico Juan María Ramírez"
+    ],
+    "options_en": [
+      "Tuco Antonio Esteban Cruz Ramírez",
+      "Tuco Alejandro Felipe Diego Ramírez",
+      "Tuco Fernando Ignacio Miguel Ramírez",
+      "Tuco Benedicto Pacífico Juan María Ramírez"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tuco'nun tam adı 'Tuco Benedicto Pacífico Juan María Ramírez'dir ve filmde 'Fare' (The Rat) lakabıyla da anılır.",
+    "explanation_en": "Tuco's full name is Tuco Benedicto Pacífico Juan María Ramírez, also known as 'The Rat'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q37",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Sarışın, altının kendi payını alıp uzaklaşırken Tuco'yu son sahnede nasıl bırakır?",
+    "question_en": "How does Blondie leave Tuco in the final scene after taking his own half of the gold?",
+    "options_tr": [
+      "Boynunda ilmikle sallanan bir mezar haçının üstünde bırakıp uzaktan ipi vurur",
+      "Onu bir ağaca bağlayıp atını yanında bırakır",
+      "Tüm altını alıp Tuco'yu boş mezarın içinde bırakır",
+      "Onu Birlik devriyesine teslim eder"
+    ],
+    "options_en": [
+      "Balanced on a wobbly grave cross with a noose around his neck, before shooting the rope from afar",
+      "Tied to a tree with his horse left nearby",
+      "Taking all the gold and leaving Tuco in the empty grave",
+      "Handing him over to a Union patrol"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sarışın, Tuco'nun payını yanında bırakıp onu dengesiz bir haçın üstünde ilmikle bırakır; uzaklaştıktan sonra ipi vurarak son kez hayatını kurtarır.",
+    "explanation_en": "Blondie leaves Tuco's half of the gold beneath him, perched on an unsteady grave cross in a noose, then shoots the rope from a distance.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q38",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dengesiz ahşap mezar haçı, ilmik ve altın dolu heybe filmin hangi sahnesini simgeler?",
+    "question_en": "The wobbly wooden grave cross, noose, and gold-filled saddlebags in this image symbolize which scene?",
+    "options_tr": [
+      "Tuco'nun ilk kasabada yakalanışını",
+      "Filmin finalinde Sarışın'ın Tuco'yu bırakıp uzaktan ipi vurduğu sahneyi",
+      "Bill Carson'ın gömüldüğü anı",
+      "Melek Göz'ün Betterville'den ayrılışını"
+    ],
+    "options_en": [
+      "Tuco's capture in the first town",
+      "The finale where Blondie leaves Tuco on the cross and shoots the rope from afar",
+      "The moment Bill Carson is buried",
+      "Angel Eyes' departure from Betterville"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin kapanış sahnesinde Tuco, altında kendi altın payıyla birlikte sallanan bir haçın üzerinde dengede durmaya çalışır.",
+    "explanation_en": "In the closing scene, Tuco struggles to keep his balance on a wooden grave cross above his share of the gold until Blondie shoots the rope.",
+    "imageAsset": "assets/images/questions/movie_011_q38.png",
+    "visualPrompt_en": "A weathered crooked wooden grave cross standing beneath a bare dead tree branch with a coiled hemp noose hanging above heavy canvas saddlebags spilling gold coins on dry earth, dramatic sunset sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q39",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Yavaşça yükselen gitar, trompet ve kastanyetlerle gerilimi tırmandıran bu final düellosu parçasının adı nedir?",
+    "question_en": "What is the title of this slow-building final duel piece featuring guitar, trumpet, and castanets?",
+    "options_tr": [
+      "The Desert",
+      "The Carriage of the Spirits",
+      "The Trio (Il Triello)",
+      "Marcia"
+    ],
+    "options_en": [
+      "The Desert",
+      "The Carriage of the Spirits",
+      "The Trio (Il Triello)",
+      "Marcia"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ennio Morricone'nin 'The Trio' (Il Triello) adlı eseri, üçlü düellodaki yakın çekimlerle mükemmel bir ritim kurar.",
+    "explanation_en": "Ennio Morricone's 'The Trio' (Il Triello) builds the rhythm of the close-up edits during the final three-way standoff.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_011_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio western duel cue: tense acoustic guitar arpeggio, sharp castanet clicks, and a lone dramatic mariachi trumpet swell, 4 seconds."
+  },
+  {
+    "id": "movie_011_q40",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Final düellosunun en kritik anında duyulan boş tabanca tetiği 'tık' sesi hangi karakterin silahından gelir?",
+    "question_en": "At the climax of the final standoff, the dry metallic click of an empty revolver chamber comes from whose gun?",
+    "options_tr": [
+      "Sarışın'ın",
+      "Melek Göz'ün",
+      "Bill Carson'ın",
+      "Tuco'nun"
+    ],
+    "options_en": [
+      "Blondie's",
+      "Angel Eyes'",
+      "Bill Carson's",
+      "Tuco's"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sarışın bir gece önce Tuco'nun mermilerini boşalttığı için Tuco tetiği çektiğinde yalnızca boş bir 'tık' sesi duyulur.",
+    "explanation_en": "Because Blondie unloaded Tuco's revolver the night before, Tuco hears only an empty click when he pulls the trigger.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_011_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio foley: two rapid dry metallic clicks of a revolver hammer striking empty chambers in outdoor silence, 2 seconds."
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_045_q01",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Once Upon a Time in the West (Bir Zamanlar Batıda, 1968) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Once Upon a Time in the West (1968)?",
+    "options_tr": [
+      "Sergio Leone",
+      "John Ford",
+      "Sam Peckinpah",
+      "Clint Eastwood"
+    ],
+    "options_en": [
+      "Sergio Leone",
+      "John Ford",
+      "Sam Peckinpah",
+      "Clint Eastwood"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, spagetti western ustası Sergio Leone tarafından yönetilmiştir.",
+    "explanation_en": "Once Upon a Time in the West was directed by Sergio Leone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q02",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin unutulmaz müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the iconic score for Once Upon a Time in the West?",
+    "options_tr": [
+      "Nino Rota",
+      "Ennio Morricone",
+      "Max Steiner",
+      "Elmer Bernstein"
+    ],
+    "options_en": [
+      "Nino Rota",
+      "Ennio Morricone",
+      "Max Steiner",
+      "Elmer Bernstein"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin müzikleri Ennio Morricone tarafından bestelenmiş ve yönetilmiştir.",
+    "explanation_en": "The film score was composed and conducted by Ennio Morricone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q03",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Alışılmışın dışında kötü adam (against type) Frank rolünü hangi ünlü Amerikalı aktör canlandırmıştır?",
+    "question_en": "Which famous American actor was cast against type as the ruthless villain Frank?",
+    "options_tr": [
+      "John Wayne",
+      "Gregory Peck",
+      "Henry Fonda",
+      "Gary Cooper"
+    ],
+    "options_en": [
+      "John Wayne",
+      "Gregory Peck",
+      "Henry Fonda",
+      "Gary Cooper"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Genellikle iyi ve dürüst rolleriyle tanınan Henry Fonda, Frank rolüyle kariyerinin en unutulmaz kötü adamını oynamıştır.",
+    "explanation_en": "Henry Fonda was cast against type as the villain Frank.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q04",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sürekli mızıka çalan gizemli intikamcı 'Harmonica' karakterini kim canlandırmıştır?",
+    "question_en": "Who played 'Harmonica,' the mysterious gunman?",
+    "options_tr": [
+      "Clint Eastwood",
+      "Jason Robards",
+      "Lee Van Cleef",
+      "Charles Bronson"
+    ],
+    "options_en": [
+      "Clint Eastwood",
+      "Jason Robards",
+      "Lee Van Cleef",
+      "Charles Bronson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Harmonica' rolünü Charles Bronson canlandırmıştır.",
+    "explanation_en": "Charles Bronson portrayed 'Harmonica.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q05",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "McBain ailesinin hayatta kalan dul eşi Jill McBain'i kim canlandırmıştır?",
+    "question_en": "Who starred as Jill McBain?",
+    "options_tr": [
+      "Claudia Cardinale",
+      "Sophia Loren",
+      "Gina Lollobrigida",
+      "Monica Vitti"
+    ],
+    "options_en": [
+      "Claudia Cardinale",
+      "Sophia Loren",
+      "Gina Lollobrigida",
+      "Monica Vitti"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jill McBain rolünü İtalyan yıldız Claudia Cardinale canlandırmıştır.",
+    "explanation_en": "Claudia Cardinale starred as Jill McBain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q06",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Haydut lideri Manuel 'Cheyenne' Gutiérrez'i kim canlandırmıştır?",
+    "question_en": "Who played outlaw Manuel 'Cheyenne' Gutiérrez?",
+    "options_tr": [
+      "Eli Wallach",
+      "Jason Robards",
+      "Lee Van Cleef",
+      "Frank Wolff"
+    ],
+    "options_en": [
+      "Eli Wallach",
+      "Jason Robards",
+      "Lee Van Cleef",
+      "Frank Wolff"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cheyenne rolünü Jason Robards oynamıştır.",
+    "explanation_en": "Jason Robards played Manuel 'Cheyenne' Gutiérrez.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q07",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin ikonik tren istasyonu açılış sahnesinde Harmonica'nın kendisini bekleyen 3 silahşöre söylediği ünlü replik nedir?",
+    "question_en": "What famous exchange does Harmonica have with the three gunmen at the train station in the opening scene?",
+    "options_tr": [
+      "'You're late'",
+      "'Draw!'",
+      "'Bir at eksik görünüyor — İki tane fazla getirmişsiniz' ('Looks like we're shy one horse — You brought two too many')",
+      "'Where is Frank?'"
+    ],
+    "options_en": [
+      "'You're late'",
+      "'Draw!'",
+      "'Looks like we're shy one horse — You brought two too many'",
+      "'Where is Frank?'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'Görünüşe göre bir atımız eksik' diyen silahşöre Harmonica başını sallayıp 'İki tane fazla getirmişsiniz' der.",
+    "explanation_en": "Harmonica replies, 'You brought two too many' when told 'Looks like we're shy one horse.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q08",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Once Upon a Time in the West'in hikayesini Sergio Leone ile birlikte hangi iki ünlü İtalyan yönetmen yazmıştır?",
+    "question_en": "Which two famous Italian filmmakers co-wrote the story of Once Upon a Time in the West with Sergio Leone?",
+    "options_tr": [
+      "Federico Fellini ve Michelangelo Antonioni",
+      "Giuseppe Tornatore ve Pier Paolo Pasolini",
+      "Vittorio De Sica ve Luchino Visconti",
+      "Dario Argento ve Bernardo Bertolucci"
+    ],
+    "options_en": [
+      "Federico Fellini and Michelangelo Antonioni",
+      "Giuseppe Tornatore and Pier Paolo Pasolini",
+      "Vittorio De Sica and Luchino Visconti",
+      "Dario Argento and Bernardo Bertolucci"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin hikayesi Dario Argento, Bernardo Bertolucci ve Sergio Leone tarafından oluşturulmuştur.",
+    "explanation_en": "The story was by Dario Argento, Bernardo Bertolucci, and Sergio Leone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q09",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Harmonica'nın Frank'ten intikam alma sebebi filmin sonunda ne çıkar?",
+    "question_en": "What is revealed in a flashback to be Harmonica's reason for seeking revenge on Frank?",
+    "options_tr": [
+      "Frank'in Harmonica'nın ağabeyini asarken küçük Harmonica'nın omuzlarında tutmaya ve mızıka çalmaya zorlaması",
+      "Altınlarını çalması",
+      "Çiftliğini yakması",
+      "Şerifi öldürmesi"
+    ],
+    "options_en": [
+      "Frank hanged Harmonica's older brother by forcing young Harmonica to support him on his shoulders while playing a harmonica",
+      "He stole his gold",
+      "He burned his ranch",
+      "He killed the sheriff"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Frank, Harmonica'nın ağabeyini boynunda iple asarken küçük Harmonica'nın omuzlarında tutmaya zorlamış, çocuk yorulup çökünce ağabeyi asılmıştır.",
+    "explanation_en": "Frank had forced young Harmonica to support his brother on his shoulders with a noose around his neck while playing a harmonica until the boy collapsed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q10",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Demiryolu baronu Mr. Morton neden koltuk değneklerine ve tren vagonuna mahkumdur?",
+    "question_en": "Why is railway tycoon Mr. Morton confined to crutches in his railway carriage?",
+    "options_tr": [
+      "Savaş yarası",
+      "Omurga tüberkülozu (spinal tuberculosis)",
+      "At kazası",
+      "Yaşlılık"
+    ],
+    "options_en": [
+      "War wound",
+      "Spinal tuberculosis",
+      "Horse accident",
+      "Old age"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Morton (Gabriele Ferzetti), omurga tüberkülozu nedeniyle koltuk değneklerine mahkumdur.",
+    "explanation_en": "Morton is confined on crutches owing to spinal tuberculosis.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q11",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Brett McBain, Sweetwater çiftliğinde neden bir su istasyonu (watering station) kurmak istemiştir?",
+    "question_en": "Why did Brett McBain intend to build a watering station on Sweetwater?",
+    "options_tr": [
+      "Tarım yapmak için",
+      "Altın aramak için",
+      "Demiryolunun arazisinden geçeceğini bildiği için büyük kâr elde etmek amacıyla",
+      "Kasaba kurmak için"
+    ],
+    "options_en": [
+      "For farming",
+      "To prospect for gold",
+      "Knowing the railroad from Flagstone would pass through his property, intending to profit",
+      "To build a town"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "McBain, Flagstone'dan gelen demiryolunun Sweetwater'dan geçeceğini bilerek su istasyonu kurup zengin olmayı planlıyordu.",
+    "explanation_en": "McBain intended to profit by building a watering station, knowing the railroad would pass through his property.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q12",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harmonica, açık artırmada Sweetwater arazisi için kaç dolar teklif eder?",
+    "question_en": "How much does Harmonica bid for Sweetwater at the auction, using Cheyenne's bounty?",
+    "options_tr": [
+      "1.000 dolar",
+      "500 dolar",
+      "10.000 dolar",
+      "5.000 dolar"
+    ],
+    "options_en": [
+      "$1,000",
+      "$500",
+      "$10,000",
+      "$5,000"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Harmonica, aranan suçlu Cheyenne'i yakalamış gibi teslim edip başına konan 5.000 dolarlık ödülü teklif ederek Frank'in araziyi ucuza kapatmasını engeller.",
+    "explanation_en": "Harmonica bids $5,000, which is the bounty on Cheyenne as a wanted fugitive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q13",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Henry Fonda başlangıçta Frank rolünü kabul etmeyince Sergio Leone onu ikna etmek için New York'a uçup ona ne anlatmıştır?",
+    "question_en": "What pitch did Sergio Leone give Henry Fonda in New York to convince him to play Frank?",
+    "options_tr": [
+      "'Kamera belden aşağı silah çeken ve koşan bir çocuğu vuran birini gösterir, yukarı çıkar ve... bu Henry Fonda'dır'",
+      "Çok para kazanacağını",
+      "Clint Eastwood'un da oynayacağını",
+      "Oscar kazanacağını"
+    ],
+    "options_en": [
+      "'The camera shows a gunman shooting a running child, tilts up to the gunman's face and... it's Henry Fonda'",
+      "He would earn a lot of money",
+      "Clint Eastwood was in it",
+      "He would win an Oscar"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Leone, Fonda'ya çocuğunu vuran kötü adamın yüzü göründüğünde seyircinin Henry Fonda'yı görmesinin yaratacağı şoku anlatıp onu ikna etmiştir.",
+    "explanation_en": "Leone pitched: 'The camera shows a gunman shooting a running child. The camera tilts up to the gunman's face and... it's Henry Fonda.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q14",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Henry Fonda, Leone'nin 'Dolar Üçlemesi'ni izledikten sonra fikrini almak için kimi aramış ve o kişi 'hayatının en güzel zamanını geçireceksin' demiştir?",
+    "question_en": "Which 'The Good, the Bad and the Ugly' co-star did Henry Fonda call for advice before accepting Frank's role?",
+    "options_tr": [
+      "Clint Eastwood",
+      "Eli Wallach",
+      "Lee Van Cleef",
+      "Charles Bronson"
+    ],
+    "options_en": [
+      "Clint Eastwood",
+      "Eli Wallach",
+      "Lee Van Cleef",
+      "Charles Bronson"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fonda, arkadaşı Eli Wallach'ı aramış; Wallach da ona 'Hayatının en güzel zamanını geçireceksin' diyerek tavsiye vermiştir.",
+    "explanation_en": "Fonda called his friend Eli Wallach, who advised him, 'You will have the time of your life.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q15",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Sergio Leone, açılış sahnesinde Harmonica'yı pusuya düşüren üç silahşörü sembolik olarak Dolar Üçlemesi'ne veda etmek için kimlerin oynamasını istemişti?",
+    "question_en": "Which trio of actors did Sergio Leone originally want to play the three station gunmen to symbolically kill off the Dollars Trilogy?",
+    "options_tr": [
+      "John Wayne, James Stewart ve Gary Cooper",
+      "Paul Newman, Robert Redford ve Steve McQueen",
+      "Clint Eastwood, Lee Van Cleef ve Eli Wallach",
+      "Marlon Brando, Al Pacino ve Robert De Niro"
+    ],
+    "options_en": [
+      "John Wayne, James Stewart, and Gary Cooper",
+      "Paul Newman, Robert Redford, and Steve McQueen",
+      "Clint Eastwood, Lee Van Cleef, and Eli Wallach",
+      "Marlon Brando, Al Pacino, and Robert De Niro"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Leone, açılıştaki üç silahşörü Eastwood, Van Cleef ve Wallach'ın oynamasını istemiş ancak sadece Wallach kabul etmiş, diğerleri uygun olmayınca Woody Strode, Jack Elam ve Al Mulock oynamıştır.",
+    "explanation_en": "Leone wanted Clint Eastwood, Lee Van Cleef, and Eli Wallach to play the three gunmen, though it didn't happen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q16",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Açılış sahnesindeki üç silahşörü (Stony, Snaky ve Knuckles) kimler canlandırmıştır?",
+    "question_en": "Who portrayed the three station gunmen Stony, Snaky, and Knuckles?",
+    "options_tr": [
+      "Aldo Sambrell, Benito Stefanelli ve Marco Zuanelli",
+      "Gabriele Ferzetti, Paolo Stoppa ve Frank Wolff",
+      "Keenan Wynn, Lionel Stander ve Fabio Testi",
+      "Woody Strode, Jack Elam ve Al Mulock"
+    ],
+    "options_en": [
+      "Aldo Sambrell, Benito Stefanelli, and Marco Zuanelli",
+      "Gabriele Ferzetti, Paolo Stoppa, and Frank Wolff",
+      "Keenan Wynn, Lionel Stander, and Fabio Testi",
+      "Woody Strode, Jack Elam, and Al Mulock"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Stony'yi Woody Strode, Snaky'yi Jack Elam ve Knuckles'ı (uncredited) Al Mulock oynamıştır.",
+    "explanation_en": "Woody Strode played Stony, Jack Elam played Snaky, and Al Mulock played Knuckles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q17",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Once Upon a Time in the West'in görüntü yönetmeni kimdir?",
+    "question_en": "Who was the cinematographer of Once Upon a Time in the West?",
+    "options_tr": [
+      "Tonino Delli Colli",
+      "Giuseppe Rotunno",
+      "Vittorio Storaro",
+      "Pasqualino De Santis"
+    ],
+    "options_en": [
+      "Tonino Delli Colli",
+      "Giuseppe Rotunno",
+      "Vittorio Storaro",
+      "Pasqualino De Santis"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Geniş ekran (widescreen) görüntü yönetmenliğini Tonino Delli Colli üstlenmiştir.",
+    "explanation_en": "The widescreen cinematography was by Tonino Delli Colli.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q18",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Once Upon a Time in the West'in İtalyanca orijinal adı nedir?",
+    "question_en": "What is the original Italian title of Once Upon a Time in the West?",
+    "options_tr": [
+      "Per un pugno di dollari",
+      "C'era una volta il West",
+      "Il buono, il brutto, il cattivo",
+      "Giù la testa"
+    ],
+    "options_en": [
+      "Per un pugno di dollari",
+      "C'era una volta il West",
+      "Il buono, il brutto, il cattivo",
+      "Giù la testa"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin İtalyanca adı 'C'era una volta il West'dir.",
+    "explanation_en": "The Italian title is 'C'era una volta il West.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q19",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harmonica, son düelloda Frank'i vurduktan sonra ölmekte olan Frank'in ağzına ne koyar?",
+    "question_en": "What does Harmonica push into the dying Frank's mouth after winning the final showdown?",
+    "options_tr": [
+      "Bir altın sikke",
+      "Bir kurşun",
+      "Mızıkasını (the harmonica)",
+      "Bir puro"
+    ],
+    "options_en": [
+      "A gold coin",
+      "A bullet",
+      "The harmonica",
+      "A cigar"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Harmonica, ölen Frank'in ağzına mızıkayı sokarak kimliğini ve intikamını hatırlatır.",
+    "explanation_en": "As Frank lies dying, Harmonica pushes the harmonica into Frank's mouth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q20",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Cheyenne'e ne olur?",
+    "question_en": "What happens to Cheyenne after leaving Sweetwater with Harmonica?",
+    "options_tr": [
+      "Meksika'ya kaçar",
+      "Şerif olur",
+      "Jill ile evlenir",
+      "Morton'ın trenindeki çatışmada aldığı kurşun yarası nedeniyle yolda ölür"
+    ],
+    "options_en": [
+      "Escapes to Mexico",
+      "Becomes sheriff",
+      "Marries Jill",
+      "Collapses and dies from a gunshot wound received during the fight on Morton's train"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cheyenne tren çatışmasında vurulduğunu gizlemiş, Sweetwater'dan ayrıldıktan kısa süre sonra attan düşüp ölmüştür.",
+    "explanation_en": "Cheyenne collapses and dies from a gunshot wound received during the fight with Morton's men.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q21",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Once Upon a Time in the West (1968) filminin açılışındaki tren istasyonu sahnesi hangi kasabada geçer?",
+    "question_en": "In which Old West town does the opening train station scene of Once Upon a Time in the West take place?",
+    "options_tr": [
+      "Flagstone",
+      "Sweetwater",
+      "Tombstone",
+      "El Paso"
+    ],
+    "options_en": [
+      "Flagstone",
+      "Sweetwater",
+      "Tombstone",
+      "El Paso"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tren, Eski Batı kasabası Flagstone'a gelir ve Harmonica kendisini bekleyen 3 adamı burada öldürür.",
+    "explanation_en": "A train arrives at the Old West town of Flagstone where Harmonica kills three men attempting to ambush him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q22",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Frank ve çetesi McBain çiftliğinde kimi katleder?",
+    "question_en": "Whom do Frank and his gang massacre at the Sweetwater ranch?",
+    "options_tr": [
+      "Cheyenne ve adamlarını",
+      "Brett McBain ve üç çocuğunu",
+      "Mr. Morton ve yardımcılarını",
+      "Jill McBain'i"
+    ],
+    "options_en": [
+      "Cheyenne and his men",
+      "Brett McBain and his three children",
+      "Mr. Morton and his aides",
+      "Jill McBain"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Frank ve çetesi, Brett McBain'i ve üç çocuğunu bir kutlama hazırlığı sırasında katleder.",
+    "explanation_en": "Frank and his gang massacre Brett McBain and his three children at his ranch Sweetwater.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q23",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Frank, McBain katliamının ardından suçu kimin üzerine atmak için olay yerinde sahte kanıt bırakır?",
+    "question_en": "Whom does Frank implicate by leaving evidence at the McBain murder scene?",
+    "options_tr": [
+      "Harmonica'yı",
+      "Şerifi",
+      "Haydut Cheyenne'i",
+      "Mr. Morton'ı"
+    ],
+    "options_en": [
+      "Harmonica",
+      "The sheriff",
+      "The outlaw Cheyenne",
+      "Mr. Morton"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Frank, suçu haydut lideri Cheyenne'in üzerine yıkmak için olay yerinde delil bırakır.",
+    "explanation_en": "Frank leaves evidence at the murder scene implicating Cheyenne.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q24",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jill McBain, Brett McBain ile ne zaman ve nerede evlenmiştir?",
+    "question_en": "When and where had Jill McBain married Brett McBain before arriving at Sweetwater?",
+    "options_tr": [
+      "Bir yıl önce San Francisco'da",
+      "İki yıl önce Chicago'da",
+      "Üç hafta önce Flagstone'da",
+      "Bir ay önce New Orleans'ta"
+    ],
+    "options_en": [
+      "A year earlier in San Francisco",
+      "Two years earlier in Chicago",
+      "Three weeks earlier in Flagstone",
+      "A month earlier in New Orleans"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eski bir fahişe olan Jill, bir ay önce New Orleans'ta McBain ile evlendiğini açıklar.",
+    "explanation_en": "Jill reveals she had married McBain a month earlier in New Orleans.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q25",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Demiryolu baronu Morton, Frank'i başlangıçta McBain'i öldürmesi için değil ne yapması için kiralamıştı?",
+    "question_en": "What had railway tycoon Morton actually hired Frank to do to Brett McBain?",
+    "options_tr": [
+      "Onu öldürmesi değil, korkutması (intimidate) için",
+      "Onu kaçırması için",
+      "Çiftliği satın alması için",
+      "Tren yolu inşa etmesi için"
+    ],
+    "options_en": [
+      "To intimidate, not murder, McBain",
+      "Kidnap him",
+      "Buy the ranch",
+      "Build a railroad"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Morton, Frank'i McBain'i öldürmesi için değil gözünü korkutması için tutmuştur; cinayet ikisinin arasını açar.",
+    "explanation_en": "Railway tycoon Morton hired Frank to intimidate, not murder, McBain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q26",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Brett McBain neden Sweetwater arazisinde bir su istasyonu kurmayı planlıyordu?",
+    "question_en": "Why did Brett McBain know he could profit by building a watering station on Sweetwater?",
+    "options_tr": [
+      "Altın madeni bulduğu için",
+      "Flagstone'dan gelen demiryolunun arazisinden geçeceğini bildiği için",
+      "Çiftliği otele çevireceği için",
+      "Hükümetten hibe aldığı için"
+    ],
+    "options_en": [
+      "He found gold",
+      "Knowing that the railroad from Flagstone would pass through his property",
+      "He planned a hotel",
+      "He had a government grant"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "McBain, Flagstone'dan gelen demiryolunun mülkünden geçeceğini bilerek su istasyonundan kâr etmeyi planlamıştır.",
+    "explanation_en": "McBain intended to profit by building a watering station, knowing the railroad from Flagstone would pass through his property.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q27",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sözleşmeye göre demiryolu Sweetwater'a ulaştığında su istasyonu henüz tamamlanmamış olursa araziye ne olacaktı?",
+    "question_en": "What would happen to Sweetwater if the watering station was incomplete by the time the railroad reached it?",
+    "options_tr": [
+      "Devlete geçecekti",
+      "Cheyenne'e kalacaktı",
+      "Mülk demiryoluna (Morton'a) devredilecekti",
+      "Açık artırmaya çıkacaktı"
+    ],
+    "options_en": [
+      "Go to the state",
+      "Go to Cheyenne",
+      "The property would revert to the railroad",
+      "Be auctioned"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Demiryolu ulaştığında istasyon tamamlanmamış olursa mülkiyet demiryolu şirketine geçecektir.",
+    "explanation_en": "If the station was incomplete by the time the railroad reached Sweetwater, the property would revert to the railroad.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q28",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harmonica, Frank tarafından yakalandıktan sonra onu kim kurtarır?",
+    "question_en": "Who rescues Harmonica after he is captured while spying on Morton's railway carriage?",
+    "options_tr": [
+      "Jill McBain",
+      "Kendi adamları",
+      "Şerif",
+      "Cheyenne"
+    ],
+    "options_en": [
+      "Jill McBain",
+      "His own men",
+      "The sheriff",
+      "Cheyenne"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Frank başka bir yere çağrılınca Cheyenne gelip Harmonica'yı kurtarır.",
+    "explanation_en": "Frank is called away and Cheyenne rescues Harmonica.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q29",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harmonica ve Cheyenne, Jill'in Sweetwater'ı kaybetmemesi için nasıl işbirliği yaparlar?",
+    "question_en": "How do Harmonica and Cheyenne collaborate to help Jill save Sweetwater?",
+    "options_tr": [
+      "Depolanmış malzemeleri kullanarak istasyonu inşa etmeye başlayarak",
+      "Demiryolunu patlatarak",
+      "Morton'a rüşvet vererek",
+      "Kasaba halkını silahlandırarak"
+    ],
+    "options_en": [
+      "Using stockpiled materials to start building a station",
+      "Blowing up the railroad",
+      "Bribing Morton",
+      "Arming the townsfolk"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İkili, çiftlikteki malzemelerle hızla su istasyonunu inşa etmeye başlar.",
+    "explanation_en": "The two collaborate to help Jill save Sweetwater, using stockpiled materials to start building a station.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q30",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harmonica, Sweetwater açık artırmasında 5.000 dolarlık teklifi nasıl karşılayacağını açıklar?",
+    "question_en": "How does Harmonica fund his $5,000 bid at the Sweetwater land auction?",
+    "options_tr": [
+      "Banka soyarak",
+      "Yanında getirdiği aranan kanun kaçağı Cheyenne'in 5.000 dolarlık ödülüyle",
+      "Jill'in mücevherlerini satarak",
+      "Kumar oynayarak"
+    ],
+    "options_en": [
+      "Robbing a bank",
+      "By bringing in Cheyenne, whose bounty as a wanted fugitive is $5,000",
+      "Selling Jill's jewelry",
+      "Gambling"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Harmonica, kaçak Cheyenne'i teslim ederek onun başına konan 5.000 dolarlık ödülü teklif olarak sunar.",
+    "explanation_en": "Harmonica appears with Cheyenne in tow and bids $5,000, which is the bounty on Cheyenne as a wanted fugitive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q31",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Morton, Frank'in kendi adamlarına rüşvet verip Frank'i öldürtmeye çalıştığında Frank'i kim kurtarır ve neden?",
+    "question_en": "When Morton bribes Frank's own men to kill him, who intervenes to save Frank and why?",
+    "options_tr": [
+      "Cheyenne / eski dostu olduğu için",
+      "Jill / çiftliği korumak için",
+      "Harmonica / onunla görülmemiş kişisel bir hesabı (unfinished business) olduğu için",
+      "Şerif / mahkemeye çıkarmak için"
+    ],
+    "options_en": [
+      "Cheyenne / old friends",
+      "Jill / to protect the ranch",
+      "Harmonica / due to having unfinished business with him",
+      "The sheriff / for trial"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Harmonica, Frank ile kendi kişisel hesabını kendisi görmek istediği için onu kendi adamlarının elinden kurtarır.",
+    "explanation_en": "Harmonica intervenes to save Frank, due to having unfinished business with him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q32",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Morton'ın treninde Cheyenne ve çetesi ile Frank'in kalan adamları arasındaki çatışmanın sonucunda ne olur?",
+    "question_en": "What is the outcome of the gunfight on Morton's train between Cheyenne's gang and Frank's remaining men?",
+    "options_tr": [
+      "Frank kazanır",
+      "Tren raydan çıkar ve kimse ölmez",
+      "Morton kaçar",
+      "Sweetwater'a giden Cheyenne hariç Morton dahil herkes öldürülür"
+    ],
+    "options_en": [
+      "Frank wins",
+      "The train derails with no casualties",
+      "Morton escapes",
+      "Everyone is killed, including Morton, except for Cheyenne who heads to Sweetwater"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cheyenne dışındaki herkes — Morton da dahil — trendeki çatışmada ölür.",
+    "explanation_en": "Except for Cheyenne, who heads to Sweetwater, everyone is killed, including Morton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q33",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Geri dönüş (flashback) sahnesinde Frank'in genç Harmonica'nın ağabeyine ne yaptığı ortaya çıkar?",
+    "question_en": "In the flashback, what did Frank do to Harmonica's older brother?",
+    "options_tr": [
+      "Boynuna ilmek geçirip küçük kardeşinin omuzlarına çıkardı ve çocuk mızıka çalarken yorulup çökünce ağabeyinin asılmasına sebep oldu",
+      "Onu trenden attı",
+      "Onu çölde susuz bıraktı",
+      "Çiftliğini yaktı"
+    ],
+    "options_en": [
+      "Forced the younger brother to support him on his shoulders while playing a harmonica until the boy collapsed, hanging his brother",
+      "Threw him off a train",
+      "Left him in the desert",
+      "Burned his ranch"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Frank ağabeyi asarken küçük kardeşinin omuzlarına bastırmış ve ağzına mızıka koymuştur; çocuk yorulup çökünce ağabeyi asılmıştır.",
+    "explanation_en": "Frank forced the younger brother to support his brother on his shoulders while playing a harmonica; when the boy collapsed, his brother was hanged.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q34",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Once Upon a Time in the West'in kurgucusu kimdir?",
+    "question_en": "Who edited Once Upon a Time in the West (1968)?",
+    "options_tr": [
+      "Tonino Delli Colli",
+      "Nino Baragli",
+      "Sergio Donati",
+      "Fulvio Morsella"
+    ],
+    "options_en": [
+      "Tonino Delli Colli",
+      "Nino Baragli",
+      "Sergio Donati",
+      "Fulvio Morsella"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin kurgusu Nino Baragli tarafından yapılmıştır.",
+    "explanation_en": "The film was edited by Nino Baragli.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q35",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Once Upon a Time in the West'in senaryosunu Sergio Leone ile birlikte kim yazmıştır?",
+    "question_en": "Who co-wrote the screenplay of Once Upon a Time in the West alongside Sergio Leone?",
+    "options_tr": [
+      "Bernardo Bertolucci",
+      "Dario Argento",
+      "Sergio Donati",
+      "Ennio Morricone"
+    ],
+    "options_en": [
+      "Bernardo Bertolucci",
+      "Dario Argento",
+      "Sergio Donati",
+      "Ennio Morricone"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hikayede Dario Argento ve Bernardo Bertolucci yer alırken, senaryoyu Sergio Donati ve Sergio Leone yazmıştır.",
+    "explanation_en": "The screenplay was written by Sergio Donati and Sergio Leone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q36",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin yapımcısı kimdir?",
+    "question_en": "Who produced Once Upon a Time in the West?",
+    "options_tr": [
+      "Carlo Ponti",
+      "Dino De Laurentiis",
+      "Alberto Grimaldi",
+      "Fulvio Morsella"
+    ],
+    "options_en": [
+      "Carlo Ponti",
+      "Dino De Laurentiis",
+      "Alberto Grimaldi",
+      "Fulvio Morsella"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin yapımcısı Fulvio Morsella'dır.",
+    "explanation_en": "Once Upon a Time in the West was produced by Fulvio Morsella.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q37",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde demiryolu baronu Morton rolünü hangi İtalyan aktör canlandırmıştır?",
+    "question_en": "Which actor portrayed railway tycoon Morton in Once Upon a Time in the West?",
+    "options_tr": [
+      "Gabriele Ferzetti",
+      "Paolo Stoppa",
+      "Lionel Stander",
+      "Frank Wolff"
+    ],
+    "options_en": [
+      "Gabriele Ferzetti",
+      "Paolo Stoppa",
+      "Lionel Stander",
+      "Frank Wolff"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Morton rolünü Gabriele Ferzetti canlandırmıştır.",
+    "explanation_en": "Gabriele Ferzetti played Morton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q38",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Brett McBain rolünü canlandıran aktör kimdir?",
+    "question_en": "Who played Brett McBain in Once Upon a Time in the West?",
+    "options_tr": [
+      "Keenan Wynn",
+      "Frank Wolff",
+      "Paolo Stoppa",
+      "Woody Strode"
+    ],
+    "options_en": [
+      "Keenan Wynn",
+      "Frank Wolff",
+      "Paolo Stoppa",
+      "Woody Strode"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Brett McBain rolünü Frank Wolff oynamıştır.",
+    "explanation_en": "Frank Wolff played Brett McBain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q39",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin İtalya ve New York vizyon tarihleri nedir?",
+    "question_en": "When was Once Upon a Time in the West released in Italy and New York?",
+    "options_tr": [
+      "1 Ocak 1969 / 15 Aralık 1969",
+      "15 Haziran 1968 / 10 Eylül 1968",
+      "20 Aralık 1968 (Roma) / 28 Mayıs 1969 (New York)",
+      "10 Mart 1967 / 20 Haziran 1967"
+    ],
+    "options_en": [
+      "January 1, 1969 / December 15, 1969",
+      "June 15, 1968 / September 10, 1968",
+      "December 20, 1968 (Rome) / May 28, 1969 (New York)",
+      "March 10, 1967 / June 20, 1967"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film 20 Aralık 1968'de Roma'da, 28 Mayıs 1969'da ise New York'ta gösterime girmiştir.",
+    "explanation_en": "It was released on December 20, 1968 in Rome and May 28, 1969 in New York.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q40",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Once Upon a Time in the West'in İtalyanca, uluslararası ve ABD sinema versiyonlarının süreleri nasıldır?",
+    "question_en": "What are the running times of the Italian, international, and American theatrical versions of Once Upon a Time in the West?",
+    "options_tr": [
+      "150 dk / 150 dk / 145 dk",
+      "120 dk / 110 dk / 90 dk",
+      "200 dk / 180 dk / 160 dk",
+      "171 dk (İtalya) / 165 dk (uluslararası) / 140 dk (ABD)"
+    ],
+    "options_en": [
+      "150 min / 150 min / 145 min",
+      "120 min / 110 min / 90 min",
+      "200 min / 180 min / 160 min",
+      "171 min (Italian) / 165 min (international) / 140 min (American)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İtalyanca versiyon 171 dakika, uluslararası versiyon 165 dakika, ABD sinema versiyonu ise 140 dakikadır.",
+    "explanation_en": "The running times are 171 minutes (Italian), 165 minutes (international), and 140 minutes (American theatrical).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q41",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Paramount'un ABD vizyonu için kestiği sahneler arasında hangisi yer alır?",
+    "question_en": "Which scenes were cut by Paramount for the American theatrical release of Once Upon a Time in the West?",
+    "options_tr": [
+      "Lionel Stander'ın ticaret merkezi sahnesi, Navajo Kayalıkları sahnesi ve Cheyenne'in ölüm sahnesi",
+      "Tren istasyonu açılışı",
+      "Son düello sahnesi",
+      "McBain çiftliği katliamı"
+    ],
+    "options_en": [
+      "Lionel Stander's trading post scene, the Navajo Cliffs scene, and Cheyenne's death scene",
+      "The train station opening",
+      "The final duel",
+      "The McBain massacre"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "ABD versiyonunda Lionel Stander'ın ticaret merkezi sahnesi, Navajo Kayalıkları sahnesi, Morton'ın ölümünün büyük kısmı ve Cheyenne'in ölümü kesilmiştir.",
+    "explanation_en": "Cut scenes included Lionel Stander's trading post scene, the Navajo Cliffs scene, and Cheyenne's death scene.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q42",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "ABD versiyonunda uluslararası versiyondan DAHA UZUN olan tek sahne hangisidir?",
+    "question_en": "Which scene was actually longer in the US version than in the international theatrical release?",
+    "options_tr": [
+      "Jill'in banyo sahnesi",
+      "Açılış düellosunun ardından Charles Bronson'ın omzundan vurulmuş olarak yeniden ayağa kalktığı kısım",
+      "Açık artırma sahnesi",
+      "Tren çatışması"
+    ],
+    "options_en": [
+      "Jill's bath scene",
+      "Following the opening duel, where Charles Bronson's character stands up again showing he was only shot in the shoulder",
+      "The auction scene",
+      "The train gunfight"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Açılış düellosunda dört silahşörün düşmesinin ardından Harmonica'nın sadece omzundan vurulduğunu göstererek ayağa kalktığı bölüm ABD versiyonuna eklenmiştir.",
+    "explanation_en": "Following the opening duel, Bronson's character standing up again showing he was only shot in the shoulder was longer in the US version.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q43",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin bütçesi ve dünya çapındaki bilet satışı ne kadardı?",
+    "question_en": "What was the budget of Once Upon a Time in the West and how many tickets did it sell worldwide?",
+    "options_tr": [
+      "20 milyon dolar bütçe / 10 milyon bilet",
+      "1 milyon dolar bütçe / 5 milyon bilet",
+      "5 milyon dolar bütçe / dünya çapında 40 milyon bilet",
+      "500 bin dolar bütçe / 2 milyon bilet"
+    ],
+    "options_en": [
+      "$20 million budget / 10 million tickets",
+      "$1 million budget / 5 million tickets",
+      "$5 million budget / 40 million tickets worldwide",
+      "$500,000 budget / 2 million tickets"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "5 milyon dolar bütçeyle çekilen film dünya genelinde 40 milyon bilet satmıştır (ABD'de 5.3 milyon dolar hasılat).",
+    "explanation_en": "With a $5 million budget, it sold 40 million tickets worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q44",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Açılış sahnesinde Harmonica'nın Frank yerine kimi öldürdüğünü ve onların kime çalıştığını anladığını söyler?",
+    "question_en": "Whom did Harmonica expect at the Flagstone station, and whose gang did the three men actually belong to?",
+    "options_tr": [
+      "Cheyenne'i bekliyordu, adamlar Frank'indi",
+      "Brett McBain'i bekliyordu",
+      "Morton'ı bekliyordu, adamlar şerifindi",
+      "Frank'i bekliyordu, adamların Cheyenne'in çetesinden olduğu sonucuna vardı"
+    ],
+    "options_en": [
+      "He expected Cheyenne; they were Frank's",
+      "He expected Brett McBain",
+      "He expected Morton",
+      "He was expecting Frank, and concluded the men belonged to Cheyenne's gang"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Harmonica istasyonda Frank'i beklemektedir ancak adamların ceketlerinden Cheyenne'in çetesine ait olduğunu anlar.",
+    "explanation_en": "Although Harmonica was expecting Frank, he concludes the men belonged to Cheyenne's gang.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q45",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cheyenne ile Harmonica karşılaştığında Cheyenne istasyondaki pusu hakkında ne der?",
+    "question_en": "When Harmonica encounters Cheyenne, what does Cheyenne say about the station ambush?",
+    "options_tr": [
+      "Adamlarının Harmonica'yı pusuya düşürmeye çalıştığını reddeder",
+      "Emri kendisinin verdiğini söyler",
+      "Frank'ten para aldığını itiraf eder",
+      "Özür diler"
+    ],
+    "options_en": [
+      "Denies his men tried to ambush Harmonica",
+      "Says he ordered it",
+      "Admits Frank paid him",
+      "Apologizes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kaçak durumdaki Cheyenne, adamlarının Harmonica'ya pusu kurduğunu reddeder.",
+    "explanation_en": "Cheyenne denies his men tried to ambush Harmonica.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q46",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harmonica'nın Frank ve Morton arasındaki bağlantıyı keşfettiği yer neresidir?",
+    "question_en": "Where does Harmonica discover the connection between Frank and Morton?",
+    "options_tr": [
+      "Flagstone bankasında",
+      "Morton'ın koltuk değnekleriyle mahkum olduğu demiryolu vagonunu gözetlerken",
+      "Jill'in evinde",
+      "Açık artırma salonunda"
+    ],
+    "options_en": [
+      "At the Flagstone bank",
+      "While spying out the railway carriage where Morton is confined on crutches",
+      "At Jill's house",
+      "At the auction hall"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Harmonica, Morton'ın omurga veremi nedeniyle tekerlekli/koltuk değnekli yaşadığı tren vagonunu gözetlerken bağlantıyı çözer.",
+    "explanation_en": "Harmonica spies out Morton's railway carriage and discovers the connection between Frank and Morton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q47",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Lionel Stander, Paolo Stoppa ve Keenan Wynn hangi önemli yan rollerde yer almıştır?",
+    "question_en": "Which notable supporting actors appeared alongside Woody Strode and Jack Elam in Once Upon a Time in the West?",
+    "options_tr": [
+      "Clint Eastwood ve Gian Maria Volonté",
+      "Lee Van Cleef ve Eli Wallach",
+      "Lionel Stander, Paolo Stoppa ve Keenan Wynn",
+      "Klaus Kinski ve Franco Nero"
+    ],
+    "options_en": [
+      "Clint Eastwood and Gian Maria Volonté",
+      "Lee Van Cleef and Eli Wallach",
+      "Lionel Stander, Paolo Stoppa, and Keenan Wynn",
+      "Klaus Kinski and Franco Nero"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kadroda Lionel Stander, Paolo Stoppa ve Keenan Wynn gibi isimler yer almıştır.",
+    "explanation_en": "The starring cast included Lionel Stander, Paolo Stoppa, and Keenan Wynn.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q48",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sweetwater açık artırmasında Frank'in adamları diğer teklif sahiplerini neden korkutur?",
+    "question_en": "Why do Frank's henchmen intimidate bidders at the Sweetwater auction?",
+    "options_tr": [
+      "Açık artırmayı iptal etmek için",
+      "Vergi ödememek için",
+      "Jill'i korumak için",
+      "Frank'in araziyi çok düşük bir fiyata satın alabilmesi için"
+    ],
+    "options_en": [
+      "To cancel the auction",
+      "To avoid taxes",
+      "To protect Jill",
+      "So Frank can buy the land at a low price"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Frank'in adamları diğer alıcıları sindirerek Frank'in araziyi ucuza kapatmasını sağlamaya çalışır.",
+    "explanation_en": "Frank's henchmen intimidate bidders so Frank can buy the land at a low price.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q49",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Açılış sahnesinde Flagstone istasyonunda bekleyen üç silahşörün bekleyişini unutulmaz kılan atmosferik detaylar nelerdir?",
+    "question_en": "What atmospheric details make the three gunmen's wait at the Flagstone station opening scene iconic?",
+    "options_tr": [
+      "Gıcırdayan yel değirmeni, bir sinek ve şapkaya damlayan su damlası",
+      "Yağmur fırtınası ve gök gürültüsü",
+      "Kalabalık tren yolcuları",
+      "At yarışı"
+    ],
+    "options_en": [
+      "A creaking windmill, a buzzing fly, and a dripping water drop",
+      "A thunderstorm",
+      "Crowded passengers",
+      "A horse race"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İstasyon açılışında üç silahşörün sinek vızıltısı ve su damlasıyla geçen uzun sessiz bekleyişi sinema tarihinin en ünlü açılışlarındandır.",
+    "explanation_en": "The opening station wait with a fly and a water drop is one of the most iconic openings in cinema.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_045_q50",
+    "showId": "movie_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harmonica'nın açılışta üç silahşöre söylediği 'Görünüşe göre bir atımız eksik — İki tane fazla getirmişsiniz' diyaloğu hangi sahnededir?",
+    "question_en": "In which scene does the famous exchange 'Looks like we're shy one horse' / 'You brought two too many' take place?",
+    "options_tr": [
+      "Final düellosunda",
+      "Açılış tren istasyonu düellosunda",
+      "Morton'ın treninde",
+      "Sweetwater açık artırmasında"
+    ],
+    "options_en": [
+      "The final duel",
+      "The opening train station duel",
+      "On Morton's train",
+      "At the Sweetwater auction"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bu ikonik replik açılış sahnesinde Harmonica ile üç silahşör arasında geçer.",
+    "explanation_en": "This iconic exchange occurs in the opening train station scene.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

@@ -1,0 +1,1483 @@
+[
+  {
+    "id": "movie_009_q01",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminin yönetmeni kimdir?",
+    "question_en": "Who is the director of The Lord of the Rings: The Fellowship of the Ring?",
+    "options_tr": [
+      "Peter Jackson",
+      "J. R. R. Tolkien",
+      "Christopher Lee",
+      "Fran Walsh"
+    ],
+    "options_en": [
+      "Peter Jackson",
+      "J. R. R. Tolkien",
+      "Christopher Lee",
+      "Fran Walsh"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Peter Jackson tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Peter Jackson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q02",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde ak büyücü iken karanlığa boyun eğen ve Isengard'ın kulesi Orthanc'ta üslenen Saruman karakterini canlandıran ünlü İngiliz oyuncu kimdir?",
+    "question_en": "Who is the famous English actor who portrays the character Saruman, the once-white wizard who turns to darkness and is based in the tower of Orthanc in Isengard, in The Lord of the Rings: The Fellowship of the Ring?",
+    "options_tr": [
+      "Ian McKellen",
+      "Christopher Lee",
+      "Hugo Weaving",
+      "Ian Holm"
+    ],
+    "options_en": [
+      "Ian McKellen",
+      "Christopher Lee",
+      "Hugo Weaving",
+      "Ian Holm"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde Saruman karakterini ünlü İngiliz oyuncu Christopher Lee canlandırmıştır.",
+    "explanation_en": "The character Saruman in The Lord of the Rings: The Fellowship of the Ring was portrayed by the famous English actor Christopher Lee.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q03",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzük Kardeşliği filmi hangi yazarın eserinden uyarlanmıştır?",
+    "question_en": "The Fellowship of the Ring film is adapted from the work of which author?",
+    "options_tr": [
+      "George R. R. Martin",
+      "C. S. Lewis",
+      "J. R. R. Tolkien",
+      "J. K. Rowling"
+    ],
+    "options_en": [
+      "George R. R. Martin",
+      "C. S. Lewis",
+      "J. R. R. Tolkien",
+      "J. K. Rowling"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, J. R. R. Tolkien'in aynı adlı fantastik edebiyat serisinden uyarlanmıştır.",
+    "explanation_en": "The film is adapted from J. R. R. Tolkien's fantasy literary series of the same name.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q04",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tek Yüzük'ü yok etmek için Mordor'daki Hüküm Dağı'na doğru yola çıkan genç hobbit kimdir?",
+    "question_en": "Who is the young hobbit that begins the journey to Mount Doom in Mordor to destroy the One Ring?",
+    "options_tr": [
+      "Bilbo Baggins",
+      "Meriadoc Brandybuck",
+      "Samwise Gamgee",
+      "Frodo Baggins"
+    ],
+    "options_en": [
+      "Bilbo Baggins",
+      "Meriadoc Brandybuck",
+      "Samwise Gamgee",
+      "Frodo Baggins"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tek Yüzük genç hobbit Frodo Baggins'in eline geçmiştir.",
+    "explanation_en": "The Ring has found its way to the young hobbit Frodo Baggins.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q05",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi film üçlemesini finanse eden ve dağıtımını üstlenen Amerikan stüdyosu hangisidir?",
+    "question_en": "Which American studio financed and distributed the Lord of the Rings film trilogy?",
+    "options_tr": [
+      "New Line Cinema",
+      "Warner Bros.",
+      "Universal Pictures",
+      "Paramount Pictures"
+    ],
+    "options_en": [
+      "New Line Cinema",
+      "Warner Bros.",
+      "Universal Pictures",
+      "Paramount Pictures"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Amerikan stüdyosu New Line Cinema tarafından finanse edilmiş ve dağıtılmıştır.",
+    "explanation_en": "The film was financed and distributed by American studio New Line Cinema.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q06",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi film üçlemesinin ikinci filminin adı nedir?",
+    "question_en": "What is the title of the second film in the Lord of the Rings trilogy?",
+    "options_tr": [
+      "Yüzük Kardeşliği",
+      "İki Kule",
+      "Kralın Dönüşü",
+      "Hobbit"
+    ],
+    "options_en": [
+      "The Fellowship of the Ring",
+      "The Two Towers",
+      "The Return of the King",
+      "The Hobbit"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Üçlemenin ikinci filmi 2002 yılında çıkan İki Kule'dir.",
+    "explanation_en": "The second film of the trilogy is The Two Towers, released in 2002.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q07",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Filmde, yaşlı büyücü Gandalf'ın başını belaya sokan ve Moria madenlerinde karşılaşılan, kömür karası vücudu ve alevden kanatlarıyla bilinen korkunç iblisin adı nedir?",
+    "question_en": "What is the name of the terrifying demon with a coal-black body and wings of shadow and flame encountered in the Mines of Moria in the film?",
+    "options_tr": [
+      "Smaug",
+      "Gollum",
+      "Balrog",
+      "Lurtz"
+    ],
+    "options_en": [
+      "Smaug",
+      "Gollum",
+      "Balrog",
+      "Lurtz"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzük Kardeşliği'nin Moria madenlerinden kaçışı sırasında karşılaştıkları antik ve korkunç yaratık Balrog'dur.",
+    "explanation_en": "The ancient and terrifying creature encountered during the Fellowship's escape through the Mines of Moria is the Balrog.",
+    "imageAsset": "assets/images/questions/movie_009_q07.png",
+    "visualPrompt_en": "clean studio illustration, no text, representing an ancient fiery demon monster inside a dark underground mine cavern",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q08",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Yüzük Kardeşliği'nde Frodo'nun Tek Yüzük'ü yok etmek için gitmesi gereken yerin adı nedir?",
+    "question_en": "What is the name of the place where Frodo must travel in The Fellowship of the Ring to destroy the One Ring?",
+    "options_tr": [
+      "Kıyamet Kulesi",
+      "Ateş Dağı",
+      "Yalnız Dağ",
+      "Hüküm Dağı"
+    ],
+    "options_en": [
+      "Doom Tower",
+      "Fire Mountain",
+      "Lonely Mountain",
+      "Mount Doom"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzüğün yok edilebileceği tek yer Mordor'daki Hüküm Dağı'dır.",
+    "explanation_en": "Mount Doom in the land of Mordor is the only place where the Ring can be destroyed.",
+    "imageAsset": "assets/images/questions/movie_009_q08.png",
+    "visualPrompt_en": "clean studio illustration, no text, a glowing volcanic mountain peak with dark smoke and fiery lava streams",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q09",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzük Kardeşliği'nin başında İhtiyar Büyücü Gandalf'ın Hobbitköy'e (Shire) gelirken kullandığı taşıt nedir?",
+    "question_en": "What vehicle does the wizard Gandalf use when arriving in the Shire at the beginning of The Fellowship of the Ring?",
+    "options_tr": [
+      "At arabası",
+      "Fayton",
+      "At sırtı",
+      "Yürüyerek"
+    ],
+    "options_en": [
+      "Horse-drawn cart",
+      "Carriage",
+      "Horseback",
+      "Walking"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gandalf, filmde Shire'a ahşap bir at arabasıyla gelmektedir.",
+    "explanation_en": "Gandalf arrives in the Shire driving a horse-drawn wooden cart at the beginning of the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "A cheerful, whimsical acoustic melody evoking a journey through a peaceful countryside."
+  },
+  {
+    "id": "movie_009_q10",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzük Kardeşliği filminde Frodo Baggins ile birlikte tehlikeli bir yolculuğa çıkan yol arkadaşlığı toplam kaç kişiden oluşmaktadır?",
+    "question_en": "How many companions in total form the Fellowship of the Ring alongside Frodo Baggins on their perilous journey?",
+    "options_tr": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "options_en": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Frodo ve sekiz yoldaşı (toplam 9 kişi) Yüzük Kardeşliği'ni oluşturur.",
+    "explanation_en": "Frodo and eight companions begin their perilous journey, forming the Fellowship of the Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Magical chime sound effect symbolizing a fellowship ring."
+  },
+  {
+    "id": "movie_009_q11",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde, Sauron'un gücünü geri kazanmak için aradığı ve Frodo Baggins'e kadar ulaşan Tek Yüzük'ün yapımında kullanılan malzemenin saf gücünü temsil eden, eserin ana unsuru nedir?",
+    "question_en": "What is the primary element representing the pure power used in the creation of the One Ring, which Sauron seeks to regain his power and which finds its way to Frodo Baggins?",
+    "options_tr": [
+      "Valinor'un kutsal ağaçlarının ışığı",
+      "Moria madenlerinden çıkarılan mithril madeni",
+      "Karanlık Lord'un kendi iradesinin bir kısmını barındırması",
+      "Elflerin doğaüstü büyü enerjisi"
+    ],
+    "options_en": [
+      "The light of the holy trees of Valinor",
+      "Mithril extracted from the mines of Moria",
+      "Containing part of the Dark Lord's own will",
+      "The supernatural magic energy of the Elves"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tek Yüzük, Karanlık Lord Sauron'un gücünün ve iradesinin bir kısmını barındırmaktadır.",
+    "explanation_en": "The One Ring contains part of the Dark Lord Sauron's might and will.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q12",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde, Elrond Divanı'nda Tek Yüzük'ün yok edilmesi kararının alındığı kurgusal yerleşim yerinin adı nedir?",
+    "question_en": "What is the name of the fictional sanctuary where the Council of Elrond decides that the One Ring must be destroyed?",
+    "options_tr": [
+      "Gondor",
+      "Lothlórien",
+      "Shire",
+      "Rivendell"
+    ],
+    "options_en": [
+      "Gondor",
+      "Lothlórien",
+      "Shire",
+      "Rivendell"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tek Yüzük'ün yok edilmesi gerektiğine karar verilen Elrond Divanı, Elflerin sığınağı olan Ayrıkvadi'de (Rivendell) toplanmıştır.",
+    "explanation_en": "The Council of Elrond, where it is decided that the One Ring must be destroyed, takes place in the elven sanctuary of Rivendell.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q13",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzük Kardeşliği filmi, yazar J. R. R. Tolkien'in hangi yıl yayınlanan aynı adlı romanının ilk cildine dayanmaktadır?",
+    "question_en": "The Fellowship of the Ring film is based on author J. R. R. Tolkien's novel of the same name, published in which year?",
+    "options_tr": [
+      "1954",
+      "1937",
+      "1960",
+      "1950"
+    ],
+    "options_en": [
+      "1954",
+      "1937",
+      "1960",
+      "1950"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, J. R. R. Tolkien'in 1954 yılında yayınlanan Yüzük Kardeşliği adlı ilk cildine dayanmaktadır.",
+    "explanation_en": "The film is based on J. R. R. Tolkien's 1954 novel The Fellowship of the Ring, the first volume of the trilogy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q14",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde elf okçu Legolas karakterini canlandıran oyuncu kimdir?",
+    "question_en": "Which actor portrays the elf archer Legolas in The Lord of the Rings: The Fellowship of the Ring?",
+    "options_tr": [
+      "Viggo Mortensen",
+      "Orlando Bloom",
+      "Sean Bean",
+      "Karl Urban"
+    ],
+    "options_en": [
+      "Viggo Mortensen",
+      "Orlando Bloom",
+      "Sean Bean",
+      "Karl Urban"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmde elf okçu Legolas karakterini Orlando Bloom canlandırmıştır.",
+    "explanation_en": "The elf archer Legolas is portrayed by Orlando Bloom in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q15",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde Gollum karakterini seslendiren ve hareket yakalama (motion capture) performansını gerçekleştiren oyuncu kimdir?",
+    "question_en": "Which actor provided the voice and motion capture performance for the character Gollum in The Lord of the Rings: The Fellowship of the Ring?",
+    "options_tr": [
+      "Christopher Lee",
+      "Ian Holm",
+      "Andy Serkis",
+      "Hugo Weaving"
+    ],
+    "options_en": [
+      "Christopher Lee",
+      "Ian Holm",
+      "Andy Serkis",
+      "Hugo Weaving"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Gollum karakteri Andy Serkis tarafından seslendirilmiş ve hareket yakalama teknolojisiyle canlandırılmıştır.",
+    "explanation_en": "The character Gollum was voiced and brought to life via motion capture performance by Andy Serkis.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q16",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde elf kraliçesi Galadriel karakterini canlandıran ünlü oyuncu kimdir?",
+    "question_en": "Which famous actress plays the elf queen Galadriel in The Lord of the Rings: The Fellowship of the Ring?",
+    "options_tr": [
+      "Ian McKellen",
+      "Liv Tyler",
+      "Miranda Otto",
+      "Cate Blanchett"
+    ],
+    "options_en": [
+      "Ian McKellen",
+      "Liv Tyler",
+      "Miranda Otto",
+      "Cate Blanchett"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde elf kraliçesi Galadriel karakterini Cate Blanchett canlandırmıştır.",
+    "explanation_en": "Cate Blanchett plays the elf queen Galadriel in The Lord of the Rings: The Fellowship of the Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q17",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde Boromir karakterini canlandıran ve aynı zamanda Bilbo Baggins'in doğum günü partisindeki sahnelerde de yer alan ünlü İngiliz oyuncu kimdir?",
+    "question_en": "Who is the famous English actor who portrayed Boromir in The Lord of the Rings: The Fellowship of the Ring and also appeared in the scenes at Bilbo Baggins' birthday party?",
+    "options_tr": [
+      "Sean Bean",
+      "Ian Holm",
+      "Orlando Bloom",
+      "Hugo Weaving"
+    ],
+    "options_en": [
+      "Sean Bean",
+      "Ian Holm",
+      "Orlando Bloom",
+      "Hugo Weaving"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüzük Kardeşliği filminde Boromir karakterini Sean Bean canlandırmıştır.",
+    "explanation_en": "Sean Bean portrayed the character Boromir in The Fellowship of the Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q18",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Yüzüklerin Efendisi üçlemesinde Tek Yüzük'ün tehlikeli yolculuğunda yok edilmeye çalışıldığı Mordor'daki volkanik dağın adı nedir?",
+    "question_en": "What is the name of the volcanic mountain in Mordor where the One Ring is taken to be destroyed in the trilogy?",
+    "options_tr": [
+      "Yalnız Dağ (Lonely Mountain)",
+      "Hüküm Dağı (Mount Doom)",
+      "Kıyamet Kulesi",
+      "Gümüş Zirve"
+    ],
+    "options_en": [
+      "Lonely Mountain",
+      "Mount Doom",
+      "Doom Tower",
+      "Silver Peak"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yüzük, Mordor diyarındaki Hüküm Dağı'nda (Mount Doom) yok edilebilir.",
+    "explanation_en": "Mount Doom in the land of Mordor is the only place where the Ring can be destroyed.",
+    "imageAsset": "assets/images/questions/movie_009_q18.png",
+    "visualPrompt_en": "Clean studio illustration, no text depicting a smoking volcanic mountain in a dark, ominous wasteland.",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q19",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Yüzük Kardeşliği filminde, ana karakterlerin ayrılmaz bir bütün oluşturarak yola çıktığı dokuz kişilik birliğin adı nedir?",
+    "question_en": "In the film, what is the name of the nine-member fellowship formed to undertake the perilous journey to destroy the One Ring?",
+    "options_tr": [
+      "Rohan Süvarileri",
+      "Ak Konsey",
+      "Yüzük Kardeşliği",
+      "Dunedain Muhafızları"
+    ],
+    "options_en": [
+      "The Rohirrim",
+      "The White Council",
+      "The Fellowship of the Ring",
+      "The Rangers of the North"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Frodo Baggins ve sekiz yoldaşı, Tek Yüzük'ü yok etmek için Yüzük Kardeşliği'ni oluşturmuşlardır.",
+    "explanation_en": "Frodo Baggins and eight companions form the Fellowship of the Ring to begin their journey to Mount Doom.",
+    "imageAsset": "assets/images/questions/movie_009_q19.png",
+    "visualPrompt_en": "Clean studio illustration, no text of a diverse group of nine silhouettes walking together on a mountain trail.",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q20",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Yüzük Kardeşliği'nin kurulduğu Divan'ın toplandığı, Elrond'un yönetimindeki elf sığınağının adı nedir?",
+    "question_en": "What is the name of the Elven sanctuary ruled by Elrond where the Council is held and the Fellowship is formed?",
+    "options_tr": [
+      "Valinor",
+      "Lothlórien",
+      "Gondolin",
+      "Rivendell (Ayrıkvadi)"
+    ],
+    "options_en": [
+      "Valinor",
+      "Lothlórien",
+      "Gondolin",
+      "Rivendell"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzük'ün yok edilmesi kararının alındığı ve Yüzük Kardeşliği'nin kurulduğu Elrond Divanı, Rivendell (Ayrıkvadi) sığınağında gerçekleşmiştir.",
+    "explanation_en": "The Council of Elrond, where the decision to destroy the Ring is made and the Fellowship is formed, takes place in Rivendell.",
+    "imageAsset": "assets/images/questions/movie_009_q20.png",
+    "visualPrompt_en": "Clean studio illustration, no text of a magical elf city hidden among waterfalls and lush green mountains.",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q21",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzüklerin Efendisi filmlerinin geçtiği, Orta Dünya (Middle-earth) atmosferini andıran bu fon müziği hangi türe aittir?",
+    "question_en": "Which category does this background score evoking the Middle-earth atmosphere belong to?",
+    "options_tr": [
+      "Epik film müziği",
+      "Bilimkurgu synthesizer teması",
+      "Modern caz ritmi",
+      "Elektronik dans müziği"
+    ],
+    "options_en": [
+      "Epic film score",
+      "Sci-fi synthesizer theme",
+      "Modern jazz rhythm",
+      "Electronic dance music"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hikaye Orta Dünya'da geçer ve filmler epik bir film müziği atmosferine sahiptir.",
+    "explanation_en": "The story is set in Middle-earth, highlighted by an epic fantasy film score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free epic orchestral fantasy score excerpt."
+  },
+  {
+    "id": "movie_009_q22",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzük Kardeşliği filmindeki tehlikeli ve gizemli yolculuk anlarını yansıtan bu ses efekti veya tema hangi türe aittir?",
+    "question_en": "Which category does this sound cue reflecting the perilous and mysterious journey moments in the film belong to?",
+    "options_tr": [
+      "Komedi jenerik müziği",
+      "Epik fantezi film skoru",
+      "Klasik piyano konçertosu",
+      "Popüler dans şarkısı"
+    ],
+    "options_en": [
+      "Comedy theme song",
+      "Epic fantasy film score",
+      "Classical piano concerto",
+      "Popular dance song"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Müzik ipucu, Yüzüklerin Efendisi evrenindeki epik sinematik skor geleneğine aittir.",
+    "explanation_en": "The audio clue represents the epic fantasy film score style of the trilogy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free dark orchestral adventure cue."
+  },
+  {
+    "id": "movie_009_q23",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde müziği besteleyen ünlü besteci kimdir?",
+    "question_en": "Who is the famous composer who scored the music for The Lord of the Rings: The Fellowship of the Ring?",
+    "options_tr": [
+      "John Williams",
+      "Hans Zimmer",
+      "Howard Shore",
+      "Ennio Morricone"
+    ],
+    "options_en": [
+      "John Williams",
+      "Hans Zimmer",
+      "Howard Shore",
+      "Ennio Morricone"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği film müziği ünlü besteci Howard Shore tarafından bestelenmiştir.",
+    "explanation_en": "The score for The Lord of the Rings: The Fellowship of the Ring was composed by the renowned composer Howard Shore.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q24",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde, Elrond Divanı'nda kararlaştırılan tehlikeli görev için toplanan toplam dokuz üyeli birliğin Mordor'a doğru yola çıkmadan önce Rivendell'de konakladığı süre boyunca kendilerine rehberlik eden elf beyi ve ev sahibi kimdir?",
+    "question_en": "Who is the elven lord and host of Rivendell who guides and shelters the nine-member fellowship during their preparations before setting out on their perilous journey toward Mordor?",
+    "options_tr": [
+      "Gil-galad",
+      "Celeborn",
+      "Thranduil",
+      "Elrond"
+    ],
+    "options_en": [
+      "Gil-galad",
+      "Celeborn",
+      "Thranduil",
+      "Elrond"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzük Kardeşliği, Rivendell'de Elrond'un ev sahipliğinde toplanmış ve Elrond Divanı'nda alınan kararla Mordor'a doğru yola çıkmıştır.",
+    "explanation_en": "The Fellowship of the Ring gathered in Rivendell under the hospitality of Elrond, and set out toward Mordor following the decisions made at the Council of Elrond.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q25",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde Aragorn'un kılıcının adı nedir ve bu kılıç kim tarafından yeniden dövülmüştür?",
+    "question_en": "In The Lord of the Rings: The Fellowship of the Ring, what is the name of Aragorn's sword that was reforged from the shards of Narsil?",
+    "options_tr": [
+      "Andúril",
+      "Glamdring",
+      "Sting",
+      "Orcrist"
+    ],
+    "options_en": [
+      "Andúril",
+      "Glamdring",
+      "Sting",
+      "Orcrist"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Narsil'in kırık parçasından yeniden dövülen kılıcın adı Andúril'dir.",
+    "explanation_en": "The sword reforged from the shards of Narsil is named Andúril.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q26",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde hobbit Samwise Gamgee karakterini canlandıran oyuncu kimdir?",
+    "question_en": "Which actor played the hobbit Samwise Gamgee in The Lord of the Rings: The Fellowship of the Ring?",
+    "options_tr": [
+      "Elijah Wood",
+      "Sean Astin",
+      "Dominic Monaghan",
+      "Billy Boyd"
+    ],
+    "options_en": [
+      "Elijah Wood",
+      "Sean Astin",
+      "Dominic Monaghan",
+      "Billy Boyd"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yüzük Kardeşliği filminde sadık hobbit Samwise Gamgee karakterini Sean Astin canlandırmıştır.",
+    "explanation_en": "Sean Astin played the loyal hobbit Samwise Gamgee in The Fellowship of the Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q27",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi serisinin ilk filmi olan Yüzük Kardeşliği, J. R. R. Tolkien'in hangi yıl yayınlanan aynı adlı romanına dayanmaktadır?",
+    "question_en": "The Fellowship of the Ring is based on J. R. R. Tolkien's novel published in which year?",
+    "options_tr": [
+      "1965",
+      "1937",
+      "1954",
+      "1978"
+    ],
+    "options_en": [
+      "1965",
+      "1937",
+      "1954",
+      "1978"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, J. R. R. Tolkien'in 1954 yılında yayınlanan Yüzük Kardeşliği romanına dayanmaktadır.",
+    "explanation_en": "The film is based on J. R. R. Tolkien's 1954 novel The Fellowship of the Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q28",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde Bilbo Baggins karakterini canlandıran ve aynı zamanda Yaşlı Bilbo olarak bilinen ünlü İngiliz oyuncu kimdir?",
+    "question_en": "Which famous English actor portrays the older Bilbo Baggins in The Lord of the Rings: The Fellowship of the Ring?",
+    "options_tr": [
+      "John Rhys-Davies",
+      "Christopher Lee",
+      "Ian McKellen",
+      "Ian Holm"
+    ],
+    "options_en": [
+      "John Rhys-Davies",
+      "Christopher Lee",
+      "Ian McKellen",
+      "Ian Holm"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmde Bilbo Baggins karakterini Ian Holm canlandırmıştır.",
+    "explanation_en": "Ian Holm portrays the character Bilbo Baggins in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q29",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Yüzüklerin Efendisi evreninde, Tek Yüzük'ün yok edilebileceği tek yer olan Mordor topraklarındaki volkanik dağın adı nedir?",
+    "question_en": "What is the name of the volcanic mountain in the land of Mordor where the One Ring can be destroyed?",
+    "options_tr": [
+      "Hüküm Dağı (Mount Doom)",
+      "Yalnız Dağ (Lonely Mountain)",
+      "Kıyamet Kulesi",
+      "Gölge Dağı"
+    ],
+    "options_en": [
+      "Mount Doom",
+      "Lonely Mountain",
+      "Doom Tower",
+      "Shadow Mountain"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Frodo ve yoldaşları Tek Yüzük'ü yok etmek için Mordor'daki Hüküm Dağı'na (Mount Doom) doğru tehlikeli bir yolculuğa çıkarlar.",
+    "explanation_en": "Frodo and his companions begin their perilous journey to Mount Doom in the land of Mordor, the only place where the Ring can be destroyed.",
+    "imageAsset": "assets/images/questions/movie_009_q29.png",
+    "visualPrompt_en": "clean studio illustration, no text, showing a dark volcanic mountain with glowing lava cracks under a stormy sky",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q30",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Yüzüklerin Efendisi evreninde, gücünün bir kısmını barındıran Tek Yüzük'ü bularak yeniden gücünü kazanmaya çalışan Karanlık Lord kimdir?",
+    "question_en": "In the universe of The Lord of the Rings, who is the Dark Lord seeking the One Ring to return to power?",
+    "options_tr": [
+      "Saruman",
+      "Sauron",
+      "Witch-king",
+      "Gollum"
+    ],
+    "options_en": [
+      "Saruman",
+      "Sauron",
+      "Witch-king",
+      "Gollum"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hikaye, gücünün bir kısmını barındıran Tek Yüzük'ü ele geçirerek yeniden iktidara gelmek isteyen Karanlık Lord Sauron'u konu alır.",
+    "explanation_en": "The story tells of the Dark Lord Sauron, who seeks the One Ring, which contains part of his might, to return to power.",
+    "imageAsset": "assets/images/questions/movie_009_q30.png",
+    "visualPrompt_en": "clean studio illustration, no text, featuring a glowing golden ring resting on a dark ominous stone surface",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q31",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzüklerin Efendisi filmlerinin geçtiği kurgusal dünyanın atmosferini yansıtan bu epik fon müziği hangi kurgusal coğrafyaya aittir?",
+    "question_en": "This epic background score reflects the atmosphere of the fictional world where the films are set. Which fictional realm is it?",
+    "options_tr": [
+      "Westeros",
+      "Narnia",
+      "Orta Dünya (Middle-earth)",
+      "Azeroth"
+    ],
+    "options_en": [
+      "Westeros",
+      "Narnia",
+      "Middle-earth",
+      "Azeroth"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin olayları Orta Dünya (Middle-earth) adı verilen kurgusal dünyada geçmektedir.",
+    "explanation_en": "The film series is set in the fictional world of Middle-earth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free epic orchestral fantasy film theme snippet."
+  },
+  {
+    "id": "movie_009_q32",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde, Howard Shore tarafından bestelenen ve filmdeki epik atmosferi yansıtan bu ana tema müziği hangi türe aittir?",
+    "question_en": "In The Lord of the Rings: The Fellowship of the Ring, what genre does this main theme music composed by Howard Shore belong to?",
+    "options_tr": [
+      "Caz",
+      "Elektronik dans müziği",
+      "Ağır metal",
+      "Film müziği / Epik Orkestral"
+    ],
+    "options_en": [
+      "Jazz",
+      "Electronic dance music",
+      "Heavy metal",
+      "Film score / Epic Orchestral"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminin unutulmaz müzikleri, Howard Shore tarafından bestelenmiş olup epik orkestral film müziği kategorisinde yer alır.",
+    "explanation_en": "The unforgettable score of The Lord of the Rings: The Fellowship of the Ring was composed by Howard Shore and falls under the epic orchestral film score genre.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free cinematic orchestral string and choir instrumental cue reminiscent of epic fantasy film scores.",
+    "audio_rule": "validated"
+  },
+  {
+    "id": "movie_009_q33",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzük Kardeşliği filminde, J. R. R. Tolkien'in 1954 tarihli romanından uyarlanan senaryoyu yönetmen Peter Jackson ile birlikte kaleme alan yazarlar kimlerdir?",
+    "question_en": "In The Fellowship of the Ring, who are the writers that co-wrote the screenplay adapted from J. R. R. Tolkien's 1954 novel alongside director Peter Jackson?",
+    "options_tr": [
+      "Fran Walsh ve Philippa Boyens",
+      "Christopher Tolkien ve Philippa Boyens",
+      "Fran Walsh ve Ian McKellen",
+      "J. R. R. Tolkien ve Fran Walsh"
+    ],
+    "options_en": [
+      "Fran Walsh and Philippa Boyens",
+      "Christopher Tolkien and Philippa Boyens",
+      "Fran Walsh and Ian McKellen",
+      "J. R. R. Tolkien and Fran Walsh"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüzük Kardeşliği filminin senaryosu Fran Walsh, Philippa Boyens ve yönetmen Peter Jackson tarafından kaleme alınmıştır.",
+    "explanation_en": "The screenplay for The Fellowship of the Ring was written by Fran Walsh, Philippa Boyens, and director Peter Jackson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q34",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzük Kardeşliği filminde, o dönem sinemadaki ilk oyunculuk deneyimini yaşayan ve topluluktaki Merry karakterini canlandıran oyuncu kimdir?",
+    "question_en": "In The Fellowship of the Ring, who is the actor that experienced his first film acting debut in the movie, portraying the character Merry in the ensemble cast?",
+    "options_tr": [
+      "Billy Boyd",
+      "Dominic Monaghan",
+      "Orlando Bloom",
+      "Sean Astin"
+    ],
+    "options_en": [
+      "Billy Boyd",
+      "Dominic Monaghan",
+      "Orlando Bloom",
+      "Sean Astin"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dominic Monaghan, Yüzük Kardeşliği filmiyle ilk sinema filmi deneyimini yaşamıştır.",
+    "explanation_en": "Dominic Monaghan made his film debut in The Fellowship of the Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q35",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminin finansmanını sağlayan ve dağıtımını gerçekleştiren Amerikan film stüdyosu hangisidir?",
+    "question_en": "Which American film studio financed and distributed The Lord of the Rings: The Fellowship of the Ring?",
+    "options_tr": [
+      "20th Century Fox",
+      "Warner Bros.",
+      "New Line Cinema",
+      "Paramount Pictures"
+    ],
+    "options_en": [
+      "20th Century Fox",
+      "Warner Bros.",
+      "New Line Cinema",
+      "Paramount Pictures"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzük Kardeşliği filmi, Amerikan stüdyosu New Line Cinema tarafından finanse edilmiş ve dağıtılmıştır.",
+    "explanation_en": "The Fellowship of the Ring was financed and distributed by the American studio New Line Cinema.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q36",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzük Kardeşliği filminin çekimleri ve kurgu süreçleri tamamen hangi coğrafi bölgede gerçekleştirilmiştir?",
+    "question_en": "Where were the filming and editing processes of The Fellowship of the Ring entirely conducted?",
+    "options_tr": [
+      "Avustralya'da",
+      "İngiltere'de",
+      "Kanada'da",
+      "Peter Jackson'ın memleketi olan bölgede"
+    ],
+    "options_en": [
+      "In Australia",
+      "In England",
+      "In Canada",
+      "In Jackson's home region"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Peter Jackson'ın ülkesinde/bölgesinde tamamen çekilmiş ve kurgulanmıştır.",
+    "explanation_en": "The film was entirely filmed and edited in Jackson's home region.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q37",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "J. R. R. Tolkien'in yazdığı Yüzüklerin Efendisi serisinin ilk cildi olan roman, hangi yıl yayınlanmıştır?",
+    "question_en": "In what year was the first volume of J. R. R. Tolkien's The Lord of the Rings novel published?",
+    "options_tr": [
+      "1954",
+      "1937",
+      "1951",
+      "1960"
+    ],
+    "options_en": [
+      "1954",
+      "1937",
+      "1951",
+      "1960"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüzük Kardeşliği romanı, J. R. R. Tolkien tarafından 1954 yılında yayınlanmıştır.",
+    "explanation_en": "The Fellowship of the Ring novel was published by J. R. R. Tolkien in 1954.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q38",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği filminde Frodo Baggins'e eşlik eden 8 yoldaşla birlikte yola çıktığı ve Yüzük'ün yok edilebileceği tek yer olan volkanik dağın adı nedir?",
+    "question_en": "What is the name of the volcanic mountain in Mordor where Frodo and his 8 companions must travel to destroy the Ring in The Fellowship of the Ring?",
+    "options_tr": [
+      "Yalnız Dağ (Lonely Mountain)",
+      "Hüküm Dağı (Mount Doom)",
+      "Kıyamet Kulesi",
+      "Göl Dağı"
+    ],
+    "options_en": [
+      "Lonely Mountain",
+      "Mount Doom",
+      "Doom Tower",
+      "Lake Mountain"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tek Yüzük'ün yok edilebileceği tek yer Mordor'daki Hüküm Dağı'dır (Mount Doom).",
+    "explanation_en": "Mount Doom in Mordor is the only place where the Ring can be destroyed.",
+    "imageAsset": "assets/images/questions/movie_009_q38.png",
+    "visualPrompt_en": "clean studio illustration, no text, a dramatic volcanic mountain glowing with molten lava under a dark smoky sky",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q39",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzüklerin Efendisi serisinde gücünün bir kısmını barındıran Tek Yüzük'ü ele geçirerek yeniden iktidara gelmeye çalışan Karanlık Lord'un adı nedir?",
+    "question_en": "What is the name of the Dark Lord who seeks the One Ring—which contains part of his might—to return to power in The Lord of the Rings?",
+    "options_tr": [
+      "Witch-king",
+      "Saruman",
+      "Sauron",
+      "Gollum"
+    ],
+    "options_en": [
+      "Witch-king",
+      "Saruman",
+      "Sauron",
+      "Gollum"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Karanlık Lord Sauron, gücünü yeniden kazanmak için Tek Yüzük'ü aramaktadır.",
+    "explanation_en": "The Dark Lord Sauron seeks the One Ring to return to power.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free dark orchestral cinematic cue evoking a looming villainous presence."
+  },
+  {
+    "id": "movie_009_q40",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Filmde, Moria madenlerinden kaçarken mağarada kükreyen ve alevler saçan devasa yaratığın çıkardığı kükreme efekti hangi türe aittir?",
+    "question_en": "What type of sound effect is this roar produced by the massive flaming creature encountered in the mines of Moria?",
+    "options_tr": [
+      "Kılıç darbesi",
+      "Büyü ve sihir sesi",
+      "At kişnemesi",
+      "Yaratık kükremesi ve canavar ses efekti"
+    ],
+    "options_en": [
+      "Sword clash",
+      "Spell and magic sound",
+      "Horse neighing",
+      "Creature roar and monster sound effect"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Moria madenlerinde karşılaşılan Balrog adlı korkunç iblisin kükreyişi, filmdeki en unutulmaz canavar ses efekti örneklerinden biridir.",
+    "explanation_en": "The terrifying roar of the Balrog encountered in the mines of Moria is one of the most memorable monster sound effects in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free fierce monster roar sound effect for an epic fantasy creature."
+  }
+]

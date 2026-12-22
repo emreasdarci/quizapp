@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "movie_039_q01",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Prestige (Prestij, 2006) filminin yönetmeni kimdir?",
+    "question_en": "Who directed The Prestige (2006)?",
+    "options_tr": [
+      "Christopher Nolan",
+      "David Fincher",
+      "Denis Villeneuve",
+      "M. Night Shyamalan"
+    ],
+    "options_en": [
+      "Christopher Nolan",
+      "David Fincher",
+      "Denis Villeneuve",
+      "M. Night Shyamalan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film Christopher Nolan tarafından yönetilmiş ve kardeşi Jonathan Nolan ile birlikte yazılmıştır.",
+    "explanation_en": "The Prestige was directed by Christopher Nolan, who co-wrote it with his brother Jonathan Nolan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q02",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde rakip iki sihirbaz Robert Angier ve Alfred Borden'ı kimler canlandırmıştır?",
+    "question_en": "Who starred as the rival magicians Robert Angier and Alfred Borden?",
+    "options_tr": [
+      "Christian Bale ve Matt Damon",
+      "Hugh Jackman ve Christian Bale",
+      "Hugh Jackman ve Jude Law",
+      "Russell Crowe ve Edward Norton"
+    ],
+    "options_en": [
+      "Christian Bale and Matt Damon",
+      "Hugh Jackman and Christian Bale",
+      "Hugh Jackman and Jude Law",
+      "Russell Crowe and Edward Norton"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Robert Angier'ı Hugh Jackman, Alfred Borden'ı ise Christian Bale canlandırmıştır.",
+    "explanation_en": "Hugh Jackman played Robert Angier and Christian Bale played Alfred Borden.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q03",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde ünlü mucit Nikola Tesla karakterini hangi efsanevi müzisyen ve aktör canlandırmıştır?",
+    "question_en": "Which iconic musician and actor portrayed Nikola Tesla in The Prestige?",
+    "options_tr": [
+      "Iggy Pop",
+      "Nick Cave",
+      "David Bowie",
+      "Sting"
+    ],
+    "options_en": [
+      "Iggy Pop",
+      "Nick Cave",
+      "David Bowie",
+      "Sting"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nikola Tesla rolünü David Bowie canlandırmıştır.",
+    "explanation_en": "David Bowie portrayed inventor Nikola Tesla.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q04",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sihirbazların sahne mühendisi (ingénieur) John Cutter'ı kim canlandırmıştır?",
+    "question_en": "Who played John Cutter, the stage engineer (ingénieur)?",
+    "options_tr": [
+      "Morgan Freeman",
+      "Anthony Hopkins",
+      "Gary Oldman",
+      "Michael Caine"
+    ],
+    "options_en": [
+      "Morgan Freeman",
+      "Anthony Hopkins",
+      "Gary Oldman",
+      "Michael Caine"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John Cutter karakterini Michael Caine canlandırmıştır.",
+    "explanation_en": "Michael Caine played John Cutter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q05",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmdeki her büyük sihirbazlık numarasının üç aşaması sırasıyla nelerdir?",
+    "question_en": "What are the three parts or acts of every great magic trick as narrated in The Prestige?",
+    "options_tr": [
+      "The Pledge (Vaat), The Turn (Dönüşüm), The Prestige (Prestij)",
+      "Giriş, Gelişme, Sonuç",
+      "The Illusion, The Trick, The Vanish",
+      "The Setup, The Twist, The End"
+    ],
+    "options_en": [
+      "The Pledge, The Turn, The Prestige",
+      "Beginning, Middle, End",
+      "The Illusion, The Trick, The Vanish",
+      "The Setup, The Twist, The End"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Her büyük sihirbazlık numarası üç bölümden oluşur: The Pledge (Vaat), The Turn (Dönüşüm) ve The Prestige (Prestij).",
+    "explanation_en": "The three acts are 'The Pledge', 'The Turn', and 'The Prestige.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q06",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin açılış ve kapanış monologlarındaki ünlü 'dikkatli izliyor musunuz?' repliği nedir?",
+    "question_en": "What famous opening question is asked in The Prestige's prologue?",
+    "options_tr": [
+      "'Do you believe in magic?'",
+      "'Are you watching closely?' ('Dikkatli izliyor musunuz?')",
+      "'Can you see the secret?'",
+      "'Ready for the trick?'"
+    ],
+    "options_en": [
+      "'Do you believe in magic?'",
+      "'Are you watching closely?'",
+      "'Can you see the secret?'",
+      "'Ready for the trick?'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 'Are you watching closely?' ('Dikkatli izliyor musunuz?') sorusuyla başlar.",
+    "explanation_en": "The film famously opens with the question, 'Are you watching closely?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q07",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Alfred Borden'ın 'The Transported Man' numarasının büyük sırrı filmin sonunda ne çıkar?",
+    "question_en": "What is revealed to be the secret behind Alfred Borden's 'The Transported Man' illusion?",
+    "options_tr": [
+      "Tesla'nın makinesi",
+      "Gizli bir yeraltı tüneli",
+      "Borden'ın tek bir kimliği paylaşan tek yumurta ikizleri olması",
+      "İkiz ayna sistemi"
+    ],
+    "options_en": [
+      "Tesla's machine",
+      "A secret tunnel",
+      "Borden is actually a pair of identical twins sharing one identity",
+      "A system of mirrors"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Borden aslında tek bir kimliği (ve asistan Fallon kimliğini) paylaşan iki tek yumurta ikizidir.",
+    "explanation_en": "'Borden' is actually a pair of identical twins sharing one identity, with one hiding as Fallon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q08",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Robert Angier'ın Nikola Tesla'ya yaptırdığı makinenin gerçek çalışma prensibi nedir?",
+    "question_en": "How does Nikola Tesla's machine actually work when Robert Angier uses it?",
+    "options_tr": [
+      "Angier'ı anında ışınlar",
+      "Görünmezlik sağlar",
+      "Zamanı durdurur",
+      "Angier'ın bir klonunu (kopyasını) yaratır ve orijinali yerinde bırakır"
+    ],
+    "options_en": [
+      "Teleports him instantly",
+      "Grants invisibility",
+      "Stops time",
+      "Creates a duplicate (clone) of its subject while leaving the original intact"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Makine ışınlama yapmak yerine Angier'ın bir kopyasını oluşturur; bu yüzden Angier her gösteride bir kopyasının sahne altında boğulmasına neden olur.",
+    "explanation_en": "The device creates a duplicate of its subject while leaving the original intact, causing a clone to drown beneath the stage each night.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q09",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Prestige, hangi yazarın 1995 tarihli romanından uyarlanmıştır?",
+    "question_en": "The Prestige is based on the 1995 novel by which author?",
+    "options_tr": [
+      "Christopher Priest",
+      "Neil Gaiman",
+      "Philip Pullman",
+      "China Miéville"
+    ],
+    "options_en": [
+      "Christopher Priest",
+      "Neil Gaiman",
+      "Philip Pullman",
+      "China Miéville"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Christopher Priest'ın 1995 tarihli aynı adlı romanından uyarlanmıştır.",
+    "explanation_en": "The film is based on the 1995 novel by Christopher Priest.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q10",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Angier ve Borden'ın her ikisiyle de asistan olarak çalışan Olivia Wenscombe'u kim canlandırmıştır?",
+    "question_en": "Who played Olivia Wenscombe, the assistant who works for both Angier and Borden?",
+    "options_tr": [
+      "Rachel Weisz",
+      "Scarlett Johansson",
+      "Rebecca Hall",
+      "Piper Perabo"
+    ],
+    "options_en": [
+      "Rachel Weisz",
+      "Scarlett Johansson",
+      "Rebecca Hall",
+      "Piper Perabo"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Olivia Wenscombe rolünü Scarlett Johansson canlandırmıştır.",
+    "explanation_en": "Scarlett Johansson played Olivia Wenscombe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q11",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier ve Borden arasındaki düşmanlık hangi trajik olayla başlar?",
+    "question_en": "What tragic event starts the bitter rivalry between Robert Angier and Alfred Borden?",
+    "options_tr": [
+      "Bir kart numarasında kavga etmeleri",
+      "Bir tiyatro yangını",
+      "Su tankı numarasında Angier'ın eşi Julia'nın boğularak ölmesi",
+      "Para çalınması"
+    ],
+    "options_en": [
+      "A fight over a card trick",
+      "A theater fire",
+      "Angier's wife Julia drowning during a water tank trick",
+      "Stolen money"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Borden'ın bilek düğümünü yanlış bağladığı düşünülen su tankı numarasında Angier'ın eşi Julia boğulur ve ikili düşman olur.",
+    "explanation_en": "During a water tank trick, Julia drowns after Borden seemingly ties her wrists incorrectly, sparking their rivalry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q12",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier'ın eşi Julia McCullough'yu kim canlandırmıştır?",
+    "question_en": "Who played Julia McCullough, Angier's wife?",
+    "options_tr": [
+      "Amy Adams",
+      "Rebecca Hall",
+      "Scarlett Johansson",
+      "Piper Perabo"
+    ],
+    "options_en": [
+      "Amy Adams",
+      "Rebecca Hall",
+      "Scarlett Johansson",
+      "Piper Perabo"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Julia McCullough rolünü Piper Perabo oynamıştır.",
+    "explanation_en": "Piper Perabo played Julia McCullough.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q13",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Borden'ın eşi Sarah Borden'ı kim canlandırmıştır?",
+    "question_en": "Who played Sarah Borden, Alfred Borden's wife?",
+    "options_tr": [
+      "Rebecca Hall",
+      "Piper Perabo",
+      "Emily Blunt",
+      "Carey Mulligan"
+    ],
+    "options_en": [
+      "Rebecca Hall",
+      "Piper Perabo",
+      "Emily Blunt",
+      "Carey Mulligan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sarah Borden rolünü Rebecca Hall canlandırmıştır.",
+    "explanation_en": "Rebecca Hall played Sarah Borden.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q14",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Nikola Tesla'nın asistanı Mr. Alley'yi kim canlandırmıştır?",
+    "question_en": "Who portrayed Nikola Tesla's assistant, Mr. Alley?",
+    "options_tr": [
+      "Ricky Jay",
+      "Andy Serkis",
+      "Roger Rees",
+      "W. Morgan Sheppard"
+    ],
+    "options_en": [
+      "Ricky Jay",
+      "Andy Serkis",
+      "Roger Rees",
+      "W. Morgan Sheppard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mr. Alley karakterini Andy Serkis oynamıştır.",
+    "explanation_en": "Andy Serkis played Mr. Alley.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q15",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier, Tesla ile görüşmek için ABD'nin hangi şehrine/eyaletine seyahat eder?",
+    "question_en": "Where does Angier travel to meet Nikola Tesla?",
+    "options_tr": [
+      "New York",
+      "Chicago",
+      "Colorado Springs, Colorado",
+      "Boston"
+    ],
+    "options_en": [
+      "New York",
+      "Chicago",
+      "Colorado Springs, Colorado",
+      "Boston"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Angier, Nikola Tesla ile buluşmak için Colorado Springs'e gider.",
+    "explanation_en": "Angier travels to Colorado Springs to meet Nikola Tesla.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q16",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Borden'ın şifreli günlüğünü çözmek için Angier'a verdiği sahte/tuzak anahtar kelime nedir?",
+    "question_en": "What keyword does Borden tell Angier decrypts his coded diary?",
+    "options_tr": [
+      "MAGIC",
+      "FALLON",
+      "PRESTIGE",
+      "TESLA"
+    ],
+    "options_en": [
+      "MAGIC",
+      "FALLON",
+      "PRESTIGE",
+      "TESLA"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Borden, günlüğün şifresini çözen anahtar kelimenin 'TESLA' olduğunu söyleyerek Angier'ı Colorado'ya yönlendirir.",
+    "explanation_en": "Borden reveals that the key word 'TESLA' supposedly decrypts the diary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q17",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier, Borden'ın numarasını taklit etmek için ilk başta hangi alkolik benzerini (lookalike) işe alır?",
+    "question_en": "What is the name of the failed alcoholic lookalike Angier hires to recreate 'The Transported Man'?",
+    "options_tr": [
+      "Gerald Root",
+      "Bernard Fallon",
+      "Milton",
+      "Lord Caldlow"
+    ],
+    "options_en": [
+      "Gerald Root",
+      "Bernard Fallon",
+      "Milton",
+      "Lord Caldlow"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Angier, ilk versiyon için kendisine tıpatıp benzeyen başarısız aktör Gerald Root'u (yine Hugh Jackman oynar) kullanır.",
+    "explanation_en": "Angier hires a lookalike failed actor named Gerald Root (also portrayed by Hugh Jackman).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q18",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier'ın sahnedeki lakabı 'The Great Danton' dışında, soylu olarak kullandığı gerçek/aristokrat unvanı nedir?",
+    "question_en": "What aristocratic name does Angier also go by?",
+    "options_tr": [
+      "Lord Blackwood",
+      "Lord Caldlow",
+      "Baron Danton",
+      "Sir Robert"
+    ],
+    "options_en": [
+      "Lord Blackwood",
+      "Lord Caldlow",
+      "Baron Danton",
+      "Sir Robert"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Angier, aristokrat kimliğiyle 'Lord Caldlow' adını kullanır ve idamından önce Borden'ı hapishanede bu kimlikle ziyaret eder.",
+    "explanation_en": "Angier is revealed to be the wealthy Lord Caldlow.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q19",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "İki ikiz Borden kardeş, kimliklerinin sırrını korumak için birinin parmakları silah numarasında vurulup kopunca ne yaparlar?",
+    "question_en": "What does the uninjured Borden twin do after his brother loses two fingers in a pistol trick?",
+    "options_tr": [
+      "Eldiven takar",
+      "Sihirbazlığı bırakır",
+      "Aynı iki parmağını kendisi de keserek ikizinin yarasıyla eşleştirir",
+      "Protez parmak takar"
+    ],
+    "options_en": [
+      "Wears gloves",
+      "Quits magic",
+      "Amputates his own same two fingers to match his twin",
+      "Wears prosthetic fingers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İkizler fark edilmemek için diğer kardeşin de aynı iki parmağını keserek birbirlerine tamamen benzemelerini sağlarlar.",
+    "explanation_en": "One twin lost two fingers, and the other amputated his own same two fingers to match.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q20",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sarah Borden neden intihar eder?",
+    "question_en": "Why does Sarah Borden hang herself?",
+    "options_tr": [
+      "Yoksulluktan",
+      "Angier tehdit ettiği için",
+      "Kızını kaybettiği için",
+      "Borden'ın gizemli tutumundan ve Olivia ile ilişkisinden şüphelenip gerçeği kaldıramadığı için"
+    ],
+    "options_en": [
+      "Poverty",
+      "Angier threatened her",
+      "She lost her daughter",
+      "Suspicious of Borden's secrecy and his affair with Olivia"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İkizlerden sadece biri Sarah'yı sevdiği, diğeri ise Olivia'yı sevdiği için Borden'ın tutarsız davranışlarından ve sırrından şüphelenen Sarah intihar eder.",
+    "explanation_en": "Sarah, suspicious of Borden's secrecy and affair with Olivia, hangs herself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q21",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Prestige'in jeneriğinde çalan ve Radiohead solisti Thom Yorke'un seslendirdiği şarkı hangisidir?",
+    "question_en": "Which song by Radiohead frontman Thom Yorke plays over the end credits of The Prestige?",
+    "options_tr": [
+      "Analyse",
+      "Creep",
+      "Karma Police",
+      "No Surprises"
+    ],
+    "options_en": [
+      "Analyse",
+      "Creep",
+      "Karma Police",
+      "No Surprises"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kapanış jeneriğinde Thom Yorke'un 'Analyse' şarkısı çalar.",
+    "explanation_en": "The song 'Analyse' by Thom Yorke plays over the credits.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q22",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin müziklerini besteleyen besteci kimdir?",
+    "question_en": "Who composed the original score for The Prestige?",
+    "options_tr": [
+      "Hans Zimmer",
+      "David Julyan",
+      "Clint Mansell",
+      "James Newton Howard"
+    ],
+    "options_en": [
+      "Hans Zimmer",
+      "David Julyan",
+      "Clint Mansell",
+      "James Newton Howard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin müzikleri David Julyan tarafından bestelenmiştir.",
+    "explanation_en": "The music was composed by David Julyan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q23",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Prestige'in görüntü yönetmeni ve kurgucusu kimlerdir?",
+    "question_en": "Who were the cinematographer and editor of The Prestige?",
+    "options_tr": [
+      "Hoyte van Hoytema ve Jennifer Lame",
+      "Roger Deakins ve Pietro Scalia",
+      "Wally Pfister ve Lee Smith",
+      "Janusz Kamiński ve Michael Kahn"
+    ],
+    "options_en": [
+      "Hoyte van Hoytema and Jennifer Lame",
+      "Roger Deakins and Pietro Scalia",
+      "Wally Pfister and Lee Smith",
+      "Janusz Kamiński and Michael Kahn"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Görüntü yönetmeni Wally Pfister, kurgucusu ise Lee Smith'tir.",
+    "explanation_en": "The cinematography was by Wally Pfister and the editing by Lee Smith.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q24",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Prestige hangi tarihi dönemde ve şehirde geçmektedir?",
+    "question_en": "In which era and city does the main storyline of The Prestige take place?",
+    "options_tr": [
+      "1920'ler Paris",
+      "1850'ler Viyana",
+      "1950'ler New York",
+      "1890'lar Viktorya dönemi Londra'sı"
+    ],
+    "options_en": [
+      "1920s Paris",
+      "1850s Vienna",
+      "1950s New York",
+      "1890s Victorian London"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 1890'ların Viktorya dönemi Londra'sında geçmektedir.",
+    "explanation_en": "The film is set in 1890s Victorian London.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q25",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Christopher Nolan, David Bowie Nikola Tesla rolünü başlangıçta reddedince ne yapmıştır?",
+    "question_en": "What did Christopher Nolan do when David Bowie initially turned down the role of Nikola Tesla?",
+    "options_tr": [
+      "New York'a uçup Bowie'ye rolü başka kimsenin oynayamayacağını bizzat anlattı",
+      "Başka bir oyuncu seçti",
+      "Mektup yazdı",
+      "Rolü senaryodan çıkardı"
+    ],
+    "options_en": [
+      "Flew out to New York to pitch the role to Bowie in person",
+      "Cast someone else",
+      "Wrote him a letter",
+      "Cut the role"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bowie hayranı olan Nolan, New York'a uçup bu rolü başka kimsenin oynayamayacağını bizzat anlatınca Bowie birkaç dakika içinde kabul etmiştir.",
+    "explanation_en": "Nolan flew out to New York to pitch the role to Bowie in person, telling him no one else could play it; Bowie accepted after a few minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q26",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Christian Bale rolüne hazırlanırken Christopher Nolan'ın oyunculara verdiği ancak Bale'in dinlemediği tavsiye neydi?",
+    "question_en": "What advice did Christopher Nolan give his actors that Christian Bale ignored?",
+    "options_tr": [
+      "Sihirbazlık öğrenmemeleri",
+      "Orijinal romanı okumamaları",
+      "Aksan yapmamaları",
+      "Birbirleriyle konuşmamaları"
+    ],
+    "options_en": [
+      "Not to learn magic",
+      "Not to read the original novel",
+      "Not to use accents",
+      "Not to talk to each other"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nolan oyuncuların orijinal romanı okumamasını önermiş, ancak Christian Bale bu tavsiyeyi dinlemeyip romanı okumuştur.",
+    "explanation_en": "Nolan suggested that the actors not read the original novel, but Bale ignored the advice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q27",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde yaşlı ve zayıf görünerek büyük fiziksel gücünü gizleyen Çinli sihirbaz karakteri kimden esinlenilmiştir?",
+    "question_en": "Which real-life magician who disguised his strength by pretending to be elderly and frail appears in The Prestige (played by Chao-Li Chi)?",
+    "options_tr": [
+      "Harry Houdini",
+      "David Copperfield",
+      "Chung Ling Soo",
+      "Howard Thurston"
+    ],
+    "options_en": [
+      "Harry Houdini",
+      "David Copperfield",
+      "Chung Ling Soo",
+      "Howard Thurston"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmde Chao-Li Chi, halk içinde yaşlı ve güçsüzmüş gibi davranarak sırrını koruyan Chung Ling Soo'yu canlandırır.",
+    "explanation_en": "Chao-Li Chi portrays Chung Ling Soo, who disguised his great physical strength by pretending to be elderly and frail.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q28",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Prestige'in bütçesi ve gişe hasılatı ne kadardır?",
+    "question_en": "What were the budget and worldwide box office gross of The Prestige?",
+    "options_tr": [
+      "80 milyon dolar bütçe, 250 milyon dolar hasılat",
+      "100 milyon dolar bütçe, 400 milyon dolar hasılat",
+      "15 milyon dolar bütçe, 50 milyon dolar hasılat",
+      "40 milyon dolar bütçe, 109 milyon dolar hasılat"
+    ],
+    "options_en": [
+      "$80 million budget, $250 million gross",
+      "$100 million budget, $400 million gross",
+      "$15 million budget, $50 million gross",
+      "$40 million budget, $109 million gross"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "40 milyon dolar bütçeli film dünya çapında 109 milyon dolar hasılat yapmıştır.",
+    "explanation_en": "On a $40 million budget, The Prestige grossed $109 million.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q29",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Prestige'in süresi kaç dakikadır?",
+    "question_en": "What is the running time of The Prestige?",
+    "options_tr": [
+      "130 dakika",
+      "112 dakika",
+      "148 dakika",
+      "165 dakika"
+    ],
+    "options_en": [
+      "130 minutes",
+      "112 minutes",
+      "148 minutes",
+      "165 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin süresi 130 dakikadır.",
+    "explanation_en": "The running time of The Prestige is 130 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q30",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Borden ve Angier'ın kariyerlerinin başında yanında çalıştıkları yaşlı sihirbaz ve akıl hocası Milton'ı kim canlandırmıştır?",
+    "question_en": "Who played Milton the Magician, who employs Angier and Borden early in their careers?",
+    "options_tr": [
+      "Michael Caine",
+      "Ricky Jay",
+      "Roger Rees",
+      "Daniel Davis"
+    ],
+    "options_en": [
+      "Michael Caine",
+      "Ricky Jay",
+      "Roger Rees",
+      "Daniel Davis"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gerçek hayatta da ünlü bir sihirbaz olan Ricky Jay, Milton karakterini canlandırmış ve oyuncuları eğitmiştir.",
+    "explanation_en": "Ricky Jay played Milton the Magician and helped train Jackman and Bale.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q31",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Borden ve Sarah'nın kızlarının adı nedir?",
+    "question_en": "What is the name of Alfred and Sarah Borden's daughter?",
+    "options_tr": [
+      "Julia",
+      "Olivia",
+      "Jess",
+      "Clara"
+    ],
+    "options_en": [
+      "Julia",
+      "Olivia",
+      "Jess",
+      "Clara"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Borden ve Sarah'nın kızlarının adı Jess'tir; filmin sonunda hayatta kalan Borden kardeşi kızını geri alır.",
+    "explanation_en": "Borden and Sarah have a daughter named Jess.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q32",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier, Borden'ın sırrını öğrenmek için casus olarak kimi gönderir ancak o kişi Borden'a aşık olur?",
+    "question_en": "Whom does Angier send to spy on Borden, only for her to fall in love with him?",
+    "options_tr": [
+      "Julia",
+      "Jess",
+      "Sarah",
+      "Olivia Wenscombe"
+    ],
+    "options_en": [
+      "Julia",
+      "Jess",
+      "Sarah",
+      "Olivia Wenscombe"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Angier, asistanı Olivia Wenscombe'u Borden'a casusluk yapması için gönderir ancak Olivia Borden'a aşık olur.",
+    "explanation_en": "Angier sends Olivia to spy on Borden; she falls in love with Borden and defects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q33",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Borden'ın ikizlerden birinin sahne dışında kılık değiştirerek (protez ve makyajla) kullandığı gizemli asistan kimliğinin adı nedir?",
+    "question_en": "Under what identity did the non-performing Borden twin hide using prosthetics and makeup?",
+    "options_tr": [
+      "Bernard Fallon (Fallon)",
+      "Gerald Root",
+      "Lord Caldlow",
+      "Mr. Alley"
+    ],
+    "options_en": [
+      "Bernard Fallon (Fallon)",
+      "Gerald Root",
+      "Lord Caldlow",
+      "Mr. Alley"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İkizlerden biri sahnede 'The Professor' olarak gösteri yaparken diğeri makyaj ve protezle asistan 'Fallon' kılığında gizlenirdi.",
+    "explanation_en": "Whenever one twin was performing, the other hid using prosthetics and makeup under the identity 'Fallon.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q34",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier'ın sahnedeki 'The Real Transported Man' gösterisi sırasında sahne arkasında gizlice onu izleyen Borden neye tanık olur?",
+    "question_en": "What does Borden witness backstage during Angier's performance of 'The Real Transported Man'?",
+    "options_tr": [
+      "Tesla'nın makinesinin patlamasına",
+      "Angier'ın bir su tankına düşüp boğulmasına",
+      "Angier'ın kaçmasına",
+      "Cutter'ın makineyi kırmasına"
+    ],
+    "options_en": [
+      "Tesla's machine exploding",
+      "Angier falling into a water tank and drowning",
+      "Angier escaping",
+      "Cutter breaking the machine"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Borden sahne arkasında Angier'ın su tankına düşüp boğulduğuna tanık olur, onu kurtarmaya çalışırken cinayetle suçlanıp tutuklanır.",
+    "explanation_en": "Borden sneaks backstage and witnesses Angier fall into a water tank and drown, leading to Borden's arrest for murder.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q35",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier'ın vurulup öldüğü tiyatronun bodrumunda, devrilen gaz lambasının yangınıyla ortaya çıkan korkunç gerçek nedir?",
+    "question_en": "What horrifying sight is revealed in the burning basement of Angier's theater at the end of the film?",
+    "options_tr": [
+      "Borden'ın günlüğü",
+      "Çalınmış altınlar",
+      "Angier'ın önceki gecelerde boğulmuş birçok klonunun cesetlerini tutan sıra sıra su tankları",
+      "Tesla'nın cesedi"
+    ],
+    "options_en": [
+      "Borden's diary",
+      "Stolen gold",
+      "Rows of water tanks holding the corpses of Angier's many drowned duplicates",
+      "Tesla's corpse"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yangın alevleri arasında sıra sıra dizilmiş su tanklarının içinde Angier'ın her gösteride boğulan klonlarının cesetleri görünür.",
+    "explanation_en": "A kerosene lamp sets the theater up in flames, revealing rows of water tanks holding the corpses of his many duplicates.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q36",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Prestige filminde Japonca versiyonunda tema şarkısı olarak Gackt'ın hangi şarkısı kullanılmıştır?",
+    "question_en": "Which song by Gackt was used as the theme song in the Japanese version of The Prestige?",
+    "options_tr": [
+      "Analyse",
+      "Redemption",
+      "Vanilla",
+      "Returner (Yami no Shūen)"
+    ],
+    "options_en": [
+      "Analyse",
+      "Redemption",
+      "Vanilla",
+      "Returner (Yami no Shūen)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Japonca versiyonda Gackt'ın 'Returner (Yami no Shūen)' şarkısı tema müziği olarak kullanılmıştır.",
+    "explanation_en": "'Returner (Yami no Shūen)' by Gackt was used as the theme song in the Japanese version.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q37",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier, Colorado'da Tesla'nın makinesini beklerken Borden'ın hangi numarasına misilleme olarak kuş kafesi numarasını sabote ettiği görülür?",
+    "question_en": "Which act of Angier's does Borden violently sabotage in front of a live audience, harming an attendee?",
+    "options_tr": [
+      "Kuş kafesi numarasını (bird act)",
+      "Su tankı numarasını",
+      "Şapka numarasını",
+      "Kart numarasını"
+    ],
+    "options_en": [
+      "His bird act",
+      "Water tank trick",
+      "Hat trick",
+      "Card trick"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Borden, Angier'ın canlı seyirci önündeki kuş numarasını sabote ederek bir seyircinin zarar görmesine yol açar.",
+    "explanation_en": "Borden violently thwarts Angier's bird act in front of a live audience, harming an attendee.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q38",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lord Caldlow'un (Angier'ın) hapishanede Borden'la görüşen avukatının adı nedir?",
+    "question_en": "What is the name of the solicitor working for Lord Caldlow who approaches Borden in prison?",
+    "options_tr": [
+      "Mr. Alley",
+      "Owens",
+      "Merrit",
+      "Milton"
+    ],
+    "options_en": [
+      "Mr. Alley",
+      "Owens",
+      "Merrit",
+      "Milton"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Roger Rees tarafından canlandırılan avukat Owens, Borden'a Lord Caldlow'un teklifini iletir.",
+    "explanation_en": "Roger Rees plays Owens, a solicitor working for Lord Caldlow.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q39",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Prestige'in yapımcıları arasında Christopher Nolan ve eşi Emma Thomas'ın yanı sıra kim yer almaktadır?",
+    "question_en": "Who produced The Prestige alongside Christopher Nolan and Emma Thomas?",
+    "options_tr": [
+      "Jerry Bruckheimer",
+      "Charles Roven",
+      "Aaron Ryder",
+      "Scott Rudin"
+    ],
+    "options_en": [
+      "Jerry Bruckheimer",
+      "Charles Roven",
+      "Aaron Ryder",
+      "Scott Rudin"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin yapımcıları Emma Thomas, Aaron Ryder ve Christopher Nolan'dır.",
+    "explanation_en": "The Prestige was produced by Emma Thomas, Aaron Ryder, and Christopher Nolan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q40",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sihirbazların üçüncü aşaması olan 'The Prestige' (Prestij) Cutter'ın anlatımına göre nedir?",
+    "question_en": "According to Cutter's narration, what is 'The Prestige'—the third and hardest act of a magic trick?",
+    "options_tr": [
+      "Seyirciye sıradan bir nesne göstermek",
+      "Sahneyi karartmak",
+      "Nesneyi yok etmek",
+      "Kaybolduğu sanılan şeyin geri getirilmesi (the return of what was thought lost)"
+    ],
+    "options_en": [
+      "Showing something ordinary",
+      "Darkening the stage",
+      "Making it disappear",
+      "Bringing back / the return of what was thought lost"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cutter, üçüncü ve en zor bölüm olan 'The Prestige'in kaybolduğu sanılan şeyi geri getirmek olduğunu anlatır.",
+    "explanation_en": "Cutter narrates that 'The Prestige' is the third and hardest act—the return of what was thought lost.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q41",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cutter'ın sözleriyle seyirciler aslında sihirbazlık gösterisinde sırrı çözmek ister mi?",
+    "question_en": "According to Cutter, what do audiences actually want when watching a magic trick?",
+    "options_tr": [
+      "'Kandırılmak isterler' ('You don't really want to know. You want to be fooled.')",
+      "Sırrı hemen anlamak",
+      "Sihirbazı yakalamak",
+      "Para iadesi"
+    ],
+    "options_en": [
+      "'You don't really want to know. You want to be fooled.'",
+      "To know the secret immediately",
+      "To catch the magician",
+      "A refund"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cutter, 'Aslında bilmek istemiyorsunuz. Kandırılmak istiyorsunuz' der.",
+    "explanation_en": "Cutter famously says, 'You don't really want to know. You want to be fooled.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q42",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier, Gerald Root ile 'The New Transported Man' gösterisini sahnelediğinde kimlik karmaşası dışında en çok neden nefret eder?",
+    "question_en": "What is the profession/background of Angier's first theatre owner Merrit (played by W. Morgan Sheppard)?",
+    "options_tr": [
+      "Silah üreticisi",
+      "Tiyatro sahibi",
+      "Gazeteci",
+      "Polis müfettişi"
+    ],
+    "options_en": [
+      "Arms manufacturer",
+      "Theater owner",
+      "Journalist",
+      "Police inspector"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "W. Morgan Sheppard, Angier'ın başlangıçta sahne aldığı tiyatronun sahibi Merrit'i canlandırır.",
+    "explanation_en": "W. Morgan Sheppard plays Merrit, the owner of a theater where Angier initially performs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q43",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Christian Bale ve Michael Caine, The Prestige'den bir yıl önce (2005) Christopher Nolan ile hangi filmde birlikte çalışmışlardı?",
+    "question_en": "In which 2005 film had Christopher Nolan previously worked with Christian Bale and Michael Caine?",
+    "options_tr": [
+      "Memento",
+      "Insomnia",
+      "Batman Begins",
+      "Following"
+    ],
+    "options_en": [
+      "Memento",
+      "Insomnia",
+      "Batman Begins",
+      "Following"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nolan, Bale ve Caine 2005 yapımı 'Batman Begins' filminde birlikte çalışmışlardı.",
+    "explanation_en": "The film reunited Nolan with Bale and Caine following 'Batman Begins' (2005).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q44",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Borden'ın yargılandığı davada başkanlık eden yargıcı kim canlandırmıştır?",
+    "question_en": "Who played the judge presiding over Borden's trial?",
+    "options_tr": [
+      "Ricky Jay",
+      "Roger Rees",
+      "Andy Serkis",
+      "Daniel Davis"
+    ],
+    "options_en": [
+      "Ricky Jay",
+      "Roger Rees",
+      "Andy Serkis",
+      "Daniel Davis"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Davadaki yargıcı Daniel Davis canlandırmıştır.",
+    "explanation_en": "Daniel Davis portrayed the judge presiding over Borden's trial.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q45",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hugh Jackman, Robert Angier karakterini canlandırırken 1950'lerin hangi gerçek sihirbazından ilham almıştır?",
+    "question_en": "Hugh Jackman based his portrayal of Robert Angier on which 1950s-era magician?",
+    "options_tr": [
+      "Channing Pollock",
+      "Harry Houdini",
+      "David Copperfield",
+      "Doug Henning"
+    ],
+    "options_en": [
+      "Channing Pollock",
+      "Harry Houdini",
+      "David Copperfield",
+      "Doug Henning"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jackman, Angier rolünü 1950'li yılların ünlü sihirbazı Channing Pollock'tan esinlenerek şekillendirmiştir.",
+    "explanation_en": "Jackman based his portrayal of Angier on 1950s-era magician Channing Pollock.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q46",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin başında Angier, Borden ve Julia kimin mentorluğunda sihirbaz asistanı olarak çalışmaktadır?",
+    "question_en": "Under whose mentorship do Angier, Borden, and Julia work as magician's assistants in 1890s London?",
+    "options_tr": [
+      "Nikola Tesla",
+      "John Cutter",
+      "Lord Caldlow",
+      "Mr. Alley"
+    ],
+    "options_en": [
+      "Nikola Tesla",
+      "John Cutter",
+      "Lord Caldlow",
+      "Mr. Alley"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Üçlü, John Cutter'ın mentorluğunda Milton'ın gösterisinde asistanlık yapmaktadır.",
+    "explanation_en": "They work as magician's assistants under the mentorship of John Cutter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q47",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier'ın Londra'da Tesla'nın makinesini kullanarak sahnelediği yeni gösterinin adı nedir?",
+    "question_en": "What is the name of the new illusion Angier performs in London using Tesla's machine?",
+    "options_tr": [
+      "The Transported Man",
+      "The Great Illusion",
+      "The Real Transported Man",
+      "The Electric Man"
+    ],
+    "options_en": [
+      "The Transported Man",
+      "The Great Illusion",
+      "The Real Transported Man",
+      "The Electric Man"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Borden'ın 'The Transported Man'ine karşılık Angier, Tesla'nın makinesiyle 'The Real Transported Man' gösterisini yapar.",
+    "explanation_en": "Angier uses Tesla's machine in a new illusion titled 'The Real Transported Man.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q48",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angier, Borden'ın ikiz sırrını çözmeden önce Borden idam edilirken tiyatronun bodrumunda kimin tarafından vurulur?",
+    "question_en": "Who shoots Angier in the basement of his theater while the other twin is hanged?",
+    "options_tr": [
+      "Cutter",
+      "Nikola Tesla",
+      "Olivia",
+      "Kılık değiştirmiş hayatta kalan Borden ikizi"
+    ],
+    "options_en": [
+      "Cutter",
+      "Nikola Tesla",
+      "Olivia",
+      "The surviving Borden twin in disguise"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Borden'lardan biri asılırken, kılık değiştirmiş hayatta kalan Borden ikizi tiyatronun bodrumunda Angier'ı vurur.",
+    "explanation_en": "As one Borden is hanged, a disguised visitor shoots Angier in the basement, revealing himself as the surviving Borden.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q49",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Prestige'de Borden ve Angier arasındaki mücadele hangi toplumsal tema üzerinden de işlenir?",
+    "question_en": "Through what social dynamic is the struggle between Borden (The Professor) and Angier (The Great Danton) also expressed?",
+    "options_tr": [
+      "Sınıf çatışması (working-class vs. aristocratic/elitist)",
+      "Din çatışması",
+      "Kuşak çatışması",
+      "Siyasi parti rekabeti"
+    ],
+    "options_en": [
+      "Class warfare (working-class vs. aristocratic showman)",
+      "Religious conflict",
+      "Generational gap",
+      "Political rivalry"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İşçi sınıfından gelen 'The Professor' Borden ile aristokrat ve gösterişli 'The Great Danton' Angier arasında bir sınıf çatışması da görülür.",
+    "explanation_en": "Their struggle is also expressed through class warfare: working-class Borden versus aristocratic, elitist Angier.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_039_q50",
+    "showId": "movie_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Nikola Tesla, makineyi Angier'a teslim ettiğinde ona hangi uyarıda bulunur?",
+    "question_en": "What warning does Nikola Tesla give Angier when delivering the working machine?",
+    "options_tr": [
+      "Çok elektrik harcadığını",
+      "Makinenin ona sadece sefalet/mutsuzluk getireceğini (will bring only misery)",
+      "Sadece bir kez çalışacağını",
+      "Londra'da yasak olduğunu"
+    ],
+    "options_en": [
+      "It uses too much electricity",
+      "That it will bring only misery",
+      "It only works once",
+      "It is banned in London"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tesla, makineyi teslim ederken bunun yalnızca felaket ve mutsuzluk getireceği konusunda Angier'ı uyarır.",
+    "explanation_en": "Tesla delivers a working machine but warns Angier that it will bring only misery.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

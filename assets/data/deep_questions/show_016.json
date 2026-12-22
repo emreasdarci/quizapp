@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_016_q01",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rick and Morty dizisinin iki yaratıcısı kimlerdir?",
+    "question_en": "Who are the two co-creators of Rick and Morty?",
+    "options_tr": [
+      "Trey Parker ve Matt Stone",
+      "Matt Groening ve David X. Cohen",
+      "Justin Roiland ve Dan Harmon",
+      "Seth MacFarlane ve Mike Judge"
+    ],
+    "options_en": [
+      "Trey Parker and Matt Stone",
+      "Matt Groening and David X. Cohen",
+      "Justin Roiland and Dan Harmon",
+      "Seth MacFarlane and Mike Judge"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rick and Morty, Justin Roiland ve Dan Harmon tarafından Adult Swim için yaratılmıştır.",
+    "explanation_en": "Rick and Morty was created by Justin Roiland and Dan Harmon for Adult Swim.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q02",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin başkarakteri Rick Sanchez kendi orijinal evrenini hangi boyut koduyla tanımlar?",
+    "question_en": "By what dimension designation does the original Rick Sanchez identify his home universe?",
+    "options_tr": [
+      "Dimension J19ζ7",
+      "Earth-616",
+      "Earth Dimension C-137",
+      "Earth C-132"
+    ],
+    "options_en": [
+      "Dimension J19ζ7",
+      "Earth-616",
+      "Earth Dimension C-137",
+      "Earth C-132"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizinin ana Rick'i kendisini 'Earth Dimension C-137'den Rick Sanchez' olarak tanımlar.",
+    "explanation_en": "The show's original Rick identifies himself as 'Rick Sanchez of Earth Dimension C-137'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q03",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Smith ailesinin anne ve babası olan Beth ve Jerry'nin meslekleri (Beth'in mesleği) nedir?",
+    "question_en": "What is Beth Smith's profession in Rick and Morty?",
+    "options_tr": [
+      "Kalp cerrahı",
+      "Kimya öğretmeni",
+      "At cerrahı (veteriner cerrah)",
+      "Diş hekimi"
+    ],
+    "options_en": [
+      "Heart surgeon",
+      "Chemistry teacher",
+      "Horse surgeon",
+      "Dentist"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rick'in kızı ve Morty'nin annesi Beth, at cerrahı (horse surgeon) olarak çalışmaktadır.",
+    "explanation_en": "Beth Smith works as a horse surgeon, a professional role she is often self-conscious about.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q04",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rick and Morty'nin temel fikri, Justin Roiland'ın Channel 101 için yaptığı ve hangi ünlü film üçlemesini parodileştiren kısa animasyondan doğmuştur?",
+    "question_en": "Rick and Morty originated from an animated short parodying which famous film trilogy created by Roiland for Channel 101?",
+    "options_tr": [
+      "Star Wars",
+      "Ghostbusters",
+      "The Matrix",
+      "Back to the Future (Geleceğe Dönüş)"
+    ],
+    "options_en": [
+      "Star Wars",
+      "Ghostbusters",
+      "The Matrix",
+      "Back to the Future"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizi, Roiland'ın Back to the Future karakterlerini parodileştirdiği 'The Real Animated Adventures of Doc and Mharti' kısa filminden evrilmiştir.",
+    "explanation_en": "The series originated from 'The Real Animated Adventures of Doc and Mharti', a Channel 101 parody of Back to the Future.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q05",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Morty'nin ablası Summer Smith'i dizinin başından beri kim seslendirmektedir?",
+    "question_en": "Who voices Morty's 17-year-old sister, Summer Smith?",
+    "options_tr": [
+      "Sarah Chalke",
+      "Tara Strong",
+      "Spencer Grammer",
+      "Kari Wahlgren"
+    ],
+    "options_en": [
+      "Sarah Chalke",
+      "Tara Strong",
+      "Spencer Grammer",
+      "Kari Wahlgren"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Summer Smith'i Spencer Grammer, Beth Smith'i Sarah Chalke, Jerry Smith'i ise Chris Parnell seslendirmektedir.",
+    "explanation_en": "Spencer Grammer voices Summer Smith, Sarah Chalke voices Beth Smith, and Chris Parnell voices Jerry Smith.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q06",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Smith ailesi ABD'nin hangi eyaletinde, hangi şehrin dışındaki bir banliyöde yaşamaktadır?",
+    "question_en": "Outside which US city and in which state does the Smith family live?",
+    "options_tr": [
+      "Denver, Colorado",
+      "Pasadena, California",
+      "Portland, Oregon",
+      "Seattle, Washington"
+    ],
+    "options_en": [
+      "Denver, Colorado",
+      "Pasadena, California",
+      "Portland, Oregon",
+      "Seattle, Washington"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Justin Roiland'ın belirttiğine göre Smith ailesi Seattle, Washington dışındaki bir banliyöde yaşamaktadır.",
+    "explanation_en": "The Smith family lives in a suburb outside of Seattle, Washington.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q07",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yeşil girdap kapıları açarak karakterlerin sonsuz sayıda gerçeklik arasında seyahat etmesini sağlayan cihaz nedir?",
+    "question_en": "What is the name of the iconic handheld device that opens the swirling green portals shown here for interdimensional travel?",
+    "options_tr": [
+      "Meeseeks Box",
+      "Plumbus",
+      "Portal Gun (Portal Silahı)",
+      "Microverse Battery"
+    ],
+    "options_en": [
+      "Meeseeks Box",
+      "Plumbus",
+      "Portal Gun",
+      "Microverse Battery"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rick ve Morty, başka gezegenlere ve boyutlara Rick'in portal silahıyla açtığı yeşil portallar ve uçan dairesiyle seyahat eder.",
+    "explanation_en": "Characters travel across infinite realities using portals created by Rick's Portal Gun and his flying saucer.",
+    "imageAsset": "assets/images/questions/show_016_q07.png",
+    "visualPrompt_en": "A sleek white-and-black futuristic sci-fi handheld raygun with a glowing neon-green glass fluid vial on top, projecting a swirling bright green vortex portal in a dark garage, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q08",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "3. sezonun Emmy Ödülü kazanan 'Pickle Rick' bölümünde Rick kendisini bu sebzeye dönüştürerek neden kaçınmaya çalışmaktadır?",
+    "question_en": "In the Emmy-winning Season 3 episode 'Pickle Rick', what family event is Rick trying to avoid by turning himself into a pickle?",
+    "options_tr": [
+      "Jerry'nin doğum günü partisi",
+      "Okul veli toplantısı",
+      "Aile terapisi seansı",
+      "Şükran Günü yemeği"
+    ],
+    "options_en": [
+      "Jerry's birthday party",
+      "A school parent-teacher meeting",
+      "Family therapy",
+      "Thanksgiving dinner"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rick, aile terapisi seansına gitmemek için kendini bir turşuya (Pickle Rick) dönüştürür.",
+    "explanation_en": "Rick turns himself into a pickle in 'Pickle Rick' to get out of attending family therapy.",
+    "imageAsset": "assets/images/questions/show_016_q08.png",
+    "visualPrompt_en": "A bumpy dark-green dill pickle with tiny mechanical cockroach legs strapped to its sides and a miniature laser battery backpack lying on a concrete drain floor, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q09",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Rick and Morty'nin jenerik müziğini besteleyen Ryan Elder, bu melodiyi aslında daha önce hangi reddedilen Cartoon Network pilotu için hazırlamıştı?",
+    "question_en": "For which rejected Cartoon Network pilot did composer Ryan Elder originally write the Rick and Morty theme song?",
+    "options_tr": [
+      "House of Cosbys",
+      "Laser Fart",
+      "Doc and Mharti",
+      "Dog World"
+    ],
+    "options_en": [
+      "House of Cosbys",
+      "Laser Fart",
+      "Doc and Mharti",
+      "Dog World"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ryan Elder'ın bestelediği jenerik müziği, daha önce Roiland'ın reddedilen 'Dog World' pilotunda kullanılmıştı ve 'Lawnmower Dog' bölümünde buna gönderme yapılmıştır.",
+    "explanation_en": "Ryan Elder's theme song was originally used in a rejected Cartoon Network pilot Roiland made called 'Dog World'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_016_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second theremin-style sci-fi synth lead with driving electronic drumbeat."
+  },
+  {
+    "id": "show_016_q10",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "7. sezonda Justin Roiland'ın diziden ayrılmasının ardından Rick Sanchez ve Morty Smith karakterlerini seslendirmeye başlayan yeni oyuncular kimlerdir?",
+    "question_en": "Who took over the voice roles of Rick Sanchez and Morty Smith beginning in Season 7?",
+    "options_tr": [
+      "Dan Harmon (Rick) ve Spencer Grammer (Morty)",
+      "Chris Parnell (Rick) ve Mike McMahan (Morty)",
+      "Ian Cardoni (Rick) ve Harry Belden (Morty)",
+      "Troy Baker (Rick) ve Yuri Lowenthal (Morty)"
+    ],
+    "options_en": [
+      "Dan Harmon (Rick) and Spencer Grammer (Morty)",
+      "Chris Parnell (Rick) and Mike McMahan (Morty)",
+      "Ian Cardoni (Rick) and Harry Belden (Morty)",
+      "Troy Baker (Rick) and Yuri Lowenthal (Morty)"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "7. sezonun prömiyeriyle birlikte Rick'i Ian Cardoni, Morty'yi ise Harry Belden seslendirmeye başlamıştır.",
+    "explanation_en": "Beginning with Season 7, Ian Cardoni took over as the voice of Rick and Harry Belden as Morty.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_016_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second gravelly cynical grandpa exclamation followed by a nervous teenage stammer."
+  },
+  {
+    "id": "show_016_q11",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rick and Morty'nin 3. sezonu, 1 Nisan 2017'de nasıl bir sürprizle yayınlanmıştır?",
+    "question_en": "How did the third season of Rick and Morty premiere on April 1, 2017?",
+    "options_tr": [
+      "Hiç duyurulmadan 1 Nisan şakası olarak sürpriz şekilde yayınlandı",
+      "Sinema salonlarında aynı anda gösterildi",
+      "Sadece YouTube'da yayınlandı",
+      "Siyah-beyaz olarak yayınlandı"
+    ],
+    "options_en": [
+      "Unannounced as an April Fools' Day prank",
+      "Simultaneously in movie theaters",
+      "Exclusively on YouTube",
+      "In black-and-white"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "3. sezonun ilk bölümü ('The Rickshank Rickdemption') 1 Nisan 2017'de duyurusuz bir 1 Nisan şakası olarak yayınlanmış, kalan bölümler yaklaşık 4 ay sonra başlamıştır.",
+    "explanation_en": "Season 3 premiered unannounced on April 1, 2017, as an April Fools' Day prank, nearly four months before weekly episodes resumed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q12",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonun ilk bölümü 'The Rickshank Rickdemption'da sıkça anılması üzerine McDonald's'ın yaklaşık 20 yıl sonra menülerine geri getirdiği sos hangisidir?",
+    "question_en": "After being referenced repeatedly in the Season 3 premiere 'The Rickshank Rickdemption', which sauce did McDonald's bring back nearly twenty years later?",
+    "options_tr": [
+      "Barbekü Sos",
+      "Ballı Hardal",
+      "Szechuan Sosu",
+      "Tatlı Ekşi Sos"
+    ],
+    "options_en": [
+      "Barbecue Sauce",
+      "Honey Mustard",
+      "Szechuan Sauce",
+      "Sweet and Sour Sauce"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hayranların yoğun talebi üzerine McDonald's, 1998 Mulan promosyonu olan Szechuan Sosu'nu 2018 ve 2022'de yeniden menüsüne eklemiştir.",
+    "explanation_en": "McDonald's brought back its Szechuan Sauce in 2018 and 2022 due to fan demand sparked by 'The Rickshank Rickdemption'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q13",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rick and Morty, hangi iki Primetime Emmy Ödülü'nü 'Outstanding Animated Program' kategorisinde hangi iki bölümle kazanmıştır?",
+    "question_en": "With which two episodes did Rick and Morty win Primetime Emmy Awards for Outstanding Animated Program in 2018 and 2020?",
+    "options_tr": [
+      "'Total Rickall' ve 'The Ricklantis Mixup'",
+      "'Night Family' ve 'Mort Dinner Rick Andre'",
+      "'Lawnmower Dog' ve 'Meeseeks and Destroy'",
+      "'Pickle Rick' ve 'The Vat of Acid Episode'"
+    ],
+    "options_en": [
+      "'Total Rickall' and 'The Ricklantis Mixup'",
+      "'Night Family' and 'Mort Dinner Rick Andre'",
+      "'Lawnmower Dog' and 'Meeseeks and Destroy'",
+      "'Pickle Rick' and 'The Vat of Acid Episode'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizi 2018'de 'Pickle Rick' ile, 2020'de ise 'The Vat of Acid Episode' ile En İyi Animasyon Programı Emmy Ödülü'nü kazanmıştır.",
+    "explanation_en": "Rick and Morty won Primetime Emmy Awards in 2018 for 'Pickle Rick' and in 2020 for 'The Vat of Acid Episode'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q14",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dan Harmon, Rick and Morty'nin konseptini ve mizahını Matt Groening'in hangi iki animasyon dizisinin birleşimi olarak tanımlamıştır?",
+    "question_en": "Co-creator Dan Harmon described Rick and Morty as a cross between which two Matt Groening animated shows?",
+    "options_tr": [
+      "The Simpsons ve Futurama",
+      "South Park ve Family Guy",
+      "The Simpsons ve Disenchantment",
+      "Futurama ve Adventure Time"
+    ],
+    "options_en": [
+      "The Simpsons and Futurama",
+      "South Park and Family Guy",
+      "The Simpsons and Disenchantment",
+      "Futurama and Adventure Time"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dan Harmon diziyi, aile yaşamı ile ağır bilim kurguyu dengeleyen The Simpsons ve Futurama'nın bir karışımı olarak tanımlamıştır.",
+    "explanation_en": "Harmon described the series as a cross between Matt Groening's The Simpsons and Futurama, balancing family life with heavy sci-fi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q15",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezondan 8. sezona kadar Rick and Morty'nin animasyon prodüksiyonunu Kanada'daki hangi stüdyo üstlenmiştir?",
+    "question_en": "Which Vancouver-based animation studio handled production for the first eight seasons of Rick and Morty?",
+    "options_tr": [
+      "Bardel Entertainment",
+      "Mercury Filmworks",
+      "Titmouse",
+      "Starburns Industries"
+    ],
+    "options_en": [
+      "Bardel Entertainment",
+      "Mercury Filmworks",
+      "Titmouse",
+      "Starburns Industries"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İlk sekiz sezonun animasyonu Vancouver'daki Bardel Entertainment tarafından, 9. sezon ise Mercury Filmworks tarafından yapılmıştır.",
+    "explanation_en": "Animation was handled by Bardel Entertainment in Vancouver for the first eight seasons, with Mercury Filmworks taking over in Season 9.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q16",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rick and Morty, 2015 yılında The Simpsons'ın 26. sezon finali olan hangi bölümün 'couch gag' (kanepe şakası) açılışında konuk olmuştur?",
+    "question_en": "In 2015, Rick and Morty appeared in the opening couch gag of which Season 26 finale episode of The Simpsons?",
+    "options_tr": [
+      "Treehouse of Horror",
+      "Bart's New Friend",
+      "Mathlete's Feat",
+      "Simpsorama"
+    ],
+    "options_en": [
+      "Treehouse of Horror",
+      "Bart's New Friend",
+      "Mathlete's Feat",
+      "Simpsorama"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rick ve Morty, The Simpsons'ın 26. sezon finali 'Mathlete's Feat'in açılışında Simpson ailesinin oturma odasına çakılarak onları yanlışlıkla öldürür.",
+    "explanation_en": "Rick and Morty were featured in the couch gag of 'Mathlete's Feat', the Season 26 finale of The Simpsons.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q17",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 5. bölümü olan 'Rick Potion #9'da dünyadaki tüm insanları canavara çeviren Rick ve Morty ne yapmak zorunda kalır?",
+    "question_en": "In the Season 1 episode 'Rick Potion #9', after accidentally mutating the entire world's population into monsters, what do Rick and Morty do?",
+    "options_tr": [
+      "Zamanı geriye sararlar",
+      "Dünyayı küçültüp şişeye koyarlar",
+      "Uzaylılardan panzehir satın alırlar",
+      "Başka bir boyuta taşınırlar ve orijinal Summer, Beth ile Jerry'yi geride bırakırlar"
+    ],
+    "options_en": [
+      "They rewind time",
+      "They shrink Earth into a bottle",
+      "They buy an antidote from aliens",
+      "They move to a different dimension, leaving their original family behind"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Rick Potion #9' bölümünde Rick ve Morty kendi dünyalarını 'Cronenberg' canavarlarıyla dolu bırakıp öldükleri başka bir evrene geçerler.",
+    "explanation_en": "After turning the world's population into monsters in 'Rick Potion #9', Rick and Morty move to a different dimension, leaving the original family behind.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q18",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "İlk kez göründüğünde 'I'm Mr. ..., look at me!' diyerek kendini tanıtan ve tek bir görevi yerine getirdikten sonra yok olan mavi yaratıkların çağrıldığı kutu hangisidir?",
+    "question_en": "What is the name of the blue creature summoned from this button-topped box to complete a single task before vanishing?",
+    "options_tr": [
+      "Mr. Poopybutthole",
+      "Birdperson",
+      "Mr. Meeseeks",
+      "Squanchy"
+    ],
+    "options_en": [
+      "Mr. Poopybutthole",
+      "Birdperson",
+      "Mr. Meeseeks",
+      "Squanchy"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mr. Meeseeks, Roiland'ın eski projesi House of Cosbys'deki kendini tanıtan karakterlere benzer şekilde bir görev için çağrılır ve görev bitince yok olur.",
+    "explanation_en": "Mr. Meeseeks is summoned from a Meeseeks Box to fulfill a single task before ceasing to exist.",
+    "imageAsset": "assets/images/questions/show_016_q18.png",
+    "visualPrompt_en": "A small square sky-blue plastic cube with a single round red push-button on top resting on a kitchen counter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q19",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Rick'in diğer boyutlara gidip geldiği, yeşil farlı ve çöplerden yapılmış gibi görünen uçan aracının adı nedir?",
+    "question_en": "What type of vehicle is Rick's signature homemade flying craft shown here, built from garage junk?",
+    "options_tr": [
+      "Uçan daire (Space Cruiser)",
+      "Zaman treni",
+      "Savaş gemisi",
+      "Denizaltı"
+    ],
+    "options_en": [
+      "Flying saucer (Space Cruiser)",
+      "Time train",
+      "Starship",
+      "Submarine"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Rick ve Morty, başka gezegenlere ve boyutlara Rick'in garajda hurda parçalardan yaptığı uçan dairesiyle (flying saucer) seyahat eder.",
+    "explanation_en": "Rick and Morty travel across planets and dimensions via portals and Rick's flying saucer.",
+    "imageAsset": "assets/images/questions/show_016_q19.png",
+    "visualPrompt_en": "A cartoon-style silver-gray homemade flying saucer with a clear glass dome cockpit, two trash-can-like thrusters on the back, and glowing green headlights hovering over a suburban driveway, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q20",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "2021 yapımı hangi uzun metrajlı filmde Rick ve Morty kısa bir cameo yaparak Tazmanya Canavarı'nı LeBron James ve Looney Tunes ekibine geri bırakır?",
+    "question_en": "In which 2021 feature film do Rick and Morty make a cameo, returning the Tasmanian Devil to LeBron James and the Looney Tunes?",
+    "options_tr": [
+      "The Lego Movie 2",
+      "Ready Player One",
+      "Chip 'n Dale: Rescue Rangers",
+      "Space Jam: A New Legacy"
+    ],
+    "options_en": [
+      "The Lego Movie 2",
+      "Ready Player One",
+      "Chip 'n Dale: Rescue Rangers",
+      "Space Jam: A New Legacy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Rick ve Morty, 2021 yapımı 'Space Jam: A New Legacy' filminde Tazmanya Canavarı'nı roketin ön camına bırakarak cameo yapmıştır.",
+    "explanation_en": "Rick and Morty have a cameo in 2021's 'Space Jam: A New Legacy', dropping the Tasmanian Devil onto LeBron James's rocket windshield.",
+    "imageAsset": "assets/images/questions/show_016_q20.png",
+    "visualPrompt_en": "A swirling green interdimensional portal opening above a cartoon-style space rocket's windshield in a neon digital basketball arena, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q21",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Justin Roiland'ın seslendirme kayıtlarında karakterlerin daha doğal hissettirmesi için sıklıkla başvurduğu yöntem neydi?",
+    "question_en": "What technique did Justin Roiland frequently use when recording dialogue to make Rick and Morty feel more natural?",
+    "options_tr": [
+      "Tüm replikleri tersten okumak",
+      "Sesini yapay zekayla üretmek",
+      "Sadece fısıldayarak konuşmak",
+      "Büyük ölçüde doğaçlama (improvisation) yapmak"
+    ],
+    "options_en": [
+      "Reading lines backwards",
+      "Generating voices via AI",
+      "Whispering all dialogue",
+      "Doing considerable improvisation"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Roiland diyalog kayıtlarında karakterlerin doğal ve spontane duyulması için ciddi oranda doğaçlama yapıyordu.",
+    "explanation_en": "When recording dialogue, Roiland did a considerable amount of improvisation to make the characters feel more natural.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_016_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second staccato improvisational stammer and awkward comedic pause."
+  },
+  {
+    "id": "show_016_q22",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Rick and Morty karakterlerinin arada sırada yaptığı küçük 'w' şeklindeki ağız ifadeleri, Roiland'ın gençliğinde çok etkilendiği hangi çizgi diziye bir göndermedir?",
+    "question_en": "The small 'w-shaped mouths' that Rick and Morty characters occasionally make are a direct reference to which animated show?",
+    "options_tr": [
+      "The Ren & Stimpy Show",
+      "South Park",
+      "Beavis and Butt-Head",
+      "SpongeBob SquarePants"
+    ],
+    "options_en": [
+      "The Ren & Stimpy Show",
+      "South Park",
+      "Beavis and Butt-Head",
+      "SpongeBob SquarePants"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Justin Roiland, karakterlerin sıkça yaptığı 'w' şeklindeki ağız ifadesinin The Ren & Stimpy Show'daki Ren karakterine bir gönderme olduğunu açıklamıştır.",
+    "explanation_en": "According to Roiland, the small 'w-shaped mouths' are a reference to a similar expression frequently made by Ren in The Ren & Stimpy Show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_016_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second quirky retro 1990s cartoon squelch and springy boing sound effect."
+  },
+  {
+    "id": "show_016_q23",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dan Harmon, birçok Rick and Morty bölümünü Joseph Campbell'ın kahramanın yolculuğuna dayanan kendi 'hikaye çemberi' (story circle) ile kurgularken ara (act break) noktasını nerede verir?",
+    "question_en": "Using his Joseph Campbell-inspired 'story circle' two-act structure, where does Dan Harmon place the act break in Rick and Morty episodes?",
+    "options_tr": [
+      "En başta, çağrıdan önce",
+      "Hikayenin tam ortasında zamanlayıcıyla",
+      "Final dönüşünden sonra",
+      "'Tanrıçayla Buluşma' (The Meeting with the Goddess) aşamasından sonra"
+    ],
+    "options_en": [
+      "At the very beginning",
+      "At a fixed 11-minute timer",
+      "After 'The Return'",
+      "After 'The Meeting with the Goddess'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Harmon, iki perdeli yapıda perde arasını monomit aşamalarından 'Atonement with the Father' yerine 'The Meeting with the Goddess' sonrasına yerleştirir.",
+    "explanation_en": "Its two-act structure places the act break after 'The Meeting with the Goddess' instead of 'Atonement with the Father'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q24",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dan Harmon ve Justin Roiland, Rick and Morty'nin ilk taslağını (pilot) nerede ve ne kadar sürede yazmışlardır?",
+    "question_en": "Where and in how much time did Dan Harmon and Justin Roiland write the first draft of the Rick and Morty pilot?",
+    "options_tr": [
+      "Adult Swim Atlanta ofisinde 3 ayda",
+      "Zoom üzerinden 1 haftada",
+      "Bir kafede 2 günde",
+      "Paramount Pictures stüdyosundaki Dan Harmon'ın eşyasız Community ofisinde 6 saatte"
+    ],
+    "options_en": [
+      "In 3 months at Adult Swim's Atlanta office",
+      "In 1 week over Zoom",
+      "In 2 days at a coffee shop",
+      "In 6 hours on the floor of Dan Harmon's unfurnished Community office at Paramount"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Harmon ve Roiland, Paramount Pictures'taki boş Community ofisinde yerde bağdaş kurup oturarak ilk taslağı 6 saatte yazmıştır.",
+    "explanation_en": "The first draft was completed in six hours sitting on the floor of Dan Harmon's unfurnished Community office on the Paramount Pictures lot.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q25",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rick and Morty dizisi TV-14 derecelendirmesiyle başladıktan sonra, ilk kez TV-MA (yetişkin) derecelendirmesi alan bölüm hangisidir?",
+    "question_en": "Which Season 2 episode was the first in Rick and Morty to receive a TV-MA rating instead of TV-14?",
+    "options_tr": [
+      "Total Rickall",
+      "Auto Erotic Assimilation",
+      "The Ricks Must Be Crazy",
+      "Interdimensional Cable 2: Tempting Fate"
+    ],
+    "options_en": [
+      "Total Rickall",
+      "Auto Erotic Assimilation",
+      "The Ricks Must Be Crazy",
+      "Interdimensional Cable 2: Tempting Fate"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İlk sezon TV-14 ile yayınlandıktan sonra, ilk TV-MA derecelendirmesi alan bölüm 2. sezondaki 'Interdimensional Cable 2: Tempting Fate' olmuştur.",
+    "explanation_en": "The first episode to receive a TV-MA rating was the Season 2 episode 'Interdimensional Cable 2: Tempting Fate'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q26",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rick and Morty'de çalışan hangi eski yazar veya yapımcılar daha sonra 'Loki', 'Doctor Strange in the Multiverse of Madness' ve 'Ant-Man and the Wasp: Quantumania' gibi Marvel filmlerini yazmıştır?",
+    "question_en": "Which two Rick and Morty writers went on to write major Marvel Cinematic Universe projects such as 'Loki' and 'Ant-Man and the Wasp: Quantumania'?",
+    "options_tr": [
+      "Michael Waldron ve Jeff Loveness",
+      "Mike McMahan ve Scott Marder",
+      "Ryan Ridley ve Dan Guterman",
+      "Tom Kauffman ve Eric Acosta"
+    ],
+    "options_en": [
+      "Michael Waldron and Jeff Loveness",
+      "Mike McMahan and Scott Marder",
+      "Ryan Ridley and Dan Guterman",
+      "Tom Kauffman and Eric Acosta"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi yazarlarından Michael Waldron 'Loki' ve 'Doctor Strange 2'yi, Jeff Loveness ise 'Ant-Man and the Wasp: Quantumania'yı yazmıştır.",
+    "explanation_en": "Show alumni Michael Waldron (Loki, Doctor Strange 2) and Jeff Loveness (Ant-Man and the Wasp: Quantumania) moved on to write major MCU projects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q27",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rick and Morty çizgi romanları, ana diziyle çelişmemek için ilk iki ciltte nasıl bir hikaye stratejisi izlemiştir?",
+    "question_en": "To avoid conflicting with the television show's canon, what approach did the first two volumes of the Rick and Morty comic book take?",
+    "options_tr": [
+      "Karakterlerin çocukluğunu anlattı",
+      "Farklı bir zaman çizgisindeki Rick ve Morty'yi konu aldı",
+      "Tamamen sessiz çizildi",
+      "Sadece yan karakterlere odaklandı"
+    ],
+    "options_en": [
+      "Focused on their childhoods",
+      "Featured a Rick and Morty from a different timeline",
+      "Were completely wordless",
+      "Focused only on side characters"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Zac Gorman'ın yazdığı ilk iki cilt, dizinin kanonuyla çakışmamak için farklı bir zaman çizgisindeki Rick ve Morty'yi anlatmıştır.",
+    "explanation_en": "The first two volumes expressly featured a Rick and Morty from a different timeline so stories wouldn't conflict with the show's canon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q28",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2018'de Adult Swim'in yaratıcılarla yaptığı büyük anlaşmayla kaç yeni bölüm siparişi verilmiş ve 2024'te dizi hangi sezona kadar yenilenmiştir?",
+    "question_en": "How many new episodes were ordered in Adult Swim's 2018 long-term deal, and through which season was the series renewed in 2024?",
+    "options_tr": [
+      "50 bölüm — 10. sezon",
+      "70 bölüm — 12. sezon",
+      "100 bölüm — 15. sezon",
+      "40 bölüm — 8. sezon"
+    ],
+    "options_en": [
+      "50 episodes — Season 10",
+      "70 episodes — Season 12",
+      "100 episodes — Season 15",
+      "40 episodes — Season 8"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mayıs 2018'de 70 yeni bölüm siparişi verilmiş, Kasım 2024'te ise dizi 12. sezona kadar uzatılmıştır.",
+    "explanation_en": "In May 2018, Adult Swim ordered 70 new episodes, and by November 2024 the series was renewed through Season 12.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q29",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "2018'de yayınlanan dört sayılık 'Rick and Morty vs. Dungeons & Dragons' çizgi romanını Patrick Rothfuss ile birlikte kim yazmıştır?",
+    "question_en": "Who co-wrote the 2018 crossover comic 'Rick and Morty vs. Dungeons & Dragons' alongside Patrick Rothfuss?",
+    "options_tr": [
+      "Jim Zub",
+      "Zac Gorman",
+      "Kyle Starks",
+      "Dan Harmon"
+    ],
+    "options_en": [
+      "Jim Zub",
+      "Zac Gorman",
+      "Kyle Starks",
+      "Dan Harmon"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Rick and Morty vs. Dungeons & Dragons' serisi Jim Zub ve Patrick Rothfuss tarafından yazılmış, Troy Little tarafından çizilmiştir.",
+    "explanation_en": "The four-issue crossover 'Rick and Morty vs. Dungeons & Dragons' was co-written by Jim Zub and Patrick Rothfuss, with art by Troy Little.",
+    "imageAsset": "assets/images/questions/show_016_q29.png",
+    "visualPrompt_en": "A glowing green sci-fi portal opening over a wooden tabletop strewn with a multi-sided twenty-sided polyhedral die, character sheets, and a miniature wizard staff, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q30",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Rick and Morty'nin animasyonu hangi vektör tabanlı 2D kukla animasyon yazılımıyla yapılmaktadır?",
+    "question_en": "Which vector-based 2D puppet software is used to animate Rick and Morty?",
+    "options_tr": [
+      "Adobe Animate",
+      "Toon Boom Harmony",
+      "Blender Grease Pencil",
+      "TVPaint"
+    ],
+    "options_en": [
+      "Adobe Animate",
+      "Toon Boom Harmony",
+      "Blender Grease Pencil",
+      "TVPaint"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizinin animasyonları Toon Boom Harmony yazılımıyla, arka planları Adobe Photoshop'ta ve post-prodüksiyonu Adobe After Effects'te yapılmaktadır.",
+    "explanation_en": "Animation for the show is done using Toon Boom Harmony, with background art in Adobe Photoshop and post-production in After Effects.",
+    "imageAsset": "assets/images/questions/show_016_q30.png",
+    "visualPrompt_en": "A stylized vector puppet rig wireframe of a cartoon scientist's spiky blue hair and white lab coat with small digital joint pivot points on a dark monitor screen, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q31",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "5. sezonun 1. bölümü YouTube'da yayınlandığında ilk 12 saat içinde kaç milyon izlenmeye ulaşmıştır?",
+    "question_en": "When the Season 5 premiere was posted on YouTube, how many views did it receive within the first 12 hours?",
+    "options_tr": [
+      "500 bin",
+      "1,7 milyon",
+      "5 milyon",
+      "10 milyon"
+    ],
+    "options_en": [
+      "500,000",
+      "1.7 million",
+      "5 million",
+      "10 million"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "5. sezonun açılış bölümü YouTube'da paylaşıldıktan sonraki ilk 12 saat içinde 1,7 milyon izlenme elde etmiştir.",
+    "explanation_en": "The Season 5 premiere episode was posted on YouTube and received 1.7 million views within the first 12 hours.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_016_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second upbeat sci-fi synth arpeggio chime."
+  },
+  {
+    "id": "show_016_q32",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Dan Harmon, Rick and Morty'deki doktor/uzman karakterin (örneğin Doctor Who'nun) dinamiklerini anlatırken izleyicinin kimi temsil ettiğini söyler?",
+    "question_en": "When comparing Rick and Morty to Doctor Who, Harmon said we idolize the Doctor, but from whose perspective do we experience the developments?",
+    "options_tr": [
+      "Morty'nin bakış açısı",
+      "Beth'in bakış açısı",
+      "Jerry'nin bakış açısı",
+      "Summer'ın bakış açısı"
+    ],
+    "options_en": [
+      "Morty's point of view",
+      "Beth's point of view",
+      "Jerry's point of view",
+      "Summer's point of view"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Harmon, Doctor Who benzetmesinde izleyicinin yalnızca Morty'nin bakış açısından gelişmeleri anladığını vurgular.",
+    "explanation_en": "Harmon stated that the audience will only understand developments from Morty's point of view.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_016_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second anxious, high-pitched young voice reacting in disbelief to a bizarre scientific explanation."
+  },
+  {
+    "id": "show_016_q33",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1. sezonda yazılan ikinci bölüm olmasına rağmen devamlılık açısından daha mantıklı olması için beşinci bölüm olarak yayınlanması kararlaştırılan bölüm hangisidir?",
+    "question_en": "In Season 1, which episode was written second for the series but instructed to be animated and aired as the fifth episode for continuity?",
+    "options_tr": [
+      "Meeseeks and Destroy",
+      "Rick Potion #9",
+      "Lawnmower Dog",
+      "Anatomy Park"
+    ],
+    "options_en": [
+      "Meeseeks and Destroy",
+      "Rick Potion #9",
+      "Lawnmower Dog",
+      "Anatomy Park"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Rick Potion #9' yazılan ikinci bölüm olmasına rağmen devamlılık açısından beşinci bölüm olarak animasyonlaştırılmıştır.",
+    "explanation_en": "'Rick Potion #9' was the second episode written for Season 1, but was animated as the fifth to fit series continuity.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q34",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "3. sezonun 14 bölüm yerine yalnızca 10 bölüm olarak çıkmasının temel nedeni Dan Harmon'ın ifadesine göre neydi?",
+    "question_en": "According to Dan Harmon, what was the primary reason Season 3 consisted of only 10 episodes instead of the originally intended 14?",
+    "options_tr": [
+      "Adult Swim'in bütçe kesintisi",
+      "Harmon'ın mükemmeliyetçiliği yüzünden yazı takviminde yaşanan gecikmeler",
+      "Animasyon stüdyosunun grevi",
+      "Justin Roiland'ın ses rahatsızlığı"
+    ],
+    "options_en": [
+      "Adult Swim budget cuts",
+      "Writing schedule delays caused by Harmon's perfectionism",
+      "An animation studio strike",
+      "Justin Roiland's vocal strain"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Harmon, kendi mükemmeliyetçiliğinin yazı takviminde gecikmelere yol açtığını ve bu yüzden 3. sezonun 14 yerine 10 bölüm kaldığını kabul etmiştir.",
+    "explanation_en": "Harmon admitted his perfectionism caused writing schedule delays, resulting in Season 3 having 10 episodes instead of 14.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q35",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2026 yılında yapılan röportajda Dan Harmon, geliştirilmekte olan Rick and Morty sinema filmini hangi deneyimli dizi yönetmeninin yöneteceğini doğrulamıştır?",
+    "question_en": "In May 2026, which veteran series director did Dan Harmon confirm is set to helm the Rick and Morty feature film in active development?",
+    "options_tr": [
+      "Jacob Hair",
+      "Wes Archer",
+      "Pete Michels",
+      "Takashi Sano"
+    ],
+    "options_en": [
+      "Jacob Hair",
+      "Wes Archer",
+      "Pete Michels",
+      "Takashi Sano"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dan Harmon Mayıs 2026'da, 'The Vat of Acid Episode' gibi bölümleri yöneten Jacob Hair'in Rick and Morty filmini yöneteceğini doğrulamıştır.",
+    "explanation_en": "In May 2026, Harmon confirmed that a Rick and Morty feature film is in active development, helmed by veteran series director Jacob Hair.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q36",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Rick and Morty'nin 2022 yılında yayınlanan 10 bölümlük yan dizisi (spin-off) 'Vindicators 2' hangi bölümdeki süper kahraman ekibini merkezine almıştır?",
+    "question_en": "The 2022 ten-episode spin-off series 'Vindicators 2' centered on the superhero team first seen in which Season 3 episode?",
+    "options_tr": [
+      "The Ricklantis Mixup",
+      "Vindicators 3: The Return of Worldender",
+      "The Whirly Dirly Conspiracy",
+      "Rest and Ricklaxation"
+    ],
+    "options_en": [
+      "The Ricklantis Mixup",
+      "Vindicators 3: The Return of Worldender",
+      "The Whirly Dirly Conspiracy",
+      "Rest and Ricklaxation"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Vindicators 2 kısa yan dizisi, 'Vindicators 3: The Return of Worldender' bölümünde görülen Supernova, Alan Rails, Crocubot ve Noob Noob ekibini konu alır.",
+    "explanation_en": "Vindicators 2 centered on the Vindicators team previously seen in 'Vindicators 3: The Return of Worldender'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q37",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "3. sezonun sanat yönetmeni Jeffrey Thompson'a göre, karakterlerin Rick and Morty evreninde 'fazla normal görünmemesi' için nasıl çizilmeleri gerekiyordu?",
+    "question_en": "According to Season 3 art director Jeffrey Thompson, how were characters often drawn to avoid looking 'too normal to live in the Rick and Morty universe'?",
+    "options_tr": [
+      "Her zaman kalın siyah çerçeveyle",
+      "Garip veya asimetrik özelliklerle",
+      "Tamamen geometrik küplerle",
+      "Gözbebeksiz olarak"
+    ],
+    "options_en": [
+      "Always with thick black outlines",
+      "With odd or asymmetrical features",
+      "Purely out of geometric cubes",
+      "Without pupils"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jeffrey Thompson, karakterlerin evrene uyması için sıkça garip veya asimetrik özelliklerle çizildiğini açıklamıştır.",
+    "explanation_en": "Season 3 art director Jeffrey Thompson explained that characters are often drawn with odd or asymmetrical features.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q38",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "7. sezondan itibaren Bardel Entertainment'ın yanında İrlanda'nın Kilkenny şehrindeki hangi animasyon stüdyosu da Rick and Morty yapımına katılmıştır?",
+    "question_en": "Beginning with Season 7, which Kilkenny, Ireland-based animation studio joined production on Rick and Morty?",
+    "options_tr": [
+      "Cartoon Saloon",
+      "Lighthouse Studios",
+      "Brown Bag Films",
+      "Boulder Media"
+    ],
+    "options_en": [
+      "Cartoon Saloon",
+      "Lighthouse Studios",
+      "Brown Bag Films",
+      "Boulder Media"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "7. sezondan itibaren İrlanda'nın Kilkenny kentindeki Lighthouse Studios da dizinin animasyon prodüksiyonunda yer almaya başlamıştır.",
+    "explanation_en": "Since Season 7, animation production has also been handled by Lighthouse Studios in Kilkenny, Ireland.",
+    "imageAsset": "assets/images/questions/show_016_q38.png",
+    "visualPrompt_en": "A glowing neon-green sci-fi portal illuminating the top of a quaint stone coastal lighthouse on a cliffside in Ireland at twilight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_016_q39",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "2021 Amerikan Sinema Editörleri (ACE Eddie) Ödülleri'nde Lee Harting hangi Rick and Morty bölümüyle En İyi Animasyon Kurgusu ödülünü kazanmıştır?",
+    "question_en": "For which Rick and Morty episode did editor Lee Harting win the 2021 ACE Eddie Award for Best Edited Animation?",
+    "options_tr": [
+      "Pickle Rick",
+      "Rattlestar Ricklactica",
+      "Gotron Jerrysis Rickvangelion",
+      "Night Family"
+    ],
+    "options_en": [
+      "Pickle Rick",
+      "Rattlestar Ricklactica",
+      "Gotron Jerrysis Rickvangelion",
+      "Night Family"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lee Harting, 4. sezonun yılan gezegeni bölümü 'Rattlestar Ricklactica' ile 2021 ACE Eddie Ödülü'nü kazanmıştır.",
+    "explanation_en": "Lee Harting won the 2021 ACE Eddie Award for Best Edited Animation for 'Rattlestar Ricklactica'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_016_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second rhythmic mechanical snake hiss and retro sci-fi jazz drum rattle."
+  },
+  {
+    "id": "show_016_q40",
+    "showId": "show_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "2022'de duyurulan 'Rick and Morty: The Anime' yan dizisinin yönetmeni kimdir ve ardından 2026'da hangi karakter merkezli tam yan dizi yayınlanmıştır?",
+    "question_en": "Who directed 'Rick and Morty: The Anime', and which character received a full spin-off series that premiered in July 2026?",
+    "options_tr": [
+      "Takashi Sano — President Curtis",
+      "Shinichiro Watanabe — Birdperson",
+      "Masaaki Yuasa — Evil Morty",
+      "Makoto Shinkai — Mr. Nimbus"
+    ],
+    "options_en": [
+      "Takashi Sano — President Curtis",
+      "Shinichiro Watanabe — Birdperson",
+      "Masaaki Yuasa — Evil Morty",
+      "Makoto Shinkai — Mr. Nimbus"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Takashi Sano 'Rick and Morty: The Anime'yi yönetmiş; ardından President Curtis merkezli yan dizi 26 Temmuz 2026'da yayınlanmıştır.",
+    "explanation_en": "Takashi Sano directed 'Rick and Morty: The Anime', and a full spin-off series centered on President Curtis premiered on July 26, 2026.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_016_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second authoritative commanding political voice barking an emergency alien-defense order."
+  }
+]

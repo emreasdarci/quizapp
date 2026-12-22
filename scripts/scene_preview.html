@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sahne turu · 52</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#102323;color:#fff4de;font:16px/1.45 system-ui}
+main{margin:2vh auto;padding:20px;max-width:720px}header,footer{display:flex;gap:12px;align-items:center;justify-content:space-between}
+header{font-size:14px;letter-spacing:1px;color:#f7c785}h1{font:600 clamp(22px,4vw,31px)/1.24 Georgia,serif;margin:18px 0}
+progress{width:100%;height:5px;accent-color:#ffab86}img{width:100%;max-height:34vh;object-fit:contain}audio{width:100%}
+button{background:#fff8e9;border:0;color:#193030;border-radius:10px;padding:14px;font:600 16px system-ui;cursor:pointer;text-align:left;box-shadow:0 2px #bcad96}
+button:not(:disabled):active{transform:translateY(2px);box-shadow:none}button:disabled{cursor:default}button:focus-visible{outline:3px solid #ffab86}
+#answers{display:grid;gap:10px;margin:18px 0}#lang,#next{background:#ffab86;color:#102323}#lang{padding:8px 13px}
+.right{background:#99e1c1}.wrong{background:#ffada2}#note{font-size:17px;margin:20px 0;color:#ffefce}
+a{color:#ffbd92}#title{letter-spacing:.05em;color:#ffbd92}footer{margin-top:20px}
+</style>
+<main>
+<header><strong id="round"></strong><span id="score"></span><button id="lang"></button></header>
+<progress max="52" value="0"></progress><p id="title"></p>
+<div id="media"></div><h1 id="question"></h1><div id="answers"></div>
+<div id="note" aria-live="polite"></div><footer><a target="_blank" rel="noopener" id="source"></a><button id="next"></button></footer>
+</main>
+<script>
+const bank=__BANK__;
+const byId=id=>document.getElementById(id);
+let lang="tr",idx=0,points=0,pick=null;
+const tr=(a,b)=>lang==="tr"?a:b;
+function render(){
+  document.documentElement.lang=lang;
+  const q=bank[idx];
+  const media=byId("media");
+  const player=media.querySelector("audio");
+  if(player)player.pause();
+  media.replaceChildren();
+  byId("lang").textContent=tr("EN","TR");
+  byId("score").textContent=tr("Doğru ","Correct ")+points;
+  byId("round").textContent=tr("SAHNE TURU","SCENE ROUND")+"  "+Math.min(idx+1,52)+" / 52";
+  document.querySelector("progress").value=idx+Number(pick!==null);
+  byId("answers").replaceChildren();
+  byId("source").hidden=pick===null;
+  byId("next").hidden=pick===null && !!q;
+  byId("note").textContent="";
+  if(!q){
+    byId("title").textContent=tr("Tur tamamlandı","Round complete");
+    byId("question").textContent=points+" / 52";
+    byId("next").textContent=tr("Yeniden oyna","Replay");
+    return;
+  }
+  byId("title").textContent=q.title[lang]+"   ·   "+tr("Zorluk ","Level ")+q.difficulty;
+  byId("question").textContent=q["question_"+lang];
+  if(q.imageAsset || q.audioAsset){
+    const el=document.createElement(q.imageAsset?"img":"audio");
+    el.src="../../"+(q.imageAsset||q.audioAsset);
+    if(q.imageAsset)el.alt=tr("Nesne ipucu","Object clue");
+    else el.controls=true;
+    media.append(el);
+  }
+  q["options_"+lang].forEach((label,i)=>{
+    const b=document.createElement("button");
+    b.textContent="ABCD"[i]+"   ·   "+label;
+    b.disabled=pick!==null;
+    if(pick!==null){
+      if(i===q.correctIndex)b.className="right";
+      else if(i===pick)b.className="wrong";
+    }
+    b.onclick=()=>{pick=i;points+=Number(pick===q.correctIndex);render();byId("next").focus()};
+    byId("answers").append(b);
+  });
+  if(pick!==null){
+    byId("note").textContent=(pick===q.correctIndex?tr("Doğru! ","Correct! "):tr("Doğru cevap ","Answer ")+"ABCD"[q.correctIndex]+". ")+q["explanation_"+lang];
+    byId("source").href=q.source;
+    byId("source").textContent=tr("Kaynağı gör","View source");
+  }
+  byId("next").textContent=idx===51?tr("Sonucu gör","See score"):tr("Sonraki →","Next →");
+}
+byId("lang").onclick=()=>{lang=tr("en","tr");render()};
+byId("next").onclick=()=>{if(idx===52){idx=points=0}else{idx++}pick=null;render();window.scrollTo(0,0)};
+render();
+</script></html>

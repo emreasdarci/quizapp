@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_046_q01",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Modern Times (Modern Zamanlar, 1936) filminin yönetmeni, senaristi, yapımcısı, bestecisi ve başrol oyuncusu kimdir?",
+    "question_en": "Who directed, wrote, produced, scored, and starred in Modern Times (1936)?",
+    "options_tr": [
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Charlie Chaplin",
+      "Orson Welles"
+    ],
+    "options_en": [
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Charlie Chaplin",
+      "Orson Welles"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Modern Times, Charlie Chaplin tarafından yazılmış, yönetilmiş, bestelenmiş, üretilmiş ve başrolü oynanmıştır.",
+    "explanation_en": "Modern Times was directed, written, produced, scored, co-edited, and starred in by Charlie Chaplin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q02",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Modern Times, Charlie Chaplin'in hangi ikonik karakterle beyazperdedeki son görünümüdür?",
+    "question_en": "Modern Times marks Charlie Chaplin's final appearance as which iconic character?",
+    "options_tr": [
+      "Büyük Diktatör",
+      "Calvero",
+      "Mösyö Verdoux",
+      "Küçük Serseri / Şarlo (The Little Tramp)"
+    ],
+    "options_en": [
+      "The Great Dictator",
+      "Calvero",
+      "Monsieur Verdoux",
+      "The Little Tramp"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Charlie Chaplin'in ikonik Küçük Serseri (The Little Tramp) karakteriyle son performansıdır.",
+    "explanation_en": "Modern Times is Chaplin's last performance as the iconic Little Tramp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q03",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Şarlo'nun tanıştığı sokak kızı Ellen Peterson ('The Gamin') karakterini kim canlandırmıştır?",
+    "question_en": "Who co-starred as Ellen Peterson ('The Gamin') in Modern Times?",
+    "options_tr": [
+      "Paulette Goddard",
+      "Virginia Cherrill",
+      "Edna Purviance",
+      "Georgia Hale"
+    ],
+    "options_en": [
+      "Paulette Goddard",
+      "Virginia Cherrill",
+      "Edna Purviance",
+      "Georgia Hale"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ellen Peterson karakterini Paulette Goddard canlandırmıştır.",
+    "explanation_en": "Paulette Goddard starred as Ellen Peterson 'The Gamin.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q04",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Modern Times, Chaplin'in hangi dönemdeki endüstriyel yaşamı hicvettiği bir filmdir?",
+    "question_en": "During which historical economic crisis is Modern Times set?",
+    "options_tr": [
+      "2008 Krizi",
+      "Büyük Buhran (The Great Depression)",
+      "1973 Petrol Krizi",
+      "I. Dünya Savaşı"
+    ],
+    "options_en": [
+      "2008 Crisis",
+      "The Great Depression",
+      "1973 Oil Crisis",
+      "World War I"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Büyük Buhran döneminde modern endüstriyel dünyada hayatta kalmaya çalışan bir fabrika işçisini anlatır.",
+    "explanation_en": "Set during the Great Depression, the Tramp struggles to survive in the modern, industrialized world.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q05",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Şarlo'nun fabrikada çalışırken dev dişlilerin arasına çekildiği ve otomatik yemek makinesini (automatic feeding machine) test ettiği sahneler hangi temayı hicveder?",
+    "question_en": "What do the assembly line gear-wheel scene and automatic feeding machine test satirize?",
+    "options_tr": [
+      "Uzay yarışını",
+      "Tarım reformunu",
+      "Endüstriyel kapitalizmi ve insanın makineleşmesini",
+      "Eğitim sistemini"
+    ],
+    "options_en": [
+      "The space race",
+      "Agricultural reform",
+      "Industrial capitalism and dehumanizing factory work",
+      "The education system"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fabrika bandı ve otomatik yemek makinesi sahneleri kapitalizm ve sanayileşme eleştirisinin simgesidir.",
+    "explanation_en": "The assembly line and automatic feeding machine scenes satirize industrial capitalism.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q06",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Modern Times'daki romantizm temasına sonradan söz yazılarak Nat King Cole tarafından seslendirilen ünlü caz/pop standardı hangisidir?",
+    "question_en": "What pop standard (first recorded by Nat King Cole) was created by adding lyrics to Modern Times' romance theme?",
+    "options_tr": [
+      "Unforgettable",
+      "L-O-V-E",
+      "Mona Lisa",
+      "Smile"
+    ],
+    "options_en": [
+      "Unforgettable",
+      "L-O-V-E",
+      "Mona Lisa",
+      "Smile"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Charlie Chaplin'in film için bestelediği romantik tema daha sonra söz eklenerek ünlü 'Smile' şarkısı olmuştur.",
+    "explanation_en": "The romance theme was later given lyrics and became the pop standard 'Smile,' first recorded by Nat King Cole.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q07",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Modern Times, Charlie Chaplin'in sinema tarihinde hangi ilki gerçekleştirdiği film olarak bilinir?",
+    "question_en": "Modern Times was the first film in which audiences heard what from Charlie Chaplin?",
+    "options_tr": [
+      "Sesinin duyulması (şarkı söylemesi)",
+      "Piyano çalması",
+      "Renkli görünmesi",
+      "Otomobil sürmesi"
+    ],
+    "options_en": [
+      "Chaplin's voice being heard (singing in gibberish)",
+      "Playing piano",
+      "Appearing in color",
+      "Driving a car"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Modern Times, Chaplin'in sesinin ilk kez duyulduğu filmdir (kafede 'The Nonsense Song'u uydurma sözlerle söyler).",
+    "explanation_en": "Modern Times was the first film wherein Chaplin's voice is heard as he performs 'Je cherche après Titine' in gibberish.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q08",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Şarlo kafede şarkıcı ve garson olarak çalışırken şarkı sözlerinin yazılı olduğu gömlek manşetlerini (cuffs) kaybedince ne yapar?",
+    "question_en": "What does the Tramp do when he loses his cuffs bearing the song lyrics during his floor show at the café?",
+    "options_tr": [
+      "Sahneden kaçar",
+      "Uydurma sözlerle (gibberish) ve pantomimle doğaçlama şarkı söyleyerek gösteriyi kurtarır",
+      "Şiir okur",
+      "Dans etmeyi bırakır"
+    ],
+    "options_en": [
+      "Runs offstage",
+      "Rescues the act by improvising the lyrics using gibberish and pantomiming",
+      "Recites poetry",
+      "Stops dancing"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Manşetleri uçup gidince Şarlo uydurma bir dilde (gibberish) ve pantomimle doğaçlama şarkı söyleyerek büyük alkış alır.",
+    "explanation_en": "He rescues the act by improvising the lyrics using gibberish and by pantomiming.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q09",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo fabrikadan ayrıldıktan sonra sokakta yürürken nasıl yanlışlıkla tutuklanır?",
+    "question_en": "How is the unemployed Tramp mistakenly arrested after leaving the factory?",
+    "options_tr": [
+      "Cüzdan çaldığı için",
+      "Cam kırdığı için",
+      "Kamyondan düşen kırmızı bayrağı alıp sallarken komünist bir gösterinin lideri sanıldığı için",
+      "Bilet almadığı için"
+    ],
+    "options_en": [
+      "Stealing a wallet",
+      "Breaking a window",
+      "Mistaken as the leader of a communist demonstration while waving a fallen red flag",
+      "No ticket"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kamyondan düşen kırmızı uyarı bayrağını şoföre vermek için sallarken arkasından gelen kalabalık yüzünden komünist gösteri lideri sanılıp tutuklanır.",
+    "explanation_en": "The unemployed Tramp is mistaken as the leader of a communist demonstration and arrested.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q10",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo hapishanedeyken yanlışlıkla ne yuttuktan sonra bir hapishane isyanını bastırıp kahraman ilan edilir?",
+    "question_en": "What does the Tramp accidentally ingest in jail before knocking out convicts during a jailbreak?",
+    "options_tr": [
+      "Uyku hapı",
+      "Ağrı kesici",
+      "Enerji içeceği",
+      "Kaçak kokain (smuggled cocaine)"
+    ],
+    "options_en": [
+      "Sleeping pills",
+      "Painkillers",
+      "Energy drink",
+      "Smuggled cocaine"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tuzluk zannettiği kaçak kokaini yanlışlıkla yemeğine döküp yedikten sonra hapishane kaçışını durdurur ve kahraman ilan edilir.",
+    "explanation_en": "In jail, he accidentally ingests smuggled cocaine, stumbles upon a jailbreak, and knocks the convicts unconscious.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q11",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ellen (The Gamin) sokakta polisten kaçarken ne çalmıştır?",
+    "question_en": "What has Ellen stolen when the Tramp first runs into her fleeing the police?",
+    "options_tr": [
+      "Bir somun ekmek (a loaf of bread)",
+      "Elma",
+      "Bir saat",
+      "Bir palto"
+    ],
+    "options_en": [
+      "A loaf of bread",
+      "An apple",
+      "A watch",
+      "A coat"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yetim sokak kızı Ellen, bir somun ekmek çaldığı için polisten kaçarken Şarlo ile çarpışır.",
+    "explanation_en": "He runs into Ellen, who is fleeing the police after stealing a loaf of bread.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q12",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo ve Ellen bir büyük mağazada (department store) gece bekçiliği işi bulduğunda mağazaya giren üç hırsızın lideri kimdir?",
+    "question_en": "Who leads the three burglars the Tramp encounters while working as a night watchman at a department store?",
+    "options_tr": [
+      "Little Jim",
+      "Big Bill",
+      "Slick Joe",
+      "Chester"
+    ],
+    "options_en": [
+      "Little Jim",
+      "Big Bill",
+      "Slick Joe",
+      "Chester"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Şarlo mağazada gece bekçiliği yaparken 'Big Bill' (Tiny Sandford) liderliğindeki üç hırsızla karşılaşır (ve eski arkadaşı olduğunu fark eder).",
+    "explanation_en": "The Tramp gets a job as a night watchman at a department store and encounters three burglars led by 'Big Bill.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q13",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'ın süresi kaç dakikadır?",
+    "question_en": "What is the running time of Modern Times (1936)?",
+    "options_tr": [
+      "72 dakika",
+      "104 dakika",
+      "87 dakika",
+      "118 dakika"
+    ],
+    "options_en": [
+      "72 minutes",
+      "104 minutes",
+      "87 minutes",
+      "118 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin süresi 87 dakikadır.",
+    "explanation_en": "The running time of Modern Times is 87 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q14",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times hangi stüdyo tarafından dağıtılmıştır?",
+    "question_en": "Which company distributed Modern Times (1936)?",
+    "options_tr": [
+      "Paramount Pictures",
+      "Warner Bros.",
+      "MGM",
+      "United Artists"
+    ],
+    "options_en": [
+      "Paramount Pictures",
+      "Warner Bros.",
+      "MGM",
+      "United Artists"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Chaplin'in kurucularından olduğu United Artists tarafından dağıtılmıştır.",
+    "explanation_en": "Modern Times was distributed by United Artists.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q15",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'ın bütçesi ne kadardı?",
+    "question_en": "What was the budget of Modern Times (1936)?",
+    "options_tr": [
+      "1.5 milyon dolar",
+      "500.000 dolar",
+      "5 milyon dolar",
+      "3 milyon dolar"
+    ],
+    "options_en": [
+      "$1.5 million",
+      "$500,000",
+      "$5 million",
+      "$3 million"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin yapım bütçesi 1.5 milyon dolardı.",
+    "explanation_en": "The budget of Modern Times was $1.5 million.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q16",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'ın ABD vizyon tarihi nedir?",
+    "question_en": "When was Modern Times released in the United States?",
+    "options_tr": [
+      "1 Ocak 1935",
+      "5 Şubat 1936 (New York) / 25 Şubat 1936 (ABD)",
+      "15 Mayıs 1937",
+      "20 Ekim 1934"
+    ],
+    "options_en": [
+      "January 1, 1935",
+      "February 5, 1936 (NYC) / February 25, 1936 (USA)",
+      "May 15, 1937",
+      "October 20, 1934"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 5 Şubat 1936'da New York'ta, 25 Şubat 1936'da ise ABD genelinde gösterime girmiştir.",
+    "explanation_en": "It was released on February 5, 1936 in New York City and February 25, 1936 across the USA.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q17",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Electro Steel Corp. şirketinin başkanını kim canlandırmıştır?",
+    "question_en": "Who played the President of the Electro Steel Corp. in Modern Times?",
+    "options_tr": [
+      "Chester Conklin",
+      "Henry Bergman",
+      "Al Ernest Garcia",
+      "Murdock MacQuarrie"
+    ],
+    "options_en": [
+      "Chester Conklin",
+      "Henry Bergman",
+      "Al Ernest Garcia",
+      "Murdock MacQuarrie"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Şirket başkanını Al Ernest Garcia canlandırmıştır.",
+    "explanation_en": "Al Ernest Garcia played the President of the Electro Steel Corp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q18",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kafe sahibini (Café proprietor) ve makinisti (Mechanic) kimler oynamıştır?",
+    "question_en": "Who played the Café proprietor and the Mechanic?",
+    "options_tr": [
+      "Wilfred Lucas ve Fred Malatesta",
+      "Tiny Sandford ve Hank Mann",
+      "Stanley Blystone ve Richard Alexander",
+      "Henry Bergman ve Chester Conklin"
+    ],
+    "options_en": [
+      "Wilfred Lucas and Fred Malatesta",
+      "Tiny Sandford and Hank Mann",
+      "Stanley Blystone and Richard Alexander",
+      "Henry Bergman and Chester Conklin"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kafe sahibini Henry Bergman, makinisti ise Chester Conklin oynamıştır.",
+    "explanation_en": "Henry Bergman played the Café proprietor and Chester Conklin played a Mechanic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q19",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times sesli sinema (sound film) açısından nasıl bir yapıya sahiptir?",
+    "question_en": "How is Modern Times classified in terms of sound/dialogue?",
+    "options_tr": [
+      "Kısmen sesli (part-talkie) ve İngilizce ara yazılı",
+      "Tamamen sessiz",
+      "Tamamen diyaloglu müzikal",
+      "Sadece dış sesli"
+    ],
+    "options_en": [
+      "Part-talkie with English intertitles",
+      "Completely silent",
+      "Full-dialogue musical",
+      "Voiceover only"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Modern Times, kısmen sesli (part-talkie — makine sesleri, radyo/gramofon ve Chaplin'in şarkısı) ve İngilizce ara yazılıdır.",
+    "explanation_en": "Modern Times is a part-talkie satirical slapstick comedy with English intertitles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q20",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin son sahnesinde Şarlo ve Ellen şafak vakti ne yaparlar?",
+    "question_en": "What do the Tramp and Ellen do at dawn in the final scene of Modern Times?",
+    "options_tr": [
+      "Trene binerler",
+      "El ele tutuşup belirsiz ama umutlu bir geleceğe doğru yolda yürürler",
+      "Fabrikaya dönerler",
+      "Gemiye binerler"
+    ],
+    "options_en": [
+      "Board a train",
+      "Walk down the road towards an uncertain but hopeful future",
+      "Return to the factory",
+      "Board a ship"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ertesi sabah aydınlık şafakta ikili belirsiz ama umutlu bir geleceğe doğru yolda yürüyerek uzaklaşırlar.",
+    "explanation_en": "Come bright dawn the next day, they walk down the road towards an uncertain but hopeful future.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q21",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Modern Times (1936) filminde Şarlo'nun fabrikadaki aşırı stresli ve tekrarlayan işi sonunda başına ne gelir?",
+    "question_en": "What happens to The Tramp due to the stress and repetitive pace on the assembly line in Modern Times?",
+    "options_tr": [
+      "Terfi alır",
+      "Başka bir şehre taşınır",
+      "Sinir krizi geçirir (nervous breakdown), çıldırıp dev bir makinenin dişlilerinin arasına sıkışır",
+      "Fabrikayı satın alır"
+    ],
+    "options_en": [
+      "He gets promoted",
+      "He moves to another city",
+      "He suffers a nervous breakdown, runs amok, and gets stuck within a machine",
+      "He buys the factory"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Şarlo tekrarlayan montaj hattı temposu ve bozuk yemek makinesi deneyi yüzünden sinir krizi geçirip makinenin içine çekilir.",
+    "explanation_en": "He suffers a nervous breakdown and runs amok, getting stuck within a machine and throwing the factory into chaos.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q22",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo'nun fabrikada üzerinde deneme yapılan kusurlu icat nedir?",
+    "question_en": "What defective invention is tested on The Tramp in the factory in Modern Times?",
+    "options_tr": [
+      "Otomatik uyku makinesi",
+      "Uçan bisiklet",
+      "Elektrikli süpürge",
+      "Otomatik yemek yedirme makinesi (automatic feeding machine)"
+    ],
+    "options_en": [
+      "Automatic sleeping machine",
+      "A flying bicycle",
+      "A vacuum cleaner",
+      "An automatic feeding machine"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fabrika müdürüne tanıtılmak istenen bozuk bir otomatik yemek yedirme makinesi Şarlo üzerinde test edilir.",
+    "explanation_en": "He is used to test a defective automatic feeding machine being pitched to the factory's director.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q23",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'da otomatik yemek makinesinin mucidi J. Widdecombe Billows karakterini kim canlandırmıştır?",
+    "question_en": "Who played J. Widdecombe Billows, the inventor of the feeding machine in Modern Times?",
+    "options_tr": [
+      "Murdock MacQuarrie",
+      "Chester Conklin",
+      "Tiny Sandford",
+      "Henry Bergman"
+    ],
+    "options_en": [
+      "Murdock MacQuarrie",
+      "Chester Conklin",
+      "Tiny Sandford",
+      "Henry Bergman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mucit J. Widdecombe Billows rolünü Murdock MacQuarrie canlandırmıştır.",
+    "explanation_en": "Murdock MacQuarrie played J. Widdecombe Billows, the inventor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q24",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo'nun fabrikadaki iş arkadaşı mekanik ustasını (Mechanic) kim oynamıştır?",
+    "question_en": "Who played the Mechanic in Modern Times?",
+    "options_tr": [
+      "Henry Bergman",
+      "Chester Conklin",
+      "Stanley Blystone",
+      "Richard Alexander"
+    ],
+    "options_en": [
+      "Henry Bergman",
+      "Chester Conklin",
+      "Stanley Blystone",
+      "Richard Alexander"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Makinist (Mechanic) rolünü Chester Conklin oynamıştır.",
+    "explanation_en": "Chester Conklin played the Mechanic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q25",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo ve Ellen gece bekçiliği yaptığı büyük mağazada hangi soyguncularla karşılaşır?",
+    "question_en": "Which burglars does The Tramp encounter while working as a night watchman at the department store?",
+    "options_tr": [
+      "Hapishane müdürüyle",
+      "Kızıl Çete ile",
+      "'Big Bill' liderliğindeki üç soyguncuyla",
+      "Polis şefiyle"
+    ],
+    "options_en": [
+      "The prison warden",
+      "The Red Gang",
+      "Three burglars led by 'Big Bill'",
+      "The police chief"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Şarlo mağazada gece bekçiliği yaparken 'Big Bill' (Tiny Sandford) liderliğindeki üç soyguncuyla karşılaşır.",
+    "explanation_en": "He encounters three burglars led by 'Big Bill'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q26",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mağaza soyguncularından 'Big Bill' ve diğer iki soyguncuyu kimler canlandırmıştır?",
+    "question_en": "Which actors played 'Big Bill' and his fellow burglars in Modern Times?",
+    "options_tr": [
+      "Wilfred Lucas ve Edward LeSaint",
+      "Chester Conklin ve Henry Bergman",
+      "Murdock MacQuarrie ve Cecil Reynolds",
+      "Stanley 'Tiny' Sandford, Hank Mann ve Louis Natheaux"
+    ],
+    "options_en": [
+      "Wilfred Lucas and Edward LeSaint",
+      "Chester Conklin and Henry Bergman",
+      "Murdock MacQuarrie and Cecil Reynolds",
+      "Stanley 'Tiny' Sandford, Hank Mann, and Louis Natheaux"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Big Bill'i Stanley 'Tiny' Sandford, diğer iki soyguncuyu ise Hank Mann ve Louis Natheaux oynamıştır.",
+    "explanation_en": "Stanley 'Tiny' Sandford played Big Bill, with Hank Mann and Louis Natheaux as the other burglars.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q27",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ellen (The Gamin) karakterinin babasını ve kafe garson şefini (head waiter) kimler canlandırmıştır?",
+    "question_en": "Who played The Gamin's father and the café head waiter in Modern Times?",
+    "options_tr": [
+      "Stanley Blystone ve Fred Malatesta",
+      "Richard Alexander ve Cecil Reynolds",
+      "Sammy Stein ve Al Ernest Garcia",
+      "Wilfred Lucas ve Edward LeSaint"
+    ],
+    "options_en": [
+      "Stanley Blystone and Fred Malatesta",
+      "Richard Alexander and Cecil Reynolds",
+      "Sammy Stein and Al Ernest Garcia",
+      "Wilfred Lucas and Edward LeSaint"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gamin'in babasını Stanley Blystone, kafe baş garsonunu ise Fred Malatesta canlandırmıştır.",
+    "explanation_en": "Stanley Blystone played Gamin's father and Fred Malatesta played the café head waiter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q28",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde türbin operatörünü ve hapishane hücre arkadaşını (prison cellmate) kimler oynamıştır?",
+    "question_en": "Who played the turbine operator and the prison cellmate in Modern Times?",
+    "options_tr": [
+      "Hank Mann ve Louis Natheaux",
+      "Sammy Stein ve Richard Alexander",
+      "Chester Conklin ve Tiny Sandford",
+      "Henry Bergman ve Edward LeSaint"
+    ],
+    "options_en": [
+      "Hank Mann and Louis Natheaux",
+      "Sammy Stein and Richard Alexander",
+      "Chester Conklin and Tiny Sandford",
+      "Henry Bergman and Edward LeSaint"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Türbin operatörünü Sammy Stein, hücre arkadaşını ise Richard Alexander oynamıştır.",
+    "explanation_en": "Sammy Stein played the turbine operator and Richard Alexander played the prison cellmate.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q29",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'da rahibi (Minister) ve eşini kimler canlandırmıştır?",
+    "question_en": "Who played the Minister and the Minister's wife in Modern Times?",
+    "options_tr": [
+      "Edward LeSaint ve Mira McKinney",
+      "Wilfred Lucas ve Paulette Goddard",
+      "Cecil Reynolds ve Mira McKinney",
+      "Henry Bergman ve Cecil Reynolds"
+    ],
+    "options_en": [
+      "Edward LeSaint and Mira McKinney",
+      "Wilfred Lucas and Paulette Goddard",
+      "Cecil Reynolds and Mira McKinney",
+      "Henry Bergman and Cecil Reynolds"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rahibi Cecil Reynolds, eşini ise Mira McKinney oynamıştır.",
+    "explanation_en": "Cecil Reynolds played the Minister and Mira McKinney played his wife.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q30",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde çocuk koruma görevlisini (Juvenile Officer) ve Şerif Couler'ı kimler oynamıştır?",
+    "question_en": "Who played the Juvenile Officer and Sheriff Couler in Modern Times?",
+    "options_tr": [
+      "Richard Alexander ve Murdock MacQuarrie",
+      "Stanley Blystone ve Fred Malatesta",
+      "Sammy Stein ve Hank Mann",
+      "Wilfred Lucas ve Edward LeSaint"
+    ],
+    "options_en": [
+      "Richard Alexander and Murdock MacQuarrie",
+      "Stanley Blystone and Fred Malatesta",
+      "Sammy Stein and Hank Mann",
+      "Wilfred Lucas and Edward LeSaint"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çocuk görevlisini Wilfred Lucas, Şerif Couler'ı ise Edward LeSaint canlandırmıştır.",
+    "explanation_en": "Wilfred Lucas played the Juvenile Officer and Edward LeSaint played Sheriff Couler.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q31",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Modern Times hangi yapım şirketi tarafından üretilmiştir?",
+    "question_en": "Which production company produced Modern Times (1936)?",
+    "options_tr": [
+      "Charles Chaplin Productions",
+      "Metro-Goldwyn-Mayer",
+      "Paramount Pictures",
+      "Warner Bros."
+    ],
+    "options_en": [
+      "Charles Chaplin Productions",
+      "Metro-Goldwyn-Mayer",
+      "Paramount Pictures",
+      "Warner Bros."
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Charlie Chaplin'in kendi şirketi olan Charles Chaplin Productions tarafından üretilmiştir.",
+    "explanation_en": "Modern Times was produced by Charles Chaplin Productions.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q32",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'ın New York City ilk gösterimi ile ABD genel vizyon tarihleri nedir?",
+    "question_en": "What were the New York City premiere and US release dates of Modern Times?",
+    "options_tr": [
+      "1 Ocak 1936 / 1 Mart 1936",
+      "5 Şubat 1936 (NYC) / 25 Şubat 1936 (ABD)",
+      "15 Nisan 1935 / 1 Mayıs 1935",
+      "10 Ekim 1936 / 1 Kasım 1936"
+    ],
+    "options_en": [
+      "January 1, 1936 / March 1, 1936",
+      "February 5, 1936 (NYC) / February 25, 1936 (USA)",
+      "April 15, 1935 / May 1, 1935",
+      "October 10, 1936 / November 1, 1936"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film 5 Şubat 1936'da New York'ta prömiyer yapmış, 25 Şubat 1936'da ABD genelinde vizyona girmiştir.",
+    "explanation_en": "It premiered in New York City on February 5, 1936, and opened across the USA on February 25, 1936.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q33",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times hangi ekonomik kriz döneminde geçmektedir?",
+    "question_en": "During which historical economic crisis is Modern Times set?",
+    "options_tr": [
+      "1973 Petrol Krizi",
+      "1907 Paniği",
+      "Büyük Buhran (The Great Depression)",
+      "2008 Küresel Krizi"
+    ],
+    "options_en": [
+      "1973 Oil Crisis",
+      "Panic of 1907",
+      "The Great Depression",
+      "2008 Financial Crisis"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film Büyük Buhran (Great Depression) döneminde işsizlik ve sanayileşme baskısı altında hayatta kalma mücadelesini anlatır.",
+    "explanation_en": "The film is set during the Great Depression.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q34",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo fabrikadan çıktıktan sonra sokakta yürürken nasıl yanlışlıkla komünist bir gösterinin lideri sanılıp tutuklanır?",
+    "question_en": "How is The Tramp mistakenly arrested as the leader of a communist demonstration?",
+    "options_tr": [
+      "Slogan attığı için",
+      "Fabrika duvarına yazı yazdığı için",
+      "Polislere taş attığı için",
+      "Yolda düşen kırmızı bayrağı alıp sallayarak arkasındaki göstericilere farkında olmadan öncülük ettiği için"
+    ],
+    "options_en": [
+      "For shouting slogans",
+      "For graffiti",
+      "For throwing stones",
+      "By picking up a fallen red flag and inadvertently leading a marching crowd behind him"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kamyondan düşen kırmızı uyarı bayrağını sahibine vermek için sallarken arkasından gelen göstericilerin lideri sanılır.",
+    "explanation_en": "The now-unemployed Tramp is mistaken as the leader of a communist demonstration and arrested.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q35",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo hapishanedeyken yanlışlıkla kokain yuttuktan sonra neden 'kahraman' ilan edilir?",
+    "question_en": "Why is The Tramp hailed as a hero in prison after accidentally ingesting smuggled cocaine?",
+    "options_tr": [
+      "Bir hapishane isyanını bastırıp mahkumları etkisiz hale getirdiği için",
+      "Tünel kazdığı için",
+      "Gardiyanı kurtardığı için",
+      "Müdürün saatini bulduğu için"
+    ],
+    "options_en": [
+      "He stumbles upon a jailbreak and knocks the convicts unconscious",
+      "For digging a tunnel",
+      "For saving a guard",
+      "For finding the warden's watch"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kaçmaya çalışan mahkumlarla karşılaşıp onları bayıltınca kahraman ilan edilir.",
+    "explanation_en": "He stumbles upon a jailbreak and knocks the convicts unconscious for which he is hailed as a hero.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q36",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ellen'ın (The Gamin) sokakta açlıktan ne çalarken yakalanmak üzere olduğunu görürüz?",
+    "question_en": "What does Ellen steal on the street before running into The Tramp?",
+    "options_tr": [
+      "Bir elmas yüzük",
+      "Bir somun ekmek (a loaf of bread)",
+      "Bir çift ayakkabı",
+      "Bir şişe süt"
+    ],
+    "options_en": [
+      "A diamond ring",
+      "A loaf of bread",
+      "A pair of shoes",
+      "A bottle of milk"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yetim bir sokak kızı olan Ellen, bir somun ekmek çaldıktan sonra polisten kaçarken Şarlo ile çarpışır.",
+    "explanation_en": "Ellen is fleeing the police after stealing a loaf of bread.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q37",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kafe sahibi (Café proprietor) Ellen dansçı olduktan sonra Şarlo'ya hangi işi verir?",
+    "question_en": "Once Ellen becomes a café dancer, what job does she get for The Tramp?",
+    "options_tr": [
+      "Bulaşıkçı",
+      "Kapıcı",
+      "Şarkıcı ve garson (singer and waiter)",
+      "Piyanist"
+    ],
+    "options_en": [
+      "Dishwasher",
+      "Doorman",
+      "Singer and waiter",
+      "Pianist"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ellen, Şarlo'ya aynı kafede şarkıcı ve garson olarak iş bulur.",
+    "explanation_en": "She gets him a job as a singer and waiter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q38",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo sahnede şarkı sözlerinin yazılı olduğu gömlek manşetlerini (cuffs) kaybedince gösteriyi nasıl kurtarır?",
+    "question_en": "How does The Tramp rescue his floor show act when he loses his cuffs bearing the song lyrics?",
+    "options_tr": [
+      "Sahneden kaçar",
+      "Müşterilere şarkı söyletir",
+      "Ellen'dan yardım ister",
+      "Anlamsız uydurma sözler (gibberish) ve pandomim kullanarak şarkıyı doğaçlama söyler"
+    ],
+    "options_en": [
+      "Runs off stage",
+      "Has customers sing",
+      "Asks Ellen for help",
+      "By improvising the lyrics using gibberish and by pantomiming"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Şarlo uydurma bir dilde (gibberish) doğaçlama şarkı söyleyip pandomim yaparak büyük alkış toplar.",
+    "explanation_en": "He rescues the act by improvising the lyrics using gibberish and by pantomiming.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q39",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times filminde Charlie Chaplin'in üstlendiği görevler nelerdir?",
+    "question_en": "Which roles did Charlie Chaplin take on for the production of Modern Times?",
+    "options_tr": [
+      "Yönetmen, senarist, yapımcı, ortak kurgucu, besteci ve başrol oyuncusu",
+      "Sadece başrol oyuncusu",
+      "Sadece yönetmen ve oyuncu",
+      "Sadece senarist"
+    ],
+    "options_en": [
+      "Director, writer, producer, co-editor, composer, and star",
+      "Lead actor only",
+      "Director and star only",
+      "Writer only"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Chaplin filmin yapımcılığını, müziğini, ortak kurgusunu, senaristliğini, yönetmenliğini ve başrolünü üstlenmiştir.",
+    "explanation_en": "Chaplin produced, scored, co-edited, wrote, directed, and starred in Modern Times.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q40",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'da Electro Steel Corp. şirketinin başkanını canlandıran oyuncu kimdir?",
+    "question_en": "Who played the President of the Electro Steel Corp. in Modern Times?",
+    "options_tr": [
+      "Henry Bergman",
+      "Al Ernest Garcia",
+      "Tiny Sandford",
+      "Murdock MacQuarrie"
+    ],
+    "options_en": [
+      "Henry Bergman",
+      "Al Ernest Garcia",
+      "Tiny Sandford",
+      "Murdock MacQuarrie"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Şirket başkanı rolünü Al Ernest Garcia canlandırmıştır.",
+    "explanation_en": "Al Ernest Garcia played the President of the Electro Steel Corp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q41",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times neden 'part-talkie' (kısmen sesli) bir film olarak tanımlanır?",
+    "question_en": "Why is Modern Times described as a 'part-talkie' film?",
+    "options_tr": [
+      "Tamamen sessiz olduğu için",
+      "İki farklı dilde çekildiği için",
+      "Senkronize ses efektleri, müzik ve makine/radyo sesleri ile ara yazılar (English intertitles) kullanıldığı, karakterlerin ise nadiren konuştuğu için",
+      "Sadece finalde ses olduğu için"
+    ],
+    "options_en": [
+      "Because it is completely silent",
+      "It was shot in two languages",
+      "It uses synchronized sound effects, score, and English intertitles with sparse spoken dialogue/singing",
+      "Sound only appears in the finale"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmde İngilizce ara yazılarla birlikte ses efektleri, müzik ve Şarlo'nun uydurma şarkısı gibi sınırlı sesli unsurlar yer alır.",
+    "explanation_en": "It is a part-talkie film using synchronized sound and English intertitles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q42",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo'nun fabrikadaki ilk işinde montaj bandında sürekli yaptığı hareket nedir?",
+    "question_en": "What repetitive task does The Tramp perform on the assembly line in the opening factory sequence?",
+    "options_tr": [
+      "Ayakkabı boyamak",
+      "Şişe doldurmak",
+      "Kutu paketlemek",
+      "İki anahtarla somun sıkmak"
+    ],
+    "options_en": [
+      "Polishing shoes",
+      "Filling bottles",
+      "Packing boxes",
+      "Tightening bolts with two wrenches"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Şarlo montaj bandında baş döndürücü hızla geçen parçaların somunlarını iki anahtarla sıkarak çalışır.",
+    "explanation_en": "He works repetitively on an assembly line tightening nuts/bolts.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q43",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo'nun montaj bandı sonrası geçirdiği sinir krizinin sosyal medyada ve eleştirilerde en çok öne çıkan teması nedir?",
+    "question_en": "What satirical theme does Modern Times highlight through The Tramp's factory breakdown?",
+    "options_tr": [
+      "Kapitalizm ve aşırı sanayileşmenin insanı makineleştirmesi eleştirisi",
+      "Uzay yarışı",
+      "Tarım reformu",
+      "Ortaçağ feodalizmi"
+    ],
+    "options_en": [
+      "Satire of capitalism and industrialization dehumanizing workers",
+      "Space race",
+      "Agricultural reform",
+      "Medieval feudalism"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, sanayileşme ve kapitalist üretim bandının işçiyi nasıl makineleştirdiğini sözsüz fiziksel komediyle hicveder.",
+    "explanation_en": "It satirizes industrialization and capitalism through physical slapstick comedy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q44",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times filminde Paulette Goddard'ın canlandırdığı karakterin adı nedir?",
+    "question_en": "What is the name of Paulette Goddard's character in Modern Times?",
+    "options_tr": [
+      "Daisy",
+      "Ellen Peterson ('The Gamin')",
+      "Mary",
+      "Clara"
+    ],
+    "options_en": [
+      "Daisy",
+      "Ellen Peterson ('The Gamin')",
+      "Mary",
+      "Clara"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Paulette Goddard, 'The Gamin' lakaplı Ellen Peterson karakterini canlandırır.",
+    "explanation_en": "Paulette Goddard plays Ellen Peterson, 'The Gamin.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q45",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo ve Ellen'ın filmin sonunda gün ağarırken yolda yürümeleri neyi simgeler?",
+    "question_en": "What does the final shot of The Tramp and Ellen walking down the road at dawn symbolize?",
+    "options_tr": [
+      "Vazgeçmeyi",
+      "Avrupa'ya göçü",
+      "Belirsiz ama umutlu bir geleceğe doğru birlikte yürümeyi",
+      "Fabrikaya geri dönmeyi"
+    ],
+    "options_en": [
+      "Giving up",
+      "Migrating to Europe",
+      "Walking toward an uncertain but hopeful future together",
+      "Returning to the factory"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Parlak şafakla birlikte ikili belirsiz ama umutlu bir geleceğe doğru el ele yürürler.",
+    "explanation_en": "Come bright dawn the next day they walk down the road towards an uncertain but hopeful future.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q46",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'daki unutulmaz romantik melodiye daha sonra hangi adla söz yazılmıştır?",
+    "question_en": "Under what famous song title were lyrics later added to the romantic theme from Modern Times?",
+    "options_tr": [
+      "'Eternally'",
+      "'Yesterday'",
+      "'Limelight'",
+      "'Smile'"
+    ],
+    "options_en": [
+      "'Eternally'",
+      "'Yesterday'",
+      "'Limelight'",
+      "'Smile'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Chaplin'in Modern Times için bestelediği tema sonradan 'Smile' şarkısına dönüştürülmüş ve Nat King Cole ile efsaneleşmiştir.",
+    "explanation_en": "The theme was later given lyrics as the song 'Smile.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q47",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'ın yapımında yaklaşık bütçe ne kadardı?",
+    "question_en": "What was the approximate production budget of Modern Times (1936)?",
+    "options_tr": [
+      "1.5 milyon dolar",
+      "150 bin dolar",
+      "5 milyon dolar",
+      "10 milyon dolar"
+    ],
+    "options_en": [
+      "$1.5 million",
+      "$150,000",
+      "$5 million",
+      "$10 million"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin bütçesi 1.5 milyon dolardır.",
+    "explanation_en": "The budget of Modern Times was $1.5 million.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q48",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şarlo büyük mağazadaki gece bekçiliği sırasında soyguncularla karşılaştığında Big Bill'in aslında kim olduğu ortaya çıkar?",
+    "question_en": "During the department store night watchman sequence, how does Big Bill relate to The Tramp?",
+    "options_tr": [
+      "Eski fabrika patronu",
+      "Eski iş arkadaşı",
+      "Polis komiseri",
+      "Ellen'ın amcası"
+    ],
+    "options_en": [
+      "His former factory boss",
+      "His former coworker/acquaintance",
+      "A police commissioner",
+      "Ellen's uncle"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Big Bill, Şarlo'nun fabrikadan tanıdığı eski bir iş arkadaşıdır ve yoksulluk yüzünden hırsızlığa yönelmiştir.",
+    "explanation_en": "Big Bill is an acquaintance from the factory.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q49",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times, Charlie Chaplin'in hangi meşhur karakteriyle beyazperdede göründüğü son filmdir?",
+    "question_en": "Modern Times marks Charlie Chaplin's final screen appearance as which iconic character?",
+    "options_tr": [
+      "Monsieur Verdoux",
+      "Adenoid Hynkel",
+      "Küçük Serseri / Şarlo (The Little Tramp)",
+      "Calvero"
+    ],
+    "options_en": [
+      "Monsieur Verdoux",
+      "Adenoid Hynkel",
+      "The Little Tramp",
+      "Calvero"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Modern Times, Chaplin'in Küçük Serseri (Little Tramp) karakteriyle son kez göründüğü filmdir.",
+    "explanation_en": "It is Chaplin's last performance as the iconic Little Tramp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_046_q50",
+    "showId": "movie_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Modern Times'ın sinema türü Wikipedia'da nasıl tanımlanmaktadır?",
+    "question_en": "How is Modern Times classified in terms of genre and comedy style?",
+    "options_tr": [
+      "Gotik korku",
+      "Tarihi epik",
+      "Müzikal western",
+      "Hicivli fiziksel komedi (satirical slapstick comedy)"
+    ],
+    "options_en": [
+      "Gothic horror",
+      "Historical epic",
+      "Musical western",
+      "Satirical slapstick comedy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, hicivli bir slapstick (fiziksel) komedi olarak tanımlanır.",
+    "explanation_en": "It is a satirical slapstick comedy film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

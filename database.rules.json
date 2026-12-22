@@ -1,0 +1,50 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "presence": {
+      "$contextKey": {
+        ".read": "auth != null",
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "!newData.exists() || (newData.hasChildren(['username', 'onlineAt']) && newData.child('username').isString())"
+        }
+      }
+    },
+
+    "matchmaking_queue": {
+      "$language": {
+        "$contextKey": {
+          "$uid": {
+            ".read": "auth != null && auth.uid === $uid",
+            ".write": "auth != null && auth.uid === $uid && !newData.exists()"
+          }
+        }
+      }
+    },
+
+    "match_notifications": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid && !newData.exists()"
+      }
+    },
+
+    "live_rooms": {
+      "$roomId": {
+        ".read": "auth != null && data.child('players').child(auth.uid).exists()",
+
+        "meta": { ".write": false },
+        "public_question": { ".write": false },
+        "reveal_data": { ".write": false },
+        "players": { ".write": false },
+        "jokersUsed": { ".write": false },
+
+        "chat": {
+          ".write": false
+        }
+      }
+    }
+  }
+}

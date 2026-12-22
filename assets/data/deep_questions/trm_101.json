@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "trm_101_q01",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Kemal Sunal'ın canlandırdığı saf ve çekingen ana karakterin adı nedir?",
+    "question_en": "What is the name of the naive, timid protagonist portrayed by Kemal Sunal in the film?",
+    "options_tr": [
+      "Hüsnü",
+      "Şaban",
+      "Mülayim",
+      "Şakir"
+    ],
+    "options_en": [
+      "Hüsnü",
+      "Şaban",
+      "Mülayim",
+      "Şakir"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kemal Sunal, aşık olduğu kızın gözüne girmek için kabadayı rolüne soyunan ve tesadüflerle nam salan Hüsnü'yü canlandırır.",
+    "explanation_en": "Kemal Sunal portrays Hüsnü, a shy young man who puts on a tough-guy act to impress his crush.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q02",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Oya Aydoğan'ın canlandırdığı ve Hüsnü'nün aşık olduğu genç kadının adı nedir?",
+    "question_en": "What is the name of the young woman portrayed by Oya Aydoğan whom Hüsnü loves?",
+    "options_tr": [
+      "Zehra",
+      "Hüsniye",
+      "Nazlı",
+      "Sevil"
+    ],
+    "options_en": [
+      "Zehra",
+      "Hüsniye",
+      "Nazlı",
+      "Sevil"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Oya Aydoğan, cesur erkeklere hayranlık duyan mahalle güzeli Hüsniye karakterine hayat verir.",
+    "explanation_en": "Oya Aydoğan plays Hüsniye, a spirited neighborhood beauty who admires bold men.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q03",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1982 yapımı Yedi Bela Hüsnü filminin yönetmeni kimdir?",
+    "question_en": "Who directed the 1982 cult Turkish comedy Yedi Bela Hüsnü?",
+    "options_tr": [
+      "Kartal Tibet",
+      "Ertem Eğilmez",
+      "Natuk Baytan",
+      "Atıf Yılmaz"
+    ],
+    "options_en": [
+      "Kartal Tibet",
+      "Ertem Eğilmez",
+      "Natuk Baytan",
+      "Atıf Yılmaz"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yedi Bela Hüsnü, Kemal Sunal ile pek çok efsane komediye imza atan Natuk Baytan tarafından yönetilmiştir.",
+    "explanation_en": "Yedi Bela Hüsnü was directed by Natuk Baytan, celebrated for his Kemal Sunal comedies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q04",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde mahalleye dehşet saçmak için çağrılan efsanevi kabadayı kimdir?",
+    "question_en": "Who is the feared gangster brought in to terrify the neighborhood?",
+    "options_tr": [
+      "Marmara Kazım",
+      "Gardrop Fuat",
+      "Ayı Abbas",
+      "Karamürselli Deli Hamdi"
+    ],
+    "options_en": [
+      "Marmara Kazım",
+      "Gardrop Fuat",
+      "Ayı Abbas",
+      "Karamürselli Deli Hamdi"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ünal Gürel'in canlandırdığı Karamürselli Deli Hamdi, Türk sinemasının en unutulmaz kabadayı tiplemelerindendir.",
+    "explanation_en": "Portrayed by Ünal Gürel, Karamürselli Deli Hamdi is one of Turkish cinema's most iconic tough guys.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q05",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Şevket Altuğ'un canlandırdığı ve Hüsnü'ye kabadayılık taktikleri veren en yakın arkadaşının adı nedir?",
+    "question_en": "Who is Hüsnü's best friend, portrayed by Şevket Altuğ, who coaches him on acting tough?",
+    "options_tr": [
+      "Cemal",
+      "Hurşit",
+      "Zihni",
+      "Ramazan"
+    ],
+    "options_en": [
+      "Cemal",
+      "Hurşit",
+      "Zihni",
+      "Ramazan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Şevket Altuğ, çekingen Hüsnü'ye sert görünmesini öğütleyen kurnaz dostu Cemal'i canlandırır.",
+    "explanation_en": "Şevket Altuğ plays Cemal, the friend who advises shy Hüsnü to act like a feared tough guy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q06",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ali Şen'in canlandırdığı zengin müteahhit Malik mahalleye neden göz dikmektedir?",
+    "question_en": "Why does Malik, the wealthy developer portrayed by Ali Şen, target Hüsnü's neighborhood?",
+    "options_tr": [
+      "Park açmak için",
+      "Evleri ucuza kapatıp arsayı ele geçirmek için",
+      "Hüsnü'yü müdür yapmak için",
+      "Hastane yaptırmak için"
+    ],
+    "options_en": [
+      "To open a park",
+      "To buy homes cheaply and seize the valuable land",
+      "To hire Hüsnü",
+      "To build a hospital"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Açgözlü müteahhit Malik, mahalleliyi korkutup evlerini ucuza satın almak için zorbaları devreye sokar.",
+    "explanation_en": "Greedy developer Malik hires thugs to intimidate locals into selling their modest homes cheaply.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q07",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Cemal'in tavsiyesiyle görseldeki gibi giyinip mahalleye racon kesmeye çalışan karakter kimdir?",
+    "question_en": "Following Cemal's advice, which character dresses in this classic tough-guy outfit to look intimidating?",
+    "options_tr": [
+      "Karamürselli Deli Hamdi",
+      "Malik",
+      "Hüsnü",
+      "Cemal"
+    ],
+    "options_en": [
+      "Karamürselli Deli Hamdi",
+      "Malik",
+      "Hüsnü",
+      "Cemal"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hüsnü, Hüsniye'nin gözüne girmek için kabadayı kılığına bürünür ve tespihle mahallede dolaşır.",
+    "explanation_en": "Hoping to impress Hüsniye, Hüsnü dresses in classic kabadayı attire with prayer beads.",
+    "imageAsset": "assets/images/questions/trm_101_q07.png",
+    "visualPrompt_en": "Dark pinstriped suit jacket, tilted gray felt fedora hat, white silk scarf, and wooden prayer beads, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q08",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Malik'in görseldeki iş makineleriyle mahalleyi yıkma tehdidine karşı tüm semtin tek umudu olan kişi kimdir?",
+    "question_en": "When Malik threatens to demolish the neighborhood with machinery like this, who becomes its unlikely defender?",
+    "options_tr": [
+      "Mahalle muhtarı",
+      "Cemal",
+      "Karamürselli Deli Hamdi",
+      "Yedi Bela Hüsnü"
+    ],
+    "options_en": [
+      "The neighborhood headman",
+      "Cemal",
+      "Karamürselli Deli Hamdi",
+      "Yedi Bela Hüsnü"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Başta aşkı için cesur görünen Hüsnü, sonunda Malik'e karşı mahallenin koruyucusuna dönüşür.",
+    "explanation_en": "Initially just trying to win Hüsniye, Hüsnü ends up defending the entire neighborhood.",
+    "imageAsset": "assets/images/questions/trm_101_q08.png",
+    "visualPrompt_en": "Bright yellow construction bulldozer facing cozy modest 1980s tiled-roof Istanbul neighborhood cottages, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q09",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu gür ve korkutucu 'Açılın!' seslenişi mahalleye dehşet saçmak için getirilen hangi karaktere aittir?",
+    "question_en": "This booming intimidating shout belongs to which legendary tough guy brought in to scare the locals?",
+    "options_tr": [
+      "Karamürselli Deli Hamdi",
+      "Cemal",
+      "Malik",
+      "Hüsnü"
+    ],
+    "options_en": [
+      "Karamürselli Deli Hamdi",
+      "Cemal",
+      "Malik",
+      "Hüsnü"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Karamürselli Deli Hamdi gür sesiyle herkesi kaçırsa da Hüsnü karşısında komik bir direnişle karşılaşır.",
+    "explanation_en": "Deli Hamdi scares everyone with his booming voice until he meets his comical match in Hüsnü.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_101_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s gruff booming Turkish tough-guy studio shout."
+  },
+  {
+    "id": "trm_101_q10",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu abartılı kavga ve kırılan tahta sandalye sesleri Hüsnü'nün hangi özelliğini çağrıştırır?",
+    "question_en": "These exaggerated slapstick brawl sounds recall how Hüsnü earns his 'Yedi Bela' nickname?",
+    "options_tr": [
+      "Futbol maçını kazanmasını",
+      "Zorbaları şans, sakarlık ve kargaşa içinde tek tek alt etmesini",
+      "İnşaat yapmasını",
+      "Okey oynamasını"
+    ],
+    "options_en": [
+      "Winning a football match",
+      "Accidentally flooring thugs one by one amid slapstick chaos",
+      "Building a house",
+      "Playing board games"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hüsnü, komik rastlantılarla Malik'in zorbalarını yere serince namı tüm şehre yayılır.",
+    "explanation_en": "Through hilarious luck and chaos, Hüsnü floors Malik's hired thugs one after another.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_101_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s classic slapstick punch and wooden chair crash SFX."
+  },
+  {
+    "id": "trm_101_q11",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hüsniye filmin başında kendisine aşık olan Hüsnü'ye neden yüz vermemektedir?",
+    "question_en": "Why does Hüsniye initially reject Hüsnü despite his deep devotion?",
+    "options_tr": [
+      "Onu tanımadığı için",
+      "Başka şehirde yaşadığı için",
+      "Onu fazla çekingen ve korkak bulduğu için",
+      "Malik'le evlenmek istediği için"
+    ],
+    "options_en": [
+      "She doesn't know him",
+      "He lives far away",
+      "She finds him too timid and shy",
+      "She wants to marry Malik"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hüsniye cesur erkeklerden etkilendiği için ürkek Hüsnü'yü başlangıçta ciddiye almaz.",
+    "explanation_en": "Admiring bold men, Hüsniye initially dismisses the bashful Hüsnü.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q12",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cemal, Hüsniye'nin kalbini kazanması için Hüsnü'ye hangi planı önerir?",
+    "question_en": "What plan does Cemal suggest so Hüsnü can win Hüsniye's affection?",
+    "options_tr": [
+      "Malik'in yanında çalışmasını",
+      "Yurt dışına gitmesini",
+      "Her gün şiir yazmasını",
+      "Korkulan bir kabadayı gibi giyinip davranmasını"
+    ],
+    "options_en": [
+      "Working for Malik",
+      "Going abroad",
+      "Writing daily poems",
+      "Dressing and acting like a feared kabadayı tough guy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cemal, Hüsnü'yü baştan aşağı sert bir kabadayı imajına sokarak olayları başlatır.",
+    "explanation_en": "Cemal gives Hüsnü a complete tough-guy makeover to impress Hüsniye.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q13",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Müteahhit Malik, mahalleli evlerini satmayı reddedince hangi kirli yönteme başvurur?",
+    "question_en": "What dirty tactic does Malik resort to when locals refuse to sell their homes?",
+    "options_tr": [
+      "Kiraladığı kabadayıları mahalleye salarak halkı yıldırmak",
+      "Fiyatları üç katına çıkarmak",
+      "Park izni almak",
+      "Ücretsiz elektrik bağlatmak"
+    ],
+    "options_en": [
+      "Hiring thugs to terrorize residents into selling",
+      "Tripling his offer",
+      "Building a park",
+      "Providing free utilities"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Malik, tapularını vermeyen mahalleliyi korkutup kaçırmak için İstanbul'un kabadayılarını tutar.",
+    "explanation_en": "Malik hires feared street toughs to bully stubborn residents into handing over their deeds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q14",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hüsnü kavga etmeyi bilmediği hâlde mahallede neden 'Yedi Bela' diye efsaneleşir?",
+    "question_en": "How does Hüsnü become legendary as 'Yedi Bela' despite having no real fighting skills?",
+    "options_tr": [
+      "Gizlice karate öğrendiği için",
+      "Tesadüfler, sakarlıklar ve aşkının verdiği gözü karalıkla her zorbayı alt ettiği için",
+      "Polis desteği aldığı için",
+      "Cemal rüşvet verdiği için"
+    ],
+    "options_en": [
+      "Secretly learning karate",
+      "Through absurd luck, clumsiness, and love-fueled nerve",
+      "Undercover police help",
+      "Cemal bribing thugs"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hüsnü hem sakarlığı hem de geri adım atmayan yüreğiyle zorbaları şaşkına çevirir.",
+    "explanation_en": "Blind luck and stubborn devotion leave hardened thugs stunned on the floor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q15",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hüsnü ve Hüsniye isimleri arasındaki dikkat çekici dil özelliği nedir?",
+    "question_en": "What playful linguistic link connects the names Hüsnü and Hüsniye?",
+    "options_tr": [
+      "Aynı soyadını taşımaları",
+      "Yabancı şehir adları olmaları",
+      "Aynı kökten gelen erkek ve kadın isim çifti olmaları",
+      "Meslek unvanları olmaları"
+    ],
+    "options_en": [
+      "Shared surnames",
+      "Foreign city names",
+      "Masculine and feminine counterparts from the same root name",
+      "Occupational titles"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Güzellik anlamına gelen aynı kökten türeyen ikilinin isimleri komik uyumlarını vurgular.",
+    "explanation_en": "Derived from the same root meaning beauty, their names form a classic comic pair.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q16",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hüsnü zorbaları sırayla alt ettikçe Hüsniye'nin ona bakışı nasıl değişir?",
+    "question_en": "How does Hüsniye's attitude toward Hüsnü change as he stands up to Malik's thugs?",
+    "options_tr": [
+      "Cemal'e aşık olur",
+      "Mahalleden taşınır",
+      "Malik'in tarafına geçer",
+      "Önceki küçümsemesi hayranlığa ve gerçek sevgiye dönüşür"
+    ],
+    "options_en": [
+      "She falls for Cemal",
+      "She moves away",
+      "She sides with Malik",
+      "Her dismissal turns into admiration and genuine love"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hüsnü'nün mahalle ve kendisi için gösterdiği cesaret Hüsniye'nin kalbini kazanır.",
+    "explanation_en": "Hüsnü's courage in defending her and the neighborhood finally wins Hüsniye's heart.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q17",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kendi kiraladığı zorbalar rezil olunca Malik son koz olarak kimi mahalleye çağırır?",
+    "question_en": "When all his initial thugs fail, which outlaw does Malik summon as his final trump card?",
+    "options_tr": [
+      "Karamürselli Deli Hamdi",
+      "Gaddar Kerim",
+      "Marmara Kazım",
+      "Kadırgalı Eşref"
+    ],
+    "options_en": [
+      "Karamürselli Deli Hamdi",
+      "Gaddar Kerim",
+      "Marmara Kazım",
+      "Kadırgalı Eşref"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Malik çaresiz kalınca namı dilden dile dolaşan Karamürselli Deli Hamdi'yi devreye sokar.",
+    "explanation_en": "Desperate to stop Hüsnü, Malik brings in the notorious Karamürselli Deli Hamdi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q18",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki tek katlı bahçeli evler 1980'ler İstanbul'unda hangi mahalle dokusunu yansıtmaktadır?",
+    "question_en": "These modest tiled-roof houses reflect which 1980s Istanbul neighborhood fabric?",
+    "options_tr": [
+      "Boğaz yalılarını",
+      "Dayanışmacı, mütevazı eski kenar mahalle yaşamını",
+      "Gökdelen finans merkezini",
+      "Tatil beldesi sitesini"
+    ],
+    "options_en": [
+      "Bosphorus mansions",
+      "Close-knit modest working-class neighborhoods threatened by redevelopment",
+      "Glass skyscraper district",
+      "Coastal resorts"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, arsa rantı uğruna yıkılmak istenen sıcak mahalle kültürünü mizahla savunur.",
+    "explanation_en": "The film playfully defends warm working-class neighborhoods against real-estate greed.",
+    "imageAsset": "assets/images/questions/trm_101_q18.png",
+    "visualPrompt_en": "Charming modest 1980s Istanbul hillside neighborhood houses with terracotta tile roofs and narrow footpaths, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q19",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki çay bardakları ve tavla masası, Cemal'in Hüsnü'ye racon öğrettiği hangi mekânı simgeler?",
+    "question_en": "These glass teacups and backgammon board symbolize which lively neighborhood hangout?",
+    "options_tr": [
+      "Tren istasyonu",
+      "Lüks otel lobisi",
+      "Mahalle kahvehanesi",
+      "Belediye salonu"
+    ],
+    "options_en": [
+      "Train station",
+      "Luxury hotel lobby",
+      "The neighborhood tea house (Kahvehane)",
+      "City hall"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kahvehane, Hüsnü'nün şöhretinin dilden dile yayıldığı ana buluşma noktasıdır.",
+    "explanation_en": "The local kahvehane is where Hüsnü's legend spreads across the entire district.",
+    "imageAsset": "assets/images/questions/trm_101_q19.png",
+    "visualPrompt_en": "Cozy 1980s Turkish neighborhood tea house table with two glass teacups and an open wooden backgammon board, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q20",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki güneş gözlüğü ve kehribar tespih hangi klasik sinema kalıbını parodileştirir?",
+    "question_en": "These dark sunglasses and amber prayer beads playfully spoof which classic Turkish cinema trope?",
+    "options_tr": [
+      "Sessiz köy ağasını",
+      "Zengin salon jönünü",
+      "Bilge öğretmeni",
+      "Sert bakışlı yenilmez mahalle kabadayısı kalıbını"
+    ],
+    "options_en": [
+      "Silent landlord",
+      "Wealthy parlor heartthrob",
+      "Wise teacher",
+      "The scowling invincible neighborhood kabadayı archetype"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, ürkek Hüsnü'yü en korkulan zorbaların üstüne çıkararak maço kabadayılığı tiye alır.",
+    "explanation_en": "Letting sweet-natured Hüsnü outlast tough thugs hilariously spoofs macho bravado.",
+    "imageAsset": "assets/images/questions/trm_101_q20.png",
+    "visualPrompt_en": "Dark vintage aviator sunglasses, polished amber prayer beads, and a folded white handkerchief on a wooden table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q21",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu gaz verici akıl hocalığı konuşması Hüsnü'yü kabadayı yapmaya çalışan hangi karaktere aittir?",
+    "question_en": "This sly encouraging pep talk belongs to which friend coaching Hüsnü?",
+    "options_tr": [
+      "Cemal",
+      "Malik",
+      "Karamürselli Deli Hamdi",
+      "Hüsniye'nin annesi"
+    ],
+    "options_en": [
+      "Cemal",
+      "Malik",
+      "Karamürselli Deli Hamdi",
+      "Hüsniye's mother"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cemal sürekli cesaret aşılayıp kabadayı tavırları öğreterek olayların fitilini ateşler.",
+    "explanation_en": "Cemal pumps Hüsnü up with tough-guy advice that launches the whole comedy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_101_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s sly encouraging Turkish male studio voice."
+  },
+  {
+    "id": "trm_101_q22",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kaba ve açgözlü tehdit tonlaması mahalleliyi korkutmaya çalışan hangi karaktere aittir?",
+    "question_en": "This greedy bullying threat aimed at residents refusing to sell comes from which character?",
+    "options_tr": [
+      "Cemal",
+      "Müteahhit Malik",
+      "Hüsnü",
+      "Berber"
+    ],
+    "options_en": [
+      "Cemal",
+      "Developer Malik",
+      "Hüsnü",
+      "The barber"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ali Şen'in canlandırdığı Malik, para hırsıyla mahalleyi yıkmak için halkı tehdit eder.",
+    "explanation_en": "Greedy developer Malik threatens the neighborhood to grab their land cheaply.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_101_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s gruff tycoon-style Turkish studio threat voice."
+  },
+  {
+    "id": "trm_101_q23",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yedi Bela Hüsnü'nün senaryosunu kim yazmıştır?",
+    "question_en": "Who wrote the screenplay for Yedi Bela Hüsnü?",
+    "options_tr": [
+      "Umur Bugay",
+      "Sadık Şendil",
+      "Erdoğan Tünaş",
+      "Yavuz Turgul"
+    ],
+    "options_en": [
+      "Umur Bugay",
+      "Sadık Şendil",
+      "Erdoğan Tünaş",
+      "Yavuz Turgul"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Korkusuz Korkak ve Üç Kağıtçı'yı da yazan Erdoğan Tünaş bu senaryoya imza atmıştır.",
+    "explanation_en": "Erdoğan Tünaş, also behind Korkusuz Korkak, wrote Yedi Bela Hüsnü.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q24",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Karamürselli Deli Hamdi'yi canlandıran ve Gardrop Fuat rolüyle de efsaneleşen usta oyuncu kimdir?",
+    "question_en": "Which veteran actor plays Karamürselli Deli Hamdi and also immortalized Gardrop Fuat?",
+    "options_tr": [
+      "Hikmet Taşdemir",
+      "Macit Flordun",
+      "Dinçer Çekmez",
+      "Ünal Gürel"
+    ],
+    "options_en": [
+      "Hikmet Taşdemir",
+      "Macit Flordun",
+      "Dinçer Çekmez",
+      "Ünal Gürel"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ünal Gürel, Natuk Baytan'ın Kemal Sunal filmlerinde unutulmaz kabadayı tiplemelerine hayat vermiştir.",
+    "explanation_en": "Ünal Gürel brought unforgettable cult tough guys to life for Natuk Baytan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q25",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Hüsniye'nin annesi Makbule karakterini hangi usta oyuncu canlandırmıştır?",
+    "question_en": "Which veteran actress portrays Hüsniye's mother, Makbule?",
+    "options_tr": [
+      "Belkıs Dilligil",
+      "Adile Naşit",
+      "Leman Çıdamlı",
+      "Mürüvvet Sim"
+    ],
+    "options_en": [
+      "Belkıs Dilligil",
+      "Adile Naşit",
+      "Leman Çıdamlı",
+      "Mürüvvet Sim"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Usta tiyatro ve sinema sanatçısı Belkıs Dilligil, filmde Makbule'ye hayat vermiştir.",
+    "explanation_en": "Veteran stage and screen actress Belkıs Dilligil portrayed Makbule.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q26",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Malik'i oynayan Ali Şen, beş yıl önce (1977) aynı yönetmen ve Kemal Sunal'la hangi klasikte Hacı Şen'i oynamıştı?",
+    "question_en": "Five years earlier, in which 1977 Natuk Baytan–Kemal Sunal classic had Ali Şen played Hacı Şen?",
+    "options_tr": [
+      "Korkusuz Korkak",
+      "Sakar Şakir",
+      "Tosun Paşa",
+      "Avanak Apti"
+    ],
+    "options_en": [
+      "Korkusuz Korkak",
+      "Sakar Şakir",
+      "Tosun Paşa",
+      "Avanak Apti"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ali Şen, 1977'deki Sakar Şakir'in ardından 1982'de Yedi Bela Hüsnü'de Malik rolüyle aynı ekiple buluşmuştur.",
+    "explanation_en": "Ali Şen reunited with Natuk Baytan and Kemal Sunal five years after Sakar Şakir (1977).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q27",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Karamürselli Deli Hamdi'nin lakabına adını veren Karamürsel ilçesi hangi ilimize bağlıdır?",
+    "question_en": "To which Turkish province does the district of Karamürsel belong?",
+    "options_tr": [
+      "Sakarya",
+      "Bursa",
+      "Kocaeli",
+      "Yalova"
+    ],
+    "options_en": [
+      "Sakarya",
+      "Bursa",
+      "Kocaeli",
+      "Yalova"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İzmit Körfezi'nin güney kıyısındaki Karamürsel ilçesi Kocaeli iline bağlıdır.",
+    "explanation_en": "Karamürsel sits on the southern shore of the Gulf of İzmit in Kocaeli province.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q28",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cemal'i oynayan Şevket Altuğ ertesi yıl (1983) aynı ekiple hangi sevilen komedide buluşmuştur?",
+    "question_en": "The next year (1983), in which Natuk Baytan–Kemal Sunal comedy did Şevket Altuğ co-star again?",
+    "options_tr": [
+      "Şabanoğlu Şaban",
+      "Sakar Şakir",
+      "Korkusuz Korkak",
+      "Tokatçı"
+    ],
+    "options_en": [
+      "Şabanoğlu Şaban",
+      "Sakar Şakir",
+      "Korkusuz Korkak",
+      "Tokatçı"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Şevket Altuğ, Yedi Bela Hüsnü'den bir yıl sonra 1983 yapımı Tokatçı'da da Kemal Sunal'ın yol arkadaşı olmuştur.",
+    "explanation_en": "Right after Yedi Bela Hüsnü (1982), Şevket Altuğ co-starred in 1983's Tokatçı.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q29",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bahçeli ev ve yükselen beton proje zıtlığı 1980'ler İstanbul'unda hangi gerilimi anlatır?",
+    "question_en": "This contrast of a humble cottage against towering concrete blueprints reflects which early-1980s tension?",
+    "options_tr": [
+      "Müteahhitlerin eski mahalleleri yıkıp apartman rantı elde etme hırsını",
+      "Köprü yapımını",
+      "Surların onarımını",
+      "Fabrika taşınmasını"
+    ],
+    "options_en": [
+      "Greedy developers replacing modest cottages with high-profit apartment blocks",
+      "Bridge building",
+      "Wall restoration",
+      "Factory relocation"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Malik'in arsa hırsı, 1980'ler İstanbul'undaki rant ve mahalle dayanışması çatışmasını yansıtır.",
+    "explanation_en": "Malik's land grab channels 1980s Istanbul's clash between tight-knit locals and developers.",
+    "imageAsset": "assets/images/questions/trm_101_q29.png",
+    "visualPrompt_en": "Warm terracotta-roofed cottage with blooming garden contrasted with gray apartment building blueprints rising behind it, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q30",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eski sinema makaraları ve kırmızı gül eşliğinde Hüsnü'nün komik yürüyüş temposu hangi alt türü öne çıkarır?",
+    "question_en": "These vintage film reels and comedy props highlight which vibrant subgenre of early-1980s Turkish cinema?",
+    "options_tr": [
+      "Karanlık korku sinemasını",
+      "Yüksek tempolu mahalle-kabadayı parodisi komedisini",
+      "Sessiz köy belgeselini",
+      "Tarihi saray dramını"
+    ],
+    "options_en": [
+      "Dark horror cinema",
+      "High-energy neighborhood tough-guy parody comedy",
+      "Silent village documentary",
+      "Historical palace drama"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Natuk Baytan ve Kemal Sunal ortaklığı, mahalle-kabadayı parodilerinin altın çağını temsil eder.",
+    "explanation_en": "Natuk Baytan and Kemal Sunal forged early-1980s Turkey's finest tough-guy spoof comedies.",
+    "imageAsset": "assets/images/questions/trm_101_q30.png",
+    "visualPrompt_en": "Two gleaming vintage 1980s cinema film reels resting beside a dark fedora hat and a red rose on a desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q31",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli, ritmik 1980'ler yürüyüş melodisiyle birlikte 1982 yılında Kemal Sunal hangi diğer hit komedide başrol oynamıştır?",
+    "question_en": "Alongside Yedi Bela Hüsnü in 1982, in which Kartal Tibet hit comedy did Kemal Sunal star that same year?",
+    "options_tr": [
+      "Süt Kardeşler",
+      "Tosun Paşa",
+      "Doktor Civanım",
+      "Kapıcılar Kralı"
+    ],
+    "options_en": [
+      "Süt Kardeşler",
+      "Tosun Paşa",
+      "Doktor Civanım",
+      "Kapıcılar Kralı"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kemal Sunal 1982'de hem Yedi Bela Hüsnü hem de Doktor Civanım ile gişede büyük başarı kazanmıştır.",
+    "explanation_en": "In 1982, Kemal Sunal starred in both Yedi Bela Hüsnü and Doktor Civanım.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_101_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s cheeky 1980s Turkish comedy bassline and brass swagger groove."
+  },
+  {
+    "id": "trm_101_q32",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu acemi ama komik kalınlaştırılmış ses tonu kimin zoraki 'racon kesme' çabasına aittir?",
+    "question_en": "This hilariously awkward attempt at talking tough belongs to which character trying to impress Hüsniye?",
+    "options_tr": [
+      "Cemal",
+      "Karamürselli Deli Hamdi",
+      "Malik",
+      "Hüsnü"
+    ],
+    "options_en": [
+      "Cemal",
+      "Karamürselli Deli Hamdi",
+      "Malik",
+      "Hüsnü"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Karıncayı incitemeyen Hüsnü'nün sesini kalınlaştırmaya çalışması filmin en tatlı mizahıdır.",
+    "explanation_en": "Sweet-natured Hüsnü deepening his voice to sound scary provides endless laughs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_101_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s awkwardly forced deep male studio voice cracking nervously."
+  },
+  {
+    "id": "trm_101_q33",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Hüsniye'yi oynayan Oya Aydoğan, 1978'de Münir Özkul, Adile Naşit ve Şener Şen ile hangi Arzu Film klasiğinde Zeynep'i oynamıştı?",
+    "question_en": "Four years earlier, in which iconic 1978 Arzu Film classic had Oya Aydoğan played daughter Zeynep?",
+    "options_tr": [
+      "Neşeli Günler",
+      "Bizim Aile",
+      "Gülen Gözler",
+      "Aile Şerefi"
+    ],
+    "options_en": [
+      "Neşeli Günler",
+      "Bizim Aile",
+      "Gülen Gözler",
+      "Aile Şerefi"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Oya Aydoğan, 1978'deki unutulmaz Neşeli Günler'de Zeynep karakterini canlandırmıştır.",
+    "explanation_en": "Oya Aydoğan portrayed Zeynep in the beloved 1978 classic Neşeli Günler.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q34",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Ünal Gürel, Gardrop Fuat ve Karamürselli Deli Hamdi'nin ardından 1983 yapımı Tokatçı'da hangi kült lakaplı karakterle üçlemeyi tamamlamıştır?",
+    "question_en": "After Gardrop Fuat and Deli Hamdi, under what iconic nickname did Ünal Gürel complete his trio in 1983's Tokatçı?",
+    "options_tr": [
+      "Gaddar Kerim",
+      "Karbonat Erol",
+      "Sakar Şakir",
+      "Küpeli"
+    ],
+    "options_en": [
+      "Gaddar Kerim",
+      "Karbonat Erol",
+      "Sakar Şakir",
+      "Küpeli"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ünal Gürel, Gardrop Fuat, Karamürselli Deli Hamdi ve Karbonat Erol ile unutulmaz bir kült üçlü yaratmıştır.",
+    "explanation_en": "Ünal Gürel completed his cult villain trio as Karbonat Erol in 1983's Tokatçı.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q35",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Kemal Sunal ve Oya Aydoğan 1978'de Osman F. Seden'in yönettiği hangi reklam parodisinde ilk kez buluşmuştu?",
+    "question_en": "In which 1978 advertising-satire comedy directed by Osman F. Seden had Kemal Sunal and Oya Aydoğan previously co-starred?",
+    "options_tr": [
+      "Kibar Feyzo",
+      "Çöpçüler Kralı",
+      "Yüz Numaralı Adam",
+      "Kapıcılar Kralı"
+    ],
+    "options_en": [
+      "Kibar Feyzo",
+      "Çöpçüler Kralı",
+      "Yüz Numaralı Adam",
+      "Kapıcılar Kralı"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İkili 1978'deki Yüz Numaralı Adam'ın ardından 1982'de Yedi Bela Hüsnü'de tekrar bir araya gelmiştir.",
+    "explanation_en": "The duo had previously paired up in 1978's Yüz Numaralı Adam.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q36",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Şevket Altuğ, 1990'larda Çengelköy'de geçen hangi efsane Türk dizisinde 'Fiko' rolüyle başrol oynamıştır?",
+    "question_en": "Şevket Altuğ (Cemal) later starred as 'Fiko' in which legendary 1990s Turkish TV series set in Çengelköy?",
+    "options_tr": [
+      "İkinci Bahar",
+      "Bizimkiler",
+      "Mahallenin Muhtarları",
+      "Süper Baba"
+    ],
+    "options_en": [
+      "İkinci Bahar",
+      "Bizimkiler",
+      "Mahallenin Muhtarları",
+      "Süper Baba"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Şevket Altuğ 1993–1997 yılları arasında Süper Baba'daki Fiko rolüyle televizyon efsanesi olmuştur.",
+    "explanation_en": "Şevket Altuğ became a 1990s TV icon starring as Fiko in Süper Baba.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q37",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yönetmen Natuk Baytan, Kemal Sunal ile 1976–1984 ortaklığını 1984'te hangi ünlü at yarışı komedisiyle taçlandırmıştır?",
+    "question_en": "With which 1984 horse-racing comedy did Natuk Baytan crown his iconic 1976–1984 run with Kemal Sunal?",
+    "options_tr": [
+      "Atla Gel Şaban",
+      "Sakar Şakir",
+      "Korkusuz Korkak",
+      "Avanak Apti"
+    ],
+    "options_en": [
+      "Atla Gel Şaban",
+      "Sakar Şakir",
+      "Korkusuz Korkak",
+      "Avanak Apti"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Natuk Baytan ve Kemal Sunal, 1984 yapımı Atla Gel Şaban ile altın dönemlerini taçlandırmıştır.",
+    "explanation_en": "They crowned their beloved partnership with the 1984 classic Atla Gel Şaban.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q38",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görselde işaretlenen Karamürsel ilçesi hangi körfezin güney kıyısında yer almaktadır?",
+    "question_en": "On the southern shore of which gulf does Karamürsel (marked on the map) lie?",
+    "options_tr": [
+      "Edremit Körfezi",
+      "İzmit Körfezi",
+      "Saros Körfezi",
+      "İzmir Körfezi"
+    ],
+    "options_en": [
+      "Gulf of Edremit",
+      "Gulf of İzmit",
+      "Gulf of Saros",
+      "Gulf of İzmir"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kocaeli'ye bağlı Karamürsel, doğu Marmara'daki İzmit Körfezi'nin güney kıyısındadır.",
+    "explanation_en": "Karamürsel sits along the southern shore of the Gulf of İzmit in Kocaeli province.",
+    "imageAsset": "assets/images/questions/trm_101_q38.png",
+    "visualPrompt_en": "Flat vector map silhouette of the eastern Marmara Sea and Gulf of İzmit inlet with a purple pin on the southern shore, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_101_q39",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1980'ler aksiyon-komedi bas yürüyüşü hangi 1976 Kemal Sunal temasıyla aynı çizgide ilerler?",
+    "question_en": "This retro action-comedy groove continues which beloved Kemal Sunal theme launched in 1976's Sahte Kabadayı?",
+    "options_tr": [
+      "Okuldan kaçan öğrenciler",
+      "Hafıza kaybı yaşayan iş insanı",
+      "Saf bir adamın yanlışlıkla korkulan kabadayı sanılıp zorbaları alt etmesi",
+      "Define arayan köylüler"
+    ],
+    "options_en": [
+      "Students skipping school",
+      "An amnesiac tycoon",
+      "A harmless underdog mistaken for a feared gangster who defeats real bullies",
+      "Treasure-hunting villagers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sahte Kabadayı, Korkusuz Korkak ve Yedi Bela Hüsnü aynı sevilen parodi çizgisinin parçalarıdır.",
+    "explanation_en": "Alongside Sahte Kabadayı and Korkusuz Korkak, it completes a beloved underdog-spoof trio.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_101_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s retro 1980s action-comedy electric bass and brass break."
+  },
+  {
+    "id": "trm_101_q40",
+    "showId": "trm_101",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "action"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu eski 35mm sinema projektörü tıkırtısı, 1982 yılının hangi sinematik dönemini simgeler?",
+    "question_en": "This vintage 35mm projector click evokes the golden era of which Turkish cinema wave?",
+    "options_tr": [
+      "1940'lar sessiz kısa filmler",
+      "1950'ler savaş belgeselleri",
+      "2020'ler bilim kurgu filmleri",
+      "1980'ler başı halk komedisi ve Yeşilçam parodi dönemi"
+    ],
+    "options_en": [
+      "1940s silent shorts",
+      "1950s war documentaries",
+      "2020s sci-fi blockbusters",
+      "Early-1980s Turkish folk comedy and Yeşilçam parody wave"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yedi Bela Hüsnü, Yeşilçam'ın 1980'ler başındaki unutulmaz mahalle komedileri arasında özel bir yer tutar.",
+    "explanation_en": "Yedi Bela Hüsnü stands tall among early-1980s Yeşilçam's enduring neighborhood comedies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_101_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s vintage 35mm film projector reel clicking sound effect."
+  }
+]

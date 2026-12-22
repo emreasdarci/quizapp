@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "movie_004_q01",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminde Oskar Schindler karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor portrayed the character Oskar Schindler in Schindler's List?",
+    "options_tr": [
+      "Liam Neeson",
+      "Ralph Fiennes",
+      "Ben Kingsley",
+      "Steven Spielberg"
+    ],
+    "options_en": [
+      "Liam Neeson",
+      "Ralph Fiennes",
+      "Ben Kingsley",
+      "Steven Spielberg"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmde Oskar Schindler karakterini Liam Neeson canlandırmıştır.",
+    "explanation_en": "Liam Neeson portrayed the character Oskar Schindler in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q02",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminin yönetmeni kimdir?",
+    "question_en": "Who is the director of Schindler's List?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "Stanley Kubrick",
+      "Francis Ford Coppola"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "Stanley Kubrick",
+      "Francis Ford Coppola"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 1993 yılında Steven Spielberg tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Steven Spielberg in 1993.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q03",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi hangi yıl vizyona giren bir ABD yapımıdır?",
+    "question_en": "In which year was the American film Schindler's List released?",
+    "options_tr": [
+      "1990",
+      "1995",
+      "1993",
+      "1998"
+    ],
+    "options_en": [
+      "1990",
+      "1995",
+      "1993",
+      "1998"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Schindler'in Listesi, 1993 yapımı bir ABD filmidir.",
+    "explanation_en": "Schindler's List is a 1993 American film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q04",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Schindler'in Yahudi muhasebecisi Itzhak Stern karakterini hangi oyuncu oynamıştır?",
+    "question_en": "Which actor played Schindler's Jewish accountant, Itzhak Stern?",
+    "options_tr": [
+      "Harrison Ford",
+      "Liam Neeson",
+      "Ralph Fiennes",
+      "Ben Kingsley"
+    ],
+    "options_en": [
+      "Harrison Ford",
+      "Liam Neeson",
+      "Ralph Fiennes",
+      "Ben Kingsley"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Oskar Schindler'in muhasebecisi Itzhak Stern rolünü Ben Kingsley canlandırmıştır.",
+    "explanation_en": "Ben Kingsley portrayed Oskar Schindler's accountant, Itzhak Stern.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q05",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filmi hangi tarihi romana dayanmaktadır?",
+    "question_en": "On which historical novel is Schindler's List based?",
+    "options_tr": [
+      "Schindler's Ark",
+      "The Diary of a Young Girl",
+      "The Pianist",
+      "Sophie's Choice"
+    ],
+    "options_en": [
+      "Schindler's Ark",
+      "The Diary of a Young Girl",
+      "The Pianist",
+      "Sophie's Choice"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Thomas Keneally'nin 1982 tarihli Schindler's Ark adlı tarihsel romanına dayanmaktadır.",
+    "explanation_en": "The film is based on Thomas Keneally's 1982 historical novel Schindler's Ark.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q06",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde SS subayı Amon Göth karakterini kim canlandırmıştır?",
+    "question_en": "Who portrayed the SS officer Amon Göth in the film?",
+    "options_tr": [
+      "Liam Neeson",
+      "Ralph Fiennes",
+      "Ben Kingsley",
+      "Steven Spielberg"
+    ],
+    "options_en": [
+      "Liam Neeson",
+      "Ralph Fiennes",
+      "Ben Kingsley",
+      "Steven Spielberg"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "SS subayı Amon Göth karakterini Ralph Fiennes oynamıştır.",
+    "explanation_en": "Ralph Fiennes played the SS officer Amon Göth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q07",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Schindler'in Listesi filminde Oskar Schindler'in fabrikası hangi şehirde bulunmaktadır?",
+    "question_en": "In which city is Oskar Schindler's factory located in Schindler's List?",
+    "options_tr": [
+      "Berlin",
+      "Varşova",
+      "Kraków",
+      "Prag"
+    ],
+    "options_en": [
+      "Berlin",
+      "Warsaw",
+      "Kraków",
+      "Prague"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmdeki olaylar ve ana çekimler Polonya'nın Kraków şehrinde geçmiştir.",
+    "explanation_en": "The events and principal photography took place in Kraków, Poland.",
+    "imageAsset": "assets/images/questions/movie_004_q07.png",
+    "visualPrompt_en": "clean studio illustration, no text, industrial factory building exterior in Poland during the 1940s",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q08",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Steven Spielberg bu filmin genel görsel tarzı için hangi renk tercihini yapmıştır?",
+    "question_en": "Which color choice did Steven Spielberg make for the general visual style of this film?",
+    "options_tr": [
+      "Mavi odaklı palet",
+      "Canlı renkler",
+      "Sepya tonları",
+      "Siyah beyaz"
+    ],
+    "options_en": [
+      "Blue-focused palette",
+      "Vibrant colors",
+      "Sepia tones",
+      "Black and white"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Steven Spielberg, belgesel havası yaratmak amacıyla filmi siyah beyaz çekmiştir.",
+    "explanation_en": "Steven Spielberg shot the film in black and white to approach it like a documentary.",
+    "imageAsset": "assets/images/questions/movie_004_q08.png",
+    "visualPrompt_en": "clean studio illustration, no text, vintage film slate representing black and white cinematography",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q09",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Schindler'in Listesi filmindeki olaylar hangi tarihi dönemde geçmektedir?",
+    "question_en": "During which historical period do the events of Schindler's List take place?",
+    "options_tr": [
+      "II. Dünya Savaşı",
+      "I. Dünya Savaşı",
+      "Soğuk Savaş",
+      "Napolyon Savaşları"
+    ],
+    "options_en": [
+      "World War II",
+      "World War I",
+      "Cold War",
+      "Napoleonic Wars"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, II. Dünya Savaşı sırasında Nazi Almanyası'nın soykırım dönemini konu almaktadır.",
+    "explanation_en": "The film focuses on the Holocaust during World War II under Nazi Germany.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_004_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free dramatic orchestral violin stinger reflecting a historical war drama mood."
+  },
+  {
+    "id": "movie_004_q10",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Filmde Oskar Schindler'in kurtardığı insanların genel tanımı nedir?",
+    "question_en": "What is the general term for the people saved by Oskar Schindler in the film?",
+    "options_tr": [
+      "Polonyalı askerler",
+      "Schindlerjuden (Schindler Yahudileri)",
+      "Alman mülteciler",
+      "Fabrika işçileri birliği"
+    ],
+    "options_en": [
+      "Polish soldiers",
+      "Schindlerjuden (Schindler Jews)",
+      "German refugees",
+      "Factory workers union"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Oskar Schindler'in fabrikasında çalıştırarak kurtardığı kişiler Schindlerjuden olarak anılmaktadır.",
+    "explanation_en": "The refugees saved by Oskar Schindler by employing them in his factories are known as the Schindlerjuden.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_004_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free emotional cinematic theme music snippet."
+  },
+  {
+    "id": "movie_004_q11",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminin senaryosu kime aittir?",
+    "question_en": "Who wrote the screenplay for Schindler's List?",
+    "options_tr": [
+      "Steven Spielberg",
+      "Thomas Keneally",
+      "Steven Zaillian",
+      "Poldek Pfefferberg"
+    ],
+    "options_en": [
+      "Steven Spielberg",
+      "Thomas Keneally",
+      "Steven Zaillian",
+      "Poldek Pfefferberg"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Thomas Keneally'nin romanına dayanmakta olup senaryosu Steven Zaillian tarafından yazılmıştır.",
+    "explanation_en": "The film is based on Thomas Keneally's novel and was written by Steven Zaillian.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q12",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Oskar Schindler rolünü canlandıran başrol oyuncusu kimdir?",
+    "question_en": "Who is the lead actor that portrayed the role of Oskar Schindler in the film?",
+    "options_tr": [
+      "Harrison Ford",
+      "Ralph Fiennes",
+      "Ben Kingsley",
+      "Liam Neeson"
+    ],
+    "options_en": [
+      "Harrison Ford",
+      "Ralph Fiennes",
+      "Ben Kingsley",
+      "Liam Neeson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Schindler'in Listesi filminde Oskar Schindler karakterini Liam Neeson canlandırmıştır.",
+    "explanation_en": "Liam Neeson starred as Oskar Schindler in Schindler's List.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q13",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminin yapımında temel çekimler hangi ülkede gerçekleştirilmiştir?",
+    "question_en": "In which country did principal photography for Schindler's List take place?",
+    "options_tr": [
+      "Polonya",
+      "Almanya",
+      "Çek Cumhuriyeti",
+      "Macaristan"
+    ],
+    "options_en": [
+      "Poland",
+      "Germany",
+      "Czech Republic",
+      "Hungary"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Polonya'nın Kraków şehrinde 72 gün süren çekimlerle gerçekleştirilmiştir.",
+    "explanation_en": "Principal photography took place in Kraków, Poland, over 72 days.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q14",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminin geliştirilmesine öncülük eden ve hikayenin anlatılmasını yaşam misyonu haline getiren Schindlerjuden üyesi kimdir?",
+    "question_en": "Which Schindler Jew made it his life's mission to tell Schindler's story and proposed ideas for the film?",
+    "options_tr": [
+      "Itzhak Stern",
+      "Poldek Pfefferberg",
+      "Sidney Sheinberg",
+      "Thomas Keneally"
+    ],
+    "options_en": [
+      "Itzhak Stern",
+      "Poldek Pfefferberg",
+      "Sidney Sheinberg",
+      "Thomas Keneally"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Schindlerjuden'den biri olan Poldek Pfefferberg, Oskar Schindler'in hikayesini anlatmayı hayatının misyonu haline getirmiştir.",
+    "explanation_en": "Poldek Pfefferberg, one of the Schindlerjuden, made it his life's mission to tell Schindler's story.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q15",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Universal Pictures'ın romanın haklarını satın almasını ve Steven Spielberg'e kitap incelemesini gönderen yönetici kimdir?",
+    "question_en": "Which executive sent Steven Spielberg a book review of the novel, leading Universal Pictures to buy the rights?",
+    "options_tr": [
+      "Poldek Pfefferberg",
+      "Steven Zaillian",
+      "Sidney Sheinberg",
+      "Thomas Keneally"
+    ],
+    "options_en": [
+      "Poldek Pfefferberg",
+      "Steven Zaillian",
+      "Sidney Sheinberg",
+      "Thomas Keneally"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yönetici Sidney Sheinberg, romana ait bir kitap incelemesini Steven Spielberg'e göndererek onun ilgisini çekmiştir.",
+    "explanation_en": "Executive Sidney Sheinberg sent Spielberg a book review of the novel, sparking his interest in the project.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q16",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Amerikan Film Enstitüsü'nün (AFI) güncel listesinde Schindler'in Listesi kaçıncı sırada yer almaktadır?",
+    "question_en": "What is the ranking of Schindler's List on the American Film Institute's current list?",
+    "options_tr": [
+      "25. sırada",
+      "1. sırada",
+      "5. sırada",
+      "9. sırada"
+    ],
+    "options_en": [
+      "25th place",
+      "1st place",
+      "5th place",
+      "9th place"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Amerikan Film Enstitüsü'nün güncel listesinde film 9. sırada yer almaktadır.",
+    "explanation_en": "The film ranks 9th on the American Film Institute's current list.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q17",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filmi gişede toplam ne kadar hasılat elde etmiştir?",
+    "question_en": "How much total box office revenue did Schindler's List generate?",
+    "options_tr": [
+      "321 milyon dolar",
+      "150 milyon dolar",
+      "500 milyon dolar",
+      "95 milyon dolar"
+    ],
+    "options_en": [
+      "321 million dollars",
+      "150 million dollars",
+      "500 million dollars",
+      "95 million dollars"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film dünya genelinde 321 milyon dolar gişe hasılatı elde etmiştir.",
+    "explanation_en": "The film grossed 321 million dollars worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q18",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Schindler'in Listesi filminin yönetmeni Steven Spielberg, yapımın görsel yaklaşımını hangi tarza benzeterek yaklaşmıştır?",
+    "question_en": "Director Steven Spielberg approached the visual style of Schindler's List closely resembling which medium?",
+    "options_tr": [
+      "Müzikal",
+      "Belgesel",
+      "Animasyon",
+      "Sessiz film"
+    ],
+    "options_en": [
+      "Musical",
+      "Documentary",
+      "Animation",
+      "Silent film"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Steven Spielberg, filmi siyah-beyaz çekmiş ve yapımına bir belgesel gibi yaklaşmıştır.",
+    "explanation_en": "Spielberg shot the film in black and white and approached it as a documentary.",
+    "imageAsset": "assets/images/questions/movie_004_q18.png",
+    "visualPrompt_en": "A vintage 1940s typewriter on a wooden desk with stacks of documents, cinematic lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q19",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Filmde kurtarılan insanların ait olduğu grubun temel tanımı aşağıdakilerden hangisidir?",
+    "question_en": "What is the primary description of the group of people saved in the film?",
+    "options_tr": [
+      "Alman işçiler",
+      "Fransız direnişçiler",
+      "Polonya Yahudileri",
+      "Rus askerleri"
+    ],
+    "options_en": [
+      "German workers",
+      "French resistance fighters",
+      "Polish Jews",
+      "Russian soldiers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, binin üzerinde Polonya Yahudisinin Nazilerin soykırımından kurtarılmasını konu almaktadır.",
+    "explanation_en": "The film focuses on saving more than a thousand Polish-Jewish refugees from the Holocaust.",
+    "imageAsset": "assets/images/questions/movie_004_q19.png",
+    "visualPrompt_en": "An industrial factory cogwheel made of iron with a warm sepia tone, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q20",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Oskar Schindler'in Almanya'dan iş kurmak amacıyla geldiği ülke/yer neresidir?",
+    "question_en": "Where did Oskar Schindler arrive to establish a business?",
+    "options_tr": [
+      "İtalya",
+      "Fransa",
+      "İngiltere",
+      "Almanya'dan gelerek iş kurmuştur (Nazi Almanyası işgali altındaki Polonya)"
+    ],
+    "options_en": [
+      "Italy",
+      "France",
+      "England",
+      "He arrived from Germany to start a business"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmde Oskar Schindler Almanya'dan iş kurmak amacıyla gelir.",
+    "explanation_en": "The film follows Oskar Schindler coming to start a business from Germany.",
+    "imageAsset": "assets/images/questions/movie_004_q20.png",
+    "visualPrompt_en": "A classic businessman fountain pen resting on parchment paper, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q21",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Filmde Oskar Schindler'in yardımcılığını yapan Yahudi muhasebeci kimdir?",
+    "question_en": "Who is the Jewish accountant working as Oskar Schindler's assistant in the film?",
+    "options_tr": [
+      "Itzhak Stern",
+      "Amon Göth",
+      "Poldek Pfefferberg",
+      "Thomas Keneally"
+    ],
+    "options_en": [
+      "Itzhak Stern",
+      "Amon Göth",
+      "Poldek Pfefferberg",
+      "Thomas Keneally"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Oskar Schindler'in Yahudi yardımcısı ve muhasebecisi Itzhak Stern'dir (Ben Kingsley tarafından canlandırılmıştır).",
+    "explanation_en": "Oskar Schindler's Jewish assistant and accountant is Itzhak Stern, portrayed by Ben Kingsley.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_004_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free vintage typewriter clicking sounds ending with a subtle bell chime."
+  },
+  {
+    "id": "movie_004_q22",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Schindler'in Listesi filminde SS subayı Amon Göth karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor portrayed the SS officer Amon Göth in Schindler's List?",
+    "options_tr": [
+      "Liam Neeson",
+      "Ralph Fiennes",
+      "Ben Kingsley",
+      "Steven Spielberg"
+    ],
+    "options_en": [
+      "Liam Neeson",
+      "Ralph Fiennes",
+      "Ben Kingsley",
+      "Steven Spielberg"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmde SS subayı Amon Göth karakterini Ralph Fiennes oynamıştır.",
+    "explanation_en": "Ralph Fiennes portrayed SS officer Amon Göth in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_004_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free short dramatic orchestral string swell suited for a historical drama cue."
+  },
+  {
+    "id": "movie_004_q23",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminin senaryosunu kaleme alan yazar kimdir?",
+    "question_en": "Who wrote the screenplay for Schindler's List?",
+    "options_tr": [
+      "Steven Spielberg",
+      "Thomas Keneally",
+      "Steven Zaillian",
+      "Poldek Pfefferberg"
+    ],
+    "options_en": [
+      "Steven Spielberg",
+      "Thomas Keneally",
+      "Steven Zaillian",
+      "Poldek Pfefferberg"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Schindler'in Listesi filminin senaryosu Steven Zaillian tarafından yazılmıştır.",
+    "explanation_en": "The screenplay for Schindler's List was written by Steven Zaillian.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q24",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminin temenosunu oluşturan romanın yazarı kimdir?",
+    "question_en": "Who is the author of the novel on which Schindler's List is based?",
+    "options_tr": [
+      "Poldek Pfefferberg",
+      "Steven Zaillian",
+      "Sidney Sheinberg",
+      "Thomas Keneally"
+    ],
+    "options_en": [
+      "Poldek Pfefferberg",
+      "Steven Zaillian",
+      "Sidney Sheinberg",
+      "Thomas Keneally"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Thomas Keneally'nin 1982 tarihli tarihi romanı Schindler's Ark'a dayanmaktadır.",
+    "explanation_en": "The film is based on Thomas Keneally's 1982 historical novel Schindler's Ark.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q25",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminin ana çekimleri hangi ülkede gerçekleştirilmiştir?",
+    "question_en": "In which country did principal photography for Schindler's List take place?",
+    "options_tr": [
+      "Polonya",
+      "Almanya",
+      "Amerika Birleşik Devletleri",
+      "Avusturya"
+    ],
+    "options_en": [
+      "Poland",
+      "Germany",
+      "United States",
+      "Austria"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Polonya'nın Kraków şehrinde ve çevresinde 72 gün süren çekimlerle gerçekleştirilmiştir.",
+    "explanation_en": "Principal photography for the film took place in Kraków, Poland, over 72 days.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q26",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Schindler'in hikayesinin anlatılmasını yaşam misyonu haline getiren Schindlerjuden üyesi kimdir?",
+    "question_en": "Which Schindlerjuden member made it his life's mission to tell Schindler's story?",
+    "options_tr": [
+      "Itzhak Stern",
+      "Poldek Pfefferberg",
+      "Sidney Sheinberg",
+      "Thomas Keneally"
+    ],
+    "options_en": [
+      "Itzhak Stern",
+      "Poldek Pfefferberg",
+      "Sidney Sheinberg",
+      "Thomas Keneally"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Schindlerjuden üyelerinden Poldek Pfefferberg, Oskar Schindler'in hikayesini dünyaya anlatmayı yaşam misyonu edinmiştir.",
+    "explanation_en": "Poldek Pfefferberg, one of the Schindlerjuden, made it his life's mission to tell Schindler's story.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q27",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Universal Pictures'ın romanın haklarını almasını sağlayarak incelemeyi Steven Spielberg'e gönderen yönetici kimdir?",
+    "question_en": "Which executive sent Steven Spielberg the book review that led Universal Pictures to buy the novel's rights?",
+    "options_tr": [
+      "Steven Zaillian",
+      "Thomas Keneally",
+      "Sidney Sheinberg",
+      "Poldek Pfefferberg"
+    ],
+    "options_en": [
+      "Steven Zaillian",
+      "Thomas Keneally",
+      "Sidney Sheinberg",
+      "Poldek Pfefferberg"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yönetici Sidney Sheinberg, kitabın bir incelemesini Spielberg'e göndererek projeyle ilgilenmesini sağlamıştır.",
+    "explanation_en": "Executive Sidney Sheinberg sent Steven Spielberg a book review of the novel, sparking his interest.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q28",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film, 2004 yılında Kongre Kütüphanesi tarafından hangi arşivde muhafaza edilmek üzere seçilmiştir?",
+    "question_en": "In 2004, the film was selected by the Library of Congress for preservation in which archive?",
+    "options_tr": [
+      "Ulusal Modern Sanat Müzesi",
+      "Smithsonian Enstitüsü Arşivi",
+      "Kongre Kütüphanesi Ulusal Ses Arşivi",
+      "ABD Ulusal Film Arşivi"
+    ],
+    "options_en": [
+      "National Museum of Modern Art",
+      "Smithsonian Institution Archives",
+      "Library of Congress National Audio Archive",
+      "United States National Film Registry"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Schindler'in Listesi, 2004 yılında Kongre Kütüphanesi tarafından kültürel, tarihi ve estetik olarak önemli bulunarak ABD Ulusal Film Arşivi'nde muhafaza edilmesine karar verilmiştir.",
+    "explanation_en": "Schindler's List was chosen in 2004 by the Library of Congress for preservation in the United States National Film Registry as being culturally, historically, or aesthetically significant.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q29",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Steven Spielberg, filmin görsel yaklaşımını hangi tür yapıtlara benzer şekilde ele almıştır?",
+    "question_en": "To which type of production style did Steven Spielberg approach the visual style of the film?",
+    "options_tr": [
+      "Belgesel",
+      "Epik Müzikal",
+      "Kara Film",
+      "Sessiz Sinema"
+    ],
+    "options_en": [
+      "Documentary",
+      "Epic Musical",
+      "Film Noir",
+      "Silent Cinema"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Steven Spielberg filmi çekerken görsel yaklaşımı bir belgesel tarzına benzeterek ele almıştır.",
+    "explanation_en": "Steven Spielberg approached the visual style of the film much like a documentary.",
+    "imageAsset": "https://images.unsplash.com/photo-1485846234645-a62644f84728",
+    "visualPrompt_en": "Vintage motion picture camera in a dark studio, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q30",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Steven Spielberg, Schindler'in Listesi filminin genel çekimlerinde hangi renk tercihini yapmıştır?",
+    "question_en": "What color choice did Steven Spielberg use for the general cinematography of Schindler's List?",
+    "options_tr": [
+      "Sepya tonları",
+      "Siyah beyaz",
+      "Canlı renkler",
+      "Monokrom mavi"
+    ],
+    "options_en": [
+      "Sepia tones",
+      "Black and white",
+      "Vibrant technicolor",
+      "Monochrome blue"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yönetmen Steven Spielberg filmin büyük bölümünü siyah beyaz olarak çekmiştir.",
+    "explanation_en": "Director Steven Spielberg shot the film primarily in black and white.",
+    "imageAsset": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5",
+    "visualPrompt_en": "Monochrome old vintage film reel and clapperboard, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q31",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Schindler'in Listesi filminde Oskar Schindler'in fabrikasında kurtarılan insanların genel tanımı nedir?",
+    "question_en": "What is the general term for the people saved by Oskar Schindler in his factories?",
+    "options_tr": [
+      "Varşova Direnişçileri",
+      "Getto Muhafızları",
+      "Schindler Yahudileri (Schindlerjuden)",
+      "Kraków İşçileri"
+    ],
+    "options_en": [
+      "Warsaw Resisters",
+      "Ghetto Guards",
+      "Schindler Jews (Schindlerjuden)",
+      "Kraków Workers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Oskar Schindler tarafından kurtarılan mülteciler Schindler Yahudileri (Schindlerjuden) olarak anılmaktadır.",
+    "explanation_en": "The refugees saved by Oskar Schindler are collectively known as the Schindler Jews (Schindlerjuden).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "https://actions.google.com/sounds/v1/ambiences/office_ambient.ogg",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty free workplace ambience representing factory work."
+  },
+  {
+    "id": "movie_004_q32",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Schindler'in Listesi filminde Oskar Schindler'in kurtardığı insanlar çoğunlukla hangi kökene sahiptir?",
+    "question_en": "What is the primary background of the refugees saved by Oskar Schindler?",
+    "options_tr": [
+      "Avusturyalı İş insanları",
+      "Alman Askerleri",
+      "Fransız Mülteciler",
+      "Polonya Yahudileri"
+    ],
+    "options_en": [
+      "Austrian businessmen",
+      "German soldiers",
+      "French refugees",
+      "Polish-Jewish refugees"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Oskar Schindler'in çoğunlukla Polonya Yahudisi mültecileri kurtarmasını konu alır.",
+    "explanation_en": "The film follows Oskar Schindler saving mostly Polish–Jewish refugees from the Holocaust.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "https://actions.google.com/sounds/v1/ambiences/industrial_factory_machinery.ogg",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty free industrial factory ambience representing historical manufacturing."
+  },
+  {
+    "id": "movie_004_q33",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminde Schindlerjuden (Schindler Yahudileri) fikrinin sinemaya aktarılması düşüncesi ilk olarak hangi yıl ortaya atılmıştır?",
+    "question_en": "In what year were ideas for a film about the Schindlerjuden first proposed?",
+    "options_tr": [
+      "1963",
+      "1975",
+      "1982",
+      "1993"
+    ],
+    "options_en": [
+      "1963",
+      "1975",
+      "1982",
+      "1993"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Schindlerjuden hakkında bir film yapılmasına dair fikirler ilk olarak 1963 yılında ortaya atılmıştır.",
+    "explanation_en": "Ideas for a film about the Schindlerjuden were proposed as early as 1963.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q34",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminde ana çekimler Polonya'nın hangi şehrinde gerçekleştirilmiştir?",
+    "question_en": "In which city of Poland did principal photography for Schindler's List take place?",
+    "options_tr": [
+      "Varşova",
+      "Kraków",
+      "Łódź",
+      "Wrocław"
+    ],
+    "options_en": [
+      "Warsaw",
+      "Kraków",
+      "Łódź",
+      "Wrocław"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin ana çekimleri Polonya'nın Kraków şehrinde 72 gün sürmüştür.",
+    "explanation_en": "Principal photography for the film took place in Kraków, Poland.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q35",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminde ana çekimler toplam kaç gün sürmüştür?",
+    "question_en": "For how many days did principal photography for Schindler's List take place?",
+    "options_tr": [
+      "50 gün",
+      "90 gün",
+      "72 gün",
+      "120 gün"
+    ],
+    "options_en": [
+      "50 days",
+      "90 days",
+      "72 days",
+      "120 days"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Schindler'in Listesi filminin ana çekimleri Kraków'da 72 gün sürmüştür.",
+    "explanation_en": "Principal photography for the film took place over 72 days.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q36",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Schindler'in Listesi filminin temelini oluşturan Thomas Keneally'nin kaleme aldığı roman hangi yıl yayımlanmıştır?",
+    "question_en": "In what year was Thomas Keneally's historical novel Schindler's Ark published?",
+    "options_tr": [
+      "1978",
+      "1991",
+      "1987",
+      "1982"
+    ],
+    "options_en": [
+      "1978",
+      "1991",
+      "1987",
+      "1982"
+    ],
+    "correctIndex": 3,
+    "explanation_en": "Schindler's Ark was published in 1982.",
+    "explanation_tr": "Thomas Keneally'nin yazdığı Schindler's Ark romanı 1982 yılında yayımlanmıştır.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q37",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Steven Spielberg, soykırım hakkında bir film yapmaya hazır olup olmadığını bilmediği için projesini ilk başta hangi gruba devretmeye çalışmıştır?",
+    "question_en": "Unsure if he was ready to make a film about the Holocaust, to whom did Steven Spielberg initially try to pass the project?",
+    "options_tr": [
+      "Birkaç farklı yönetmene",
+      "Universal Pictures stüdyo yöneticilerine",
+      "Thomas Keneally'ye",
+      "Poldek Pfefferberg'e"
+    ],
+    "options_en": [
+      "Several directors",
+      "Universal Pictures studio executives",
+      "Thomas Keneally",
+      "Poldek Pfefferberg"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Steven Spielberg, Holokost hakkında bir film çekmeye hazır olup olmadığından emin olamadığı için projeyi birkaç farklı yönetmene devretmeye çalışmıştır.",
+    "explanation_en": "Spielberg, unsure if he was ready to make a film about the Holocaust, tried to pass the project to several directors before deciding to direct it himself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q38",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Schindler'in Listesi filminin anlatısını ve tarihi atmosferini simgeleyen, siyah-beyaz sinematografiyi anımsatan bu illüstrasyonda öne çıkan detay nedir?",
+    "question_en": "What prominent detail stands out in this illustration evoking the black-and-white cinematography and historical atmosphere of Schindler's List?",
+    "options_tr": [
+      "Parlak renkli bir kışla kapısı",
+      "Daktilo ile yazılmış bir liste ve fabrika binası",
+      "Modern bir tren istasyonu",
+      "Savaş sonrası bir mahkeme salonu"
+    ],
+    "options_en": [
+      "A brightly colored barrack gate",
+      "A typed list and a factory building",
+      "A modern railway station",
+      "A postwar courtroom"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İllüstrasyon, filmin merkezindeki fabrika ortamını ve kurtuluş listesini temsil eden unsurları içerir.",
+    "explanation_en": "The illustration features elements representing the factory setting and the salvation list at the core of the film.",
+    "imageAsset": "assets/images/questions/movie_004_q38.png",
+    "visualPrompt_en": "Minimalist clean studio illustration, no text, featuring a vintage typewriter document list and an industrial factory silhouette, black and white aesthetic with dramatic lighting.",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_004_q39",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses klibinde, Schindler'in Listesi filminin belgeselvari ve dramatik atmosferini yansıtmak amacıyla hangi tür fon müziği veya sahne tonu simüle edilmiştir?",
+    "question_en": "In this audio clip, what type of underscore or atmospheric tone is simulated to reflect the documentary-like and dramatic mood of Schindler's List?",
+    "options_tr": [
+      "Hızlı tempolu bir macera marşı",
+      "Neşeli bir 1930'lar caz melodisi",
+      "Hüzünlü ve dramatik bir yaylı çalgı teması",
+      "Elektronik bilimkurgu ses efektleri"
+    ],
+    "options_en": [
+      "A fast-paced adventure march",
+      "An upbeat 1930s jazz melody",
+      "A somber and dramatic string theme",
+      "Electronic sci-fi sound effects"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, dramatik yapısına uygun olarak hüzünlü ve etkileyici bir müzikal altyapıyla özdeşleşmiştir.",
+    "explanation_en": "The film is characterized by its somber, emotional string arrangements reflecting its dramatic historical subject.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_004_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio production of a melancholy solo violin and string chord evoking Holocaust drama scores."
+  },
+  {
+    "id": "movie_004_q40",
+    "showId": "movie_004",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu akustik klipte, Oskar Schindler'in fabrikasındaki dönemsel endüstriyel çalışma ortamını ve dönemin gerilimini hissettiren hangi ses efekti vurgulanmıştır?",
+    "question_en": "In this acoustic clip, which sound effect simulating the period industrial working environment and factory tension in Oskar Schindler's enterprise is emphasized?",
+    "options_tr": [
+      "Doğa yürüyüşündeki kuş cıvıltıları",
+      "Modern bir ofisteki yazıcı sesleri",
+      "Sokaklardaki kalabalık trafik uğultusu",
+      "Fabrika makinelerinin ve metal çarkların çalışması"
+    ],
+    "options_en": [
+      "Birds chirping on a nature hike",
+      "Printer noises in a modern office",
+      "Busy street traffic murmur",
+      "Operation of factory machinery and metal gears"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmde Oskar Schindler'in fabrikası, binlerce insanın hayatını kurtardığı bir üretim merkezi olarak önemli bir mekandır.",
+    "explanation_en": "Oskar Schindler's factory where he employed and saved refugees serves as a central setting featuring industrial machinery sounds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_004_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio sfx of vintage industrial factory machinery and metal clanks."
+  }
+]

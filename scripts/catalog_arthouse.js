@@ -1,0 +1,28 @@
+// 25 World Art House & Festival Cinema Masterpieces (combined with 28 Turkish Art House films = 53 Art House Films!)
+module.exports = [
+  { id: "art_001", tr: "İz Sürücü (Stalker)", en: "Stalker", year: "1979", creator: "Andrei Tarkovsky", genres: ["sci_fi", "drama", "mystery"] },
+  { id: "art_002", tr: "Ayna (Mirror)", en: "Mirror (Zerkalo)", year: "1975", creator: "Andrei Tarkovsky", genres: ["drama"] },
+  { id: "art_003", tr: "Solaris", en: "Solaris", year: "1972", creator: "Andrei Tarkovsky", genres: ["sci_fi", "mystery", "drama"] },
+  { id: "art_004", tr: "Persona", en: "Persona", year: "1966", creator: "Ingmar Bergman", genres: ["drama", "mystery"] },
+  { id: "art_005", tr: "Yedinci Mühür", en: "The Seventh Seal", year: "1957", creator: "Ingmar Bergman", genres: ["drama", "fantasy"] },
+  { id: "art_006", tr: "Yaban Çilekleri", en: "Wild Strawberries", year: "1957", creator: "Ingmar Bergman", genres: ["drama"] },
+  { id: "art_007", tr: "Sekiz Buçuk (8½)", en: "8½", year: "1963", creator: "Federico Fellini", genres: ["drama", "comedy"] },
+  { id: "art_008", tr: "Tatlı Hayat (La Dolce Vita)", en: "La Dolce Vita", year: "1960", creator: "Federico Fellini", genres: ["drama", "comedy"] },
+  { id: "art_009", tr: "Aşk Zamanı", en: "In the Mood for Love", year: "2000", creator: "Wong Kar-wai", genres: ["romance", "drama"] },
+  { id: "art_010", tr: "Chungking Express", en: "Chungking Express", year: "1994", creator: "Wong Kar-wai", genres: ["romance", "comedy", "drama"] },
+  { id: "art_011", tr: "Mulholland Çıkmazı", en: "Mulholland Drive", year: "2001", creator: "David Lynch", genres: ["mystery", "drama"] },
+  { id: "art_012", tr: "Paris, Texas", en: "Paris, Texas", year: "1984", creator: "Wim Wenders", genres: ["drama"] },
+  { id: "art_013", tr: "Berlin Üzerindeki Gökyüzü", en: "Wings of Desire", year: "1987", creator: "Wim Wenders", genres: ["fantasy", "romance", "drama"] },
+  { id: "art_014", tr: "Üç Renk: Mavi", en: "Three Colors: Blue", year: "1993", creator: "Krzysztof Kieślowski", genres: ["drama"] },
+  { id: "art_015", tr: "Üç Renk: Kırmızı", en: "Three Colors: Red", year: "1994", creator: "Krzysztof Kieślowski", genres: ["drama", "mystery", "romance"] },
+  { id: "art_016", tr: "Yakın Plan", en: "Close-Up", year: "1990", creator: "Abbas Kiarostami", genres: ["drama"] },
+  { id: "art_017", tr: "Kirazın Tadı", en: "Taste of Cherry", year: "1997", creator: "Abbas Kiarostami", genres: ["drama"] },
+  { id: "art_018", tr: "Alev Almış Bir Genç Kızın Portresi", en: "Portrait of a Lady on Fire", year: "2019", creator: "Céline Sciamma", genres: ["romance", "drama"] },
+  { id: "art_019", tr: "Bir Düşüşün Anatomisi", en: "Anatomy of a Fall", year: "2023", creator: "Justine Triet", genres: ["crime_thriller", "mystery", "drama"] },
+  { id: "art_020", tr: "Drive My Car", en: "Drive My Car", year: "2021", creator: "Ryusuke Hamaguchi", genres: ["drama"] },
+  { id: "art_021", tr: "Dünyanın En Kötü İnsanı", en: "The Worst Person in the World", year: "2021", creator: "Joachim Trier", genres: ["romance", "comedy", "drama"] },
+  { id: "art_022", tr: "Roma", en: "Roma", year: "2018", creator: "Alfonso Cuarón", genres: ["drama"] },
+  { id: "art_023", tr: "Soğuk Savaş", en: "Cold War", year: "2018", creator: "Paweł Pawlikowski", genres: ["romance", "drama"] },
+  { id: "art_024", tr: "Ida", en: "Ida", year: "2013", creator: "Paweł Pawlikowski", genres: ["drama"] },
+  { id: "art_025", tr: "Hayat Ağacı", en: "The Tree of Life", year: "2011", creator: "Terrence Malick", genres: ["drama", "fantasy"] }
+];

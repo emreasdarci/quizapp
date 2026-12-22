@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_022_q01",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kuzuların Sessizliği (The Silence of the Lambs, 1991) filminin yönetmeni kimdir?",
+    "question_en": "Who directed The Silence of the Lambs (1991)?",
+    "options_tr": [
+      "Michael Mann",
+      "Jonathan Demme",
+      "Ridley Scott",
+      "David Fincher"
+    ],
+    "options_en": [
+      "Michael Mann",
+      "Jonathan Demme",
+      "Ridley Scott",
+      "David Fincher"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Jonathan Demme tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Jonathan Demme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q02",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Genç FBI stajyeri Clarice Starling rolüyle En İyi Kadın Oyuncu Oscar'ını kazanan aktris kimdir?",
+    "question_en": "Who won the Best Actress Oscar for playing FBI trainee Clarice Starling?",
+    "options_tr": [
+      "Julianne Moore",
+      "Sigourney Weaver",
+      "Michelle Pfeiffer",
+      "Jodie Foster"
+    ],
+    "options_en": [
+      "Julianne Moore",
+      "Sigourney Weaver",
+      "Michelle Pfeiffer",
+      "Jodie Foster"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jodie Foster, Clarice Starling rolüyle En İyi Kadın Oyuncu Oscar'ını kazanmıştır.",
+    "explanation_en": "Jodie Foster won Best Actress as Clarice Starling.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q03",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dr. Hannibal Lecter rolüyle En İyi Erkek Oyuncu Oscar'ını kazanan oyuncu kimdir?",
+    "question_en": "Who won the Best Actor Oscar for portraying Dr. Hannibal Lecter?",
+    "options_tr": [
+      "Anthony Hopkins",
+      "Brian Cox",
+      "Mads Mikkelsen",
+      "Jack Nicholson"
+    ],
+    "options_en": [
+      "Anthony Hopkins",
+      "Brian Cox",
+      "Mads Mikkelsen",
+      "Jack Nicholson"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Anthony Hopkins, Dr. Hannibal Lecter rolüyle En İyi Erkek Oyuncu Oscar'ını kazanmıştır.",
+    "explanation_en": "Anthony Hopkins won Best Actor as Dr. Hannibal Lecter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q04",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kuzuların Sessizliği, hangi yazarın aynı adlı romanından uyarlanmıştır?",
+    "question_en": "From whose novel was The Silence of the Lambs adapted?",
+    "options_tr": [
+      "Stephen King",
+      "Patricia Highsmith",
+      "Thomas Harris",
+      "Gillian Flynn"
+    ],
+    "options_en": [
+      "Stephen King",
+      "Patricia Highsmith",
+      "Thomas Harris",
+      "Gillian Flynn"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Thomas Harris'in 1988 tarihli romanından uyarlanmıştır.",
+    "explanation_en": "It was adapted from the novel by Thomas Harris.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q05",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film, 64. Akademi Ödülleri'nde hangi tarihi başarıya ulaşmıştır?",
+    "question_en": "What historic Oscar feat did The Silence of the Lambs achieve at the 64th Academy Awards?",
+    "options_tr": [
+      "Hiç Oscar alamadı",
+      "Sadece En İyi Kurgu aldı",
+      "'Big Five' (En İyi Film, Yönetmen, Erkek Oyuncu, Kadın Oyuncu, Uyarlama Senaryo) ödüllerinin tamamını kazandı",
+      "En İyi Yabancı Film oldu"
+    ],
+    "options_en": [
+      "Won no Oscars",
+      "Won only Best Editing",
+      "Won all 'Big Five' Academy Awards",
+      "Won Best Foreign Film"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Big Five Oscar'ını kazanan tarihteki üçüncü film (ve ilk/tek korku-gerilim filmi) olmuştur.",
+    "explanation_en": "It became the third film in history—and only horror/thriller—to win the 'Big Five' Oscars.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q06",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dr. Hannibal Lecter'ın AFI'nın En İyi 100 Film Repliği listesinde #21 sırada yer alan ünlü sözü nedir?",
+    "question_en": "Which Hannibal Lecter quote ranks #21 on AFI's 100 Years...100 Movie Quotes list?",
+    "options_tr": [
+      "Merhaba Clarice",
+      "Bir nüfus sayımı memuru beni test etmeye kalktı; karaciğerini bakla ve güzel bir Chianti ile yedim",
+      "Sessizlik altındır",
+      "Beni yakalayamazsın"
+    ],
+    "options_en": [
+      "Hello Clarice",
+      "A census taker once tried to test me. I ate his liver with some fava beans and a nice Chianti",
+      "Silence is golden",
+      "You can't catch me"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hannibal Lecter'ın bakla ve Chianti şarabı repliği AFI listesinde 21. sıradadır.",
+    "explanation_en": "His fava beans and Chianti quote ranks #21 on AFI's list.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q07",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Clarice ile Hannibal arasındaki bilgi alışverişi kuralını ifade eden Latince terim nedir?",
+    "question_en": "What Latin phrase does Hannibal Lecter use to establish his information exchange deal with Clarice?",
+    "options_tr": [
+      "Carpe diem",
+      "Temet nosce",
+      "Quid pro quo (Kısasa kısas / Al gülüm ver gülüm)",
+      "Memento mori"
+    ],
+    "options_en": [
+      "Carpe diem",
+      "Temet nosce",
+      "Quid pro quo",
+      "Memento mori"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lecter 'Quid pro quo: Ben sana bir şey söylerim, sen bana bir şey söylersin' der.",
+    "explanation_en": "Lecter insists on 'Quid pro quo': 'I tell you things, you tell me things.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q08",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "FBI'ın peşinde olduğu ve kurbanlarının derisini yüzen seri katilin takma adı nedir?",
+    "question_en": "What is the nickname of the serial killer the FBI is hunting in the film?",
+    "options_tr": [
+      "John Doe",
+      "Buffalo Bill (Jame Gumb)",
+      "Zodiac",
+      "Leatherface"
+    ],
+    "options_en": [
+      "John Doe",
+      "Buffalo Bill (Jame Gumb)",
+      "Zodiac",
+      "Leatherface"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Katil Buffalo Bill (gerçek adı Jame Gumb) olarak adlandırılır.",
+    "explanation_en": "The killer is nicknamed Buffalo Bill (Jame Gumb).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q09",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Buffalo Bill'in kurbanlarının boğazına bıraktığı canlı nedir?",
+    "question_en": "What does Buffalo Bill place inside the throats of his victims?",
+    "options_tr": [
+      "Bir anahtar",
+      "Bir gül yaprağı",
+      "Ölüm Başı Atmacası güvesinin pupası (Death's-head hawkmoth)",
+      "Bir madeni para"
+    ],
+    "options_en": [
+      "A key",
+      "A rose petal",
+      "The pupa of a death's-head hawkmoth",
+      "A coin"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kurbanların boğazında Ölüm Başı güvesi (Acherontia styx) pupası bulunur.",
+    "explanation_en": "He places the pupa of a death's-head hawkmoth in his victims' throats.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q10",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Clarice Starling'i Baltimore'daki akıl hastanesine Hannibal Lecter ile görüşmeye gönderen FBI amiri kimdir?",
+    "question_en": "Who is the FBI Behavioral Science Unit chief who sends Clarice to interview Hannibal Lecter?",
+    "options_tr": [
+      "Will Graham",
+      "Alonzo Harris",
+      "Dr. Chilton",
+      "Jack Crawford"
+    ],
+    "options_en": [
+      "Will Graham",
+      "Alonzo Harris",
+      "Dr. Chilton",
+      "Jack Crawford"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jack Crawford (Scott Glenn) stajyer Clarice'i Lecter ile görüşmeye gönderir.",
+    "explanation_en": "Jack Crawford (played by Scott Glenn) sends Clarice to interview Lecter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q11",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Clarice'in çocukluk travması olan ve filmin adına da ilham veren anı nedir?",
+    "question_en": "What childhood trauma haunts Clarice Starling and gives the film its title?",
+    "options_tr": [
+      "Fırtınada kaybolması",
+      "Kardeşini kaybetmesi",
+      "Amcasının çiftliğinde kesilmeye götürülen kuzuların çığlıkları (birini kurtaramaması)",
+      "Yangından kaçması"
+    ],
+    "options_en": [
+      "Getting lost in a storm",
+      "Losing a sibling",
+      "The screaming of spring lambs being slaughtered at her uncle's ranch, and failing to save one",
+      "Escaping a fire"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Clarice, bir kuzuyu kurtarmaya çalışıp başaramadığı için hala o kuzuların çığlıklarını duyduğunu anlatır.",
+    "explanation_en": "Clarice recounts trying and failing to save the screaming lambs from slaughter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q12",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Buffalo Bill'in bodrumunda rehin tuttuğu senatörün kızının adı nedir?",
+    "question_en": "What is the name of the U.S. Senator's daughter kidnapped by Buffalo Bill?",
+    "options_tr": [
+      "Frederica Bimmel",
+      "Catherine Martin",
+      "Ardelia Mapp",
+      "Evelyn Brady"
+    ],
+    "options_en": [
+      "Frederica Bimmel",
+      "Catherine Martin",
+      "Ardelia Mapp",
+      "Evelyn Brady"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Senatör Ruth Martin'in kızı Catherine Martin, Buffalo Bill'in elindeki son rehinedir.",
+    "explanation_en": "Her name is Catherine Martin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q13",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin gerilim dolu finalinde Buffalo Bill, elektrikler kesilmiş bodrumda Clarice'i takip ederken ne kullanır?",
+    "question_en": "In the climax, what equipment does Buffalo Bill use to stalk Clarice in his pitch-black basement?",
+    "options_tr": [
+      "Isı kamerası",
+      "Kızılötesi dürbün",
+      "El feneri",
+      "Gece görüş gözlüğü (Night-vision goggles)"
+    ],
+    "options_en": [
+      "Thermal camera",
+      "Infrared binoculars",
+      "A flashlight",
+      "Night-vision goggles"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Işıkları kapatan Buffalo Bill gece görüş gözlüğüyle Clarice'in hemen arkasında dolaşır.",
+    "explanation_en": "Buffalo Bill uses night-vision goggles to stalk Clarice in the dark.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q14",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Buffalo Bill'in yanında beslediği küçük beyaz köpeğin adı nedir?",
+    "question_en": "What is the name of Buffalo Bill's small white poodle?",
+    "options_tr": [
+      "Princess",
+      "Snowy",
+      "Precious",
+      "Bella"
+    ],
+    "options_en": [
+      "Princess",
+      "Snowy",
+      "Precious",
+      "Bella"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Catherine'in kuyudan sepetle çekip yakaladığı küçük köpeğin adı Precious'tır.",
+    "explanation_en": "The poodle's name is Precious.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q15",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Dr. Hannibal Lecter rolü için Anthony Hopkins toplam kaç dakika civarında ekranda görünmüştür?",
+    "question_en": "Roughly how much total screen time does Anthony Hopkins have in his Oscar-winning performance?",
+    "options_tr": [
+      "90 dakika",
+      "Yaklaşık 16 dakika (16–24 dk arası, kısa sürede En İyi Erkek Oyuncu Oscar'ı)",
+      "3 dakika",
+      "60 dakika"
+    ],
+    "options_en": [
+      "90 minutes",
+      "Roughly 16 minutes (one of the shortest Best Actor Oscar performances)",
+      "3 minutes",
+      "60 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Anthony Hopkins görece çok kısa bir ekran süresinde (yaklaşık 16 dakika) sergilediği performansla En İyi Erkek Oyuncu Oscar'ını almıştır.",
+    "explanation_en": "Hopkins won Best Actor despite having roughly 16 minutes of screen time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q16",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kuzuların Sessizliği'nin Uyarlama Senaryo Oscar'ını kazanan senaristi kimdir?",
+    "question_en": "Who won the Academy Award for Best Adapted Screenplay for The Silence of the Lambs?",
+    "options_tr": [
+      "William Goldman",
+      "Bo Goldman",
+      "Andrew Kevin Walker",
+      "Ted Tally"
+    ],
+    "options_en": [
+      "William Goldman",
+      "Bo Goldman",
+      "Andrew Kevin Walker",
+      "Ted Tally"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Senaryoyu uyarlayan Ted Tally Oscar kazanmıştır.",
+    "explanation_en": "Ted Tally won Best Adapted Screenplay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q17",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hannibal Lecter'ın tutulduğu Baltimore Devlet Hastanesi'nin kibirli başhekimi kimdir?",
+    "question_en": "Who is the arrogant head of the Baltimore State Hospital where Lecter is imprisoned?",
+    "options_tr": [
+      "Dr. Sam Loomis",
+      "Dr. Frederick Chilton",
+      "Dr. Spivey",
+      "Dr. Brenner"
+    ],
+    "options_en": [
+      "Dr. Sam Loomis",
+      "Dr. Frederick Chilton",
+      "Dr. Spivey",
+      "Dr. Brenner"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lecter'dan nefret eden ve onu istismar etmeye çalışan doktor Frederick Chilton'dır (Anthony Heald).",
+    "explanation_en": "His name is Dr. Frederick Chilton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q18",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hannibal Lecter'ın Memphis'teki geçici hücresinden kaçarken kullandığı korkunç ve zekice kılık değiştirme yöntemi nedir?",
+    "question_en": "How does Hannibal Lecter escape from his makeshift cage in Memphis?",
+    "options_tr": [
+      "Gardiyanı hipnotize eder",
+      "Havalandırma boşluğundan sürünür",
+      "Öldürdüğü polis memuru Pembry'nin yüzünü kesip kendi yüzüne maske gibi geçirerek ambulanstan kaçar",
+      "Elektrikleri keser"
+    ],
+    "options_en": [
+      "Hypnotizes the guard",
+      "Crawls through an air vent",
+      "He kills Officer Pembry, cuts off his face to wear as a disguise, and escapes via ambulance",
+      "Cuts the power"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lecter polis memurunun yüz derisini yüzüne geçirip sedyeyle ambulansa bindirilir.",
+    "explanation_en": "Lecter wears Officer Pembry's face over his own and escapes in the ambulance.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q19",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hannibal Lecter bu kaçış sırasında ellerindeki kelepçeyi açmak için önceden Dr. Chilton'dan ne çalmıştır?",
+    "question_en": "What small object did Lecter steal from Dr. Chilton's coat/pocket to pick his handcuffs?",
+    "options_tr": [
+      "Bir tükenmez kalem (ve içindeki metal klips/yay)",
+      "Bir çakı",
+      "Bir anahtar kartı",
+      "Bir saç tokası"
+    ],
+    "options_en": [
+      "A ballpoint pen",
+      "A pocketknife",
+      "A keycard",
+      "A hairpin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lecter Dr. Chilton'ın cebindeki kalemi gizlice alıp telini kelepçe açmakta kullanmıştır.",
+    "explanation_en": "Lecter stole Dr. Chilton's ballpoint pen to fashion a handcuff pick.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q20",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Clarice Starling'in FBI'a katılmadan önce babasının mesleği neydi?",
+    "question_en": "What was Clarice Starling's father's profession before he was killed?",
+    "options_tr": [
+      "Öğretmen",
+      "Küçük bir kasaba şerifi / gece bekçisi (marshal)",
+      "Doktor",
+      "Bankacı"
+    ],
+    "options_en": [
+      "A teacher",
+      "A small-town marshal / sheriff",
+      "A doctor",
+      "A banker"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Clarice, Lecter'a babasının gece bekçisi/kasaba şerifi olduğunu ve bir soygun sırasında vurulup öldüğünü anlatır.",
+    "explanation_en": "Clarice tells Lecter her father was a town marshal shot during a robbery.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q21",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lecter'ın Clarice'e verdiği ilk büyük ipucundaki 'Your Self' (Senin Kendin) deposu aslında hangi ismin anagramıdır?",
+    "question_en": "When Lecter tells Clarice to look in the storage unit of 'Miss Hester Mofet', what is that name an anagram for?",
+    "options_tr": [
+      "'Miss The Rest of Me' (veya kendi hastası Benjamin Raspail'in gizli deposu)",
+      "'The Murderer'",
+      "'Buffalo Bill'",
+      "'Keyser Söze'"
+    ],
+    "options_en": [
+      "'The Rest of Me' (Hester Mofet -> The rest of me)",
+      "'The Murderer'",
+      "'Buffalo Bill'",
+      "'Keyser Söze'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Clarice anagramı çözüp depoda Benjamin Raspail'in sevgilisi Klaus'un kavanozdaki başını bulur.",
+    "explanation_en": "'Miss Hester Mofet' is an anagram for 'the rest of me,' leading Clarice to Raspail's storage unit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q22",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Dr. Hannibal Lecter, Clarice'i telefonla aradığında nerede ve kimi takip etmektedir?",
+    "question_en": "At the very end of the film, where is Hannibal Lecter calling Clarice from, and who is he stalking?",
+    "options_tr": [
+      "Londra'dan; Clarice'in ev arkadaşını",
+      "New York'tan; Senatör Martin'i",
+      "Paris'ten; Jack Crawford'u",
+      "Bimini adasından; uçaktan inen Dr. Chilton'ı ('Eski bir dostu akşam yemeğine alacağım')"
+    ],
+    "options_en": [
+      "London; Clarice's roommate",
+      "New York; Senator Martin",
+      "Paris; Jack Crawford",
+      "Bimini; stalking Dr. Chilton ('I'm having an old friend for dinner')"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lecter, Bimini'de Dr. Chilton'ı takip ederken Clarice'i arar ve 'Eski bir dostu akşam yemeğinde yiyeceğim' der.",
+    "explanation_en": "From Bimini, Lecter spots Dr. Chilton and tells Clarice, 'I'm having an old friend for dinner.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q23",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kuzuların Sessizliği'nde Hannibal Lecter ile ilk görüşmesinde yan hücredeki mahkum Miggs'in Clarice'e yaptığı iğrenç hareket sonrası Lecter ne yapar?",
+    "question_en": "What does Hannibal Lecter do to fellow inmate Miggs after Miggs insults Clarice?",
+    "options_tr": [
+      "Gardiyanlara ihbar eder",
+      "Bütün gece Miggs'e fısıldayarak onu kendi dilini yutup intihar etmeye ikna eder",
+      "Onu duvarın arasından döver",
+      "Hiçbir şey yapmaz"
+    ],
+    "options_en": [
+      "He reports him to guards",
+      "He whispers to Miggs all night, convincing him to swallow his own tongue and die",
+      "He hits him through the bars",
+      "He does nothing"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lecter kabalığa tahammül edemez ve Miggs'i intihara sürükler.",
+    "explanation_en": "Lecter talks Miggs into swallowing his own tongue.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q24",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Buffalo Bill'in gerçek adı Jame Gumb neden cinayet işlemektedir?",
+    "question_en": "Why does Buffalo Bill (Jame Gumb) kidnap and skin larger women?",
+    "options_tr": [
+      "Tarihi bir ritüel için",
+      "İntikam almak için",
+      "Para karşılığı organ sattığı için",
+      "Kendine kadın derisinden bir 'elbise/kostüm' dikip dönüşüm geçirmek istediği için"
+    ],
+    "options_en": [
+      "A historical ritual",
+      "For revenge",
+      "To sell organs",
+      "To sew himself a 'woman suit' out of human skin in a warped desire to transform"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lecter, Clarice'e Gumb'ın aslında gerçek bir transseksüel olmadığını, kendinden nefret edip dönüşmeye çalıştığını açıklar.",
+    "explanation_en": "Lecter explains Gumb is trying to make a suit of real skin to transform himself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q25",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Clarice Starling, Buffalo Bill'in gerçek kimliğine (Jame Gumb) ve evine nasıl ulaşır?",
+    "question_en": "How does Clarice finally track down Jame Gumb's house in Belvedere, Ohio?",
+    "options_tr": [
+      "İlk kurban Frederica Bimmel'in terzilik geçmişini ve elbiselerindeki özel pens/dikiş kalıplarını inceleyip eski patronu Mrs. Lippman'ın evine giderek",
+      "Rastgele bir trafik çevirmesiyle",
+      "FBI uydularıyla",
+      "Dr. Chilton'ın yardımıyla"
+    ],
+    "options_en": [
+      "By investigating first victim Frederica Bimmel's sewing patterns and visiting Mrs. Lippman's house",
+      "A random traffic stop",
+      "Via FBI satellites",
+      "With Dr. Chilton's help"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lecter 'İlk kurbanı tanıdığı için arzuladı' ipucunu verir; Clarice Ohio'ya gidip terzi izinden Gumb'ı bulur.",
+    "explanation_en": "Clarice follows the clue about the first victim's tailoring work to Mrs. Lippman's house, where Gumb lives.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q26",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Buffalo Bill'in bodrumunda Clarice'in ateş edip onu öldürdüğü an onu karanlıkta nasıl fark eder?",
+    "question_en": "How does Clarice know where to shoot Buffalo Bill in the pitch-black basement?",
+    "options_tr": [
+      "Gözlüğün ışığını görerek",
+      "Pencereden sızan ayla",
+      "Köpeğin havlamasıyla",
+      "Buffalo Bill'in arkasında tabancasının horozunu çekme (click) sesini duyunca sesin geldiği yöne döner"
+    ],
+    "options_en": [
+      "She sees the goggles glow",
+      "Moonlight through a window",
+      "The dog barks",
+      "She hears him cock the hammer of his revolver right behind her and spins around firing"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Karanlıkta silahın horoz sesi Clarice'e onun yerini belli eder.",
+    "explanation_en": "Hearing the click of his revolver hammer behind her, Clarice spins and fires.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q27",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kuzuların Sessizliği 1992 Akademi Ödülleri'nde 7 adaylıktan 'Big Five' dışında kaybettiği iki teknik dal hangileridir?",
+    "question_en": "Which two categories did The Silence of the Lambs lose at the 64th Oscars (to Terminator 2 and JFK)?",
+    "options_tr": [
+      "En İyi Görsel Efekt",
+      "En İyi Kostüm ve Makyaj",
+      "En İyi Müzik ve Görüntü",
+      "En İyi Ses (Terminator 2'ye) ve En İyi Kurgu (JFK'ye)"
+    ],
+    "options_en": [
+      "Best Visual Effects",
+      "Best Costume and Makeup",
+      "Best Score and Cinematography",
+      "Best Sound (to Terminator 2) and Best Film Editing (to JFK)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Wikipedia'ya göre film En İyi Ses dalında Terminator 2'ye, En İyi Kurgu dalında JFK'ye kaybetmiştir.",
+    "explanation_en": "It lost Best Sound to Terminator 2 and Best Film Editing to JFK.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q28",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the score for The Silence of the Lambs?",
+    "options_tr": [
+      "Bernard Herrmann",
+      "Hans Zimmer",
+      "Jerry Goldsmith",
+      "Howard Shore"
+    ],
+    "options_en": [
+      "Bernard Herrmann",
+      "Hans Zimmer",
+      "Jerry Goldsmith",
+      "Howard Shore"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ürkütücü orkestral müzikler Howard Shore tarafından bestelenmiştir.",
+    "explanation_en": "Howard Shore composed the score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q29",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Popüler kültürde Hannibal Lecter'a atfedilen ancak filmde birebir bu şekilde söylenmeyen en ünlü yanlış alıntı (Mandela etkisi) hangisidir?",
+    "question_en": "Which famous pop-culture phrase associated with Hannibal Lecter is actually never spoken verbatim in the film?",
+    "options_tr": [
+      "'Quid pro quo'",
+      "'Closer'",
+      "'Hello, Clarice' (Filmde sadece 'Good morning' der)",
+      "'Fly back to school, little Starling'"
+    ],
+    "options_en": [
+      "'Quid pro quo'",
+      "'Closer'",
+      "'Hello, Clarice' (he says 'Good morning' in their first meeting)",
+      "'Fly back to school, little Starling'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lecter ilk görüşmede 'Good morning', telefonda ise 'Well, Clarice, have the lambs stopped screaming?' der; 'Hello, Clarice' yaygın bir yanlış hatırlamadır.",
+    "explanation_en": "He says 'Good morning' upon meeting her, not 'Hello, Clarice.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q30",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Clarice Starling'in FBI Akademisi'ndeki yakın arkadaşı ve oda arkadaşı kimdir?",
+    "question_en": "Who is Clarice Starling's supportive roommate and fellow FBI trainee?",
+    "options_tr": [
+      "Tracy Mills",
+      "Evelyn",
+      "Ardelia Mapp",
+      "Catherine Martin"
+    ],
+    "options_en": [
+      "Tracy Mills",
+      "Evelyn",
+      "Ardelia Mapp",
+      "Catherine Martin"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ardelia Mapp (Kasi Lemmons) Clarice'in FBI Quantico'daki oda arkadaşıdır.",
+    "explanation_en": "Her roommate is Ardelia Mapp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q31",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Buffalo Bill karakteri (ve Psycho'daki Norman Bates), Ekşi Şeyler'de de belirtildiği üzere gerçek hayattaki hangi seri katilden ilham alınarak yaratılmıştır?",
+    "question_en": "Which real-life murderer inspired Buffalo Bill (as well as Norman Bates in Psycho)?",
+    "options_tr": [
+      "Jeffrey Dahmer",
+      "John Wayne Gacy",
+      "Ed Gein (ayrıca Ted Bundy ve Gary M. Heidnik karışımı)",
+      "Jack the Ripper"
+    ],
+    "options_en": [
+      "Jeffrey Dahmer",
+      "John Wayne Gacy",
+      "Ed Gein (along with Ted Bundy and Gary Heidnik)",
+      "Jack the Ripper"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kurbanlarının derisinden giysi yapma fikri gerçek katil Ed Gein'den esinlenilmiştir.",
+    "explanation_en": "Buffalo Bill's skin-suit obsession was inspired by Ed Gein.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q32",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Anthony Hopkins, Hannibal Lecter'ın ses tonu ve hiç göz kırpmayan bakışı için hangi aktör ve film karakterinden esinlendiğini söylemiştir?",
+    "question_en": "Which film character/AI did Anthony Hopkins cite as an inspiration for Lecter's cold, unblinking delivery?",
+    "options_tr": [
+      "The Shining'deki Jack Torrance",
+      "2001: A Space Odyssey'deki HAL 9000 (ve Katharine Hepburn / Truman Capote)",
+      "Dracula'daki Bela Lugosi",
+      "Terminator'daki T-800"
+    ],
+    "options_en": [
+      "Jack Torrance in The Shining",
+      "HAL 9000 from 2001: A Space Odyssey",
+      "Bela Lugosi's Dracula",
+      "T-800 in The Terminator"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hopkins, HAL 9000'in duygusuz ama zeki ses tonunu model aldığını belirtmiştir.",
+    "explanation_en": "Hopkins modeled Lecter's chilling, calm vocal cadence partly on HAL 9000.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q33",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Jonathan Demme, Clarice ile Lecter arasındaki diyalogları çekerken seyircide doğrudan gerilim yaratmak için hangi kamera tekniğini kullanmıştır?",
+    "question_en": "What camera technique did Jonathan Demme use during Clarice and Lecter's conversations to intensify intimacy and tension?",
+    "options_tr": [
+      "Sürekli sallanan el kamerası",
+      "Karakterlerin doğrudan kamera lensine (seyircinin gözlerinin içine) bakarak konuşması",
+      "Sadece geniş plan çekimler",
+      "Ayna yansımaları"
+    ],
+    "options_en": [
+      "Shaky handheld camera",
+      "Close-ups where actors look directly into the camera lens",
+      "Only wide master shots",
+      "Mirror reflections"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Oyuncular neredeyse doğrudan kameraya bakarak konuşur; bu da seyirciyi Clarice'in veya Lecter'ın yerine koyar.",
+    "explanation_en": "Demme had actors look directly into the lens during close-ups.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q34",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Clarice'in Buffalo Bill'in evindeki banyoda gördüğü ölüm başı güvelerini görünce Gumb'ın katil olduğunu anlamasından önce Gumb ona kendisini hangi sahte isimle tanıtmıştır?",
+    "question_en": "What alias does Jame Gumb give Clarice when she knocks on Mrs. Lippman's door?",
+    "options_tr": [
+      "Bob Smith",
+      "Bill Carson",
+      "Jack Gordon",
+      "John Doe"
+    ],
+    "options_en": [
+      "Bob Smith",
+      "Bill Carson",
+      "Jack Gordon",
+      "John Doe"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Gumb kapıyı açtığında kendisini 'Jack Gordon' olarak tanıtır.",
+    "explanation_en": "He introduces himself as Jack Gordon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q35",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Clarice'in FBI eğitim sahnesinde erkek ajan adayları arasında fark edilmesini sağlayan görsel unsur nedir (açılış koşusundan hemen sonra)?",
+    "question_en": "In the opening elevator scene at the FBI Academy, how is Clarice visually contrasted with the male agents?",
+    "options_tr": [
+      "Uzun boylu erkek ajanların ortasında tek başına çok daha kısa boylu ve gri sweatshirtlü bir kadın olarak durması",
+      "Gözlük takması",
+      "Elinde dosya kutuları taşıması",
+      "Polis üniforması giymesi"
+    ],
+    "options_en": [
+      "Standing out in a grey sweatshirt surrounded by much taller male agents",
+      "Wearing glasses",
+      "Carrying file boxes",
+      "Wearing a full uniform"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Asansör sahnesi, erkek egemen FBI dünyasındaki yalnızlığını tek karede anlatır.",
+    "explanation_en": "She stands visibly smaller in a grey sweatshirt surrounded by towering male trainees in red.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q36",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kuzuların Sessizliği'nin ünlü film afişindeki ölüm başı güvesinin kafatasını oluşturan görsel aslında hangi Salvador Dalí fotoğrafından uyarlanmıştır?",
+    "question_en": "The skull pattern on the moth in the film's poster is modeled after a famous photograph featuring Salvador Dalí; what forms the skull?",
+    "options_tr": [
+      "Kelebek kanatları",
+      "Yedi çıplak kadın bedeni (In Voluptas Mors)",
+      "Saatler",
+      "Kuzular"
+    ],
+    "options_en": [
+      "Butterfly wings",
+      "Seven naked women arranged as a skull (In Voluptas Mors)",
+      "Melting clocks",
+      "Lambs"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Philippe Halsman'ın Salvador Dalí ile çektiği 'In Voluptas Mors' fotoğrafındaki yedi kadın figürü güve sırtındaki kafatasını oluşturur.",
+    "explanation_en": "It uses the famous Dalí / Philippe Halsman 'In Voluptas Mors' skull formed by seven women.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q37",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Hannibal Lecter'ın hücresinde çizdiği ve Floransa'daki bir yapıyı gösteren kara kalem resim nedir?",
+    "question_en": "What landmark building does Hannibal Lecter draw from memory on his cell wall?",
+    "options_tr": [
+      "Kolezyum",
+      "Big Ben",
+      "Floransa'daki Palazzo Vecchio ve Duomo manzarası (Belvedere)",
+      "Eyfel Kulesi"
+    ],
+    "options_en": [
+      "The Colosseum",
+      "Big Ben",
+      "The Duomo and Palazzo Vecchio in Florence",
+      "The Eiffel Tower"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lecter 'görüldüğü yer: Floransa' diyerek Belvedere manzarası çizer.",
+    "explanation_en": "He draws the Duomo in Florence from memory.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q38",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Senatör Ruth Martin televizyonda Buffalo Bill'e seslenirken kızı Catherine'in adını tekrar tekrar vurgulamasının arkasındaki psikolojik taktik nedir?",
+    "question_en": "Why does Senator Ruth Martin repeatedly say Catherine's name on live TV as advised by the FBI?",
+    "options_tr": [
+      "Katilin kurbanı bir nesne olarak değil, bir insan olarak görmesini sağlayıp öldürmesini geciktirmek",
+      "Kızına şifreli mesaj vermek",
+      "Polise yerini bildirmek",
+      "Seçmenlere hitap etmek"
+    ],
+    "options_en": [
+      "To make the killer see her as a human being rather than an object",
+      "To send coded messages",
+      "To alert police",
+      "To address voters"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lecter bu taktiğin işe yaramayacağını çünkü Gumb'ın bundan daha soğukkanlı olduğunu söyler.",
+    "explanation_en": "The FBI hopes to humanize the victim in the killer's eyes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q39",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Jodie Foster'dan önce Clarice Starling rolü hangi ünlü aktrise teklif edilmişti ama karanlık teması nedeniyle reddedilmişti?",
+    "question_en": "Which actress was initially cast/offered Clarice Starling before turning it down due to the dark material?",
+    "options_tr": [
+      "Michelle Pfeiffer",
+      "Julia Roberts",
+      "Meg Ryan",
+      "Demi Moore"
+    ],
+    "options_en": [
+      "Michelle Pfeiffer",
+      "Julia Roberts",
+      "Meg Ryan",
+      "Demi Moore"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jonathan Demme önce Married to the Mob'da çalıştığı Michelle Pfeiffer'a teklif götürmüş, o reddedince rol Jodie Foster'a gitmiştir.",
+    "explanation_en": "Michelle Pfeiffer turned down the role, which then went to Jodie Foster.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q40",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Hannibal Lecter'ın Memphis'te gardiyanlarını öldürdüğü sahnede pikapta hangi klasik müzik eseri çalmaktadır?",
+    "question_en": "What classical piece is playing on Hannibal Lecter's cassette/CD player when he attacks the guards in Memphis?",
+    "options_tr": [
+      "Beethoven — 9. Senfoni",
+      "Vivaldi — Dört Mevsim",
+      "Mozart — Requiem",
+      "J.S. Bach — Goldberg Çeşitlemeleri (Goldberg Variations)"
+    ],
+    "options_en": [
+      "Beethoven — 9th Symphony",
+      "Vivaldi — Four Seasons",
+      "Mozart — Requiem",
+      "J.S. Bach — Goldberg Variations"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lecter Bach'ın Goldberg Variations eserini dinlerken olağanüstü bir sakinlikle gardiyanlara saldırır.",
+    "explanation_en": "He listens to Bach's Goldberg Variations during the escape.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q41",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Lecter, FBI'a Buffalo Bill'in adını bilerek yanlış verdiği zaman söylediği sahte isim nedir?",
+    "question_en": "What fake name does Hannibal Lecter give Senator Martin to stall the FBI?",
+    "options_tr": [
+      "Billy Bob",
+      "John Smith",
+      "Louis Friend (demir sülfat / 'fool's gold' anlamındaki iron sulfide anagramı)",
+      "Keyser Söze"
+    ],
+    "options_en": [
+      "Billy Bob",
+      "John Smith",
+      "Louis Friend (an anagram for iron sulfide, i.e., fool's gold)",
+      "Keyser Söze"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Louis Friend ismi 'iron sulfide' (yalancı altın) anagramıdır; Clarice'in bunu çözmesi zaman alır.",
+    "explanation_en": "Louis Friend is an anagram for iron sulfide (fool's gold).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q42",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "FBI ekibi yanlış evi basarken Clarice'in tek başına Buffalo Bill'in gerçek evinde olması kurgu açısından nasıl yaratılmıştır?",
+    "question_en": "How does the climax brilliantly mislead the audience into thinking the FBI is about to raid Buffalo Bill's house?",
+    "options_tr": [
+      "Saat farkıyla",
+      "Rüya sekansıyla",
+      "Paralel kurguyla: FBI Calumet City'deki boş eve kapı çalarken, gerçekte kapıyı çalan ve Gumb ile karşılaşan Clarice'tir",
+      "Yanlış adres tabelasıyla"
+    ],
+    "options_en": [
+      "A time zone mistake",
+      "A dream sequence",
+      "Through parallel editing: the FBI storms an empty house while Clarice is actually at Gumb's door",
+      "A wrong street sign"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kurgu Oscar'ına aday olan filmde kapı zili çalarken FBI'ın değil Clarice'in Gumb'ın kapısında olduğu ortaya çıkar.",
+    "explanation_en": "Cross-cutting tricks viewers into thinking the FBI is at Gumb's door, when it's actually Clarice alone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q43",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kuzuların Sessizliği hangi yıl En İyi Yabancı Film dalında Japon Blue Ribbon Ödülü'nü kazanmıştır?",
+    "question_en": "In which year did The Silence of the Lambs win the Blue Ribbon Award for Best Foreign Film?",
+    "options_tr": [
+      "1995",
+      "1991",
+      "2000",
+      "1988"
+    ],
+    "options_en": [
+      "1995",
+      "1991",
+      "2000",
+      "1988"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Wikipedia Blue Ribbon şablonuna göre 1991 yılı kazananı The Silence of the Lambs'dir.",
+    "explanation_en": "It won the 1991 Blue Ribbon Award for Best Foreign Film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q44",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Lecter'ın Clarice ile yaptığı görüşmelerde onu en çok etkileyen karakter özelliği nedir?",
+    "question_en": "What quality of Clarice Starling earns Hannibal Lecter's respect?",
+    "options_tr": [
+      "Dürüstlüğü, kaba olmaması ve kendi korkularını saklamadan yüzleşmesi",
+      "Zenginliği",
+      "Fiziksel gücü",
+      "Üst rütbesi"
+    ],
+    "options_en": [
+      "Her honesty, politeness, and willingness to confront her own fears",
+      "Her wealth",
+      "Her physical strength",
+      "Her high rank"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lecter kaba insanlardan nefret eder ve Clarice'in dürüstlüğüne saygı duyar.",
+    "explanation_en": "Lecter respects her honesty and courtesy, unlike rude people like Miggs or Chilton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q45",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Clarice'in akademiden mezun olduğu sahnede Jack Crawford ile tokalaşıp yollarını ayırmasından önce ona ne hediye/tebrik edilir?",
+    "question_en": "At the graduation ceremony at Quantico, what happens right before Clarice receives the phone call from Lecter?",
+    "options_tr": [
+      "Chilton tutuklanır",
+      "Jack Crawford tebrik edip ayrılır ve Clarice artık tam yetkili bir Özel Ajan olarak mezun olur",
+      "Lecter'ın öldüğü söylenir",
+      "Clarice'e madalya takılır"
+    ],
+    "options_en": [
+      "Chilton is arrested",
+      "Crawford congratulates her as she graduates as a full FBI Special Agent",
+      "Lecter is reported dead",
+      "She gets a medal"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Clarice mezuniyet töreninde tam yetkili ajan olur ve hemen ardından Lecter arar.",
+    "explanation_en": "She graduates as a Special Agent and then receives Lecter's call.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q46",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Buffalo Bill'in evindeki kuyunun dibinde mahsur kalan Catherine Martin, Precious'ı yanına çekip kurbanın dikkatini dağıtmak için ne kullanır?",
+    "question_en": "Trapped in the pit, how does Catherine Martin lure Buffalo Bill's dog Precious down to her?",
+    "options_tr": [
+      "Kuyuya düşen bir tavuk kemiğini ipe bağlayıp yem olarak kullanır",
+      "Ayakkabısını fırlatır",
+      "Köpeğe şarkı söyler",
+      "Bir top atar"
+    ],
+    "options_en": [
+      "Using a chicken bone tied to a string as bait",
+      "Throwing her shoe",
+      "Singing to the dog",
+      "Throwing a ball"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Catherine, sepetle gönderilen yiyecekten kalan kemiği ipe bağlayıp Precious'ı yanına çeker.",
+    "explanation_en": "She lures Precious into the basket using a chicken bone on a string.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q47",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin başında Jack Crawford, Clarice'e neden Lecter'ın kendisiyle konuşabileceğini düşündüğünü söyler?",
+    "question_en": "Why does Crawford send a trainee like Clarice instead of a senior agent to interview Lecter?",
+    "options_tr": [
+      "Diğer ajanlar hasta olduğu için",
+      "Lecter'ın genç kadınlara karşı farklı bir ilgi/saygı duyabileceğini ve onu hafife alıp konuşabileceğini düşündüğü için",
+      "Clarice psikiyatrist olduğu için",
+      "Bütçe olmadığı için"
+    ],
+    "options_en": [
+      "Other agents were sick",
+      "He thinks Lecter may respond better to a bright young woman than a seasoned male agent",
+      "Clarice is a psychiatrist",
+      "No budget"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Crawford, Clarice'in zeki ve tehditkar olmayan duruşunun Lecter'ı konuşturacağını öngörür.",
+    "explanation_en": "Crawford hopes Lecter will be more receptive to a sharp young trainee.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q48",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Dr. Hannibal Lecter'ı öldürmek veya yakalamak için neden hiçbir FBI ajanı hemen Bimini'ye ulaşamaz?",
+    "question_en": "At the end of the film, why can't Clarice immediately track Lecter when he calls?",
+    "options_tr": [
+      "Lecter çoktan ülkeden kaçıp Bahamalar'daki Bimini adasına gitmiştir ve telefon kulübesinden aramaktadır",
+      "FBI kapanmıştır",
+      "Clarice'in telefonu bozuktur",
+      "Lecter hapishanededir"
+    ],
+    "options_en": [
+      "Lecter has already fled to Bimini in the Bahamas and calls from an airport payphone",
+      "The FBI shut down",
+      "Clarice's phone is broken",
+      "Lecter is still in prison"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lecter özgürce Bimini'de dolaşmaktadır ve 'Kuzular sustu mu?' diye sorup kalabalığa karışır.",
+    "explanation_en": "Lecter is free in Bimini and disappears into the crowd.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q49",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kuzuların Sessizliği, 1991 yapımı olmasına rağmen hangi yılın Oscar töreninde ödülleri toplamıştır?",
+    "question_en": "Although released in February 1991, at which year's Academy Awards ceremony did it sweep the Big Five?",
+    "options_tr": [
+      "1990 (62. Akademi Ödülleri)",
+      "1993 (65. Akademi Ödülleri)",
+      "1992 (64. Akademi Ödülleri)",
+      "1991 (63. Akademi Ödülleri)"
+    ],
+    "options_en": [
+      "1990 (62nd Academy Awards)",
+      "1993 (65th Academy Awards)",
+      "1992 (64th Academy Awards)",
+      "1991 (63rd Academy Awards)"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1991 filmleri 1992 yılında düzenlenen 64. Akademi Ödülleri'nde yarışmıştır.",
+    "explanation_en": "It won at the 64th Academy Awards held in 1992.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_022_q50",
+    "showId": "movie_022",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Anthony Hopkins ve Jodie Foster, 1992 Oscar zaferlerinin yanı sıra aynı yıl hangi İngiliz ödül töreninde de En İyi Erkek ve En İyi Kadın Oyuncu ödüllerini almıştır?",
+    "question_en": "Besides the Oscars, at which other major awards did both Anthony Hopkins and Jodie Foster win Best Actor and Best Actress?",
+    "options_tr": [
+      "Sundance",
+      "César Ödülleri",
+      "BAFTA (British Academy Film Awards)",
+      "Cannes Film Festivali"
+    ],
+    "options_en": [
+      "Sundance",
+      "César Awards",
+      "BAFTA (British Academy Film Awards)",
+      "Cannes Film Festival"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Wikipedia ödül tablosuna göre ikili hem Oscar hem BAFTA'da en iyi oyuncu ödüllerini kazanmıştır.",
+    "explanation_en": "Both Hopkins and Foster also won BAFTA Awards for their performances.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

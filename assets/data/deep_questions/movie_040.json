@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_040_q01",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Whiplash (2014) filminin yazarı ve yönetmeni kimdir?",
+    "question_en": "Who wrote and directed Whiplash (2014)?",
+    "options_tr": [
+      "Barry Jenkins",
+      "Denis Villeneuve",
+      "Damien Chazelle",
+      "Ari Aster"
+    ],
+    "options_en": [
+      "Barry Jenkins",
+      "Denis Villeneuve",
+      "Damien Chazelle",
+      "Ari Aster"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Whiplash, Damien Chazelle tarafından yazılıp yönetilmiştir.",
+    "explanation_en": "Whiplash was written and directed by Damien Chazelle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q02",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde hırslı genç caz davulcusu Andrew Neiman'ı kim canlandırmıştır?",
+    "question_en": "Who starred as young jazz drummer Andrew Neiman in Whiplash?",
+    "options_tr": [
+      "Taron Egerton",
+      "Timothée Chalamet",
+      "Ansel Elgort",
+      "Miles Teller"
+    ],
+    "options_en": [
+      "Taron Egerton",
+      "Timothée Chalamet",
+      "Ansel Elgort",
+      "Miles Teller"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Andrew Neiman rolünü Miles Teller canlandırmıştır.",
+    "explanation_en": "Miles Teller starred as Andrew Neiman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q03",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Acımasız ve mükemmeliyetçi orkestra şefi Terence Fletcher'ı kim canlandırmış ve bu rolle En İyi Yardımcı Erkek Oyuncu Oscar'ını kazanmıştır?",
+    "question_en": "Who portrayed abusive conductor Terence Fletcher and won the Oscar for Best Supporting Actor?",
+    "options_tr": [
+      "J. K. Simmons",
+      "Bryan Cranston",
+      "Willem Dafoe",
+      "Edward Norton"
+    ],
+    "options_en": [
+      "J. K. Simmons",
+      "Bryan Cranston",
+      "Willem Dafoe",
+      "Edward Norton"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "J. K. Simmons, Terence Fletcher rolüyle Oscar, Altın Küre, BAFTA, SAG ve Critics' Choice ödüllerini kazanmıştır.",
+    "explanation_en": "J. K. Simmons played Terence Fletcher, winning the Academy Award, Golden Globe, BAFTA, SAG, and Critics' Choice awards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q04",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Terence Fletcher'ın tempo tutturamadığı gerekçesiyle Andrew'ya tokat atarken ve sandalye fırlatırken söylediği ikonik replik nedir?",
+    "question_en": "What iconic line does Terence Fletcher repeat while slapping Andrew during tempo rehearsal?",
+    "options_tr": [
+      "'Play it again'",
+      "'Not quite my tempo' ('Tam olarak benim tempom değil')",
+      "'Faster, boy!'",
+      "'Good job'"
+    ],
+    "options_en": [
+      "'Play it again'",
+      "'Not quite my tempo'",
+      "'Faster, boy!'",
+      "'Good job'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fletcher'ın 'Not quite my tempo' repliği sinema ve internet kültürünün en bilinen sözlerinden biridir.",
+    "explanation_en": "Fletcher's 'Not quite my tempo' became one of the film's most iconic and viral lines.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q05",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Terence Fletcher'a göre İngilizcedeki en zararlı iki kelime nedir?",
+    "question_en": "According to Terence Fletcher, what are the two most harmful words in the English language?",
+    "options_tr": [
+      "'I quit'",
+      "'Try again'",
+      "'Good job' ('Aferin / İyi iş')",
+      "'Too bad'"
+    ],
+    "options_en": [
+      "'I quit'",
+      "'Try again'",
+      "'Good job'",
+      "'Too bad'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fletcher, 'İngilizcede \"good job\" (iyi iş) kelimelerinden daha zararlı iki kelime yoktur' diyerek övgünün sanatçıyı tembelleştirdiğini savunur.",
+    "explanation_en": "Fletcher famously declares, 'There are no two words in the English language more harmful than \"good job.\"'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q06",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Andrew'nun filmin sonunda sahneyi devralıp uzun bir davul solosu çaldığı ünlü caz parçası hangisidir?",
+    "question_en": "Which jazz piece does Andrew cue the band into for his climactic drum solo at the end of the film?",
+    "options_tr": [
+      "Whiplash",
+      "Take Five",
+      "Upswingin'",
+      "Caravan"
+    ],
+    "options_en": [
+      "Whiplash",
+      "Take Five",
+      "Upswingin'",
+      "Caravan"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Andrew, sahneye geri dönüp Fletcher'ın sözünü keserek gruba 'Caravan' parçasını başlatır ve unutulmaz bir solo çalar.",
+    "explanation_en": "Andrew cues the band into 'Caravan' and improvises a lengthy, triumphant drum solo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q07",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Andrew Neiman New York'taki hangi prestijli müzik okulunda okumaktadır?",
+    "question_en": "What is the name of the prestigious New York City music school Andrew attends?",
+    "options_tr": [
+      "Shaffer Konservatuvarı (Shaffer Conservatory)",
+      "Juilliard School",
+      "Berklee College",
+      "Manhattan School of Music"
+    ],
+    "options_en": [
+      "Shaffer Conservatory",
+      "Juilliard School",
+      "Berklee College",
+      "Manhattan School of Music"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Andrew, New York'taki kurgusal Shaffer Konservatuvarı'nda okumaktadır.",
+    "explanation_en": "Andrew attends the prestigious Shaffer Conservatory in New York City.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q08",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Andrew'nun babası Jim Neiman'ı kim canlandırmıştır?",
+    "question_en": "Who played Andrew's supportive father, Jim Neiman?",
+    "options_tr": [
+      "Kevin Bacon",
+      "Paul Reiser",
+      "Michael Keaton",
+      "Bryan Cranston"
+    ],
+    "options_en": [
+      "Kevin Bacon",
+      "Paul Reiser",
+      "Michael Keaton",
+      "Bryan Cranston"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jim Neiman rolünü Paul Reiser oynamıştır.",
+    "explanation_en": "Paul Reiser played Jim Neiman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q09",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Whiplash'ın müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the music for Whiplash (2014)?",
+    "options_tr": [
+      "Alexandre Desplat",
+      "Hans Zimmer",
+      "Justin Hurwitz",
+      "Trent Reznor"
+    ],
+    "options_en": [
+      "Alexandre Desplat",
+      "Hans Zimmer",
+      "Justin Hurwitz",
+      "Trent Reznor"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin müzikleri Damien Chazelle'in daimi bestecisi Justin Hurwitz tarafından bestelenmiştir.",
+    "explanation_en": "The music was composed by Justin Hurwitz.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q10",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Whiplash kaç Akademi Ödülü (Oscar) kazanmıştır?",
+    "question_en": "How many Academy Awards did Whiplash win?",
+    "options_tr": [
+      "1",
+      "2",
+      "5",
+      "3"
+    ],
+    "options_en": [
+      "1",
+      "2",
+      "5",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Whiplash; En İyi Yardımcı Erkek Oyuncu (J. K. Simmons), En İyi Kurgu (Tom Cross) ve En İyi Ses Miksajı olmak üzere 3 Oscar kazanmıştır.",
+    "explanation_en": "Whiplash won three Oscars: Best Supporting Actor, Best Film Editing, and Best Sound Mixing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q11",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fletcher'ın caz kulübünde Andrew'ya anlattığı hikayede, hangi caz efsanesinin kafasına Jo Jones tarafından zil (cymbal) fırlatıldığı iddia edilir?",
+    "question_en": "In Fletcher's story at the jazz club, which jazz legend allegedly had a cymbal thrown at him by Jo Jones?",
+    "options_tr": [
+      "Charlie Parker",
+      "Miles Davis",
+      "John Coltrane",
+      "Dizzy Gillespie"
+    ],
+    "options_en": [
+      "Charlie Parker",
+      "Miles Davis",
+      "John Coltrane",
+      "Dizzy Gillespie"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Fletcher, Jo Jones'un Charlie Parker'ın kafasına zil fırlattığını ve Parker'ın yılmayıp ertesi yıl efsane olarak döndüğünü anlatır.",
+    "explanation_en": "Fletcher cites the story where Jo Jones allegedly threw a cymbal at Charlie Parker.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q12",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fletcher'ın eski öğrencisi Sean Casey'nin aslında nasıl öldüğü ortaya çıkar?",
+    "question_en": "How did Fletcher's former student Sean Casey actually die?",
+    "options_tr": [
+      "Trafik kazasında",
+      "Fletcher'ın istismarının yol açtığı depresyon ve kaygı nedeniyle kendini asarak",
+      "Kalp krizinden",
+      "Aşırı dozdan"
+    ],
+    "options_en": [
+      "In a car crash",
+      "Hanged himself after suffering from depression and anxiety inflicted by Fletcher's abuse",
+      "Heart attack",
+      "Overdose"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fletcher trafik kazası dese de Sean Casey'nin ailesinin avukatı, Casey'nin Fletcher'ın baskısı yüzünden intihar ettiğini açıklar.",
+    "explanation_en": "Casey's parents' lawyer explains that Casey actually hanged himself after suffering depression and anxiety inflicted by Fletcher's abuse.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q13",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew, Fletcher'ın grubundan kovulmadan önce katılacağı yarışmaya yetişirken başına hangi kaza gelir?",
+    "question_en": "What happens to Andrew on his way to the competition after renting a car and racing back for his drumsticks?",
+    "options_tr": [
+      "Treni kaçırır",
+      "Bileğini burkar",
+      "Arabasına bir kamyon çarpar (hit by a truck)",
+      "Polis tarafından durdurulur"
+    ],
+    "options_en": [
+      "Misses the train",
+      "Sprains his ankle",
+      "His car is hit by a truck",
+      "Stopped by police"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Unuttuğu bagetlerini alıp yetişmeye çalışırken Andrew'nun kiraladığı arabaya bir kamyon çarpar; kanlar içinde sahneye koşar.",
+    "explanation_en": "Andrew's car is hit by a truck on the way back; bloodied and weak, he runs to the theater.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q14",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Festivalde Fletcher, Andrew'nun aleyhinde tanıklık yaptığını bildiğini ortaya çıkarıp intikam almak için hangi parçayı başlatır?",
+    "question_en": "How does Fletcher exact revenge on Andrew at the JVC Jazz Festival?",
+    "options_tr": [
+      "Caravan",
+      "St. Thomas",
+      "Whiplash",
+      "Andrew'nun bilmediği ve notalarının elinde olmadığı 'Upswingin'' parçasını"
+    ],
+    "options_en": [
+      "Caravan",
+      "St. Thomas",
+      "Whiplash",
+      "Leads the band into 'Upswingin'', a song Andrew doesn't know nor has the sheet music to"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fletcher intikam için Andrew'nun hiç bilmediği ve notalarının bulunmadığı Tim Simonec'in 'Upswingin'' parçasını başlatır.",
+    "explanation_en": "Fletcher leads the band into Tim Simonec's 'Upswingin'', a song Andrew does not know nor have the sheet music to.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q15",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew'nun ilk yarışmada notalarını kaybedip yerine geçtiği ana davulcu kimdir?",
+    "question_en": "Who is the core drummer whose sheet music Andrew misplaces before stepping in at the competition?",
+    "options_tr": [
+      "Carl Tanner",
+      "Ryan Connolly",
+      "Sean Casey",
+      "Frank Neiman"
+    ],
+    "options_en": [
+      "Carl Tanner",
+      "Ryan Connolly",
+      "Sean Casey",
+      "Frank Neiman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Andrew, ana davulcu Carl Tanner'ın notalarını kaybeder ancak parçayı ezberlediğini söyleyerek onun yerine çalar.",
+    "explanation_en": "Andrew misplaces core drummer Carl Tanner's sheet music and performs in his stead from memory.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q16",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fletcher'ın daha sonra Andrew'nun yerine ana davulculuğa getirdiği diğer davulcu kimdir?",
+    "question_en": "Who is the drummer Fletcher abruptly assigns as core drummer over Andrew?",
+    "options_tr": [
+      "Carl Tanner",
+      "Ryan Connolly",
+      "Sean Casey",
+      "Tim Simonec"
+    ],
+    "options_en": [
+      "Carl Tanner",
+      "Ryan Connolly",
+      "Sean Casey",
+      "Tim Simonec"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fletcher, Andrew'yu terfi ettirdikten kısa süre sonra Ryan Connolly'yi (Austin Stowell) ana davulcu yapar.",
+    "explanation_en": "Fletcher promotes Andrew, then abruptly reassigns the core drummer position to Ryan Connolly.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q17",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew'nun müziğe takıntısı yüzünden ayrıldığı kız arkadaşı Nicole'ü kim canlandırmıştır?",
+    "question_en": "Who played Andrew's girlfriend Nicole?",
+    "options_tr": [
+      "Shailene Woodley",
+      "Emma Stone",
+      "Melissa Benoist",
+      "Dakota Johnson"
+    ],
+    "options_en": [
+      "Shailene Woodley",
+      "Emma Stone",
+      "Melissa Benoist",
+      "Dakota Johnson"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nicole karakterini Melissa Benoist canlandırmıştır.",
+    "explanation_en": "Melissa Benoist played Nicole.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q18",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash ilk prömiyerini Ocak 2014'te hangi ünlü festivalde yapmış ve burada hem İzleyici Ödülü'nü hem Büyük Jüri Ödülü'nü kazanmıştır?",
+    "question_en": "At which festival did Whiplash premiere in January 2014, winning both the Audience Award and Grand Jury Prize?",
+    "options_tr": [
+      "Cannes Film Festivali",
+      "Venedik Film Festivali",
+      "Toronto Film Festivali",
+      "Sundance Film Festivali"
+    ],
+    "options_en": [
+      "Cannes Film Festival",
+      "Venice Film Festival",
+      "Toronto Film Festival",
+      "Sundance Film Festival"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 16 Ocak 2014'te Sundance Film Festivali'nde prömiyer yapmış ve iki büyük ödülü kazanmıştır.",
+    "explanation_en": "Whiplash premiered at the 2014 Sundance Film Festival, winning both the Audience Award Dramatic and Grand Jury Prize Dramatic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q19",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash'ın kurgusunu yapıp En İyi Kurgu Oscar'ını kazanan kurgucu kimdir?",
+    "question_en": "Who won the Academy Award for Best Film Editing for Whiplash?",
+    "options_tr": [
+      "Tom Cross",
+      "Thelma Schoonmaker",
+      "Lee Smith",
+      "Hank Corwin"
+    ],
+    "options_en": [
+      "Tom Cross",
+      "Thelma Schoonmaker",
+      "Lee Smith",
+      "Hank Corwin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin kurgucusu Tom Cross En İyi Kurgu Oscar'ını kazanmıştır.",
+    "explanation_en": "Tom Cross won the Academy Award for Best Film Editing for Whiplash.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q20",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash filminin süresi ve bütçesi ne kadardır?",
+    "question_en": "What were the running time and budget of Whiplash (2014)?",
+    "options_tr": [
+      "130 dakika, 20 milyon dolar",
+      "106 dakika, 3.3 milyon dolar",
+      "90 dakika, 1 milyon dolar",
+      "122 dakika, 12 milyon dolar"
+    ],
+    "options_en": [
+      "130 minutes, $20 million",
+      "106 minutes, $3.3 million",
+      "90 minutes, $1 million",
+      "122 minutes, $12 million"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "106 dakikalık film sadece 3.3 milyon dolar bütçeyle çekilmiş ve 50.4 milyon dolar hasılat yapmıştır.",
+    "explanation_en": "The 106-minute film was made on a $3.3 million budget and grossed $50.4 million.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q21",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew Neiman filmin başında kaç yaşındadır?",
+    "question_en": "How old is Andrew Neiman at the start of Whiplash?",
+    "options_tr": [
+      "17",
+      "22",
+      "19",
+      "25"
+    ],
+    "options_en": [
+      "17",
+      "22",
+      "19",
+      "25"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Andrew Neiman, New York'taki Shaffer Konservatuvarı'nda okuyan 19 yaşındaki bir caz davulcusudur.",
+    "explanation_en": "Nineteen-year-old jazz drummer Andrew Neiman attends Shaffer Conservatory.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q22",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fletcher'ın ilk provada Andrew'ya sandalye fırlatıp tokat attığı parça hangisidir?",
+    "question_en": "Which piece is the ensemble rehearsing when Fletcher throws a chair at Andrew and slaps him?",
+    "options_tr": [
+      "Caravan",
+      "Cherokee",
+      "Upswingin'",
+      "Whiplash (Hank Levy)"
+    ],
+    "options_en": [
+      "Caravan",
+      "Cherokee",
+      "Upswingin'",
+      "Whiplash (by Hank Levy)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İlk provada Hank Levy'nin 'Whiplash' parçasını çalarlarken Fletcher tempoyu tutturamadığı gerekçesiyle Andrew'ya saldırır.",
+    "explanation_en": "When Andrew fails to keep tempo on Hank Levy's 'Whiplash' during his first rehearsal, Fletcher throws a chair at him and slaps him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q23",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fletcher, Sean Casey'nin öldüğünü duyurduğu provada üç davulcuyu hangi parça üzerinde 5 saat boyunca zorlar?",
+    "question_en": "Which piece does Fletcher force the three drummers to play at a faster tempo during a grueling five-hour practice?",
+    "options_tr": [
+      "Caravan",
+      "Whiplash",
+      "Upswingin'",
+      "Donna Lee"
+    ],
+    "options_en": [
+      "Caravan",
+      "Whiplash",
+      "Upswingin'",
+      "Donna Lee"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Fletcher üç davulcuyu 'Caravan' parçasında daha hızlı bir tempoda 5 saatlik acımasız bir provada zorlar.",
+    "explanation_en": "He pushes the three drummers to play at a faster tempo on 'Caravan' for a grueling five-hour practice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q24",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew, kamyon çarptıktan sonra kanlar içinde sahneye çıkıp çalamayınca Fletcher ne yapar, Andrew buna nasıl karşılık verir?",
+    "question_en": "What happens onstage after a bloodied Andrew struggles to keep tempo following his car crash?",
+    "options_tr": [
+      "Fletcher ona yardım eder",
+      "Fletcher konseri durdurup onu kovar; öfkelenen Andrew sahnede Fletcher'a saldırır ve okuldan atılır",
+      "Andrew bayılır",
+      "Seyirciler alkışlar"
+    ],
+    "options_en": [
+      "Fletcher helps him",
+      "Fletcher halts the performance to dismiss him; enraged, Andrew attacks Fletcher onstage and is expelled",
+      "Andrew faints",
+      "The audience cheers"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fletcher performansı durdurup Andrew'yu kovunca, öfkeden deliye dönen Andrew sahnede Fletcher'ın üzerine atlar ve okuldan atılır.",
+    "explanation_en": "Fletcher halts the performance to dismiss him; enraged, Andrew attacks Fletcher onstage and is expelled from Shaffer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q25",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew, Shaffer'dan atıldıktan aylar sonra Fletcher ile nerede yeniden karşılaşır?",
+    "question_en": "Where does Andrew encounter Fletcher months after being expelled from Shaffer?",
+    "options_tr": [
+      "Bir müzik mağazasında",
+      "Metroda",
+      "Fletcher'ın piyano çaldığı bir caz kulübünde (jazz club)",
+      "Havaalanında"
+    ],
+    "options_en": [
+      "In a music store",
+      "In the subway",
+      "At a jazz club where Fletcher is playing piano",
+      "At an airport"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Davulu bırakmış olan Andrew, aylarca sonra Fletcher'ı bir caz kulübünde piyano çalarken görür.",
+    "explanation_en": "Months later, Andrew encounters Fletcher playing piano at a jazz club.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q26",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fletcher, Andrew'yu profesyonel grubuyla nerede çalmaya davet eder?",
+    "question_en": "Where does Fletcher invite Andrew to perform with his professional band?",
+    "options_tr": [
+      "Monterey Caz Festivali",
+      "Newport Caz Festivali",
+      "Montreux Caz Festivali",
+      "New York JVC Caz Festivali (Carnegie Hall)"
+    ],
+    "options_en": [
+      "Monterey Jazz Festival",
+      "Newport Jazz Festival",
+      "Montreux Jazz Festival",
+      "A New York JVC Jazz Festival (Carnegie Hall)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fletcher, Andrew'yu New York JVC Caz Festivali'nde (Carnegie Hall) profesyonel grubuyla çalmaya davet eder.",
+    "explanation_en": "Fletcher invites Andrew to perform with his professional band at a New York JVC Jazz Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q27",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew, Fletcher aleyhine tanıklık yapmayı nasıl kabul eder?",
+    "question_en": "How does Andrew testify against Fletcher?",
+    "options_tr": [
+      "İsimsiz olarak (anonymously) tanıklık yaparak",
+      "Televizyona çıkarak",
+      "Basın toplantısı düzenleyerek",
+      "Polise giderek"
+    ],
+    "options_en": [
+      "Anonymously",
+      "On television",
+      "At a press conference",
+      "Going to the police"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Andrew, babası Jim'in isteğiyle Sean Casey'nin ailesinin avukatıyla görüşür ve isimsiz (anonymously) tanıklık yapmayı kabul eder.",
+    "explanation_en": "Andrew agrees to anonymously testify against Fletcher.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q28",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew'nun Fletcher'ın 'Upswingin'' tuzağıyla rezil olup sahneden indikten sonra tekrar sahneye dönmesine kim sebep olur?",
+    "question_en": "What happens right before Andrew decides to return to the stage at the JVC Jazz Festival?",
+    "options_tr": [
+      "Fletcher özür diler",
+      "Babası Jim ona sarılır",
+      "Nicole arar",
+      "Carl Tanner gelir"
+    ],
+    "options_en": [
+      "Fletcher apologizes",
+      "His father Jim embraces him",
+      "Nicole calls",
+      "Carl Tanner arrives"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Aşağılanmış halde kulise dönen Andrew'ya babası Jim sarılır; bunun ardından Andrew sahneye geri dönüp davulun başına geçer.",
+    "explanation_en": "After Jim embraces him, Andrew returns to the stage, reclaims the drum kit, and cues the band into 'Caravan.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q29",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Caravan solosunun sonunda Terence Fletcher, Andrew'nun performansına nasıl tepki verir?",
+    "question_en": "How does Fletcher react at the end of Andrew's 'Caravan' solo?",
+    "options_tr": [
+      "Sahneden iner",
+      "Mikrofonu fırlatır",
+      "Onaylayarak başını sallar ve son akoru işaret eder (nods in approval before cueing the final chord)",
+      "Güler"
+    ],
+    "options_en": [
+      "Walks offstage",
+      "Throws the microphone",
+      "Nods in approval before cueing the final chord",
+      "Laughs"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Önce kızsa da şefliğe devam eden Fletcher, solonun sonunda onaylayarak başını sallar ve final akorunu yönetir.",
+    "explanation_en": "Towards the end of 'Caravan', Fletcher nods in approval before cueing the final chord.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q30",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash'ın görüntü yönetmeni kimdir?",
+    "question_en": "Who was the cinematographer of Whiplash (2014)?",
+    "options_tr": [
+      "Linus Sandgren",
+      "Bradford Young",
+      "Roger Deakins",
+      "Sharone Meir"
+    ],
+    "options_en": [
+      "Linus Sandgren",
+      "Bradford Young",
+      "Roger Deakins",
+      "Sharone Meir"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin görüntü yönetmeni Sharone Meir'dir.",
+    "explanation_en": "The cinematography was by Sharone Meir.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q31",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash dünya genelinde gişede ne kadar hasılat elde etmiştir?",
+    "question_en": "How much did Whiplash gross worldwide?",
+    "options_tr": [
+      "50.4 milyon dolar",
+      "15 milyon dolar",
+      "110 milyon dolar",
+      "25 milyon dolar"
+    ],
+    "options_en": [
+      "$50.4 million",
+      "$15 million",
+      "$110 million",
+      "$25 million"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "3.3 milyon dolarlık bütçesine karşılık 50.4 milyon dolar hasılat elde etmiştir.",
+    "explanation_en": "Whiplash grossed $50.4 million worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q32",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew Neiman'ın aşırı çalışması nedeniyle pratik yaparken sık sık başına ne gelir?",
+    "question_en": "What happens to Andrew's hands from his excessive drumming practice?",
+    "options_tr": [
+      "Nasırlaşır ama hiç kanamaz",
+      "Elleri kanayana kadar çalışır (practices until his hands bleed)",
+      "Bileği kırılır",
+      "Çatlar"
+    ],
+    "options_en": [
+      "Callus without bleeding",
+      "He excessively practices, often until his hands bleed",
+      "Breaks his wrist",
+      "Gets frostbite"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fletcher'ı etkilemek isteyen Andrew, çoğu zaman elleri kanayana kadar durmadan çalışır.",
+    "explanation_en": "Determined to impress Fletcher, Andrew excessively practices, often until his hands bleed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q33",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew'nun otobüsü yarışmaya giderken neden yolda kalır?",
+    "question_en": "Why is Andrew delayed on his way to the next competition?",
+    "options_tr": [
+      "Trafik kazası olur",
+      "Yanlış otobüse biner",
+      "Otobüsünün lastiği patlar (gets a flat tire)",
+      "Kar yağar"
+    ],
+    "options_en": [
+      "Traffic accident",
+      "Boards the wrong bus",
+      "His bus gets a flat tire",
+      "Snowstorm"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yarışmaya giderken bindiği otobüsün lastiği patlar, bu yüzden araba kiralamak zorunda kalır.",
+    "explanation_en": "Andrew's bus gets a flat tire on his way to the next competition.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q34",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew kiraladığı arabanın ofisinde neyini unuttuğu için geri dönmek zorunda kalır?",
+    "question_en": "What does Andrew forget at the rental car office, forcing him to race back?",
+    "options_tr": [
+      "Cüzdanını",
+      "Telefonunu",
+      "Nota kağıtlarını",
+      "Bagetlerini (drumsticks)"
+    ],
+    "options_en": [
+      "His wallet",
+      "His phone",
+      "His sheet music",
+      "His drumsticks"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Andrew kiralama ofisinde bagetlerini (drumsticks) unuttuğu için geri döner ve dönüş yolunda kamyon çarpar.",
+    "explanation_en": "He arrives late and forgets his drumsticks at the rental office, racing back to retrieve them.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q35",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew'nun ilk yarışmada Carl Tanner yerine çalabilmesini sağlayan yeteneği nedir?",
+    "question_en": "How is Andrew able to perform in Carl Tanner's place after misplacing Tanner's sheet music?",
+    "options_tr": [
+      "Parçayı tamamen ezberlediğini (memorized the music) söyler",
+      "Doğaçlama çalar",
+      "Tanner kulağına fısıldar",
+      "Başka bir nota bulur"
+    ],
+    "options_en": [
+      "He professes that he memorized the music",
+      "Improvises",
+      "Tanner whispers to him",
+      "Finds a spare copy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tanner notasız çalamayınca Andrew müziği ezberlediğini söyler ve Fletcher onu sahneye çıkarır; Shaffer yarışmayı kazanır.",
+    "explanation_en": "Tanner cannot play without the sheets, yet Andrew professes that he memorized the music.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q36",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash'ın yapım şirketleri arasında korku filmleriyle de bilinen hangi ünlü stüdyo yer almaktadır?",
+    "question_en": "Which production company (also famous for horror films) co-produced Whiplash?",
+    "options_tr": [
+      "A24",
+      "Blumhouse Productions",
+      "Miramax",
+      "Lionsgate"
+    ],
+    "options_en": [
+      "A24",
+      "Blumhouse Productions",
+      "Miramax",
+      "Lionsgate"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film; Bold Films, Blumhouse Productions ve Right of Way Films ortak yapımıdır.",
+    "explanation_en": "The production companies were Bold Films, Blumhouse Productions, and Right of Way Films.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q37",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash'ın ABD'deki dağıtımını hangi şirket yapmıştır?",
+    "question_en": "Which company distributed Whiplash in the United States?",
+    "options_tr": [
+      "Fox Searchlight",
+      "Focus Features",
+      "Sony Pictures Classics",
+      "A24"
+    ],
+    "options_en": [
+      "Fox Searchlight",
+      "Focus Features",
+      "Sony Pictures Classics",
+      "A24"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin dağıtımını Sony Pictures Classics üstlenmiştir.",
+    "explanation_en": "Whiplash was distributed by Sony Pictures Classics.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q38",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "87. Akademi Ödülleri'nde Whiplash, kazandığı 3 Oscar dışında hangi iki büyük kategoride daha aday gösterilmiştir?",
+    "question_en": "Besides its 3 wins, for which two major Oscars was Whiplash nominated?",
+    "options_tr": [
+      "En İyi Yönetmen ve En İyi Görüntü",
+      "En İyi Ses Kurgusu ve En İyi Sanat Yönetimi",
+      "En İyi Özgün Müzik ve En İyi Erkek Oyuncu",
+      "En İyi Film (Best Picture) ve En İyi Uyarlama Senaryo (Best Adapted Screenplay)"
+    ],
+    "options_en": [
+      "Best Director and Best Cinematography",
+      "Best Sound Editing and Best Production Design",
+      "Best Original Score and Best Actor",
+      "Best Picture and Best Adapted Screenplay"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, En İyi Film ve En İyi Uyarlama Senaryo dallarında da Oscar'a aday gösterilmiştir.",
+    "explanation_en": "It was also nominated for Best Picture and Best Adapted Screenplay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q39",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash'ın ABD'deki geniş vizyon tarihi nedir?",
+    "question_en": "When was Whiplash released theatrically in the United States?",
+    "options_tr": [
+      "10 Ekim 2014",
+      "16 Ocak 2014",
+      "25 Aralık 2014",
+      "5 Mart 2015"
+    ],
+    "options_en": [
+      "October 10, 2014",
+      "January 16, 2014",
+      "December 25, 2014",
+      "March 5, 2015"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "16 Ocak 2014'te Sundance'te prömiyer yapan film, 10 Ekim 2014'te ABD'de vizyona girmiştir.",
+    "explanation_en": "After premiering at Sundance on January 16, 2014, it was released in the US on October 10, 2014.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q40",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew'nun amcası Frank Neiman'ı ve okul görevlisi Mr. Kramer'ı kimler canlandırmıştır?",
+    "question_en": "Who played Frank Neiman and Mr. Kramer in Whiplash?",
+    "options_tr": [
+      "Paul Reiser ve J. K. Simmons",
+      "Chris Mulkey ve Damon Gupton",
+      "Austin Stowell ve Nate Lang",
+      "Miles Teller ve Tom Cross"
+    ],
+    "options_en": [
+      "Paul Reiser and J. K. Simmons",
+      "Chris Mulkey and Damon Gupton",
+      "Austin Stowell and Nate Lang",
+      "Miles Teller and Tom Cross"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Frank Neiman'ı Chris Mulkey, Mr. Kramer'ı ise Damon Gupton canlandırmıştır.",
+    "explanation_en": "Chris Mulkey played Frank Neiman and Damon Gupton played Mr. Kramer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q41",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fletcher'ın eski öğrencisi Sean Casey'nin ölümü sonrasında Fletcher'a ne olmuştur?",
+    "question_en": "What happens to Fletcher after Andrew anonymously testifies against him?",
+    "options_tr": [
+      "Hapse girer",
+      "Müdür olur",
+      "Shaffer Konservatuvarı'ndan kovulur (ve caz kulübünde piyano çalarken görülür)",
+      "Avrupa'ya taşınır"
+    ],
+    "options_en": [
+      "Goes to prison",
+      "Becomes dean",
+      "He is fired from Shaffer (later seen playing piano at a jazz club)",
+      "Moves to Europe"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Andrew'nun tanıklığı üzerine Fletcher konservatuvardaki görevinden ayrılmak/kovulmak zorunda kalır ve geçimini caz kulübünde piyano çalarak sağlar.",
+    "explanation_en": "Following the testimony, Fletcher loses his Shaffer position and is later seen playing piano at a jazz club.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q42",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "J. K. Simmons, Whiplash'taki Terence Fletcher rolüyle tek bir sezonda hangi beş büyük ödülü (Grand Slam) kazanmıştır?",
+    "question_en": "Which five major Best Supporting Actor awards did J. K. Simmons sweep for Whiplash?",
+    "options_tr": [
+      "Sundance, Spirit, Gotham, SAG ve Oscar",
+      "Oscar, Cannes, Berlin, Venedik ve BAFTA",
+      "Emmy, Tony, Grammy, Oscar ve Altın Küre",
+      "Oscar, Altın Küre, BAFTA, Critics' Choice ve SAG"
+    ],
+    "options_en": [
+      "Sundance, Spirit, Gotham, SAG, and Oscar",
+      "Oscar, Cannes, Berlin, Venice, and BAFTA",
+      "Emmy, Tony, Grammy, Oscar, and Golden Globe",
+      "Academy, Golden Globe, BAFTA, Critics' Choice, and Screen Actors Guild awards"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Simmons; Oscar, Altın Küre, BAFTA, Critics' Choice ve SAG ödüllerinin beşini de kazanmıştır.",
+    "explanation_en": "Simmons won the Academy, Golden Globe, BAFTA, Critics' Choice, and Screen Actors Guild awards for Best Supporting Actor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q43",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fletcher, Andrew'yu ilk başta nasıl keşfeder?",
+    "question_en": "How does Terence Fletcher first discover Andrew Neiman?",
+    "options_tr": [
+      "Andrew'nun gece tek başına davul çalışırken onu duymasıyla",
+      "Bir konserde",
+      "Öğretmen tavsiyesiyle",
+      "İnternetteki videosuyla"
+    ],
+    "options_en": [
+      "Overhearing Andrew practicing drums alone",
+      "At a concert",
+      "On a teacher's recommendation",
+      "From an online video"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Fletcher, Andrew'nun tek başına pratik yaptığını duyduktan sonra onu seçkin orkestrasına yedek davulcu olarak alır.",
+    "explanation_en": "Fletcher overhears Andrew practicing and later recruits him into his ensemble as a backup.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q44",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash'ın açılışındaki sahnede Andrew ve babası Jim arasındaki yakın ilişkiyi gösteren ve Jim'in her zaman yanında taşıdığı atıştırmalık nedir... Dur, kaynaklarda var mı? Kaynaklarda yok! Onun yerine kaynaklarda olan bir soru soralım: Andrew'nun Shaffer'da çaldığı grubun adı nedir?",
+    "question_en": "What is the name of Fletcher's prestigious ensemble at Shaffer Conservatory?",
+    "options_tr": [
+      "Big Jazz",
+      "Studio Band",
+      "Manhattan Swing",
+      "Blue Note"
+    ],
+    "options_en": [
+      "Big Jazz",
+      "Studio Band",
+      "Manhattan Swing",
+      "Blue Note"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fletcher'ın yönettiği prestijli okul orkestrası 'Studio Band' olarak anılır.",
+    "explanation_en": "Fletcher's prestigious ensemble at Shaffer is referred to as the Studio Band.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q45",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Onedio ve Ekşi Şeyler'e göre Whiplash'taki tokat sahnesinde J. K. Simmons ve Miles Teller arasında gerçekte ne yaşanmıştır?",
+    "question_en": "According to Turkish viral scene reports (Onedio/Ekşi Şeyler), what happened during the slap scene?",
+    "options_tr": [
+      "Hiç temas olmadı",
+      "Sadece ses efektiydi",
+      "Gerçek tokat atıldı (real slaps were used)",
+      "Dublör kullanıldı"
+    ],
+    "options_en": [
+      "No contact was made",
+      "It was only a sound effect",
+      "A real slap was delivered during filming",
+      "A stunt double was used"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tempo sahnesinde J. K. Simmons'ın Miles Teller'a gerçekten tokat atması sahnenin viral olmasında büyük rol oynamıştır.",
+    "explanation_en": "The real slap delivered during the tempo rehearsal scene became one of the most talked-about viral moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q46",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew'nun kendi ailesiyle arası neden açılır ve kız arkadaşı Nicole'den neden ayrılır?",
+    "question_en": "Why does Andrew clash with his family and break up with Nicole?",
+    "options_tr": [
+      "Başka şehre taşındığı için",
+      "Nicole'ün okul değiştirmesiyle",
+      "Maddi sorunlar yüzünden",
+      "Müziğe olan tek odaklı takıntısı (single-mindedness toward music) nedeniyle"
+    ],
+    "options_en": [
+      "He moves to another city",
+      "Nicole changes schools",
+      "Financial problems",
+      "Due to his single-mindedness toward music"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Andrew'nun müziğe olan takıntılı odaklanması ailesiyle çatışmasına ve Nicole'den ayrılmasına yol açar.",
+    "explanation_en": "Andrew's single-mindedness toward music leads to clashing with his family and breaking up with Nicole.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q47",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fletcher'ın ilk provada Andrew'ya tokat atarken saydığı ve tempoyu sorduğu o gerilimli an hangi soru etrafında döner?",
+    "question_en": "In the viral tempo scene, what is Fletcher trying to get Andrew to identify?",
+    "options_tr": [
+      "Acele mi ettiğini yoksa geride mi kaldığını ('Are you rushing or are you dragging?')",
+      "Ses yüksekliğini",
+      "Nota anahtarını",
+      "Şarkının adını"
+    ],
+    "options_en": [
+      "Whether he is rushing or dragging",
+      "The volume",
+      "The musical key",
+      "The song's title"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Fletcher, 'Not quite my tempo' diyerek Andrew'nun tempoda acele mi ettiğini yoksa geride mi kaldığını anlamasını ister.",
+    "explanation_en": "Fletcher slaps Andrew repeatedly while demanding to know whether he is rushing or dragging the tempo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q48",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash'ta Carl Tanner'ı kim canlandırmıştır?",
+    "question_en": "Who played core drummer Carl Tanner?",
+    "options_tr": [
+      "Austin Stowell",
+      "Nate Lang",
+      "Miles Teller",
+      "Chris Mulkey"
+    ],
+    "options_en": [
+      "Austin Stowell",
+      "Nate Lang",
+      "Miles Teller",
+      "Chris Mulkey"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Carl Tanner rolünü Nate Lang canlandırmıştır.",
+    "explanation_en": "Nate Lang played Carl Tanner.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q49",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Whiplash'ta Ryan Connolly'yi kim canlandırmıştır?",
+    "question_en": "Who played drummer Ryan Connolly?",
+    "options_tr": [
+      "Damon Gupton",
+      "Nate Lang",
+      "Austin Stowell",
+      "Paul Reiser"
+    ],
+    "options_en": [
+      "Damon Gupton",
+      "Nate Lang",
+      "Austin Stowell",
+      "Paul Reiser"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ryan Connolly rolünü Austin Stowell oynamıştır.",
+    "explanation_en": "Austin Stowell played Ryan Connolly.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_040_q50",
+    "showId": "movie_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Whiplash hangi yılın Sundance Film Festivali'nde büyük çıkış yapmıştır?",
+    "question_en": "In what year did Whiplash premiere at the Sundance Film Festival?",
+    "options_tr": [
+      "2012",
+      "2018",
+      "2016",
+      "2014"
+    ],
+    "options_en": [
+      "2012",
+      "2018",
+      "2016",
+      "2014"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Whiplash, 16 Ocak 2014'te Sundance Film Festivali'nde prömiyer yapmıştır.",
+    "explanation_en": "Whiplash premiered at the Sundance Film Festival on January 16, 2014.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

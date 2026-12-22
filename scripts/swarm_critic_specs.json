@@ -1,0 +1,1767 @@
+{
+  "metadata": {
+    "author": "cinema-critic",
+    "version": "1.0",
+    "visualClueCount": 28,
+    "deepTriviaCount": 48,
+    "totalNewQuestions": 76,
+    "clueOutputDirectory": "assets/images/clues",
+    "clueImageSpec": {
+      "format": "JPEG",
+      "width": 640,
+      "height": 360,
+      "aspectRatio": "16:9",
+      "style": "dark-cinema high-recognition prop/scene, zero text spoilers, zero external URLs"
+    },
+    "correctIndexBalance": {
+      "visualClues": {
+        "0": 7,
+        "1": 7,
+        "2": 7,
+        "3": 7
+      },
+      "deepTrivia": {
+        "0": 13,
+        "1": 12,
+        "2": 12,
+        "3": 11
+      }
+    },
+    "deepTriviaBreakdown": {
+      "classic": 32,
+      "quote": 16
+    }
+  },
+  "visualClues": [
+    {
+      "id": "vc_01_behzat_tea",
+      "showId": "tr_006",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_behzat_tea.jpg",
+      "visualPrompt": "Dark cinema still life, 16:9: a classic curved Turkish tulip tea glass (ince belli çay bardağı) filled with dark crimson tea and a small metal teaspoon, sitting on a scratched Ankara homicide detective desk beside a worn case folder under moody cool fluorescent noir lighting, zero text or letters.",
+      "textTr": "Bu ince belli çay bardağı ve yıpranmış dava dosyasının yer aldığı Cinayet Büro, hangi şehirde görev yapmaktadır?",
+      "textEn": "In which Turkish city is the Homicide Bureau desk pictured with this iconic tulip tea glass located?",
+      "optionsTr": [
+        "Ankara",
+        "İstanbul",
+        "İzmir",
+        "Adana"
+      ],
+      "optionsEn": [
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Adana"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Behzat Ç. ve Cinayet Büro ekibi (Harun, Hayalet, Akbaba) tüm soruşturmalarını Ankara'da yürütür; soğuk Ankara geceleri ve ince belli bardakta çay dizinin ruhunu simgeler.",
+      "explanationEn": "Behzat Ç. and his Homicide Bureau team operate in Ankara, where endless tulip glasses of tea on scratched desks define the show's gritty atmosphere."
+    },
+    {
+      "id": "vc_02_sahsiyet_cat_mask",
+      "showId": "tr_001",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_sahsiyet_cat_mask.jpg",
+      "visualPrompt": "Dark neo-noir close-up, 16:9: a stylized minimalist black-and-white cat costume mask resting next to an antique brass key on a dark mahogany table, dramatic chiaroscuro rim lighting, atmospheric shadows, zero text or logos.",
+      "textTr": "Kendi adaletini sağlamak için bu kedi maskesini takan emekli adliye katibinin adı nedir?",
+      "textEn": "What is the name of the retired court clerk who wears this stylized cat mask while carrying out his vigilante justice?",
+      "optionsTr": [
+        "Nevra Elmas",
+        "Agâh Beyoğlu",
+        "Ateş Arbay",
+        "Zuhal Beyoğlu"
+      ],
+      "optionsEn": [
+        "Nevra Elmas",
+        "Agâh Beyoğlu",
+        "Ateş Arbay",
+        "Zuhal Beyoğlu"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Haluk Bilginer'in Emmy ödüllü performansıyla hayat verdiği emekli adliye katibi Agâh Beyoğlu, Alzheimer teşhisinin ardından bu kedi maskesiyle sembolik bir figüre dönüşür.",
+      "explanationEn": "Portrayed by Emmy-winner Haluk Bilginer, retired court clerk Agâh Beyoğlu dons this cat mask after his Alzheimer's diagnosis."
+    },
+    {
+      "id": "vc_03_gibi_kuki_collar",
+      "showId": "tr_003",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_gibi_kuki_collar.jpg",
+      "visualPrompt": "Dark cinema moody interior shot, 16:9: a small red leather pet dog collar with a blank shiny round brass tag resting on a woven living room rug beside a ceramic mug, soft warm lamp light against dark shadows, zero text or engraving.",
+      "textTr": "Yılmaz ve İlkkan'ı 1. bölümde absürt bir vicdan krizine sürükleyen, bu tasmayla özdeşleşen küçük köpeğin adı nedir?",
+      "textEn": "What is the name of the small dog from Episode 1 linked to this collar that sparks Yılmaz and İlkkan's absurd moral crisis?",
+      "optionsTr": [
+        "Badem",
+        "Pati",
+        "Kuki",
+        "Şanslı"
+      ],
+      "optionsEn": [
+        "Badem",
+        "Pati",
+        "Kuki",
+        "Şanslı"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Gibi'nin efsanevi ilk bölümü 'Kokariç'te, Yılmaz ve İlkkan'ın küçük köpek Kuki etrafında yaşadığı absürt gerilim dizinin kültleşmesini sağlamıştır.",
+      "explanationEn": "In Gibi's cult-favorite premiere episode 'Kokariç,' Yılmaz and İlkkan spiral into absurd paranoia over the small dog Kuki."
+    },
+    {
+      "id": "vc_04_prens_crown",
+      "showId": "tr_002",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_prens_crown.jpg",
+      "visualPrompt": "Dark cinematic medieval still life, 16:9: an ornate slightly tilted golden royal crown lined with crimson velvet and glowing gemstones resting on a carved dark stone throne armrest illuminated by flickering warm candlelight, zero text.",
+      "textTr": "Bu gösterişli tacın ve taht entrikalarının ait olduğu hayali Orta Çağ krallığının adı nedir?",
+      "textEn": "What is the name of the fictional medieval kingdom ruled under this ornate golden crown?",
+      "optionsTr": [
+        "Saksonya",
+        "Macaristan",
+        "Venedik",
+        "Bongomia"
+      ],
+      "optionsEn": [
+        "Saxony",
+        "Hungary",
+        "Venice",
+        "Bongomia"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Giray Altınok'un yarattığı Prens dizisi, hayali Bongomia Krallığı'nın ciddiye alınmayan veliahtının taht entrikalarını mizahi bir dille anlatır.",
+      "explanationEn": "Created by Giray Altınok, Prens satirizes medieval court intrigue in the fictional Kingdom of Bongomia."
+    },
+    {
+      "id": "vc_05_leyla_ship",
+      "showId": "tr_005",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_leyla_ship.jpg",
+      "visualPrompt": "Poetic dark-cinema twilight seascape, 16:9: a weathered wooden Bosphorus pier with a red-and-white life buoy hanging on a post, looking out over misty indigo water toward the warm glowing silhouette of a distant ship on the horizon, nostalgic melancholic lighting, zero text.",
+      "textTr": "Kireçburnu sahilinde el sallayarak 'O gemi bir gün gelecek!' umuduyla bu gemiyi bekleyen karakter kimdir?",
+      "textEn": "Which beloved character stands on Kireçburnu pier waving and waiting faithfully for this distant ship to arrive?",
+      "optionsTr": [
+        "İsmail Abi",
+        "Erdal Bakkal",
+        "Yavuz",
+        "İskender"
+      ],
+      "optionsEn": [
+        "İsmail Abi",
+        "Erdal Bakkal",
+        "Yavuz",
+        "İskender"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Serkan Keskin'in canlandırdığı İsmail Abi'nin Kireçburnu sahilinde el sallayarak beklediği gemi, Leyla ile Mecnun'un duygusal kalbidir.",
+      "explanationEn": "Portrayed by Serkan Keskin, İsmail Abi's hopeful vigil at Kireçburnu pier waiting for 'that ship' is the emotional heart of Leyla and Mecnun."
+    },
+    {
+      "id": "vc_06_avrupa_pajamas",
+      "showId": "trs_010",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_avrupa_pajamas.jpg",
+      "visualPrompt": "Dark cinema comedy still life, 16:9: iconic dark-navy-and-white vertical striped cotton pajamas neatly folded on a vintage wooden hallway stool beside classic leather slippers in a warm dimly lit Istanbul apartment entryway, zero text.",
+      "textTr": "Nişantaşı'ndaki apartmanda bu çizgili pijamalarıyla hafızalara kazınan unutulmaz karakter kimdir?",
+      "textEn": "Which unforgettable Nişantaşı apartment character is famous for wearing these vertical striped pajamas?",
+      "optionsTr": [
+        "Burhan Altıntop",
+        "Gaffur",
+        "Volkan Sütçüoğlu",
+        "Kubilay Peynircioğlu"
+      ],
+      "optionsEn": [
+        "Burhan Altıntop",
+        "Gaffur",
+        "Volkan Sütçüoğlu",
+        "Kubilay Peynircioğlu"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Peker Açıkalın'ın canlandırdığı kapıcı oğlu Gaffur, çizgili pijamaları ve 'Beni beğeniyor musun?' repliğiyle Avrupa Yakası'na damga vurdu.",
+      "explanationEn": "Gaffur, the quirky janitor's son played by Peker Açıkalın in Avrupa Yakası, made these striped pajamas a Turkish pop-culture icon."
+    },
+    {
+      "id": "vc_07_ezel_ring",
+      "showId": "trs_007",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_ezel_ring.jpg",
+      "visualPrompt": "Moody dark-cinema close-up, 16:9: a heavy vintage silver signet ring with a polished black onyx stone resting on a dark green casino poker felt table beside a stack of chips and a face-down playing card, warm dramatic spotlight, zero text.",
+      "textTr": "Ömer'in yeni kimliğiyle dönüp eski dostlarıyla bu poker masasında yüzleştiği lüks kumarhane hangi adadadır?",
+      "textEn": "On which island is the luxury casino where Ömer returns under a new identity to confront his former friends at this poker table?",
+      "optionsTr": [
+        "Rodos",
+        "Malta",
+        "Kıbrıs",
+        "Girit"
+      ],
+      "optionsEn": [
+        "Rhodes",
+        "Malta",
+        "Cyprus",
+        "Crete"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Ömer'in Ramiz Dayı'nın rehberliğinde Ezel Bayraktar olarak geri dönüp Eyşan, Cengiz ve Ali ile yüzleştiği ilk büyük sahneler Kıbrıs'taki kumarhanede geçer.",
+      "explanationEn": "Guided by Uncle Ramiz, Ömer returns as master gambler Ezel Bayraktar to confront Eyşan, Cengiz, and Ali at a luxury casino in Cyprus."
+    },
+    {
+      "id": "vc_08_selvi_red_scarf",
+      "showId": "trm_006",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_selvi_red_scarf.jpg",
+      "visualPrompt": "Atmospheric dark-cinema still, 16:9: a vibrant crimson red headscarf with delicate white floral lace trim tied around the chrome side mirror of a vintage red cargo truck parked on a misty Anatolian road at dusk, poetic golden hour shadows, zero text.",
+      "textTr": "Kırmızı kamyonunun aynasına bağlanan bu al yazma, Asya ile hangi kamyon şoförünün unutulmaz aşkını simgeler?",
+      "textEn": "Tied to the mirror of his red cargo truck, this crimson headscarf symbolizes Asya's unforgettable romance with which truck driver?",
+      "optionsTr": [
+        "Cemşit",
+        "Samet",
+        "Ali",
+        "İlyas"
+      ],
+      "optionsEn": [
+        "Cemşit",
+        "Samet",
+        "Ali",
+        "İlyas"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Kadir İnanır'ın canlandırdığı kamyon şoförü İlyas ile Türkan Şoray'ın canlandırdığı Asya'nın aşkı, kırmızı kamyon ve al yazmayla ölümsüzleşmiştir.",
+      "explanationEn": "Truck driver İlyas (Kadir İnanır) and Asya (Türkan Şoray) share the iconic romance symbolized by the red truck and crimson headscarf."
+    },
+    {
+      "id": "vc_09_hababam_bell",
+      "showId": "trm_001",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_hababam_bell.jpg",
+      "visualPrompt": "Warm nostalgic dark-cinema close-up, 16:9: an antique gleaming brass handheld school bell with a turned dark wooden handle resting on an old scratched wooden school desk beside white chalk sticks, warm sunlit dust motes in a dark classroom, zero text.",
+      "textTr": "Özel Çamlıca Lisesi'nin koridorlarında bu pirinç okul zilini çalarak öğrencileri uyandıran sevilen karakter kimdir?",
+      "textEn": "Which beloved school matron rings this antique brass bell through the corridors of Çamlıca High?",
+      "optionsTr": [
+        "Hafize Ana",
+        "Mahmut Hoca",
+        "Badi Ekrem",
+        "Külyutmaz Necmi"
+      ],
+      "optionsEn": [
+        "Hafize Ana",
+        "Mahmut Hoca",
+        "Badi Ekrem",
+        "Külyutmaz Necmi"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Adile Naşit'in unutulmaz performansıyla hayat verdiği Hafize Ana, elindeki pirinç zili ve sıcak gülüşüyle Hababam Sınıfı'nın simgesidir.",
+      "explanationEn": "Unforgettably played by Adile Naşit, Hafize Ana ringing her brass handheld bell is one of the warmest icons of Hababam Sınıfı."
+    },
+    {
+      "id": "vc_10_gora_carpet",
+      "showId": "trm_030",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_gora_carpet.jpg",
+      "visualPrompt": "Cinematic sci-fi comedy still, 16:9: an ornate traditional Anatolian crimson-and-gold woven Turkish carpet unrolled down the center of a sleek dark metallic futuristic spaceship corridor with glowing cyan neon lights and stars visible through a porthole, zero text.",
+      "textTr": "Uzaylılar tarafından kaçırılıp kendini bu uzay gemisinde bulan uyanık halı satıcısının adı nedir?",
+      "textEn": "What is the name of the cheeky Turkish carpet salesman who gets abducted by aliens onto this spaceship?",
+      "optionsTr": [
+        "Komutan Logar",
+        "Arif Işık",
+        "Bob Marley Faruk",
+        "Garavel Usta"
+      ],
+      "optionsEn": [
+        "Commander Logar",
+        "Arif Işık",
+        "Bob Marley Faruk",
+        "Master Garavel"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Cem Yılmaz'ın canlandırdığı halı satıcısı Arif Işık, uzaylılar tarafından G.O.R.A. gezegenine kaçırılarak maceranın merkezine yerleşir.",
+      "explanationEn": "Played by Cem Yılmaz, carpet salesman Arif Işık is abducted to planet G.O.R.A., kicking off the cult Turkish sci-fi comedy."
+    },
+    {
+      "id": "vc_11_shawshank_hammer",
+      "showId": "movie_001",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_shawshank_hammer.jpg",
+      "visualPrompt": "Dark prison drama still life, 16:9: a thick worn leather-bound book lying open on a cold gray stone cell ledge, its inner pages neatly hollowed out in the exact silhouette of a small steel rock hammer resting beside it, moody directional beam of light, zero text.",
+      "textTr": "Neredeyse 20 yıl boyunca duvarı kazmak için kullandığı bu küçük jeoloji çekicini içi oyulmuş kitabın içinde saklayan mahkûm kimdir?",
+      "textEn": "Which inmate hides this small rock hammer inside a hollowed-out Bible for nearly 20 years to tunnel his way to freedom?",
+      "optionsTr": [
+        "Ellis 'Red' Redding",
+        "Brooks Hatlen",
+        "Andy Dufresne",
+        "Tommy Williams"
+      ],
+      "optionsEn": [
+        "Ellis 'Red' Redding",
+        "Brooks Hatlen",
+        "Andy Dufresne",
+        "Tommy Williams"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Tim Robbins'in canlandırdığı Andy Dufresne, Red'den temin ettiği bu küçük çekici İncil'in oyulmuş sayfalarında saklayarak Shawshank'tan kaçar.",
+      "explanationEn": "Andy Dufresne (Tim Robbins) obtains this rock hammer from Red and hides it inside a hollowed-out Bible to escape Shawshank Prison."
+    },
+    {
+      "id": "vc_12_pulp_briefcase",
+      "showId": "movie_005",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_pulp_briefcase.jpg",
+      "visualPrompt": "Dark neo-noir cinematic shot, 16:9: a sleek black leather briefcase with brass combination clasps cracked slightly open on a dark vintage diner booth table, radiating a dazzling supernatural warm golden-amber light beam across the shadowy room, zero text.",
+      "textTr": "Jules ve Vincent'ın geri almakla görevlendirildiği, açıldığında altın ışık yayan bu gizemli siyah çanta hangi suç patronuna aittir?",
+      "textEn": "Which crime boss owns this mysterious glowing briefcase that Jules and Vincent are sent to retrieve?",
+      "optionsTr": [
+        "Butch Coolidge",
+        "Winston Wolfe",
+        "Jimmie Dimmick",
+        "Marsellus Wallace"
+      ],
+      "optionsEn": [
+        "Butch Coolidge",
+        "Winston Wolfe",
+        "Jimmie Dimmick",
+        "Marsellus Wallace"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Ving Rhames'in canlandırdığı suç patronu Marsellus Wallace'a ait bu gizemli çanta, sinema tarihinin en ünlü MacGuffin'idir.",
+      "explanationEn": "Owned by crime boss Marsellus Wallace (Ving Rhames), this glowing briefcase is cinema's most debated MacGuffin."
+    },
+    {
+      "id": "vc_13_matrix_pills",
+      "showId": "movie_016",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_matrix_pills.jpg",
+      "visualPrompt": "Dark cyberpunk cinematic macro still, 16:9: two glossy pharmaceutical capsules—one vivid crimson red and one deep cobalt blue—resting side by side on dark reflective obsidian glass with subtle emerald-green vertical light reflections in the background, zero text.",
+      "textTr": "Neo'ya gerçekle illüzyon arasında seçim yapması için bu kırmızı ve mavi hapı sunan karakter kimdir?",
+      "textEn": "Who offers Neo the fateful choice between this red pill and this blue pill?",
+      "optionsTr": [
+        "Morpheus",
+        "Ajan Smith",
+        "Kâhin (The Oracle)",
+        "Cypher"
+      ],
+      "optionsEn": [
+        "Morpheus",
+        "Agent Smith",
+        "The Oracle",
+        "Cypher"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Laurence Fishburne'ün canlandırdığı Morpheus, Neo'ya kırmızı hapı seçerek Matrix'in ardındaki acı gerçeği görme şansını sunar.",
+      "explanationEn": "Morpheus (Laurence Fishburne) offers Neo the red pill to wake up from the Matrix and see the truth of the real world."
+    },
+    {
+      "id": "vc_14_lotr_ring",
+      "showId": "movie_009",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_lotr_ring.jpg",
+      "visualPrompt": "Epic dark fantasy macro shot, 16:9: a single gleaming plain golden band floating just above glowing volcanic orange embers, subtle fiery glowing hairline script shimmering along its rim against a pitch-black smoky backdrop, zero readable English letters.",
+      "textTr": "Ateşin ısısıyla üzerindeki gizli yazılar beliren bu Tek Yüzük, yok edilebilmek için Mordor'daki hangi yanardağa atılmalıdır?",
+      "textEn": "In which volcanic mountain of Mordor must this One Ring be cast in order to be destroyed?",
+      "optionsTr": [
+        "Yalnız Dağ (Erebor)",
+        "Hüküm Dağı (Mount Doom)",
+        "Caradhras",
+        "Dumanlı Dağlar"
+      ],
+      "optionsEn": [
+        "The Lonely Mountain (Erebor)",
+        "Mount Doom",
+        "Caradhras",
+        "Misty Mountains"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Sauron tarafından dövülen Tek Yüzük, yalnızca yaratıldığı yer olan Mordor'daki Hüküm Dağı'nın (Mount Doom) lavlarında yok edilebilir.",
+      "explanationEn": "Forged by Sauron, the One Ring can only be unmade in the volcanic fires of Mount Doom in Mordor."
+    },
+    {
+      "id": "vc_15_inception_totem",
+      "showId": "movie_013",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_inception_totem.jpg",
+      "visualPrompt": "Sleek dark-cinema macro still, 16:9: a small brushed-pewter metallic spinning top frozen mid-spin with a slight wobble on a polished dark mahogany table, dramatic warm spotlight and shallow depth of field, zero text.",
+      "textTr": "Dom Cobb'un rüya ile gerçekliği ayırt etmek için kullandığı bu metal topaç (totem) aslında ilk olarak kime aitti?",
+      "textEn": "Before Dom Cobb began using this spinning top as his totem to test reality, who did it originally belong to?",
+      "optionsTr": [
+        "Arthur",
+        "Ariadne",
+        "Mal Cobb",
+        "Saito"
+      ],
+      "optionsEn": [
+        "Arthur",
+        "Ariadne",
+        "Mal Cobb",
+        "Saito"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Bu ikonik metal topaç aslında Dom Cobb'un eşi Mal'in totemiydi; Cobb eşini kaybettikten sonra onu yanında taşımaya devam etmiştir.",
+      "explanationEn": "The iconic pewter spinning top originally belonged to Dom Cobb's wife, Mal, before Cobb kept it as his own reality check."
+    },
+    {
+      "id": "vc_16_godfather_rose",
+      "showId": "movie_002",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_godfather_rose.jpg",
+      "visualPrompt": "Classic dark-cinema chiaroscuro close-up, 16:9: a single rich crimson red rosebud pinned cleanly onto the black satin lapel of a formal tuxedo jacket, warm golden amber Gordon Willis lighting emerging from deep black shadow, zero text.",
+      "textTr": "Don Vito Corleone, siyah smokininin yakasına taktığı bu ikonik kırmızı gülü kimin düğününde taşımaktadır?",
+      "textEn": "At whose wedding does Don Vito Corleone wear this signature crimson rose pinned to his black tuxedo lapel?",
+      "optionsTr": [
+        "Michael Corleone",
+        "Sonny Corleone",
+        "Fredo Corleone",
+        "Connie Corleone"
+      ],
+      "optionsEn": [
+        "Michael Corleone",
+        "Sonny Corleone",
+        "Fredo Corleone",
+        "Connie Corleone"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Marlon Brando'nun canlandırdığı Don Vito Corleone, filmin açılışındaki kızı Connie Corleone'nin düğününde bu kırmızı gülü smokinine takar.",
+      "explanationEn": "Marlon Brando's Don Vito Corleone wears this signature red rose during his daughter Connie Corleone's opening wedding."
+    },
+    {
+      "id": "vc_17_fightclub_soap",
+      "showId": "movie_014",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_fightclub_soap.jpg",
+      "visualPrompt": "Gritty dark-cinema macro shot, 16:9: a smooth translucent pastel-pink rectangular bar of handmade soap (completely blank surface, zero embossed letters or text) resting on a wet cracked concrete sink edge under moody flickering teal-green fluorescent light.",
+      "textTr": "Paper Street'teki evde bu pembe kalıp sabunları üretip lüks mağazalara satan asi karakterin adı nedir?",
+      "textEn": "What is the name of the rebellious soap-maker who manufactures and sells these handmade pink bars from Paper Street?",
+      "optionsTr": [
+        "Tyler Durden",
+        "Robert 'Bob' Paulson",
+        "Richard Chesler",
+        "Angel Face"
+      ],
+      "optionsEn": [
+        "Tyler Durden",
+        "Robert 'Bob' Paulson",
+        "Richard Chesler",
+        "Angel Face"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Brad Pitt'in canlandırdığı Tyler Durden, Paper Street Soap Company adıyla bu pembe sabunları üretip yüksek fiyatla satar.",
+      "explanationEn": "Tyler Durden (Brad Pitt) runs the Paper Street Soap Company, selling these handmade pink bars to upscale department stores."
+    },
+    {
+      "id": "vc_18_forrest_feather",
+      "showId": "movie_012",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_forrest_feather.jpg",
+      "visualPrompt": "Poetic warm-dark cinema shot, 16:9: a single delicate white bird feather floating softly downward toward a pair of well-worn muddy white-and-red vintage running sneakers resting on cobblestones beside a weathered park bench at dusk, zero text.",
+      "textTr": "Bu beyaz tüyün çamurlu koşu ayakkabılarının dibine konduğu ve Forrest'ın hayat hikâyesini anlattığı bank hangi şehirde yer alır?",
+      "textEn": "In which U.S. city is the bus-stop park bench located where this drifting white feather lands by Forrest's muddy sneakers?",
+      "optionsTr": [
+        "New Orleans",
+        "Savannah",
+        "Atlanta",
+        "Memphis"
+      ],
+      "optionsEn": [
+        "New Orleans",
+        "Savannah",
+        "Atlanta",
+        "Memphis"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Forrest Gump, Georgia eyaletindeki Savannah şehrinde (Chippewa Square) bir otobüs durağı bankında otururken hayat hikâyesini anlatır.",
+      "explanationEn": "Forrest tells his life story while waiting on a bus-stop bench in Chippewa Square, Savannah, Georgia."
+    },
+    {
+      "id": "vc_19_breakingbad_bell",
+      "showId": "show_001",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_breakingbad_bell.jpg",
+      "visualPrompt": "Tense dark-cinema close-up, 16:9: a gleaming vintage brass hotel-style desk service bell firmly mounted onto the worn black armrest of a wheelchair in a dimly lit hospital hallway, dramatic warm side lighting, zero text.",
+      "textTr": "Tekerlekli sandalyesinin kolçağına monte edilen bu pirinç masa zili hangi karaktere aittir?",
+      "textEn": "Whose wheelchair armrest is this brass service bell mounted on?",
+      "optionsTr": [
+        "Gustavo Fring",
+        "Mike Ehrmantraut",
+        "Hector Salamanca",
+        "Tuco Salamanca"
+      ],
+      "optionsEn": [
+        "Gustavo Fring",
+        "Mike Ehrmantraut",
+        "Hector Salamanca",
+        "Tuco Salamanca"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Mark Margolis'in canlandırdığı kartel üyesi Hector Salamanca, iletişim kurmak ve Gus Fring'le olan efsanevi hesaplaşmasında bu zili kullanır.",
+      "explanationEn": "Cartel veteran Hector Salamanca (Mark Margolis) communicates exclusively with this bell—including during his explosive showdown with Gus Fring."
+    },
+    {
+      "id": "vc_20_chernobyl_dosimeter",
+      "showId": "show_002",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_chernobyl_dosimeter.jpg",
+      "visualPrompt": "Grim dark-cinema macro still, 16:9: a heavy vintage Soviet olive-green analog radiation Geiger meter resting on a stark gray concrete control room desk, its analog needle jammed hard against the far-right red danger zone under cold eerie greenish fluorescent light, zero text.",
+      "textTr": "Reaktör kazası gecesi ibresi en sonda takılı kalan bu düşük menzilli Sovyet dozimetreleri, meşhur 'Ne iyi ne kötü' repliğine konu olan hangi röntgen değerinde kilitlenmişti?",
+      "textEn": "At what infamous capped reading in roentgen did these low-range Soviet dosimeters max out, inspiring the line 'Not great, not terrible'?",
+      "optionsTr": [
+        "1.2 röntgen",
+        "15.0 röntgen",
+        "0.8 röntgen",
+        "3.6 röntgen"
+      ],
+      "optionsEn": [
+        "1.2 roentgen",
+        "15.0 roentgen",
+        "0.8 roentgen",
+        "3.6 roentgen"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Çernobil felaketinin ilk saatlerinde düşük kapasiteli dozimetreler 3.6 röntgen sınırında takılı kalmış, Anatoly Dyatlov bu rakamı 'Ne iyi ne kötü' diyerek küçümsemiştir.",
+      "explanationEn": "Low-range dosimeters maxed out at 3.6 roentgen, prompting Anatoly Dyatlov's chilling understatement: '3.6 roentgen. Not great, not terrible.'"
+    },
+    {
+      "id": "vc_21_friends_peephole",
+      "showId": "show_073",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_friends_peephole.jpg",
+      "visualPrompt": "Warm moody cinematic close-up, 16:9: an ornate bright yellow-gold sculpted vintage picture frame hanging centered around a small round brass peephole on a rich matte lavender-purple apartment door, cozy evening interior lighting, zero text.",
+      "textTr": "Mor kapıdaki gözetleme deliğini çevreleyen bu ikonik sarı çerçeve, New York'ta kimin dairesinin kapısında yer alır?",
+      "textEn": "Whose New York apartment door features this iconic ornate yellow frame around the peephole?",
+      "optionsTr": [
+        "Monica Geller",
+        "Joey Tribbiani",
+        "Ross Geller",
+        "Phoebe Buffay"
+      ],
+      "optionsEn": [
+        "Monica Geller",
+        "Joey Tribbiani",
+        "Ross Geller",
+        "Phoebe Buffay"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Monica Geller'ın 20 numaralı mor dairesinin kapısındaki sarı çerçeve, 10 sezon boyunca dizinin en ünlü dekor parçası oldu.",
+      "explanationEn": "This yellow frame hangs around the peephole of Monica Geller's lavender Apartment 20 throughout all 10 seasons."
+    },
+    {
+      "id": "vc_22_got_throne_pin",
+      "showId": "show_012",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_got_throne_pin.jpg",
+      "visualPrompt": "Dark medieval fantasy close-up, 16:9: an antique ornate bronze-and-gold brooch pin shaped like a stylized hand gripping a miniature dagger, resting on dark wolf-fur cloak fabric illuminated by flickering warm hearth firelight, zero text.",
+      "textTr": "Kral Robert Baratheon tarafından 1. sezonda bu 'Kral Eli' nişanını takmakla görevlendirilen Winterfell Lordu kimdir?",
+      "textEn": "Which Lord of Winterfell is appointed by King Robert Baratheon in Season 1 to wear this 'Hand of the King' brooch?",
+      "optionsTr": [
+        "Tywin Lannister",
+        "Eddard (Ned) Stark",
+        "Stannis Baratheon",
+        "Petyr Baelish"
+      ],
+      "optionsEn": [
+        "Tywin Lannister",
+        "Eddard (Ned) Stark",
+        "Stannis Baratheon",
+        "Petyr Baelish"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Jon Arryn'in ölümünün ardından Kral Robert Baratheon, kadim dostu Winterfell Lordu Eddard (Ned) Stark'ı 'Kral Eli' ilan ederek bu broşu ona takar.",
+      "explanationEn": "After Jon Arryn's death, King Robert travels north to appoint his old friend Eddard (Ned) Stark as Hand of the King."
+    },
+    {
+      "id": "vc_23_sherlock_violin",
+      "showId": "show_020",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_sherlock_violin.jpg",
+      "visualPrompt": "Moody dark-cinema London interior, 16:9: a polished mahogany violin and bow resting diagonally across a worn dark leather armchair beside a tailored black wool coat and a brass magnifying glass, foggy blue streetlamp glow through a window, zero text.",
+      "textTr": "Zorlu vakalar çözülürken geceleri bu kemanın çalındığı Londra'daki meşhur dairenin adresi nedir?",
+      "textEn": "What is the famous London street address of the flat where this violin is played while solving complex cases?",
+      "optionsTr": [
+        "10 Downing Street",
+        "4 Privet Drive",
+        "221B Baker Street",
+        "742 Evergreen Terrace"
+      ],
+      "optionsEn": [
+        "10 Downing Street",
+        "4 Privet Drive",
+        "221B Baker Street",
+        "742 Evergreen Terrace"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Sherlock Holmes ve John Watson'ın paylaştığı, Mrs. Hudson'ın ev sahibi olduğu 221B Baker Street dairesinde bu keman zihin sarayının eşlikçisidir.",
+      "explanationEn": "Sherlock Holmes plays his violin at 221B Baker Street—the iconic London flat he shares with Dr. John Watson."
+    },
+    {
+      "id": "vc_24_squidgame_dalgona",
+      "showId": "kor_001",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_squidgame_dalgona.jpg",
+      "visualPrompt": "High-tension dark-cinema macro still, 16:9: a round golden-caramel Korean honeycomb sugar cookie inside a small round silver metal tin, stamped in the center with a delicate umbrella silhouette outline, with a thin steel sewing needle resting beside it on a dark table, zero text.",
+      "textTr": "En zor şekil olan bu şemsiye dalgonasını arkadan yalayarak eritme fikriyle hayatta kalan 456 numaralı yarışmacı kimdir?",
+      "textEn": "Which contestant (Player 456) survives this dreaded umbrella honeycomb challenge by licking the back of the candy?",
+      "optionsTr": [
+        "Cho Sang-woo",
+        "Kang Sae-byeok",
+        "Oh Il-nam",
+        "Seong Gi-hun"
+      ],
+      "optionsEn": [
+        "Cho Sang-woo",
+        "Kang Sae-byeok",
+        "Oh Il-nam",
+        "Seong Gi-hun"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "456 numaralı yarışmacı Seong Gi-hun, şemsiye şeklini seçip büyük bir riske girse de şekerlemeyi yalayarak eritme fikriyle ikinci oyunu geçer.",
+      "explanationEn": "Player 456, Seong Gi-hun, picks the hardest shape—the umbrella—and survives the second game by licking the sugar cookie thin."
+    },
+    {
+      "id": "vc_25_pokemon_pokeball",
+      "showId": "crt_008",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_pokemon_pokeball.jpg",
+      "visualPrompt": "Vibrant dark-cinema stylized 3D still, 16:9: a glossy red-and-white split spherical capsule with a black central seam and a glowing white round button in the center, resting on dark dewy grass illuminated by crackling golden-yellow electric sparks in the night air, zero text.",
+      "textTr": "Bu kırmızı-beyaz Poké Topu'nun içinde durmayı reddedip Ash Ketchum'un omzunda seyahat eden elektrik türü ortak kimdir?",
+      "textEn": "Which iconic Electric-type partner refuses to stay inside this Poké Ball and travels on Ash Ketchum's shoulder instead?",
+      "optionsTr": [
+        "Pikachu",
+        "Charmander",
+        "Squirtle",
+        "Bulbasaur"
+      ],
+      "optionsEn": [
+        "Pikachu",
+        "Charmander",
+        "Squirtle",
+        "Bulbasaur"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Profesör Oak'ın Ash Ketchum'a verdiği ilk ortak olan Pikachu, Poké Topu'nun içinde kalmayı hiç sevmez ve elektrik kıvılcımlarıyla Ash'in yanından ayrılmaz.",
+      "explanationEn": "Given to Ash Ketchum by Professor Oak, Pikachu famously refuses to stay inside its Poké Ball and rides on Ash's shoulder."
+    },
+    {
+      "id": "vc_26_smurfs_cap",
+      "showId": "crt_001",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_smurfs_cap.jpg",
+      "visualPrompt": "Enchanted dark-cinema fantasy miniature scene, 16:9: a bright crimson-red soft pointed Phrygian cloth cap resting on a mossy forest stump beside the glowing warm wooden doorway of a tiny white-and-red spotted mushroom house at twilight, magical fireflies, zero text.",
+      "textTr": "Mantar evli köyde herkes beyaz şapka takarken, bu kırmızı şapkayı takan beyaz sakallı bilge lider kimdir?",
+      "textEn": "While every other mushroom-village resident wears a white cap, which wise bearded leader wears this crimson cap?",
+      "optionsTr": [
+        "Gözlüklü Şirin",
+        "Şirin Baba",
+        "Usta Şirin",
+        "Güçlü Şirin"
+      ],
+      "optionsEn": [
+        "Brainy Smurf",
+        "Papa Smurf",
+        "Handy Smurf",
+        "Hefty Smurf"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Köydeki tüm Şirinler beyaz şapka ve pantolon giyerken, yalnızca bilge lider Şirin Baba (Papa Smurf) kırmızı şapka takar.",
+      "explanationEn": "While every other Smurf wears white, only the wise village elder Papa Smurf wears a red cap and trousers."
+    },
+    {
+      "id": "vc_27_tsubasa_ball",
+      "showId": "crt_007",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_tsubasa_ball.jpg",
+      "visualPrompt": "Dynamic dark-cinema anime-inspired sports still, 16:9: a classic black-and-white paneled leather soccer ball blazing through the night air with glowing fiery golden-orange motion trails over a dramatic floodlit stadium pitch, rain droplets frozen in air, zero text.",
+      "textTr": "'Top benim arkadaşımdır' diyen Tsubasa Ozora'nın, bu ateşli şutlara karşı koyan efsanevi kaleci rakibi (ve sonradan takım arkadaşı) kimdir?",
+      "textEn": "Who is Tsubasa Ozora's legendary goalkeeper rival (and later teammate) famous for stopping blazing shots like this?",
+      "optionsTr": [
+        "Kojiro Hyuga",
+        "Taro Misaki",
+        "Genzo Wakabayashi",
+        "Jun Misugi"
+      ],
+      "optionsEn": [
+        "Kojiro Hyuga",
+        "Taro Misaki",
+        "Genzo Wakabayashi",
+        "Jun Misugi"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "SGGK (Süper Harika Kaleci) lakaplı Genzo Wakabayashi, ceza sahası dışından gelen neredeyse tüm şutları kurtarmasıyla Tsubasa'nın ilk büyük rakibi olmuştur.",
+      "explanationEn": "Known as the SGGK (Super Great Goal Keeper), Genzo Wakabayashi is Tsubasa's iconic rival famed for stopping shots from outside the box."
+    },
+    {
+      "id": "vc_28_onepiece_hat",
+      "showId": "ani_001",
+      "questionType": "visual_clue",
+      "clueFileName": "clue_onepiece_hat.jpg",
+      "visualPrompt": "Atmospheric dark-cinema adventure still, 16:9: a woven golden-yellow straw hat wrapped with a bold crimson-red fabric ribbon resting on the weathered wooden railing of a sailing ship overlooking a deep starry indigo ocean at night, warm lantern glow, zero text.",
+      "textTr": "Korsanlar Kralı olma sözü karşılığında bu kırmızı şeritli hasır şapkayı çocuk yaştaki Monkey D. Luffy'ye emanet eden kaptan kimdir?",
+      "textEn": "Which legendary Red-Haired pirate captain entrusted this red-ribboned straw hat to young Monkey D. Luffy?",
+      "optionsTr": [
+        "Roronoa Zoro",
+        "Portgas D. Ace",
+        "Trafalgar Law",
+        "Shanks"
+      ],
+      "optionsEn": [
+        "Roronoa Zoro",
+        "Portgas D. Ace",
+        "Trafalgar Law",
+        "Shanks"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Kızıl Saçlı Shanks, büyük bir korsan olup şapkayı geri getirmesi şartıyla bu ikonik hasır şapkayı küçük Luffy'ye emanet etmiştir.",
+      "explanationEn": "Red-Haired Shanks entrusts his treasured straw hat to young Luffy, making him promise to return it once he becomes a great pirate."
+    }
+  ],
+  "deepTrivia": [
+    {
+      "id": "ct_q01_ezel_ihsan",
+      "showId": "trs_007",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Ezel'de Ramiz Dayı'nın \"Bazen hayat seni öyle bir noktaya getirir ki...\" diye başlayan felsefi tiratlarında Ömer'e hitap ederken kullandığı unutulmaz sözcük nedir?",
+      "textEn": "💬 Quote: In Ezel, what affectionate Turkish word does mentor Ramiz Karaeski consistently use when addressing Ezel during his philosophical monologues?",
+      "optionsTr": [
+        "Evlat",
+        "Yeğen",
+        "Kardeş",
+        "Delikanlı"
+      ],
+      "optionsEn": [
+        "Son (Evlat)",
+        "Nephew (Yeğen)",
+        "Brother (Kardeş)",
+        "Kid (Delikanlı)"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Tuncel Kurtiz'in sesinden yankılanan 'Yeğen' hitabı, Türk dizi tarihinin en çok taklit edilen replik imzalarından biridir.",
+      "explanationEn": "Tuncel Kurtiz's gravelly 'Yeğen' (Nephew) became one of the most quoted signatures in Turkish television."
+    },
+    {
+      "id": "ct_q02_kurtlar_iki_kisi",
+      "showId": "trs_008",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Kurtlar Vadisi'nde \"İki kişinin bildiği sır, sır değildir!\" sözü hangi karakterin en bilinen aforizmasıdır?",
+      "textEn": "💬 Quote: In Valley of the Wolves (Kurtlar Vadisi), which character is famous for the line \"A secret known by two people is no longer a secret\"?",
+      "optionsTr": [
+        "Süleyman Çakır",
+        "Memati Baş",
+        "Aslan Akbey",
+        "Laz Ziya"
+      ],
+      "optionsEn": [
+        "Süleyman Çakır",
+        "Memati Baş",
+        "Aslan Akbey",
+        "Laz Ziya"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Devlet istihbaratçısı Aslan Akbey'in 'İki kişinin bildiği sır, sır değildir' sözü Kurtlar Vadisi'nin en meşhur repliklerindendir.",
+      "explanationEn": "Intelligence mentor Aslan Akbey's proverb about secrets became one of Kurtlar Vadisi's most quoted lines."
+    },
+    {
+      "id": "ct_q03_askimemnu_bihter",
+      "showId": "trs_009",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Aşk-ı Memnu'da \"Aptallık etme Bihter!\" repliğiyle özdeşleşen, hırslı ve manipülatif anne karakteri kimdir?",
+      "textEn": "💬 Quote: In Forbidden Love (Aşk-ı Memnu), which manipulative matriarch delivers the iconic line \"Don't be foolish, Bihter!\"?",
+      "optionsTr": [
+        "Firdevs Yöreoğlu",
+        "Matmazel Deniz",
+        "Peyker",
+        "Nihal Ziyagil"
+      ],
+      "optionsEn": [
+        "Firdevs Yöreoğlu",
+        "Mademoiselle Deniz",
+        "Peyker",
+        "Nihal Ziyagil"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Nebahat Çehre'nin canlandırdığı Firdevs Yöreoğlu'nun 'Aptallık etme Bihter!' repliği Türk pop kültürünün vazgeçilmezlerindendir.",
+      "explanationEn": "Nebahat Çehre's Firdevs Yöreoğlu made 'Aptallık etme Bihter!' an evergreen Turkish pop-culture quote."
+    },
+    {
+      "id": "ct_q04_tosunpasa_hamam",
+      "showId": "trm_002",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Tosun Paşa filminde Tellioğulları'nın hamamda başlattığı meşhur \"Hakiki Tosun Paşa benim!\" kargaşasında Şaban'ı Tosun Paşa kılığına sokan uyanık karakter kimdir?",
+      "textEn": "💬 Quote: In Tosun Paşa, who schemes to disguise the clumsy servant Şaban as the legendary general Tosun Paşa to win the Green Valley?",
+      "optionsTr": [
+        "Daver Bey",
+        "Lütfü (Tellioğulları)",
+        "Seferoğlu Suphi",
+        "Küçük Enişte"
+      ],
+      "optionsEn": [
+        "Daver Bey",
+        "Lütfü of the Tellioğulları",
+        "Suphi of the Seferoğulları",
+        "Küçük Enişte"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Şener Şen'in canlandırdığı Lütfü, Yeşil Vadi'yi Seferoğulları'na kaptırmamak için uşak Şaban'ı sahte Tosun Paşa ilan eder.",
+      "explanationEn": "Şener Şen's scheming Lütfü disguises servant Şaban as Tosun Paşa to outsmart the rival Seferoğulları family."
+    },
+    {
+      "id": "ct_q05_sutkardesler_gulyabani",
+      "showId": "trm_003",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Süt Kardeşler filminde konağı basan gizemli canavarın adı nedir?",
+      "textEn": "💬 Quote: What is the name of the legendary folkloric monster that terrorizes the mansion in Süt Kardeşler (1976)?",
+      "optionsTr": [
+        "Karabasan",
+        "Tepegöz",
+        "Gulyabani",
+        "Şahmaran"
+      ],
+      "optionsEn": [
+        "Karabasan",
+        "Tepegöz",
+        "Gulyabani",
+        "Şahmaran"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Süt Kardeşler'de konağın bahçesinde beliren Gulyabani, aslında define peşindeki kötü niyetli kişilerin kurduğu bir tezgahtır.",
+      "explanationEn": "The terrifying Gulyabani haunting the mansion in Süt Kardeşler turns out to be an elaborate hoax by treasure hunters."
+    },
+    {
+      "id": "ct_q06_selvi_sevgi",
+      "showId": "trm_006",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Selvi Boylum Al Yazmalım finalinde Asya'nın \"Sevgi neydi?\" sorusuna verdiği unutulmaz yanıt nedir?",
+      "textEn": "💬 Quote: At the climax of Selvi Boylum Al Yazmalım, how does Asya famously answer her own question, \"What was love?\"?",
+      "optionsTr": [
+        "Sevgi tutkuydu",
+        "Sevgi beklemekti",
+        "Sevgi kaderdi",
+        "Sevgi emekti"
+      ],
+      "optionsEn": [
+        "Love was passion",
+        "Love was waiting",
+        "Love was destiny",
+        "Love was effort (emekti)"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Asya'nın 'Sevgi iyilikti, dostluktu, sevgi emekti' monoloğu Türk sinema tarihinin en ünlü final repliğidir.",
+      "explanationEn": "Asya's closing reflection 'Sevgi emekti' (Love was effort/care) is the most celebrated line in Turkish cinema."
+    },
+    {
+      "id": "ct_q07_lotr_pass",
+      "showId": "movie_009",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Yüzüklerin Efendisi: Yüzük Kardeşliği'nde Gandalf, Khazad-dûm Köprüsü'nde \"You shall not pass!\" (Geçemezsin!) diye hangi yaratığa haykırır?",
+      "textEn": "💬 Quote: In The Fellowship of the Ring, what ancient creature does Gandalf confront on the Bridge of Khazad-dûm with \"You shall not pass!\"?",
+      "optionsTr": [
+        "Balrog",
+        "Smaug",
+        "Shelob",
+        "Cadı Kral (Witch-king)"
+      ],
+      "optionsEn": [
+        "The Balrog",
+        "Smaug",
+        "Shelob",
+        "The Witch-king"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Moria madenlerinin derinliklerinden uyanan alev ve gölge iblisi Balrog, Gandalf tarafından Khazad-dûm Köprüsü'nde durdurulur.",
+      "explanationEn": "Gandalf faces the Balrog of Morgoth—a demon of shadow and flame—on the narrow Bridge of Khazad-dûm."
+    },
+    {
+      "id": "ct_q08_se7en_box",
+      "showId": "movie_020",
+      "questionType": "quote",
+      "textTr": "💬 Replik: David Fincher'ın Yedi (Se7en) filminin finalinde Dedektif Mills'in çaresizlik içinde tekrarladığı kült replik nedir?",
+      "textEn": "💬 Quote: In the devastating desert finale of David Fincher's Se7en, what agonized line does Detective Mills repeatedly scream?",
+      "optionsTr": [
+        "Why did you do it?",
+        "What's in the box?!",
+        "Drop the gun!",
+        "Who is John Doe?"
+      ],
+      "optionsEn": [
+        "Why did you do it?",
+        "What's in the box?!",
+        "Drop the gun!",
+        "Who is John Doe?"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Brad Pitt'in canlandırdığı Dedektif Mills'in 'What's in the box?!' (Kutuda ne var?!) çığlığı gerilim sinemasının en unutulmaz anlarındandır.",
+      "explanationEn": "Brad Pitt's panicked 'What's in the box?!' is one of the most iconic climactic lines in thriller history."
+    },
+    {
+      "id": "ct_q09_lambs_chianti",
+      "showId": "movie_022",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Kuzuların Sessizliği'nde Dr. Hannibal Lecter, bir nüfus sayımı memurunun ciğerini ne eşliğinde yediğini söyler?",
+      "textEn": "💬 Quote: In The Silence of the Lambs, what does Dr. Hannibal Lecter famously say he paired with a census taker's liver?",
+      "optionsTr": [
+        "Kırmızı şarap ve peynir",
+        "Sarımsaklı ekmek ve bira",
+        "Bakla ve iyi bir Chianti şarabı",
+        "Zeytin ve şampanya"
+      ],
+      "optionsEn": [
+        "Red wine and cheese",
+        "Garlic bread and ale",
+        "Fava beans and a nice Chianti",
+        "Olives and champagne"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Anthony Hopkins'in tüyler ürperten 'some fava beans and a nice Chianti' repliği AFI'nin en iyi film replikleri listesindedir.",
+      "explanationEn": "Anthony Hopkins' chilling delivery of 'some fava beans and a nice Chianti' is one of cinema's most quoted lines."
+    },
+    {
+      "id": "ct_q10_friends_break",
+      "showId": "show_073",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Friends dizisinde Ross Geller'ın Rachel ile yaşadığı ayrılık tartışmasında yıllarca savunduğu efsanevi cümle nedir?",
+      "textEn": "💬 Quote: In Friends, what infamous three-word defense does Ross Geller repeat for seasons regarding his breakup with Rachel?",
+      "optionsTr": [
+        "How you doin'?",
+        "Could I BE any more sorry?",
+        "Pivot!",
+        "We were on a break!"
+      ],
+      "optionsEn": [
+        "How you doin'?",
+        "Could I BE any more sorry?",
+        "Pivot!",
+        "We were on a break!"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "'We were on a break!' (Ara vermiştik!) cümlesi Friends tarihinin en uzun soluklu esprisine dönüşmüştür.",
+      "explanationEn": "Ross's insistent 'We were on a break!' became the longest-running comedic debate in Friends."
+    },
+    {
+      "id": "ct_q11_office_thats_what",
+      "showId": "show_024",
+      "questionType": "quote",
+      "textTr": "💬 Replik: The Office (ABD) dizisinde bölge müdürü Michael Scott'ın her uygunsuz çift anlamlı cümlenin ardından yapıştırdığı meşhur espri nedir?",
+      "textEn": "💬 Quote: In The Office (US), what juvenile catchphrase does regional manager Michael Scott blurt out after any unintended double entendre?",
+      "optionsTr": [
+        "That's what she said!",
+        "Bears, beets, Battlestar Galactica!",
+        "Dunder Mifflin forever!",
+        "Parkour!"
+      ],
+      "optionsEn": [
+        "That's what she said!",
+        "Bears, beets, Battlestar Galactica!",
+        "Dunder Mifflin forever!",
+        "Parkour!"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Steve Carell'in canlandırdığı Michael Scott'ın 'That's what she said!' repliği dizinin en ikonik imza şakasıdır.",
+      "explanationEn": "Michael Scott's compulsive 'That's what she said!' is his most famous recurring gag across The Office."
+    },
+    {
+      "id": "ct_q12_got_nothing",
+      "showId": "show_012",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Taht Oyunları'nda (Game of Thrones) \"You know nothing, Jon Snow\" (Hiçbir şey bilmiyorsun, Jon Snow) repliği ilk olarak hangi karaktere aittir?",
+      "textEn": "💬 Quote: In Game of Thrones, which wildling archer first coins the iconic taunt \"You know nothing, Jon Snow\"?",
+      "optionsTr": [
+        "Arya Stark",
+        "Ygritte",
+        "Daenerys Targaryen",
+        "Melisandre"
+      ],
+      "optionsEn": [
+        "Arya Stark",
+        "Ygritte",
+        "Daenerys Targaryen",
+        "Melisandre"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Rose Leslie'nin canlandırdığı yabanıl Ygritte'in bu sözü, dizinin en çok alıntılanan repliklerinden biri oldu.",
+      "explanationEn": "Wildling warrior Ygritte, played by Rose Leslie, immortalized 'You know nothing, Jon Snow.'"
+    },
+    {
+      "id": "ct_q13_peaky_order",
+      "showId": "show_032",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Peaky Blinders'ta Shelby ailesinin Birmingham sokaklarında korku salarken haykırdığı resmi tehdit sloganı nedir?",
+      "textEn": "💬 Quote: In Peaky Blinders, what menacing phrase does the Shelby gang bark whenever enforcing their control over Birmingham?",
+      "optionsTr": [
+        "In the name of Birmingham!",
+        "No fighting!",
+        "By order of the Peaky Blinders!",
+        "For Tommy Shelby!"
+      ],
+      "optionsEn": [
+        "In the name of Birmingham!",
+        "No fighting!",
+        "By order of the Peaky Blinders!",
+        "For Tommy Shelby!"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Özellikle Arthur Shelby'nin gür sesiyle söylediği 'By order of the Peaky Blinders!' dizinin imzasıdır.",
+      "explanationEn": "Roared most memorably by Arthur Shelby, 'By order of the Peaky Blinders!' is the show's signature declaration."
+    },
+    {
+      "id": "ct_q14_3idiots_all_is_well",
+      "showId": "ind_001",
+      "questionType": "quote",
+      "textTr": "💬 Replik: 3 Idiots (3 Aptal) filminde Rancho'nun panik anlarında kalbini sakinleştirmek için elini göğsüne koyup tekrarladığı slogan nedir?",
+      "textEn": "💬 Quote: In 3 Idiots, what comforting mantra does Rancho place his hand over his heart and repeat whenever panic strikes?",
+      "optionsTr": [
+        "Never give up",
+        "Dream big",
+        "Chase excellence",
+        "Aal Izz Well (Her şey yolunda)"
+      ],
+      "optionsEn": [
+        "Never give up",
+        "Dream big",
+        "Chase excellence",
+        "Aal Izz Well (All is well)"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Rancho, kalbin kolayca kandırılabildiğini söyleyerek zor anlarda 'Aal Izz Well' (Her şey yolunda) demeyi arkadaşlarına öğretir.",
+      "explanationEn": "Rancho teaches his friends to calm their panicked hearts by saying 'Aal Izz Well'—reminding them fear can be outsmarted."
+    },
+    {
+      "id": "ct_q15_flintstones_yabba",
+      "showId": "crt_002",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Taş Devri'nde (The Flintstones) Fred Çakmaktaş'ın taş ocağında paydos zili çalınca dinozorun sırtından kayarak bağırdığı efsanevi ünlem nedir?",
+      "textEn": "💬 Quote: In The Flintstones, what joyful catchphrase does Fred shout as he slides down his dinosaur's tail at quitting time?",
+      "optionsTr": [
+        "Yabba-Dabba-Doo!",
+        "Cowabunga!",
+        "Zoinks!",
+        "Bazinga!"
+      ],
+      "optionsEn": [
+        "Yabba-Dabba-Doo!",
+        "Cowabunga!",
+        "Zoinks!",
+        "Bazinga!"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Fred Çakmaktaş'ın 'Yabba-Dabba-Doo!' çığlığı, çizgi film tarihinin en ünlü neşe ünlemidir.",
+      "explanationEn": "Fred Flintstone's exuberant 'Yabba-Dabba-Doo!' is one of the most recognizable catchphrases in animation history."
+    },
+    {
+      "id": "ct_q16_gibi_ilkkan",
+      "showId": "tr_003",
+      "questionType": "quote",
+      "textTr": "💬 Replik: Gibi dizisinde Yılmaz'ın \"Bizim burada bir ... var\" diyerek absürt felsefesini kurduğu, İlkkan'ın ise sürekli kendini savunmak zorunda kaldığı üçüncü yakın arkadaşları kimdir?",
+      "textEn": "💬 Quote: Alongside Yılmaz and İlkkan, who is the deadpan third member of the core trio in the Turkish comedy Gibi?",
+      "optionsTr": [
+        "Erdal",
+        "Ersoy",
+        "Şenol",
+        "Kaan"
+      ],
+      "optionsEn": [
+        "Erdal",
+        "Ersoy",
+        "Şenol",
+        "Kaan"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Ahmet Kürşat Öçalan'ın canlandırdığı Ersoy, Yılmaz ve İlkkan'ın arasındaki absürt tartışmaların sessiz ama kritik üçüncü ayağıdır.",
+      "explanationEn": "Played by Ahmet Kürşat Öçalan, Ersoy completes the iconic deadpan trio alongside Yılmaz and İlkkan."
+    },
+    {
+      "id": "ct_t01_leyla_aksakalli",
+      "showId": "tr_005",
+      "questionType": "classic",
+      "textTr": "Leyla ile Mecnun'da Mecnun'un rüyalarına girip ona yol gösteren, ancak gerçek hayatta İskender'le sık sık atışan bilge karakter kimdir?",
+      "textEn": "In Leyla and Mecnun, who is the mystical white-bearded elder who visits Mecnun's dreams and frequently bickers with him over absurd errands?",
+      "optionsTr": [
+        "Erdal Bakkal",
+        "Yavuz Hırsız",
+        "Aksakallı Dede",
+        "İskender Baba"
+      ],
+      "optionsEn": [
+        "Erdal Bakkal",
+        "Yavuz the Thief",
+        "Aksakallı Dede",
+        "İskender Baba"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Köksal Engür'ün canlandırdığı Aksakallı Dede, Mecnun'un rüyalarından çıkıp gerçek dünyaya karışan ve sık sık İskender'le atışan bilge karakterdir.",
+      "explanationEn": "Portrayed by Köksal Engür, Aksakallı Dede blurs the line between dream mentor and grumpy neighborhood regular."
+    },
+    {
+      "id": "ct_t02_behzat_genclerbirligi",
+      "showId": "tr_006",
+      "questionType": "classic",
+      "textTr": "Behzat Ç. dizisinde Behzat Amir ve Cinayet Büro ekibinin koyu taraftarı olduğu Ankara futbol kulübü hangisidir?",
+      "textEn": "Which historic Ankara football club do Behzat Ç. and his homicide squad passionately support throughout the series?",
+      "optionsTr": [
+        "Ankaragücü",
+        "Ankara Demirspor",
+        "Hacettepe",
+        "Gençlerbirliği"
+      ],
+      "optionsEn": [
+        "Ankaragücü",
+        "Ankara Demirspor",
+        "Hacettepe",
+        "Gençlerbirliği"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Behzat Ç., kırmızı-siyahlı Gençlerbirliği tutkusuyla ve 19 Mayıs Stadyumu sahneleriyle Ankara kültürünü ekrana taşır.",
+      "explanationEn": "Behzat Ç.'s devotion to red-and-black club Gençlerbirliği is woven deeply into the show's Ankara identity."
+    },
+    {
+      "id": "ct_t03_sahsiyet_kambura",
+      "showId": "tr_001",
+      "questionType": "classic",
+      "textTr": "Şahsiyet dizisinde Agâh Beyoğlu'nun yıllar önce adliye katibi olarak görev yaptığı ve karanlık sırrın gömülü olduğu hayali ilçe hangisidir?",
+      "textEn": "In Şahsiyet, what is the name of the fictional Anatolian town where Agâh Beyoğlu once worked as a court clerk and where the central dark secret originated?",
+      "optionsTr": [
+        "Kambura",
+        "Bongomia",
+        "Kireçburnu",
+        "Çamlıca"
+      ],
+      "optionsEn": [
+        "Kambura",
+        "Bongomia",
+        "Kireçburnu",
+        "Çamlıca"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Dizideki tüm cinayetlerin ve Nevra'nın geçmişinin düğümlendiği hayali ilçe Kambura'dır.",
+      "explanationEn": "The fictional town of Kambura holds the buried crime that links Agâh's targets and detective Nevra's past."
+    },
+    {
+      "id": "ct_t04_prens_kalesh",
+      "showId": "tr_002",
+      "questionType": "classic",
+      "textTr": "Prens dizisinde Bongomia Kralı Thun'un ölümünden sonra tahta geçmesi beklenen ama Prens'le sürekli çekişen abisinin adı nedir?",
+      "textEn": "In Prens, what is the name of the Prince's pompous older brother and rival for the Bongomia throne?",
+      "optionsTr": [
+        "Thenio",
+        "Kalesh",
+        "Hasharia",
+        "Orion"
+      ],
+      "optionsEn": [
+        "Thenio",
+        "Kalesh",
+        "Hasharia",
+        "Orion"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Prens'in abisi Thenio, krallığın gözde veliahtı olarak görülse de Prens'le girdiği güç savaşları dizinin ana mizah eksenidir.",
+      "explanationEn": "Thenio is the favored older brother whose rivalry with the unnamed Prince drives the palace comedy."
+    },
+    {
+      "id": "ct_t05_ezel_ali_kerpeten",
+      "showId": "trs_007",
+      "questionType": "classic",
+      "textTr": "Ezel dizisinde Ömer'e ihanet eden çocukluk arkadaşlarından Ali Kırgız'ın korkulan lakabı nedir?",
+      "textEn": "In Ezel, what notorious nickname does Ömer's hot-tempered childhood friend Ali Kırgız carry?",
+      "optionsTr": [
+        "Tefo",
+        "Kerpeten Ali",
+        "Jilet Ali",
+        "Kasap Ali"
+      ],
+      "optionsEn": [
+        "Tefo",
+        "Kerpeten Ali (Pliers Ali)",
+        "Razor Ali",
+        "Butcher Ali"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Barış Falay'ın unutulmaz performansıyla hayat verdiği Ali Kırgız, acımasız yöntemleri yüzünden 'Kerpeten Ali' lakabıyla anılır.",
+      "explanationEn": "Played by Barış Falay, Ali Kırgız is feared across Istanbul under the nickname 'Kerpeten Ali' (Pliers Ali)."
+    },
+    {
+      "id": "ct_t06_avrupa_dergi",
+      "showId": "trs_010",
+      "questionType": "classic",
+      "textTr": "Avrupa Yakası'nda Tahsin ve İffet Sütçüoğlu'nun Nişantaşı'nda işlettiği aile dükkânı nedir?",
+      "textEn": "In Avrupa Yakası, what type of traditional family business do Tahsin and İffet Sütçüoğlu run in Nişantaşı?",
+      "optionsTr": [
+        "Sütçüoğlu Kıraathanesi",
+        "Sütçüoğlu Kasabı",
+        "Sütçüoğlu Muhallebicisi",
+        "Sütçüoğlu Pastanesi"
+      ],
+      "optionsEn": [
+        "Sütçüoğlu Tea House",
+        "Sütçüoğlu Butcher",
+        "Sütçüoğlu Pudding Shop (Muhallebici)",
+        "Sütçüoğlu Bakery"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Sütçüoğlu Muhallebicisi, Volkan ve Tahsin Bey'in başını sık sık derde soktuğu, dizinin en ikonik mekânlarından biridir.",
+      "explanationEn": "Sütçüoğlu Muhallebicisi (traditional pudding shop) is the beloved family business at the center of many sitcom mishaps."
+    },
+    {
+      "id": "ct_t07_kurtlar_polat_kimlik",
+      "showId": "trs_008",
+      "questionType": "classic",
+      "textTr": "Kurtlar Vadisi'nde yüz nakli ameliyatı geçirip Polat Alemdar kimliğine bürünmeden önce ana karakterin gerçek adı neydi?",
+      "textEn": "In Valley of the Wolves (Kurtlar Vadisi), what was Polat Alemdar's real name before undergoing facial reconstruction to infiltrate the mafia?",
+      "optionsTr": [
+        "Süleyman Çakır",
+        "Elif Eylül",
+        "Hikmet",
+        "Ali Candan"
+      ],
+      "optionsEn": [
+        "Süleyman Çakır",
+        "Elif Eylül",
+        "Hikmet",
+        "Ali Candan"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Genç diplomat Ali Candan, devlet göreviyle ölü gösterilip yüzü değiştirilerek Polat Alemdar kimliğiyle Kurtlar Konseyi'ne sızar.",
+      "explanationEn": "Young diplomat Ali Candan fakes his death and takes on the new face and identity of Polat Alemdar for an undercover state operation."
+    },
+    {
+      "id": "ct_t08_askimemnu_yali",
+      "showId": "trs_009",
+      "questionType": "classic",
+      "textTr": "Aşk-ı Memnu'da Adnan Ziyagil'in Boğaz kıyısındaki görkemli yalısında çocukların piyano ve Fransızca eğitiminden sorumlu mürebbiye kimdir?",
+      "textEn": "In Aşk-ı Memnu, who is the devoted governess responsible for raising Nihal and Bülent at Adnan Ziyagil's Bosphorus mansion?",
+      "optionsTr": [
+        "Matmazel Deniz de Courton",
+        "Arsen Hala",
+        "Katya",
+        "Cemile"
+      ],
+      "optionsEn": [
+        "Mademoiselle Deniz de Courton",
+        "Aunt Arsen",
+        "Katya",
+        "Cemile"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Zerrin Tekindor'un canlandırdığı Matmazel Deniz, yalının vicdanı ve Adnan Bey'in sessiz sırdaşıdır.",
+      "explanationEn": "Played by Zerrin Tekindor, Mademoiselle Deniz is the moral compass of the Ziyagil mansion."
+    },
+    {
+      "id": "ct_t09_hababam_mudur",
+      "showId": "trm_001",
+      "questionType": "classic",
+      "textTr": "Hababam Sınıfı'nda Özel Çamlıca Lisesi'nin paraya düşkün müdür yardımcısı ve öğrencilerin korkulu rüyası olmayan ama disiplin timsali müdür muavini Mahmut Hoca'nın lakabı nedir?",
+      "textEn": "In Hababam Sınıfı, what affectionate nickname do the mischievous students give their strict yet deeply caring vice-principal Mahmut Hoca?",
+      "optionsTr": [
+        "Badi Ekrem",
+        "Kel Mahmut",
+        "Kül Yutmaz",
+        "Body Mahmut"
+      ],
+      "optionsEn": [
+        "Badi Ekrem",
+        "Kel Mahmut",
+        "Kül Yutmaz",
+        "Body Mahmut"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Öğrenciler ona gizlice 'Kel Mahmut' dese de Mahmut Hoca Hababam Sınıfı'nın en çok sevdiği ve saygı duyduğu baba figürüdür.",
+      "explanationEn": "Though the boys call him 'Kel Mahmut' behind his back, Mahmut Hoca is their fiercely protective father figure."
+    },
+    {
+      "id": "ct_t10_gora_komutan",
+      "showId": "trm_030",
+      "questionType": "classic",
+      "textTr": "G.O.R.A. filminde gezegeni ele geçirmek isteyen ve Arif'e sürekli takılan kötü kalpli uzaylı komutanın adı nedir?",
+      "textEn": "In G.O.R.A., what is the name of the scheming alien commander who plots to seize the throne and constantly clashes with Arif?",
+      "optionsTr": [
+        "Bob Marley Faruk",
+        "Garavel",
+        "Komutan Logar",
+        "Kuna"
+      ],
+      "optionsEn": [
+        "Bob Marley Faruk",
+        "Garavel",
+        "Commander Logar",
+        "Kuna"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Cem Yılmaz'ın aynı filmde ikinci rolü olarak canlandırdığı Komutan Logar, G.O.R.A.'nın unutulmaz kötüsüdür.",
+      "explanationEn": "Also played by Cem Yılmaz in a dual role, Commander Logar is the pompous villain of G.O.R.A."
+    },
+    {
+      "id": "ct_t11_babamveoglum_cizgi",
+      "showId": "trm_034",
+      "questionType": "classic",
+      "textTr": "Çağan Irmak'ın Babam ve Oğlum filminde küçük Deniz'in hayal dünyasında süper kahramanlara bağlandığı en büyük tutkusu nedir?",
+      "textEn": "In Çağan Irmak's tearjerker Babam ve Oğlum (My Father and My Son), what is young Deniz's favorite imaginative pastime?",
+      "optionsTr": [
+        "Model uçak yapmak",
+        "Keman çalmak",
+        "Futbol kartı biriktirmek",
+        "Çizgi roman okumak"
+      ],
+      "optionsEn": [
+        "Building model planes",
+        "Playing the violin",
+        "Collecting football cards",
+        "Reading comic books"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Sadık'ın oğlu Deniz, çizgi roman karakterleri üzerinden dünyayı anlamlandırır ve dedesi Hüseyin'le kurduğu bağda bu hayal gücü kilit rol oynar.",
+      "explanationEn": "Young Deniz views the world through comic books, which becomes a tender bridge between him and his gruff grandfather."
+    },
+    {
+      "id": "ct_t12_kisuykusu_otel",
+      "showId": "trm_035",
+      "questionType": "classic",
+      "textTr": "Nuri Bilge Ceylan'ın Altın Palmiye ödüllü Kış Uykusu (Winter Sleep) filminde emekli oyuncu Aydın'ın Kapadokya'da işlettiği küçük otelin adı nedir?",
+      "textEn": "In Nuri Bilge Ceylan's Palme d'Or winner Winter Sleep (Kış Uykusu), what is the name of the Cappadocian boutique hotel run by retired actor Aydın?",
+      "optionsTr": [
+        "Otel Othello",
+        "Otel Hamlet",
+        "Otel Kapadokya",
+        "Otel Bozkır"
+      ],
+      "optionsEn": [
+        "Hotel Othello",
+        "Hotel Hamlet",
+        "Hotel Cappadocia",
+        "Hotel Steppe"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Aydın'ın işlettiği 'Otel Othello', Shakespeare referansıyla karakterin kıskançlık, kibir ve vicdan çatışmasını simgeler.",
+      "explanationEn": "Named 'Hotel Othello', Aydın's hotel subtly mirrors Shakespearean themes of pride, jealousy, and self-deception."
+    },
+    {
+      "id": "ct_t13_interstellar_saat",
+      "showId": "movie_017",
+      "questionType": "classic",
+      "textTr": "Yıldızlararası (Interstellar) filminde Cooper, beş boyutlu tesseract içinden kızı Murph'e kuantum verilerini hangi nesne üzerinden Mors alfabesiyle iletir?",
+      "textEn": "In Interstellar, through which personal object does Cooper transmit the quantum gravity data in Morse code from inside the tesseract to his daughter Murph?",
+      "optionsTr": [
+        "Bir pusula",
+        "Murph'ün kol saati",
+        "Bir teleskop",
+        "Bir müzik kutusu"
+      ],
+      "optionsEn": [
+        "A brass compass",
+        "Murph's wristwatch",
+        "A telescope",
+        "A music box"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Cooper, ayrılırken Murph'e bıraktığı kol saatinin saniye ibresini yerçekimi anomalisiyle titreştirerek kuantum denklemini iletir.",
+      "explanationEn": "Cooper manipulates the second hand of Murph's wristwatch in Morse code, delivering the quantum data needed to save humanity."
+    },
+    {
+      "id": "ct_t14_matrix_gemi",
+      "showId": "movie_016",
+      "questionType": "classic",
+      "textTr": "Matrix (1999) filminde Morpheus'un kaptanlığını yaptığı ve Neo'nun gerçek dünyaya uyandığı hoverkraft gemisinin adı nedir?",
+      "textEn": "In The Matrix (1999), what is the name of the hovercraft captained by Morpheus aboard which Neo awakens to the real world?",
+      "optionsTr": [
+        "Osiris",
+        "Logos",
+        "Nebuchadnezzar",
+        "Zion Prime"
+      ],
+      "optionsEn": [
+        "Osiris",
+        "Logos",
+        "Nebuchadnezzar",
+        "Zion Prime"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Adını rüyaların anlamını arayan Babil kralından alan Nebuchadnezzar, Morpheus'un ekibinin karargâhıdır.",
+      "explanationEn": "Named after the biblical king troubled by dreams, the Nebuchadnezzar is Morpheus's hovercraft."
+    },
+    {
+      "id": "ct_t15_inception_sarki",
+      "showId": "movie_013",
+      "questionType": "classic",
+      "textTr": "Başlangıç (Inception) filminde ekip üyelerini rüya katmanlarından uyandırmak ('kick' uyarısı vermek) için çalınan ünlü Fransız şarkısı hangisidir?",
+      "textEn": "In Inception, which iconic French song is played through headphones to warn the team of an impending 'kick' between dream layers?",
+      "optionsTr": [
+        "La Vie en Rose",
+        "Ne me quitte pas",
+        "Je ne regrette rien (Johnny Hallyday)",
+        "Non, je ne regrette rien (Édith Piaf)"
+      ],
+      "optionsEn": [
+        "La Vie en Rose",
+        "Ne me quitte pas",
+        "Sous le ciel de Paris",
+        "Non, je ne regrette rien (Édith Piaf)"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Édith Piaf'ın 'Non, je ne regrette rien' şarkısı, alt rüya katmanlarında zaman yavaşladığı için Hans Zimmer'ın ünlü derin boru (braaam) temasına dönüşür.",
+      "explanationEn": "Édith Piaf's 'Non, je ne regrette rien' serves as the kick cue—and slowed down, it literally forms Hans Zimmer's iconic brass motif."
+    },
+    {
+      "id": "ct_t16_fightclub_kural",
+      "showId": "movie_014",
+      "questionType": "classic",
+      "textTr": "Dövüş Kulübü'nde (Fight Club) anlatıcı ve Tyler Durden'ın birlikte yaşadığı harabe evin bulunduğu sokak adı nedir?",
+      "textEn": "In Fight Club, what is the street address of the decaying Victorian house where the Narrator and Tyler Durden live and make soap?",
+      "optionsTr": [
+        "Paper Street",
+        "Elm Street",
+        "Baker Street",
+        "Mulholland Drive"
+      ],
+      "optionsEn": [
+        "Paper Street",
+        "Elm Street",
+        "Baker Street",
+        "Mulholland Drive"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "537 Paper Street'teki harabe ev, Project Mayhem'in ve Paper Street Soap Company'nin merkezidir.",
+      "explanationEn": "The crumbling house on Paper Street serves as headquarters for both the Paper Street Soap Company and Project Mayhem."
+    },
+    {
+      "id": "ct_t17_forrest_karides",
+      "showId": "movie_012",
+      "questionType": "classic",
+      "textTr": "Forrest Gump'ın Vietnam'da kaybettiği en yakın arkadaşı Bubba'nın hayalini gerçekleştirmek için kurduğu karides şirketinin adı nedir?",
+      "textEn": "In Forrest Gump, what is the name of the shrimping company Forrest launches to honor his fallen Vietnam comrade Bubba?",
+      "optionsTr": [
+        "Jenny's Catch",
+        "Bubba Gump Shrimp Co.",
+        "Alabama Sea Foods",
+        "Greenbow Shrimp"
+      ],
+      "optionsEn": [
+        "Jenny's Catch",
+        "Bubba Gump Shrimp Co.",
+        "Alabama Sea Foods",
+        "Greenbow Shrimp"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Forrest, Teğmen Dan ile birlikte kurduğu Bubba Gump Shrimp Co. sayesinde büyük bir servet kazanır ve payının yarısını Bubba'nın ailesine verir.",
+      "explanationEn": "Forrest and Lieutenant Dan build Bubba Gump Shrimp Co. into a massive success, fulfilling Forrest's promise to Bubba's family."
+    },
+    {
+      "id": "ct_t18_spirited_yuzsuz",
+      "showId": "movie_030",
+      "questionType": "classic",
+      "textTr": "Hayao Miyazaki'nin Ruhların Kaçışı (Spirited Away) filminde Chihiro'nun ailesinin domuzlara dönüştüğü ruhlar hamamının sahibi olan yaşlı cadı kimdir?",
+      "textEn": "In Hayao Miyazaki's Spirited Away, who is the formidable sorceress who owns the spirit bathhouse where Chihiro must work to free her parents?",
+      "optionsTr": [
+        "Zeniba",
+        "Lin",
+        "Yubaba",
+        "Kamaji"
+      ],
+      "optionsEn": [
+        "Zeniba",
+        "Lin",
+        "Yubaba",
+        "Kamaji"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Yubaba, hamamında çalışanların gerçek isimlerini çalarak onları kontrol altında tutar ve Chihiro'ya 'Sen' adını verir.",
+      "explanationEn": "Yubaba steals her workers' true names to bind them to the bathhouse, renaming Chihiro as 'Sen'."
+    },
+    {
+      "id": "ct_t19_parasite_seftali",
+      "showId": "kor_002",
+      "questionType": "classic",
+      "textTr": "Bong Joon-ho'nun Oscar ödüllü Parazit (Parasite) filminde Kim ailesi, Parkların eski kahyası Moon-gwang'ı evden göndermek için onun hangi meyveye olan alerjisini kullanır?",
+      "textEn": "In Bong Joon-ho's Parasite, which fruit allergy do the Kims exploit to frame the Parks' longtime housekeeper Moon-gwang as having tuberculosis?",
+      "optionsTr": [
+        "Çilek",
+        "Kivi",
+        "Muz",
+        "Şeftali"
+      ],
+      "optionsEn": [
+        "Strawberries",
+        "Kiwi",
+        "Bananas",
+        "Peaches"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Kim ailesi, Moon-gwang'ın şeftali tüyüne olan şiddetli alerjisini kullanarak onun verem hastası gibi görünmesini sağlar.",
+      "explanationEn": "The Kims dust peach fuzz near Moon-gwang, triggering a severe coughing fit they stage as tuberculosis."
+    },
+    {
+      "id": "ct_t20_squidgame_numara",
+      "showId": "kor_001",
+      "questionType": "classic",
+      "textTr": "Squid Game 1. sezonda ana karakter Seong Gi-hun'un yeşil eşofmanındaki oyuncu numarası kaçtır?",
+      "textEn": "In Squid Game Season 1, what is protagonist Seong Gi-hun's iconic green tracksuit player number?",
+      "optionsTr": [
+        "456",
+        "001",
+        "218",
+        "067"
+      ],
+      "optionsEn": [
+        "456",
+        "001",
+        "218",
+        "067"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Oyuna katılan son kişi olan Seong Gi-hun 456 numaralı eşofmanı giyer; 001 ise yaşlı oyuncu Oh Il-nam'a aittir.",
+      "explanationEn": "As the final entrant, Seong Gi-hun wears number 456, while 001 belongs to elderly contestant Oh Il-nam."
+    },
+    {
+      "id": "ct_t21_breakingbad_mavi",
+      "showId": "show_001",
+      "questionType": "classic",
+      "textTr": "Breaking Bad'de Walter White ve Jesse Pinkman'ın ilk sezonlarda çölün ortasında gezici laboratuvar olarak kullandıkları araç nedir?",
+      "textEn": "In Breaking Bad, what vehicle do Walter White and Jesse Pinkman convert into their mobile desert lab during the early seasons?",
+      "optionsTr": [
+        "Eski bir okul otobüsü",
+        "1986 model bir karavan (RV)",
+        "Kırmızı bir kamyonet",
+        "Zırhlı bir minibüs"
+      ],
+      "optionsEn": [
+        "An old school bus",
+        "A 1986 Fleetwood Bounder RV",
+        "A red pickup truck",
+        "An armored van"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Jesse'nin 'The Crystal Ship' adını taktığı 1986 model karavan (RV), Breaking Bad'in ilk üç sezonunun en ikonik mekanıdır.",
+      "explanationEn": "Nicknamed 'The Crystal Ship' by Jesse, the 1986 Bounder RV is the iconic mobile lab of Breaking Bad's early seasons."
+    },
+    {
+      "id": "ct_t22_avatar_element",
+      "showId": "show_009",
+      "questionType": "classic",
+      "textTr": "Avatar: Son Havabükücü'nde (Avatar: The Last Airbender) Aang'in dört element arasında öğrenmekte en çok zorlandığı, kendi doğasına zıt element hangisidir?",
+      "textEn": "In Avatar: The Last Airbender, which of the four elements does Aang struggle most to master because it is the natural opposite of airbending?",
+      "optionsTr": [
+        "Su",
+        "Ateş",
+        "Toprak",
+        "Yıldırım"
+      ],
+      "optionsEn": [
+        "Water",
+        "Fire",
+        "Earth",
+        "Lightning"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Özgür ve kaçınmacı hava bükücü doğasının tam zıttı olan sabit ve kararlı toprak bükmeyi Aang, kör usta Toph Beifong'dan zorlanarak öğrenir.",
+      "explanationEn": "Earthbending requires standing firm head-on—the opposite of airbending's evasiveness—making Toph's lessons Aang's toughest hurdle."
+    },
+    {
+      "id": "ct_t23_stranger_upside",
+      "showId": "show_053",
+      "questionType": "classic",
+      "textTr": "Stranger Things dizisinde Eleven'ın en sevdiği ve marketten kutularca aldığı donmuş yiyecek hangisidir?",
+      "textEn": "In Stranger Things, what frozen breakfast snack is Eleven obsessed with throughout the series?",
+      "optionsTr": [
+        "Donmuş pizza",
+        "Çikolatalı pankek",
+        "Mısır gevreği",
+        "Eggo waffle"
+      ],
+      "optionsEn": [
+        "Frozen pizza",
+        "Chocolate pancakes",
+        "Cornflakes",
+        "Eggo waffles"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Eleven'ın Eggo waffle tutkusu Stranger Things'in en sevilen sembollerinden biri haline geldi.",
+      "explanationEn": "Eleven's love for Eggo waffles became one of Stranger Things' most iconic pop-culture trademarks."
+    },
+    {
+      "id": "ct_t24_lost_numbers",
+      "showId": "show_060",
+      "questionType": "classic",
+      "textTr": "Lost dizisinde Hurley'nin piyango bileti oynadığı ve ambar bilgisayarında her 108 dakikada bir girilmesi gereken gizemli sayı dizisi hangisidir?",
+      "textEn": "In Lost, what is the mysterious sequence of numbers that Hurley plays in the lottery and that must be entered into the Swan hatch computer every 108 minutes?",
+      "optionsTr": [
+        "4, 8, 15, 16, 23, 42",
+        "3, 7, 14, 21, 28, 42",
+        "4, 8, 12, 16, 24, 48",
+        "1, 1, 2, 3, 5, 8"
+      ],
+      "optionsEn": [
+        "4, 8, 15, 16, 23, 42",
+        "3, 7, 14, 21, 28, 42",
+        "4, 8, 12, 16, 24, 48",
+        "1, 1, 2, 3, 5, 8"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "4, 8, 15, 16, 23, 42 sayılarının toplamı 108 eder ve dizinin tüm mitolojisinde Jacob'ın adaylarını temsil eder.",
+      "explanationEn": "The numbers 4, 8, 15, 16, 23, 42 sum to 108 and recur throughout Lost's entire mythology."
+    },
+    {
+      "id": "ct_t25_deathnote_elma",
+      "showId": "show_034",
+      "questionType": "classic",
+      "textTr": "Death Note animesinde Ölüm Defteri'ni insan dünyasına düşüren Shinigami Ryuk'un bağımlı derecede sevdiği meyve hangisidir?",
+      "textEn": "In Death Note, which fruit is the Shinigami Ryuk hilariously addicted to eating in the human world?",
+      "optionsTr": [
+        "Üzüm",
+        "Elma",
+        "Portakal",
+        "Kiraz"
+      ],
+      "optionsEn": [
+        "Grapes",
+        "Apples",
+        "Oranges",
+        "Cherries"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Shinigami diyarındaki elmalar kum gibi tatsız olduğu için Ryuk, insan dünyasının sulu kırmızı elmalarına adeta bağımlı hale gelir.",
+      "explanationEn": "Because Shinigami Realm apples taste like sand, Ryuk develops a comic addiction to juicy human-world apples."
+    },
+    {
+      "id": "ct_t26_aot_duvar",
+      "showId": "show_065",
+      "questionType": "classic",
+      "textTr": "Attack on Titan'da (Shingeki no Kyojin) insanlığı devlerden koruyan üç devasa surun adları nelerdir?",
+      "textEn": "In Attack on Titan, what are the names of the three concentric giant walls protecting humanity from the Titans?",
+      "optionsTr": [
+        "Wall Eren, Wall Mikasa, Wall Armin",
+        "Wall North, Wall East, Wall West",
+        "Wall Maria, Wall Rose, Wall Sina",
+        "Wall Paradis, Wall Marley, Wall Eldia"
+      ],
+      "optionsEn": [
+        "Wall Eren, Wall Mikasa, Wall Armin",
+        "Wall North, Wall East, Wall West",
+        "Wall Maria, Wall Rose, Wall Sina",
+        "Wall Paradis, Wall Marley, Wall Eldia"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Dıştan içe doğru Wall Maria, Wall Rose ve Wall Sina, insanlığın son sığınağı olan üç halkalı sur sistemidir.",
+      "explanationEn": "From outermost to innermost, Wall Maria, Wall Rose, and Wall Sina shield humanity's last stronghold."
+    },
+    {
+      "id": "ct_t27_naruto_yemek",
+      "showId": "ani_002",
+      "questionType": "classic",
+      "textTr": "Naruto Uzumaki'nin Konoha köyünde her fırsatta yemeye gittiği ve en sevdiği yemek olan Ichiraku'nun spesiyali nedir?",
+      "textEn": "What is Naruto Uzumaki's absolute favorite meal, served at his beloved Konoha shop Ichiraku?",
+      "optionsTr": [
+        "Suşi",
+        "Onigiri",
+        "Tempura",
+        "Ramen"
+      ],
+      "optionsEn": [
+        "Sushi",
+        "Onigiri",
+        "Tempura",
+        "Ramen"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Ichiraku Ramen, Naruto'nun yalnız çocukluğunda ona kucak açan ve tüm seri boyunca favorisi kalan mekândır.",
+      "explanationEn": "Ichiraku Ramen is both Naruto's favorite comfort food and a warm refuge from his lonely childhood."
+    },
+    {
+      "id": "ct_t28_tomjerry_sahip",
+      "showId": "crt_004",
+      "questionType": "classic",
+      "textTr": "Klasik Tom ve Jerry çizgi filmlerinde genellikle sadece diz altından aşağısı ve terlikleri görünen ev sahibesi karakteri nasıl bilinir?",
+      "textEn": "In classic 1940s–50s Tom and Jerry shorts, how is the housemaid/owner character whose face is almost never shown above the knees known?",
+      "optionsTr": [
+        "Mammy Two Shoes",
+        "Büyükanne",
+        "Bayan Puf",
+        "Teyze Clara"
+      ],
+      "optionsEn": [
+        "Mammy Two Shoes",
+        "Granny",
+        "Mrs. Puff",
+        "Aunt Clara"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Hanna-Barbera döneminin klasik bölümlerinde kamera hizası kedi-fare göz hizasında tutulduğu için Mammy Two Shoes'un neredeyse hep sadece terlikli ayakları görünür.",
+      "explanationEn": "Keeping the camera at cat-and-mouse eye level, classic Hanna-Barbera shorts famously framed Mammy Two Shoes only from the knees down."
+    },
+    {
+      "id": "ct_t29_scooby_minibus",
+      "showId": "crt_006",
+      "questionType": "classic",
+      "textTr": "Scooby-Doo ve Gizem Ekibi'nin hayalet vakalarını çözmek için kullandığı yeşil-mavi çiçekli minibüsün adı nedir?",
+      "textEn": "What is the name of the psychedelic teal-and-green van driven by Scooby-Doo and the Mystery Inc. gang?",
+      "optionsTr": [
+        "Hayalet Avcısı",
+        "Gizem Makinesi (The Mystery Machine)",
+        "Scooby Ekspres",
+        "Gece Gezgini"
+      ],
+      "optionsEn": [
+        "Ghost Chaser",
+        "The Mystery Machine",
+        "Scooby Express",
+        "Night Rover"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Fred'in kullandığı Gizem Makinesi (The Mystery Machine), Scooby-Doo'nun 1969'dan beri en ikonik simgesidir.",
+      "explanationEn": "Driven by Fred, The Mystery Machine has been Scooby-Doo's signature ride since 1969."
+    },
+    {
+      "id": "ct_t30_spongebob_restoran",
+      "showId": "crt_023",
+      "questionType": "classic",
+      "textTr": "SüngerBob KareŞort'un (SpongeBob SquarePants) kızartma aşçısı olarak çalıştığı ve gizli Yengeç Burger tarifini koruduğu restoranın adı nedir?",
+      "textEn": "In SpongeBob SquarePants, what is the name of the Bikini Bottom restaurant where SpongeBob works as a fry cook?",
+      "optionsTr": [
+        "Yem Kovası (Chum Bucket)",
+        "Deniz Yıldızı Kafe",
+        "Yengeç Restoran (The Krusty Krab)",
+        "Bikini Burger"
+      ],
+      "optionsEn": [
+        "The Chum Bucket",
+        "Starfish Cafe",
+        "The Krusty Krab",
+        "Bikini Burger"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Bay Yengeç'in sahibi olduğu Yengeç Restoran (The Krusty Krab), Plankton'un sürekli gizli tarifini çalmaya çalıştığı mekândır.",
+      "explanationEn": "Owned by Mr. Krabs, The Krusty Krab is home to the secret Krabby Patty formula Plankton endlessly tries to steal."
+    },
+    {
+      "id": "ct_t31_smurfs_kedi",
+      "showId": "crt_001",
+      "questionType": "classic",
+      "textTr": "Şirinler çizgi filminde kötü büyücü Gargamel'in her zaman yanında dolaşan kızıl tüylü kedisinin adı nedir?",
+      "textEn": "In The Smurfs, what is the name of the scheming wizard Gargamel's scruffy orange cat?",
+      "optionsTr": [
+        "Garfield",
+        "Sylvester",
+        "Boncuk",
+        "Azman (Azrael)"
+      ],
+      "optionsEn": [
+        "Garfield",
+        "Sylvester",
+        "Boncuk",
+        "Azrael"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Türkçe dublajda 'Azman', orijinalinde 'Azrael' olarak bilinen kedi, Gargamel'in Şirinler'i yakalama planlarındaki talihsiz ortağıdır.",
+      "explanationEn": "Known as Azrael in English and Azman in Turkish dubbing, Gargamel's mangy cat constantly suffers from his master's failed schemes."
+    },
+    {
+      "id": "ct_t32_pokemon_ekip",
+      "showId": "crt_008",
+      "questionType": "classic",
+      "textTr": "Pokémon animesinde Ash'in Pikachu'sunu çalmaya çalışan Roket Takımı (Team Rocket) üçlüsünde insan gibi konuşabilen Pokémon hangisidir?",
+      "textEn": "In the Pokémon anime, which Pokémon travels with Team Rocket's Jessie and James and can speak fluent human language?",
+      "optionsTr": [
+        "Miyav (Meowth)",
+        "Wobbuffet",
+        "Psyduck",
+        "Jigglypuff"
+      ],
+      "optionsEn": [
+        "Meowth",
+        "Wobbuffet",
+        "Psyduck",
+        "Jigglypuff"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Jessie ve James'in ortağı olan Miyav (Meowth), bir dişi Meowth'u etkilemek için kendi çabasıyla insan gibi konuşmayı ve iki ayak üstünde yürümeyi öğrenmiştir.",
+      "explanationEn": "Team Rocket's Meowth taught himself to walk upright and speak human language to impress another Meowth."
+    }
+  ]
+}

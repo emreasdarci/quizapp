@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_073_q01",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Altı arkadaşın neredeyse her bölümde buluşup kahve içtiği kafenin adı nedir?",
+    "question_en": "What is the name of the coffeehouse where the six friends hang out in almost every episode?",
+    "options_tr": [
+      "Central Perk",
+      "Manhattan Brew",
+      "Greenwich Cup",
+      "Empire Cafe"
+    ],
+    "options_en": [
+      "Central Perk",
+      "Manhattan Brew",
+      "Greenwich Cup",
+      "Empire Cafe"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Turuncu koltuğuyla efsaneleşen Central Perk, grubun ana buluşma noktasıdır.",
+    "explanation_en": "Famous for its orange couch, Central Perk is the group's primary hangout.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q02",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rachel Green, 1. bölümde düğününden kaçıp kafeye geldiğinde hangi kıyafeti giymektedir?",
+    "question_en": "What is Rachel Green wearing when she runs into the coffeehouse in the pilot episode?",
+    "options_tr": [
+      "Garson önlüğü",
+      "Gelinlik",
+      "Kırmızı abiye",
+      "Spor eşofman"
+    ],
+    "options_en": [
+      "A waitress apron",
+      "A wedding dress",
+      "A red evening gown",
+      "A tracksuit"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Rachel, Barry ile düğününden kaçıp gelinliğiyle Central Perk'e gelir.",
+    "explanation_en": "Rachel flees her wedding to Barry and arrives at Central Perk in her wedding dress.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q03",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ross Geller'in doktora yaptığı ve tutkuyla bağlı olduğu bilim dalı nedir?",
+    "question_en": "What scientific field does Ross Geller hold a PhD in?",
+    "options_tr": [
+      "Arkeoloji",
+      "Astronomi",
+      "Paleontoloji",
+      "Jeoloji"
+    ],
+    "options_en": [
+      "Archaeology",
+      "Astronomy",
+      "Paleontology",
+      "Geology"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ross Geller, dinozorlar üzerine uzmanlaşmış bir paleontologdur.",
+    "explanation_en": "Ross Geller is a paleontologist passionate about dinosaurs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q04",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Monica Geller'in profesyonel mesleği nedir?",
+    "question_en": "What is Monica Geller's profession?",
+    "options_tr": [
+      "Müzisyen",
+      "Moda tasarımcısı",
+      "İç mimar",
+      "Şef (Aşçı)"
+    ],
+    "options_en": [
+      "Musician",
+      "Fashion designer",
+      "Interior designer",
+      "Chef"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Monica, baş aşçı olarak Alessandro's ve Javu gibi restoranlarda çalışır.",
+    "explanation_en": "Monica works professionally as a head chef at restaurants like Alessandro's and Javu.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q05",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Joey Tribbiani'nin yemek konusunda asla taviz vermediği ünlü kuralı nedir?",
+    "question_en": "What is Joey Tribbiani's famous rule about food?",
+    "options_tr": [
+      "Joey yemeğini paylaşmaz",
+      "Asla kahvaltı yapmaz",
+      "Sadece sebze yer",
+      "Gece yemek yemez"
+    ],
+    "options_en": [
+      "Joey doesn't share food",
+      "He never eats breakfast",
+      "He only eats vegetables",
+      "He never eats at night"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Joey doesn't share food!' dizinin en bilinen komedi repliklerinden biridir.",
+    "explanation_en": "'Joey doesn't share food!' is one of the show's most quoted lines.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q06",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Phoebe Buffay'in kafede gitarıyla çaldığı en meşhur şarkının adı nedir?",
+    "question_en": "What is the title of Phoebe Buffay's most famous acoustic song?",
+    "options_tr": [
+      "Sticky Shoes",
+      "Smelly Cat",
+      "Lonely Dog",
+      "Sad Bird"
+    ],
+    "options_en": [
+      "Sticky Shoes",
+      "Smelly Cat",
+      "Lonely Dog",
+      "Sad Bird"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Phoebe'nin 'Smelly Cat' şarkısı dizinin en ikonik müzik şakasıdır.",
+    "explanation_en": "Phoebe's quirky ballad 'Smelly Cat' is the series' signature musical gag.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q07",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki mor kapı üzerindeki sarı çerçeve kimin dairesinin girişinde asılıdır?",
+    "question_en": "On whose apartment door does this iconic yellow picture frame hang around the peephole?",
+    "options_tr": [
+      "Phoebe Buffay",
+      "Ross Geller",
+      "Monica Geller",
+      "Gunther"
+    ],
+    "options_en": [
+      "Phoebe Buffay",
+      "Ross Geller",
+      "Monica Geller",
+      "Gunther"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Monica'nın mor kapısındaki sarı gözetleme deliği çerçevesi dizinin en ünlü sembolüdür.",
+    "explanation_en": "The yellow frame around Monica's purple apartment peephole is the show's most iconic prop.",
+    "imageAsset": "assets/images/questions/show_073_q07.png",
+    "visualPrompt_en": "Ornate golden yellow picture frame centered around a brass peephole on a muted purple door, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q08",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki büyük turuncu kadife kanepe hangi mekânın tam ortasında yer alır?",
+    "question_en": "In the center of which hangout does this iconic plush orange velvet couch sit?",
+    "options_tr": [
+      "Monica'nın restoranı",
+      "Joey ve Chandler'ın dairesi",
+      "Ross'un müzesi",
+      "Central Perk"
+    ],
+    "options_en": [
+      "Monica's restaurant",
+      "Joey and Chandler's apartment",
+      "Ross's museum",
+      "Central Perk"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Central Perk'in ortasındaki turuncu kanepe altı arkadaşın değişmez yeridir.",
+    "explanation_en": "The oversized orange couch sits front and center in Central Perk.",
+    "imageAsset": "assets/images/questions/show_073_q08.png",
+    "visualPrompt_en": "Plush vintage orange velvet sofa with a low wooden coffee table and ceramic mugs, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q09",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'How you doin'?' tonlamasındaki çapkın selamlama hangi karaktere aittir?",
+    "question_en": "Which character is famous for this smooth, flirtatious 'How you doin'?' greeting?",
+    "options_tr": [
+      "Joey Tribbiani",
+      "Chandler Bing",
+      "Ross Geller",
+      "Mike Hannigan"
+    ],
+    "options_en": [
+      "Joey Tribbiani",
+      "Chandler Bing",
+      "Ross Geller",
+      "Mike Hannigan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Joey Tribbiani, 'How you doin'?' repliğini imza flört cümlesi olarak kullanır.",
+    "explanation_en": "Joey Tribbiani uses 'How you doin'?' as his trademark pickup line.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_073_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s playful New York male studio voice saying a smooth greeting."
+  },
+  {
+    "id": "show_073_q10",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu dört hızlı alkış ('clap-clap-clap-clap') ritmi izleyiciler tarafından nerede eşlik edilerek çalınır?",
+    "question_en": "Where do fans instinctively clap along to this four-beat clap rhythm?",
+    "options_tr": [
+      "Her bölüm sonundaki jenerikte",
+      "Açılış jeneriğindeki nakarat arasında",
+      "Kafe kapısı açıldığında",
+      "Monica yemek yaptığında"
+    ],
+    "options_en": [
+      "During the end credits",
+      "During the opening theme song break",
+      "When the cafe door opens",
+      "When Monica cooks"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Açılış şarkısındaki dört hızlı alkış, televizyon tarihinin en bilinen ritimlerindendir.",
+    "explanation_en": "The four quick claps in the opening theme are among TV's most recognizable beats.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_073_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s crisp four-beat synchronized handclap rhythm."
+  },
+  {
+    "id": "show_073_q11",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Joey ve Chandler'ın dairelerinde besledikleri iki sevimli evcil hayvan nedir?",
+    "question_en": "Which two unusual pets do Joey and Chandler keep in their apartment?",
+    "options_tr": [
+      "Bir papağan ve bir köpek",
+      "İki kedi",
+      "Bir civciv ve bir ördek",
+      "Bir tavşan ve bir kaplumbağa"
+    ],
+    "options_en": [
+      "A parrot and a dog",
+      "Two cats",
+      "A chick and a duck",
+      "A rabbit and a turtle"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Joey ve Chandler'ın civcivi ile ördeği dairenin vazgeçilmez neşe kaynağıdır.",
+    "explanation_en": "Joey and Chandler famously raise a chick and a duck in their apartment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q12",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Central Perk'te çalışan ve Rachel'a yıllarca karşılıksız aşık olan gümüş saçlı çalışan kimdir?",
+    "question_en": "Who is the silver-haired Central Perk manager who harbors a longtime crush on Rachel?",
+    "options_tr": [
+      "Paolo",
+      "Richard",
+      "Tag",
+      "Gunther"
+    ],
+    "options_en": [
+      "Paolo",
+      "Richard",
+      "Tag",
+      "Gunther"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gunther, Rachel'a olan platonik aşkıyla dizinin en sevilen yan karakterlerindendir.",
+    "explanation_en": "Gunther manages Central Perk and pines for Rachel throughout the entire series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q13",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chandler Bing'in eski sevgilisi olan ve 'Oh. My. God!' repliğiyle tanınan karakter kimdir?",
+    "question_en": "Who is Chandler's ex-girlfriend famous for her nasal 'Oh. My. God!' catchphrase?",
+    "options_tr": [
+      "Janice",
+      "Emily",
+      "Mona",
+      "Carol"
+    ],
+    "options_en": [
+      "Janice",
+      "Emily",
+      "Mona",
+      "Carol"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Janice Litman-Goralnik, beklenmedik anlarda ortaya çıkıp 'Oh. My. God!' diye bağırır.",
+    "explanation_en": "Janice pops up unexpectedly throughout the series with her unmistakable 'Oh. My. God!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q14",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Joey Tribbiani'nin 'Days of Our Lives' pembe dizisinde canlandırdığı doktor karakterin adı nedir?",
+    "question_en": "What is the name of the doctor Joey plays on the soap opera 'Days of Our Lives'?",
+    "options_tr": [
+      "Dr. Richard Burke",
+      "Dr. Drake Ramoray",
+      "Dr. Ross Geller",
+      "Dr. Ben Geller"
+    ],
+    "options_en": [
+      "Dr. Richard Burke",
+      "Dr. Drake Ramoray",
+      "Dr. Ross Geller",
+      "Dr. Ben Geller"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Joey, beyin cerrahı Dr. Drake Ramoray rolüyle şöhreti yakalar.",
+    "explanation_en": "Joey rises to soap-opera fame playing neurosurgeon Dr. Drake Ramoray.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q15",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ross'un evcil kapuçin maymununun adı nedir?",
+    "question_en": "What is the name of Ross's pet capuchin monkey?",
+    "options_tr": [
+      "Milo",
+      "Maurice",
+      "Marcel",
+      "Marco"
+    ],
+    "options_en": [
+      "Milo",
+      "Maurice",
+      "Marcel",
+      "Marco"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ross'un ilk sezondaki yoldaşı Marcel, sonradan film yıldızı olur.",
+    "explanation_en": "Ross's Season 1 companion Marcel later goes on to become a movie star.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q16",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ross ve Rachel'ın 8. sezonda dünyaya gelen kızlarının adı nedir?",
+    "question_en": "What is the name of Ross and Rachel's daughter born in Season 8?",
+    "options_tr": [
+      "Ella",
+      "Erica",
+      "Emily",
+      "Emma"
+    ],
+    "options_en": [
+      "Ella",
+      "Erica",
+      "Emily",
+      "Emma"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Monica'nın yıllardır sakladığı bebek adı olan Emma'yı Rachel çok beğenince kızlarına verirler.",
+    "explanation_en": "Rachel falls in love with Monica's favorite baby name and names her daughter Emma.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q17",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Phoebe'nin dizinin son sezonlarında evlendiği piyanist eşinin adı nedir?",
+    "question_en": "What is the name of the pianist Phoebe marries in the final season?",
+    "options_tr": [
+      "Mike Hannigan",
+      "David",
+      "Gary",
+      "Pete Becker"
+    ],
+    "options_en": [
+      "Mike Hannigan",
+      "David",
+      "Gary",
+      "Pete Becker"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Paul Rudd'ın canlandırdığı Mike Hannigan, Phoebe ile karlı bir sokakta evlenir.",
+    "explanation_en": "Played by Paul Rudd, Mike Hannigan marries Phoebe in a snowy street wedding.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q18",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki langırt masası hangi ikilinin dairesinin yemek masası yerine geçer?",
+    "question_en": "This foosball table serves as the dining table in which pair's apartment?",
+    "options_tr": [
+      "Monica ve Rachel",
+      "Joey ve Chandler",
+      "Ross ve Phoebe",
+      "Mike ve Phoebe"
+    ],
+    "options_en": [
+      "Monica and Rachel",
+      "Joey and Chandler",
+      "Ross and Phoebe",
+      "Mike and Phoebe"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Joey ve Chandler'ın dairesindeki langırt masası final bölümüne kadar ikilinin sembolüdür.",
+    "explanation_en": "The foosball table is the centerpiece of Joey and Chandler's apartment right up to the finale.",
+    "imageAsset": "assets/images/questions/show_073_q18.png",
+    "visualPrompt_en": "Classic wooden tabletop foosball game with red and blue miniature players in a cozy apartment, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q19",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki başa geçirilmiş Şükran Günü hindisi ve güneş gözlüğü sahnesinde dans eden karakter kimdir?",
+    "question_en": "Which character dances with a Thanksgiving turkey and sunglasses on their head to cheer up Chandler?",
+    "options_tr": [
+      "Rachel Green",
+      "Phoebe Buffay",
+      "Monica Geller",
+      "Janice"
+    ],
+    "options_en": [
+      "Rachel Green",
+      "Phoebe Buffay",
+      "Monica Geller",
+      "Janice"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Monica, Chandler'ı neşelendirmek için kafasına hindi ve güneş gözlüğü geçirip dans eder.",
+    "explanation_en": "Monica puts a turkey and sunglasses on her head to make Chandler laugh, prompting his first 'I love you.'",
+    "imageAsset": "assets/images/questions/show_073_q19.png",
+    "visualPrompt_en": "Comical roasted Thanksgiving turkey wearing oversized yellow sunglasses and a tiny fez hat, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q20",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dar merdiven boşluğunda sıkışan yeni kanepe sahnesinde Ross'un haykırdığı ünlü kelime nedir?",
+    "question_en": "What word does Ross frantically yell while moving this couch up a narrow staircase?",
+    "options_tr": [
+      "Turn!",
+      "Push!",
+      "Lift!",
+      "Pivot!"
+    ],
+    "options_en": [
+      "Turn!",
+      "Push!",
+      "Lift!",
+      "Pivot!"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ross'un kanepeyi merdivenden çıkarırken defalarca 'Pivot!' diye bağırması kült bir sahnedir.",
+    "explanation_en": "Ross's frantic 'Pivot! Pivot! Pivot!' while moving his new couch is an all-time comedy classic.",
+    "imageAsset": "assets/images/questions/show_073_q20.png",
+    "visualPrompt_en": "Tan sofa wedged diagonally at an awkward angle on a narrow apartment stairwell landing, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q21",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kaba ve komik kahkaha sesiyle salona giren karakter kimdir?",
+    "question_en": "Which recurring character is instantly recognizable by this loud, nasal machine-gun laugh?",
+    "options_tr": [
+      "Janice",
+      "Phoebe",
+      "Monica",
+      "Rachel"
+    ],
+    "options_en": [
+      "Janice",
+      "Phoebe",
+      "Monica",
+      "Rachel"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Janice'in kendine özgü gülüşü daha yüzü görünmeden onu ele verir.",
+    "explanation_en": "Janice's unmistakable laugh gives away her arrival before she even steps on screen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_073_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s comical exaggerated nasal sitcom laugh recorded in studio."
+  },
+  {
+    "id": "show_073_q22",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu basit 3 akorlu akustik gitar tıngırdatması kafede kimin sahneye çıktığını haber verir?",
+    "question_en": "This quirky three-chord acoustic guitar strum announces whose coffeehouse performance?",
+    "options_tr": [
+      "Ross Geller",
+      "Phoebe Buffay",
+      "Joey Tribbiani",
+      "Gunther"
+    ],
+    "options_en": [
+      "Ross Geller",
+      "Phoebe Buffay",
+      "Joey Tribbiani",
+      "Gunther"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Phoebe, Central Perk'te akustik gitarıyla birbirinden ilginç bestelerini seslendirir.",
+    "explanation_en": "Phoebe performs her eccentric original acoustic songs on the Central Perk stage.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_073_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s quirky amateur folk acoustic guitar 3-chord strum."
+  },
+  {
+    "id": "show_073_q23",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ross, Londra'da Emily ile evlenirken sunakta yanlışlıkla kimin adını söyler?",
+    "question_en": "Whose name does Ross accidentally say at the altar during his London wedding to Emily?",
+    "options_tr": [
+      "Monica",
+      "Carol",
+      "Rachel",
+      "Phoebe"
+    ],
+    "options_en": [
+      "Monica",
+      "Carol",
+      "Rachel",
+      "Phoebe"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ross, 'I, Ross, take thee Rachel...' diyerek dizinin en büyük sezon sonu şokunu yaşatır.",
+    "explanation_en": "Ross says 'I, Ross, take thee Rachel...' in one of television's biggest cliffhangers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q24",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Phoebe'nin ikiz kız kardeşinin adı nedir?",
+    "question_en": "What is the name of Phoebe's twin sister?",
+    "options_tr": [
+      "Mona",
+      "Regina",
+      "Denise",
+      "Ursula"
+    ],
+    "options_en": [
+      "Mona",
+      "Regina",
+      "Denise",
+      "Ursula"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lisa Kudrow'un yine kendisinin canlandırdığı Ursula Buffay, Phoebe'nin soğuk ikiz kardeşidir.",
+    "explanation_en": "Also played by Lisa Kudrow, Ursula Buffay is Phoebe's aloof identical twin sister.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q25",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Monica ve Chandler, daireyi Joey ve Chandler'a kaybettikleri ünlü bilgi yarışması sorusunda Chandler'ın mesleğini ne sanmıştır?",
+    "question_en": "In the apartment-bet trivia game, what made-up job title does Rachel guess for Chandler?",
+    "options_tr": [
+      "Transponster",
+      "Veri analisti",
+      "Muhasebeci",
+      "Reklamcı"
+    ],
+    "options_en": [
+      "Transponster",
+      "Data analyst",
+      "Accountant",
+      "Copywriter"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Rachel panikle 'He's a transponster!' der ve Monica 'That's not even a word!' diye bağırır.",
+    "explanation_en": "Rachel panics and shouts 'He's a transponster!', costing them the apartment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q26",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rachel, Şükran Günü için hazırladığı geleneksel İngiliz tatlısına (trifle) yanlışlıkla hangi tuzlu yemeği karıştırır?",
+    "question_en": "Which savory dish does Rachel accidentally mix into her English trifle when cookbook pages stick together?",
+    "options_tr": [
+      "Fırında makarna",
+      "Çoban böreği (Shepherd's pie — et ve bezelye)",
+      "Balık çorbası",
+      "Soğan halkası"
+    ],
+    "options_en": [
+      "Mac and cheese",
+      "Shepherd's pie (beef sautéed with peas and onions)",
+      "Fish chowder",
+      "Onion rings"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tarif kitabının sayfaları yapışınca Rachel tatlının ortasına et, bezelye ve soğan katmanı ekler.",
+    "explanation_en": "With two pages stuck together, Rachel layers beef, peas, and onions right into her trifle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q27",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Phoebe'nin sahte kimlik olarak sıkça kullandığı ünlü takma ad nedir?",
+    "question_en": "What famous alias does Phoebe frequently use as her fake name?",
+    "options_tr": [
+      "Princess Consuela",
+      "Ken Adams",
+      "Regina Phalange",
+      "Crap Bag"
+    ],
+    "options_en": [
+      "Princess Consuela",
+      "Ken Adams",
+      "Regina Phalange",
+      "Crap Bag"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Phoebe, başı sıkıştığında ya da şaka yaparken kendisini 'Regina Phalange' olarak tanıtır.",
+    "explanation_en": "Whenever Phoebe needs an alias, she introduces herself as 'Regina Phalange.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q28",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ross'un 10 sezon boyunca toplam kaç kez evlenip boşandığı dizinin sürekli şakasıdır?",
+    "question_en": "How many divorces does Ross famously accumulate across the series?",
+    "options_tr": [
+      "5",
+      "1",
+      "2",
+      "3"
+    ],
+    "options_en": [
+      "5",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ross; Carol, Emily ve Vegas'ta Rachel ile olmak üzere üç kez boşanır ('The Divorce Force').",
+    "explanation_en": "Ross goes through three divorces — Carol, Emily, and his Vegas marriage to Rachel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q29",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki cam kapta katmanlı meyveli tatlı ile bezelyeli et karışımı hangi bölümün efsane şakasıdır?",
+    "question_en": "This layered glass dessert dish with custard and peas-and-beef is the centerpiece of which Thanksgiving gag?",
+    "options_tr": [
+      "Rachel'ın Şükran Günü tatlısı (Trifle)",
+      "Monica'nın düğün pastası",
+      "Joey'nin sandviçi",
+      "Chandler'ın peynirli keki"
+    ],
+    "options_en": [
+      "Rachel's Thanksgiving trifle",
+      "Monica's wedding cake",
+      "Joey's sandwich",
+      "Chandler's cheesecake"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ross tatlı için 'Ayak gibi tadı var' derken Joey 'Muhallebi güzel, reçel güzel, et güzel!' diye bayılır.",
+    "explanation_en": "While Ross says it tastes like feet, Joey loves it: 'Custard, good. Jam, good. Meat, good!'",
+    "imageAsset": "assets/images/questions/show_073_q29.png",
+    "visualPrompt_en": "Clear glass trifle bowl showing absurd alternating layers of pink jam, yellow custard, green peas, and browned beef, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q30",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki beyaz porselen köpek heykeli Joey'nin zenginleşince aldığı hangi eşyadır?",
+    "question_en": "Which outrageous purchase by Joey is represented by this large white ceramic dog statue?",
+    "options_tr": [
+      "Monica'nın düğün hediyesi",
+      "Pat The Dog (Beyaz seramik tazı heykeli)",
+      "Ross'un müze eseri",
+      "Phoebe'nin bit pazarı buluntusu"
+    ],
+    "options_en": [
+      "Monica's wedding gift",
+      "Pat the Dog (white ceramic greyhound)",
+      "Ross's museum artifact",
+      "Phoebe's flea-market find"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Joey, Dr. Drake Ramoray maaşıyla dev beyaz seramik köpek heykelini satın alır.",
+    "explanation_en": "Joey buys the oversized white ceramic dog statue with his first soap-opera paycheck.",
+    "imageAsset": "assets/images/questions/show_073_q30.png",
+    "visualPrompt_en": "Large glossy white ceramic greyhound dog statue sitting upright on a wooden apartment floor, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q31",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kötü çalınan gayda sesi ve ona eşlik eden komik mırıldanma hangi karakterin sürpriz performansına aittir?",
+    "question_en": "This awful bagpipe playing accompanied by off-key humming belongs to which character's surprise gift?",
+    "options_tr": [
+      "Monica ve Rachel",
+      "Chandler ve Joey",
+      "Ross ve Phoebe",
+      "Mike ve Gunther"
+    ],
+    "options_en": [
+      "Monica and Rachel",
+      "Chandler and Joey",
+      "Ross and Phoebe",
+      "Mike and Gunther"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ross, Monica ile Chandler'ın düğünü için gayda çalmayı dener; Phoebe ise notasız şekilde eşlik eder.",
+    "explanation_en": "Ross tries playing bagpipes for Monica and Chandler's wedding while Phoebe hilariously screeches along.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_073_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s comedic off-key beginner bagpipe drone SFX."
+  },
+  {
+    "id": "show_073_q32",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'We were on a break!' tartışmasının hararetli kapı çarpma sesi hangi ikilinin yıllarca süren çekişmesini simgeler?",
+    "question_en": "This dramatic argument and door slam recalls which couple's years-long 'We were on a break!' debate?",
+    "options_tr": [
+      "Joey ve Janine",
+      "Monica ve Chandler",
+      "Phoebe ve Mike",
+      "Ross ve Rachel"
+    ],
+    "options_en": [
+      "Joey and Janine",
+      "Monica and Chandler",
+      "Phoebe and Mike",
+      "Ross and Rachel"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ross ve Rachel'ın 'ara verme' tartışması dizinin 3. sezonundan finaline kadar sürer.",
+    "explanation_en": "Ross and Rachel's 'We were on a break!' debate echoes from Season 3 all the way to the finale.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_073_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s sharp apartment wooden door slam followed by silence."
+  },
+  {
+    "id": "show_073_q33",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Chandler Bing'in göbek adı (middle name) nedir?",
+    "question_en": "What is Chandler Bing's middle name?",
+    "options_tr": [
+      "Muriel",
+      "Eustace",
+      "Francis",
+      "Milton"
+    ],
+    "options_en": [
+      "Muriel",
+      "Eustace",
+      "Francis",
+      "Milton"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Chandler'ın göbek adı olan 'Muriel' açığa çıktığında arkadaşları uzun süre dalga geçer.",
+    "explanation_en": "Chandler's middle name is Muriel, which his friends relentlessly tease him about.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q34",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Monica ve Rachel'ın dairesinin ilk birkaç bölümden sonra kesinleşen kapı numarası kaçtır?",
+    "question_en": "What is Monica and Rachel's apartment number after the early-season numbering fix?",
+    "options_tr": [
+      "5",
+      "20",
+      "14",
+      "24"
+    ],
+    "options_en": [
+      "5",
+      "20",
+      "14",
+      "24"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İlk bölümlerde 5 olan numara, yüksek katta oldukları fark edilince 20 (karşı daire 19) yapılmıştır.",
+    "explanation_en": "Initially #5, the writers updated Monica's apartment to #20 (and Joey's to #19) to reflect a higher floor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q35",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Chandler'ın uzun süre gerçekten ne iş yaptığını kimse bilmese de 9. sezonda bıraktığı eski uzmanlık alanı nedir?",
+    "question_en": "What was Chandler's actual corporate job before he switched to advertising in Season 9?",
+    "options_tr": [
+      "Sigorta aktüerliği",
+      "Borsa komisyonculuğu",
+      "İstatistiksel analiz ve veri yeniden yapılandırma",
+      "Hukuk danışmanlığı"
+    ],
+    "options_en": [
+      "Insurance actuary",
+      "Stock brokering",
+      "Statistical analysis and data reconfiguration",
+      "Legal consulting"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Chandler, 'Statistical analysis and data reconfiguration' alanında yöneticilik yaparken işi bırakıp reklamcılığa geçer.",
+    "explanation_en": "Chandler worked in statistical analysis and data reconfiguration before pivoting to advertising.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q36",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Ross'un 7. sezonda oğlu Ben'e Hanuka'yı öğretmek için giydiği tuhaf kostüm nedir?",
+    "question_en": "What bizarre costume does Ross wear in Season 7 to teach Ben about Hanukkah?",
+    "options_tr": [
+      "Noel Dinozoru",
+      "Kutup Ayısı",
+      "Dev Penguen",
+      "Tatil Armadillosu (Holiday Armadillo)"
+    ],
+    "options_en": [
+      "A Christmas Dinosaur",
+      "A Polar Bear",
+      "A Giant Penguin",
+      "The Holiday Armadillo"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Noel Baba kostümü kalmayınca Ross, 'The Holiday Armadillo' kostümünü kiralar.",
+    "explanation_en": "With all Santa suits sold out, Ross rents an armadillo costume and dubs himself the Holiday Armadillo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q37",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Final bölümünde Monica ve Chandler'ın evlat edindiği ikiz bebeklerin adları nedir?",
+    "question_en": "What are the names of the twins Monica and Chandler adopt in the series finale?",
+    "options_tr": [
+      "Erica ve Jack",
+      "Emma ve Ben",
+      "Lily ve Ross",
+      "Clara ve Joey"
+    ],
+    "options_en": [
+      "Erica and Jack",
+      "Emma and Ben",
+      "Lily and Ross",
+      "Clara and Joey"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bebeklere biyolojik anneleri Erica'nın ve Monica'nın babası Jack'in adları verilir.",
+    "explanation_en": "They name the twins Erica (after their birth mother) and Jack (after Monica's father).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q38",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş tepsi üzerindeki 6 adet daire anahtarı dizinin hangi unutulmaz sahnesine aittir?",
+    "question_en": "These six apartment keys laid together on the kitchen counter belong to which unforgettable scene?",
+    "options_tr": [
+      "İlk bölümde Rachel taşınırken",
+      "Final bölümünde daireye veda ederken",
+      "Daire takası yapılırken",
+      "Monica'nın düğün sabahı"
+    ],
+    "options_en": [
+      "Rachel moving in during the pilot",
+      "Saying goodbye to the empty apartment in the series finale",
+      "Swapping apartments after the quiz",
+      "Monica's wedding morning"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Finalde altı arkadaş daire anahtarlarını tezgâha bırakıp son kez kahve içmeye iner.",
+    "explanation_en": "In the series finale, all six friends leave their keys on the counter before heading out for one last coffee.",
+    "imageAsset": "assets/images/questions/show_073_q38.png",
+    "visualPrompt_en": "Six vintage brass apartment keys arranged neatly together on a sunlit kitchen counter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_073_q39",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Uçak kabinindeki 'Sol phalange arızalı!' anonsu final bölümündeki hangi komik olayı tetikler?",
+    "question_en": "This airplane cabin chime and 'Left phalange!' panic recalls which finale episode gag?",
+    "options_tr": [
+      "Chandler'ın Yemen uçağı",
+      "Ross'un Londra uçağı",
+      "Phoebe'nin Rachel'ı uçaktan indirmek için uydurduğu arıza",
+      "Joey'nin Las Vegas yolculuğu"
+    ],
+    "options_en": [
+      "Chandler's flight to Yemen",
+      "Ross's flight to London",
+      "Phoebe's made-up 'left phalange' fault to stop Rachel's Paris flight",
+      "Joey's trip to Las Vegas"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Phoebe 'Uçağın sol phalange'ında sorun var!' deyince tüm yolcular panikle uçaktan iner.",
+    "explanation_en": "Phoebe warns Rachel that something is wrong with the 'left phalange', causing the whole plane to evacuate.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_073_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s airplane cabin chime and playful passenger murmur SFX."
+  },
+  {
+    "id": "show_073_q40",
+    "showId": "show_073",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli '15 Yemen Road, Yemen' havaalanı biniş anonsu hangi karakterin Janice'ten kaçış planıdır?",
+    "question_en": "This airport boarding announcement for '15 Yemen Road, Yemen' belongs to which character's escape plan from Janice?",
+    "options_tr": [
+      "Gunther",
+      "Ross Geller",
+      "Joey Tribbiani",
+      "Chandler Bing"
+    ],
+    "options_en": [
+      "Gunther",
+      "Ross Geller",
+      "Joey Tribbiani",
+      "Chandler Bing"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Chandler, Janice'ten ayrılmak için Yemen'e taşındığı yalanını uydurup gerçekten uçağa binmek zorunda kalır.",
+    "explanation_en": "Chandler pretends he's moving to Yemen to break up with Janice — and actually ends up boarding the plane.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_073_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s airport terminal boarding chime and gentle jet ambiance."
+  }
+]

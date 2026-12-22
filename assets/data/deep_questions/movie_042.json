@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_042_q01",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Casablanca (Kazablanka, 1942) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Casablanca (1942)?",
+    "options_tr": [
+      "John Huston",
+      "Howard Hawks",
+      "Michael Curtiz",
+      "Frank Capra"
+    ],
+    "options_en": [
+      "John Huston",
+      "Howard Hawks",
+      "Michael Curtiz",
+      "Frank Capra"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Casablanca, Michael Curtiz tarafından yönetilmiştir.",
+    "explanation_en": "Casablanca was directed by Michael Curtiz.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q02",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Rick Blaine ve Ilsa Lund karakterlerini kimler canlandırmıştır?",
+    "question_en": "Who starred as Rick Blaine and Ilsa Lund in Casablanca?",
+    "options_tr": [
+      "Cary Grant ve Katharine Hepburn",
+      "Clark Gable ve Vivien Leigh",
+      "James Stewart ve Grace Kelly",
+      "Humphrey Bogart ve Ingrid Bergman"
+    ],
+    "options_en": [
+      "Cary Grant and Katharine Hepburn",
+      "Clark Gable and Vivien Leigh",
+      "James Stewart and Grace Kelly",
+      "Humphrey Bogart and Ingrid Bergman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Rick Blaine'i Humphrey Bogart, Ilsa Lund'u ise Ingrid Bergman canlandırmıştır.",
+    "explanation_en": "Humphrey Bogart starred as Rick Blaine and Ingrid Bergman as Ilsa Lund.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q03",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ilsa'nın kocası, Çekoslovak Direnişi'nin ünlü lideri Victor Laszlo'yu kim oynamıştır?",
+    "question_en": "Who played Ilsa's husband, Czechoslovak Resistance leader Victor Laszlo?",
+    "options_tr": [
+      "Paul Henreid",
+      "Claude Rains",
+      "Conrad Veidt",
+      "Peter Lorre"
+    ],
+    "options_en": [
+      "Paul Henreid",
+      "Claude Rains",
+      "Conrad Veidt",
+      "Peter Lorre"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Victor Laszlo rolünü Avusturyalı aktör Paul Henreid canlandırmıştır.",
+    "explanation_en": "Victor Laszlo was played by Paul Henreid.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q04",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yozlaşmış ancak sevimli Fransız polis müdürü Yüzbaşı Louis Renault'yu kim canlandırmıştır?",
+    "question_en": "Who portrayed the corrupt police prefect Captain Louis Renault?",
+    "options_tr": [
+      "Sydney Greenstreet",
+      "Claude Rains",
+      "Peter Lorre",
+      "Conrad Veidt"
+    ],
+    "options_en": [
+      "Sydney Greenstreet",
+      "Claude Rains",
+      "Peter Lorre",
+      "Conrad Veidt"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yüzbaşı Louis Renault'yu Claude Rains oynamıştır.",
+    "explanation_en": "Captain Louis Renault was played by Claude Rains.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q05",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rick'in filmin sonunda Yüzbaşı Renault ile sise doğru yürürken söylediği efsanevi kapanış repliği nedir?",
+    "question_en": "What is Rick's legendary closing line to Captain Renault as they walk away into the fog?",
+    "options_tr": [
+      "'We'll always have Paris'",
+      "'Here's looking at you, kid'",
+      "'Louis, I think this is the beginning of a beautiful friendship'",
+      "'Round up the usual suspects'"
+    ],
+    "options_en": [
+      "'We'll always have Paris'",
+      "'Here's looking at you, kid'",
+      "'Louis, I think this is the beginning of a beautiful friendship'",
+      "'Round up the usual suspects'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rick'in 'Louis, sanırım bu güzel bir dostluğun başlangıcı' repliği sinema tarihinin en ünlü kapanış cümlelerindendir.",
+    "explanation_en": "Rick says, 'Louis, I think this is the beginning of a beautiful friendship.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q06",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rick'in Ilsa'ya dört kez söylediği ve senaryo taslaklarında olmayıp çekim aralarındaki pokerde Ingrid Bergman'a söylediği sözden doğan replik nedir?",
+    "question_en": "Which iconic line, said four times by Bogart, was not in the draft screenplays and came from a remark to Bergman between takes?",
+    "options_tr": [
+      "'We'll always have Paris'",
+      "'Of all the gin joints...'",
+      "'Play it, Sam'",
+      "'Here's looking at you, kid'"
+    ],
+    "options_en": [
+      "'We'll always have Paris'",
+      "'Of all the gin joints...'",
+      "'Play it, Sam'",
+      "'Here's looking at you, kid'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Here's looking at you, kid' repliği taslaklarda yoktu; Bogart'ın çekim aralarında Bergman'a söylediği bir sözden doğmuştur.",
+    "explanation_en": "'Here's looking at you, kid,' said four times, was not in the draft screenplays and came from a comment Bogart made between takes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q07",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ilsa'nın Rick'in kulübündeki piyanist Sam'den çalmasını istediği ünlü şarkı hangisidir?",
+    "question_en": "Which song does Ilsa ask Rick's pianist Sam to play?",
+    "options_tr": [
+      "As Time Goes By",
+      "La Marseillaise",
+      "Die Wacht am Rhein",
+      "Tango Delle Rose"
+    ],
+    "options_en": [
+      "As Time Goes By",
+      "La Marseillaise",
+      "Die Wacht am Rhein",
+      "Tango Delle Rose"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ilsa, Sam'den Rick'in yasakladığı şarkı olan 'As Time Goes By'ı çalmasını ister.",
+    "explanation_en": "Ilsa asks Sam to play 'As Time Goes By.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q08",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Alman subaylar Rick'in kafesinde 'Die Wacht am Rhein' şarkısını söylemeye başlayınca Victor Laszlo orkestraya hangi marşı çaldırır?",
+    "question_en": "When German officers sing 'Die Wacht am Rhein' in Rick's café, which anthem does Victor Laszlo order the band to play?",
+    "options_tr": [
+      "God Save the King",
+      "La Marseillaise (Fransız Ulusal Marşı)",
+      "The Star-Spangled Banner",
+      "Bella Ciao"
+    ],
+    "options_en": [
+      "God Save the King",
+      "La Marseillaise",
+      "The Star-Spangled Banner",
+      "Bella Ciao"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Laszlo orkestraya 'La Marseillaise'i çaldırır ve tüm kalabalık eşlik ederek Almanların sesini bastırır.",
+    "explanation_en": "Laszlo orders the house band to play 'La Marseillaise,' drowning out the Germans.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q09",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Renault'nun, Rick Binbaşı Strasser'ı vurduktan sonra polislere verdiği ünlü emir nedir?",
+    "question_en": "What famous order does Captain Renault give the policemen after Rick shoots Major Strasser dead?",
+    "options_tr": [
+      "'Arrest Rick Blaine!'",
+      "'Close the airport!'",
+      "'Round up the usual suspects' ('Olağan şüphelileri toplayın')",
+      "'Sound the alarm!'"
+    ],
+    "options_en": [
+      "'Arrest Rick Blaine!'",
+      "'Close the airport!'",
+      "'Round up the usual suspects'",
+      "'Sound the alarm!'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Renault, Rick'i korumak için polislere 'Olağan şüphelileri toplayın' ('Round up the usual suspects') emrini verir.",
+    "explanation_en": "Renault pauses and orders them to 'Round up the usual suspects.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q10",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Casablanca hangi tiyatro oyunundan uyarlanmıştır?",
+    "question_en": "Casablanca is based on which play by Murray Burnett and Joan Alison?",
+    "options_tr": [
+      "Watch on the Rhine",
+      "Key Largo",
+      "The Maltese Falcon",
+      "Everybody Comes to Rick's"
+    ],
+    "options_en": [
+      "Watch on the Rhine",
+      "Key Largo",
+      "The Maltese Falcon",
+      "Everybody Comes to Rick's"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Murray Burnett ve Joan Alison'ın 'Everybody Comes to Rick's' adlı oyunundan uyarlanmıştır.",
+    "explanation_en": "It is based on the play 'Everybody Comes to Rick's' by Murray Burnett and Joan Alison.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q11",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "İki Alman kuryeyi öldürüp transit geçiş belgelerini (letters of transit) çalan ve Rick'e emanet eden küçük çaplı suçlu Ugarte'yi kim canlandırmıştır?",
+    "question_en": "Who played petty crook Ugarte, who gives Rick the stolen letters of transit?",
+    "options_tr": [
+      "Peter Lorre",
+      "Sydney Greenstreet",
+      "Conrad Veidt",
+      "Dooley Wilson"
+    ],
+    "options_en": [
+      "Peter Lorre",
+      "Sydney Greenstreet",
+      "Conrad Veidt",
+      "Dooley Wilson"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ugarte karakterini Peter Lorre canlandırmıştır.",
+    "explanation_en": "Ugarte was played by Peter Lorre.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q12",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Transit belgeleri sahiplerine Alman işgali altındaki Avrupa'dan tarafsız olan hangi ülkeye serbestçe seyahat etme hakkı verir?",
+    "question_en": "To which neutral European country do the letters of transit allow the bearers to travel freely?",
+    "options_tr": [
+      "İsviçre",
+      "Portekiz (Lizbon)",
+      "İsveç",
+      "İspanya"
+    ],
+    "options_en": [
+      "Switzerland",
+      "Portugal (Lisbon)",
+      "Sweden",
+      "Spain"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Belgeler Alman işgalindeki Avrupa'dan tarafsız Portekiz'e (Lizbon uçağına) geçiş sağlar.",
+    "explanation_en": "The letters allow the bearers to travel freely around German-occupied Europe and to neutral Portugal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q13",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'nın müziklerini besteleyen besteci kimdir?",
+    "question_en": "Who composed the film score for Casablanca (1942)?",
+    "options_tr": [
+      "Bernard Herrmann",
+      "Franz Waxman",
+      "Max Steiner",
+      "Alfred Newman"
+    ],
+    "options_en": [
+      "Bernard Herrmann",
+      "Franz Waxman",
+      "Max Steiner",
+      "Alfred Newman"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin müzikleri Max Steiner tarafından bestelenmiştir.",
+    "explanation_en": "The music was composed by Max Steiner.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q14",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'nın senaryosunu kimler yazmıştır?",
+    "question_en": "Who wrote the screenplay for Casablanca?",
+    "options_tr": [
+      "Dalton Trumbo ve Ring Lardner Jr.",
+      "Ben Hecht ve Charles MacArthur",
+      "Billy Wilder ve Charles Brackett",
+      "Julius J. Epstein, Philip G. Epstein ve Howard Koch"
+    ],
+    "options_en": [
+      "Dalton Trumbo and Ring Lardner Jr.",
+      "Ben Hecht and Charles MacArthur",
+      "Billy Wilder and Charles Brackett",
+      "Julius J. Epstein, Philip G. Epstein, and Howard Koch"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Senaryo ikiz kardeşler Julius J. Epstein ve Philip G. Epstein ile Howard Koch tarafından yazılmıştır.",
+    "explanation_en": "The screenplay was written by Julius J. Epstein, Philip G. Epstein, and Howard Koch.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q15",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde piyanist Sam karakterini kim canlandırmıştır?",
+    "question_en": "Who played Rick's friend and house pianist Sam?",
+    "options_tr": [
+      "Dooley Wilson",
+      "Cab Calloway",
+      "Nat King Cole",
+      "Louis Armstrong"
+    ],
+    "options_en": [
+      "Dooley Wilson",
+      "Cab Calloway",
+      "Nat King Cole",
+      "Louis Armstrong"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Piyanist Sam rolünü Dooley Wilson canlandırmıştır.",
+    "explanation_en": "Dooley Wilson portrayed Sam.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q16",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'nın uluslararası oyuncu kadrosunda adı geçenlerden sadece kaç tanesi ABD doğumluydu?",
+    "question_en": "How many of the credited actors in Casablanca's notably international cast were born in the United States?",
+    "options_tr": [
+      "Tamamı",
+      "Sadece üçü (Bogart, Dooley Wilson ve Joy Page)",
+      "Yarısı",
+      "Hiçbiri"
+    ],
+    "options_en": [
+      "All of them",
+      "Only three (Bogart, Dooley Wilson, and Joy Page)",
+      "Half of them",
+      "None"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kadro o kadar uluslararasıydı ki jenerikte adı geçen oyunculardan sadece üçü (Bogart, Dooley Wilson ve Joy Page) ABD doğumluydu.",
+    "explanation_en": "Only three of the credited actors were born in the United States (Bogart, Dooley Wilson, and Joy Page).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q17",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Alman Binbaşı Strasser karakterini kim canlandırmıştır?",
+    "question_en": "Who played German Major Strasser?",
+    "options_tr": [
+      "Peter Lorre",
+      "Otto Preminger",
+      "Conrad Veidt",
+      "Paul Henreid"
+    ],
+    "options_en": [
+      "Peter Lorre",
+      "Otto Preminger",
+      "Conrad Veidt",
+      "Paul Henreid"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Binbaşı Strasser'ı Conrad Veidt canlandırmıştır.",
+    "explanation_en": "Major Strasser was played by Conrad Veidt.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q18",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yapımcı Hal B. Wallis, Ingrid Bergman'ı Ilsa rolü için David O. Selznick'ten ödünç alabilmek adına karşılığında hangi aktrisi ödünç vermiştir?",
+    "question_en": "Producer Hal Wallis obtained Ingrid Bergman from David O. Selznick by lending which actress in exchange?",
+    "options_tr": [
+      "Bette Davis",
+      "Katharine Hepburn",
+      "Joan Fontaine",
+      "Olivia de Havilland"
+    ],
+    "options_en": [
+      "Bette Davis",
+      "Katharine Hepburn",
+      "Joan Fontaine",
+      "Olivia de Havilland"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hal Wallis, Selznick'e Olivia de Havilland'ı ödünç vererek Ingrid Bergman'ı kadroya katmıştır.",
+    "explanation_en": "Producer Hal Wallis obtained Bergman by lending Olivia de Havilland to David O. Selznick in exchange.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q19",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rick ve Ilsa geçmişte hangi şehirde aşk yaşamış, ancak Alman ordusu yaklaşırken Ilsa açıklama yapmadan Rick'i terk etmiştir?",
+    "question_en": "In which city did Rick and Ilsa have their romance before Ilsa left without explanation as the German army neared in 1940?",
+    "options_tr": [
+      "Paris",
+      "Viyana",
+      "Prag",
+      "Londra"
+    ],
+    "options_en": [
+      "Paris",
+      "Vienna",
+      "Prague",
+      "London"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Geri dönüş sahnelerinde ikilinin 1940'ta Alman ordusu Paris'e yaklaşırken birlikte kaçmayı planladıkları görülür.",
+    "explanation_en": "A flashback reveals Ilsa left Rick as the German army neared Paris in 1940.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q20",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rick'in havaalanında Ilsa'yı Victor Laszlo ile Lizbon uçağına bindirirken söylediği ünlü söz nedir?",
+    "question_en": "What does Rick tell Ilsa at the airport about why she would regret staying with him instead of boarding the plane with Laszlo?",
+    "options_tr": [
+      "'Paris'e her zaman dönebiliriz'",
+      "'Belki bugün değil, belki yarın değil ama yakında ve hayatının geri kalanı boyunca pişman olacaksın'",
+      "'Ben senin için doğru kişi değilim'",
+      "'Savaş bitince buluşuruz'"
+    ],
+    "options_en": [
+      "'We can always return to Paris'",
+      "'Maybe not today, maybe not tomorrow, but soon and for the rest of your life'",
+      "'I'm not the right man for you'",
+      "'We'll meet after the war'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Rick, Ilsa'ya kalırsa bugün olmasa da yakında ve hayatının geri kalanı boyunca pişman olacağını söyler.",
+    "explanation_en": "Rick tells her she would regret it if she stayed: 'Maybe not today, maybe not tomorrow, but soon and for the rest of your life.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q21",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Yüzbaşı Renault, Rick'le birlikte nerede Özgür Fransız güçlerine (Free French) katılmayı önerir?",
+    "question_en": "Where does Captain Renault suggest he and Rick join the Free French at the end of Casablanca?",
+    "options_tr": [
+      "Londra'da",
+      "Cezayir'de",
+      "Brazzaville'de",
+      "Kahire'de"
+    ],
+    "options_en": [
+      "In London",
+      "In Algiers",
+      "In Brazzaville",
+      "In Cairo"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Renault, Rick'e Brazzaville'deki Özgür Fransız birliklerine katılmalarını önerir.",
+    "explanation_en": "Renault suggests to Rick that they join the Free French in Brazzaville.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q22",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'nın süresi kaç dakikadır?",
+    "question_en": "What is the running time of Casablanca (1942)?",
+    "options_tr": [
+      "88 dakika",
+      "138 dakika",
+      "124 dakika",
+      "102 dakika"
+    ],
+    "options_en": [
+      "88 minutes",
+      "138 minutes",
+      "124 minutes",
+      "102 minutes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin süresi 102 dakikadır.",
+    "explanation_en": "The running time of Casablanca is 102 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q23",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'nın yapımcısı kimdir?",
+    "question_en": "Who produced Casablanca (1942)?",
+    "options_tr": [
+      "Hal B. Wallis",
+      "Jack L. Warner",
+      "David O. Selznick",
+      "Darryl F. Zanuck"
+    ],
+    "options_en": [
+      "Hal B. Wallis",
+      "Jack L. Warner",
+      "David O. Selznick",
+      "Darryl F. Zanuck"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin yapımcılığını Hal B. Wallis üstlenmiştir.",
+    "explanation_en": "Casablanca was produced by Hal B. Wallis.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q24",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'nın görüntü yönetmeni ve kurgucusu kimlerdir?",
+    "question_en": "Who were the cinematographer and editor of Casablanca?",
+    "options_tr": [
+      "Gregg Toland ve Robert Wise",
+      "Arthur Edeson ve Owen Marks",
+      "James Wong Howe ve Daniel Mandell",
+      "Leon Shamroy ve Barbara McLean"
+    ],
+    "options_en": [
+      "Gregg Toland and Robert Wise",
+      "Arthur Edeson and Owen Marks",
+      "James Wong Howe and Daniel Mandell",
+      "Leon Shamroy and Barbara McLean"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Görüntü yönetmeni Arthur Edeson, kurgucusu ise Owen Marks'tır.",
+    "explanation_en": "The cinematography was by Arthur Edeson and the editing by Owen Marks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q25",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'nın ilk gösterimi 26 Kasım 1942'de hangi tiyatroda yapılmıştır?",
+    "question_en": "At which theater did Casablanca premiere on November 26, 1942?",
+    "options_tr": [
+      "Chinese Theatre",
+      "Radio City Music Hall",
+      "Hollywood Theatre",
+      "Carnegie Hall"
+    ],
+    "options_en": [
+      "Chinese Theatre",
+      "Radio City Music Hall",
+      "Hollywood Theatre",
+      "Carnegie Hall"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "26 Kasım 1942'de Hollywood Theatre'da prömiyer yapan film, 23 Ocak 1943'te ABD genelinde vizyona girmiştir.",
+    "explanation_en": "It premiered at the Hollywood Theatre on November 26, 1942, before its wide US release on January 23, 1943.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q26",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rick'in mekanına (Rick's Café Américain) Victor Laszlo geldiğinde Rick neden Sam'e öfkelenir?",
+    "question_en": "Why does Rick storm over furiously to Sam when Ilsa arrives?",
+    "options_tr": [
+      "Piyano akordu bozuk olduğu için",
+      "Çok geç kaldığı için",
+      "Müşteriler şikayet ettiği için",
+      "Sam'in 'As Time Goes By' şarkısını bir daha asla çalmama emrine karşı geldiği için"
+    ],
+    "options_en": [
+      "The piano is out of tune",
+      "He arrived late",
+      "Customers complained",
+      "Sam disobeyed Rick's order to never perform 'As Time Goes By' again"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Rick, Sam'e 'As Time Goes By'ı bir daha çalmamasını emretmiştir; şarkıyı duyunca öfkeyle gelir ve Ilsa'yı görünce donakalır.",
+    "explanation_en": "Rick storms over, furious that Sam disobeyed his order to never perform that song again, and is stunned to see Ilsa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q27",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "İkonik repliklerden 'Of all the gin joints in all the towns in all the world, she walks into mine' sözünü kim söyler?",
+    "question_en": "Who says the famous line, 'Of all the gin joints in all the towns in all the world, she walks into mine'?",
+    "options_tr": [
+      "Rick Blaine",
+      "Victor Laszlo",
+      "Louis Renault",
+      "Sam"
+    ],
+    "options_en": [
+      "Rick Blaine",
+      "Victor Laszlo",
+      "Louis Renault",
+      "Sam"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bu ünlü replik Rick Blaine'e (Humphrey Bogart) aittir.",
+    "explanation_en": "This famous line is spoken by Rick Blaine.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q28",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Renault'nun filmin sonunda Vichy suyu (Vichy water) şişesini çöpe atması neyi simgeler?",
+    "question_en": "What does Captain Renault throwing the bottle of Vichy water into the trash symbolize?",
+    "options_tr": [
+      "Su kalitesini beğenmemesini",
+      "Vichy rejimine olan bağlılığını terk edip direnişin yanında yer almasını",
+      "Çevreciliği",
+      "Sadece susamış olmamasını"
+    ],
+    "options_en": [
+      "Disliking the water",
+      "Renouncing his allegiance to the Vichy regime and siding with the resistance",
+      "Environmentalism",
+      "Not being thirsty"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Renault'nun Vichy suyu şişesini çöpe atması, Nazi işbirlikçisi Vichy rejiminden kopuşunu simgeleyen en ünlü sahnelerdendir.",
+    "explanation_en": "Throwing the Vichy water bottle into the trash symbolizes his break from the collaborationist Vichy regime.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q29",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ilsa Lund rolü için Ingrid Bergman dışında düşünülen diğer aktrisler arasında kimler vardı?",
+    "question_en": "Which actresses were considered for the role of Ilsa Lund besides Ingrid Bergman?",
+    "options_tr": [
+      "Rita Hayworth ve Ava Gardner",
+      "Audrey Hepburn ve Marilyn Monroe",
+      "Ann Sheridan, Hedy Lamarr, Luise Rainer ve Michèle Morgan",
+      "Greta Garbo ve Marlene Dietrich"
+    ],
+    "options_en": [
+      "Rita Hayworth and Ava Gardner",
+      "Audrey Hepburn and Marilyn Monroe",
+      "Ann Sheridan, Hedy Lamarr, Luise Rainer, and Michèle Morgan",
+      "Greta Garbo and Marlene Dietrich"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ilsa rolü için Ann Sheridan, Hedy Lamarr, Luise Rainer ve Michèle Morgan da düşünülmüştü.",
+    "explanation_en": "Other actresses considered for Ilsa included Ann Sheridan, Hedy Lamarr, Luise Rainer, and Michèle Morgan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q30",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Paul Henreid başlangıçta Victor Laszlo rolünü kabul etmekte neden tereddüt etmişti?",
+    "question_en": "Why was Paul Henreid initially reluctant to take the role of Victor Laszlo?",
+    "options_tr": [
+      "Ücreti az bulduğu için",
+      "İngilizce bilmediği için",
+      "Bogart ile kavgalı olduğu için",
+      "Kendisini sonsuza dek 'katı/resmi' (a stiff) bir tipe hapsedeceğini düşündüğü için"
+    ],
+    "options_en": [
+      "Low pay",
+      "He didn't speak English",
+      "He had a feud with Bogart",
+      "He feared it would 'set him as a stiff forever'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Henreid bu rolün kendisini katı bir kalıba sokacağından korkmuş, ancak Bogart ve Bergman ile aynı düzeyde başrol (top billing) sözü verilince kabul etmiştir.",
+    "explanation_en": "Henreid was reluctant until promised top billing alongside Bogart and Bergman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q31",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Ugarte'nin akıbeti ne olur?",
+    "question_en": "What happens to Ugarte after he persuades Rick to hold the letters of transit?",
+    "options_tr": [
+      "Yüzbaşı Renault tarafından tutuklanır ve gözaltında öldürülür",
+      "Lizbon'a kaçar",
+      "Rick'in ortağı olur",
+      "İntihar eder"
+    ],
+    "options_en": [
+      "He is arrested by Renault and killed while in custody without revealing Rick has the letters",
+      "He escapes to Lisbon",
+      "He becomes Rick's partner",
+      "He commits suicide"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ugarte tutuklanır ve belgelerin Rick'te olduğunu açıklamadan gözaltında öldürülür.",
+    "explanation_en": "Ugarte is arrested by Renault and killed while in custody without revealing that Rick has the letters.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q32",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'da 'We'll always have Paris' ('Paris'imiz her zaman olacak') repliğini kim kime söyler?",
+    "question_en": "Who says 'We'll always have Paris' and to whom?",
+    "options_tr": [
+      "Victor Laszlo, Ilsa'ya",
+      "Rick Blaine, Ilsa Lund'a",
+      "Ilsa, Sam'e",
+      "Renault, Rick'e"
+    ],
+    "options_en": [
+      "Victor Laszlo to Ilsa",
+      "Rick Blaine to Ilsa Lund",
+      "Ilsa to Sam",
+      "Renault to Rick"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Rick, havaalanında vedalaşırken Ilsa'ya 'We'll always have Paris' der.",
+    "explanation_en": "Rick says 'We'll always have Paris' to Ilsa at the airport.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q33",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "AFI'nın 2005 yılında yayınladığı '100 Years...100 Movie Quotes' listesinde Casablanca'dan kaç tane replik yer alır?",
+    "question_en": "Does AFI's 100 Years...100 Movie Quotes list include quotes from Casablanca?",
+    "options_tr": [
+      "Hiç yer almaz",
+      "Sadece 1 tane",
+      "Evet, sinema tarihinin en ikonik replikleri arasında Casablanca replikleri başı çeker",
+      "Listede sadece sessiz filmler vardır"
+    ],
+    "options_en": [
+      "None",
+      "Only 1",
+      "Yes, Casablanca is prominently featured among the most iconic movie quotes",
+      "Only silent films are listed"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "AFI'nın 100 Years...100 Movie Quotes listesinde Casablanca'nın ikonik replikleri önemli bir yer tutar.",
+    "explanation_en": "Casablanca is prominently featured in AFI's 100 Years...100 Movie Quotes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q34",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde 'Blue Parrot' adlı rakip mekanın sahibini (veya karaborsa patronu Signor Ferrari'yi) oynayan Sydney Greenstreet hangi ünlü ikilinin parçasıydı?",
+    "question_en": "Which actor played the heavy-set character in Casablanca alongside Peter Lorre (following The Maltese Falcon)?",
+    "options_tr": [
+      "Laird Cregar",
+      "Orson Welles",
+      "Edward G. Robinson",
+      "Sydney Greenstreet"
+    ],
+    "options_en": [
+      "Laird Cregar",
+      "Orson Welles",
+      "Edward G. Robinson",
+      "Sydney Greenstreet"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sydney Greenstreet, Casablanca'nın başrol kadrosunda Peter Lorre ile birlikte yer almıştır.",
+    "explanation_en": "Sydney Greenstreet was part of the starring cast alongside Peter Lorre.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q35",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Renault ile Rick arasındaki diyalogda Renault, Rick'ten neden 'tek güvendiğim kişi sensin' der?",
+    "question_en": "Why does Renault tell Rick he is the only one he trusts in Casablanca?",
+    "options_tr": [
+      "'Çünkü benden nefret ediyorsun' ('just because you despise me')",
+      "Çok zengin olduğu için",
+      "Aynı okuldan mezun oldukları için",
+      "Asker arkadaşı oldukları için"
+    ],
+    "options_en": [
+      "'Just because you despise me'",
+      "Because he is rich",
+      "They went to the same school",
+      "They were army buddies"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Renault, 'Benden nefret ettiğin için güvendiğim tek kişi sensin' diyerek ince bir alay yapar.",
+    "explanation_en": "Renault says, 'just because you despise me, you are the only one I trust.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q36",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'da (1942) Alman bankacının kumarhaneye girmesini reddeden Rick sahnesinde bankacıyı kim canlandırmıştır?",
+    "question_en": "Who played the German banker who is refused entry to the casino by Rick in Casablanca?",
+    "options_tr": [
+      "Torben Meyer",
+      "Gregory Gaye",
+      "Marcel Dalio",
+      "Helmut Dantine"
+    ],
+    "options_en": [
+      "Torben Meyer",
+      "Gregory Gaye",
+      "Marcel Dalio",
+      "Helmut Dantine"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kumarhaneye alınmayan Alman bankacı rolünü Gregory Gaye canlandırmıştır.",
+    "explanation_en": "Gregory Gaye played the German banker refused entry to the casino by Rick.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q37",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde kumarhane krupiyesi Emil'i kim oynamıştır?",
+    "question_en": "Who portrayed Emil the croupier in Casablanca?",
+    "options_tr": [
+      "Frank Puglia",
+      "Dan Seymour",
+      "Marcel Dalio",
+      "Richard Ryen"
+    ],
+    "options_en": [
+      "Frank Puglia",
+      "Dan Seymour",
+      "Marcel Dalio",
+      "Richard Ryen"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Krupiye Emil rolünü Marcel Dalio canlandırmıştır.",
+    "explanation_en": "Marcel Dalio played Emil the croupier.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q38",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bulgar rulet oyuncusu Jan Brandel (Annina Brandel'in eşi) rolünde kim oynamıştır?",
+    "question_en": "Who played Jan Brandel, the Bulgarian roulette player married to Annina Brandel?",
+    "options_tr": [
+      "Torben Meyer",
+      "Paul Henreid",
+      "Peter Lorre",
+      "Helmut Dantine"
+    ],
+    "options_en": [
+      "Torben Meyer",
+      "Paul Henreid",
+      "Peter Lorre",
+      "Helmut Dantine"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jan Brandel rolünü Helmut Dantine oynamıştır.",
+    "explanation_en": "Helmut Dantine played Jan Brandel, the Bulgarian roulette player.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q39",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'Amsterdam'daki en büyük ikinci bankayı' yönettiğini söyleyen Hollandalı bankacıyı hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor played the Dutch banker who runs 'the second largest banking house in Amsterdam'?",
+    "options_tr": [
+      "Torben Meyer",
+      "Gregory Gaye",
+      "Frank Puglia",
+      "Gerald Oliver Smith"
+    ],
+    "options_en": [
+      "Torben Meyer",
+      "Gregory Gaye",
+      "Frank Puglia",
+      "Gerald Oliver Smith"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hollandalı bankacı rolünü Torben Meyer canlandırmıştır.",
+    "explanation_en": "Torben Meyer played the Dutch banker.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q40",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kafede 'Tango Delle Rose' şarkısını söyleyen ve ardından kalabalıkla 'La Marseillaise'e eşlik eden gitarist kimdir?",
+    "question_en": "Who played the guitar player who sings 'Tango Delle Rose' and accompanies 'La Marseillaise'?",
+    "options_tr": [
+      "Joy Page",
+      "Corinna Mura",
+      "Madeleine Lebeau",
+      "Norma Varden"
+    ],
+    "options_en": [
+      "Joy Page",
+      "Corinna Mura",
+      "Madeleine Lebeau",
+      "Norma Varden"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gitarist rolünü Corinna Mura canlandırmıştır.",
+    "explanation_en": "Corinna Mura played the guitar player who sings 'Tango Delle Rose' and accompanies 'La Marseillaise'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q41",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde kapıcı Abdul rolünü kim oynamıştır?",
+    "question_en": "Who played Abdul the doorman in Casablanca?",
+    "options_tr": [
+      "Frank Puglia",
+      "Dooley Wilson",
+      "Dan Seymour",
+      "Marcel Dalio"
+    ],
+    "options_en": [
+      "Frank Puglia",
+      "Dooley Wilson",
+      "Dan Seymour",
+      "Marcel Dalio"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kapıcı Abdul rolünü Dan Seymour oynamıştır.",
+    "explanation_en": "Dan Seymour portrayed Abdul the doorman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q42",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Binbaşı Strasser'ın yaveri Yüzbaşı (Hauptmann) Heinze'yi kim canlandırmıştır?",
+    "question_en": "Who played Hauptmann (Captain) Heinze, Major Strasser's aide?",
+    "options_tr": [
+      "Gregory Gaye",
+      "Conrad Veidt",
+      "Helmut Dantine",
+      "Richard Ryen"
+    ],
+    "options_en": [
+      "Gregory Gaye",
+      "Conrad Veidt",
+      "Helmut Dantine",
+      "Richard Ryen"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzbaşı Heinze rolünü Richard Ryen oynamıştır.",
+    "explanation_en": "Richard Ryen played Hauptmann Heinze, Strasser's aide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q43",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cüzdanı çalınan İngiliz çifti canlandıran oyuncular kimlerdir?",
+    "question_en": "Which actors portrayed the Englishman and Englishwoman whose wallet is stolen?",
+    "options_tr": [
+      "Gerald Oliver Smith ve Norma Varden",
+      "Marcel Dalio ve Corinna Mura",
+      "Torben Meyer ve Joy Page",
+      "Frank Puglia ve Madeleine Lebeau"
+    ],
+    "options_en": [
+      "Gerald Oliver Smith and Norma Varden",
+      "Marcel Dalio and Corinna Mura",
+      "Torben Meyer and Joy Page",
+      "Frank Puglia and Madeleine Lebeau"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cüzdanı çalınan İngiliz çifti Gerald Oliver Smith ve Norma Varden canlandırmıştır.",
+    "explanation_en": "Gerald Oliver Smith and Norma Varden played the English couple whose wallet is stolen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q44",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Victor Laszlo belgeleri Rick'ten satın almaya çalıştığında Rick neden satmayı reddeder?",
+    "question_en": "When Victor Laszlo tries to buy the letters of transit at Rick's café, what does Rick tell him?",
+    "options_tr": [
+      "Fiyatın yetersiz olduğunu söyler",
+      "Satmayı reddeder ve Laszlo'ya sebebini karısına sormasını söyler",
+      "Belgelerin kaybolduğunu iddia eder",
+      "Belgeleri yaktığını söyler"
+    ],
+    "options_en": [
+      "He says the price is too low",
+      "He refuses to sell and tells Laszlo to ask his wife why",
+      "He claims the letters are lost",
+      "He says he burned them"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Rick belgeleri satmayı reddeder ve Laszlo'ya bunun nedenini karısı Ilsa'ya sormasını söyler.",
+    "explanation_en": "Rick refuses to sell and tells Laszlo to ask his wife why.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q45",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kalabalığın 'La Marseillaise'i söyleyip Alman subayları bastırmasının hemen ardından Binbaşı Strasser ne yaptırır?",
+    "question_en": "What does Major Strasser have Captain Renault do immediately after the crowd drowns out the Germans with 'La Marseillaise'?",
+    "options_tr": [
+      "Tüm müşterileri tutuklatır",
+      "Piyano çalmayı yasaklar",
+      "Zayıf bir bahane ile Rick'in kulübünü kapattırır",
+      "Rick'i sınır dışı eder"
+    ],
+    "options_en": [
+      "Arrest all customers",
+      "Ban piano playing",
+      "Have Renault close the club using a flimsy pretext",
+      "Deport Rick"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Strasser, Yüzbaşı Renault'ya uydurma/zayıf bir bahaneyle Rick'in kulübünü kapattırır.",
+    "explanation_en": "Strasser has Renault close the club using a flimsy pretext.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q46",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'daki tiyatro oyunu taslağında kaç konuşan rol varken, film senaryosunda bu sayı kaça çıkarılmıştır?",
+    "question_en": "The stage play had 16 speaking parts; how many speaking parts did the Casablanca film script expand it to?",
+    "options_tr": [
+      "18",
+      "12",
+      "30",
+      "22"
+    ],
+    "options_en": [
+      "18",
+      "12",
+      "30",
+      "22"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Oyunda 16 olan konuşan rol sayısı, film senaryosunda 22 konuşan role ve yüzlerce figürana çıkarılmıştır.",
+    "explanation_en": "The film script enlarged the 16 speaking parts of the play to 22 speaking parts and hundreds of extras.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q47",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca'da Faslı halı tüccarını canlandıran oyuncu kimdir?",
+    "question_en": "Who played the Moroccan rug merchant in Casablanca?",
+    "options_tr": [
+      "Frank Puglia",
+      "Dan Seymour",
+      "Marcel Dalio",
+      "Torben Meyer"
+    ],
+    "options_en": [
+      "Frank Puglia",
+      "Dan Seymour",
+      "Marcel Dalio",
+      "Torben Meyer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Faslı halı tüccarını Frank Puglia canlandırmıştır.",
+    "explanation_en": "Frank Puglia played a Moroccan rug merchant.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q48",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Binbaşı Strasser havaalanında uçağı durdurmaya çalışırken ne olur?",
+    "question_en": "What happens when Major Strasser drives up to the airport and tries to stop the plane?",
+    "options_tr": [
+      "Renault tarafından tutuklanır",
+      "Rick'e silah çeker ancak Rick onu vurarak öldürür",
+      "Uçağa binmeyi başarır",
+      "Laszlo ile düello yapar"
+    ],
+    "options_en": [
+      "He is arrested by Renault",
+      "He draws a gun on Rick, who shoots Strasser dead",
+      "He boards the plane",
+      "He duels Laszlo"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Strasser tek başına havaalanına gelir, Rick'e silah çeker ancak Rick onu vurarak öldürür.",
+    "explanation_en": "Strasser draws a gun on Rick, who shoots Strasser dead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q49",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Casablanca, ABD genelinde resmi olarak hangi tarihte vizyona girmiştir?",
+    "question_en": "On what date was Casablanca widely released in the United States (following its November 1942 premiere)?",
+    "options_tr": [
+      "14 Aralık 1942",
+      "5 Mart 1943",
+      "23 Ocak 1943",
+      "11 Kasım 1942"
+    ],
+    "options_en": [
+      "December 14, 1942",
+      "March 5, 1943",
+      "January 23, 1943",
+      "November 11, 1942"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, 26 Kasım 1942 prömiyerinin ardından 23 Ocak 1943'te ABD genelinde vizyona girmiştir.",
+    "explanation_en": "Casablanca had its wide United States release on January 23, 1943.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_042_q50",
+    "showId": "movie_042",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rick'in mekanında transit geçiş belgelerini satan Ugarte, bu belgeleri nasıl ele geçirmişti?",
+    "question_en": "How did Ugarte obtain the letters of transit that he boasts about to Rick?",
+    "options_tr": [
+      "Renault'dan rüşvetle satın alarak",
+      "Sahte belge basarak",
+      "Bir bankadan çalarak",
+      "İki Alman kuryeyi öldürerek"
+    ],
+    "options_en": [
+      "By bribing Renault",
+      "By forging them",
+      "By stealing them from a bank",
+      "By murdering two German couriers"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ugarte, iki Alman kuryeyi öldürerek transit belgelerini ele geçirdiğini Rick'e övünerek anlatır.",
+    "explanation_en": "Ugarte boasts to Rick of letters of transit obtained by murdering two German couriers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

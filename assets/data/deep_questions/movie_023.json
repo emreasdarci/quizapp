@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_023_q01",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Er Ryan'ı Kurtarmak (Saving Private Ryan, 1998) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Saving Private Ryan (1998)?",
+    "options_tr": [
+      "Ridley Scott",
+      "Steven Spielberg",
+      "Mel Gibson",
+      "Christopher Nolan"
+    ],
+    "options_en": [
+      "Ridley Scott",
+      "Steven Spielberg",
+      "Mel Gibson",
+      "Christopher Nolan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film Steven Spielberg tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Steven Spielberg.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q02",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı John H. Miller karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor played Captain John H. Miller?",
+    "options_tr": [
+      "Edward Burns",
+      "Matt Damon",
+      "Tom Sizemore",
+      "Tom Hanks"
+    ],
+    "options_en": [
+      "Edward Burns",
+      "Matt Damon",
+      "Tom Sizemore",
+      "Tom Hanks"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzbaşı Miller rolünü Tom Hanks canlandırmıştır.",
+    "explanation_en": "Tom Hanks played Captain John H. Miller.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q03",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kurtarılmaya çalışılan Er James Francis Ryan'ı kim oynamıştır?",
+    "question_en": "Who played Private James Francis Ryan?",
+    "options_tr": [
+      "Matt Damon",
+      "Ben Affleck",
+      "Giovanni Ribisi",
+      "Nathan Fillion"
+    ],
+    "options_en": [
+      "Matt Damon",
+      "Ben Affleck",
+      "Giovanni Ribisi",
+      "Nathan Fillion"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Er James Francis Ryan'ı Matt Damon canlandırmıştır.",
+    "explanation_en": "Matt Damon played Private James Francis Ryan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q04",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin ilk 25 dakikasını oluşturan çarpıcı çıkarma sahnesi II. Dünya Savaşı'ndaki hangi sahilde geçer?",
+    "question_en": "On which D-Day beach does the iconic 25-minute opening sequence take place?",
+    "options_tr": [
+      "Iwo Jima",
+      "Dunkirk",
+      "Omaha Sahili (Normandiya)",
+      "Utah Sahili"
+    ],
+    "options_en": [
+      "Iwo Jima",
+      "Dunkirk",
+      "Omaha Beach (Normandy)",
+      "Utah Beach"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Açılış sahnesi 6 Haziran 1944 Omaha Sahili çıkarmasını tüm gerçekçiliğiyle anlatır.",
+    "explanation_en": "The opening sequence depicts the Normandy landings at Omaha Beach.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q05",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ölüm döşeğindeki Yüzbaşı Miller'ın Er Ryan'a fısıldadığı en ünlü iki kelimelik replik nedir?",
+    "question_en": "What famous two-word final line does dying Captain Miller whisper to Private Ryan?",
+    "options_tr": [
+      "Go home",
+      "Remember me",
+      "Never forget",
+      "Earn this (Bunu hak et / Bunu kazan)"
+    ],
+    "options_en": [
+      "Go home",
+      "Remember me",
+      "Never forget",
+      "Earn this"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Miller son nefesinde Ryan'a 'Earn this' (Buna layık ol / Bunu hak et) der.",
+    "explanation_en": "Miller whispers, 'Earn this.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q06",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Er Ryan'ı bulma görevinin verilmesinin temel insani sebebi nedir?",
+    "question_en": "Why does the U.S. Army order the rescue mission for Private James Ryan?",
+    "options_tr": [
+      "Ryan'ın generalin oğlu olması",
+      "Üç ağabeyinin de savaşta öldüğü ve annesine aynı gün üç ölüm telgrafı gittiği için son hayatta kalan oğlunu eve döndürmek",
+      "Ryan'ın yaralı olması",
+      "Ryan'ın çok önemli bir şifre bilmesi"
+    ],
+    "options_en": [
+      "Ryan is a general's son",
+      "His three brothers were all killed in action, so the Army wants to spare his mother losing her last surviving son",
+      "Ryan is wounded",
+      "Ryan knows a secret code"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Üç kardeşinin birden ölmesi üzerine Genelkurmay Başkanı George Marshall dördüncü kardeşin eve gönderilmesini emreder.",
+    "explanation_en": "Because his three brothers were killed in action, the Army orders his return to his mother.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q07",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Miller'ın ekibindeki çevirmen Onbaşı Timothy Upham'ı kim canlandırmıştır?",
+    "question_en": "Who played the inexperienced interpreter Corporal Timothy Upham?",
+    "options_tr": [
+      "Vin Diesel",
+      "Jeremy Davies",
+      "Adam Goldberg",
+      "Barry Pepper"
+    ],
+    "options_en": [
+      "Vin Diesel",
+      "Jeremy Davies",
+      "Adam Goldberg",
+      "Barry Pepper"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fransızca ve Almanca çevirmen Upham rolünü Jeremy Davies oynamıştır.",
+    "explanation_en": "Jeremy Davies played Corporal Timothy Upham.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q08",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İki kez dua okuyarak düşman askerlerini avlayan keskin nişancı Er Daniel Jackson'ı kim oynamıştır?",
+    "question_en": "Which actor played the religious sniper Private Daniel Jackson?",
+    "options_tr": [
+      "Barry Pepper",
+      "Adam Goldberg",
+      "Vin Diesel",
+      "Edward Burns"
+    ],
+    "options_en": [
+      "Barry Pepper",
+      "Adam Goldberg",
+      "Vin Diesel",
+      "Edward Burns"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Keskin nişancı Jackson karakterini Barry Pepper canlandırmıştır.",
+    "explanation_en": "Barry Pepper played sniper Daniel Jackson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q09",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ekibin merhametli sıhhiyecisi (medic) Irwin Wade'i hangi oyuncu canlandırmıştır?",
+    "question_en": "Who portrayed the squad's caring combat medic, Irwin Wade?",
+    "options_tr": [
+      "Adam Goldberg",
+      "Paul Giamatti",
+      "Giovanni Ribisi",
+      "Edward Burns"
+    ],
+    "options_en": [
+      "Adam Goldberg",
+      "Paul Giamatti",
+      "Giovanni Ribisi",
+      "Edward Burns"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sıhhiye eri Irwin Wade'i Giovanni Ribisi canlandırmıştır.",
+    "explanation_en": "Giovanni Ribisi played medic Irwin Wade.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q10",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ekibin ilk kaybı olan Er Adrian Caparzo karakterini hangi ünlü aksiyon yıldızı canlandırmıştır?",
+    "question_en": "Which future action star played Private Adrian Caparzo?",
+    "options_tr": [
+      "Paul Walker",
+      "Dwayne Johnson",
+      "Jason Statham",
+      "Vin Diesel"
+    ],
+    "options_en": [
+      "Paul Walker",
+      "Dwayne Johnson",
+      "Jason Statham",
+      "Vin Diesel"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Caparzo karakterini genç yaşta Vin Diesel canlandırmıştır.",
+    "explanation_en": "Vin Diesel played Private Adrian Caparzo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q11",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Miller'ın en yakın arkadaşı ve ikinci komutanı Çavuş Mike Horvath'ı kim canlandırmıştır?",
+    "question_en": "Who played Sergeant Mike Horvath, Miller's second-in-command?",
+    "options_tr": [
+      "Edward Burns",
+      "Tom Sizemore",
+      "Ted Danson",
+      "Dennis Farina"
+    ],
+    "options_en": [
+      "Edward Burns",
+      "Tom Sizemore",
+      "Ted Danson",
+      "Dennis Farina"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Çavuş Mike Horvath rolünü Tom Sizemore oynamıştır.",
+    "explanation_en": "Tom Sizemore played Sergeant Mike Horvath.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q12",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yahudi asker Stanley 'Fish' Mellish rolünü kim oynamıştır?",
+    "question_en": "Who played Private Stanley 'Fish' Mellish?",
+    "options_tr": [
+      "Adam Goldberg",
+      "Barry Pepper",
+      "Giovanni Ribisi",
+      "Jeremy Davies"
+    ],
+    "options_en": [
+      "Adam Goldberg",
+      "Barry Pepper",
+      "Giovanni Ribisi",
+      "Jeremy Davies"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mellish karakterini Adam Goldberg canlandırmıştır.",
+    "explanation_en": "Adam Goldberg played Stanley 'Fish' Mellish.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q13",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İsyankar asker Er Richard Reiben'ı kim canlandırmıştır?",
+    "question_en": "Who portrayed the rebellious Private Richard Reiben?",
+    "options_tr": [
+      "Matt Damon",
+      "Tom Sizemore",
+      "Paul Giamatti",
+      "Edward Burns"
+    ],
+    "options_en": [
+      "Matt Damon",
+      "Tom Sizemore",
+      "Paul Giamatti",
+      "Edward Burns"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Richard Reiben rolünü Edward Burns oynamıştır.",
+    "explanation_en": "Edward Burns played Private Richard Reiben.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q14",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Steven Spielberg, 71. Akademi Ödülleri'nde bu filmle hangi büyük Oscar'ı kazanmıştır?",
+    "question_en": "Which major Oscar did Steven Spielberg win for Saving Private Ryan at the 71st Academy Awards?",
+    "options_tr": [
+      "En İyi Özgün Senaryo",
+      "En İyi Erkek Oyuncu",
+      "En İyi Yönetmen",
+      "En İyi Film"
+    ],
+    "options_en": [
+      "Best Original Screenplay",
+      "Best Actor",
+      "Best Director",
+      "Best Picture"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Spielberg En İyi Yönetmen Oscar'ını kazanmış, ancak En İyi Film ödülü Shakespeare in Love'a gitmiştir (tarihin en tartışmalı Oscar yarışlarından biri).",
+    "explanation_en": "Spielberg won Best Director, though Best Picture infamously went to 'Shakespeare in Love.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q15",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin özgün senaryosunu kim yazmıştır?",
+    "question_en": "Who wrote the screenplay for Saving Private Ryan?",
+    "options_tr": [
+      "Aaron Sorkin",
+      "Steven Zaillian",
+      "William Monahan",
+      "Robert Rodat"
+    ],
+    "options_en": [
+      "Aaron Sorkin",
+      "Steven Zaillian",
+      "William Monahan",
+      "Robert Rodat"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Senaryo Robert Rodat tarafından yazılmıştır.",
+    "explanation_en": "The screenplay was written by Robert Rodat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q16",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Miller'ın film boyunca sağ elinin titremesi neyin belirtisidir?",
+    "question_en": "What does Captain Miller's trembling right hand signify throughout the film?",
+    "options_tr": [
+      "Parkinson hastalığı",
+      "Savaş travması / Travma Sonrası Stres Bozukluğu (PTSD)",
+      "Soğuk hava",
+      "Eski bir kırık"
+    ],
+    "options_en": [
+      "Parkinson's disease",
+      "Post-traumatic stress disorder (PTSD) from combat",
+      "Cold weather",
+      "An old fracture"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Miller yaşadığı yoğun savaş stresi ve kayıplar nedeniyle el titremesi (PTSD) yaşamaktadır.",
+    "explanation_en": "It reflects post-traumatic stress disorder from prolonged combat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q17",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ekip, aradıkları James Francis Ryan yerine yanlışlıkla Minnesota'dan hangi askeri bulur (ve bu askeri kim oynamıştır)?",
+    "question_en": "Who plays the mistaken 'Minnesota Ryan' (James Frederick Ryan) whom the squad runs into first?",
+    "options_tr": [
+      "Leland Orser",
+      "Nathan Fillion",
+      "Bryan Cranston",
+      "Paul Giamatti"
+    ],
+    "options_en": [
+      "Leland Orser",
+      "Nathan Fillion",
+      "Bryan Cranston",
+      "Paul Giamatti"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yanlış Ryan olan James Frederick Ryan'ı Nathan Fillion canlandırmıştır.",
+    "explanation_en": "Nathan Fillion played the mistaken 'Minnesota Ryan.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q18",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Savaş Bakanlığı'nda (War Department) mektupları fark edip olayı üstlerine ileten tek kollu albay I.W. Bryce'ı hangi ünlü aktör oynamıştır?",
+    "question_en": "Which future Breaking Bad star played War Department officer Colonel I.W. Bryce?",
+    "options_tr": [
+      "Jonathan Banks",
+      "Bob Odenkirk",
+      "Bryan Cranston",
+      "Giancarlo Esposito"
+    ],
+    "options_en": [
+      "Jonathan Banks",
+      "Bob Odenkirk",
+      "Bryan Cranston",
+      "Giancarlo Esposito"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Albay Bryce rolünde Bryan Cranston yer almıştır.",
+    "explanation_en": "Bryan Cranston appeared as Colonel I.W. Bryce.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q19",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Neuville harabelerinde ekibin karşılaştığı savaş yorgunu Çavuş William Hill'i kim oynamıştır?",
+    "question_en": "Who played war-weary Sergeant William Hill in Neuville?",
+    "options_tr": [
+      "Ryan Hurst",
+      "Dennis Farina",
+      "Ted Danson",
+      "Paul Giamatti"
+    ],
+    "options_en": [
+      "Ryan Hurst",
+      "Dennis Farina",
+      "Ted Danson",
+      "Paul Giamatti"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çavuş William Hill'i Paul Giamatti canlandırmıştır.",
+    "explanation_en": "Paul Giamatti played Sergeant William Hill.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q20",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Miller, ekip üyeleri arasındaki 'Asker olmadan önce kimdin?' gizemini ve iddiasını nihayet açıkladığında sivil mesleğinin ne olduğunu söyler?",
+    "question_en": "When Captain Miller finally reveals his civilian occupation to stop his squad from mutinying, what is it?",
+    "options_tr": [
+      "Araba tamircisi",
+      "Doktor",
+      "Avukat",
+      "İngilizce kompozisyon öğretmeni (lise öğretmeni)"
+    ],
+    "options_en": [
+      "A mechanic",
+      "A doctor",
+      "A lawyer",
+      "An English composition high school teacher"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Miller, Pennsylvania'da Addley Lisesi'nde İngilizce kompozisyon öğretmeni olduğunu açıklar.",
+    "explanation_en": "Miller reveals he taught English composition at a high school in Pennsylvania.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q21",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Omaha Sahili sahneleri gerçekte hangi ülkede çekilmiştir?",
+    "question_en": "Where were the Omaha Beach landing scenes actually filmed?",
+    "options_tr": [
+      "İspanya",
+      "Fransa (Normandiya)",
+      "ABD (Kaliforniya)",
+      "İrlanda (Curracloe Strand, Wexford)"
+    ],
+    "options_en": [
+      "Spain",
+      "France (Normandy)",
+      "United States (California)",
+      "Ireland (Curracloe Strand, County Wexford)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Wikipedia'ya göre Omaha Sahili çekimleri İrlanda ve İngiltere'de gerçekleştirilmiştir.",
+    "explanation_en": "Filming took place in England and Ireland (Curracloe Strand).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q22",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Finaldeki köprü savunmasında Miller son nefesinde tabancasıyla yaklaşan Alman Tiger tankına ateş ederken tank neden patlar?",
+    "question_en": "In the climax, why does the German Tiger tank suddenly explode as Captain Miller fires his pistol at it?",
+    "options_tr": [
+      "Miller'ın mermisi yakıt deposunu deldiği için",
+      "Alman askerleri hata yaptığı için",
+      "Köprü çöktüğü için",
+      "Amerikan P-51 Mustang savaş uçaklarının (tank avcılarının) zamanında gelip tankı bombalaması sayesinde"
+    ],
+    "options_en": [
+      "Miller's pistol pierces the tank armor",
+      "German crew error",
+      "The bridge collapses",
+      "American P-51 Mustang fighter-bombers arrive just in time and destroy the tank"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tam Miller ümitsizce tabancayla ateş ederken havadan gelen Amerikan P-51 uçakları tankı vurur.",
+    "explanation_en": "American P-51 Mustang aircraft swoop in and bomb the tank.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q23",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Normandiya'daki açılış ve kapanış sahnelerinde yaşlı James Ryan mezarlıkta eşine dönüp ne sorar?",
+    "question_en": "As an elderly man at the Normandy Cemetery at the end, what question does Ryan ask his wife?",
+    "options_tr": [
+      "İyi bir insan olup olmadığını ve Miller'ın fedakarlığını hak edip etmediğini ('Tell me I've lived a good life... Tell me I'm a good man')",
+      "Eve dönüp dönmeyeceklerini",
+      "Mezarın yerini",
+      "Çocukların nerede olduğunu"
+    ],
+    "options_en": [
+      "'Tell me I've lived a good life... Tell me I'm a good man'",
+      "If they are going home",
+      "Where the grave is",
+      "Where the kids are"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yaşlı Ryan mezar başında ağlayarak 'İyi bir adam olduğumu söyle' der; eşi de 'Öylesin' diye yanıtlar.",
+    "explanation_en": "He begs his wife, 'Tell me I've lived a good life. Tell me I'm a good man.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q24",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Film 71. Akademi Ödülleri'nde toplam kaç Oscar kazanmıştır?",
+    "question_en": "How many Academy Awards did Saving Private Ryan win in total?",
+    "options_tr": [
+      "3 Oscar",
+      "11 Oscar",
+      "5 Oscar (Yönetmen, Görüntü Yönetimi, Kurgu, Ses, Ses Kurgusu)",
+      "1 Oscar"
+    ],
+    "options_en": [
+      "3 Oscars",
+      "11 Oscars",
+      "5 Oscars (Director, Cinematography, Film Editing, Sound, Sound Effects Editing)",
+      "1 Oscar"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film En İyi Yönetmen dahil 5 dalda Oscar kazanmıştır.",
+    "explanation_en": "It won 5 Academy Awards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q25",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin Oscar ödüllü görüntü yönetmeni kimdir?",
+    "question_en": "Who won the Best Cinematography Oscar for Saving Private Ryan?",
+    "options_tr": [
+      "Conrad Hall",
+      "Roger Deakins",
+      "Darius Khondji",
+      "Janusz Kamiński"
+    ],
+    "options_en": [
+      "Conrad Hall",
+      "Roger Deakins",
+      "Darius Khondji",
+      "Janusz Kamiński"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Spielberg'in uzun yıllar birlikte çalıştığı Janusz Kamiński filmin görüntü yönetmenidir.",
+    "explanation_en": "Janusz Kamiński won Best Cinematography.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q26",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmdeki Alman esir asker ('Steamboat Willie') radar istasyonu çatışmasından sonra neden serbest bırakılır ve sonrasında ne yapar?",
+    "question_en": "Why is the German POW ('Steamboat Willie') released after the radar station battle, and what does he do later?",
+    "options_tr": [
+      "İngilizlere katılır",
+      "Savaştan kaçar",
+      "Esir kampına gider",
+      "Upham'ın itirazları üzerine Miller onu serbest bırakır; finalde Ramelle'de geri dönüp Miller'ı vurur"
+    ],
+    "options_en": [
+      "He joins the British",
+      "He deserts the war",
+      "He goes to a POW camp",
+      "Miller lets him go at Upham's urging; later he returns in Ramelle and fatally shoots Miller"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Serbest bırakılan Alman askeri finalde geri dönüp Yüzbaşı Miller'ı vurur ve ardından Upham tarafından öldürülür.",
+    "explanation_en": "He is released, returns in the Ramelle battle, shoots Miller, and is then shot by Upham.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q27",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Genelkurmay Başkanı George C. Marshall, Ryan'ın kurtarılmasını emrederken masada hangi ABD başkanının bir anneye yazdığı meşhur mektubu okur?",
+    "question_en": "Which U.S. President's famous letter to a grieving mother does General Marshall read aloud to justify saving Ryan?",
+    "options_tr": [
+      "Franklin D. Roosevelt",
+      "Abraham Lincoln (Bixby mektubu)",
+      "Woodrow Wilson",
+      "George Washington"
+    ],
+    "options_en": [
+      "Franklin D. Roosevelt",
+      "Abraham Lincoln (the Bixby letter)",
+      "Woodrow Wilson",
+      "George Washington"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "General Marshall, Başkan Abraham Lincoln'ün beş oğlunu savaşta kaybeden Bayan Bixby'ye yazdığı mektubu okur.",
+    "explanation_en": "General Marshall reads Abraham Lincoln's famous Bixby letter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q28",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Er Ryan bulunduğunda neden arkadaşlarını ve savunduğu köprüyü terk edip eve dönmeyi reddeder?",
+    "question_en": "When the squad finally finds Private Ryan, why does he refuse to leave with them?",
+    "options_tr": [
+      "Yanındaki paraşütçü kardeşlerini (tek kalan gerçek ailesi olarak gördüğü birliğini) köprü savunmasında yalnız bırakmak istemediği için",
+      "Savaşı sevdiği için",
+      "Bacağı kırıldığı için",
+      "Annesiyle küs olduğu için"
+    ],
+    "options_en": [
+      "He refuses to abandon the only brothers he has left (his fellow paratroopers) defending the bridge",
+      "He loves war",
+      "His leg is broken",
+      "He is estranged from his mother"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ryan, 'Onlar benim kalan tek kardeşlerim' diyerek köprüyü savunmakta ısrar eder.",
+    "explanation_en": "Ryan refuses to desert the paratroopers defending the bridge, calling them the only brothers he has left.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q29",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Saving Private Ryan'ın müziklerini hangi efsanevi besteci hazırlamıştır?",
+    "question_en": "Who composed the musical score for Saving Private Ryan?",
+    "options_tr": [
+      "Hans Zimmer",
+      "James Horner",
+      "Alan Silvestri",
+      "John Williams"
+    ],
+    "options_en": [
+      "Hans Zimmer",
+      "James Horner",
+      "Alan Silvestri",
+      "John Williams"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Müzikleri Steven Spielberg'in daimi iş ortağı John Williams bestelemiştir.",
+    "explanation_en": "John Williams composed the score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q30",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sıhhiye eri Wade, radar istasyonu saldırısında vurulup ölürken neden tekrar tekrar aynı kelimeyi sayıklar?",
+    "question_en": "As medic Irwin Wade dies after being shot at the radar station, what does he cry out for?",
+    "options_tr": [
+      "'Home'",
+      "'Mama' (Annesini çağırır)",
+      "'Medic'",
+      "'Water'"
+    ],
+    "options_en": [
+      "'Home'",
+      "'Mama' (calling for his mother)",
+      "'Medic'",
+      "'Water'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Wade yaralı halde arkadaşlarından morfin isterken son anlarında sürekli 'Mama!' diye sayıklar.",
+    "explanation_en": "As he succumbs to his wounds, Wade repeatedly cries out for 'Mama.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q31",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Çavuş Horvath ve ekibin geri kalanı, Miller'ın ekibinden önce hangi iki ölü kardeşin künyelerini taşır? (Çekimler öncesi eğitimde...)",
+    "question_en": "Before filming began, what intense preparation did Steven Spielberg put the main cast (except Matt Damon) through?",
+    "options_tr": [
+      "Fransızca kursu",
+      "Üniversitede tarih dersleri",
+      "Eski deniz piyadesi Dale Dye yönetiminde günlerce süren zorlu askeri kamp (boot camp) eğitimi",
+      "Yoga ve meditasyon"
+    ],
+    "options_en": [
+      "French lessons",
+      "University history lectures",
+      "A grueling multi-day military boot camp led by Marine veteran Dale Dye",
+      "Yoga and meditation"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Matt Damon hariç ana kadro gerçekçi yorgunluk ve ekip ruhu için zorlu bir askeri eğitimden geçirilmiş, böylece Damon'a karşı gerçek bir içerleme hissetmeleri sağlanmıştır.",
+    "explanation_en": "The main squad endured a grueling boot camp under Dale Dye (while Matt Damon was spared, building real resentment).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q32",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Miller, Omaha Sahili'nde patlamalar arasında geçici sağırlık yaşarken etrafındaki sesler nasıl tasarlanmıştır?",
+    "question_en": "During the Omaha Beach landing, how does the sound design reflect Captain Miller's shell-shock?",
+    "options_tr": [
+      "Yüksek klasik müzik başlar",
+      "Bir patlamadan sonra tüm savaş gürültüsü boğuk, su altı gibi yankılı bir sessizliğe dönüşür",
+      "Sadece davul sesi duyulur",
+      "Ses tamamen kesilip altyazı gelir"
+    ],
+    "options_en": [
+      "Loud classical music starts",
+      "All battlefield noise drops into a muffled, underwater-like ringing silence",
+      "Only drums are heard",
+      "Audio cuts to subtitles"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "En İyi Ses Kurgusu Oscar'ını alan tasarım, şok anındaki işitme kaybını izleyiciye doğrudan hissettirir.",
+    "explanation_en": "The sound drops into a muffled, shell-shocked haze after an explosion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q33",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Er Caparzo, yıkılmış Fransız kasabasında ailesinin yalvarması üzerine küçük bir kızı almaya çalışırken kimin tarafından vurulur?",
+    "question_en": "In the ruined French town, how is Private Caparzo killed?",
+    "options_tr": [
+      "Bir keskin nişancı tarafından göğsünden vurulur ve yağmur altında kan kaybından ölür",
+      "Mayına basar",
+      "Tank ateşiyle",
+      "El bombasıyla"
+    ],
+    "options_en": [
+      "Shot by a German sniper while trying to take a young French girl",
+      "Steps on a landmine",
+      "By tank fire",
+      "By a grenade"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Caparzo kız çocuğunu kucağına alınca keskin nişancı tarafından vurulur; yanındaki kanlı mektup babasına yazılmıştır.",
+    "explanation_en": "Caparzo is shot by a sniper while holding a young French girl.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q34",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ekibin keskin nişancısı Daniel Jackson, o Alman keskin nişancıyı nasıl saf dışı bırakır?",
+    "question_en": "How does sniper Daniel Jackson eliminate the German sniper who shot Caparzo?",
+    "options_tr": [
+      "El bombası atarak",
+      "Binayı yakarak",
+      "Yakın dövüşle",
+      "Kilise çan kulesinden nişan alıp doğrudan Alman nişancının tüfek dürbününün içinden gözüne ateş ederek"
+    ],
+    "options_en": [
+      "Throwing a grenade",
+      "Burning the building",
+      "Close combat",
+      "By shooting straight through the German sniper's rifle scope"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jackson dürbünden parlayan ışığı görüp doğrudan dürbünün içinden ateş eder.",
+    "explanation_en": "Jackson shoots directly through the German sniper's scope.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q35",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde 101. Hava İndirme Tümeni'nden Yüzbaşı Fred Hamill'i hangi ünlü komedi/dizi aktörü canlandırmıştır?",
+    "question_en": "Which Cheers star appeared as Captain Fred Hamill of the 101st Airborne?",
+    "options_tr": [
+      "John Ratzenberger",
+      "Kelsey Grammer",
+      "Ted Danson",
+      "Woody Harrelson"
+    ],
+    "options_en": [
+      "John Ratzenberger",
+      "Kelsey Grammer",
+      "Ted Danson",
+      "Woody Harrelson"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzbaşı Hamill rolünü Ted Danson canlandırmıştır.",
+    "explanation_en": "Ted Danson played Captain Fred Hamill.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q36",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ryan kardeşlerin kurtarılması emrini Yüzbaşı Miller'a bizzat veren Albay Walter Anderson'ı kim oynamıştır?",
+    "question_en": "Who played Lieutenant Colonel Walter Anderson, who assigns Miller the mission?",
+    "options_tr": [
+      "Harvey Keitel",
+      "Dennis Farina",
+      "Ray Liotta",
+      "Paul Sorvino"
+    ],
+    "options_en": [
+      "Harvey Keitel",
+      "Dennis Farina",
+      "Ray Liotta",
+      "Paul Sorvino"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Albay Walter Anderson'ı Dennis Farina canlandırmıştır.",
+    "explanation_en": "Dennis Farina played Walter Anderson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q37",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Savaşta işitme kaybı yaşamış paraşütçü Michaelson rolünde hangi aktör yer almıştır?",
+    "question_en": "Who played the hearing-impaired paratrooper Michaelson?",
+    "options_tr": [
+      "Leland Orser",
+      "Jeremy Davies",
+      "Ryan Hurst",
+      "Max Martini"
+    ],
+    "options_en": [
+      "Leland Orser",
+      "Jeremy Davies",
+      "Ryan Hurst",
+      "Max Martini"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ryan Hurst (Sons of Anarchy'den Opie) bu filmde kulakları hasarlı paraşütçüyü oynamıştır.",
+    "explanation_en": "Ryan Hurst played Michaelson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q38",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kraliyet/Ramelle kasabasındaki köprü savunmasında Alman tanklarını durdurmak için Yüzbaşı Miller ve askerlerin çorapların içine gres yağı ve patlayıcı doldurarak yaptıkları doğaçlama silah nedir?",
+    "question_en": "What improvised anti-tank weapons do Miller's men make using socks, grease, and Composition B?",
+    "options_tr": [
+      "Molotof kokteylleri",
+      "Yapışkan bombalar ('Sticky bombs')",
+      "Bazuka mermisi",
+      "Mayın tarlası"
+    ],
+    "options_en": [
+      "Molotov cocktails",
+      "'Sticky bombs'",
+      "Bazooka rounds",
+      "A minefield"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Askerler tank paletlerine yapışıp patlaması için yağlanmış çoraplardan 'sticky bomb' yaparlar.",
+    "explanation_en": "They fashion improvised 'sticky bombs' using socks coated in axle grease.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q39",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Saving Private Ryan, 1999 yılında Altın Küre'de hangi ödülleri kazanmıştır?",
+    "question_en": "Which Golden Globe Awards did Saving Private Ryan win in 1999?",
+    "options_tr": [
+      "En İyi Film – Dram ve En İyi Yönetmen (Steven Spielberg)",
+      "Sadece En İyi Erkek Oyuncu",
+      "En İyi Müzikal",
+      "Hiç kazanamadı"
+    ],
+    "options_en": [
+      "Best Motion Picture – Drama and Best Director (Steven Spielberg)",
+      "Only Best Actor",
+      "Best Musical",
+      "None"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film Altın Küre'de En İyi Dram Filmi ve En İyi Yönetmen ödüllerini almıştır.",
+    "explanation_en": "It won Best Motion Picture – Drama and Best Director at the Golden Globes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q40",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Ramelle'deki savaşta ekibin hayatta kalan son iki üyesi kimlerdir?",
+    "question_en": "By the end of the Battle of Ramelle, which two members of Miller's original eight-man squad survive?",
+    "options_tr": [
+      "Miller ve Horvath",
+      "Wade ve Caparzo",
+      "Reiben ve Upham",
+      "Jackson ve Mellish"
+    ],
+    "options_en": [
+      "Miller and Horvath",
+      "Wade and Caparzo",
+      "Reiben and Upham",
+      "Jackson and Mellish"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sekiz kişilik ekipten yalnızca Reiben ve Upham (Er Ryan ile birlikte) hayatta kalır.",
+    "explanation_en": "Only Reiben and Upham survive from Miller's squad (alongside Private Ryan).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q41",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Çavuş Horvath'ın savaş boyunca geçtiği ülkelerden topladığı küçük kutularda ne saklaması karakterin ilginç bir detayıdır?",
+    "question_en": "What does Sergeant Horvath collect in small tins throughout the war?",
+    "options_tr": [
+      "Posta pulları",
+      "Eski mermi kovanları",
+      "Çarpıştığı topraklardan aldığı toprak örnekleri (İtalya, Afrika, Fransa)",
+      "Düşman madalyaları"
+    ],
+    "options_en": [
+      "Postage stamps",
+      "Spent shell casings",
+      "Soil samples from the countries he fought in (Africa, Italy, France)",
+      "Enemy medals"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Horvath her cepheden bir avuç toprak alıp teneke kutularda saklar.",
+    "explanation_en": "Horvath collects tins of dirt from each battlefront.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q42",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Er Ryan'ı Kurtarmak filmi hangi gerçek kardeşlerin II. Dünya Savaşı trajedisinden ilham almıştır?",
+    "question_en": "Which real-life brothers' WWII tragedy inspired the premise of Saving Private Ryan?",
+    "options_tr": [
+      "Kennedy kardeşler",
+      "Wright kardeşler",
+      "Marx kardeşler",
+      "Niland kardeşler (özellikle Fritz Niland)"
+    ],
+    "options_en": [
+      "The Kennedy brothers",
+      "The Wright brothers",
+      "The Marx brothers",
+      "The Niland brothers (specifically Fritz Niland)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Senaryo, 4 kardeşten üçünün öldüğü sanılan Niland kardeşlerin gerçek hikayesinden esinlenilmiştir.",
+    "explanation_en": "The premise was inspired by the real-life Niland brothers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q43",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Mellish'in Ramelle'deki binada bir Alman askeriyle göğüs göğüse boğuşup bıçaklandığı sırada merdivenlerde korkudan donup kalan karakter kimdir?",
+    "question_en": "Who freezes in terror on the stairs while Mellish is killed in hand-to-hand combat upstairs?",
+    "options_tr": [
+      "Er Ryan",
+      "Çavuş Horvath",
+      "Er Reiben",
+      "Onbaşı Timothy Upham"
+    ],
+    "options_en": [
+      "Private Ryan",
+      "Sergeant Horvath",
+      "Private Reiben",
+      "Corporal Timothy Upham"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çatışma tecrübesi olmayan Upham merdivenlerde korkudan kilitlenip yukarı çıkamaz.",
+    "explanation_en": "Terrified and inexperienced, Upham freezes on the stairs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q44",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Miller, Ramelle kasabasına girmeden önce Yüzbaşı Hamill ile konuşurken neden uçağı düşmüş bir pilot olan DeWindt (Leland Orser) karakterini kurtarmaya yardım etmezler?",
+    "question_en": "Why doesn't Miller's squad learn Ryan's exact location from the glider crash pilot DeWindt?",
+    "options_tr": [
+      "Harita yanmıştır",
+      "Pilot konuşamaz",
+      "Uçakta generalin güvenliği için ekstra çelik zırh konulması yüzünden düşen uçakta Ryan'ın başka bir birliğe transfer edildiğini öğrenirler",
+      "Pilot Almanca konuşur"
+    ],
+    "options_en": [
+      "The map burned",
+      "The pilot couldn't speak",
+      "They learn Ryan was reassigned before the crash, which happened because heavy armor plates weighed down the glider",
+      "He spoke German"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Planörün general için konulan ekstra zırh yüzünden düştüğü ve Ryan'ın o uçakta olmadığı anlaşılır.",
+    "explanation_en": "The glider crashed due to heavy armor plates added for a general, and Ryan had been reassigned.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q45",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Steven Spielberg'in kullandığı '45 derecelik obtüratör açısı' (shutter angle) tekniğinin görüntüye kattığı etki nedir?",
+    "question_en": "What visual effect did Janusz Kamiński and Spielberg achieve by using a narrow 45-degree (or 90-degree) shutter angle?",
+    "options_tr": [
+      "Görüntüyü siyah-beyaz yapması",
+      "Ağır çekim oluşturması",
+      "Renkleri doygunlaştırması",
+      "Hareket bulanıklığını ortadan kaldırıp patlamalara ve koşulara keskin, stroboskopik bir haber filmi gerçekçiliği katması"
+    ],
+    "options_en": [
+      "Making it black and white",
+      "Creating slow motion",
+      "Saturating colors",
+      "Eliminating motion blur to create crisp, staccato, newsreel-like combat realism"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dar obtüratör açısı ve renk doygunluğunun azaltılması filme II. Dünya Savaşı belgeseli sertliği kazandırmıştır.",
+    "explanation_en": "It removed motion blur, giving combat scenes sharp, staccato newsreel realism.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q46",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Eleştirmenler tarafından 1999 Oscar gecesinde Saving Private Ryan'ın En İyi Film ödülünü Shakespeare in Love'a kaybetmesi nasıl yorumlanmıştır?",
+    "question_en": "How have publications like Time and Metacritic described Saving Private Ryan's Best Picture loss to Shakespeare in Love?",
+    "options_tr": [
+      "Teknik bir kural ihlali olarak",
+      "Tamamen adil bir karar olarak",
+      "Oy sayım hatası olarak",
+      "Oscar tarihinin en tartışmalı 'soygun' / haksızlıklarından biri ve Miramax kampanyasının sonucu olarak"
+    ],
+    "options_en": [
+      "A technical disqualification",
+      "As completely fair",
+      "A ballot counting error",
+      "As one of the most controversial Oscar snubs/upsets in history"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Wikipedia'da da yer aldığı üzere Time ve Den of Geek bu sonucu Oscar tarihinin en büyük tartışmalarından biri olarak anar.",
+    "explanation_en": "It is widely cited as one of the most controversial Best Picture upsets in Oscar history.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q47",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film hangi yıl İngiltere ve Amerika'da en yüksek gişe hasılatı yapan filmler arasına girip yılın en çok kazanan Amerikan filmi oldu (1998)?",
+    "question_en": "How did Saving Private Ryan perform at the 1998 US box office?",
+    "options_tr": [
+      "1998'in ABD'de en çok hasılat yapan filmi oldu (dünya genelinde 481 milyon dolar)",
+      "Doğrudan TV'de yayınlandı",
+      "Gişede zarar etti",
+      "Sadece 10 milyon dolar kazandı"
+    ],
+    "options_en": [
+      "It was the highest-grossing film of 1998 in the US ($481.8M worldwide)",
+      "Released straight to TV",
+      "It flopped",
+      "Made only $10M"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film 1998'in en büyük gişe başarılarından biri oldu.",
+    "explanation_en": "It became a massive box-office hit and the top-grossing US film of 1998.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q48",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film 1998 yılında Chicago ve Online Film Eleştirmenleri Birliği gibi pek çok kurumdan hangi ödülü almıştır?",
+    "question_en": "Which major critics' awards did Saving Private Ryan win in 1998 (per Wikipedia templates)?",
+    "options_tr": [
+      "Sadece Razzie",
+      "Chicago Film Critics, Critics' Choice, London Film Critics ve Online Film Critics En İyi Film ödülleri",
+      "Sadece Saturn Ödülü",
+      "Hiçbir eleştirmen ödülü almadı"
+    ],
+    "options_en": [
+      "Only Razzie",
+      "Chicago Film Critics, Critics' Choice, London Film Critics, and Online Film Critics Best Picture",
+      "Only Saturn Award",
+      "No critics awards"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Wikipedia şablonlarına göre film neredeyse tüm büyük eleştirmen birliklerinden En İyi Film ödülü almıştır.",
+    "explanation_en": "It swept Best Picture honors from Chicago, Critics' Choice, London, and Online Film Critics.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q49",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı Miller, kilise avlusunda Ryan'a ağabeylerinin öldüğünü söylediğinde Ryan'ın ilk tepkisi ne olur?",
+    "question_en": "When Captain Miller breaks the news to Ryan that his three brothers are dead, what does Ryan initially worry about?",
+    "options_tr": [
+      "Hemen tatile çıkmak ister",
+      "İnanmaz ve güler",
+      "Madalya alıp almayacağını sorar",
+      "Kardeşlerinin hangi cephede öldüğünü değil, sadece annesinin bu acıya nasıl dayanacağını sorar ve ağlar"
+    ],
+    "options_en": [
+      "Wants to go on leave",
+      "Laughs in disbelief",
+      "Asks about medals",
+      "He asks how his mother will handle the grief and breaks down"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ryan şok içinde kardeşlerinin nasıl öldüğünü ve annesinin durumunu sorar, ardından kardeşlerini anarak gülümser.",
+    "explanation_en": "Ryan is devastated for his mother and shares a memory of his brothers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_023_q50",
+    "showId": "movie_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Saving Private Ryan filminde 'Ryan'ın ekibinden' olmayan ama açılışta ve finalde Normandy Amerikan Mezarlığı'nda görülen yaşlı aktör kimdir?",
+    "question_en": "Who played the elderly James Francis Ryan in the Normandy cemetery bookend scenes?",
+    "options_tr": [
+      "Harrison Young",
+      "Matt Damon (yaşlandırma makyajıyla)",
+      "Tom Hanks",
+      "Kirk Douglas"
+    ],
+    "options_en": [
+      "Harrison Young",
+      "Matt Damon in aging makeup",
+      "Tom Hanks",
+      "Kirk Douglas"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yaşlı Er Ryan karakterini aktör Harrison Young canlandırmıştır.",
+    "explanation_en": "Elderly James Ryan was played by Harrison Young.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

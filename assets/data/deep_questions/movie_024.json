@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_024_q01",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yedi Samuray (Seven Samurai, 1954) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Seven Samurai (1954)?",
+    "options_tr": [
+      "Masaki Kobayashi",
+      "Kenji Mizoguchi",
+      "Yasujirō Ozu",
+      "Akira Kurosawa"
+    ],
+    "options_en": [
+      "Masaki Kobayashi",
+      "Kenji Mizoguchi",
+      "Yasujirō Ozu",
+      "Akira Kurosawa"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yedi Samuray, Akira Kurosawa tarafından yönetilmiştir.",
+    "explanation_en": "Seven Samurai was directed by Akira Kurosawa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q02",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin Japonca orijinal adı nedir?",
+    "question_en": "What is the original Japanese title of Seven Samurai?",
+    "options_tr": [
+      "Rashomon",
+      "Seppuku",
+      "Yojimbo",
+      "Shichinin no Samurai"
+    ],
+    "options_en": [
+      "Rashomon",
+      "Seppuku",
+      "Yojimbo",
+      "Shichinin no Samurai"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin Japonca orijinal adı Shichinin no Samurai'dir.",
+    "explanation_en": "Its original Japanese title is Shichinin no Samurai.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q03",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Köylüler, köylerini haydutlardan korumak için samuraylara ne karşılığında teklif götürür?",
+    "question_en": "What do the peasants offer the samurai in exchange for defending their village from bandits?",
+    "options_tr": [
+      "Altın sikkeler",
+      "Toprak tapusu",
+      "Üç öğün beyaz pirinç (yemek)",
+      "İpek kumaşlar"
+    ],
+    "options_en": [
+      "Gold coins",
+      "Land deeds",
+      "Three meals of white rice a day",
+      "Silk garments"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yoksul köylüler samuraylara yalnızca karınlarını doyuracak kadar pirinç verebilmektedir.",
+    "explanation_en": "The poor villagers can only offer the samurai meals of white rice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q04",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yedi samurayın lideri, bilge ve savaş yorgunu rōnin Kambei Shimada'yı kim canlandırmıştır?",
+    "question_en": "Who portrayed Kambei Shimada, the wise, war-weary rōnin and leader of the seven?",
+    "options_tr": [
+      "Takashi Shimura",
+      "Toshirō Mifune",
+      "Seiji Miyaguchi",
+      "Isao Kimura"
+    ],
+    "options_en": [
+      "Takashi Shimura",
+      "Toshirō Mifune",
+      "Seiji Miyaguchi",
+      "Isao Kimura"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kambei Shimada rolünü Takashi Shimura canlandırmıştır.",
+    "explanation_en": "Takashi Shimura portrayed Kambei Shimada.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q05",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kendini samuray olarak tanıtan ancak aslında çiftçi çocuğu olan enerjik ve fevri Kikuchiyo karakterini kim oynamıştır?",
+    "question_en": "Who played Kikuchiyo, the humorous, temperamental man who lies about being a samurai?",
+    "options_tr": [
+      "Toshirō Mifune",
+      "Takashi Shimura",
+      "Minoru Chiaki",
+      "Daisuke Katō"
+    ],
+    "options_en": [
+      "Toshirō Mifune",
+      "Takashi Shimura",
+      "Minoru Chiaki",
+      "Daisuke Katō"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kikuchiyo karakterine Toshirō Mifune hayat vermiştir.",
+    "explanation_en": "Toshirō Mifune played Kikuchiyo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q06",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin 1960 yılında çekilen ve hikayeyi Vahşi Batı'ya uyarlayan ünlü Hollywood yeniden çevrimi hangisidir?",
+    "question_en": "Which famous 1960 Hollywood Western remade the story of Seven Samurai?",
+    "options_tr": [
+      "Muhteşem Yedili (The Magnificent Seven)",
+      "İyi, Kötü ve Çirkin",
+      "Bir Zamanlar Batıda",
+      "Affedilmeyen"
+    ],
+    "options_en": [
+      "The Magnificent Seven",
+      "The Good, the Bad and the Ugly",
+      "Once Upon a Time in the West",
+      "Unforgiven"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1960 yapımı The Magnificent Seven, Yedi Samuray'ın resmi Western uyarlamasıdır.",
+    "explanation_en": "The 1960 Western The Magnificent Seven is a direct remake of Seven Samurai.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q07",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kurosawa filmi 1954 yılında hangi büyük film festivalinde En İyi Yönetmen dalında Gümüş Aslan (Silver Lion) kazanmıştır?",
+    "question_en": "At which major film festival did Kurosawa win the Silver Lion for direction in 1954?",
+    "options_tr": [
+      "Cannes Film Festivali",
+      "Berlin Film Festivali",
+      "Toronto Film Festivali",
+      "Venedik Film Festivali"
+    ],
+    "options_en": [
+      "Cannes Film Festival",
+      "Berlin Film Festival",
+      "Toronto Film Festival",
+      "Venice Film Festival"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 15. Venedik Film Festivali'nde Gümüş Aslan ödülünü kazanmıştır.",
+    "explanation_en": "The film won the Silver Lion at the 15th Venice Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q08",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin orijinal Japonya gösterim süresi yaklaşık kaç dakikadır?",
+    "question_en": "Approximately how long is the original Japanese theatrical runtime of Seven Samurai?",
+    "options_tr": [
+      "154 dakika",
+      "207 dakika",
+      "120 dakika",
+      "95 dakika"
+    ],
+    "options_en": [
+      "154 minutes",
+      "207 minutes",
+      "120 minutes",
+      "95 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yedi Samuray, 207 dakikalık epik bir jidaigeki başyapıtıdır.",
+    "explanation_en": "Seven Samurai has an epic runtime of 207 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q09",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Akira Kurosawa ile birlikte senaryoyu yazan iki senarist kimdir?",
+    "question_en": "Who co-wrote the screenplay with Akira Kurosawa?",
+    "options_tr": [
+      "Masaki Kobayashi ve Yasujirō Ozu",
+      "Takeshi Kitano ve Nagisa Ōshima",
+      "Shinobu Hashimoto ve Hideo Oguni",
+      "Hayao Miyazaki ve Isao Takahata"
+    ],
+    "options_en": [
+      "Masaki Kobayashi and Yasujirō Ozu",
+      "Takeshi Kitano and Nagisa Ōshima",
+      "Shinobu Hashimoto and Hideo Oguni",
+      "Hayao Miyazaki and Isao Takahata"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Senaryo Kurosawa, Shinobu Hashimoto ve Hideo Oguni tarafından yazılmıştır.",
+    "explanation_en": "The screenplay was co-written by Kurosawa, Shinobu Hashimoto, and Hideo Oguni.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q10",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin müziklerini besteleyen Japon besteci kimdir?",
+    "question_en": "Who composed the musical score for Seven Samurai?",
+    "options_tr": [
+      "Fumio Hayasaka",
+      "Joe Hisaishi",
+      "Ryuichi Sakamoto",
+      "Toru Takemitsu"
+    ],
+    "options_en": [
+      "Fumio Hayasaka",
+      "Joe Hisaishi",
+      "Ryuichi Sakamoto",
+      "Toru Takemitsu"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin müzikleri Fumio Hayasaka tarafından bestelenmiştir.",
+    "explanation_en": "The score was composed by Fumio Hayasaka.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q11",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kambei'nin ilk kez tanıtıldığı sahnede bir çocuğu kaçıran hırsızı alt etmek için yaptığı şaşırtıcı eylem nedir?",
+    "question_en": "In Kambei's introduction scene, what surprising act does he do to rescue a kidnapped child?",
+    "options_tr": [
+      "Atla nehre atlar",
+      "Köyü ateşe verir",
+      "Bambu kılıçla düello yapar",
+      "Başını kazıtıp keşiş kılığına girer"
+    ],
+    "options_en": [
+      "He jumps into a river on horseback",
+      "He sets the village on fire",
+      "He duels with a bamboo sword",
+      "He shaves his head and disguises himself as a monk"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kambei saçını kazıtarak bir keşiş kılığına girer ve hırsızı gafil avlar.",
+    "explanation_en": "Kambei shaves his head to pose as a monk and rescue the child.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q12",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Samurayların en genci ve Kambei'nin çırağı olan Katsushirō Okamoto'yu kim oynamıştır?",
+    "question_en": "Who played Katsushirō Okamoto, the youngest samurai and Kambei's disciple?",
+    "options_tr": [
+      "Seiji Miyaguchi",
+      "Yoshio Inaba",
+      "Isao Kimura",
+      "Toshirō Mifune"
+    ],
+    "options_en": [
+      "Seiji Miyaguchi",
+      "Yoshio Inaba",
+      "Isao Kimura",
+      "Toshirō Mifune"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Katsushirō Okamoto'yu Isao Kimura canlandırmıştır.",
+    "explanation_en": "Isao Kimura portrayed Katsushirō Okamoto.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q13",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ciddi ve son derece yetenekli kılıç ustası Kyūzō karakterini canlandıran ve Mainichi Film Ödülü kazanan oyuncu kimdir?",
+    "question_en": "Who played the serious and skilled swordsman Kyūzō, winning a Mainichi Film Award?",
+    "options_tr": [
+      "Seiji Miyaguchi",
+      "Daisuke Katō",
+      "Takashi Shimura",
+      "Minoru Chiaki"
+    ],
+    "options_en": [
+      "Seiji Miyaguchi",
+      "Daisuke Katō",
+      "Takashi Shimura",
+      "Minoru Chiaki"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kyūzō rolünü Seiji Miyaguchi oynamış ve En İyi Yardımcı Erkek Oyuncu ödülü kazanmıştır.",
+    "explanation_en": "Seiji Miyaguchi played Kyūzō.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q14",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Köyde geçen yağmur altındaki final savaşı sinema tarihinin neden en çok taklit edilen aksiyon sahnelerinden biridir?",
+    "question_en": "Why is the rain-soaked final battle in the village one of the most imitated action sequences in cinema?",
+    "options_tr": [
+      "Tamamen CGI ile yapıldığı için",
+      "Hiç kılıç kullanılmadığı için",
+      "Sadece tek bir kamerayla sessiz çekildiği için",
+      "Çoklu kamera kullanımı, ağır çekim ve kaotik gerçekçiliğiyle modern aksiyon sinemasının temelini atmıştır"
+    ],
+    "options_en": [
+      "Because it used early CGI",
+      "Because no swords were used",
+      "Because it was shot silently with one camera",
+      "Its multi-camera setups, slow motion, and chaotic realism pioneered modern action filmmaking"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kurosawa'nın yağmur altındaki final savaşı çoklu kamera ve dinamik kurgu teknikleriyle sinemayı dönüştürmüştür.",
+    "explanation_en": "Kurosawa's rain battle pioneered modern action editing and multi-camera coverage.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q15",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kikuchiyo'nun yanan bir evin enkazından kurtardığı ağlayan bebeği kucağına alıp söylediği dokunaklı replik nedir?",
+    "question_en": "What poignant line does Kikuchiyo say while holding the crying baby rescued from a burning house?",
+    "options_tr": [
+      "Bu bebek benim! (This baby is me!)",
+      "Köyü kurtardık!",
+      "Ben bir samurayım!",
+      "Artık savaş bitti!"
+    ],
+    "options_en": [
+      "This baby is me!",
+      "We saved the village!",
+      "I am a samurai!",
+      "The war is over!"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kikuchiyo bebeği kucağına alıp ağlayarak kendi yetim geçmişini hatırlar: 'This baby is me!'",
+    "explanation_en": "Kikuchiyo breaks down crying, saying 'This baby is me!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q16",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yedi Samuray'dan Kambei'nin eski dostu ve yardımcısı Shichirōji'yi kim oynamıştır?",
+    "question_en": "Who played Shichirōji, Kambei's old friend and former lieutenant?",
+    "options_tr": [
+      "Minoru Chiaki",
+      "Daisuke Katō",
+      "Seiji Miyaguchi",
+      "Yoshio Inaba"
+    ],
+    "options_en": [
+      "Minoru Chiaki",
+      "Daisuke Katō",
+      "Seiji Miyaguchi",
+      "Yoshio Inaba"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Shichirōji rolünü Daisuke Katō canlandırmıştır.",
+    "explanation_en": "Daisuke Katō played Shichirōji.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q17",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kambei'nin sağ kolu Gorōbei Katayama'yı kim canlandırmıştır?",
+    "question_en": "Who portrayed Gorōbei Katayama, Kambei's second-in-command?",
+    "options_tr": [
+      "Minoru Chiaki",
+      "Yoshio Inaba",
+      "Isao Kimura",
+      "Daisuke Katō"
+    ],
+    "options_en": [
+      "Minoru Chiaki",
+      "Yoshio Inaba",
+      "Isao Kimura",
+      "Daisuke Katō"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gorōbei Katayama rolünü Yoshio Inaba oynamıştır.",
+    "explanation_en": "Yoshio Inaba played Gorōbei Katayama.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q18",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Odun keserken neşeli tavırlarıyla öne çıkan, daha az yetenekli ama sevecen samuray Heihachi Hayashida'yı kim oynamıştır?",
+    "question_en": "Who played Heihachi Hayashida, the amiable though less-skilled fighter?",
+    "options_tr": [
+      "Toshirō Mifune",
+      "Minoru Chiaki",
+      "Seiji Miyaguchi",
+      "Takashi Shimura"
+    ],
+    "options_en": [
+      "Toshirō Mifune",
+      "Minoru Chiaki",
+      "Seiji Miyaguchi",
+      "Takashi Shimura"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Heihachi Hayashida'yı Minoru Chiaki canlandırmıştır.",
+    "explanation_en": "Minoru Chiaki portrayed Heihachi Hayashida.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q19",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Kyūzō'nun (Seiji Miyaguchi) ilk tanıtıldığı ve gerçek bir kılıçla rakibini alt ettiği sahnede öncesinde ne ile düello yapılır?",
+    "question_en": "In Kyūzō's introductory duel, what kind of swords do the two fighters initially use before switching to real steel?",
+    "options_tr": [
+      "Tahta kılıçlar (bokken)",
+      "Mızraklar",
+      "Bambu kılıçlar",
+      "Hançerler"
+    ],
+    "options_en": [
+      "Wooden swords (bokken)",
+      "Spears",
+      "Bamboo swords",
+      "Daggers"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kyūzō ve rakibi önce tahta kılıçlarla dövüşür; rakibi sonucu kabul etmeyince gerçek kılıçlara geçilir.",
+    "explanation_en": "They initially duel with wooden swords before switching to real blades.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q20",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kurosawa ve ekibi senaryoyu yazmak için nereye kapanmıştır?",
+    "question_en": "Where did Kurosawa, Hashimoto, and Oguni stay for over six weeks to write the screenplay?",
+    "options_tr": [
+      "Osaka'daki bir kaleye",
+      "Tokyo'daki Toho stüdyolarına",
+      "Atami'deki bir ryokan hanına",
+      "Kyoto'daki bir tapınağa"
+    ],
+    "options_en": [
+      "A castle in Osaka",
+      "Toho Studios in Tokyo",
+      "A ryokan inn in Atami",
+      "A temple in Kyoto"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Üç senarist Atami'deki bir ryokan hanında 6 haftadan uzun süre çalışarak senaryoyu yazmıştır.",
+    "explanation_en": "They stayed at a ryokan inn in Atami to write the script.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q21",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Başlangıçta 6 samuray planlayan senaristler, karakterlerin çok ciddi kaldığını düşünüp kimi eklemeye karar vermiştir?",
+    "question_en": "Originally developing six samurai, which character did the screenwriters add because the others seemed too serious?",
+    "options_tr": [
+      "Kikuchiyo",
+      "Kambei",
+      "Katsushirō",
+      "Kyūzō"
+    ],
+    "options_en": [
+      "Kikuchiyo",
+      "Kambei",
+      "Katsushirō",
+      "Kyūzō"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Diğer altı samurayın fazla ciddi kalacağı düşünülerek eğlenceli ve fevri Kikuchiyo karakteri eklenmiştir.",
+    "explanation_en": "They added Kikuchiyo because the other six samurai were considered too serious.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q22",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yedi Samuray'ın çekimleri Japonya'nın hangi bölgelerinde yapılmıştır?",
+    "question_en": "In which regions of Japan was Seven Samurai filmed?",
+    "options_tr": [
+      "Shizuoka ve Kanagawa",
+      "Nagasaki ve Hiroşima",
+      "Nara ve Wakayama",
+      "Hokkaido ve Okinawa"
+    ],
+    "options_en": [
+      "Shizuoka and Kanagawa",
+      "Nagasaki and Hiroshima",
+      "Nara and Wakayama",
+      "Hokkaido and Okinawa"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Çekimler Shizuoka ve Kanagawa bölgelerinde gerçekleştirilmiştir.",
+    "explanation_en": "Filming took place in Shizuoka and Kanagawa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q23",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Film, 1954 yılında Japonya gişesinde yaklaşık ne kadar hasılat elde etmiştir?",
+    "question_en": "Approximately how much did Seven Samurai gross in Japan in 1954?",
+    "options_tr": [
+      "50 milyon Yen",
+      "1 milyar Yen",
+      "10 milyon Yen",
+      "290 milyon Yen (yılın en çok hasılat yapan filmi)"
+    ],
+    "options_en": [
+      "¥50 million",
+      "¥1 billion",
+      "¥10 million",
+      "¥290 million (highest-grossing film of the year)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "290 milyon Yen ile 1954'te Japonya'nın en çok izlenen filmi olmuş ancak yüksek bütçesi nedeniyle kârı sınırlı kalmıştır.",
+    "explanation_en": "It grossed ¥290 million in Japan, making it the year's top-grossing film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q24",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Film, 29. Akademi Ödülleri'nde (Oscar) hangi iki dalda aday gösterilmiştir?",
+    "question_en": "In which two categories was Seven Samurai nominated at the 29th Academy Awards?",
+    "options_tr": [
+      "En İyi Film ve En İyi Yönetmen",
+      "En İyi Yabancı Film ve En İyi Müzik",
+      "En İyi Sanat Yönetimi ve En İyi Kostüm Tasarımı (Siyah-Beyaz)",
+      "En İyi Özgün Senaryo ve En İyi Kurgu"
+    ],
+    "options_en": [
+      "Best Picture and Best Director",
+      "Best Foreign Language Film and Best Score",
+      "Best Art Direction and Best Costume Design (Black-and-White)",
+      "Best Original Screenplay and Best Film Editing"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Takashi Matsuyama (Sanat Yönetimi) ve Kōhei Ezaki (Kostüm Tasarımı) Oscar'a aday gösterilmiştir.",
+    "explanation_en": "It was nominated for Best Art Direction and Best Costume Design (Black-and-White).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q25",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda hayatta kalan samuray sayısı kaçtır?",
+    "question_en": "How many of the seven samurai survive at the end of the film?",
+    "options_tr": [
+      "3 (Kambei, Shichirōji ve Katsushirō)",
+      "5",
+      "7",
+      "1"
+    ],
+    "options_en": [
+      "3 (Kambei, Shichirōji, and Katsushirō)",
+      "5",
+      "7",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Savaşın sonunda yalnızca Kambei, Shichirōji ve genç Katsushirō hayatta kalır.",
+    "explanation_en": "Only three samurai—Kambei, Shichirōji, and Katsushirō—survive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q26",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Finalde köylüler tarlalarına dönüp şarkı söyleyerek pirinç ekerken Kambei'nin söylediği ünlü kapanış sözü nedir?",
+    "question_en": "What famous closing line does Kambei say as the surviving samurai watch the villagers plant rice?",
+    "options_tr": [
+      "Artık kılıçlarımızı bırakabiliriz.",
+      "Gelecek hasatta yine görüşeceğiz.",
+      "Köyü sonsuza dek koruduk.",
+      "Yine kaybettik. Kazananlar o çiftçiler, biz değil."
+    ],
+    "options_en": [
+      "Now we can lay down our swords.",
+      "We will meet again at the next harvest.",
+      "We protected the village forever.",
+      "So. Again we are defeated. The winners are those farmers. Not us."
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kambei, samurayların geçiciliğini ve toprağa bağlı köylülerin kalıcılığını vurgulayarak 'Yine kaybettik, kazananlar çiftçiler' der.",
+    "explanation_en": "Kambei remarks that they have lost again and that the farmers are the true winners.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q27",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Pixar animasyon filmi 'Bir Böceğin Yaşamı' (A Bug's Life) neden sıklıkla Yedi Samuray'ın resmi olmayan uyarlaması olarak anılır?",
+    "question_en": "Why is Pixar's A Bug's Life often cited as an unofficial adaptation of Seven Samurai?",
+    "options_tr": [
+      "İkisi de Japonya'da geçtiği için",
+      "Aynı müzikleri kullandıkları için",
+      "Toshirō Mifune seslendirme yaptığı için",
+      "Karıncaların çekirgelere karşı köyü savunmak için savaşçı böcekler kiralaması birebir aynı örgüyü izler"
+    ],
+    "options_en": [
+      "Both are set in Japan",
+      "They use the same musical score",
+      "Toshirō Mifune voiced a character",
+      "Its plot about ants hiring warrior bugs to defend their colony from grasshoppers mirrors Seven Samurai"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "A Bug's Life ve Battle Beyond the Stars, Yedi Samuray'ın resmi olmayan popüler uyarlamaları arasındadır.",
+    "explanation_en": "A Bug's Life is widely cited as an unofficial copy of Seven Samurai's plot.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q28",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Star Wars evrenindeki hangi canlı aksiyon dizisi 'Chapter 4: Sanctuary' bölümüyle doğrudan Yedi Samuray'a saygı duruşunda bulunmuştur?",
+    "question_en": "Which Star Wars live-action series paid direct homage to Seven Samurai in its episode 'Chapter 4: Sanctuary'?",
+    "options_tr": [
+      "Obi-Wan Kenobi",
+      "Andor",
+      "The Mandalorian",
+      "Ahsoka"
+    ],
+    "options_en": [
+      "Obi-Wan Kenobi",
+      "Andor",
+      "The Mandalorian",
+      "Ahsoka"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "The Mandalorian'ın 4. bölümü 'Sanctuary', köy savunması kurgusuyla Yedi Samuray uyarlamasıdır.",
+    "explanation_en": "The Mandalorian episode 'Chapter 4: Sanctuary' is a direct homage to Seven Samurai.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q29",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yedi Samuray hangi tarihsel dönemde geçmektedir?",
+    "question_en": "In which historical era of Japan is Seven Samurai set?",
+    "options_tr": [
+      "12. yüzyıl Kamakura dönemi",
+      "16. yüzyıl Sengoku (Savaşan Devletler) dönemi",
+      "20. yüzyıl İkinci Dünya Savaşı",
+      "19. yüzyıl Meiji Restorasyonu"
+    ],
+    "options_en": [
+      "12th-century Kamakura period",
+      "The 16th-century Sengoku period",
+      "World War II (20th century)",
+      "19th-century Meiji Restoration"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film 1586 yılında, Sengoku döneminin sonlarında geçer.",
+    "explanation_en": "The film is set in 16th-century Japan during the Sengoku period.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q30",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "9. BAFTA Ödülleri'nde Yedi Samuray hangi oyunculuk dalında iki birden adaylık elde etmiştir?",
+    "question_en": "At the 9th BAFTA Awards, which acting category saw two Seven Samurai stars nominated simultaneously?",
+    "options_tr": [
+      "En İyi Yabancı Erkek Oyuncu (Toshirō Mifune ve Takashi Shimura)",
+      "En İyi Çocuk Oyuncu",
+      "En İyi Yardımcı Kadın Oyuncu",
+      "En İyi Çıkış Yapan Oyuncu"
+    ],
+    "options_en": [
+      "Best Foreign Actor (Toshirō Mifune and Takashi Shimura)",
+      "Best Child Actor",
+      "Best Supporting Actress",
+      "Most Promising Newcomer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hem Toshirō Mifune hem de Takashi Shimura BAFTA'da En İyi Yabancı Erkek Oyuncu adayı olmuştur.",
+    "explanation_en": "Both Toshirō Mifune and Takashi Shimura were nominated for BAFTA Best Foreign Actor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q31",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kurosawa, Hashimoto ve Oguni senaryo yazımında nasıl bir yöntem izlemiştir?",
+    "question_en": "What collaborative method did Kurosawa, Hashimoto, and Oguni use while writing the screenplay?",
+    "options_tr": [
+      "Üçü de aynı sahneyi ayrı ayrı yazıp birbirine sunar, en iyi fikirleri birleştirir; son onayı Oguni verirdi",
+      "Eski bir tiyatro oyununu doğrudan kopyaladılar",
+      "Çekimler sırasında doğaçlama yaparlardı",
+      "Sadece Kurosawa yazar, diğerleri düzeltirdi"
+    ],
+    "options_en": [
+      "Each wrote the same scene independently, compiled the best ideas, and Oguni had the final say",
+      "They copied an old stage play verbatim",
+      "They improvised everything on set",
+      "Only Kurosawa wrote while others edited"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Üç yazar aynı sahneyi ayrı ayrı yazar, Oguni beğenmezse hepsi yeniden yazardı.",
+    "explanation_en": "Each wrote the same scene separately, and Oguni decided when a script was ready.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q32",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kurosawa, kendi rolü ile Hashimoto'nun rolünü 'teknik' senaristler olarak tanımlarken Hideo Oguni'yi nasıl nitelendirmiştir?",
+    "question_en": "While Kurosawa described himself and Hashimoto as 'technical' screenwriters, how did he describe Hideo Oguni?",
+    "options_tr": [
+      "Aksiyon yönetmeni",
+      "Tarih danışmanı",
+      "Diyalog editörü",
+      "Hümanist 'ruh' (soul)"
+    ],
+    "options_en": [
+      "The action director",
+      "The historical advisor",
+      "The dialogue editor",
+      "The humanist 'soul'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kurosawa, Oguni'yi ekibin hümanist 'ruhu' olarak tanımlamıştır.",
+    "explanation_en": "Kurosawa described Oguni as the humanist 'soul' of the writing team.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q33",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Senaryo yazımı sırasında uzun süre tatami hasırlarında oturan Kurosawa hangi sağlık sorunlarını yaşamıştır?",
+    "question_en": "What health issues did Kurosawa suffer during the prolonged writing sessions sitting on tatami mats?",
+    "options_tr": [
+      "Göz enfeksiyonu",
+      "Ses kaybı",
+      "Sırt ağrısı ve bağırsak kurdu (roundworms)",
+      "El kırığı"
+    ],
+    "options_en": [
+      "Eye infection",
+      "Loss of voice",
+      "Back pain and roundworms",
+      "Broken hand"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kurosawa uzun süre tatamide oturmaktan sırt ağrısı çekmiş ve bağırsak kurdu hastalığına yakalanmıştır.",
+    "explanation_en": "Kurosawa suffered from back pain and became sick with roundworms.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q34",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kurosawa, çekimlerden önce köylüleri oynayan oyuncuların birbirine gerçek bir köy halkı gibi alışması için ne yapmıştır?",
+    "question_en": "What did Kurosawa do before filming to ensure the actors playing villagers felt like a real community?",
+    "options_tr": [
+      "Onları 6 ay boyunca konuşturmadı",
+      "Her birine ayrı otel odası verdi",
+      "Sadece profesyonel dansçıları seçti",
+      "Köy sakinleri için soy ağaçları oluşturdu ve oyuncuların çekim boyunca gerçek aileler gibi birlikte yaşamasını istedi"
+    ],
+    "options_en": [
+      "He forbade them from speaking for 6 months",
+      "He gave each actor a private hotel suite",
+      "He hired only professional dancers",
+      "He created family trees for the villagers and had the actors live together as real families"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kurosawa her köylü için soy ağacı çıkarmış ve oyuncuların gerçek aileler gibi yaşamasını istemiştir.",
+    "explanation_en": "Kurosawa created family trees for the villagers and instructed the actors to live together like real families.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q35",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film 1956'da ABD'de hangi dağıtımcı şirket tarafından ve kısaltılmış kurguyla vizyona sokulmuştur?",
+    "question_en": "Which company distributed a recut version of Seven Samurai in the United States in November 1956?",
+    "options_tr": [
+      "United Artists",
+      "Paramount Pictures",
+      "Columbia Pictures",
+      "Warner Bros."
+    ],
+    "options_en": [
+      "United Artists",
+      "Paramount Pictures",
+      "Columbia Pictures",
+      "Warner Bros."
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Columbia Pictures, filmi ABD'de kısaltılmış olarak Kasım 1956'da dağıtmıştır.",
+    "explanation_en": "Columbia Pictures distributed the recut version in the US in November 1956.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q36",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1956'da New York Times eleştirmeni Bosley Crowther filmi hangi türe benzeterek incelemiştir?",
+    "question_en": "In 1956, New York Times critic Bosley Crowther compared Seven Samurai to which American genre?",
+    "options_tr": [
+      "Müzikal",
+      "Bilim kurgu",
+      "Kara film (Film noir)",
+      "Western (Kovboy filmleri)"
+    ],
+    "options_en": [
+      "Musicals",
+      "Science fiction",
+      "Film noir",
+      "Westerns"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Crowther, 'Eastern Western' başlıklı yazısında filmi Amerikan Western filmleriyle kıyaslamıştır.",
+    "explanation_en": "Crowther famously compared the film to American Westerns.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q37",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Hangi ünlü bilim kurgu filmi 1980'de Roger Corman tarafından 'Uzaydaki Muhteşem Yedili' fikriyle üretilmiştir?",
+    "question_en": "Which 1980 sci-fi film produced by Roger Corman was conceived as 'The Magnificent Seven in outer space'?",
+    "options_tr": [
+      "Dune",
+      "Flash Gordon",
+      "Star Crash",
+      "Battle Beyond the Stars"
+    ],
+    "options_en": [
+      "Dune",
+      "Flash Gordon",
+      "Star Crash",
+      "Battle Beyond the Stars"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "1980 yapımı Battle Beyond the Stars, uzayda geçen bir Yedi Samuray/Muhteşem Yedili uyarlamasıdır.",
+    "explanation_en": "Battle Beyond the Stars (1980) was conceived as a sci-fi Magnificent Seven.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q38",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film tarihçisi Donald Richie'ye göre Yedi Samuray'daki samuray kahramanlığı nasıl tanımlanır?",
+    "question_en": "According to film historian Donald Richie, how is the heroism of the samurai framed in the film?",
+    "options_tr": [
+      "Tamamen bencil ve acımasız",
+      "Kendi zararlarına bile olsa başkalarına karşı stoacı ve cömert bir kahramanlık",
+      "Sadece para ve şöhret odaklı",
+      "Yalnızca dini fanatizme dayalı"
+    ],
+    "options_en": [
+      "Completely selfish and ruthless",
+      "Stoic and generous to others, even to the samurai's own detriment",
+      "Purely driven by money and fame",
+      "Based solely on religious fanaticism"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Richie, samurayların kendi aleyhlerine olsa bile stoacı ve cömert bir kahramanlık sergilediğini belirtir.",
+    "explanation_en": "Richie frames their heroism as stoic and generous even to their own detriment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q39",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film eleştirmeni Peter Bradshaw 2021 tarihli 5 yıldızlı incelemesinde samurayların köylülere hangi öğretiyi aşıladığını vurgulamıştır?",
+    "question_en": "In his 2021 five-star review, what teaching did critic Peter Bradshaw note the samurai pass on to the peasants?",
+    "options_tr": [
+      "Batı şövalye kodu",
+      "Kapitalist ticaret kuralları",
+      "Tehlikeyi kabullenmeye dayalı Zen Budist öğretiler",
+      "Modern askeri taktikler"
+    ],
+    "options_en": [
+      "Western chivalry",
+      "Capitalist trade rules",
+      "Zen Buddhist teachings of an acceptance of danger",
+      "Modern military tactics"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bradshaw, samurayların köylülere tehlikeyi kabullenmeye dair Zen Budist öğretiler verdiğini yazar.",
+    "explanation_en": "Bradshaw noted the samurai instruct the peasants in Zen Buddhist teachings of accepting danger.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q40",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "İngiliz Film Enstitüsü'nün (BFI) 1982, 1992 ve sonraki 'Tüm Zamanların En İyi Filmleri' anketlerinde yer alan film, 1954'te Kinema Junpo listesinde kaçıncı sırada yer almıştı?",
+    "question_en": "Ranked high in BFI's Sight & Sound polls, where did Seven Samurai place on Japan's 1954 Kinema Junpo Best Ten list?",
+    "options_tr": [
+      "Onuncu (10.)",
+      "Üçüncü (3.)",
+      "Listeye giremedi",
+      "Birinci (1.)"
+    ],
+    "options_en": [
+      "Tenth (10th)",
+      "Third (3rd)",
+      "It did not chart",
+      "First (1st)"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 1954 Kinema Junpo En İyi On listesinde 3. sırada yer almıştır.",
+    "explanation_en": "It placed third on the 1954 Kinema Junpo Best Ten list.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q41",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yedi Samuray'ın samuraylar grubunda Kikuchiyo aslında samuray kılıcını ve soy ağacını nereden bulmuştur?",
+    "question_en": "Where did Kikuchiyo obtain the samurai family scroll he uses to prove his supposed noble birth?",
+    "options_tr": [
+      "Babası ona miras bırakmıştır",
+      "Ölü bir samuraydan veya savaş alanından çalmıştır (aslında kendisinden yaşça küçük birinin belgesidir)",
+      "Köy muhtarı yazmıştır",
+      "Kambei ona hediye etmiştir"
+    ],
+    "options_en": [
+      "His father left it to him",
+      "He stole it; the birth date on the scroll actually makes him a teenager",
+      "The village elder forged it",
+      "Kambei gave it to him"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kikuchiyo'nun gösterdiği soy belgesine göre 13 yaşında olması gerekir; bu da belgenin çalıntı olduğunu ele verir.",
+    "explanation_en": "The stolen scroll humorously lists an age much younger than Kikuchiyo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q42",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2024 yılında Janus Films ve BFI tarafından filmin hangi formatta yeni restorasyonu gösterime sunulmuştur?",
+    "question_en": "In 2024, in what format did Janus Films and BFI release a new restoration of Seven Samurai?",
+    "options_tr": [
+      "3D dönüşüm",
+      "4K restorasyon",
+      "Sessiz versiyon",
+      "Renklendirilmiş versiyon"
+    ],
+    "options_en": [
+      "3D conversion",
+      "4K restoration",
+      "Silent version",
+      "Colorized version"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film 2024 yılında 4K olarak restore edilip yeniden gösterime girmiştir.",
+    "explanation_en": "A new 4K restoration was released in 2024.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q43",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yönetmen Wes Anderson, 2018 yapımı hangi animasyon filminin müziklerinde Yedi Samuray'dan parçalara yer vermiştir?",
+    "question_en": "Which 2018 Wes Anderson animated film included music from Kurosawa's Seven Samurai on its soundtrack?",
+    "options_tr": [
+      "Köpek Adası (Isle of Dogs)",
+      "The Grand Budapest Hotel",
+      "Fantastic Mr. Fox",
+      "Asteroid City"
+    ],
+    "options_en": [
+      "Isle of Dogs",
+      "The Grand Budapest Hotel",
+      "Fantastic Mr. Fox",
+      "Asteroid City"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Wes Anderson'ın Isle of Dogs filminde Yedi Samuray'ın müzikleri kullanılmıştır.",
+    "explanation_en": "Wes Anderson's Isle of Dogs included music from Seven Samurai.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q44",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2022 tarihli hangi açık dünya samuray video oyunu, geliştiricileri tarafından doğrudan Yedi Samuray'dan esinlenildiği belirtilen yapımlardandır?",
+    "question_en": "Which acclaimed samurai video game was noted for being heavily inspired by Akira Kurosawa's Seven Samurai?",
+    "options_tr": [
+      "God of War",
+      "The Witcher 3",
+      "Elden Ring",
+      "Ghost of Tsushima"
+    ],
+    "options_en": [
+      "God of War",
+      "The Witcher 3",
+      "Elden Ring",
+      "Ghost of Tsushima"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ghost of Tsushima'nın yaratıcıları Kurosawa'nın Yedi Samuray filminden büyük ilham almıştır.",
+    "explanation_en": "Ghost of Tsushima drew direct inspiration from Kurosawa's Seven Samurai.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q45",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kurosawa'nın senaryo yazımında her bir samuray karakteri için hangi ayrıntılara kadar not aldığı bilinmektedir?",
+    "question_en": "What level of detail did Kurosawa note for each individual samurai during pre-production?",
+    "options_tr": [
+      "Yalnızca ölüm sahnelerini",
+      "Sadece atlarının renklerini",
+      "Sadece kılıçlarının uzunluklarını",
+      "Konuşma tarzlarından ayakkabılarını nasıl bağladıklarına kadar"
+    ],
+    "options_en": [
+      "Only their death scenes",
+      "Only the color of their horses",
+      "Only the length of their swords",
+      "From how they talked to how they tied their shoes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kurosawa her samurayın konuşma biçiminden ayakkabı bağlama stiline kadar her detayı not etmiştir.",
+    "explanation_en": "Kurosawa made detailed notes on each samurai, including how they talked and tied their shoes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q46",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yedi Samuray'ın jidaigeki türüne ait olması ne anlama gelir?",
+    "question_en": "What does the Japanese film genre 'jidaigeki'—to which Seven Samurai belongs—mean?",
+    "options_tr": [
+      "Belgesel sinema",
+      "Modern şehir komedisi",
+      "Tarihi dönem draması (genellikle Edo öncesi/Edo dönemi samuray hikayeleri)",
+      "Bilim kurgu animasyonu"
+    ],
+    "options_en": [
+      "Documentary cinema",
+      "Modern urban comedy",
+      "Period drama (historical Japanese costume drama)",
+      "Sci-fi animation"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jidaigeki, Japon sinemasında tarihi dönem dramalarını ifade eden türdür.",
+    "explanation_en": "Jidaigeki refers to Japanese historical period dramas.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q47",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Shino adlı genç köy kızı ile hangi samuray arasında yasak ve trajik bir aşk yaşanır?",
+    "question_en": "Which samurai shares a forbidden romance with the village girl Shino?",
+    "options_tr": [
+      "Kambei",
+      "Katsushirō",
+      "Kyūzō",
+      "Kikuchiyo"
+    ],
+    "options_en": [
+      "Kambei",
+      "Katsushirō",
+      "Kyūzō",
+      "Kikuchiyo"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Genç samuray adayı Katsushirō ile köylü kızı Shino arasında sınıf farkı nedeniyle imkansız bir aşk doğar.",
+    "explanation_en": "Katsushirō and the peasant girl Shino share a romance across class lines.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q48",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1954 yapımı Yedi Samuray, ABD'de ilk kez vizyona girdiğinde yaklaşık kaç dolar hasılat yapabilmiştir?",
+    "question_en": "Approximately how much did Seven Samurai gross in the United States during its 1956–1957 theatrical run?",
+    "options_tr": [
+      "50 milyon dolar",
+      "1 milyon dolar",
+      "145.800 dolar",
+      "10 milyon dolar"
+    ],
+    "options_en": [
+      "$50 million",
+      "$1 million",
+      "$145,800",
+      "$10 million"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film 1956-1957 ABD gösteriminde 145.800 dolar hasılat elde etmiştir.",
+    "explanation_en": "It grossed $145,800 in the US in 1956–1957.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q49",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Eleştirmen Joan Mellen, Yedi Samuray'ın final sahnesini nasıl yorumlamıştır?",
+    "question_en": "How did Professor Joan Mellen interpret the final scene of Seven Samurai?",
+    "options_tr": [
+      "Tamamen mutlu bir zafer kutlaması",
+      "Devam filmi için bir ipucu",
+      "Çağdaş Japon toplumunun ahlaki çöküşüne yakılan bir ağıt (elegy)",
+      "Teknik bir kurgu hatası"
+    ],
+    "options_en": [
+      "A purely happy victory celebration",
+      "A teaser for a sequel",
+      "An elegy for the moral decline of contemporary Japanese society",
+      "A technical editing error"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mellen, finali çağdaş Japon toplumunun ahlaki çöküşüne bir ağıt olarak okumuştur.",
+    "explanation_en": "Mellen read the ending as an elegy for the moral decline of contemporary Japanese society.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_024_q50",
+    "showId": "movie_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "George Lucas, hangi filminin en sevdiği Akira Kurosawa filmi olduğunu açıklamıştır?",
+    "question_en": "Which director is noted for calling Seven Samurai his favorite Akira Kurosawa film of all time?",
+    "options_tr": [
+      "George Lucas",
+      "Michael Bay",
+      "James Cameron",
+      "Ridley Scott"
+    ],
+    "options_en": [
+      "George Lucas",
+      "Michael Bay",
+      "James Cameron",
+      "Ridley Scott"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Star Wars'un yaratıcısı George Lucas, Yedi Samuray'ı en sevdiği Kurosawa filmi olarak anmıştır.",
+    "explanation_en": "George Lucas cited Seven Samurai as his favorite Kurosawa film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

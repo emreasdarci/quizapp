@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_008_q01",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1957 yapımı bu mahkeme dramasında 8 Numaralı Jüri üyesini canlandıran ünlü aktör kimdir?",
+    "question_en": "Which famous actor portrays Juror #8 in this 1957 courtroom drama?",
+    "options_tr": [
+      "Henry Fonda",
+      "Gregory Peck",
+      "James Stewart",
+      "Humphrey Bogart"
+    ],
+    "options_en": [
+      "Henry Fonda",
+      "Gregory Peck",
+      "James Stewart",
+      "Humphrey Bogart"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Henry Fonda, filmde hem 8 Numaralı Jüri üyesini canlandırmış hem de filmin ortak yapımcılığını üstlenmiştir.",
+    "explanation_en": "Henry Fonda both portrayed Juror #8 and co-produced the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q02",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jüri üyelerinin karar vermek üzere toplandığı davada 18 yaşındaki sanık neyle suçlanmaktadır?",
+    "question_en": "What crime is the 18-year-old defendant accused of in the trial the jury is deliberating?",
+    "options_tr": [
+      "Banka soygunu",
+      "Babasını bıçaklayarak öldürmek",
+      "Bir polis memurunu vurmak",
+      "Kundakçılık"
+    ],
+    "options_en": [
+      "Bank robbery",
+      "Stabbing his father to death",
+      "Shooting a police officer",
+      "Arson"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Genç sanık, babasını sustalı bir bıçakla göğsünden bıçaklayarak öldürmekle suçlanmaktadır.",
+    "explanation_en": "The young defendant is accused of murdering his father by stabbing him in the chest with a switchblade.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q03",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jüri odasında yapılan ilk oylamanın sonucu nasıl çıkar?",
+    "question_en": "What is the result of the very first vote taken in the jury room?",
+    "options_tr": [
+      "10 Suçlu, 2 Suçsuz",
+      "12 Suçlu",
+      "11 Suçlu, 1 Suçsuz",
+      "9 Suçlu, 3 Suçsuz"
+    ],
+    "options_en": [
+      "10 Guilty, 2 Not Guilty",
+      "12 Guilty",
+      "11 Guilty, 1 Not Guilty",
+      "9 Guilty, 3 Not Guilty"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İlk oylamada yalnızca 8 Numaralı Jüri üyesi 'Suçsuz' oyu verir ve tartışmayı başlatır.",
+    "explanation_en": "In the initial vote, only Juror #8 votes 'Not Guilty,' initiating the deliberation.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q04",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sanık oybirliğiyle suçlu bulunursa alacağı zorunlu ceza nedir?",
+    "question_en": "What is the mandatory sentence if the defendant is unanimously found guilty?",
+    "options_tr": [
+      "25 yıl hapis",
+      "Şartlı tahliyeli müebbet",
+      "Sürgün",
+      "İdam cezası"
+    ],
+    "options_en": [
+      "25 years in prison",
+      "Life imprisonment with parole",
+      "Exile",
+      "The death sentence"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hakim, birinci derece cinayet hükmünün zorunlu olarak idam cezası gerektirdiğini jüriye hatırlatır.",
+    "explanation_en": "The judge reminds the jury that a guilty verdict for first-degree murder carries a mandatory death sentence.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q05",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin neredeyse tamamı hangi mekanda geçmektedir?",
+    "question_en": "In what location does almost the entire film take place?",
+    "options_tr": [
+      "Bir adliye binasının jüri odasında",
+      "Bir hapishane hücresinde",
+      "Bir tren vagonunda",
+      "Bir polis karakolunda"
+    ],
+    "options_en": [
+      "A courthouse jury room",
+      "A prison cell",
+      "A train car",
+      "A police station"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kısa mahkeme salonu ve adliye merdiveni sahneleri dışında filmin neredeyse tamamı tek bir jüri odasında geçer.",
+    "explanation_en": "Aside from brief scenes in the courtroom and on the courthouse steps, nearly the entire film unfolds in a single jury room.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q06",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin yönetmeni kimdir?",
+    "question_en": "Who directed the film?",
+    "options_tr": [
+      "Alfred Hitchcock",
+      "Sidney Lumet",
+      "Billy Wilder",
+      "Frank Capra"
+    ],
+    "options_en": [
+      "Alfred Hitchcock",
+      "Sidney Lumet",
+      "Billy Wilder",
+      "Frank Capra"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1957 yapımı film, usta yönetmen Sidney Lumet'in ilk uzun metrajlı sinema filmidir.",
+    "explanation_en": "The 1957 film marked the feature-length directorial debut of acclaimed filmmaker Sidney Lumet.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q07",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "8 Numaralı Jüri üyesinin, cinayet silahının 'eşi benzeri olmayan' bir bıçak olduğu iddiasını çürütmek için masaya sapladığı nesne nedir?",
+    "question_en": "What object does Juror #8 slam into the table to disprove the claim that the murder weapon was one-of-a-kind?",
+    "options_tr": [
+      "Bir cep saati",
+      "Bir tornavida",
+      "Aynısından bir sustalı bıçak",
+      "Bir kırık şişe"
+    ],
+    "options_en": [
+      "A pocket watch",
+      "A screwdriver",
+      "An identical switchblade knife",
+      "A broken bottle"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "8 Numaralı Jüri, sanığın mahallesindeki bir rehinci dükkanından aldığı birebir aynı sustalı bıçağı masaya saplar.",
+    "explanation_en": "Juror #8 slams an identical switchblade knife, purchased from a pawnshop in the boy's neighborhood, into the table.",
+    "imageAsset": "assets/images/questions/movie_008_q07.png",
+    "visualPrompt_en": "Two identical vintage switchblade knives with carved handles standing upright stuck into a wooden conference table, dramatic monochrome noir lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q08",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "7 Numaralı Jüri üyesinin oylamayı bir an önce bitirmek için acele etmesinin sebebi cebindeki hangi bilettir?",
+    "question_en": "What ticket in his pocket makes Juror #7 eager to finish the deliberation as quickly as possible?",
+    "options_tr": [
+      "Bir opera bileti",
+      "Bir tren bileti",
+      "Bir boks maçı bileti",
+      "Bir New York Yankees beyzbol maçı bileti"
+    ],
+    "options_en": [
+      "An opera ticket",
+      "A train ticket",
+      "A boxing match ticket",
+      "A New York Yankees baseball game ticket"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "7 Numaralı Jüri üyesi o akşamki Yankees maçına yetişmek istediği için tartışmayı umursamadan hızlıca karar vermek ister.",
+    "explanation_en": "Juror #7 wants to make it to that evening's Yankees game and pushes for a quick verdict without caring about the debate.",
+    "imageAsset": "assets/images/questions/movie_008_q08.png",
+    "visualPrompt_en": "A vintage 1950s baseball stadium ticket stub resting beside a baseball and a striped necktie on a wooden desk, warm retro studio lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q09",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Tartışmaların ortasında dışarıda aniden patlak verip bunaltıcı havayı bir nebze olsun serinleten doğa olayı nedir?",
+    "question_en": "What weather event suddenly breaks out outside midway through the deliberations, slightly cooling the sweltering room?",
+    "options_tr": [
+      "Şiddetli bir sağanak yağmur ve gök gürültüsü",
+      "Kar fırtınası",
+      "Dolu yağışı",
+      "Kum fırtınası"
+    ],
+    "options_en": [
+      "A heavy thunderstorm and rain",
+      "A snowstorm",
+      "A hailstorm",
+      "A dust storm"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yılın en sıcak gününde başlayan şiddetli yağmur ve fırtına, jüri odasındaki gerilimli atmosfere eşlik eder.",
+    "explanation_en": "A sudden heavy thunderstorm breaks on the hottest day of the year, accompanying the tense atmosphere in the jury room.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_008_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio sound effect of heavy rain hitting a glass window accompanied by a distant low rumble of thunder."
+  },
+  {
+    "id": "movie_008_q10",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Alt kattaki yaşlı tanığın cinayet anında bağırma sesini duyma ihtimalini zayıflatan ve evin önünden geçen gürültülü araç nedir?",
+    "question_en": "What noisy vehicle passing outside the apartment casts doubt on the elderly downstairs witness's claim that he heard a shout?",
+    "options_tr": [
+      "Bir itfaiye aracı",
+      "Yüksek hatlı bir şehir treni (El treni)",
+      "Alçaktan uçan bir uçak",
+      "Bir yük gemisi"
+    ],
+    "options_en": [
+      "A fire truck",
+      "An elevated city train (El train)",
+      "A low-flying airplane",
+      "A cargo ship"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jüri, altı vagonlu bir yüksek hat treninin pencerenin önünden yaklaşık 10 saniyede geçtiğini ve çıkardığı gürültünün içerideki sesi bastıracağını hesaplar.",
+    "explanation_en": "The jury calculates that a six-car elevated train takes about 10 seconds to pass the window and its roar would drown out any shout inside.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_008_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio sound effect of a loud elevated commuter train clattering and roaring past on steel tracks."
+  },
+  {
+    "id": "movie_008_q11",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "8 Numaralı Jüri üyesinin mesleği nedir?",
+    "question_en": "What is Juror #8's profession?",
+    "options_tr": [
+      "Avukat",
+      "Doktor",
+      "Mimar",
+      "Gazeteci"
+    ],
+    "options_en": [
+      "Lawyer",
+      "Doctor",
+      "Architect",
+      "Journalist"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "8 Numaralı Jüri üyesi bir mimardır; olay yerinin kroki ve mesafe analizlerinde de bu dikkatli bakış açısını kullanır.",
+    "explanation_en": "Juror #8 is an architect, applying his analytical eye when examining the apartment's floor plan and distances.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q12",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gizli oylamada 'Suçsuz' oyu vererek 8 Numaralı Jüri üyesine destek olan ilk kişi hangisidir?",
+    "question_en": "Who is the first juror to support Juror #8 by voting 'Not Guilty' in the secret ballot?",
+    "options_tr": [
+      "2 Numaralı Jüri",
+      "5 Numaralı Jüri",
+      "11 Numaralı Jüri",
+      "9 Numaralı Jüri"
+    ],
+    "options_en": [
+      "Juror #2",
+      "Juror #5",
+      "Juror #11",
+      "Juror #9"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yaşlı 9 Numaralı Jüri üyesi, 8 Numara'nın tek başına durma cesaretine saygı duyduğu ve daha fazla tartışmak istediği için oyunu değiştirir.",
+    "explanation_en": "The elderly Juror #9 changes his vote out of respect for Juror #8's courage to stand alone and to allow further discussion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q13",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Oylamada 'Suçlu' kararında en son direnen ve kendi oğluyla sorunlu bir geçmişi olan jüri üyesi kimdir?",
+    "question_en": "Which juror is the very last holdout for a 'Guilty' verdict and has a troubled history with his own son?",
+    "options_tr": [
+      "3 Numaralı Jüri",
+      "4 Numaralı Jüri",
+      "10 Numaralı Jüri",
+      "7 Numaralı Jüri"
+    ],
+    "options_en": [
+      "Juror #3",
+      "Juror #4",
+      "Juror #10",
+      "Juror #7"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lee J. Cobb'un canlandırdığı 3 Numaralı Jüri üyesi, kendi oğluyla yaşadığı kopuşun öfkesini sanığa yansıtır ve en son pes eden kişi olur.",
+    "explanation_en": "Portrayed by Lee J. Cobb, Juror #3 projects his anger over his estranged son onto the defendant and is the last to yield.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q14",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gecekondu mahallesinde büyüdüğü için sustalı bıçağın gerçekte nasıl kullanıldığını gösteren jüri üyesi hangisidir?",
+    "question_en": "Which juror grew up in a slum and demonstrates how a switchblade is actually used in a fight?",
+    "options_tr": [
+      "6 Numaralı Jüri",
+      "5 Numaralı Jüri",
+      "1 Numaralı Jüri",
+      "12 Numaralı Jüri"
+    ],
+    "options_en": [
+      "Juror #6",
+      "Juror #5",
+      "Juror #1",
+      "Juror #12"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "5 Numaralı Jüri üyesi, sustalı bıçak kullanmayı bilen birinin yukarıdan aşağıya değil, alttan yukarıya doğru hamle yapacağını gösterir.",
+    "explanation_en": "Juror #5 demonstrates that someone experienced with a switchblade stabs underhanded rather than downward.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q15",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jüri başkanlığını (Foreman) yürüten 1 Numaralı Jüri üyesinin asıl işi nedir?",
+    "question_en": "What is the day job of Juror #1, who serves as the jury foreman?",
+    "options_tr": [
+      "Banka memuru",
+      "Borsa simsarı",
+      "Lise Amerikan futbolu yardımcı antrenörü",
+      "Reklamcı"
+    ],
+    "options_en": [
+      "Bank clerk",
+      "Stockbroker",
+      "Assistant high school football coach",
+      "Advertising executive"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Martin Balsam'ın canlandırdığı 1 Numaralı Jüri üyesi bir lisede Amerikan futbolu yardımcı antrenörüdür.",
+    "explanation_en": "Portrayed by Martin Balsam, Juror #1 is an assistant high school football coach.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q16",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "10 Numaralı Jüri üyesi ırkçı ve önyargılı bir tirada başladığında diğer jüri üyeleri ona nasıl tepki verir?",
+    "question_en": "How do the other jurors react when Juror #10 launches into a bigoted tirade?",
+    "options_tr": [
+      "Onu odadan dışarı çıkarırlar",
+      "Hep birlikte ona bağırırlar",
+      "Hakimi odaya çağırırlar",
+      "Tek tek ayağa kalkıp ona sırtlarını dönerler"
+    ],
+    "options_en": [
+      "They escort him out of the room",
+      "They all shout back at him",
+      "They summon the judge into the room",
+      "They stand up one by one and turn their backs on him"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jüri üyeleri tek tek masadan kalkıp pencerelere doğru yürüyerek 10 Numara'ya sırtlarını döner ve onu sessizce izole ederler.",
+    "explanation_en": "The jurors rise from the table one by one and turn their backs on Juror #10, silently isolating him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q17",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sanık cinayet saatinde nerede olduğunu iddia etmiş, ancak detayları hatırlayamamıştır?",
+    "question_en": "Where did the defendant claim to be at the time of the murder, though he couldn't recall the details?",
+    "options_tr": [
+      "Sinemada",
+      "Bir arkadaşının evinde",
+      "Bir bowling salonunda",
+      "Bir parkta"
+    ],
+    "options_en": [
+      "At the movies",
+      "At a friend's house",
+      "At a bowling alley",
+      "In a park"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sanık sinemada olduğunu söyler ama polis sorgusunda izlediği filmlerin adını hatırlayamaz; 8 Numara aynı testi 4 Numara'ya uygular.",
+    "explanation_en": "The defendant claimed he was at the movies but couldn't recall the titles under police questioning; Juror #8 tests Juror #4 in the same way.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q18",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "9 Numaralı Jüri üyesi, karşı apartmandaki kadın tanığın burnunun kenarındaki izlerden yola çıkarak hangi önemli detayı fark eder?",
+    "question_en": "From the impressions on the sides of the female eyewitness's nose, what crucial detail does Juror #9 deduce?",
+    "options_tr": [
+      "Kadının koku alma duyusunun zayıf olduğunu",
+      "Kadının gözlük taktığını ve yatakta gözlüksüz cinayeti net göremeyeceğini",
+      "Kadının yakın zamanda ameliyat olduğunu",
+      "Kadının güneş gözlüğü koleksiyonu yaptığını"
+    ],
+    "options_en": [
+      "That she had a poor sense of smell",
+      "That she wore glasses and wouldn't have seen clearly from bed without them",
+      "That she had recently undergone surgery",
+      "That she collected sunglasses"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "4 Numaralı Jüri'nin burnunu ovuşturduğunu gören 9 Numara, kadın tanığın da gözlük izleri taşıdığını ve yatakta gözlüksüz net göremeyeceğini fark eder.",
+    "explanation_en": "Watching Juror #4 rub his nose, Juror #9 realizes the eyewitness had eyeglasses indentations and wouldn't have worn glasses in bed.",
+    "imageAsset": "assets/images/questions/movie_008_q18.png",
+    "visualPrompt_en": "A pair of classic 1950s horn-rimmed eyeglasses resting folded on a polished wooden table under a soft overhead lamp, monochrome film noir aesthetic, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q19",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Odanın başlangıçta çalışmayan tavan vantilatörü hangi olay üzerine aniden dönmeye başlar?",
+    "question_en": "What causes the jury room's previously non-working ceiling fan to suddenly start spinning?",
+    "options_tr": [
+      "Bir teknisyenin odaya gelmesiyle",
+      "Pencerenin tamamen açılmasıyla",
+      "Hava kararınca odanın ışıklarının açılmasıyla",
+      "7 Numara'nın vantilatöre vurmasıyla"
+    ],
+    "options_en": [
+      "A technician entering the room",
+      "Opening the window all the way",
+      "Turning on the room's lights as it gets dark",
+      "Juror #7 hitting the fan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vantilatör aslında bozuk değildir; elektrik bağlantısı tavan lambasının anahtarına bağlı olduğu için ışıklar açılınca çalışmaya başlar.",
+    "explanation_en": "The fan isn't broken; it is wired to the light switch, so it starts spinning as soon as the lights are turned on.",
+    "imageAsset": "assets/images/questions/movie_008_q19.png",
+    "visualPrompt_en": "A vintage metal ceiling fan hanging from a courthouse room ceiling next to a glowing pendant light fixture, black and white mid-century interior style, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q20",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "3 Numaralı Jüri üyesinin filmin sonunda cüzdanından çıkarıp gözyaşları içinde yırttığı şey nedir?",
+    "question_en": "What does Juror #3 pull from his wallet and tear up in tears at the end of the film?",
+    "options_tr": [
+      "Bir mahkeme celbi",
+      "Eski bir gazete kupürü",
+      "Bir iş sözleşmesi",
+      "Oğluyla birlikte çekilmiş fotoğrafı"
+    ],
+    "options_en": [
+      "A court summons",
+      "An old newspaper clipping",
+      "A business contract",
+      "A photograph of himself and his son"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "3 Numara, oğluyla çekilmiş fotoğrafı yırttıktan sonra duygusal olarak çözülür ve 'Suçsuz' diyerek oybirliğini sağlar.",
+    "explanation_en": "After tearing up the photo of him and his son, Juror #3 breaks down emotionally and finally says 'Not Guilty.'",
+    "imageAsset": "assets/images/questions/movie_008_q20.png",
+    "visualPrompt_en": "A worn leather wallet open on a wooden table next to a torn black-and-white vintage family photograph, dramatic low-key lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q21",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "8 Numaralı Jüri, felç geçirmiş yaşlı tanığın yataktan kapıya 15 saniyede ulaşamayacağını kanıtlamak için odada hangi deneyi yapar?",
+    "question_en": "What experiment does Juror #8 perform in the room to prove the stroke-afflicted elderly witness could not reach his front door in 15 seconds?",
+    "options_tr": [
+      "Dairenin krokisini adımlayıp aksayarak yürür ve kronometreyle süre tutar",
+      "Koridorda koşu yarışı yaptırır",
+      "Yaşlı tanığı odaya çağırıp yürütür",
+      "Kapıyı açıp kapatarak ses ölçümü yapar"
+    ],
+    "options_en": [
+      "He paces out the apartment layout, walks with a limp, and times it",
+      "He holds a footrace in the hallway",
+      "He brings the elderly witness into the room to walk",
+      "He opens and closes the door to measure the sound"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "8 Numara, yaşlı adamın aksayan yürüyüşünü taklit ederek mesafeyi ölçer ve bunun 15 saniyeden çok daha uzun (yaklaşık 41 saniye) sürdüğünü kanıtlar.",
+    "explanation_en": "Juror #8 recreates the old man's limping walk across the measured distance, proving it takes far longer than 15 seconds (around 41 seconds).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_008_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio sound effect of slow, uneven limping footsteps across a wooden floor paired with the steady ticking of a stopwatch."
+  },
+  {
+    "id": "movie_008_q22",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "3 Numaralı Jüri üyesi öfkeyle 8 Numara'ya doğru atılıp 'Seni öldüreceğim!' diye bağırdığında 8 Numara bunu nasıl yorumlar?",
+    "question_en": "When Juror #3 lunges at Juror #8 shouting 'I'll kill you!', how does Juror #8 turn the moment into an argument?",
+    "options_tr": [
+      "3 Numara'nın davadan alınmasını ister",
+      "İnsanların bu sözü öfkeyle sık sık söylediğini ama gerçekten kastetmediğini kanıtlar",
+      "Odayı terk etmekle tehdit eder",
+      "3 Numara'ya özür dilemesi için süre verir"
+    ],
+    "options_en": [
+      "He demands Juror #3 be removed from the case",
+      "He proves people often shout that phrase in anger without literally meaning it",
+      "He threatens to leave the room",
+      "He gives Juror #3 a time limit to apologize"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "8 Numara sakinliğini koruyarak 'Bunu gerçekten kastetmiyorsun, değil mi?' der ve sanığın da babasına aynı sözü öfkeyle söylemiş olabileceğini gösterir.",
+    "explanation_en": "Juror #8 calmly replies 'You don't really mean you'll kill me, do you?', proving the boy could have shouted the same phrase without literal intent.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_008_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voiceover in an intense dramatic male tone shouting 'Let me go! I'll kill him!' followed by scraping chair sounds."
+  },
+  {
+    "id": "movie_008_q23",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "11 Numaralı Jüri üyesinin mesleği nedir ve Amerikan demokrasisine neden bu kadar derin bir saygı duymaktadır?",
+    "question_en": "What is Juror #11's profession, and why does he hold such deep respect for American democracy?",
+    "options_tr": [
+      "Avukat; anayasa hukuku okuduğu için",
+      "Öğretmen; tarih dersi verdiği için",
+      "Avrupalı göçmen bir saatçi; baskıdan kaçıp özgürlüğü burada bulduğu için",
+      "Eski bir yargıç; uzun yıllar mahkemelerde çalıştığı için"
+    ],
+    "options_en": [
+      "Lawyer; because he studied constitutional law",
+      "Teacher; because he teaches history",
+      "A European immigrant watchmaker; because he fled oppression for freedom",
+      "A former judge; because he worked in courts for decades"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "George Voskovec'in canlandırdığı 11 Numara, Avrupalı göçmen bir saatçidir ve jüri sistemini ciddiye almayan 7 Numara'yı sertçe eleştirir.",
+    "explanation_en": "Portrayed by George Voskovec, Juror #11 is a European immigrant watchmaker who sharply rebukes Juror #7 for treating the jury system lightly.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q24",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde yalnızca iki jüri üyesinin soyadı öğrenilir; adliye merdivenlerinde birbirine isimlerini söyleyen bu iki üye hangileridir?",
+    "question_en": "Only two jurors' last names are ever revealed in the film; which two exchange names on the courthouse steps at the end?",
+    "options_tr": [
+      "1 Numara ve 3 Numara",
+      "4 Numara ve 8 Numara",
+      "5 Numara ve 6 Numara",
+      "8 Numara (Davis) ve 9 Numara (McCardle)"
+    ],
+    "options_en": [
+      "Juror #1 and Juror #3",
+      "Juror #4 and Juror #8",
+      "Juror #5 and Juror #6",
+      "Juror #8 (Davis) and Juror #9 (McCardle)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin kapanışında 8 Numara adının Davis, 9 Numara ise adının McCardle olduğunu söyleyerek el sıkışırlar.",
+    "explanation_en": "At the close of the film, Juror #8 introduces himself as Davis and Juror #9 as McCardle before they part ways.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q25",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Soğukkanlı, mantık odaklı ve film boyunca neredeyse hiç terlemeyen borsa simsarı hangi jüri üyesidir?",
+    "question_en": "Which juror is the cool, logic-driven stockbroker who famously never sweats during the heatwave?",
+    "options_tr": [
+      "4 Numaralı Jüri",
+      "2 Numaralı Jüri",
+      "12 Numaralı Jüri",
+      "10 Numaralı Jüri"
+    ],
+    "options_en": [
+      "Juror #4",
+      "Juror #2",
+      "Juror #12",
+      "Juror #10"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "E. G. Marshall'ın canlandırdığı 4 Numaralı Jüri üyesi, yalnızca mantıklı kanıtlara odaklanan ve terlemediğini söyleyen bir borsa simsarındır.",
+    "explanation_en": "Portrayed by E. G. Marshall, Juror #4 is a stockbroker who relies strictly on logic and remarks that he never sweats.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q26",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin senaryosunu kendi 1954 tarihli televizyon oyunundan uyarlayan yazar kimdir?",
+    "question_en": "Who wrote the screenplay, adapting it from his own 1954 teleplay?",
+    "options_tr": [
+      "Paddy Chayefsky",
+      "Reginald Rose",
+      "Rod Serling",
+      "Arthur Miller"
+    ],
+    "options_en": [
+      "Paddy Chayefsky",
+      "Reginald Rose",
+      "Rod Serling",
+      "Arthur Miller"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Reginald Rose, 1954'te Studio One için yazdığı televizyon oyununu 1957'de sinema senaryosuna uyarlamıştır.",
+    "explanation_en": "Reginald Rose adapted his 1954 Studio One teleplay into the 1957 feature film screenplay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q27",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3 Numaralı Jüri üyesi yaşlı 9 Numara'ya bağırıp hakaret ettiğinde, 'Bir daha ona öyle konuşursan seni yere sererim' diyerek 9 Numara'yı savunan ev boyacısı kimdir?",
+    "question_en": "Which juror—a house painter—defends the elderly Juror #9 when Juror #3 yells at him, warning he'll lay him out if he does it again?",
+    "options_tr": [
+      "2 Numaralı Jüri",
+      "5 Numaralı Jüri",
+      "6 Numaralı Jüri",
+      "11 Numaralı Jüri"
+    ],
+    "options_en": [
+      "Juror #2",
+      "Juror #5",
+      "Juror #6",
+      "Juror #11"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Edward Binns'in canlandırdığı 6 Numaralı Jüri üyesi, sakin yapısına rağmen yaşlı adama saygısızlık edilmesine sertçe karşı çıkar.",
+    "explanation_en": "Portrayed by Edward Binns, Juror #6 is a normally quiet house painter who firmly stands up to Juror #3 on Juror #9's behalf.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q28",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "7 Numaralı Jüri üyesinin filmde belirttiği mesleği nedir?",
+    "question_en": "What is Juror #7's stated occupation in the film?",
+    "options_tr": [
+      "Araba tamircisi",
+      "Sigortacı",
+      "Kurye şirketi sahibi",
+      "Marmelat satıcısı"
+    ],
+    "options_en": [
+      "Auto mechanic",
+      "Insurance agent",
+      "Messenger service owner",
+      "Marmalade salesman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jack Warden'ın canlandırdığı 7 Numaralı Jüri üyesi, esprili ve sabırsız bir marmelat satıcısıdır.",
+    "explanation_en": "Portrayed by Jack Warden, Juror #7 is a wisecracking, impatient marmalade salesman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q29",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Ürkek bir banka memuru olan 2 Numaralı Jüri üyesinin, gerginliği azaltmak için diğerlerine ikram ettiği şey nedir?",
+    "question_en": "What does the timid bank clerk Juror #2 offer to the other jurors to ease the tension?",
+    "options_tr": [
+      "Öksürük pastili",
+      "Puro",
+      "Kahve",
+      "Sakız"
+    ],
+    "options_en": [
+      "Cough drops",
+      "Cigars",
+      "Coffee",
+      "Chewing gum"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "John Fiedler'ın canlandırdığı 2 Numaralı Jüri üyesi, cebindeki kutudan diğer jüri üyelerine öksürük pastili ikram eder.",
+    "explanation_en": "Portrayed by John Fiedler, Juror #2 politely offers cough drops from a small box to his fellow jurors.",
+    "imageAsset": "assets/images/questions/movie_008_q29.png",
+    "visualPrompt_en": "A small vintage 1950s cardboard box of cough drops open on a wooden conference table beside a notepad and pencil, monochrome studio lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q30",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "12 Numaralı Jüri üyesi hangi sektörde çalışmaktadır ve toplantı sırasında sık sık neyle uğraşır?",
+    "question_en": "What industry does Juror #12 work in, and what does he frequently do during the deliberation?",
+    "options_tr": [
+      "İnşaat; bina çizer",
+      "Reklamcılık; kahvaltılık gevrek sloganları ve çizimleri yapar",
+      "Yayıncılık; kitap okur",
+      "Borsa; hisse hesaplar"
+    ],
+    "options_en": [
+      "Construction; sketches buildings",
+      "Advertising; doodles and pitches breakfast cereal slogans",
+      "Publishing; reads a book",
+      "Finance; calculates stock prices"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Robert Webber'ın canlandırdığı 12 Numara bir reklamcıdır ve tartışma sırasında not kağıdına kahvaltılık gevrek kutusu çizimleri yapar.",
+    "explanation_en": "Portrayed by Robert Webber, Juror #12 is an advertising executive who doodles breakfast cereal boxes on his notepad.",
+    "imageAsset": "assets/images/questions/movie_008_q30.png",
+    "visualPrompt_en": "A yellow legal notepad with a hand-drawn sketch of a retro cereal box and a sharpened wooden pencil on a dark table, mid-century noir aesthetic, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q31",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Jüri üyeleri arasında gerginlik tırmanırken oylamaların eşit ya da kilitli kalmaması için 8 Numara'nın önerdiği ikinci oylama yöntemi nedir?",
+    "question_en": "What second voting method does Juror #8 propose to see if anyone else has doubts?",
+    "options_tr": [
+      "Açık el kaldırma",
+      "İsim okunarak sözlü oylama",
+      "Kendisinin katılmadığı gizli yazılı oylama",
+      "Kura çekme"
+    ],
+    "options_en": [
+      "Open show of hands",
+      "Roll-call verbal vote",
+      "A secret written ballot in which he abstains",
+      "Drawing lots"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "8 Numara, kendisinin oy kullanmayacağı gizli bir oylama önerir; eğer 11 kişi yine 'Suçlu' derse pes edeceğine söz verir.",
+    "explanation_en": "Juror #8 proposes a secret written ballot from which he abstains, promising to give in if all 11 others still vote guilty.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_008_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio sound effect of pencil scratching on small slips of paper followed by paper folding quietly."
+  },
+  {
+    "id": "movie_008_q32",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Filmde özgün müzik (score) kullanımıyla ilgili hangi ifade doğrudur?",
+    "question_en": "Which statement is true regarding the use of original musical score in the film?",
+    "options_tr": [
+      "Her tartışmada yüksek sesli orkestra çalar",
+      "Filmde yalnızca caz müziği kullanılır",
+      "Hiç müzik kullanılmamıştır",
+      "Kenyon Hopkins'in minimalist müziği neredeyse sadece açılış ve kapanışta duyulur"
+    ],
+    "options_en": [
+      "A loud orchestra plays during every argument",
+      "Only upbeat jazz music is used",
+      "There is zero music anywhere in the film",
+      "Kenyon Hopkins's minimalist score is heard almost exclusively at the opening and closing"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kenyon Hopkins tarafından bestelenen minimalist müzik, jüri odasındaki gerilimi doğal tutmak için neredeyse sadece filmin başında ve sonunda kullanılır.",
+    "explanation_en": "Composed by Kenyon Hopkins, the restrained score is used almost exclusively at the beginning and end to keep the jury room tension raw.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_008_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio minimalist noir chamber cue with muted low strings and a quiet, contemplative brass swell."
+  },
+  {
+    "id": "movie_008_q33",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Sidney Lumet ve görüntü yönetmeni Boris Kaufman, film ilerledikçe klostrofobi hissini artırmak için hangi kamera tekniğini uygulamıştır?",
+    "question_en": "What camera technique did Sidney Lumet and cinematographer Boris Kaufman use to heighten claustrophobia as the film progresses?",
+    "options_tr": [
+      "Giderek daha uzun odak uzaklıklı lensler kullanıp kamerayı göz hizasının altına indirmek",
+      "Sürekli geniş açı lensle tavanı göstermeden çekmek",
+      "Tüm filmi tek bir sabit tripod açısından çekmek",
+      "Sahneleri renkli başlayıp siyah-beyaza çevirmek"
+    ],
+    "options_en": [
+      "Using progressively longer focal-length lenses and lowering the camera below eye level",
+      "Using only wide-angle lenses without ever showing the ceiling",
+      "Shooting the entire film from one locked tripod position",
+      "Starting in color and gradually desaturating to black and white"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lumet, filmin ilk üçte birinde göz hizasının üstünden geniş lenslerle başlayıp sona doğru uzun lensler ve alçak açılarla duvarların ve tavanın yaklaştığı hissini vermiştir.",
+    "explanation_en": "Lumet began above eye level with wider lenses and shifted to longer lenses and lower angles so the walls and ceiling felt progressively closer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q34",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Film 1957 yılında 7. Berlin Uluslararası Film Festivali'nde hangi büyük ödülü kazanmıştır?",
+    "question_en": "Which major award did the film win at the 7th Berlin International Film Festival in 1957?",
+    "options_tr": [
+      "Altın Palmiye",
+      "Altın Ayı",
+      "Altın Aslan",
+      "Gümüş Ayı"
+    ],
+    "options_en": [
+      "Palme d'Or",
+      "Golden Bear",
+      "Golden Lion",
+      "Silver Bear"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 7. Berlin Uluslararası Film Festivali'nde en büyük ödül olan Altın Ayı'yı (Golden Bear) kazanmıştır.",
+    "explanation_en": "The film won the top prize, the Golden Bear, at the 7th Berlin International Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q35",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Reginald Rose'un 1954 tarihli orijinal televizyon oyunu ilk olarak hangi ünlü CBS antoloji dizisinde canlı yayınlanmıştır?",
+    "question_en": "On which famous CBS anthology series did Reginald Rose's original 1954 teleplay first air live?",
+    "options_tr": [
+      "Playhouse 90",
+      "The Twilight Zone",
+      "Studio One",
+      "Kraft Television Theatre"
+    ],
+    "options_en": [
+      "Playhouse 90",
+      "The Twilight Zone",
+      "Studio One",
+      "Kraft Television Theatre"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Orijinal oyun, 20 Eylül 1954'te CBS'in 'Studio One' antoloji programında canlı olarak yayınlanmış ve büyük beğeni toplamıştır.",
+    "explanation_en": "The original teleplay aired live on CBS's 'Studio One' anthology series on September 20, 1954, to widespread acclaim.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q36",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "3 Numaralı Jüri üyesinin işlettiği kurye şirketinin adı nedir?",
+    "question_en": "What is the name of the messenger service owned by Juror #3?",
+    "options_tr": [
+      "Swift & Sons",
+      "Metro Dispatch",
+      "Empire Express",
+      "Beck and Call"
+    ],
+    "options_en": [
+      "Swift & Sons",
+      "Metro Dispatch",
+      "Empire Express",
+      "Beck and Call"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "3 Numaralı Jüri üyesi, 37 kişinin çalıştığı 'Beck and Call' adlı kurye şirketinin sahibidir.",
+    "explanation_en": "Juror #3 owns the 'Beck and Call' messenger service, employing 37 people.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q37",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "10 Numaralı Jüri üyesinin sahip olduğu işletme türü nedir?",
+    "question_en": "What type of business does Juror #10 own?",
+    "options_tr": [
+      "Üç adet oto garajı",
+      "Bir restoran zinciri",
+      "Bir matbaa",
+      "Bir nalbur dükkanı"
+    ],
+    "options_en": [
+      "Three auto garages",
+      "A restaurant chain",
+      "A printing press",
+      "A hardware store"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ed Begley'nin canlandırdığı 10 Numaralı Jüri üyesi, üç garaj sahibi huysuz ve önyargılı bir iş adamıdır.",
+    "explanation_en": "Portrayed by Ed Begley, Juror #10 is an abrasive, prejudiced owner of three auto garages.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q38",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "12 Numaralı Jüri üyesi ile 3 Numaralı Jüri üyesi, oylama öncesi masada hangi kağıt oyununu oynarken 8 Numara tarafından eleştirilirler?",
+    "question_en": "Which paper game are Juror #12 and Juror #3 playing at the table when Juror #8 calls them out for not taking the trial seriously?",
+    "options_tr": [
+      "Amiral Battı",
+      "XOX (Tic-Tac-Toe)",
+      "Adam Asmaca",
+      "Kelime Bulmaca"
+    ],
+    "options_en": [
+      "Battleship",
+      "Tic-Tac-Toe",
+      "Hangman",
+      "Crossword"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "3 Numara ve 12 Numara masada XOX (Tic-Tac-Toe) oynarken 8 Numara kağıdı alıp buruşturur ve bir insanın hayatının söz konusu olduğunu hatırlatır.",
+    "explanation_en": "Juror #8 snatches and crumples the Tic-Tac-Toe sheet Jurors #3 and #12 are playing on, reminding them that a boy's life is at stake.",
+    "imageAsset": "assets/images/questions/movie_008_q38.png",
+    "visualPrompt_en": "A crumpled sheet of white paper with a hand-drawn grid of X and O marks lying on a wooden conference table beside a pencil, black and white film aesthetic, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_008_q39",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "8 Numaralı Jüri, bıçağın göğse yukarıdan aşağıya doğru saplandığı kanıtını çürütürken hangi iki fiziksel faktörü karşılaştırır?",
+    "question_en": "When challenging the downward angle of the stab wound, what two physical factors does Juror #8 compare?",
+    "options_tr": [
+      "Odanın tavan yüksekliği ve pencere konumu",
+      "Bıçağın ağırlığı ve sap uzunluğu",
+      "Sanığın babasından çok daha kısa boylu olması ve sustalı bıçağın alttan tutulması",
+      "Sanığın solak olması ve kapının açılış yönü"
+    ],
+    "options_en": [
+      "The room's ceiling height and window position",
+      "The knife's weight and handle length",
+      "The boy being much shorter than his father and a switchblade being held underhanded",
+      "The boy being left-handed and the direction the door opened"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sanık babasından yaklaşık 18 cm daha kısadır ve 5 Numara'nın gösterdiği gibi sustalı bıçak alttan yukarıya doğru kullanılır; bu da aşağı yönlü yara açısıyla çelişir.",
+    "explanation_en": "The boy is about seven inches shorter than his father, and as Juror #5 shows, a switchblade is used underhanded, contradicting the downward wound.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_008_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio sound effect of a metallic spring-loaded switchblade clicking open sharply in a quiet room."
+  },
+  {
+    "id": "movie_008_q40",
+    "showId": "movie_008",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "11 Numaralı Jüri üyesi, 7 Numara'nın oyunu sırf beyzbol maçına yetişmek için değiştirdiğini fark ettiğinde ona neyi vurgular?",
+    "question_en": "When Juror #11 realizes Juror #7 changed his vote merely to leave faster for the baseball game, what does he emphasize to him?",
+    "options_tr": [
+      "Maçın yağmur yüzünden iptal edildiğini",
+      "Hakimin gizli oylamayı yasakladığını",
+      "Bir sonraki oylamaya katılamayacağını",
+      "Bir insanın kaderiyle ilgili karar verirken oyunun arkasında gerçek bir gerekçe olması gerektiğini"
+    ],
+    "options_en": [
+      "That the baseball game was rained out",
+      "That the judge forbade secret ballots",
+      "That he cannot participate in the next vote",
+      "That he has no right to play with a man's life and must have a real reason for his vote"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "11 Numara, 'Kimsenin bir insanın hayatıyla oynamaya hakkı yoktur' diyerek 7 Numara'yı kendi kararını savunmaya zorlar.",
+    "explanation_en": "Juror #11 confronts Juror #7, insisting that no one has the right to play with a man's life and demanding a genuine reason for his vote.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_008_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio voiceover in a stern, accented European male voice saying 'You have no right to play with a man's life like this.'"
+  }
+]

@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_020_q01",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Se7en (Yedi, 1995) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Se7en (1995)?",
+    "options_tr": [
+      "Christopher Nolan",
+      "Jonathan Demme",
+      "David Fincher",
+      "Denis Villeneuve"
+    ],
+    "options_en": [
+      "Christopher Nolan",
+      "Jonathan Demme",
+      "David Fincher",
+      "Denis Villeneuve"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Se7en, David Fincher tarafından yönetilmiştir.",
+    "explanation_en": "Se7en was directed by David Fincher.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q02",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin özgün senaryosunu yazan senarist kimdir?",
+    "question_en": "Who wrote the screenplay for Se7en?",
+    "options_tr": [
+      "Andrew Kevin Walker",
+      "Quentin Tarantino",
+      "Aaron Sorkin",
+      "Christopher McQuarrie"
+    ],
+    "options_en": [
+      "Andrew Kevin Walker",
+      "Quentin Tarantino",
+      "Aaron Sorkin",
+      "Christopher McQuarrie"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Senaryo Andrew Kevin Walker tarafından yazılmıştır.",
+    "explanation_en": "The screenplay was written by Andrew Kevin Walker.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q03",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Emekliliğine günler kalmış tecrübeli Dedektif William Somerset karakterini kim canlandırmıştır?",
+    "question_en": "Who played the nearly retired Detective Lieutenant William Somerset?",
+    "options_tr": [
+      "Brad Pitt",
+      "Morgan Freeman",
+      "Kevin Spacey",
+      "John C. McGinley"
+    ],
+    "options_en": [
+      "Brad Pitt",
+      "Morgan Freeman",
+      "Kevin Spacey",
+      "John C. McGinley"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "William Somerset rolünü Morgan Freeman oynamıştır.",
+    "explanation_en": "Morgan Freeman portrayed Detective William Somerset.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q04",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Genç, öfkeli ve yeni transfer olmuş Dedektif David Mills'i hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor portrayed the newly transferred Detective David Mills?",
+    "options_tr": [
+      "Leonardo DiCaprio",
+      "Brad Pitt",
+      "Edward Norton",
+      "Matt Damon"
+    ],
+    "options_en": [
+      "Leonardo DiCaprio",
+      "Brad Pitt",
+      "Edward Norton",
+      "Matt Damon"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "David Mills rolünü Brad Pitt canlandırmıştır.",
+    "explanation_en": "Brad Pitt played Detective David Mills.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q05",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "David Mills'in eşi Tracy Mills karakterine hangi oyuncu hayat vermiştir?",
+    "question_en": "Which actress portrayed David Mills's wife, Tracy Mills?",
+    "options_tr": [
+      "Uma Thurman",
+      "Gwyneth Paltrow",
+      "Jodie Foster",
+      "Carrie-Anne Moss"
+    ],
+    "options_en": [
+      "Uma Thurman",
+      "Gwyneth Paltrow",
+      "Jodie Foster",
+      "Carrie-Anne Moss"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tracy Mills rolünü Gwyneth Paltrow oynamıştır.",
+    "explanation_en": "Gwyneth Paltrow portrayed Tracy Mills.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q06",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Se7en'daki seri katil John Doe cinayetlerini hangi kavram üzerine kurgular?",
+    "question_en": "What concept does serial killer John Doe base his murders on in Se7en?",
+    "options_tr": [
+      "On Emir",
+      "Yunan mitolojisi",
+      "Yedi ölümcül günah (Seven deadly sins)",
+      "Zodyak burçları"
+    ],
+    "options_en": [
+      "The Ten Commandments",
+      "Greek mythology",
+      "The seven deadly sins",
+      "Zodiac signs"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Katil, cinayetlerini Hristiyanlıktaki yedi ölümcül günah (oburluk, açgözlülük, tembellik, şehvet, kibir, kıskançlık, öfke) üzerine kurar.",
+    "explanation_en": "John Doe models his murders on the seven deadly sins.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q07",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin çöldeki şok edici final sahnesinde Brad Pitt'in karakterinin haykırdığı ve internet meme'ine dönüşen meşhur replik nedir?",
+    "question_en": "What famous line does Brad Pitt's character scream in the desert finale, which became an internet meme?",
+    "options_tr": [
+      "What's in the box?! (Kutuda ne var?!)",
+      "I am your father!",
+      "You talkin' to me?",
+      "Why so serious?"
+    ],
+    "options_en": [
+      "What's in the box?!",
+      "I am your father!",
+      "You talkin' to me?",
+      "Why so serious?"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "David Mills'in kargo kutusunu görünce haykırdığı 'What's in the box?!' repliği sinema tarihinin en ünlü anlarındandır.",
+    "explanation_en": "Mills's scream 'What's in the box?!' is one of the most iconic lines in thriller cinema.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q08",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Seri katil John Doe karakterini kim canlandırmıştır?",
+    "question_en": "Which actor portrayed serial killer John Doe?",
+    "options_tr": [
+      "Kevin Spacey",
+      "John C. McGinley",
+      "R. Lee Ermey",
+      "Richard Roundtree"
+    ],
+    "options_en": [
+      "Kevin Spacey",
+      "John C. McGinley",
+      "R. Lee Ermey",
+      "Richard Roundtree"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "John Doe'yu Kevin Spacey canlandırmıştır; adı sürprizi bozmamak için açılış jeneriğinden çıkarılmıştır.",
+    "explanation_en": "Kevin Spacey played John Doe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q09",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Se7en filmindeki polis şefi (Captain) karakterini hangi oyuncu oynamıştır?",
+    "question_en": "Which actor played the police captain (a veteran of Full Metal Jacket) in Se7en?",
+    "options_tr": [
+      "Reg E. Cathey",
+      "Hawthorne James",
+      "R. Lee Ermey",
+      "John C. McGinley"
+    ],
+    "options_en": [
+      "Reg E. Cathey",
+      "Hawthorne James",
+      "R. Lee Ermey",
+      "John C. McGinley"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Polis şefini Full Metal Jacket ile tanınan R. Lee Ermey canlandırmıştır.",
+    "explanation_en": "R. Lee Ermey played the Police Captain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q10",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film hangi şehirde geçmektedir?",
+    "question_en": "In what city is Se7en set?",
+    "options_tr": [
+      "Chicago",
+      "İsimsiz, sürekli yağmur yağan, suç dolu bir şehir",
+      "Los Angeles",
+      "Boston"
+    ],
+    "options_en": [
+      "Chicago",
+      "An unnamed, rain-soaked, crime-ridden city",
+      "Los Angeles",
+      "Boston"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film boyunca şehrin adı hiç verilmez; sürekli yağmur yağan karanlık bir metropol olarak resmedilir.",
+    "explanation_en": "The film is set in an unnamed, crime-ridden city.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q11",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "John Doe'nun kurban ettiği ilk günah hangisidir?",
+    "question_en": "Which of the seven deadly sins is John Doe's first victim punished for?",
+    "options_tr": [
+      "Kibir (Pride)",
+      "Öfke (Wrath)",
+      "Oburluk (Gluttony)",
+      "Tembellik (Sloth)"
+    ],
+    "options_en": [
+      "Pride",
+      "Wrath",
+      "Gluttony",
+      "Sloth"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İlk kurban, patlayana kadar spagetti yemeye zorlanan obez bir adamdır (Oburluk).",
+    "explanation_en": "The first victim represents Gluttony.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q12",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İkinci cinayet olan 'Açgözlülük' (Greed) kurbanının mesleği nedir?",
+    "question_en": "What is the profession of the second victim, who represents 'Greed'?",
+    "options_tr": [
+      "Bir polis",
+      "Bir rahip",
+      "Bir doktor",
+      "Zengin bir avukat (Eli Gould)"
+    ],
+    "options_en": [
+      "A police officer",
+      "A priest",
+      "A doctor",
+      "A wealthy defense attorney (Eli Gould)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Avukat Eli Gould, kendi vücudundan bir pound et kesmeye zorlanarak 'Açgözlülük' kurbanı olur.",
+    "explanation_en": "Eli Gould is a wealthy defense attorney representing Greed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q13",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yedi ölümcül günahtan 'Tembellik' (Sloth) kurbanı olan Victor'un dairesine baskın yapıldığında ekip neyle karşılaşır?",
+    "question_en": "What horrifying discovery do the detectives make when raiding the apartment of 'Sloth' victim Victor?",
+    "options_tr": [
+      "Bir bomba düzeneği",
+      "Duvarlara yazılmış bir roman",
+      "Tamamen boş bir oda",
+      "Bir yıl boyunca yatağa bağlanıp aç bırakılmış ama hâlâ nefes alan bir adam"
+    ],
+    "options_en": [
+      "A ticking bomb",
+      "A novel on the walls",
+      "A completely empty room",
+      "A man strapped to a bed for a full year, emaciated yet still alive"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "SWAT ekibi kurbanı ölü sanırken kurbanın aniden öksürüp hareket etmesi oyuncuları bile korkutmuştur.",
+    "explanation_en": "Victor was kept alive and strapped to a bed for exactly one year.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q14",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "John Doe hangi günahı bizzat kendi üzerine alır?",
+    "question_en": "Which deadly sin does John Doe claim for himself in the finale?",
+    "options_tr": [
+      "Şehvet (Lust)",
+      "Oburluk (Gluttony)",
+      "Kıskançlık (Envy)",
+      "Kibir (Pride)"
+    ],
+    "options_en": [
+      "Lust",
+      "Gluttony",
+      "Envy",
+      "Pride"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "John Doe, Mills'in normal hayatını kıskandığı için 'Kıskançlık' günahını kendisinin temsil ettiğini söyler.",
+    "explanation_en": "John Doe claims he represents Envy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q15",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "David Mills'in kutudakini öğrendikten sonra John Doe'yu vurarak tamamladığı yedinci günah hangisidir?",
+    "question_en": "Which seventh deadly sin does Detective David Mills fulfill by shooting John Doe?",
+    "options_tr": [
+      "Tembellik (Sloth)",
+      "Kibir (Pride)",
+      "Öfke (Wrath)",
+      "Açgözlülük (Greed)"
+    ],
+    "options_en": [
+      "Sloth",
+      "Pride",
+      "Wrath",
+      "Greed"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tracy'nin ölümünü öğrenen Mills öfkesine yenik düşerek John Doe'yu vurur ve 'Öfke' günahını tamamlar.",
+    "explanation_en": "Mills succumbs to Wrath by shooting John Doe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q16",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kevin Spacey'nin adının filmin başındaki jenerikte (opening credits) yer almamasının sebebi neydi?",
+    "question_en": "Why was Kevin Spacey's name omitted from the opening credits of Se7en?",
+    "options_tr": [
+      "Spacey sonradan kadroya katıldığı için",
+      "Sözleşme anlaşmazlığı nedeniyle",
+      "Katilin kimliğinin seyirciye sürpriz kalması için",
+      "Bütçe kesintisi yüzünden"
+    ],
+    "options_en": [
+      "Spacey joined late",
+      "Contract dispute",
+      "To keep the identity of the killer a surprise for audiences",
+      "Budget cuts"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Spacey'nin adı jenerik başından gizlenmiş, sadece kapanış jeneriğinin en başında yer almıştır.",
+    "explanation_en": "Spacey's billing was left off the opening credits to preserve the spoiler.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q17",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Brad Pitt'in finaldeki 'kutu' sahnesinin stüdyo tarafından değiştirilmek istenmesine karşı tepkisi ne olmuştur?",
+    "question_en": "How did Brad Pitt react when studio executives wanted to change Se7en's dark ending?",
+    "options_tr": [
+      "Değişikliği hemen kabul etti",
+      "Sonun değiştirilmemesi için elinden geleni yaptı ve sözleşmesine sonun korunması şartını koydurdu",
+      "Yönetmenliği devraldı",
+      "Filmden ayrıldı"
+    ],
+    "options_en": [
+      "He agreed to change it",
+      "He fought to keep the ending intact and insisted it remain unchanged",
+      "He took over directing",
+      "He quit the film"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Wikipedia'ya göre Brad Pitt, David Fincher ile birlikte finalin kesilmesine/yumuşatılmasına kesinlikle karşı çıkmıştır.",
+    "explanation_en": "Brad Pitt fought hard alongside David Fincher to keep the bleak ending intact.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q18",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andrew Kevin Walker senaryonun karanlık finali konusunda David Fincher ile nasıl bir yanlış anlama yaşamıştır?",
+    "question_en": "What mix-up between Andrew Kevin Walker and David Fincher led to the film's bold ending?",
+    "options_tr": [
+      "Son sahnenin doğaçlama yazılması",
+      "Stüdyo yumuşak son isterken Fincher'a yanlışlıkla eski karanlık taslağın gönderilmesi ve Fincher'ın onda ısrar etmesi",
+      "Sayfaların kaybolması",
+      "İkisinin hiç konuşmaması"
+    ],
+    "options_en": [
+      "The ending was improvised",
+      "Fincher was accidentally sent the original bleak draft instead of the studio-revised one and insisted on filming it",
+      "Pages were lost",
+      "They never spoke"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fincher yanlışlıkla gönderilen ilk karanlık taslağı okuyup beğendiği için o sonda ısrar etmiştir.",
+    "explanation_en": "Fincher read the original dark draft sent by mistake and refused to shoot the softened ending.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q19",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "SWAT ekibi 'Tembellik' (Sloth) kurbanının olduğu daireye girdiğinde Brad Pitt ve Morgan Freeman'ı bile gerçek anlamda korkutan detay neydi?",
+    "question_en": "What detail about the 'Sloth' victim shocked even Brad Pitt and Morgan Freeman on set?",
+    "options_tr": [
+      "Odanın tavanının çökmesi",
+      "Işıkların patlaması",
+      "Maket sanılan kurbanı oynayan zayıf oyuncunun (Michael Reid MacKay) gerçek makyajla aniden hareket etmesi",
+      "Gerçek farelerin salınması"
+    ],
+    "options_en": [
+      "The ceiling collapsed",
+      "Lights exploded",
+      "The emaciated actor (Michael Reid MacKay) in prosthetics suddenly moving when they thought he was a dummy",
+      "Real rats were released"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "USA Today ve Wikipedia'ya göre aktör Michael Reid MacKay'in korkutucu makyajı ve ani hareketi sette gerçek korku yaratmıştır.",
+    "explanation_en": "Michael Reid MacKay's prosthetics and sudden movement genuinely startled the cast.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q20",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dedektif Somerset'in John Doe'nun yerini bulmak için FBI'daki bir tanıdığından gizlice elde ettiği veri nedir?",
+    "question_en": "How does Detective Somerset secretly track down John Doe's apartment?",
+    "options_tr": [
+      "Güvenlik kamerası görüntüleri",
+      "Kütüphanelerden belirli günah temalı kitapları ödünç alanların gizli FBI listesi",
+      "Telefon dinleme kayıtları",
+      "Kredi kartı harcamaları"
+    ],
+    "options_en": [
+      "CCTV footage",
+      "Secret FBI library reading records tracking books on the seven deadly sins",
+      "Wiretap logs",
+      "Credit card records"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Somerset, kütüphaneden belirli kitapları alan kişileri izleyen yasa dışı bir FBI listesine ulaşır.",
+    "explanation_en": "Somerset uses secret FBI records of library patrons borrowing books on specific subjects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q21",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Se7en 1996 yılında hangi dalda Akademi Ödülü'ne (Oscar) aday gösterilmiştir?",
+    "question_en": "For which category was Se7en nominated at the 1996 Academy Awards?",
+    "options_tr": [
+      "En İyi Kurgu (Richard Francis-Bruce)",
+      "En İyi Özgün Senaryo",
+      "En İyi Erkek Oyuncu",
+      "En İyi Film"
+    ],
+    "options_en": [
+      "Best Film Editing (Richard Francis-Bruce)",
+      "Best Original Screenplay",
+      "Best Actor",
+      "Best Picture"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film 68. Akademi Ödülleri'nde En İyi Kurgu dalında aday gösterilmiştir.",
+    "explanation_en": "Se7en received an Oscar nomination for Best Film Editing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q22",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Se7en 1997 Empire Ödülleri'nde hangi ödülü kazanmıştır?",
+    "question_en": "Which award did Se7en win at the 1997 Empire Awards?",
+    "options_tr": [
+      "En İyi Müzik",
+      "En İyi Film",
+      "En İyi Komedi",
+      "En İyi Kostüm"
+    ],
+    "options_en": [
+      "Best Score",
+      "Best Film",
+      "Best Comedy",
+      "Best Costume"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Wikipedia şablonlarına göre Se7en 1997 Empire En İyi Film ödülünü kazanmıştır.",
+    "explanation_en": "Se7en won Best Film at the 1997 Empire Awards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q23",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Doe polis merkezine teslim olduğunda ellerindeki parmak izlerini yok etmek için ne yapmıştır?",
+    "question_en": "How did John Doe hide his fingerprints before turning himself in at the police station?",
+    "options_tr": [
+      "Eldiven takmıştır",
+      "Başkasının derisini yapıştırmıştır",
+      "Parmak uçlarının derisini jiletle kesip yakarak yok etmiştir",
+      "Asitle yıkamıştır"
+    ],
+    "options_en": [
+      "He wore gloves",
+      "He grafted someone else's skin",
+      "He sliced and burned the skin off his own fingertips",
+      "He washed them in acid"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "John Doe kimliğinin tespit edilmemesi için kendi parmak uçlarını jiletle kesmiştir.",
+    "explanation_en": "John Doe shaved off the skin of his fingertips to avoid identification.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q24",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin ünlü ve rahatsız edici açılış jeneriği (title sequence) kimin tarafından tasarlanmıştır ve arkada hangi grup çalar?",
+    "question_en": "Who designed the unsettling opening title sequence, and what band's remix plays over it?",
+    "options_tr": [
+      "Kyle Cooper; Nine Inch Nails ('Closer')",
+      "Saul Bass; Radiohead",
+      "Maurice Binder; Depeche Mode",
+      "David Fincher; Nirvana"
+    ],
+    "options_en": [
+      "Kyle Cooper; Nine Inch Nails ('Closer')",
+      "Saul Bass; Radiohead",
+      "Maurice Binder; Depeche Mode",
+      "David Fincher; Nirvana"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kyle Cooper'ın tasarladığı açılış jeneriğinde Nine Inch Nails'in 'Closer (Precursor)' parçası çalar.",
+    "explanation_en": "Kyle Cooper designed the opening credits set to Nine Inch Nails' 'Closer.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q25",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Doe'nun 'Kibir' (Pride) kurbanı olan model kadına verdiği korkunç seçenek neydi?",
+    "question_en": "What cruel choice did John Doe force upon the 'Pride' victim?",
+    "options_tr": [
+      "Gözlerini kapatmak",
+      "Yüzü kesildikten sonra yardım çağırıp şekli bozulmuş halde yaşamak ya da uyku hapı içip ölmek",
+      "Aynalara bakmak",
+      "Servetini yakmak"
+    ],
+    "options_en": [
+      "Close her eyes",
+      "Call for help and live disfigured, or take sleeping pills to die",
+      "Stare into mirrors",
+      "Burn her wealth"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yüzü parçalanan model çirkinleşerek yaşamaktansa ölmeyi seçer.",
+    "explanation_en": "The model chose the pills over living with a disfigured face.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q26",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "John Doe 'Şehvet' (Lust) cinayetini işlerken kimi alet olarak kullanmıştır?",
+    "question_en": "How did John Doe carry out the 'Lust' murder?",
+    "options_tr": [
+      "Kendisi doğrudan bıçaklayarak",
+      "Bir müşteriyi özel bıçaklı bir düzenek giymeye silah zoruyla zorlayarak",
+      "Zehirli parfüm kullanarak",
+      "Elektrikli yatakla"
+    ],
+    "options_en": [
+      "Stabbing directly himself",
+      "Forcing a man at gunpoint to wear a bladed apparatus",
+      "Using poisoned perfume",
+      "An electrified bed"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Katil bir adamı silah zoruyla bu korkunç suça ortak etmiştir.",
+    "explanation_en": "He forced a traumatized man at gunpoint to commit the act with a custom bladed device.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q27",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dedektif Somerset'in masasında sürekli tıkırdayan ve stresini yatıştırdığı eşya nedir?",
+    "question_en": "What rhythmic device does Detective Somerset keep on his desk and use at night?",
+    "options_tr": [
+      "Bir kum saati",
+      "Bir müzik kutusu",
+      "Bir metronom",
+      "Bir Newton beşiği"
+    ],
+    "options_en": [
+      "An hourglass",
+      "A music box",
+      "A metronome",
+      "A Newton's cradle"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Somerset yalnız gecelerinde uyuyabilmek için metronomunun sesini kullanır.",
+    "explanation_en": "Somerset uses a ticking metronome to help him sleep.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q28",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Somerset kütüphanede günahları araştırırken hangi ünlü İtalyan şairin eserini okur?",
+    "question_en": "Which famous Italian poet's work does Somerset consult in the library while researching the seven deadly sins?",
+    "options_tr": [
+      "Vergilius",
+      "Petrarca",
+      "Dante Alighieri (İlahi Komedya / Araf)",
+      "Boccaccio"
+    ],
+    "options_en": [
+      "Virgil",
+      "Petrarch",
+      "Dante Alighieri (The Divine Comedy / Purgatorio)",
+      "Boccaccio"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Somerset, Dante'nin İlahi Komedya'sı ve Chaucer'ın Canterbury Hikayeleri üzerinden günahları inceler.",
+    "explanation_en": "Somerset researches Dante's 'Purgatorio' and 'The Divine Comedy.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q29",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tracy Mills (Gwyneth Paltrow), kocası David'den gizli olarak Somerset ile kahvecide buluştuğunda ona hangi sırrı açıklar?",
+    "question_en": "When Tracy secretly meets Somerset at a diner, what secret does she confide in him?",
+    "options_tr": [
+      "John Doe'yu tanıdığını",
+      "Hamile olduğunu ama David'e söylemeye korktuğunu (çünkü bu şehirde çocuk büyütmekten korkuyordur)",
+      "Boşanmak istediğini",
+      "İşten kovulduğunu"
+    ],
+    "options_en": [
+      "That she knows John Doe",
+      "That she is pregnant and terrified to tell David because she hates raising a child in the city",
+      "That she wants a divorce",
+      "That she lost her job"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tracy hamile olduğunu Somerset'e itiraf eder ve şehrin karanlığı yüzünden kararsızdır; bu da finaldeki trajediyi iki kat ağırlaştırır.",
+    "explanation_en": "Tracy confides that she is pregnant and unsure about raising a child in that city.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q30",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "David Mills'in yağmurlu bir sokak kovalamacasında John Doe tarafından yakalanıp silahı kafasına dayadığı halde John Doe'nun onu öldürmeme nedeni nedir?",
+    "question_en": "During the rainy chase scene, why does John Doe spare Detective Mills's life when he has a gun to his head?",
+    "options_tr": [
+      "Silahında mermi kalmadığı için",
+      "Mills'i finaldeki 'Öfke' planının bir parçası olarak hayatta tutmak istediği için",
+      "Yanlış kişi sandığı için",
+      "Somerset geldiği için"
+    ],
+    "options_en": [
+      "His gun was out of ammo",
+      "Because Mills is essential to his final plan for 'Wrath'",
+      "He thought Mills was someone else",
+      "Somerset arrived"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "John Doe planını 'Öfke' ve 'Kıskançlık' ile tamamlamak için Mills'i bilerek sağ bırakır.",
+    "explanation_en": "John Doe spares Mills because he needs him for the final 'Wrath' murder.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q31",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Se7en'ın filmin en sonunda Somerset tarafından seslendirilen Ernest Hemingway alıntısı nasıldır?",
+    "question_en": "What Ernest Hemingway quote does Detective Somerset recite at the very end of Se7en?",
+    "options_tr": [
+      "Karanlık ışığı yener",
+      "Umut en son ölür",
+      "Savaş asla değişmez",
+      "Dünya güzel bir yer ve uğruna savaşmaya değer — ikinci kısmına katılıyorum ('The world is a fine place and worth fighting for. I agree with the second part.')"
+    ],
+    "options_en": [
+      "Darkness conquers light",
+      "Hope dies last",
+      "War never changes",
+      "'The world is a fine place and worth fighting for.' I agree with the second part."
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Somerset 'Ernest Hemingway bir keresinde dünya güzel bir yer ve uğruna savaşmaya değer yazmış; ben ikinci kısmına katılıyorum' der.",
+    "explanation_en": "Somerset quotes Ernest Hemingway and adds, 'I agree with the second part.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q32",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Se7en'ın görüntü yönetmeni kimdir ve filmde karanlık tonları derinleştirmek için hangi özel banyo tekniğini kullanmıştır?",
+    "question_en": "Who was the cinematographer of Se7en, and what film-processing technique did he use for the dark, high-contrast look?",
+    "options_tr": [
+      "Robert Richardson; Sepya",
+      "Roger Deakins; Technicolor",
+      "Janusz Kamiński; 3D",
+      "Darius Khondji; 'bleach bypass' (gümüş tutma) tekniği"
+    ],
+    "options_en": [
+      "Robert Richardson; Sepia",
+      "Roger Deakins; Technicolor",
+      "Janusz Kamiński; 3D",
+      "Darius Khondji; bleach bypass (silver retention)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Darius Khondji, 'bleach bypass' tekniğiyle siyahları derinleştirip gümüş dokulu karanlık bir atmosfer yaratmıştır.",
+    "explanation_en": "Darius Khondji used the bleach bypass process to deepen shadows and contrast.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q33",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Se7en'da John Doe'nun yakalandıktan sonra polislerle çöle gitmeyi kabul etmesinin şartı nedir?",
+    "question_en": "After turning himself in, what condition does John Doe demand to lead Somerset and Mills to the final two bodies?",
+    "options_tr": [
+      "Helikopterle kaçış",
+      "Basının canlı yayın yapması",
+      "1 milyon dolar fidye",
+      "Sadece Somerset ve Mills'in kendisine eşlik etmesi (aksi takdirde akıl sağlığı savunması yapacağını söyler)"
+    ],
+    "options_en": [
+      "A getaway helicopter",
+      "Live TV broadcast",
+      "$1 million ransom",
+      "Only Somerset and Mills must escort him to the bodies, or he will plead insanity"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John Doe yalnız iki dedektifin gelmesini ister, aksi halde iki kurbanın yerini açıklamayıp deli numarası yapacağını söyler.",
+    "explanation_en": "He insists only Somerset and Mills accompany him, threatening an insanity plea otherwise.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q34",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kurbanların bulunduğu dairelerde John Doe'nun duvarlara bıraktığı ipuçlarından ilki olan 'Oburluk' kurbanının buzdolabının arkasında ne yazılıdır?",
+    "question_en": "What does Somerset find written behind the refrigerator at the 'Gluttony' crime scene?",
+    "options_tr": [
+      "I am the Alpha",
+      "Long is the way and hard, that out of Hell leads up to light (Milton - Kayıp Cennet)",
+      "Forgive me",
+      "Abandon all hope"
+    ],
+    "options_en": [
+      "I am the Alpha",
+      "'Long is the way and hard, that out of Hell leads up to light' (Milton)",
+      "Forgive me",
+      "Abandon all hope"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Buzdolabının arkasında John Milton'ın Paradise Lost eserinden bir dize ve üç plastik kova bulunur.",
+    "explanation_en": "He finds a quote from John Milton's 'Paradise Lost' written on the wall behind the fridge.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q35",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "David Fincher, Se7en'dan önce yalnızca hangi uzun metrajlı filmi yönetmişti ve o filmin yaşadığı sorunlardan sonra neden Se7en'ı seçmişti?",
+    "question_en": "Which feature film had David Fincher directed prior to Se7en?",
+    "options_tr": [
+      "The Game (1997)",
+      "Zodiac (2007)",
+      "Fight Club (1999)",
+      "Alien 3 (1992)"
+    ],
+    "options_en": [
+      "The Game (1997)",
+      "Zodiac (2007)",
+      "Fight Club (1999)",
+      "Alien 3 (1992)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fincher, Alien 3'teki stüdyo müdahalelerinden sonra uzun süre film yönetmeyi reddetmiş, ardından Se7en senaryosunu kabul etmiştir.",
+    "explanation_en": "Fincher's only previous feature film was 'Alien 3' (1992).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q36",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Brad Pitt'in yağmur sahnesinde arabanın camına çarpıp kolundaki tendonu gerçekte yırtması filme nasıl yansıtılmıştır?",
+    "question_en": "How did Brad Pitt's real-life arm injury during the rainy chase scene affect the film?",
+    "options_tr": [
+      "Çekimler altı ay durduruldu",
+      "Sahne tamamen kesildi",
+      "Dublör kullanıldı",
+      "Senaryoya eklenerek Mills'in film boyunca kolunun alçıda/askıda kalması sağlandı"
+    ],
+    "options_en": [
+      "Filming stopped for six months",
+      "The scene was cut",
+      "A stunt double replaced him",
+      "It was written into the script, keeping Mills's arm in a cast for the rest of the film"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Brad Pitt elini camdan geçirip yaralayınca senaryoya Mills'in kolunun kırıldığı eklendi.",
+    "explanation_en": "Pitt's real tendon injury was written into the script as Mills's broken arm.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q37",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "John Doe'nun evinde dedektiflerin bulduğu ve katilin zihnini gösteren ürkütücü koleksiyon nedir?",
+    "question_en": "What disturbing collection do the detectives find inside John Doe's apartment?",
+    "options_tr": [
+      "Eski plaklar",
+      "Kurbanların ayakkabıları",
+      "Kendi el yazısıyla doldurduğu yaklaşık 2.000 adet defter (kompozisyon kitabı) ve kurban fotoğrafları",
+      "Kayıp polis rozetleri"
+    ],
+    "options_en": [
+      "Vintage vinyl records",
+      "Victims' shoes",
+      "Roughly 2,000 handwritten composition notebooks and photos of victims",
+      "Missing police badges"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "John Doe'nun dairesi binlerce sayfadan oluşan el yazması günlüklerle doludur.",
+    "explanation_en": "They find thousands of handwritten composition notebooks detailing his twisted philosophy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q38",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "John Doe apartmanına gelen dedektiflere karşı ilk avantajı nasıl yakalamıştır?",
+    "question_en": "How does John Doe realize Somerset and Mills have found his apartment?",
+    "options_tr": [
+      "Kendi dairesinin fotoğrafını çeken Mills'i teslimatçı kılığında görüp ateş açmasıyla (veya kilitli kapıdan çıkmasıyla)",
+      "Polis telsizini dinleyerek",
+      "Komşusu aradığı için",
+      "Alarmlarla"
+    ],
+    "options_en": [
+      "He returns to his building, spots them outside his door, and opens fire",
+      "Listening to police radio",
+      "A neighbor called him",
+      "Silent alarms"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "John Doe elinde poşetlerle eve dönerken kapının önündeki dedektifleri fark edip ateş açar.",
+    "explanation_en": "He walks up to his hallway, spots the detectives at his door, and opens fire.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q39",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Se7en'ın 1996 Blue Ribbon Ödülleri'nde (Japonya) hangi ödülü kazandığı Wikipedia şablonlarında yer alır?",
+    "question_en": "Which Japanese film award did Se7en win in 1996 according to Wikipedia templates?",
+    "options_tr": [
+      "Tokyo Altın Kiraz",
+      "Mainichi Ödülü",
+      "Japon Akademi Ödülü",
+      "Blue Ribbon En İyi Yabancı Film Ödülü"
+    ],
+    "options_en": [
+      "Tokyo Golden Cherry",
+      "Mainichi Award",
+      "Japan Academy Prize",
+      "Blue Ribbon Award for Best Foreign Film"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Wikipedia Blue Ribbon listesinde 1996 yılının En İyi Yabancı Filmi olarak Se7en (Seven) yer alır.",
+    "explanation_en": "Se7en won the Blue Ribbon Award for Best Foreign Film in 1996.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q40",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde kargo kutusunu teslim eden kurye şoförünü kim canlandırmıştır?",
+    "question_en": "Who appears as the delivery driver who brings the box to the desert?",
+    "options_tr": [
+      "David Fincher",
+      "John C. McGinley",
+      "Andrew Kevin Walker",
+      "Richmond Arquette"
+    ],
+    "options_en": [
+      "David Fincher",
+      "John C. McGinley",
+      "Andrew Kevin Walker",
+      "Richmond Arquette"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kuryeyi Richmond Arquette canlandırmıştır (Andrew Kevin Walker ise açılıştaki ilk ölü adam rolünde kısaca görünür).",
+    "explanation_en": "Richmond Arquette played the delivery driver.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q41",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Mills ve Tracy'nin yeni taşındıkları dairenin metro raylarının hemen yanında olmasının yarattığı sürekli etki nedir?",
+    "question_en": "What recurring nuisance plagues David and Tracy Mills's new apartment?",
+    "options_tr": [
+      "Sokak lambası arızası",
+      "Üst komşunun piyanosu",
+      "Bozuk kalorifer",
+      "Geçen metro trenlerinin bütün daireyi düzenli olarak sarsması"
+    ],
+    "options_en": [
+      "A flickering streetlamp",
+      "An upstairs neighbor's piano",
+      "Broken heating",
+      "Passing subway trains violently shaking the entire apartment"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Daireleri tren hattının yanında olduğu için her birkaç dakikada bir tüm eşyalar titrer.",
+    "explanation_en": "Passing subway trains periodically shake the entire apartment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q42",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "John Doe'nun açgözlülük kurbanı avukatın ofisinde duvara kanla yazdığı tek kelimelik günah hangisidir?",
+    "question_en": "At the wealthy lawyer's office, what single word is written in blood on the carpet/floor?",
+    "options_tr": [
+      "GREED (Açgözlülük)",
+      "PRIDE (Kibir)",
+      "ENVY (Kıskançlık)",
+      "LUST (Şehvet)"
+    ],
+    "options_en": [
+      "GREED",
+      "PRIDE",
+      "ENVY",
+      "LUST"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İkinci kurban Eli Gould'un ofisinde yerde kanla 'GREED' yazılıdır.",
+    "explanation_en": "The word 'GREED' is written in blood at the lawyer's office.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q43",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Somerset'in 'Tembellik' kurbanının odasında havadan sarkan ve odayı dolduran nesneler nelerdir?",
+    "question_en": "What objects hang densely from the ceiling in the 'Sloth' victim's bedroom?",
+    "options_tr": [
+      "İncil sayfaları",
+      "Onlarca çam ağacı kokulu araba oda spreyi/kokusu (Little Trees)",
+      "Küçük aynalar",
+      "Kuş kafesleri"
+    ],
+    "options_en": [
+      "Bible pages",
+      "Dozens of pine-tree car air fresheners",
+      "Small mirrors",
+      "Birdcages"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ceset kokusunu bastırmak için tavandan yüzlerce çam kokulu oto kokusu sarkıtılmıştır.",
+    "explanation_en": "Hundreds of pine-tree air fresheners hang from the ceiling to mask the stench.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q44",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "John Doe'nun polis aracında Mills ile sohbet ederken kendisine neden 'sıradan' biri demediğini nasıl açıklar?",
+    "question_en": "During the car ride to the desert, how does John Doe justify his crimes?",
+    "options_tr": [
+      "Çocukluğunun kötü geçtiğini söyler",
+      "Deli olduğunu iddia eder",
+      "Kurbanlarının masum olmadığını, her birinin topluma yayılan günahları temsil ettiğini ve kendisinin seçilmiş bir araç olduğunu savunur",
+      "Para için yaptığını söyler"
+    ],
+    "options_en": [
+      "He blames a bad childhood",
+      "He claims insanity",
+      "He argues his victims weren't innocent and that he is merely a chosen instrument exposing society's sins",
+      "He did it for money"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "John Doe, insanların apatisini kırmak için aşırı yöntemler kullandığını savunur.",
+    "explanation_en": "John Doe argues he is exposing everyday sin and apathy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q45",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Somerset çölde Mills'i 'Eğer onu öldürürsen o kazanır' diyerek uyarırken, Mills'in yaptığı seçimden sonra polis helikopterinin üzerinde uçan Somerset'in durumu nedir?",
+    "question_en": "After Mills shoots John Doe, what does Somerset say he will do?",
+    "options_tr": [
+      "Hemen şehri terk eder",
+      "Mills'i kendi vurur",
+      "Her yerde olacağını (emeklilik kararını gözden geçirip buralarda kalacağını) söyler",
+      "İstifa mektubunu yakar"
+    ],
+    "options_en": [
+      "He leaves the city immediately",
+      "He shoots Mills",
+      "He tells the Captain he'll 'be around'",
+      "He burns his badge"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzbaşı ona nereye gideceğini sorduğunda Somerset 'Buralarda olacağım' (I'll be around) yanıtını verir.",
+    "explanation_en": "When asked where he's going, Somerset replies, 'I'll be around.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q46",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "David Mills'in iki köpeğinin cinsi ve filmde nasıl bir rolü vardır?",
+    "question_en": "What role do David and Tracy Mills's dogs play in their home life?",
+    "options_tr": [
+      "Tracy şehre uyum sağlamaya çalışırken evde iki büyük köpekleri vardır",
+      "Köpekler suç mahallini bulur",
+      "Filmde hiç köpek yoktur",
+      "Köpekler John Doe'yu ısırır"
+    ],
+    "options_en": [
+      "They have two large dogs in their cramped city apartment",
+      "The dogs find the crime scene",
+      "There are no dogs",
+      "The dogs bite John Doe"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mills ve Tracy'nin küçük apartman dairesinde iki büyük köpekleri (Rottweiler cinsi) yaşamaktadır.",
+    "explanation_en": "They keep two large dogs in their noisy apartment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q47",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Se7en filmindeki FBI veri tabanı sahnesinde Somerset neden sadece 'kütüphane kayıtlarının' aranmasını ister?",
+    "question_en": "Why does Somerset look specifically at library borrowing records via his FBI contact?",
+    "options_tr": [
+      "Bir katilin internete değil mutlaka klasik edebiyata (Dante, Milton, Chaucer) başvuracağını bildiği için",
+      "İnternet henüz olmadığı için",
+      "Vergi kayıtları silindiği için",
+      "Katilin kütüphaneci olduğunu düşündüğü için"
+    ],
+    "options_en": [
+      "Because he knows the killer draws from classic literature (Dante, Milton, Chaucer) and checks out books",
+      "The internet didn't exist",
+      "Tax records were erased",
+      "He thinks the killer is a librarian"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Somerset kitapçılardan ve kütüphanelerden belirli eserleri okuyanların izlendiği gizli FBI fişlemelerini kullanır.",
+    "explanation_en": "Somerset knows the killer studies classic texts like Dante and Milton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q48",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Senarist Andrew Kevin Walker senaryoyu yazarken hangi şehirdeki deneyimlerinden ve karanlık atmosferden ilham almıştır?",
+    "question_en": "Which city's bleak atmosphere inspired screenwriter Andrew Kevin Walker while writing Se7en?",
+    "options_tr": [
+      "New York City (1990'ların başında Tower Records'ta çalışırken)",
+      "London",
+      "Detroit",
+      "Seattle"
+    ],
+    "options_en": [
+      "New York City (while working at Tower Records)",
+      "London",
+      "Detroit",
+      "Seattle"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Walker, New York'ta geçirdiği zorlu dönemde gördüğü karanlık sokak atmosferinden ilhamla senaryoyu yazmıştır.",
+    "explanation_en": "Walker drew inspiration from his grim experiences living in New York City.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q49",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Se7en'ın adı genellikle hangi rakamla stilize edilerek yazılır?",
+    "question_en": "How is the title of the film Seven stylized in promotional materials and credits?",
+    "options_tr": [
+      "S3v3n",
+      "VII",
+      "Se7en",
+      "7even"
+    ],
+    "options_en": [
+      "S3v3n",
+      "VII",
+      "Se7en",
+      "7even"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film afişlerinde ve jeneriğinde 'Se7en' şeklinde stilize edilmiştir.",
+    "explanation_en": "The title is famously stylized as 'Se7en.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_020_q50",
+    "showId": "movie_020",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "John Doe'nun kurbanlarından 'Kibir' (Pride) dışındaki diğer kadın kurban kimdir?",
+    "question_en": "Besides the 'Pride' model, who is the other female victim in John Doe's plan?",
+    "options_tr": [
+      "Kütüphane görevlisi",
+      "Polis şefinin kızı",
+      "Tracy Mills (Kıskançlık / Envy kurbanı olarak başı kutudadır)",
+      "Somerset'in eski sevgilisi"
+    ],
+    "options_en": [
+      "The librarian",
+      "The captain's daughter",
+      "Tracy Mills (whose head is in the box for Envy)",
+      "Somerset's ex"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tracy Mills, John Doe'nun Mills'in hayatını kıskanması nedeniyle öldürülüp kutuya konulan kurbandır.",
+    "explanation_en": "Tracy Mills is killed by John Doe as part of his 'Envy' sin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

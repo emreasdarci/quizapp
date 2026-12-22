@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_046_q01",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Community dizisinde Jeff Winger ve çalışma grubunun ders çalıştığı halk yüksekokulunun adı nedir?",
+    "question_en": "What is the name of the community college attended by Jeff Winger and the study group in Community?",
+    "options_tr": [
+      "Greendale Community College",
+      "City College",
+      "Pawnee Community College",
+      "Bayside College"
+    ],
+    "options_en": [
+      "Greendale Community College",
+      "City College",
+      "Pawnee Community College",
+      "Bayside College"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi, Kolorado'daki kurgusal Greendale Community College kampüsünde geçer.",
+    "explanation_en": "The series is set at the fictional Greendale Community College in Colorado.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q02",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jeff Winger'ın barodan uzaklaştırılmasının ve okula geri dönmek zorunda kalmasının sebebi nedir?",
+    "question_en": "Why is Jeff Winger suspended from the bar and forced to enroll at Greendale?",
+    "options_tr": [
+      "Müvekkiline rüşvet vermesi",
+      "Columbia Üniversitesi diplomasının sahte çıkması",
+      "Mahkemede hakime hakaret etmesi",
+      "Vergi kaçırması"
+    ],
+    "options_en": [
+      "Bribing a client",
+      "His Columbia University degree turned out to be fake",
+      "Insulting a judge in court",
+      "Tax evasion"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jeff, lisans diplomasının Kolombiya Üniversitesi değil Kolombiya ülkesinden sahte bir belge olduğu ortaya çıkınca okulda gerçek bir diploma almak zorunda kalır.",
+    "explanation_en": "Jeff is disbarred when it's discovered his degree from 'Columbia' wasn't a legitimate US bachelor's degree.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q03",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin ilk bölümünde Jeff, Abed'in Britta hakkındaki tüm detayları tek seferde aktarması üzerine ona hangi meşhur cümleyi söyler?",
+    "question_en": "In the pilot episode, what famous line does Jeff say to Abed after Abed effortlessly shares all the details about Britta?",
+    "options_tr": [
+      "Sen bir dahisin, Abed",
+      "Seni işe alıyorum",
+      "Abed, artık değerini görüyorum",
+      "Bunu nereden biliyorsun?"
+    ],
+    "options_en": [
+      "You are a genius, Abed",
+      "I'm hiring you",
+      "Abed, I see your value now",
+      "How do you know that?"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jeff 'Abed, I see your value now' dediğinde Abed bunun şimdiye kadar duyduğu en güzel şey olduğunu söyler.",
+    "explanation_en": "When Jeff says 'Abed, I see your value now', Abed replies that it's the nicest thing anyone has ever said to him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q04",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Hayranların dizinin iptal edilmemesi ve devam etmesi için sahiplendiği, Abed'in ilk kez 'The Cape' dizisi için kullandığı slogan hangisidir?",
+    "question_en": "Which slogan, originally used by Abed for the short-lived show 'The Cape', was adopted by Community fans to campaign for the show's survival?",
+    "options_tr": [
+      "#SaveGreendale",
+      "#StreetsAhead",
+      "#CoolCoolCool",
+      "#SixSeasonsAndAMovie"
+    ],
+    "options_en": [
+      "#SaveGreendale",
+      "#StreetsAhead",
+      "#CoolCoolCool",
+      "#SixSeasonsAndAMovie"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Abed'in 2. sezondaki 'Six seasons and a movie!' repliği dizinin efsanevi sloganına dönüşmüştür.",
+    "explanation_en": "Abed's line 'Six seasons and a movie!' from Season 2 became the legendary rallying cry for fans.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q05",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Troy ve Abed'in bölümlerin sonunda sunduğu hayali sabah programının adı nedir?",
+    "question_en": "What is the name of the fictional morning talk show hosted by Troy and Abed in episode tags?",
+    "options_tr": [
+      "Troy and Abed in the Morning!",
+      "Greendale Today",
+      "Study Room Live",
+      "Human Being Hour"
+    ],
+    "options_en": [
+      "Troy and Abed in the Morning!",
+      "Greendale Today",
+      "Study Room Live",
+      "Human Being Hour"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Troy ve Abed kameralar veya seyirci olmamasına rağmen 'Troy and Abed in the Morning!' programını sunar.",
+    "explanation_en": "Troy and Abed host 'Troy and Abed in the Morning!' even without real cameras or an audience.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q06",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Greendale'in okul maskotu olan ve kimseyi gücendirmemek için tamamen nötr tasarlanan beyaz figürün adı nedir?",
+    "question_en": "What is the name of Greendale's school mascot, designed to be completely neutral so as not to offend anyone?",
+    "options_tr": [
+      "The Greendale Wolf",
+      "The Greendale Human Being",
+      "The Study Bear",
+      "The Dean's Buddy"
+    ],
+    "options_en": [
+      "The Greendale Wolf",
+      "The Greendale Human Being",
+      "The Study Bear",
+      "The Dean's Buddy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dean Pelton ve Pierce tarafından tasarlanan maskot 'Greendale Human Being' adını taşır.",
+    "explanation_en": "Designed by Dean Pelton and Pierce, the mascot is called the 'Greendale Human Being'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q07",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eşya ve kostüm detayı, okulda her şeyin kontrolden çıktığı hangi efsanevi tematik bölümleri simgeler?",
+    "question_en": "The prop and gear shown in the illustration symbolize which legendary themed episodes where campus descends into chaos?",
+    "options_tr": [
+      "Klasik Müzik Yarışması",
+      "Zombi Salgını",
+      "Paintball Savaşları",
+      "Masa Tenisi Turnuvası"
+    ],
+    "options_en": [
+      "Classical Music Contest",
+      "Zombie Outbreak",
+      "Paintball Wars",
+      "Ping Pong Tournament"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'Modern Warfare' ve 2. sezon finalindeki paintball bölümleri aksiyon filmi parodileriyle kültleşmiştir.",
+    "explanation_en": "The paintball episodes ('Modern Warfare' and the Season 2 finale) became cult classics parodying action cinema.",
+    "imageAsset": "assets/images/questions/show_046_q07.png",
+    "visualPrompt_en": "A bright neon paintball marker splattered with colorful paint drops beside a pair of protective goggles on a library study table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q08",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki nesne, 3. sezonun 'Remedial Chaos Theory' bölümünde hangi olayın tetikleyicisidir?",
+    "question_en": "In the Season 3 episode 'Remedial Chaos Theory', what does the object shown trigger?",
+    "options_tr": [
+      "Sınav sorularının çalınması",
+      "Okulun tatile girmesi",
+      "Dekanlık seçimlerinin iptali",
+      "Yedi farklı paralel zaman çizelgesinin oluşması"
+    ],
+    "options_en": [
+      "Theft of exam papers",
+      "School closing for vacation",
+      "Cancellation of the Dean election",
+      "The creation of seven different parallel timelines"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jeff'in pizzayı kimin alacağını belirlemek için altı yüzlü zarı atmasıyla yedi paralel gerçeklik ortaya çıkar.",
+    "explanation_en": "Jeff rolling a six-sided die to decide who gets the pizza creates seven parallel timelines.",
+    "imageAsset": "assets/images/questions/show_046_q08.png",
+    "visualPrompt_en": "A single white six-sided die resting next to a closed cardboard pizza box and a fake black felt goatee on a wooden table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q09",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kısa karakter repliği ve tonlaması, Abed Nadir'in bir şeyi onayladığında kullandığı hangi meşhur ifadedir?",
+    "question_en": "This short character line and cadence is Abed Nadir's signature catchphrase when approving of something—what is it?",
+    "options_tr": [
+      "Cool. Cool, cool, cool.",
+      "That's nice!",
+      "Pop! Pop!",
+      "Streets ahead!"
+    ],
+    "options_en": [
+      "Cool. Cool, cool, cool.",
+      "That's nice!",
+      "Pop! Pop!",
+      "Streets ahead!"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Abed, özellikle onayladığı durumlarda hızlı ve ritmik biçimde 'Cool. Cool, cool, cool.' der.",
+    "explanation_en": "Abed famously says 'Cool. Cool, cool, cool.' in a rapid rhythmic cadence.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_046_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated deadpan rhythmic male voice saying 'Cool. Cool, cool, cool.'"
+  },
+  {
+    "id": "show_046_q10",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan coşkulu iki kelimelik slogan, Greendale'de partilerin vazgeçilmezi olan hangi yan karakterin tek repliğidir?",
+    "question_en": "This enthusiastic two-word catchphrase is the signature line of which supporting party-loving Greendale student?",
+    "options_tr": [
+      "Starburns",
+      "Magnitude ('Pop! Pop!')",
+      "Garrett",
+      "Leonard"
+    ],
+    "options_en": [
+      "Starburns",
+      "Magnitude ('Pop! Pop!')",
+      "Garrett",
+      "Leonard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Magnitude karakteri neredeyse her sahnede kalabalığı coşturan 'Pop! Pop!' repliğiyle bilinir.",
+    "explanation_en": "Magnitude is famous for his one-man-party catchphrase 'Pop! Pop!' in almost every scene.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_046_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated energetic young male voice shouting 'Pop! Pop!' with crowd cheer."
+  },
+  {
+    "id": "show_046_q11",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Pierce Hawthorne, 1. sezonun 'Contemporary American Poultry' bölümünde hangi deyimi literatüre sokmaya çalışıp 'Soruyorsan çok geridesin' der?",
+    "question_en": "In 'Contemporary American Poultry', which phrase does Pierce Hawthorne try to coin, telling others 'If you have to ask, you're streets behind'?",
+    "options_tr": [
+      "Ahead of the curve",
+      "Miles beyond",
+      "Streets ahead",
+      "Next level"
+    ],
+    "options_en": [
+      "Ahead of the curve",
+      "Miles beyond",
+      "Streets ahead",
+      "Next level"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Pierce 'Streets ahead' ifadesinin 'verbal wildfire' (sözel yangın) olduğunu iddia eder.",
+    "explanation_en": "Pierce insists 'Streets ahead' is verbal wildfire and tells Annie she's 'streets behind' for asking.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q12",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Britta'nın telaffuzu yüzünden tüm grubun kahkahalara boğulduğu yiyecek kelimesi nedir?",
+    "question_en": "Which food word does Britta mispronounce, causing the entire study group to laugh at her?",
+    "options_tr": [
+      "Croissant",
+      "Quiche",
+      "Espresso",
+      "Bagel ('Baggle')"
+    ],
+    "options_en": [
+      "Croissant",
+      "Quiche",
+      "Espresso",
+      "Bagel ('Baggle')"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Physical Education' bölümünde Britta'nın 'bagel' yerine 'baggle' demesi grubun klasik şakasına dönüşür.",
+    "explanation_en": "In 'Physical Education', Britta's pronunciation of 'bagel' as 'baggle' becomes an ongoing group joke.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q13",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Abed'in okul kafeteryasında tavuk şeritleri (chicken fingers) dağıtarak bir mafya patronuna dönüştüğü bölümde, kendisini ve grubu hangi film türünde hisseder?",
+    "question_en": "In 'Contemporary American Poultry', when Abed controls the cafeteria's chicken fingers, what film genre does he narrate the story as?",
+    "options_tr": [
+      "Mafya filmi (Goodfellas parodisi)",
+      "Kovboy filmi",
+      "Bilim kurgu",
+      "Müikal"
+    ],
+    "options_en": [
+      "Mafia movie (Goodfellas parody)",
+      "Western film",
+      "Sci-fi thriller",
+      "Musical"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Abed, 'Kendimi bildim bileli bir mafya filminde olmak istemişimdir' diyerek Goodfellas tarzı anlatım yapar.",
+    "explanation_en": "Abed narrates in classic Goodfellas mafia-movie style, saying he always wanted to be in a mafia movie.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q14",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Señor Chang, 1. sezonda aslında İspanyolca bilmediği ortaya çıkıp kovulduktan sonra 2. ve 3. sezonlarda sırasıyla hangi rollere bürünür?",
+    "question_en": "After being exposed as not knowing Spanish and fired in Season 1, what roles does Ben Chang take on in Seasons 2 and 3?",
+    "options_tr": [
+      "Müzik hocası ve aşçı",
+      "Öğrenci ve kampüs güvenlik görevlisi",
+      "Müdür ve avukat",
+      "Kütüphaneci ve koç"
+    ],
+    "options_en": [
+      "Music teacher and chef",
+      "Student and campus security guard",
+      "Principal and lawyer",
+      "Librarian and coach"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Chang 2. sezonda öğrenci olarak geri döner, 3. sezonda ise kampüs güvenlik görevlisi olup okulu ele geçirir.",
+    "explanation_en": "Chang returns as a student in Season 2 and becomes a campus security guard who takes over the school in Season 3.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q15",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "4. sezonda Chang'in okul yönetimini kandırmak için uydurduğu sahte hafıza kaybı hastalığının adı nedir?",
+    "question_en": "In Season 4, what is the name of the fake amnesia condition Ben Chang invents to trick Greendale's administration?",
+    "options_tr": [
+      "Greendalitis",
+      "Studymnesia",
+      "Changnesia",
+      "Benitis"
+    ],
+    "options_en": [
+      "Greendalitis",
+      "Studymnesia",
+      "Changnesia",
+      "Benitis"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Chang, 'Kevin' adıyla dolaşıp 'Changnesia' hastasıymış gibi davranarak grubun arasına sızar.",
+    "explanation_en": "Going by the name 'Kevin', Chang claims to suffer from 'Changnesia' to infiltrate the school again.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q16",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Troy Barnes lisedeki Amerikan futbolu bursunu hangi kasıtlı hareketi yüzünden kaybetmiştir?",
+    "question_en": "How did Troy Barnes lose his college football scholarship before enrolling at Greendale?",
+    "options_tr": [
+      "Sınavda kopya çektiği için",
+      "Maça geç kaldığı için",
+      "Antrenörle kavga ettiği için",
+      "İki omzunu birden çıkaran bir fıçı taklası (keg flip) attığı için"
+    ],
+    "options_en": [
+      "Cheating on an exam",
+      "Missing a championship game",
+      "Fighting with the coach",
+      "Dislocating both shoulders doing a keg flip on purpose"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Troy yıldızlık baskısından kaçmak için bilerek fıçı taklası atıp iki omzunu çıkarmıştır.",
+    "explanation_en": "Troy intentionally dislocated both shoulders doing a keg flip to escape the pressure of high school stardom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q17",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dean Craig Pelton'ın çalışma odasına girip duyuru yaparken sıkça kullandığı kostüm ve kelime oyunu geleneği nedir?",
+    "question_en": "What is Dean Craig Pelton's recurring habit whenever he enters the study room to make an announcement?",
+    "options_tr": [
+      "Abartılı kostümler giyip adına ('Dean') göre kelime oyunu yapması",
+      "Şarkı söyleyerek girmesi",
+      "Herkese kahve dağıtması",
+      "Zil çalması"
+    ],
+    "options_en": [
+      "Wearing extravagant costumes and making 'Dean' puns",
+      "Singing an opera aria",
+      "Handing out free coffee",
+      "Ringing a brass bell"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dean Pelton, 'Frankly my dear, I don't give a dean' gibi kelime oyunlarıyla kostüm şovları yapar.",
+    "explanation_en": "Dean Pelton barges in wearing elaborate outfits while delivering puns built around the word 'Dean'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q18",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eşya dizilimi ve takma sakal, çalışma grubunun en kaotik paralel evrenini ifade eden hangi kavramı simgeler?",
+    "question_en": "The items and felt goatee shown in the illustration symbolize which infamous alternate reality from Community?",
+    "options_tr": [
+      "Altın Çağ",
+      "En Karanlık Zaman Çizelgesi (The Darkest Timeline)",
+      "Greendale Cenneti",
+      "Kayıp Sezon"
+    ],
+    "options_en": [
+      "The Golden Age",
+      "The Darkest Timeline",
+      "Greendale Heaven",
+      "The Lost Season"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Zar 1 geldiğinde Pierce vurulur, Jeff kolunu kaybeder, Annie akıl hastanesine düşer ve Evil Abed keçe keçi sakalları dağıtır.",
+    "explanation_en": "When the die lands on 1, chaos ensues and Evil Abed hands out black felt goatees for 'The Darkest Timeline'.",
+    "imageAsset": "assets/images/questions/show_046_q18.png",
+    "visualPrompt_en": "A black paper cutout goatee next to a fallen plastic troll doll and small decorative flames on a wooden table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q19",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kostümlü ve yüzü makyajlı figür, 2. sezondaki hangi ünlü bölüm yüzünden yıllar sonra dijital platformlardan geçici olarak kaldırılmıştı?",
+    "question_en": "The tabletop game scene with a dark elf character shown here led to which acclaimed Season 2 episode being temporarily pulled from streaming platforms?",
+    "options_tr": [
+      "Modern Warfare",
+      "Cooperative Calligraphy",
+      "Advanced Dungeons & Dragons",
+      "Abed's Uncontrollable Christmas"
+    ],
+    "options_en": [
+      "Modern Warfare",
+      "Cooperative Calligraphy",
+      "Advanced Dungeons & Dragons",
+      "Abed's Uncontrollable Christmas"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Chang'in kara elf kostümüyle siyah makyaj yapması nedeniyle 'Advanced Dungeons & Dragons' bölümü 2020'de bazı platformlardan kaldırılmış, sonra Peacock'ta geri dönmüştür.",
+    "explanation_en": "Chang's dark elf makeup led 'Advanced Dungeons & Dragons' to be removed from Netflix/Hulu in 2020 before returning on Peacock.",
+    "imageAsset": "assets/images/questions/show_046_q19.png",
+    "visualPrompt_en": "A tabletop role-playing game setup with polyhedral dice, character sheets, and a miniature elf figurine with silver hair on a wooden desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q20",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki ikonik mor kalem, 'Cooperative Calligraphy' (Şişe Bölümü) bölümünde grubun odada kilitli kalmasına nasıl yol açar?",
+    "question_en": "How does the purple pen shown here cause the study group to lock themselves in the room in 'Cooperative Calligraphy'?",
+    "options_tr": [
+      "Sınav cevapları kalemin içindedir",
+      "Dekan kalemi ödül olarak saklar",
+      "Jeff kalemi kırar",
+      "Annie kaleminin kaybolduğunu fark eder ve herkesi aramadan odadan çıkarmaz"
+    ],
+    "options_en": [
+      "Exam answers are hidden inside it",
+      "The Dean hides it as a prize",
+      "Jeff snaps the pen in half",
+      "Annie notices her pen is missing and refuses to let anyone leave until they find the thief"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Annie'nin mor kalemini çalanın aslında Troy'un maymunu 'Annie's Boobs' olduğu ortaya çıkar.",
+    "explanation_en": "Annie locks down the study room over her missing purple pen, which turns out to have been stolen by Troy's monkey, Annie's Boobs.",
+    "imageAsset": "assets/images/questions/show_046_q20.png",
+    "visualPrompt_en": "A single glossy purple ballpoint pen resting on an open spiral notebook beside a wooden vent grate, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q21",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli ıslıklı melodi, 1. sezonun 'Modern Warfare' öncesi veya açılış sahnelerinde sıkça duyulan, dizinin hangi müzikal imzasıdır?",
+    "question_en": "This upbeat whistling and acoustic guitar motif is a recurring musical signature in Community—what is it?",
+    "options_tr": [
+      "Daybreak (Michael Haggins)",
+      "Greendale Marşı",
+      "Troy ve Abed Sabah Jeneriği",
+      "Pierce'ın Org Şarkısı"
+    ],
+    "options_en": [
+      "Daybreak (Michael Haggins)",
+      "Greendale Fight Song",
+      "Troy and Abed Morning Jingle",
+      "Pierce's Organ Song"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Michael Haggins'in yumuşak caz parçası 'Daybreak', 3. sezondan itibaren karakterlerin sıkça mırıldandığı bir running gag haline gelmiştir.",
+    "explanation_en": "Michael Haggins' smooth jazz track 'Daybreak' became a beloved running gag hummed by characters throughout the show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_046_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated smooth jazz saxophone and whistling motif reminiscent of an upbeat sitcom running gag."
+  },
+  {
+    "id": "show_046_q22",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu komik şarkı nakaratı, Troy ve Abed'in 1. sezondaki hangi İspanyolca ödevinden çıkmıştır?",
+    "question_en": "This comedic rap chant comes from which Season 1 Spanish class assignment performed by Troy and Abed?",
+    "options_tr": [
+      "Señor Chang Rap",
+      "La Biblioteca (Donde está la biblioteca)",
+      "Taco Night",
+      "Greendale Fiesta"
+    ],
+    "options_en": [
+      "Señor Chang Rap",
+      "La Biblioteca (Donde está la biblioteca)",
+      "Taco Night",
+      "Greendale Fiesta"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Troy ve Abed'in 'Donde está la biblioteca? Me llamo T-Bone, la araña discoteca' rapi dizinin en ikonik sahnelerindendir.",
+    "explanation_en": "Troy and Abed's Spanish rap 'Donde está la biblioteca? Me llamo T-Bone, la araña discoteca' is one of the show's most iconic moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_046_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated rhythmic beatboxing and playful spoken-word Spanish phrase cadence."
+  },
+  {
+    "id": "show_046_q23",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1. sezonun Cadılar Bayramı bölümünde Abed Batman kostümüyle dolaşırken, Jeff ona partiye kalıp kalmayacağını sorduğunda Abed nasıl yanıt verir?",
+    "question_en": "In the Season 1 Halloween episode, when Jeff asks Abed (in a Batman costume) if he's staying for the party, how does Abed respond?",
+    "options_tr": [
+      "Partide kurabiye varsa kalırım",
+      "Sadece Troy gelirse kalırım",
+      "Eğer kalırsam ortada parti kalmaz; gece dışarıda nöbette olmalıyım",
+      "Ben Batman değilim, ben Abed'im"
+    ],
+    "options_en": [
+      "I'll stay if there are cookies",
+      "Only if Troy comes",
+      "If I stay, there can be no party; I must be out there in the night, staying vigilant",
+      "I'm not Batman, I'm Abed"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Abed kalın Batman sesiyle uzun bir monolog çekip 'Am I a bird? No. I'm a bat. I am Batman' der.",
+    "explanation_en": "Abed delivers a gravelly Batman monologue ending with 'Am I a bird? No. I'm a bat. I am Batman.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q24",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'Basic Lupine Urology' (3. sezon) bölümünde grup, biyoloji laboratuvarındaki tatlı patates (yam) deneyinin sabote edilmesini hangi ünlü polisiye dizinin formatında araştırır?",
+    "question_en": "In 'Basic Lupine Urology', the study group investigates the sabotage of their biology yam experiment as a direct homage to which crime drama?",
+    "options_tr": [
+      "CSI: Miami",
+      "NCIS",
+      "The Wire",
+      "Law & Order"
+    ],
+    "options_en": [
+      "CSI: Miami",
+      "NCIS",
+      "The Wire",
+      "Law & Order"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bölüm adı, Law & Order yaratıcısı Dick Wolf'un adına (Lupine = kurt) göndermedir ve aynı sahne geçiş sesini kullanır.",
+    "explanation_en": "The title puns on Law & Order creator Dick Wolf ('Lupine' = wolf) and uses the exact 'dun-dun' scene transition.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q25",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Pierce Hawthorne'un 5. sezondaki ölümünün ardından düzenlenen vasiyet okuma toplantısında, Pierce her bir grup üyesine neden ilginç miraslar (ve birer tüp sperm) bırakır?",
+    "question_en": "In Season 5's 'Cooperative Polygraphy', why does Pierce's executor force the group to take a polygraph test before receiving his bequests (including cylinders of sperm)?",
+    "options_tr": [
+      "Onu kimin öldürdüğünü veya son şakasını itiraf ettirmek için",
+      "Okul borçlarını ödemek için",
+      "Yeni bir şirket kurmak için",
+      "Troy'u mirasçı seçmek için"
+    ],
+    "options_en": [
+      "To ensure none of them murdered him and to test their honesty with uncomfortable truths",
+      "To pay off school debts",
+      "To start a new company",
+      "To pick Troy as sole heir"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Pierce'ın vasiyetindeki yalan makinesi testi grubun birbirinden sakladığı tüm sırları ortaya döker; Troy ise milyon dolarlık mirası almak için tek başına dünya turuna çıkmak zorundadır.",
+    "explanation_en": "Pierce's polygraph test forces everyone to confess hidden secrets, while Troy must sail around the world alone to inherit Pierce's fortune.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q26",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Troy ve Abed'in 3. sezondaki büyük kavgasının fitilini ateşleyen 'Pillows and Blankets' savaşında iki taraf hangi malzemelerle kale kurmuştur?",
+    "question_en": "In the Season 3 mockumentary episode 'Pillows and Blankets', what two materials divide Troy and Abed's rival forts?",
+    "options_tr": [
+      "Karton kutular ve masalar",
+      "Yastıklar (Abed) ve Battaniyeler (Troy)",
+      "Kitaplar ve sandalyeler",
+      "Çadırlar ve minderler"
+    ],
+    "options_en": [
+      "Cardboard boxes and desks",
+      "Pillows (Abed) and Blankets (Troy)",
+      "Books and chairs",
+      "Tents and cushions"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ken Burns'ün 'The Civil War' belgeselini parodi eden bölümde 'New Fluffytown' ve 'Blanketsburg' karşı karşıya gelir.",
+    "explanation_en": "Parodying Ken Burns' 'The Civil War', the episode pits Abed's New Fluffytown (pillows) against Troy's Blanketsburg (blankets).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q27",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Dan Harmon'ın görevden alınmasıyla dizinin tonunun değişmesini hayranlar ve sonraki sezonlarda bizzat karakterler nasıl adlandırmıştır?",
+    "question_en": "How did fans and later the characters themselves playfully refer to Season 4 after creator Dan Harmon was temporarily fired?",
+    "options_tr": [
+      "Kayıp Yıl",
+      "Karanlık Dönem",
+      "Gaz Sızıntısı Yılı (The Gas Leak Year)",
+      "Alternatif Sezon"
+    ],
+    "options_en": [
+      "The Lost Year",
+      "The Dark Era",
+      "The Gas Leak Year",
+      "The Alternate Season"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "5. ve 6. sezonlarda karakterler 4. sezondaki garip davranışları 'geçen yılki gaz sızıntısına' bağlar.",
+    "explanation_en": "In Seasons 5 and 6, characters repeatedly blame their strange behavior during Season 4 on 'the gas leak year'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q28",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Greendale'in gizli ve tarikat benzeri 'Klima Tamir Okulu'nun (Air Conditioning Repair School) başında bulunan ve Troy'u kendi tarafına çekmeye çalışan dekan yardımcısını kim canlandırır?",
+    "question_en": "Who plays Vice Dean Laybourne, the head of Greendale's cult-like Air Conditioning Repair School who tries to recruit Troy?",
+    "options_tr": [
+      "Bill Murray",
+      "Keith David",
+      "Jonathan Banks",
+      "John Goodman"
+    ],
+    "options_en": [
+      "Bill Murray",
+      "Keith David",
+      "Jonathan Banks",
+      "John Goodman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John Goodman, 3. sezonda at kuyruklu ve keçi sakallı Vice Dean Laybourne rolüyle yer alır.",
+    "explanation_en": "John Goodman portrays the intimidating Vice Dean Laybourne in Season 3.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q29",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kil (stop-motion) animasyon stili, Abed'in 2. sezonda annesinin gelmeyeceğini öğrendiği hangi Noel bölümünde kullanılmıştır?",
+    "question_en": "The stop-motion claymation style shown here was used in which Season 2 Christmas episode when Abed learns his mother isn't visiting?",
+    "options_tr": [
+      "Abed's Uncontrollable Christmas",
+      "Comparative Religion",
+      "Regional Holiday Music",
+      "Intro to Knots"
+    ],
+    "options_en": [
+      "Abed's Uncontrollable Christmas",
+      "Comparative Religion",
+      "Regional Holiday Music",
+      "Intro to Knots"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tamamı stop-motion animasyonla çekilen 'Abed's Uncontrollable Christmas', Emmy ödülü kazanmıştır.",
+    "explanation_en": "Animated entirely in Rankin/Bass-style stop-motion, 'Abed's Uncontrollable Christmas' won an Emmy Award.",
+    "imageAsset": "assets/images/questions/show_046_q29.png",
+    "visualPrompt_en": "A snowy winter wonderland miniature diorama with claymation-style pine trees and a glowing golden train ticket, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q30",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki telefon kulübesi benzeri mavi/gri cihaz, Abed ve Troy'un hayranı olduğu Doctor Who parodisi olan hangi kurgusal İngiliz dizisine aittir?",
+    "question_en": "The time-traveling booth shown here belongs to which fictional British sci-fi show parodied in Community as a nod to Doctor Who?",
+    "options_tr": [
+      "Captain Quantum",
+      "Inspector Spacetime",
+      "Professor Chronos",
+      "Time Constable"
+    ],
+    "options_en": [
+      "Captain Quantum",
+      "Inspector Spacetime",
+      "Professor Chronos",
+      "Time Constable"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Troy ve Abed'in takıntılı olduğu kurgusal dizi 'Inspector Spacetime', 'Sorun nerede değil, ne zaman?' sloganıyla bilinir.",
+    "explanation_en": "Troy and Abed's favorite fictional show 'Inspector Spacetime' uses the catchphrase 'The question isn't where, Constable, but when!'",
+    "imageAsset": "assets/images/questions/show_046_q30.png",
+    "visualPrompt_en": "A vintage British red telephone booth standing on a cobblestone street with swirling cosmic stars around it, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q31",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır tempolu kovboy düellosu müziği, 2. sezonun sonundaki iki bölümlük paintball savaşında hangi parodiyi işaret eder?",
+    "question_en": "This tense spaghetti-Western whistling and guitar sting signals the homage in which two-part Season 2 paintball finale?",
+    "options_tr": [
+      "Advanced Paintball",
+      "Modern Warfare",
+      "A Fistful of Paintballs / For a Few Paintballs More",
+      "Greendale Shootout"
+    ],
+    "options_en": [
+      "Advanced Paintball",
+      "Modern Warfare",
+      "A Fistful of Paintballs / For a Few Paintballs More",
+      "Greendale Shootout"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İlk bölüm Sergio Leone'nin Spagetti Western'lerini, ikinci bölüm ise Star Wars'u parodi eder.",
+    "explanation_en": "Part 1 ('A Fistful of Paintballs') spoofs Sergio Leone's Spaghetti Westerns, while Part 2 spoofs Star Wars.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_046_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated Spaghetti Western twangy electric guitar and dramatic whistle sting."
+  },
+  {
+    "id": "show_046_q32",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu ikonik iki notalı mahkeme/polisiye geçiş sesi, 3. sezonun 'Basic Lupine Urology' bölümünde ne zaman çalar?",
+    "question_en": "When does this iconic two-note crime-drama transition sound play in the Season 3 episode 'Basic Lupine Urology'?",
+    "options_tr": [
+      "Her sınav açıklandığında",
+      "Chang konuşmaya başladığında",
+      "Dekan odaya girdiğinde",
+      "Law & Order parodisi olarak mekan ve zaman başlık kartları ekrana geldiğinde"
+    ],
+    "options_en": [
+      "Whenever exam grades are announced",
+      "When Chang starts speaking",
+      "When the Dean enters the room",
+      "As Law & Order-style location and time title cards appear between scenes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bölüm boyunca gerçek Law & Order gibi siyah zemin üzerine yer ve saat kartlarıyla 'dun-dun' efekti kullanılır.",
+    "explanation_en": "Throughout the episode, black title cards with location and time appear accompanied by the 'dun-dun' sound effect.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_046_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated deep double-struck anvil/percussion two-note procedural drama transition sting."
+  },
+  {
+    "id": "show_046_q33",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin açılış tema şarkısı 'At Least It Was Here' hangi grup tarafından seslendirilmiştir?",
+    "question_en": "Which band performs Community's opening theme song, 'At Least It Was Here'?",
+    "options_tr": [
+      "The 88",
+      "Ludwig Göransson",
+      "Barenaked Ladies",
+      "They Might Be Giants"
+    ],
+    "options_en": [
+      "The 88",
+      "Ludwig Göransson",
+      "Barenaked Ladies",
+      "They Might Be Giants"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizinin müziklerini Ludwig Göransson bestelemiş olsa da açılış şarkısı 'At Least It Was Here' The 88 grubuna aittir.",
+    "explanation_en": "While Ludwig Göransson composed the score, the theme song 'At Least It Was Here' is performed by The 88.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q34",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Community'nin 1–3. sezonlarında birçok efsanevi bölümü (Modern Warfare, Pillows and Blankets vb.) yöneten ve sonrasında Marvel'ın 'Captain America: The Winter Soldier' ile 'Avengers: Endgame' filmlerini çeken yönetmen ikilisi kimdir?",
+    "question_en": "Which directing duo helmed many iconic early Community episodes before going on to direct 'Captain America: The Winter Soldier' and 'Avengers: Endgame'?",
+    "options_tr": [
+      "Dan Harmon ve Chris McKenna",
+      "Anthony ve Joe Russo",
+      "Phil Lord ve Christopher Miller",
+      "Matt ve Ross Duffer"
+    ],
+    "options_en": [
+      "Dan Harmon and Chris McKenna",
+      "Anthony and Joe Russo",
+      "Phil Lord and Christopher Miller",
+      "Matt and Ross Duffer"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Russo Kardeşler (Anthony ve Joe Russo), Community'deki paintball bölümlerindeki başarıları sayesinde Marvel filmlerine seçilmiştir.",
+    "explanation_en": "Anthony and Joe Russo's work on Community's paintball episodes directly led Marvel to hire them for Captain America and Avengers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q35",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin 6. ve final sezonu, NBC'nin diziyi iptal etmesinin ardından hangi dijital platformda yayınlanmıştır?",
+    "question_en": "After NBC canceled Community following Season 5, which streaming platform revived it for its sixth and final season?",
+    "options_tr": [
+      "Hulu",
+      "Netflix",
+      "Yahoo! Screen",
+      "Peacock"
+    ],
+    "options_en": [
+      "Hulu",
+      "Netflix",
+      "Yahoo! Screen",
+      "Peacock"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yahoo! Screen, 2015 yılında 13 bölümlük 6. sezonu yayınlamış ve ardından platform kapatılmıştır.",
+    "explanation_en": "Yahoo! Screen revived Community for its 13-episode sixth season in 2015 before shutting down in early 2016.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q36",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "5. sezonda Donald Glover'ın ayrılmasının ardından çalışma grubuna ve 'Save Greendale' komitesine kriminoloji profesörü Buzz Hickey rolüyle katılan ünlü oyuncu kimdir?",
+    "question_en": "Which Breaking Bad and Better Call Saul actor joined the Season 5 cast as criminology professor Buzz Hickey?",
+    "options_tr": [
+      "Giancarlo Esposito",
+      "Dean Norris",
+      "Bob Odenkirk",
+      "Jonathan Banks"
+    ],
+    "options_en": [
+      "Giancarlo Esposito",
+      "Dean Norris",
+      "Bob Odenkirk",
+      "Jonathan Banks"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jonathan Banks, 5. sezonun 11 bölümünde kriminoloji profesörü ve eski polis Buzz Hickey'yi canlandırmıştır.",
+    "explanation_en": "Jonathan Banks appeared in 11 episodes of Season 5 as criminology professor Buzz Hickey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q37",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dan Harmon'ın her Community bölümünün senaryo yapısını kurarken kullandığı, Channel 101 döneminde geliştirdiği sekiz aşamalı anlatım şablonunun adı nedir?",
+    "question_en": "What is the name of the eight-step storytelling template developed by Dan Harmon that was used to structure every episode of Community?",
+    "options_tr": [
+      "Story Circle (Hikaye Çemberi)",
+      "Harmon's Hero Arc",
+      "Three-Act Loop",
+      "Meta Matrix"
+    ],
+    "options_en": [
+      "Story Circle",
+      "Harmon's Hero Arc",
+      "Three-Act Loop",
+      "Meta Matrix"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dan Harmon'ın 'Story Circle' (Hikaye Çemberi) yöntemi Joseph Campbell'ın kahramanın yolculuğundan uyarladığı 8 adımlı döngüdür.",
+    "explanation_en": "Dan Harmon's 'Story Circle' is an eight-step narrative structure adapted from Joseph Campbell's monomyth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q38",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el işi kağıttan yapılmış şapka ve masa düzeni, 1. sezonda Abed'in çalışma grubuyla yaptığı ve 'gibi görünse de aslında derin' olan hangi klasik kağıt katlama sahnesini hatırlatır?",
+    "question_en": "The paper fortune teller (cootie catcher) shown here appears in which iconic Community opening credits sequence?",
+    "options_tr": [
+      "Sadece final bölümü",
+      "1. sezonun jeneriği",
+      "Sadece Cadılar Bayramı özel bölümü",
+      "Sadece 6. sezon jeneriği"
+    ],
+    "options_en": [
+      "Only the series finale",
+      "The show's main opening title sequence",
+      "Only the Halloween special",
+      "Only Season 6's opening"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizinin jeneriği, kağıttan bir 'tuzluk' (fortune teller) oyununun açılıp kapanmasıyla oyuncu ve yapımcı isimlerini gösterir.",
+    "explanation_en": "Community's iconic opening credits feature a folded paper fortune teller opening to reveal the cast and crew names.",
+    "imageAsset": "assets/images/questions/show_046_q38.png",
+    "visualPrompt_en": "A folded white lined-paper fortune teller (cootie catcher) resting on a wooden school desk with subtle doodle sketches, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_046_q39",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu dramatik keman ve piyano eşliğinde söylenen 'O Christmas Troy' nakaratı, 1. sezondaki hangi bölümde Abed tarafından Troy için söylenir?",
+    "question_en": "In which Season 1 episode is this comedic 'O Christmas Troy' carol sung as Troy stands inside a Christmas tree costume?",
+    "options_tr": [
+      "Regional Holiday Music",
+      "Abed's Uncontrollable Christmas",
+      "Comparative Religion",
+      "Pilot"
+    ],
+    "options_en": [
+      "Regional Holiday Music",
+      "Abed's Uncontrollable Christmas",
+      "Comparative Religion",
+      "Pilot"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'Comparative Religion' bölümünde Abed, Jehovah's Witness olan Troy için 'O Christmas Troy' şarkısını söyler; 2011'deki #OccupyNBC flash mob'unda hayranlar da bunu söylemiştir.",
+    "explanation_en": "In 'Comparative Religion', Abed sings 'O Christmas Troy', which fans later sang at the 2011 #OccupyNBC flash mob.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_046_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated playful holiday chimes and acoustic guitar parodying a traditional Christmas carol."
+  },
+  {
+    "id": "show_046_q40",
+    "showId": "show_046",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu duygusal akustik gitar akorları ve 'Troy and Abed in the Morning' sonu atmosferi, 6. sezon finali 'Emotional Consequences of Broadcast Television'da hangi vedayı vurgular?",
+    "question_en": "This bittersweet acoustic chord progression evokes the ending of 'Emotional Consequences of Broadcast Television'—what happens in the final scene at the airport?",
+    "options_tr": [
+      "Jeff okulu kapatır",
+      "Dekan emekli olur",
+      "Pierce geri döner",
+      "Jeff, Abed ve Annie'yi havaalanında uğurlar ve ardından bara geri döner"
+    ],
+    "options_en": [
+      "Jeff shuts down the college",
+      "The Dean retires",
+      "Pierce returns alive",
+      "Jeff drops off Abed and Annie at the airport before returning to the bar with the remaining friends"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Finalde Jeff, Annie (FBI stajı) ve Abed'i (LA'de yapım asistanlığı) uğurladıktan sonra Greendale'de kalan arkadaşlarının yanına döner.",
+    "explanation_en": "In the series finale, Jeff sees off Annie and Abed at the airport before returning to the bar with the friends staying in Greendale.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_046_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated bittersweet indie acoustic guitar and soft synth pad outro."
+  }
+]

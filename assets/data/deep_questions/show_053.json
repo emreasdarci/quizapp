@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "show_053_q01",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Stranger Things dizisi 1980'lerde Indiana eyaletindeki hangi kurgusal kasabada geçmektedir?",
+    "question_en": "In which fictional Indiana town is Stranger Things set during the 1980s?",
+    "options_tr": [
+      "Hawkins",
+      "Derry",
+      "Castle Rock",
+      "Twin Peaks"
+    ],
+    "options_en": [
+      "Hawkins",
+      "Derry",
+      "Castle Rock",
+      "Twin Peaks"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi, 6 Kasım 1983'te Will Byers'ın Hawkins kasabasında kaybolmasıyla başlar.",
+    "explanation_en": "The series begins on November 6, 1983, when Will Byers vanishes in Hawkins, Indiana.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q02",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Eleven (On Bir) karakterinin Mike'a öğrettiği ve dizinin en meşhur dostluk yemini haline gelen üç kelimelik cümle nedir?",
+    "question_en": "What famous three-word rule does Eleven learn from Mike that becomes the show's signature motto?",
+    "options_tr": [
+      "Never give up",
+      "Friends don't lie (Arkadaşlar yalan söylemez)",
+      "Stay together",
+      "Trust no one"
+    ],
+    "options_en": [
+      "Never give up",
+      "Friends don't lie",
+      "Stay together",
+      "Trust no one"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Friends don't lie' repliği Eleven ile Mike arasındaki en güçlü bağ ve kuraldır.",
+    "explanation_en": "'Friends don't lie' is Eleven's most iconic rule and catchphrase throughout the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q03",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Polis Şefi Jim Hopper'ın dizinin ilk bölümünde yardımcısı Flo'ya söylediği ve fincanlara basılan meşhur sabah kuralı nedir?",
+    "question_en": "In the very first episode, what famous morning rule does Chief Jim Hopper tell his receptionist Flo?",
+    "options_tr": [
+      "Asla erken uyanma",
+      "Önce kahvaltı",
+      "Sabahlar kahve ve derin düşünceler içindir (Mornings are for coffee and contemplation)",
+      "Telefonları bağlama"
+    ],
+    "options_en": [
+      "Never wake up early",
+      "Breakfast comes first",
+      "Mornings are for coffee and contemplation",
+      "Hold all calls"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hopper'ın 'Mornings are for coffee and contemplation' repliği Stranger Things hayranlarının en sevdiği sözlerdendir.",
+    "explanation_en": "Hopper's 'Mornings are for coffee and contemplation' is one of the show's most quoted lines.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q04",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1. sezonda Eleven'ın laboratuvardan kaçtıktan sonra Mike'ın evinde tadına bayıldığı ve dizinin simgesine dönüşen donmuş yiyecek hangisidir?",
+    "question_en": "Which frozen breakfast food becomes Eleven's favorite treat in Season 1, causing real-world sales to surge?",
+    "options_tr": [
+      "Pankek",
+      "Dondurulmuş pizza",
+      "Sosisli sandviç",
+      "Eggo waffle'ları"
+    ],
+    "options_en": [
+      "Pancakes",
+      "Frozen pizza",
+      "Corn dogs",
+      "Eggo waffles"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eleven'ın Eggo waffle sevgisi o kadar popüler oldu ki Kellogg's diziyi Super Bowl reklamında kullandı.",
+    "explanation_en": "Eleven's love for Eggo waffles became an instant pop-culture phenomenon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q05",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Çocukların Dungeons & Dragons oynarken adını koydukları, ilk sezonda Will Byers'ı kaçıran paralel boyut (Upside Down) canavarının adı nedir?",
+    "question_en": "What D&D monster name do the boys give to the creature from the Upside Down that abducts Will in Season 1?",
+    "options_tr": [
+      "Demogorgon",
+      "Vecna",
+      "Mind Flayer",
+      "Beholder"
+    ],
+    "options_en": [
+      "Demogorgon",
+      "Vecna",
+      "Mind Flayer",
+      "Beholder"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Will, bölümün başında D&D oyununda 7 attığını söyleyip 'Demogorgon beni yakaladı' dedikten hemen sonra gerçek bir canavar tarafından kaçırılır.",
+    "explanation_en": "Right after Will rolls a 7 and says 'The Demogorgon... it got me' in D&D, a real monster abducts him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q06",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Joyce Byers'ın 1. sezonda Upside Down'daki oğlu Will ile iletişim kurmak için oturma odasının duvarına boyadığı alfabenin üzerine ne asar?",
+    "question_en": "In Season 1, what does Joyce Byers hang over the painted alphabet on her living room wall to communicate with Will?",
+    "options_tr": [
+      "Aynalar",
+      "Renkli yılbaşı ışıkları (Christmas lights)",
+      "Radyolar",
+      "Çanlar"
+    ],
+    "options_en": [
+      "Mirrors",
+      "Colorful Christmas string lights",
+      "Radios",
+      "Bells"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Joyce'un duvarındaki alfabe ve yanıp sönen yılbaşı ışıkları Stranger Things'in en ikonik görsel sahnelerindendir.",
+    "explanation_en": "Joyce's alphabet wall with blinking Christmas lights is one of the most recognizable scenes in modern TV.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q07",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 20 yüzlü zar (D20) ve masa oyunu haritası, Hawkins'teki çocukların hem oynadığı hem de canavarları isimlendirdiği hangi oyunu simgeler?",
+    "question_en": "The 20-sided die (D20) and campaign map shown here represent which tabletop game the kids use to name the Upside Down monsters?",
+    "options_tr": [
+      "Risk",
+      "Magic: The Gathering",
+      "Dungeons & Dragons (D&D)",
+      "Monopoly"
+    ],
+    "options_en": [
+      "Risk",
+      "Magic: The Gathering",
+      "Dungeons & Dragons (D&D)",
+      "Monopoly"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Demogorgon, Mind Flayer ve Vecna isimlerinin tamamı çocukların D&D oyunlarından alınmıştır.",
+    "explanation_en": "The Demogorgon, Mind Flayer, and Vecna are all named after villains from the boys' Dungeons & Dragons campaigns.",
+    "imageAsset": "assets/images/questions/show_053_q07.png",
+    "visualPrompt_en": "A red 20-sided polyhedral die resting on a fantasy tabletop role-playing game map inside a dimly lit 1980s basement, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q08",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki pembe elbise, mavi ceket ve burun kanaması detayı, hangi karakterin 1. sezondaki telekinetik güç kullanımını simgeler?",
+    "question_en": "The pink dress, blue windbreaker, and nosebleed tissue shown here symbolize which character using telekinetic powers in Season 1?",
+    "options_tr": [
+      "Max Mayfield",
+      "Robin Buckley",
+      "Nancy Wheeler",
+      "Eleven (On Bir)"
+    ],
+    "options_en": [
+      "Max Mayfield",
+      "Robin Buckley",
+      "Nancy Wheeler",
+      "Eleven"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eleven güçlerini kullandığında burnu kanar; 1. sezonda Mike'ın verdiği pembe elbise ve sarı perukla kamufle olur.",
+    "explanation_en": "Eleven gets a nosebleed whenever she exerts her psychic powers, and wears a pink dress with a blue jacket in Season 1.",
+    "imageAsset": "assets/images/questions/show_053_q08.png",
+    "visualPrompt_en": "A retro 1980s pastel pink collared dress paired with a dark blue windbreaker and a crumpled white tissue on a basement couch, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q09",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1980'ler synthwave ve nabız gibi atan analog klavye teması, hangi ikonik açılış jeneriğine aittir?",
+    "question_en": "This pulsing 1980s analog synthesizer arpeggio is the unmistakable opening theme of which Netflix series—composed by which band members?",
+    "options_tr": [
+      "Kyle Dixon ve Michael Stein (Survive grubu)",
+      "Daft Punk",
+      "Hans Zimmer",
+      "John Carpenter"
+    ],
+    "options_en": [
+      "Kyle Dixon and Michael Stein (of the band Survive)",
+      "Daft Punk",
+      "Hans Zimmer",
+      "John Carpenter"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Austinli elektronik müzik grubu Survive'dan Kyle Dixon ve Michael Stein, 1980'ler John Carpenter havasını taşıyan bu temayı bestelemiştir.",
+    "explanation_en": "Kyle Dixon and Michael Stein of the synth band Survive composed the show's iconic 1980s-inspired opening theme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_053_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated pulsing 1980s analog synthesizer arpeggio with deep moody bass."
+  },
+  {
+    "id": "show_053_q10",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu korkutucu, derinden gelen dört büyük saat gongu sesi, 4. sezonda kurbanlarının zihnine giren hangi baş düşmanın yaklaştığının habercisidir?",
+    "question_en": "Four ominous, echoing grandfather-clock chimes signal the imminent arrival of which Season 4 villain in his victims' minds?",
+    "options_tr": [
+      "Demogorgon",
+      "Vecna (Henry Creel / 001)",
+      "Mind Flayer",
+      "Dr. Brenner"
+    ],
+    "options_en": [
+      "Demogorgon",
+      "Vecna (Henry Creel / 001)",
+      "Mind Flayer",
+      "Dr. Brenner"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Chrissy, Fred, Patrick ve Max, Vecna tarafından hedef alınmadan önce duvarlarda büyük bir sarkaçlı saati ve dört gong sesini duyarlar.",
+    "explanation_en": "Before Vecna strikes, his victims hear four chilling chimes from a phantom grandfather clock.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_053_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated deep, ominous echoing grandfather clock chimes in a dark hallway."
+  },
+  {
+    "id": "show_053_q11",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Nancy'nin sınıf arkadaşı Barb (Barbara Holland) havuz başında kaybolup öldükten sonra, dizinin hayranları internette hangi etiketi popülerleştirip Emmy adaylığına yol açmıştır?",
+    "question_en": "After Nancy's friend Barb was killed off early in Season 1, what fan hashtag went viral, prompting a Season 2 storyline and an Emmy nod for Shannon Purser?",
+    "options_tr": [
+      "#SaveBarb",
+      "#FreeBarb",
+      "#JusticeForBarb",
+      "#BarbLives"
+    ],
+    "options_en": [
+      "#SaveBarb",
+      "#FreeBarb",
+      "#JusticeForBarb",
+      "#BarbLives"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hayranların '#JusticeForBarb' kampanyası o kadar büyüdü ki 2. sezonda Nancy gerçekten Barb için adalet aramaya başladı.",
+    "explanation_en": "The '#JusticeForBarb' movement became so massive that the Duffer Brothers wrote a Season 2 subplot addressing her fate.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q12",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "4. sezonda Kate Bush'un 1985 tarihli hangi şarkısı Max Mayfield'ı Vecna'nın lanetinden kurtaran 'hayat kurtarıcı şarkı' olarak listelerde yeniden 1 numaraya yükselmiştir?",
+    "question_en": "Which 1985 Kate Bush song saved Max Mayfield from Vecna in Season 4 and surged back to the top of global music charts?",
+    "options_tr": [
+      "Wuthering Heights",
+      "Hounds of Love",
+      "Babooshka",
+      "Running Up That Hill (A Deal with God)"
+    ],
+    "options_en": [
+      "Wuthering Heights",
+      "Hounds of Love",
+      "Babooshka",
+      "Running Up That Hill (A Deal with God)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Running Up That Hill', 'Dear Billy' bölümündeki unutulmaz kaçış sahnesi sayesinde 37 yıl sonra yeniden küresel hit oldu.",
+    "explanation_en": "'Running Up That Hill' topped charts 37 years after its release thanks to Max's iconic escape in 'Dear Billy'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q13",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Troy, Dustin'i bıçakla tehdit edip Mike'ı uçurumdan atlamaya zorladığında Eleven gelip Troy'un kolunu kırar; bunun üzerine Dustin'in sevinçle bağırdığı meşhur replik nedir?",
+    "question_en": "In Season 1, after Eleven rescues Mike from falling off the cliff and breaks Troy's arm, what gleeful line does Dustin shout?",
+    "options_tr": [
+      "O bizim arkadaşımız ve o bir deli! ('She's our friend and she's crazy!')",
+      "O bizim süper kahramanımız!",
+      "Kaçın çocuklar!",
+      "Geri gelmeyin!"
+    ],
+    "options_en": [
+      "She's our friend and she's crazy!",
+      "She's our superhero!",
+      "Run away!",
+      "Don't come back!"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dustin'in 'Yeah, that's right! You better run! She's our friend and she's crazy!' repliği 1. sezonun en sevilen anlarındandır.",
+    "explanation_en": "Dustin yells 'She's our friend and she's crazy!' as Troy and James flee in terror.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q14",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonda Dustin Henderson ve yaz kampında tanıştığı kız arkadaşı Suzie, tüm dünyayı kurtaracak Planck sabiti kodunu öğrenmeden önce telsizde birlikte hangi film şarkısını söylerler?",
+    "question_en": "In the Season 3 finale, what 1984 movie theme song do Dustin and his girlfriend Suzie sing as a duet over the radio before she gives him Planck's constant?",
+    "options_tr": [
+      "Take My Breath Away",
+      "The NeverEnding Story",
+      "Ghostbusters",
+      "Footloose"
+    ],
+    "options_en": [
+      "Take My Breath Away",
+      "The NeverEnding Story",
+      "Ghostbusters",
+      "Footloose"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hopper ve Joyce Rus üssünde ölüm kalım savaşı verirken Dustin ve Suzie'nin 'The NeverEnding Story' düeti dizinin en komik gerilim kırma anıdır.",
+    "explanation_en": "Dustin and Suzie's 'The NeverEnding Story' duet while everyone else faces mortal danger is one of Season 3's funniest moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q15",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Steve Harrington, 1. sezonda popüler ve kaba bir lise öğrencisi olarak başlamasına rağmen sonraki sezonlarda özellikle Dustin ile kurduğu bağ sayesinde hayranların taktığı hangi lakapla anılmaya başlar?",
+    "question_en": "Despite starting out as a typical 1980s jock in Season 1, what affectionate nickname did fans give Steve Harrington for constantly protecting the younger kids?",
+    "options_tr": [
+      "The Sheriff",
+      "The Coach",
+      "The Babysitter (Bebek bakıcısı / Anne Steve)",
+      "The Knight"
+    ],
+    "options_en": [
+      "The Sheriff",
+      "The Coach",
+      "The Babysitter (or 'Mom Steve')",
+      "The Knight"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Çivili beyzbol sopası ve Scoops Ahoy üniformasıyla Steve Harrington, dizinin en sevilen 'bakıcısı' haline gelmiştir.",
+    "explanation_en": "Armed with his nail-studded baseball bat, Steve became the fan-favorite 'Babysitter' of the Hawkins kids.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q16",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "4. sezonda Hellfire Club'ın lideri Eddie Munson, Upside Down'daki karavanın çatısında yarasa sürüsünü (Demobats) çekmek için elektro gitarıyla hangi Metallica şarkısını çalar?",
+    "question_en": "In Season 4, which Metallica song does Eddie Munson shred on his electric guitar atop a trailer in the Upside Down to distract the Demobats?",
+    "options_tr": [
+      "Enter Sandman",
+      "One",
+      "Fade to Black",
+      "Master of Puppets"
+    ],
+    "options_en": [
+      "Enter Sandman",
+      "One",
+      "Fade to Black",
+      "Master of Puppets"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joseph Quinn'in canlandırdığı Eddie Munson'ın 'Master of Puppets' performansı 4. sezonun en ikonik sahnesi olmuş ve şarkıyı yeniden listelere sokmuştur.",
+    "explanation_en": "Eddie Munson's 'Master of Puppets' solo in the Upside Down became an instant classic, sending the track back onto the charts.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q17",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda Joyce'un erkek arkadaşı olan, Hawkins RadioShack'i işleten ve laboratuvardaki herkesi kurtarırken Demodog'lar tarafından öldürülen kahraman karakter kimdir?",
+    "question_en": "Who is Joyce's kind-hearted RadioShack-managing boyfriend in Season 2 who sacrifices himself to save everyone at Hawkins Lab?",
+    "options_tr": [
+      "Bob Newby ('Bob Newby, Superhero')",
+      "Murray Bauman",
+      "Scott Clarke",
+      "Sam Owens"
+    ],
+    "options_en": [
+      "Bob Newby",
+      "Murray Bauman",
+      "Scott Clarke",
+      "Sam Owens"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sean Astin'in canlandırdığı Bob Newby, 'The Spy' ve 'The Mind Flayer' bölümlerinde gerçek bir kahraman olarak anılır.",
+    "explanation_en": "Played by Sean Astin, Bob Newby saves the group by resetting the lab's security system before being killed by Demodogs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q18",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki denizci şapkalı dondurma külahı ve mavi-beyaz çizgili önlük, 3. sezonda Steve ve Robin'in Starcourt Alışveriş Merkezi'nde çalıştığı hangi dükkanı simgeler?",
+    "question_en": "The sailor hat and ice cream cone shown here represent which Starcourt Mall ice cream parlor where Steve and Robin work in Season 3?",
+    "options_tr": [
+      "Baskin-Robbins",
+      "Scoops Ahoy",
+      "Hawkins Creamery",
+      "Dairy Queen"
+    ],
+    "options_en": [
+      "Baskin-Robbins",
+      "Scoops Ahoy",
+      "Hawkins Creamery",
+      "Dairy Queen"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Steve'in 'Ahoy, ladies!' repliği ve Robin ile gizli Rus kodunu çözdükleri Scoops Ahoy 3. sezonun merkezidir.",
+    "explanation_en": "Steve ('Ahoy, ladies!') and Robin crack the secret Russian broadcast while working at Scoops Ahoy in Starcourt Mall.",
+    "imageAsset": "assets/images/questions/show_053_q18.png",
+    "visualPrompt_en": "A retro 1980s blue-and-white striped sailor cap next to a double-scoop waffle ice cream cone on a mall counter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q19",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki çivili ahşap beyzbol sopası, 1. sezonun sonunda Jonathan ve Nancy'ye yardıma koşan hangi karakterin imza silahıdır?",
+    "question_en": "The nail-studded wooden baseball bat shown here is the signature weapon of which character?",
+    "options_tr": [
+      "Jim Hopper",
+      "Billy Hargrove",
+      "Steve Harrington",
+      "Lucas Sinclair"
+    ],
+    "options_en": [
+      "Jim Hopper",
+      "Billy Hargrove",
+      "Steve Harrington",
+      "Lucas Sinclair"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Steve Harrington, 1. sezonun finalinde Jonathan'ın çivilediği sopayı alıp Demogorgon'a karşı döndürdüğünde gerçek bir kahramana dönüşür.",
+    "explanation_en": "Steve Harrington famously wields the nail-studded baseball bat to fend off the Demogorgon and Demodogs.",
+    "imageAsset": "assets/images/questions/show_053_q19.png",
+    "visualPrompt_en": "A classic wooden baseball bat studded with metal nails around the barrel leaning against a dark brick wall, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q20",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Hellfire Club' şeytan boynuzlu tişörtü ve elektro gitar, 4. sezonda okuldaki D&D kulübünün lideri olan hangi karaktere aittir?",
+    "question_en": "The spiked-horn mascot motif and electric guitar shown here belong to the leader of Hawkins High's D&D club in Season 4—who is he?",
+    "options_tr": [
+      "Argyle",
+      "Gareth",
+      "Jason Carver",
+      "Eddie Munson"
+    ],
+    "options_en": [
+      "Argyle",
+      "Gareth",
+      "Jason Carver",
+      "Eddie Munson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eddie Munson liderliğindeki Hellfire Club, Hawkins'teki Satanic Panic (Şeytani Panik) önyargılarının hedefi olur.",
+    "explanation_en": "Eddie Munson leads Hawkins High's Hellfire Club, which becomes the target of the town's 1986 Satanic Panic.",
+    "imageAsset": "assets/images/questions/show_053_q20.png",
+    "visualPrompt_en": "A black-and-white heavy metal style club emblem featuring a horned demon mask, a flaming sword, and an electric guitar pick, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q21",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1982 tarihli The Clash punk-rock gitar rifini ('Should I Stay or Should I Go'), 1. sezonda Will Byers ve Jonathan arasındaki bağda neden kritik bir rol oynar?",
+    "question_en": "Why does The Clash's 'Should I Stay or Should I Go' play such a crucial role in Season 1?",
+    "options_tr": [
+      "Jonathan'ın Will'e öğrettiği bu şarkıyı Will Upside Down'da saklanırken mırıldanır ve Joyce'a yerini belli eder",
+      "Mike'ın zil sesidir",
+      "Radyoda yasaklanmıştır",
+      "Hopper'ın en sevdiği şarkıdır"
+    ],
+    "options_en": [
+      "Jonathan introduced Will to the song, and Will sings it in the Upside Down to signal his location",
+      "It's Mike's ringtone",
+      "It was banned on radio",
+      "It's Hopper's favorite"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Will, Upside Down'daki karanlıkta korkusunu bastırmak için 'Should I Stay or Should I Go'yu söyler.",
+    "explanation_en": "Will sings 'Should I Stay or Should I Go' in the Upside Down, allowing Joyce and Jonathan to sense he's still alive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_053_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated raw 1980s British punk-rock electric guitar riff and driving snare."
+  },
+  {
+    "id": "show_053_q22",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu şakacı ama ciddi 'I kept the door open three inches!' repliği, Jim Hopper'ın Eleven'a yazdığı ama okuyamadan öldüğünü sandığımız mektubunda kime söylediği kuraldır?",
+    "question_en": "In Jim Hopper's heartbreaking letter at the end of Season 3, what does 'I kept the door open three inches' refer to?",
+    "options_tr": [
+      "Buzdolabı kapısı",
+      "Eleven ve Mike odadayken kapıyı en az 3 inç açık bırakma kuralı (ve duygusal olarak da kalbini açık tutması)",
+      "Laboratuvar kapısı",
+      "Araba kapısı"
+    ],
+    "options_en": [
+      "The fridge door",
+      "Hopper's rule for Eleven and Mike to leave the bedroom door open three inches—and his plea to stay emotionally open",
+      "The lab door",
+      "The car door"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hopper'ın mektubunda 'I kept the door open three inches' demesi 3. sezon finalinin en duygusal anıdır.",
+    "explanation_en": "Hopper's letter—'Please, for the sake of your poor old dad, keep the door open three inches'—is the emotional climax of Season 3.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_053_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated gruff, emotional fatherly male voice saying 'Keep the door open three inches.'"
+  },
+  {
+    "id": "show_053_q23",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda ana düşman Vecna'nın gerçek kimliğinin, Dr. Brenner'ın Hawkins Laboratuvarı'ndaki ilk deneyi olduğu ortaya çıkar—bu karakterin asıl adı ve numarası nedir?",
+    "question_en": "In Season 4, what are Vecna's real name and original Hawkins Lab subject number?",
+    "options_tr": [
+      "Peter Ballard / 002",
+      "Martin Brenner Jr. / 000",
+      "Henry Creel / 001 (One)",
+      "Victor Creel / 008"
+    ],
+    "options_en": [
+      "Peter Ballard / 002",
+      "Martin Brenner Jr. / 000",
+      "Henry Creel / 001 (One)",
+      "Victor Creel / 008"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1979'da laboratuvardaki katliamı yapan Henry Creel (001), sekiz yaşındaki Eleven tarafından başka bir boyuta sürgün edilip Vecna'ya dönüşür.",
+    "explanation_en": "Henry Creel (Subject 001) was banished to another dimension by an eight-year-old Eleven, transforming into Vecna.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q24",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonda Steve, Dustin, Robin ve Erica'nın Starcourt Alışveriş Merkezi'nin altındaki gizli Sovyet üssüne girmek için çözdükleri Rusça şifreli yayındaki ipuçlarından biri olan 'The week is long...' cümlesi neyle devam eder?",
+    "question_en": "In Season 3, what completes the coded Russian message that Robin translates at Scoops Ahoy: 'The week is long. The silver cat feeds...'?",
+    "options_tr": [
+      "...at midnight",
+      "...when the clock strikes twelve",
+      "...under the red star",
+      "...when blue meets yellow in the west"
+    ],
+    "options_en": [
+      "...at midnight",
+      "...when the clock strikes twelve",
+      "...under the red star",
+      "...when blue meets yellow in the west"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Robin 'when blue meets yellow in the west' ifadesinin Starcourt'taki saatlerin ve mağaza tabelalarının yönünü gösterdiğini çözer.",
+    "explanation_en": "Robin realizes 'when blue meets yellow in the west' refers to the clock hands and mall logos inside Starcourt.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q25",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1. sezonda çocukların seçmeleri sırasında Duffer Kardeşler, genç oyuncuların duygusal uyumunu test etmek için onlara hangi 1986 yapımı klasik filmin repliklerini okutmuştur?",
+    "question_en": "During Season 1 auditions, the Duffer Brothers had the child actors read lines from which classic 1986 coming-of-age film?",
+    "options_tr": [
+      "Stand by Me (Benimle Kal)",
+      "The Goonies",
+      "E.T.",
+      "The Breakfast Club"
+    ],
+    "options_en": [
+      "Stand by Me",
+      "The Goonies",
+      "E.T.",
+      "The Breakfast Club"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yaklaşık bin çocuk oyuncu arasından seçilen Finn Wolfhard ve Gaten Matarazzo seçmelerde Stand by Me repliklerini okumuştur.",
+    "explanation_en": "Auditioning kids read lines from Rob Reiner's 'Stand by Me', which heavily inspired the show's tone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q26",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Stranger Things'in ilk geliştirme aşamasındaki orijinal adı neydi ve hangi gerçek Amerikan şehir efsanesinden esinlenilmişti?",
+    "question_en": "What was Stranger Things's original working title and setting before moving to Hawkins, Indiana?",
+    "options_tr": [
+      "Hawkins Project",
+      "Montauk (Long Island'daki Montauk Projesi şehir efsanesi)",
+      "MKUltra Files",
+      "Indiana 1983"
+    ],
+    "options_en": [
+      "Hawkins Project",
+      "Montauk (inspired by the Montauk Project conspiracy theories on Long Island)",
+      "MKUltra Files",
+      "Indiana 1983"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Duffer Kardeşler ilk olarak 'Montauk' adıyla Long Island'ı planlamış, ancak soğuk hava ve karantina kurgusu rahatlığı için kurgusal Hawkins kasabasına geçmiştir.",
+    "explanation_en": "Originally pitched as 'Montauk' set on Long Island, the show was moved to fictional Hawkins, Indiana for production and storytelling freedom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q27",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda Eleven'ın Chicago'da tanıştığı ve insanlara halüsinasyonlar gösterebilen 'kardeşi' Eight'in (008) adı nedir?",
+    "question_en": "What is the name of Eleven's 'sister' (Subject 008), whom she tracks down in Chicago in Season 2?",
+    "options_tr": [
+      "Max",
+      "Robin",
+      "Kali",
+      "Sara"
+    ],
+    "options_en": [
+      "Max",
+      "Robin",
+      "Kali",
+      "Sara"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kali (008), insan zihninde gerçekçi halüsinasyonlar yaratma gücüne sahiptir ve Eleven'a öfkesini kullanmayı öğretir.",
+    "explanation_en": "Kali (008) has the power to project illusions into people's minds and teaches Eleven to channel her anger.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q28",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda California'daki Surfer Boy Pizza şubesinde çalışan, Jonathan'ın yeni en yakın arkadaşı olan ve 'Try before you deny!' sloganıyla bilinen karakter kimdir?",
+    "question_en": "Who is Jonathan's laid-back Surfer Boy Pizza coworker in Season 4 famous for saying 'Try before you deny!'?",
+    "options_tr": [
+      "Eddie",
+      "Yuri",
+      "Dmitri",
+      "Argyle"
+    ],
+    "options_en": [
+      "Eddie",
+      "Yuri",
+      "Dmitri",
+      "Argyle"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eduardo Franco'nun canlandırdığı Argyle, ananaslı pizza savunucusu olarak 4. sezonun en eğlenceli yan karakterlerindendir.",
+    "explanation_en": "Played by Eduardo Franco, Argyle champions pineapple on pizza with 'Try before you deny!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q29",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki tuzlu su dolu şişme çocuk havuzu, 1. sezonda Eleven'ın diğer boyuttaki Will ve Barb'ı zihnen bulmak için kullandığı hangi doğaçlama düzeneği simgeler?",
+    "question_en": "The kiddie pool and bags of salt shown here represent which makeshift sensory-deprivation tank built in Season 1?",
+    "options_tr": [
+      "Spor salonunda kurulan 'The Bathtub' (Küvet) duyusal yoksunluk havuzu",
+      "Yüzme dersi",
+      "Kimya deneyi",
+      "Buz banyosu"
+    ],
+    "options_en": [
+      "'The Bathtub' makeshift sensory-deprivation tank in the school gym",
+      "Swimming lesson",
+      "Chemistry experiment",
+      "Ice bath"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Çocuklar ve yetişkinler okulun tüm tuzunu toplayıp 1. sezonun 7. bölümünde ('The Bathtub') Eleven'ı suya yatırır.",
+    "explanation_en": "In 'The Bathtub', the group fills an inflatable pool with hundreds of pounds of salt so Eleven can enter the Void.",
+    "imageAsset": "assets/images/questions/show_053_q29.png",
+    "visualPrompt_en": "A round blue inflatable backyard kiddie pool filled with salty water inside a darkened high school gymnasium surrounded by bags of rock salt, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q30",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı harf tipografisi, dizinin açılış jeneriğindeki yazı tipini belirlerken Duffer Kardeşler ve Imaginary Forces stüdyosunun hangi yazarın 1980'ler kitap kapaklarından ilham aldığını gösterir?",
+    "question_en": "The glowing red serif typography motif shown here was inspired by 1980s paperback covers of which author—specifically 'Firestarter' and 'Needful Things'?",
+    "options_tr": [
+      "H.P. Lovecraft",
+      "Stephen King",
+      "Isaac Asimov",
+      "Ray Bradbury"
+    ],
+    "options_en": [
+      "H.P. Lovecraft",
+      "Stephen King",
+      "Isaac Asimov",
+      "Ray Bradbury"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Imaginary Forces stüdyosu, Stephen King'in 1980'ler kitap kapaklarında kullanılan ITC Benguiat yazı tipinden ilham almıştır.",
+    "explanation_en": "The title sequence uses ITC Benguiat, directly inspired by Stephen King's 1980s paperback covers like 'Firestarter'.",
+    "imageAsset": "assets/images/questions/show_053_q30.png",
+    "visualPrompt_en": "Glowing crimson retro 1980s book-cover style geometric framing lines against a deep black background with subtle film grain, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q31",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1980'ler Police tarzı bas ve gitar nakaratı ('Every Breath You Take'), 2. sezonun finalinde Snow Ball dansında çalarken kameranın ters dönüp hangi tehdidi göstermesiyle biter?",
+    "question_en": "When The Police's 'Every Breath You Take' plays at the Snow Ball dance at the end of Season 2, what terrifying reveal closes the episode?",
+    "options_tr": [
+      "Demogorgon okula girer",
+      "Eleven bayılır",
+      "Kamera ters dönerek Upside Down'daki okulun tepesinde dikilen dev Mind Flayer'ı gösterir",
+      "Hopper kaybolur"
+    ],
+    "options_en": [
+      "A Demogorgon enters the gym",
+      "Eleven faints",
+      "The camera flips upside down to reveal the giant Mind Flayer towering over the school in the Upside Down",
+      "Hopper disappears"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "2. sezon finali, Snow Ball'daki masum dansı Upside Down'daki dev Mind Flayer gölgesiyle keserek ürkütücü bir kapanış yapar.",
+    "explanation_en": "The Season 2 finale flips from the Snow Ball dance to reveal the towering Mind Flayer watching from the Upside Down.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_053_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated 1980s new-wave muted electric guitar arpeggio and steady bassline."
+  },
+  {
+    "id": "show_053_q32",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sert mekanik hırıltı ve nemli tıklama sesi, Upside Down yaratıklarının (özellikle Demogorgon ve Demodog'ların) hangi imza ses efektidir?",
+    "question_en": "This guttural, wet clicking and snarling creature sound is the signature audio design of which Upside Down predator?",
+    "options_tr": [
+      "Mind Flayer",
+      "Yarasalar",
+      "Vecna",
+      "Demogorgon (veya Demodog'lar)"
+    ],
+    "options_en": [
+      "Mind Flayer",
+      "Demobats",
+      "Vecna",
+      "The Demogorgon (and Demodogs)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Demogorgon'un çiçek gibi açılan ağzından çıkan ıslak tıklama ve kükreme sesleri dizinin en ürkütücü ses tasarımlarındandır.",
+    "explanation_en": "The Demogorgon's distinctive wet clicking and roaring vocalizations precede its petal-like face opening.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_053_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated eerie wet monster clicking sound building into a distorted screech."
+  },
+  {
+    "id": "show_053_q33",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Winona Ryder, 2015 yılında Joyce Byers rolünü kabul etmek için Duffer Kardeşler'e hangi tek şartı koşmuştur (ki yıllar sonra bu şart gerçekten gerçekleşmiştir)?",
+    "question_en": "What was Winona Ryder's sole condition to the Duffer Brothers when she accepted the role of Joyce Byers in 2015?",
+    "options_tr": [
+      "Eğer bir 'Beetlejuice' devam filmi çekilirse izin alıp o filmi çekmesine izin vermeleri",
+      "Ücretinin her sezon artması",
+      "Çocuklarıyla oynamak",
+      "New York'ta çekim yapmak"
+    ],
+    "options_en": [
+      "That they let her take a break to film a 'Beetlejuice' sequel if Tim Burton ever made one",
+      "Annual salary increases",
+      "Working only in summer",
+      "Filming in New York"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yıllar sonra 'Beetlejuice Beetlejuice' (2024) yeşil ışık alınca Duffer Kardeşler sözlerini tutup Winona Ryder'a izin vermiştir.",
+    "explanation_en": "When 'Beetlejuice Beetlejuice' (2024) finally materialized, the Duffers honored their promise and gave Ryder time to shoot it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q34",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "4. sezonda Will Byers'ın doğum günü olan 22 Mart gününde arkadaşlarının doğum gününü unutması üzerine Duffer Kardeşler bu hatayı nasıl düzeltebileceklerini söyleyip hangi terimi kullanmışlardır?",
+    "question_en": "When fans noticed everyone forgot Will's March 22 birthday in Season 4, what playful term did the Duffer Brothers use for potentially editing his birth month retroactively?",
+    "options_tr": [
+      "Retconning",
+      "George Lucas-ing the situation (George Lucas'ın Star Wars'u sonradan değiştirmesine gönderme)",
+      "Upside Down-ing",
+      "Time looping"
+    ],
+    "options_en": [
+      "Retconning",
+      "'George Lucas-ing' the situation",
+      "Upside Down-ing",
+      "Time looping"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Duffer Kardeşler eski bölümlerdeki hiçbir sahneyi kesmediklerini veya yeniden kurgulamadıklarını da özellikle vurgulamıştır.",
+    "explanation_en": "The Duffers joked about 'George Lucas-ing' the birthday month from March to May, while clarifying no past scenes were ever cut.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q35",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "3. sezonda 1985 yılı nostaljisini güçlendirmek için Coca-Cola şirketi hangi tartışmalı tarihi ürününü diziyle eş zamanlı olarak sınırlı sayıda yeniden piyasaya sürmüştür?",
+    "question_en": "To tie in with Season 3's 1985 setting, which infamous discontinued beverage did Coca-Cola release in a limited run?",
+    "options_tr": [
+      "Crystal Pepsi",
+      "Tab",
+      "New Coke",
+      "Cherry Surge"
+    ],
+    "options_en": [
+      "Crystal Pepsi",
+      "Tab",
+      "New Coke",
+      "Cherry Surge"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lucas Sinclair, 3. sezonda arkadaşlarının tüm tepkisine rağmen New Coke'u savunur.",
+    "explanation_en": "Lucas Sinclair famously defends 'New Coke' in Season 3 while the rest of the gang hates it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q36",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "4. sezonda Jim Hopper'ın tutulduğu Sovyet hapishanesi sahneleri gerçekte hangi ülkedeki tarihi Lukiškės Hapishanesi'nde çekilmiştir?",
+    "question_en": "In which country's historic Lukiškės Prison were Jim Hopper's Season 4 Soviet gulag scenes filmed?",
+    "options_tr": [
+      "Polonya",
+      "Estonya",
+      "Letonya",
+      "Litvanya (Vilnius)"
+    ],
+    "options_en": [
+      "Poland",
+      "Estonia",
+      "Latvia",
+      "Lithuania (Vilnius)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Vilnius'taki Lukiškės Hapishanesi, Hopper'ın Kamçatka'daki esaret sahnelerine ev sahipliği yapmıştır.",
+    "explanation_en": "Lukiškės Prison in Vilnius, Lithuania doubled as the Soviet gulag in Kamchatka for Season 4.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q37",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "5. ve final sezonunda ('Stranger Things' 2025 finali), Upside Down'ın aslında Hawkins ile hangi düşman boyut arasında bir solucan deliği (wormhole) olduğu ortaya çıkar?",
+    "question_en": "In the fifth and final season (2025), the Upside Down is revealed to be a wormhole connecting Hawkins to which hostile realm?",
+    "options_tr": [
+      "The Abyss",
+      "The Void",
+      "Dimension Z",
+      "The Shadowfell"
+    ],
+    "options_en": [
+      "The Abyss",
+      "The Void",
+      "Dimension Z",
+      "The Shadowfell"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Final sezonunda Vecna, kaçırdığı çocukları kullanarak 'The Abyss' boyutunu Hawkins ile birleştirmeye çalışır.",
+    "explanation_en": "In Season 5, Vecna attempts to merge the hostile realm known as 'The Abyss' with Hawkins using the kidnapped children.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q38",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Burası Gerçek' değil, 1980'ler stilindeki VHS kaset kutusu, Stranger Things'in 1. ve 2. sezonlarının Target mağazalarında hangi klasik marka kaset ambalajına öykünerek satıldığını simgeler?",
+    "question_en": "The retro VHS-style box packaging shown here was used for Target's exclusive Blu-ray/4K releases of Seasons 1 and 2—what vintage 1980s video label did it mimic?",
+    "options_tr": [
+      "Blockbuster",
+      "CBS-FOX Video",
+      "MGM/UA",
+      "RCA Columbia"
+    ],
+    "options_en": [
+      "Blockbuster",
+      "CBS-FOX Video",
+      "MGM/UA",
+      "RCA Columbia"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1. ve 2. sezonların fiziksel medya setleri, 1980'lerin nostaljik CBS-FOX VHS kaset kutusu tasarımında çıkarılmıştır.",
+    "explanation_en": "The Season 1 and 2 Collector's Editions were packaged to look like vintage 1980s CBS-FOX VHS tapes.",
+    "imageAsset": "assets/images/questions/show_053_q38.png",
+    "visualPrompt_en": "A distressed retro 1980s cardboard VHS videocassette slipcase resting on a wood-grain tabletop beside a small CRT television, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_053_q39",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1980'ler radyo paraziti ve 'Where are we?' ses kaydı, 1. sezonda Will'in sınıf öğretmeni Mr. Clarke'ın 'Pire ve Akrobat' (The Flea and the Acrobat) benzetmesini açıkladığı hangi konuyu hatırlatır?",
+    "question_en": "This crackly 1980s ham-radio static recalls Mr. Clarke's 'Flea and the Acrobat' explanation in Season 1—what scientific concept does it explain to the boys?",
+    "options_tr": [
+      "Yerçekimi",
+      "Işık hızını",
+      "Paralel boyutlara (Upside Down) açılan bir kapının nasıl enerji gerektirdiğini",
+      "Zaman yolculuğunu"
+    ],
+    "options_en": [
+      "Gravity",
+      "The speed of light",
+      "How opening a gate to another dimension (like the Upside Down) tears space-time using massive energy",
+      "Time travel"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mr. Clarke kağıt tabakla pire ve akrobat örneği vererek akrobatın ipin diğer yüzüne (Upside Down'a) nasıl geçebileceğini anlatır.",
+    "explanation_en": "Mr. Clarke uses a paper plate to illustrate how a flea can walk on the underside of a tightrope—explaining the Upside Down.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_053_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated vintage ham-radio static bursts and Morse-like signal interference."
+  },
+  {
+    "id": "show_053_q40",
+    "showId": "show_053",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu yavaş, duygusal synth piyano ve yaylı akorları ('Kids' veya 'Eulogy' teması), Duffer Kardeşler'in dizi müziği için 1980'lerin hangi efsanevi yönetmen-bestecisinden ilham aldığını en net şekilde gösterir?",
+    "question_en": "This atmospheric, melancholic 1980s synth-piano cue reflects the primary musical inspiration for Survive's score—which horror director/composer?",
+    "options_tr": [
+      "Alfred Hitchcock",
+      "Ridley Scott",
+      "Stanley Kubrick",
+      "John Carpenter (ve Tangerine Dream / Vangelis)"
+    ],
+    "options_en": [
+      "Alfred Hitchcock",
+      "Ridley Scott",
+      "Stanley Kubrick",
+      "John Carpenter (along with Tangerine Dream and Vangelis)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kyle Dixon ve Michael Stein'ın müzikleri doğrudan John Carpenter, Tangerine Dream ve Vangelis'in analog synth mirasına dayanır.",
+    "explanation_en": "Dixon and Stein's score pays direct homage to John Carpenter, Tangerine Dream, and Vangelis.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_053_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated warm, nostalgic 1980s analog synthesizer pads with gentle melancholic chords."
+  }
+]

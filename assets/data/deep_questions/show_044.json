@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_044_q01",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Last of Us dizisinde insan uygarlığını 2003 yılında çökerten salgına hangi mutasyona uğramış organizma yol açmıştır?",
+    "question_en": "In The Last of Us, what mutated organism causes the 2003 pandemic that collapses human civilization?",
+    "options_tr": [
+      "Cordyceps mantarı (Ophiocordyceps)",
+      "Bir solunum virüsü",
+      "Radyasyon sızıntısı",
+      "Bakteriyel veba"
+    ],
+    "options_en": [
+      "A mutant Cordyceps fungus",
+      "A respiratory virus",
+      "Radiation fallout",
+      "A bacterial plague"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İlk bölümün 1968 tarihli talk show açılışında Dr. Newman, küresel ısınmayla mantarların insan vücut ısısına adapte olabileceği uyarısını yapar.",
+    "explanation_en": "In the 1968 talk-show cold open, Dr. Newman warns that warming temperatures could allow Cordyceps fungi to infect humans.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q02",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "HBO'nun The Last of Us dizisinde Joel Miller ve Ellie Williams karakterlerini kimler canlandırmıştır?",
+    "question_en": "Who star as Joel Miller and Ellie Williams in HBO's The Last of Us?",
+    "options_tr": [
+      "Troy Baker ve Ashley Johnson",
+      "Pedro Pascal ve Bella Ramsey",
+      "Gabriel Luna ve Nico Parker",
+      "Hugh Jackman ve Dafne Keen"
+    ],
+    "options_en": [
+      "Troy Baker and Ashley Johnson",
+      "Pedro Pascal and Bella Ramsey",
+      "Gabriel Luna and Nico Parker",
+      "Hugh Jackman and Dafne Keen"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Pedro Pascal ve Bella Ramsey başrolleri paylaşırken, oyundaki orijinal seslendirmenler Troy Baker ve Ashley Johnson da dizide farklı rollerde yer alır.",
+    "explanation_en": "Pedro Pascal and Bella Ramsey star as Joel and Ellie, while game actors Troy Baker and Ashley Johnson appear in guest roles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q03",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ellie'nin Ateşböcekleri (Fireflies) ve Joel için bu kadar hayati olmasının temel sebebi nedir?",
+    "question_en": "Why is Ellie so vital to Joel's mission and to the Fireflies?",
+    "options_tr": [
+      "Aşı formülünü ezbere bilmesi",
+      "FEDRA komutanının kızı olması",
+      "Cordyceps enfeksiyonuna karşı bağışıklığı olması (ısırıldığı halde hastalanmaması)",
+      "Jackson kasabasının lideri olması"
+    ],
+    "options_en": [
+      "She memorized the vaccine formula",
+      "She is a FEDRA general's daughter",
+      "She is immune to the Cordyceps infection despite having been bitten",
+      "She leads the Jackson settlement"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Joel, kardeşi Tommy'ye Ellie'nin kolundaki ısırık izini göstererek 'Aylar önce ısırıldı ama hastalanmadı' der.",
+    "explanation_en": "Joel reveals to Tommy that Ellie was bitten months earlier and never turned.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q04",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin dokunaklı gitar ve ronroco temalı müziklerini besteleyen Oscar ödüllü besteci kimdir?",
+    "question_en": "Who composed the haunting, acoustic-driven theme music for The Last of Us?",
+    "options_tr": [
+      "Hans Zimmer",
+      "Ludwig Göransson",
+      "Max Richter",
+      "Gustavo Santaolalla"
+    ],
+    "options_en": [
+      "Hans Zimmer",
+      "Ludwig Göransson",
+      "Max Richter",
+      "Gustavo Santaolalla"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Video oyununun da bestecisi olan Gustavo Santaolalla, dizinin müziklerini David Fleming ile birlikte yapmıştır.",
+    "explanation_en": "Original game composer Gustavo Santaolalla returned to score the series alongside David Fleming.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q05",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Salgın sonrası karantina bölgelerini (QZ) sıkıyönetimle yöneten askeri rejimin adı nedir?",
+    "question_en": "What is the name of the authoritarian military regime governing the post-outbreak quarantine zones (QZs)?",
+    "options_tr": [
+      "FEDRA",
+      "WLF",
+      "Fireflies",
+      "Seraphites"
+    ],
+    "options_en": [
+      "FEDRA",
+      "WLF",
+      "Fireflies",
+      "Seraphites"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "FEDRA, karantina bölgelerini yönetirken direnişçi grup Fireflies (Ateşböcekleri) onlara karşı savaşır.",
+    "explanation_en": "FEDRA controls the Quarantine Zones, opposed by the Fireflies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q06",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1. sezonun sonunda Salt Lake City'deki hastanede Ellie'yi kurtarmak için Ateşböcekleri'ne saldıran Joel, Ellie uyandığında ona ne yalan söyler?",
+    "question_en": "At the end of Season 1, after slaughtering the Fireflies at the Salt Lake City hospital to save Ellie, what lie does Joel tell her?",
+    "options_tr": [
+      "Ateşböcekleri'nin artık Jackson'a taşındığını",
+      "Bağışıklığı olan onlarca başka insan olduğunu ve tedavi aramaktan vazgeçtiklerini, ardından baskıncıların saldırdığını",
+      "Aşının zaten bulunduğunu",
+      "Marlene'in onu bıraktığını"
+    ],
+    "options_en": [
+      "That the Fireflies moved to Jackson",
+      "That there were dozens of other immune people and they stopped looking for a cure before raiders attacked",
+      "That a cure was already made",
+      "That Marlene abandoned her"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ellie'nin 'Yemin et, anlattıkların doğru' demesi üzerine Joel gözlerinin içine bakarak 'Yemin ederim' der; Ellie ise 'Okay' diye yanıtlar.",
+    "explanation_en": "Joel lies that there were other immune people and swears it's true when Ellie demands an oath.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q07",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el feneri, pusula ve sarı-yeşil 'Fireflies' (Ateşböcekleri) kolyesi hangi sloganla özdeşleşmiştir?",
+    "question_en": "What is the official motto of the Firefly resistance group represented by this pendant and spray-painted emblem?",
+    "options_tr": [
+      "'Aile Her Şeydir'",
+      "'Dayan ve Hayatta Kal' ('Endure and Survive')",
+      "'Karanlıkta Kaybolduğunda, Işığı Ara' ('When you're lost in the darkness, look for the light')",
+      "'Yol Budur'"
+    ],
+    "options_en": [
+      "'Family Is Everything'",
+      "'Endure and Survive'",
+      "'When you're lost in the darkness, look for the light'",
+      "'This Is the Way'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Marlene'in liderlik ettiği Ateşböcekleri'nin sloganı 'When you're lost in the darkness, look for the light'tır.",
+    "explanation_en": "The Fireflies' motto is 'When you're lost in the darkness, look for the light.'",
+    "imageAsset": "assets/images/questions/show_044_q07.png",
+    "visualPrompt_en": "Worn metal pendant with an engraved firefly wing emblem hanging beside a dusty flashlight on a cracked concrete wall, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q08",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırık kadranlı kol saati, Joel Miller'ın 20 yıl boyunca kolundan çıkarmadığı hangi değerli hatırasıdır?",
+    "question_en": "Whose gift to Joel—symbolizing his deepest grief and love—is this wristwatch with a cracked crystal face?",
+    "options_tr": [
+      "Ellie'nin saati",
+      "Eski eşi Tess'in saati",
+      "Kardeşi Tommy'nin saati",
+      "Kızı Sarah Miller'ın salgın gecesi doğum günü için tamir ettirip verdiği saat"
+    ],
+    "options_en": [
+      "Ellie's watch",
+      "Tess's watch",
+      "Tommy's watch",
+      "His daughter Sarah, who had it fixed for his birthday on Outbreak Day"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Salgının patlak verdiği gece Sarah bir asker tarafından vurulup ölür; kırık saat Joel'ın 20 yıllık yasını simgeler.",
+    "explanation_en": "Sarah had Joel's watch repaired for his birthday hours before she was killed on Outbreak Day.",
+    "imageAsset": "assets/images/questions/show_044_q08.png",
+    "visualPrompt_en": "Vintage brown leather-strapped wristwatch with a shattered glass face stopped at night, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q09",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, gözleri mantar tarafından kaplandığı için etrafını yankıyla (ekolokasyon) bulan en tehlikeli enfekte türlerinden birini simgeler; bu türün adı nedir?",
+    "question_en": "Which iconic Infected stage uses echolocation via this eerie clicking sound because fungal growth has blinded it?",
+    "options_tr": [
+      "Takırdayanlar (Clickers)",
+      "Koşucular (Runners)",
+      "Şişkinler (Bloaters)",
+      "Takipçiler (Stalkers)"
+    ],
+    "options_en": [
+      "Clickers",
+      "Runners",
+      "Bloaters",
+      "Stalkers"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Clickers (Takırdayanlar) kördür ama en ufak sese anında tepki verir ve çıkardıkları tıkırtı sesiyle tanınırlar.",
+    "explanation_en": "Blind Clickers navigate through echolocation, producing their signature terrifying clicking noise.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_044_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated dry, guttural rapid tongue-clicking echo in a dark concrete hall."
+  },
+  {
+    "id": "show_044_q10",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 3. bölümünde Bill ve Frank'in yemek masasında çalan ve bölümün sonunda Joel ile Ellie arabayla yola çıkarken radyoda tekrar duyulan Linda Ronstadt şarkısını simgeler; 3. bölümde Bill ve Frank'i kimler oynamıştır?",
+    "question_en": "In the acclaimed Season 1 Episode 3 ('Long, Long Time'), who play survivalist Bill and his partner Frank?",
+    "options_tr": [
+      "Pedro Pascal ve Gabriel Luna",
+      "Nick Offerman ve Murray Bartlett",
+      "John Hannah ve Christopher Heyerdahl",
+      "Scott Shepherd ve Troy Baker"
+    ],
+    "options_en": [
+      "Pedro Pascal and Gabriel Luna",
+      "Nick Offerman and Murray Bartlett",
+      "John Hannah and Christopher Heyerdahl",
+      "Scott Shepherd and Troy Baker"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nick Offerman ve Murray Bartlett'in performansı büyük övgü ve Emmy ödülü kazanmıştır.",
+    "explanation_en": "Nick Offerman and Murray Bartlett starred as Bill and Frank in 'Long, Long Time,' earning critical acclaim.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_044_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated warm 1970s-style acoustic ballad piano chord progression."
+  },
+  {
+    "id": "show_044_q11",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. bölümde ('Infected') Endonezya Üniversitesi'nden mikolog Dr. Ratna Pertiwi, un fabrikasındaki ilk Cordyceps vakasını inceledikten sonra ordu generaline aşı yerine ne önerir?",
+    "question_en": "In Episode 2 ('Infected'), after examining the first Cordyceps victim in Jakarta, what drastic action does mycologist Dr. Ratna Pertiwi advise the general to take?",
+    "options_tr": [
+      "'Antibiyotik dağıtın.'",
+      "'Hemen karantina çadırları kurun.'",
+      "'Bombalayın. Bombalamaya başlayın. Bu şehri ve içindeki herkesi bombalayın.'",
+      "'Un fabrikasını kapatıp bekleyin.'"
+    ],
+    "options_en": [
+      "'Distribute antibiotics.'",
+      "'Set up quarantine tents.'",
+      "'Bomb. Start bombing. Bomb this city and everyone in it.'",
+      "'Close the flour factory.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Aşı ve tedavi olmadığını bilen Dr. Ratna, gözyaşları içinde şehrin bombalanmasını ister ve ailesinin yanına gitmek için eve bırakılmasını rica eder.",
+    "explanation_en": "Knowing there is no cure or vaccine, Dr. Ratna whispers to bomb the city and asks to go home to her family.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q12",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 1. bölümünün 1968 tarihli açılış sahnesinde Dr. Newman, insanların mantar enfeksiyonundan neden o güne kadar korunduğunu ama ne olursa kaybedeceğimizi söyler?",
+    "question_en": "In the 1968 cold open of Episode 1, what barrier currently protects humans from Cordyceps, and what could break it according to Dr. Newman?",
+    "options_tr": [
+      "Kış mevsimi",
+      "Antibiyotik kullanmamız",
+      "Ozon tabakası",
+      "İnsan vücut ısısının 94 derecenin (yaklaşık 34°C) üstünde olması; dünya biraz ısınırsa mantar evrimleşir ve 'Kaybederiz'"
+    ],
+    "options_en": [
+      "Winter temperatures",
+      "Antibiotic use",
+      "The ozone layer",
+      "Fungi cannot survive above 94 degrees internal body heat; if the world warms slightly, they evolve and 'We lose'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sunucunun 'Peki bu olursa?' sorusuna Dr. Newman'ın tek cümlelik 'Kaybederiz (We lose)' yanıtı dizinin en ürpertici açılışlarından biridir.",
+    "explanation_en": "Dr. Newman explains fungi can't survive human body heat unless global warming forces them to evolve—concluding, 'We lose.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q13",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ellie'nin yolculuk boyunca yanında taşıdığı ve Joel'a sürekli okuyarak onu gülümsetmeye çalıştığı küçük kitabın türü nedir?",
+    "question_en": "What kind of book does Ellie carry in her backpack and repeatedly read from to annoy or amuse Joel?",
+    "options_tr": [
+      "Soğuk espriler / kelime oyunları kitabı ('No Pun Intended')",
+      "Zombi hayatta kalma rehberi",
+      "Astronomi ansiklopedisi",
+      "Çizgi roman"
+    ],
+    "options_en": [
+      "A pun book ('No Pun Intended')",
+      "A zombie survival guide",
+      "An astronomy encyclopedia",
+      "A comic book"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ellie 'Bir korkuluk neden ödül kazandı? Çünkü alanında en iyisiydi!' gibi kelime oyunlarıyla Joel'ın sert kabuğunu kırar.",
+    "explanation_en": "Ellie reads corny puns from 'No Pun Intended,' eventually getting Joel to laugh in Kansas City.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q14",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 8. bölümünde ('When We Are In Need') Ellie'yi kafese kapatan tarikat lideri/vaiz David'i kim canlandırır ve Ellie ona parmağını kırdıktan sonra ne diye haykırır?",
+    "question_en": "In Episode 8, after Ellie breaks cult leader David's finger through the cage, what defiant line does she yell at him?",
+    "options_tr": [
+      "'Joel seni öldürecek!'",
+      "'Onlara Ellie'nin senin parmağını kıran o küçük kız olduğunu söyle!' (David'i Scott Shepherd oynar)",
+      "'Ben bağışıklıyım!'",
+      "'Burası benim kasabam!'"
+    ],
+    "options_en": [
+      "'Joel will kill you!'",
+      "'Tell them that Ellie is the little girl who broke your FUCKING FINGER!' (David is played by Scott Shepherd)",
+      "'I am immune!'",
+      "'This is my town!'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Troy Baker'ın da (James rolüyle) yer aldığı bu bölümde Ellie, yamyam David'e karşı hayatta kalma mücadelesi verir.",
+    "explanation_en": "Ellie snaps David's finger and yells for him to tell the others 'Ellie is the little girl who broke your fucking finger!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q15",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 5. bölümünde ('Endure and Survive') Kansas City direniş lideri Kathleen'in kardeşi olan 'büyük adamı' FEDRA'ya neden ihbar ettiğini itiraf eden kişi kimdir?",
+    "question_en": "In Episode 5 ('Endure and Survive'), why does Henry confess he betrayed Kathleen's heroic brother to FEDRA?",
+    "options_tr": [
+      "Para ödülü için",
+      "Kendi hayatını kurtarmak için",
+      "Küçük kardeşi Sam'in lösemi ilacını alabilmek için",
+      "FEDRA subayı olduğu için"
+    ],
+    "options_en": [
+      "For a cash bounty",
+      "To save his own life",
+      "To get leukemia medication for his little brother Sam",
+      "Because he was a FEDRA officer"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Henry 'Ben kötü adamım çünkü kötü bir şey yaptım' der; bölümün sonunda enfekte olan Sam'i vurup intihar etmesi dizinin en sarsıcı sahnesidir.",
+    "explanation_en": "Henry turned in Kathleen's brother to get leukemia drugs for Sam, leading to a heartbreaking ending.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q16",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 6. bölümünde ('Kin') Joel, kendisinden korktuğu için Ellie'yi kardeşi Tommy'ye bırakmak isterken Ellie'nin ona söylediği en acı sitem nedir?",
+    "question_en": "In Episode 6 ('Kin'), when Joel tries to hand Ellie off to Tommy, what devastating line does Ellie shove him with?",
+    "options_tr": [
+      "'Sarah'ı hiç sevmedin!'",
+      "'Sen iyi bir kaçakçı değilsin!'",
+      "'Tommy senden daha güçlü!'",
+      "'Umursadığım herkes ya öldü ya da beni terk etti—sen hariç!'"
+    ],
+    "options_en": [
+      "'You never loved Sarah!'",
+      "'You're a bad smuggler!'",
+      "'Tommy is stronger than you!'",
+      "'Everyone I have cared for has either died or left me—everyone fucking except for you!'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joel önce 'Sen benim kızım değilsin' dese de ertesi sabah Ellie ile yola devam etmeyi seçer.",
+    "explanation_en": "Ellie shoves Joel, yelling that everyone she cared for died or left except for him, prompting Joel to stay with her.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q17",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda Joel ile Ellie'nin yerleştiği ve Tommy ile Maria'nın yaşadığı düzenli, duvarlı kasabanın adı nedir?",
+    "question_en": "What is the name of the thriving, walled settlement in Wyoming where Joel, Ellie, Tommy, and Maria live in Season 2?",
+    "options_tr": [
+      "Jackson, Wyoming",
+      "Boston QZ",
+      "Seattle",
+      "Lincoln"
+    ],
+    "options_en": [
+      "Jackson, Wyoming",
+      "Boston QZ",
+      "Seattle",
+      "Lincoln"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "2. sezonda Jackson kasabası bir yandan enfekte sürüsüyle savaşırken diğer yandan Ellie ve Dina'nın Seattle yolculuğuna zemin hazırlar.",
+    "explanation_en": "Jackson, Wyoming is the community led by Maria and Tommy where Joel and Ellie settle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q18",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki boş sokakta yürüyen iki zürafa, 1. sezon finali 'Look for the Light'ta Joel ve Ellie'nin Salt Lake City'de karşılaştığı hangi unutulmaz huzur anını simgeler?",
+    "question_en": "Which iconic peaceful moment in the Season 1 finale 'Look for the Light' do these giraffes roaming a ruined city represent?",
+    "options_tr": [
+      "Hayvanat bahçesinde aslanlardan kaçmaları",
+      "Joel ve Ellie'nin terk edilmiş binanın terasından şehri gezen zürafaları beslemesi",
+      "Jackson'daki çiftlik hayatı",
+      "Endonezya'daki başlangıç sahnesi"
+    ],
+    "options_en": [
+      "Escaping lions at a zoo",
+      "Joel and Ellie spotting and feeding a herd of wild giraffes in Salt Lake City",
+      "Farm life in Jackson",
+      "The Jakarta opening scene"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hastanedeki kanlı hesaplaşmadan hemen önce Joel ve Ellie'nin zürafalarla geçirdiği o sessiz an umudun sembolüdür.",
+    "explanation_en": "Right before the hospital climax, Joel and Ellie share a quiet moment of wonder watching giraffes in Salt Lake City.",
+    "imageAsset": "assets/images/questions/show_044_q18.png",
+    "visualPrompt_en": "Two tall giraffes grazing peacefully beside an overgrown abandoned concrete balcony with greenery reclaiming a ruined city, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q19",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki ahşap akustik gitar ve önündeki çakı, 2. sezonda Joel'ın Ellie'ye çalmayı öğrettiği hangi duygusal bağı ve Pearl Jam şarkısını simgeler?",
+    "question_en": "Which Pearl Jam song does Joel play on this acoustic guitar in Season 2, serving as a recurring emotional motif between him and Ellie?",
+    "options_tr": [
+      "'Alive'",
+      "'Black'",
+      "'Future Days' ('If I ever were to lose you...')",
+      "'Just Breathe'"
+    ],
+    "options_en": [
+      "'Alive'",
+      "'Black'",
+      "'Future Days'",
+      "'Just Breathe'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "2. sezonun ilk bölümü de adını bu şarkıdan ('Future Days') alır ve Joel'ın Ellie için yaptığı fedakarlığın müzikal ifadesidir.",
+    "explanation_en": "Joel plays Pearl Jam's 'Future Days' on the guitar for Ellie, giving Season 2 Episode 1 its title.",
+    "imageAsset": "assets/images/questions/show_044_q19.png",
+    "visualPrompt_en": "Weathered wooden acoustic guitar leaning against a wooden porch chair beside a worn pocketknife and a ceramic coffee mug, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q20",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Savage Starlight' yazılı çizgi roman sayısı ve sihirli 8 top (Magic 8 Ball), 1. sezonun 7. bölümünde ('Left Behind') Ellie'nin en yakın arkadaşı Riley ile geçirdiği son geceyi simgeler; gece nerede geçer?",
+    "question_en": "In Episode 7 ('Left Behind'), where does Riley take Ellie for one unforgettable night before they are both bitten?",
+    "options_tr": [
+      "Eski bir sinema salonu",
+      "Yeraltı metro istasyonu",
+      "Boston müzesi",
+      "Terk edilmiş bir alışveriş merkezindeki oyun salonu ve atlıkarınca (mall)"
+    ],
+    "options_en": [
+      "An old movie theater",
+      "An underground subway station",
+      "A Boston museum",
+      "An abandoned shopping mall with a working carousel and arcade"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ellie ve Riley, terk edilmiş AVM'de atlıkarıncaya binip Mortal Kombat II oynarlar—ancak bir Infected tarafından ısırılırlar.",
+    "explanation_en": "Riley surprises Ellie by turning on the lights, carousel, and arcade inside an abandoned Boston mall.",
+    "imageAsset": "assets/images/questions/show_044_q20.png",
+    "visualPrompt_en": "Glowing vintage arcade cabinet and carousel horses inside a dusty, vine-covered abandoned shopping mall atrium, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q21",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 1. bölümünde bir FEDRA askerinin Ellie'ye silah doğrultması üzerine Joel'ın kendi kızı Sarah'nın ölüm anını hatırlayıp deliye dönerek askeri yumruklamasını simgeler; Ellie bu sahneye nasıl tepki verir?",
+    "question_en": "In Episode 1, when Joel beats a FEDRA soldier to death after flashing back to Sarah's shooting, how does Ellie react?",
+    "options_tr": [
+      "Korkmak yerine hayranlıkla ve şaşkınlıkla izler",
+      "Kaçıp gider",
+      "Joel'a engel olmaya çalışır",
+      "Polisi arar"
+    ],
+    "options_en": [
+      "She watches in stunned awe rather than fear",
+      "She runs away",
+      "She tries to stop Joel",
+      "She calls the police"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Joel, 20 yıl önceki çaresizliğinin öfkesini askerden çıkarırken Ellie kendisini koruyabilecek birini bulduğunu hisseder.",
+    "explanation_en": "Joel unleashes 20 years of grief on the soldier while Ellie looks on in awe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_044_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated heavy muffled rain and sudden fierce boots-on-gravel scuffle."
+  },
+  {
+    "id": "show_044_q22",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 'Look for the Light' bölümünde Joel'ın alnındaki yara izinin aslında neden kaynaklandığını Ellie'ye itiraf ettiği sahneyi simgeler; o iz nasıl oluşmuştur?",
+    "question_en": "In 'Look for the Light,' what painful truth does Joel confess to Ellie about how he got the scar on his temple?",
+    "options_tr": [
+      "Bir Firefly ile kavga ettiğini",
+      "Sarah öldükten sonraki gün intihar etmeye çalıştığını ama tetiği çekerken elinin titreyip ıskaladığını",
+      "Clickers tarafından ısırıldığını",
+      "Araba kazası geçirdiğini"
+    ],
+    "options_en": [
+      "He fought a Firefly",
+      "That the day after Sarah died he tried to shoot himself, but flinched at the last second",
+      "He was scratched by a Clicker",
+      "He had a car crash"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ellie 'Zaman tüm yaraları iyileştirir herhalde?' dediğinde Joel ona dönüp 'Bunu yapan zaman değildi' diyerek Ellie'nin hayatını kurtardığını ima eder.",
+    "explanation_en": "Joel admits he was the guy who shot and missed, telling Ellie, 'It wasn't time that did it.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_044_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated quiet, gravelly male voice making a painful confession in a concrete hall."
+  },
+  {
+    "id": "show_044_q23",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Future Days' bölümünde psikoterapist Gail (Catherine O'Hara), Joel'a neden artık yalanlarını onaylamayacağını ve ondan nefret ettiğini açıklar?",
+    "question_en": "In Season 2's 'Future Days,' why does psychotherapist Gail confess to Joel that she actually hates him?",
+    "options_tr": [
+      "Tommy ile tartıştığı için",
+      "Joel'ın ücretini ödememesi yüzünden",
+      "Joel'ın onun kocası Eugene'i vurup öldürmüş olması ve Joel'ın Ellie hakkında bir şeyi gizlemesi yüzünden",
+      "Jackson konseyinden atıldığı için"
+    ],
+    "options_en": [
+      "Because he argued with Tommy",
+      "Because Joel didn't pay her",
+      "Because Joel shot and killed her husband Eugene, and she knows Joel is hiding what he really did to Ellie",
+      "Because she was kicked off the council"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Gail 'Bunu yüksek sesle söyle: Ona ne yaptın?' diye sorunca Joel ağlamaklı şekilde 'Onu kurtardım' der.",
+    "explanation_en": "Gail confronts Joel over killing Eugene and hiding the truth about Ellie, to which Joel whispers, 'I saved her.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q24",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Through the Valley' bölümünde (2x02) Abby Anderson ve Seattle grubunun Joel'a olan nefretinin temel sebebi nedir?",
+    "question_en": "In Season 2, who is Abby Anderson (Kaitlyn Dever), and why does she hunt Joel down relentlessly?",
+    "options_tr": [
+      "Tess'in eski ortağı olması",
+      "Marlene'in kız kardeşi olması",
+      "FEDRA komutanı olması",
+      "Joel'ın Salt Lake City hastanesinde öldürdüğü, Ellie'den aşı yapabilecek tek cerrahın kızı olması"
+    ],
+    "options_en": [
+      "She is Tess's former partner",
+      "She is Marlene's sister",
+      "She is a FEDRA commander",
+      "She is the daughter of the Firefly surgeon Joel shot in the Salt Lake City hospital"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Abby, 2. sezonun başında Joel'ı bulup onu öldürür ve bu olay Ellie'nin Seattle'daki intikam yolculuğunu başlatır.",
+    "explanation_en": "Abby avenges her father's death at Joel's hands, setting Ellie's Seattle revenge mission in motion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q25",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Feel Her Love' (2x05) bölümünde Seattle hastanesinin bodrumunda (B2) Çavuş Park, kendi oğlu Leon dahil ekibini neden içeride mühürlemek zorunda kalır?",
+    "question_en": "In Season 2's 'Feel Her Love,' why does WLF Sergeant Park seal her own son Leon and his squad inside the hospital basement?",
+    "options_tr": [
+      "Bodrumda havada asılı duran Cordyceps sporlarını solumaya başladıkları ve Leon 'Havada! Bizi içeri mühürleyin!' dediği için",
+      "FEDRA içeriyi bastığı için",
+      "Bina çöktüğü için",
+      "Ellie kapıyı kilitlediği için"
+    ],
+    "options_en": [
+      "Because airborne Cordyceps spores infected them, and Leon radioed, 'It's in the air. Seal us in.'",
+      "Because FEDRA raided the basement",
+      "Because the building collapsed",
+      "Because Ellie locked the door"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizinin 1. sezonunda olmayan 'havadan spor bulaşması', 2. sezonda bu sahneyle evrene korkutucu bir şekilde girer.",
+    "explanation_en": "Airborne Cordyceps spores make their terrifying series debut as Leon orders his own mother to seal them in.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q26",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'The Price' (2x06) bölümünde Joel'ın ölümünden önceki gece verandada Ellie ona son şansını verip gerçeği sorduğunda Joel neden 'Fırsatım olsa hepsini yeniden yapardım' der?",
+    "question_en": "In Season 2's 'The Price,' during their final porch conversation, why does Joel tell Ellie he would do it all over again at the hospital?",
+    "options_tr": [
+      "'Çünkü Ateşböcekleri yalancıydı.'",
+      "'Çünkü seni seviyorum. Senin anlayamayacağın bir şekilde... Bir gün kendi çocuğun olursa benden biraz daha iyi olmanı umarım.'",
+      "'Çünkü aşı işe yaramazdı.'",
+      "'Çünkü Tommy öyle istedi.'"
+    ],
+    "options_en": [
+      "'Because the Fireflies lied.'",
+      "'Because I love you. In a way you can't understand... If you should ever have one of your own, I hope you do a little better than me.'",
+      "'Because the cure wouldn't work.'",
+      "'Because Tommy asked me to.'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ellie gözyaşları içinde 'Bunu affedebileceğimi sanmıyorum. Ama denemek isterim' diyerek ona ilk kez barışma kapısı aralar.",
+    "explanation_en": "Ellie tearfully answers, 'I don't think I can forgive you for this. But I would like to try.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q27",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1. sezonun 2. bölümünde Tess (Anna Torv) ısırıldıktan sonra Kongre Binası'nda Joel ve Ellie'nin kaçabilmesi için kalırken Joel'a son isteği olarak ne der?",
+    "question_en": "In Episode 2 ('Infected'), after being bitten, what final plea does Tess make to Joel before sacrificing herself at the State House?",
+    "options_tr": [
+      "'Boston'a geri dön.'",
+      "'Ateşböcekleri'ni yok et.'",
+      "'Kurtarabildiğini kurtar.' ('Save who you can save.') diyerek Ellie'yi Tommy'ye götürmesini istemesi",
+      "'Benim için ağlama.'"
+    ],
+    "options_en": [
+      "'Go back to Boston'",
+      "'Destroy the Fireflies'",
+      "'Save who you can save,' urging him to take Ellie to Tommy",
+      "'Don't cry for me'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tess kendini benzin ve el bombasıyla havaya uçururken Joel'a son sözü 'Kurtarabildiğini kurtar' olur.",
+    "explanation_en": "Tess stays behind to blow up the Infected horde, telling Joel, 'Save who you can save.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q28",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Day One' (2x04) bölümünde FEDRA askerleri zırhlı araçta sivillerden bahsederken neden onlara alaycı bir şekilde 'Seçmenler' (Voters) dediklerini Isaac Dixon nasıl açıklar?",
+    "question_en": "In Season 2's 'Day One,' how does Sgt. Isaac Dixon explain why FEDRA soldiers mockingly call citizens 'voters'?",
+    "options_tr": [
+      "'Çünkü çok konuşuyorlar.'",
+      "'Çünkü her gün seçim yapıyorlar.'",
+      "'Çünkü WLF liderini seçtiler.'",
+      "'Çünkü ellerinden haklarını aldık. Oy kullanma haklarını aldık ve biri onlarla dalga geçmek için seçmen demeye başladı.'"
+    ],
+    "options_en": [
+      "'Because they talk too much'",
+      "'Because they hold elections'",
+      "'Because they elected the WLF leader'",
+      "'Cuz we took away their rights. Took away their right to vote, and somebody started calling them voters to mock them.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jeffrey Wright'ın canlandırdığı Isaac, düşüncesiz askerlerini bu soğuk gerçekle yüzleştirip WLF tarafına geçer.",
+    "explanation_en": "Isaac Dixon coldly corrects the squad's joke before defecting from FEDRA.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q29",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki Seattle Akvaryumu ve dönme dolap silüeti, 2. sezon finali 'Convergence'da Ellie ile Jesse'nin neden yollarının ayrıldığını simgeler?",
+    "question_en": "In the Season 2 finale 'Convergence,' what causes Ellie and Jesse to split up when Ellie spots this Ferris wheel and aquarium?",
+    "options_tr": [
+      "Ellie, Tommy'yi kurtarmaya gitmek yerine Abby'nin akvaryumda olduğunu anlayıp intikam için tekneye koşmak ister; Jesse ise 'Topluluk' diyerek reddeder",
+      "Akvaryumda aşı olduğunu sanırlar",
+      "Dina akvaryumda kaybolur",
+      "WLF tüm şehri sular altında bırakır"
+    ],
+    "options_en": [
+      "Ellie abandons rescuing Tommy to hunt Abby at the aquarium, causing Jesse to confront her selfishness",
+      "They think a cure is in the aquarium",
+      "Dina is trapped there",
+      "The WLF floods the city"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ellie 'Lanet olsun topluluğa! Benim topluluğumu gözlerimin önünde döverek öldürdüler!' diyerek Jesse'den ayrılır.",
+    "explanation_en": "Ellie explodes at Jesse ('FUCK THE COMMUNITY!') and heads toward the aquarium alone.",
+    "imageAsset": "assets/images/questions/show_044_q29.png",
+    "visualPrompt_en": "Rusted giant coastal Ferris wheel towering beside a dark glass aquarium building in pouring Seattle rain, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q30",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırık kahve fincanı ve gaz maskesi, 2. sezonun 'Feel Her Love' bölümünde Ellie'nin hastanenin spor dolu bodrumunda kimi köşeye sıkıştırıp boruyla sorguladığını simgeler?",
+    "question_en": "In 'Feel Her Love,' whom does immune Ellie trap in the spore-filled hospital basement, demanding 'Where is Abby?'",
+    "options_tr": [
+      "Mel",
+      "Nora",
+      "Owen",
+      "Manny"
+    ],
+    "options_en": [
+      "Mel",
+      "Nora",
+      "Owen",
+      "Manny"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sporları soluyan Nora, Ellie'nin maskesiz nefes aldığını görünce 'Sen o bağışık kızsın!' diyerek dehşete düşer.",
+    "explanation_en": "Breathing in lethal spores, Nora realizes Ellie is immune before Ellie corners her for Abby's location.",
+    "imageAsset": "assets/images/questions/show_044_q30.png",
+    "visualPrompt_en": "Cracked respirator gas mask lying beside a bent metal L-shaped pipe in a shadowy green-tinted concrete basement, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q31",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 2. bölümünde Tess'in Kongre Binası'nda Infected sürüsünü durdurmak için çakmağını yere atmaya çalışırken ellerinin titrediği gerilimli sahneyi simgeler; Tess çakmağı neden elinden düşürmez?",
+    "question_en": "In Episode 2, as Infected swarm the State House, what fails repeatedly in Tess's trembling hand before she triggers the explosion?",
+    "options_tr": [
+      "El bombasının piminin çıkmaması",
+      "Silahının tutukluk yapması",
+      "Benzin döktüğü yerin ortasında çakmağının (zippo) ilk birkaç denemede yanmaması",
+      "Kapı kilidinin sıkışması"
+    ],
+    "options_en": [
+      "A grenade pin breaking",
+      "Her gun jamming",
+      "Her lighter failing to spark on the first few tries while surrounded by gasoline and grenades",
+      "A jammed door lock"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bir Infected Tess'e doğru eğilip ağzından mantar uzantıları uzattığı son saniyede çakmak alev alır.",
+    "explanation_en": "Tess's lighter finally sparks at the exact moment an Infected reaches her, detonating the grenades.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_044_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated frantic metal Zippo lighter flint flicking repeatedly before catching fire."
+  },
+  {
+    "id": "show_044_q32",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 6. bölümünde Jackson kasabasındaki sinema gecesinde eski bir filmin projektör sesini simgeler; Ellie ve Tommy'nin eşi Maria bu kasabanın yönetim sistemini neye benzetir?",
+    "question_en": "In Episode 6 ('Kin'), when Joel asks what kind of government the peaceful town of Jackson runs on, how does Maria describe it?",
+    "options_tr": [
+      "Monarşi",
+      "Askeri diktatörlük",
+      "Serbest piyasa kapitalizmi",
+      "Komünizm ('Literally, this is a commune. We're communists.')"
+    ],
+    "options_en": [
+      "Monarchy",
+      "Military dictatorship",
+      "Free-market capitalism",
+      "Communism ('Literally, this is a commune. We're communists.')"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tommy 'Hayır o değil' diye itiraz etse de Maria gülerek kasabanın her şeyi paylaştığını söyler.",
+    "explanation_en": "Maria cheerfully tells Joel and Tommy that Jackson shares everything collectively: 'We're communists.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_044_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated nostalgic 1980s film projector whirring softly in a town hall."
+  },
+  {
+    "id": "show_044_q33",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Last of Us video oyununda Joel'ı seslendiren Troy Baker ve Ellie'yi seslendiren Ashley Johnson, HBO dizisinin 1. sezonunda hangi karakterleri canlandırmışlardır?",
+    "question_en": "Which characters do original video game voice actors Troy Baker (Joel) and Ashley Johnson (Ellie) play in Season 1 of the HBO series?",
+    "options_tr": [
+      "Troy Baker David'in sağ kolu James'i; Ashley Johnson ise Ellie'nin annesi Anna'yı",
+      "Troy Baker Tommy'yi; Ashley Johnson Tess'i",
+      "Troy Baker Bill'i; Ashley Johnson Riley'yi",
+      "Troy Baker Henry'yi; Ashley Johnson Maria'yı"
+    ],
+    "options_en": [
+      "Troy Baker plays James (David's right-hand man); Ashley Johnson plays Anna (Ellie's mother)",
+      "Tommy and Tess",
+      "Bill and Riley",
+      "Henry and Maria"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ashley Johnson'ın final bölümünün açılışında Ellie'yi doğururken ısırılan Anna'yı oynaması hayranlar için büyük bir sürpriz oldu.",
+    "explanation_en": "Ashley Johnson plays Ellie's mother Anna in the Season 1 finale cold open, while Troy Baker plays James in Episode 8.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q34",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Ellie'nin bağışıklığının sırrı 1. sezon finalinde nasıl açıklanır?",
+    "question_en": "In the Season 1 finale, how is Ellie's immunity to Cordyceps explained through her mother Anna's flashback?",
+    "options_tr": [
+      "Doğumda FEDRA ona deneysel ilaç vermiştir",
+      "Annesi Anna doğum sırasında ısırılmış ve göbek bağını kesmeden hemen önce mantar bebeğe geçip onu aşılı/bağışık kılmıştır",
+      "Genetik olarak tamamen insandışı bir mutasyon taşır",
+      "Çocukken mantar yemiştir"
+    ],
+    "options_en": [
+      "FEDRA gave her an experimental drug at birth",
+      "Her mother Anna was bitten during labor right before cutting the umbilical cord, passing trace Cordyceps that acted like a vaccine",
+      "She has a synthetic gene",
+      "She ate cooked Cordyceps"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ateşböcekleri doktoru bu yüzden mantarın Ellie'nin beyninde büyüyüp diğerlerini koruduğunu ve ameliyatın Ellie'yi öldüreceğini düşünür.",
+    "explanation_en": "Anna was bitten seconds before severing the umbilical cord, causing Ellie's brain to host a benign strain that blocks infection.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q35",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizide 1. ve 2. sezonun ana çekimleri ağırlıklı olarak hangi ülkede gerçekleştirilmiştir?",
+    "question_en": "In which country were the vast majority of exterior and studio scenes for Seasons 1 and 2 of The Last of Us filmed?",
+    "options_tr": [
+      "İzlanda",
+      "Amerika Birleşik Devletleri (Wyoming ve Utah)",
+      "Kanada (Alberta ve Britanya Kolumbiyası)",
+      "Yeni Zelanda"
+    ],
+    "options_en": [
+      "Iceland",
+      "United States (Wyoming and Utah)",
+      "Canada (Alberta and British Columbia)",
+      "New Zealand"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1. sezon Alberta'da (Calgary, Edmonton), 2. sezon ise Seattle sahneleri için Vancouver/Britanya Kolumbiyası'nda çekilmiştir.",
+    "explanation_en": "Season 1 filmed extensively across Alberta, Canada, and Season 2 filmed in British Columbia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q36",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1. sezonun 3. bölümünde Bill'in Frank'e mektup bırakmak yerine ikisinin birlikte son yemeğini yiyip uyuma sahnesinde Bill, Joel'a bıraktığı mektupta ne yazar?",
+    "question_en": "In Episode 3 ('Long, Long Time'), what does Bill's farewell letter to Joel say about why men like them exist?",
+    "options_tr": [
+      "'FEDRA'ya teslim ol.'",
+      "'Silahlarımı sat ve Jackson'a kaç.'",
+      "'Ateşböcekleri'ne güvenme.'",
+      "'Bizim gibilerin amacı sadece bir kişiyi korumaktır. Benim amacım Frank'ti. Senin de koruyacak birin (Tess) olsun.'"
+    ],
+    "options_en": [
+      "'Surrender to FEDRA.'",
+      "'Sell my guns and run to Jackson.'",
+      "'Never trust the Fireflies.'",
+      "'I used to hate the world... But you and I have a purpose: save the one person worth saving.' (urging him to protect Tess)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bill mektubu yazdığında Tess'in hala hayatta olduğunu sanıyordur; Joel mektubu okuyunca pencereye dönüp Ellie'nin eline bakar.",
+    "explanation_en": "Bill leaves Joel his truck and supplies, urging him to protect Tess—not knowing Tess has already died.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q37",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1. sezonun 4. bölümünde Joel ile Ellie, Kansas City'ye vardıklarında tuzak kuran pusucuların arasında kalan genç adamın Ellie'nin silahıyla vurulmasının ardından Joel bu olaya nasıl tepki verir?",
+    "question_en": "In Episode 4, after Ellie is forced to shoot a young raider named Bryan to save Joel from being strangled, what does Joel say to her?",
+    "options_tr": [
+      "Bu işi onun yapmak zorunda kalmasından dolayı özür diler ve 'Senin yaşında kimse bunu yaşamak zorunda kalmamalıydı' der",
+      "Onu çok yavaş davrandığı için azarlar",
+      "Silahını elinden alır",
+      "Ona hemen ikinci bir silah verir"
+    ],
+    "options_en": [
+      "He apologizes that she had to do it, telling her it wasn't fair at her age",
+      "He scolds her for being slow",
+      "He takes her gun away",
+      "He gives her a second pistol"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Genç adamın 'Anne!' diye ağlaması hem Ellie'yi hem Joel'ı derinden sarsar ve ikili arasındaki ilk gerçek baba-kız bağı orada kurulur.",
+    "explanation_en": "Bryan crying for his mother shakes both of them, leading Joel to apologize that Ellie had to bear that burden.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q38",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Endure and Survive' yazılı çizgi roman sayısı ve silgi tahtası, 1. sezonun 5. bölümünde Ellie ile küçük Sam'in birbirlerine veda ettiği hangi sahneyi simgeler?",
+    "question_en": "In Episode 5 ('Endure and Survive'), what tragic farewell note does Ellie leave beside Sam's 'Savage Starlight' comic book and toy robot?",
+    "options_tr": [
+      "Sam'in Jackson'a gitmek üzere ayrılması",
+      "Sağır olan küçük Sam enfekte olup Henry tarafından vurulduktan sonra Ellie mezarının başına 'I'm sorry' yazılı tahta ve oyuncağı bırakır",
+      "Henry'nin FEDRA'ya teslim olması",
+      "Kathleen'in kasabayı yakması"
+    ],
+    "options_en": [
+      "Sam leaving for Jackson",
+      "After deaf boy Sam turns and is shot by Henry, Ellie leaves his toy robot and 'I'm sorry' on his grave",
+      "Henry surrendering to FEDRA",
+      "Kathleen burning the town"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ellie kendi kanını Sam'in yarasına sürerek onu iyileştirmeye çalışır ama sabah Sam saldırınca Henry kardeşini vurup kendini öldürür.",
+    "explanation_en": "Ellie tries to heal Sam with her own blood, only for Sam to turn by morning, leading to Henry's suicide.",
+    "imageAsset": "assets/images/questions/show_044_q38.png",
+    "visualPrompt_en": "Small blue-and-red toy robot and a dusty magic slate board resting beside a fresh mound of earth in dry grass, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_044_q39",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 2. sezonun 'The Price' bölümünde Joel'ın babası Javier Miller'ın (Tony Dalton) genç Joel'a anlattığı ve Joel'ın sonradan Ellie'ye tekrarladığı hangi 'nesiller arası' öğüdü simgeler?",
+    "question_en": "In Season 2's 'The Price,' what generational hope does Joel's father Javier tell young Joel—which Joel later repeats word-for-word to Ellie?",
+    "options_tr": [
+      "'Aile her zaman öfkeyle yönetilir.'",
+      "'Asla kimseye güvenme.'",
+      "'Babama kıyasla biraz daha iyi yapıyorum... Sıra sana geldiğinde benden biraz daha iyi olmanı umarım.'",
+      "'Geçmişi tamamen unut.'"
+    ],
+    "options_en": [
+      "'Family is ruled by fear.'",
+      "'Never trust anyone.'",
+      "'I'm doing a little better than my father did... When it's your turn, I hope you do a little better than me.'",
+      "'Forget the past.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kendi babasından şiddet gören Javier, Joel'a daha az vurduğunu söyleyip 'Umarım sen benden daha iyi olursun' der; Joel da aynı cümleyi Ellie'ye söyler.",
+    "explanation_en": "Javier tells young Joel he's doing a little better than his own father, hoping Joel does better still—a line Joel echoes to Ellie.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_044_q39.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated earnest fatherly male voice speaking softly across a kitchen table."
+  },
+  {
+    "id": "show_044_q40",
+    "showId": "show_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 4. bölümünde Ellie'nin okuduğu espri kitabındaki hangi şakaya Joel'ın ilk kez kahkahayla güldüğünü simgeler?",
+    "question_en": "In Episode 4, what pun from Ellie's joke book finally breaks Joel's stoic silence and makes him laugh out loud in their sleeping bags?",
+    "options_tr": [
+      "Saat şakası",
+      "Ay'daki restoran şakası",
+      "Korkuluk şakası",
+      "İshalin kalıtsal olup olmadığıyla ilgili şaka ('İshal genetiktir—kot pantolonundan/genlerinden akar!' - 'Runs in your jeans/genes!')"
+    ],
+    "options_en": [
+      "The broken watch pun",
+      "The moon restaurant pun",
+      "The scarecrow pun",
+      "The pun about diarrhea being hereditary ('It runs in your jeans!')"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joel ve Ellie'nin karanlık odada 'Runs in your jeans!' esprisine gülüşmeleri dizinin en sıcak sahnelerindendir.",
+    "explanation_en": "Ellie's 'It runs in your jeans!' pun finally cracks Joel up in the dark building.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_044_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated gruff older man and teenage girl bursting into genuine quiet laughter at night."
+  }
+]

@@ -1,0 +1,2817 @@
+{
+  "updatedAt": "2026-12-14T19:03:43.544258+00:00",
+  "mode": "continuous_single_queue",
+  "model": "gemini-4-neon",
+  "totalShows": 475,
+  "completedCount": 47,
+  "failedCount": 428,
+  "pendingCount": 0,
+  "totalPackQuestions": 4497,
+  "completed": {
+    "crt_023": {
+      "completedAt": "2026-12-13T20:06:26.209747+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "movie_001": {
+      "completedAt": "2026-12-13T20:06:26.216902+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_001": {
+      "completedAt": "2026-12-13T20:06:26.227129+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_012": {
+      "completedAt": "2026-12-13T20:06:26.232417+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_024": {
+      "completedAt": "2026-12-13T20:06:26.237903+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_073": {
+      "completedAt": "2026-12-13T20:06:26.243915+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "trs_008": {
+      "completedAt": "2026-12-13T20:06:26.249648+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "tr_005": {
+      "completedAt": "2026-12-13T20:06:26.254475+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "tr_006": {
+      "completedAt": "2026-12-13T20:06:26.260856+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "movie_002": {
+      "completedAt": "2026-12-14T15:30:21.732649+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "movie_003": {
+      "completedAt": "2026-12-14T15:30:21.740590+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "movie_004": {
+      "completedAt": "2026-12-14T15:30:21.749674+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "movie_006": {
+      "completedAt": "2026-12-14T15:30:21.756441+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "movie_007": {
+      "completedAt": "2026-12-14T15:30:21.764164+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "movie_008": {
+      "completedAt": "2026-12-14T15:30:21.771595+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "movie_009": {
+      "completedAt": "2026-12-14T15:30:21.779496+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "movie_010": {
+      "completedAt": "2026-12-14T15:30:21.786827+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_006": {
+      "completedAt": "2026-12-14T15:30:21.800929+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_013": {
+      "completedAt": "2026-12-14T15:30:21.818827+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_014": {
+      "completedAt": "2026-12-14T15:30:21.828184+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_015": {
+      "completedAt": "2026-12-14T15:30:21.838785+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_016": {
+      "completedAt": "2026-12-14T15:30:21.847435+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_023": {
+      "completedAt": "2026-12-14T15:30:21.858706+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_035": {
+      "completedAt": "2026-12-14T15:30:21.879968+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_036": {
+      "completedAt": "2026-12-14T15:30:21.888062+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_037": {
+      "completedAt": "2026-12-14T15:30:21.899622+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_038": {
+      "completedAt": "2026-12-14T15:30:21.907156+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_039": {
+      "completedAt": "2026-12-14T15:30:21.917470+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_040": {
+      "completedAt": "2026-12-14T15:30:21.926556+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_041": {
+      "completedAt": "2026-12-14T15:30:21.934459+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_042": {
+      "completedAt": "2026-12-14T15:30:21.941136+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_043": {
+      "completedAt": "2026-12-14T15:30:21.948792+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_044": {
+      "completedAt": "2026-12-14T15:30:21.955632+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_045": {
+      "completedAt": "2026-12-14T15:30:21.963484+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_046": {
+      "completedAt": "2026-12-14T15:30:21.970720+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_047": {
+      "completedAt": "2026-12-14T15:30:21.978389+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_048": {
+      "completedAt": "2026-12-14T15:30:21.985154+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_049": {
+      "completedAt": "2026-12-14T15:30:21.991533+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_050": {
+      "completedAt": "2026-12-14T15:30:21.999604+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_051": {
+      "completedAt": "2026-12-14T15:30:22.007526+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_052": {
+      "completedAt": "2026-12-14T15:30:22.013325+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_053": {
+      "completedAt": "2026-12-14T15:30:22.019399+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_054": {
+      "completedAt": "2026-12-14T15:30:22.024757+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_055": {
+      "completedAt": "2026-12-14T15:30:22.032282+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "show_056": {
+      "completedAt": "2026-12-14T15:30:22.041055+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "trm_101": {
+      "completedAt": "2026-12-14T15:30:22.057030+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    },
+    "trm_102": {
+      "completedAt": "2026-12-14T15:30:22.066404+00:00",
+      "questionCount": 40,
+      "source": "disk_verified"
+    }
+  },
+  "failed": {
+    "movie_005": {
+      "failedAt": "2026-12-13T20:19:54.492447+00:00",
+      "title_tr": "Ucuz Roman",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_011": {
+      "failedAt": "2026-12-13T20:22:26.024491+00:00",
+      "title_tr": "İyi, Kötü ve Çirkin",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_012": {
+      "failedAt": "2026-12-13T20:23:42.195492+00:00",
+      "title_tr": "Forrest Gump",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_013": {
+      "failedAt": "2026-12-13T20:24:57.971148+00:00",
+      "title_tr": "Başlangıç",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_014": {
+      "failedAt": "2026-12-13T20:26:13.799432+00:00",
+      "title_tr": "Dövüş Kulübü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_015": {
+      "failedAt": "2026-12-13T20:27:30.441209+00:00",
+      "title_tr": "Yıldız Savaşları: İmparator",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_016": {
+      "failedAt": "2026-12-13T20:28:46.129532+00:00",
+      "title_tr": "Matrix",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_017": {
+      "failedAt": "2026-12-13T20:30:01.890677+00:00",
+      "title_tr": "Yıldızlararası",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_018": {
+      "failedAt": "2026-12-13T20:31:18.995005+00:00",
+      "title_tr": "Sıkı Dostlar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_019": {
+      "failedAt": "2026-12-13T20:32:34.693971+00:00",
+      "title_tr": "Guguk Kuşu",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_020": {
+      "failedAt": "2026-12-13T20:33:50.679892+00:00",
+      "title_tr": "Yedi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_021": {
+      "failedAt": "2026-12-13T20:35:06.716894+00:00",
+      "title_tr": "Şahane Hayat",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_022": {
+      "failedAt": "2026-12-13T20:36:22.650422+00:00",
+      "title_tr": "Kuzuların Sessizliği",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_023": {
+      "failedAt": "2026-12-13T20:37:38.535864+00:00",
+      "title_tr": "Er Ryan'ı Kurtarmak",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_024": {
+      "failedAt": "2026-12-13T20:38:55.995386+00:00",
+      "title_tr": "Yedi Samuray",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_025": {
+      "failedAt": "2026-12-13T20:40:12.093362+00:00",
+      "title_tr": "Yeşil Yol",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_026": {
+      "failedAt": "2026-12-13T20:41:28.130915+00:00",
+      "title_tr": "Tanrı Kent",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_027": {
+      "failedAt": "2026-12-13T20:42:45.979081+00:00",
+      "title_tr": "Hayat Güzeldir",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_028": {
+      "failedAt": "2026-12-13T20:44:01.416747+00:00",
+      "title_tr": "Terminatör 2: Mahşer Günü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_029": {
+      "failedAt": "2026-12-13T20:45:17.230351+00:00",
+      "title_tr": "Yıldız Savaşları: Yeni Bir Umut",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_030": {
+      "failedAt": "2026-12-13T20:46:38.185931+00:00",
+      "title_tr": "Ruhların Kaçışı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_031": {
+      "failedAt": "2026-12-13T20:47:54.922849+00:00",
+      "title_tr": "Olağan Şüpheliler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_032": {
+      "failedAt": "2026-12-13T20:49:10.734399+00:00",
+      "title_tr": "Harakiri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_033": {
+      "failedAt": "2026-12-13T20:50:29.107356+00:00",
+      "title_tr": "Piyanist",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_034": {
+      "failedAt": "2026-12-13T20:51:44.951991+00:00",
+      "title_tr": "Sapık",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_035": {
+      "failedAt": "2026-12-13T20:53:01.449223+00:00",
+      "title_tr": "Gladyatör",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_036": {
+      "failedAt": "2026-12-13T20:54:19.693442+00:00",
+      "title_tr": "Aslan Kral",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_037": {
+      "failedAt": "2026-12-13T20:55:35.844497+00:00",
+      "title_tr": "Köstebek",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_038": {
+      "failedAt": "2026-12-13T20:56:51.750347+00:00",
+      "title_tr": "Geçmişin Gölgesinde",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_039": {
+      "failedAt": "2026-12-13T20:58:09.967587+00:00",
+      "title_tr": "Prestij",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_040": {
+      "failedAt": "2026-12-13T20:59:25.573193+00:00",
+      "title_tr": "Whiplash",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_041": {
+      "failedAt": "2026-12-13T21:00:41.525114+00:00",
+      "title_tr": "Can Dostum",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_042": {
+      "failedAt": "2026-12-13T21:01:59.845918+00:00",
+      "title_tr": "Kazablanka",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_043": {
+      "failedAt": "2026-12-13T21:03:15.621200+00:00",
+      "title_tr": "Ateşböceklerinin Mezarı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_044": {
+      "failedAt": "2026-12-13T21:04:31.234585+00:00",
+      "title_tr": "Arka Pencere",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_045": {
+      "failedAt": "2026-12-13T21:05:50.078475+00:00",
+      "title_tr": "Bir Zamanlar Batıda",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_046": {
+      "failedAt": "2026-12-13T21:07:06.038718+00:00",
+      "title_tr": "Modern Zamanlar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_047": {
+      "failedAt": "2026-12-13T21:08:21.795497+00:00",
+      "title_tr": "Cennet Sineması",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_048": {
+      "failedAt": "2026-12-13T21:09:40.539863+00:00",
+      "title_tr": "Yaratık",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_049": {
+      "failedAt": "2026-12-13T21:10:56.271788+00:00",
+      "title_tr": "Akıl Defteri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_050": {
+      "failedAt": "2026-12-13T21:12:12.477363+00:00",
+      "title_tr": "Şehir Işıkları",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_051": {
+      "failedAt": "2026-12-13T21:13:31.418838+00:00",
+      "title_tr": "Kıyamet",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_052": {
+      "failedAt": "2026-12-13T21:14:49.087020+00:00",
+      "title_tr": "Kutsal Hazine Avcıları",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_053": {
+      "failedAt": "2026-12-13T21:16:04.905721+00:00",
+      "title_tr": "Zincirsiz",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_054": {
+      "failedAt": "2026-12-13T21:17:24.242249+00:00",
+      "title_tr": "Cinnet",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_055": {
+      "failedAt": "2026-12-13T21:18:40.286026+00:00",
+      "title_tr": "VOL-İ",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_056": {
+      "failedAt": "2026-12-13T21:19:56.686317+00:00",
+      "title_tr": "Başkalarının Hayatı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_057": {
+      "failedAt": "2026-12-13T21:21:15.353592+00:00",
+      "title_tr": "Sunset Bulvarı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_058": {
+      "failedAt": "2026-12-13T21:22:31.316786+00:00",
+      "title_tr": "Zafer Yolları",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_059": {
+      "failedAt": "2026-12-13T21:23:47.500960+00:00",
+      "title_tr": "Büyük Diktatör",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_060": {
+      "failedAt": "2026-12-13T21:25:04.030848+00:00",
+      "title_tr": "Avengers: Sonsuzluk Savaşı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_061": {
+      "failedAt": "2026-12-13T21:26:19.862150+00:00",
+      "title_tr": "Beklenmeyen Şahit",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_062": {
+      "failedAt": "2026-12-13T21:27:35.684422+00:00",
+      "title_tr": "Yaratık 2",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_063": {
+      "failedAt": "2026-12-13T21:28:53.829898+00:00",
+      "title_tr": "Örümcek-Adam: Örümcek Evrenine Geçiş",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_064": {
+      "failedAt": "2026-12-13T21:30:09.885314+00:00",
+      "title_tr": "Soysuzlar Çetesi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_065": {
+      "failedAt": "2026-12-13T21:31:25.811783+00:00",
+      "title_tr": "Amadeus",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_066": {
+      "failedAt": "2026-12-13T21:32:42.595882+00:00",
+      "title_tr": "Kara Şövalye Yükseliyor",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_067": {
+      "failedAt": "2026-12-13T21:33:58.400518+00:00",
+      "title_tr": "İhtiyar Delikanlı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_068": {
+      "failedAt": "2026-12-13T21:35:14.341394+00:00",
+      "title_tr": "Can Dostum (Good Will Hunting)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_069": {
+      "failedAt": "2026-12-13T21:36:31.281515+00:00",
+      "title_tr": "Prenses Mononoke",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_070": {
+      "failedAt": "2026-12-13T21:37:47.764752+00:00",
+      "title_tr": "Bir Zamanlar Amerika",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_071": {
+      "failedAt": "2026-12-13T21:39:03.780188+00:00",
+      "title_tr": "Das Boot",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_072": {
+      "failedAt": "2026-12-13T21:40:20.976489+00:00",
+      "title_tr": "Oyuncak Hikayesi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_073": {
+      "failedAt": "2026-12-13T21:41:37.337339+00:00",
+      "title_tr": "Cesur Yürek",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_074": {
+      "failedAt": "2026-12-13T21:42:55.818963+00:00",
+      "title_tr": "Onur Savaşı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_075": {
+      "failedAt": "2026-12-13T21:44:12.786412+00:00",
+      "title_tr": "Oyuncak Hikayesi 3",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_076": {
+      "failedAt": "2026-12-13T21:45:29.127223+00:00",
+      "title_tr": "Yıldız Savaşları: Jedi'ın Dönüşü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_077": {
+      "failedAt": "2026-12-13T21:46:47.272626+00:00",
+      "title_tr": "Bir Rüya İçin Ağıt",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_078": {
+      "failedAt": "2026-12-13T21:48:04.531505+00:00",
+      "title_tr": "Rezervuar Köpekleri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_079": {
+      "failedAt": "2026-12-13T21:49:20.495689+00:00",
+      "title_tr": "Sil Baştan",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_080": {
+      "failedAt": "2026-12-13T21:50:36.525848+00:00",
+      "title_tr": "2001: Bir Uzay Destanı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_081": {
+      "failedAt": "2026-12-13T21:51:53.433903+00:00",
+      "title_tr": "Yurttaş Kane",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_082": {
+      "failedAt": "2026-12-13T21:53:09.431893+00:00",
+      "title_tr": "Gel ve Gör",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_083": {
+      "failedAt": "2026-12-13T21:54:26.044631+00:00",
+      "title_tr": "Ölüm Korkusu",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_084": {
+      "failedAt": "2026-12-13T21:55:42.922686+00:00",
+      "title_tr": "Gizli Teşkilat",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_085": {
+      "failedAt": "2026-12-13T21:56:59.331726+00:00",
+      "title_tr": "M - Bir Şehir Katilini Arıyor",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_086": {
+      "failedAt": "2026-12-13T21:58:15.705364+00:00",
+      "title_tr": "Arabistanlı Lawrence",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_087": {
+      "failedAt": "2026-12-13T21:59:32.591203+00:00",
+      "title_tr": "Amélie",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_088": {
+      "failedAt": "2026-12-13T22:00:48.675689+00:00",
+      "title_tr": "Çifte Tazminat",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_089": {
+      "failedAt": "2026-12-13T22:02:04.913878+00:00",
+      "title_tr": "Otomatik Portakal",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_090": {
+      "failedAt": "2026-12-13T22:03:22.167547+00:00",
+      "title_tr": "Full Metal Jacket",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_091": {
+      "failedAt": "2026-12-13T22:04:38.917631+00:00",
+      "title_tr": "Yaralı Yüz",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_092": {
+      "failedAt": "2026-12-13T22:05:54.959599+00:00",
+      "title_tr": "İçimdeki Yangın",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_093": {
+      "failedAt": "2026-12-13T22:07:12.010978+00:00",
+      "title_tr": "Taksi Şoförü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_094": {
+      "failedAt": "2026-12-13T22:08:27.916076+00:00",
+      "title_tr": "Oyuncak Hikayesi 4",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_095": {
+      "failedAt": "2026-12-13T22:09:43.771515+00:00",
+      "title_tr": "Belalılar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_096": {
+      "failedAt": "2026-12-13T22:11:00.532453+00:00",
+      "title_tr": "Bülbülü Öldürmek",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_097": {
+      "failedAt": "2026-12-13T22:12:22.528419+00:00",
+      "title_tr": "Hamilton",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_098": {
+      "failedAt": "2026-12-13T22:13:38.772962+00:00",
+      "title_tr": "Bir Ayrılık",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_099": {
+      "failedAt": "2026-12-13T22:14:55.469550+00:00",
+      "title_tr": "Kapışma",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "movie_100": {
+      "failedAt": "2026-12-13T22:16:11.384048+00:00",
+      "title_tr": "Metropolis",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_004": {
+      "failedAt": "2026-12-13T22:17:27.268713+00:00",
+      "title_tr": "Yeryüzü II",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_005": {
+      "failedAt": "2026-12-13T22:18:45.080783+00:00",
+      "title_tr": "Kardeşler Takımı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_002": {
+      "failedAt": "2026-12-13T22:21:18.093371+00:00",
+      "title_tr": "Çernobil",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_007": {
+      "failedAt": "2026-12-13T22:22:34.926058+00:00",
+      "title_tr": "The Wire",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_008": {
+      "failedAt": "2026-12-13T22:23:51.279742+00:00",
+      "title_tr": "Mavi Gezegen II",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_003": {
+      "failedAt": "2026-12-13T22:25:07.240373+00:00",
+      "title_tr": "The Sopranos",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_009": {
+      "failedAt": "2026-12-13T22:26:24.103603+00:00",
+      "title_tr": "Avatar: Son Havabükücü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_010": {
+      "failedAt": "2026-12-13T22:27:40.261202+00:00",
+      "title_tr": "Kozmos: Bir Uzay Serüveni",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_011": {
+      "failedAt": "2026-12-13T22:28:56.772451+00:00",
+      "title_tr": "Kozmos",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_017": {
+      "failedAt": "2026-12-13T22:35:19.242695+00:00",
+      "title_tr": "Fullmetal Alchemist: Brotherhood",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_018": {
+      "failedAt": "2026-12-13T22:36:35.262731+00:00",
+      "title_tr": "Batman: Animasyon Serisi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_019": {
+      "failedAt": "2026-12-13T22:37:52.106548+00:00",
+      "title_tr": "The Beatles: Get Back",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_020": {
+      "failedAt": "2026-12-13T22:39:08.261176+00:00",
+      "title_tr": "Sherlock",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_021": {
+      "failedAt": "2026-12-13T22:40:24.441992+00:00",
+      "title_tr": "Arcane",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_022": {
+      "failedAt": "2026-12-13T22:41:41.346376+00:00",
+      "title_tr": "Succession",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_025": {
+      "failedAt": "2026-12-13T22:44:15.436940+00:00",
+      "title_tr": "Better Call Saul",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_026": {
+      "failedAt": "2026-12-13T22:45:32.938113+00:00",
+      "title_tr": "Firefly",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_027": {
+      "failedAt": "2026-12-13T22:46:49.231581+00:00",
+      "title_tr": "Esrarengiz Kasaba",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_028": {
+      "failedAt": "2026-12-13T22:48:05.263724+00:00",
+      "title_tr": "Halt and Catch Fire",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_029": {
+      "failedAt": "2026-12-13T22:49:21.591004+00:00",
+      "title_tr": "True Detective",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_030": {
+      "failedAt": "2026-12-13T22:50:37.508399+00:00",
+      "title_tr": "Severance",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_031": {
+      "failedAt": "2026-12-13T22:51:53.476562+00:00",
+      "title_tr": "Fargo",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_032": {
+      "failedAt": "2026-12-13T22:53:10.676135+00:00",
+      "title_tr": "Peaky Blinders",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_033": {
+      "failedAt": "2026-12-13T22:54:27.065826+00:00",
+      "title_tr": "The West Wing",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_034": {
+      "failedAt": "2026-12-13T22:55:43.655919+00:00",
+      "title_tr": "Death Note",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_057": {
+      "failedAt": "2026-12-13T23:24:59.182927+00:00",
+      "title_tr": "Gizli Dosyalar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_058": {
+      "failedAt": "2026-12-13T23:26:14.869380+00:00",
+      "title_tr": "Deadwood",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_059": {
+      "failedAt": "2026-12-13T23:27:31.952880+00:00",
+      "title_tr": "House M.D.",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_060": {
+      "failedAt": "2026-12-13T23:28:48.213972+00:00",
+      "title_tr": "Lost",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_061": {
+      "failedAt": "2026-12-13T23:30:04.161310+00:00",
+      "title_tr": "Parks and Recreation",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_062": {
+      "failedAt": "2026-12-13T23:31:20.429100+00:00",
+      "title_tr": "Schitt's Creek",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_063": {
+      "failedAt": "2026-12-13T23:32:36.293233+00:00",
+      "title_tr": "Ozark",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_064": {
+      "failedAt": "2026-12-13T23:33:52.019430+00:00",
+      "title_tr": "Ted Lasso",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_065": {
+      "failedAt": "2026-12-13T23:35:08.450122+00:00",
+      "title_tr": "Attack on Titan",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_066": {
+      "failedAt": "2026-12-13T23:36:24.089783+00:00",
+      "title_tr": "Invincible",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_067": {
+      "failedAt": "2026-12-13T23:37:39.938678+00:00",
+      "title_tr": "Daredevil",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_068": {
+      "failedAt": "2026-12-13T23:38:56.338672+00:00",
+      "title_tr": "Vikings",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_069": {
+      "failedAt": "2026-12-13T23:40:12.027526+00:00",
+      "title_tr": "Justified",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_070": {
+      "failedAt": "2026-12-13T23:41:27.746302+00:00",
+      "title_tr": "The Punisher",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_071": {
+      "failedAt": "2026-12-13T23:42:44.720372+00:00",
+      "title_tr": "The Grand Tour",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_072": {
+      "failedAt": "2026-12-13T23:44:00.699375+00:00",
+      "title_tr": "How I Met Your Mother",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_074": {
+      "failedAt": "2026-12-13T23:45:16.404902+00:00",
+      "title_tr": "The Big Bang Theory",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_075": {
+      "failedAt": "2026-12-13T23:46:33.403439+00:00",
+      "title_tr": "The Office (İngiltere)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_076": {
+      "failedAt": "2026-12-13T23:47:49.314486+00:00",
+      "title_tr": "Modern Family",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_077": {
+      "failedAt": "2026-12-13T23:49:05.105137+00:00",
+      "title_tr": "The Bear",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_078": {
+      "failedAt": "2026-12-13T23:50:22.035122+00:00",
+      "title_tr": "You",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_079": {
+      "failedAt": "2026-12-13T23:51:37.835440+00:00",
+      "title_tr": "Black Bird",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_080": {
+      "failedAt": "2026-12-13T23:52:53.618762+00:00",
+      "title_tr": "The Queen's Gambit",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_081": {
+      "failedAt": "2026-12-13T23:54:09.828159+00:00",
+      "title_tr": "Sons of Anarchy",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_082": {
+      "failedAt": "2026-12-13T23:55:25.483488+00:00",
+      "title_tr": "Büyük Kaçış",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_083": {
+      "failedAt": "2026-12-13T23:56:41.251671+00:00",
+      "title_tr": "Vampir Günlükleri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_084": {
+      "failedAt": "2026-12-13T23:57:57.632692+00:00",
+      "title_tr": "Supernatural",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_085": {
+      "failedAt": "2026-12-13T23:59:13.310438+00:00",
+      "title_tr": "Arrow",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_086": {
+      "failedAt": "2026-12-14T00:00:29.433395+00:00",
+      "title_tr": "The 100",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_087": {
+      "failedAt": "2026-12-14T00:01:46.233682+00:00",
+      "title_tr": "Bir Zamanlar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_088": {
+      "failedAt": "2026-12-14T00:03:01.903662+00:00",
+      "title_tr": "Gossip Girl",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_089": {
+      "failedAt": "2026-12-14T00:04:17.521423+00:00",
+      "title_tr": "The Mentalist",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_090": {
+      "failedAt": "2026-12-14T00:05:34.942524+00:00",
+      "title_tr": "House of Cards",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_091": {
+      "failedAt": "2026-12-14T00:06:50.585219+00:00",
+      "title_tr": "Damızlık Kızın Öyküsü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_092": {
+      "failedAt": "2026-12-14T00:08:06.225864+00:00",
+      "title_tr": "Rome",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_093": {
+      "failedAt": "2026-12-14T00:09:22.141357+00:00",
+      "title_tr": "Hannibal",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_094": {
+      "failedAt": "2026-12-14T00:10:38.052623+00:00",
+      "title_tr": "Person of Interest",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_095": {
+      "failedAt": "2026-12-14T00:11:53.687092+00:00",
+      "title_tr": "The Expanse",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_096": {
+      "failedAt": "2026-12-14T00:13:09.896452+00:00",
+      "title_tr": "Stargate SG-1",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_097": {
+      "failedAt": "2026-12-14T00:14:25.652753+00:00",
+      "title_tr": "Battlestar Galactica",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_098": {
+      "failedAt": "2026-12-14T00:15:41.831778+00:00",
+      "title_tr": "Doctor Who",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_099": {
+      "failedAt": "2026-12-14T00:16:58.180896+00:00",
+      "title_tr": "Star Trek: Yeni Nesil",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "show_100": {
+      "failedAt": "2026-12-14T00:18:13.732487+00:00",
+      "title_tr": "Simpsonlar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_001": {
+      "failedAt": "2026-12-14T00:19:29.242848+00:00",
+      "title_tr": "Hababam Sınıfı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_002": {
+      "failedAt": "2026-12-14T00:20:45.204575+00:00",
+      "title_tr": "Tosun Paşa",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_003": {
+      "failedAt": "2026-12-14T00:22:00.633832+00:00",
+      "title_tr": "Süt Kardeşler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_004": {
+      "failedAt": "2026-12-14T00:23:16.255949+00:00",
+      "title_tr": "Çöpçüler Kralı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_005": {
+      "failedAt": "2026-12-14T00:24:32.240852+00:00",
+      "title_tr": "Kibar Feyzo",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_006": {
+      "failedAt": "2026-12-14T00:25:47.970816+00:00",
+      "title_tr": "Selvi Boylum Al Yazmalım",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_007": {
+      "failedAt": "2026-12-14T00:27:03.541389+00:00",
+      "title_tr": "Neşeli Günler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_008": {
+      "failedAt": "2026-12-14T00:28:23.935133+00:00",
+      "title_tr": "Bizim Aile",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_009": {
+      "failedAt": "2026-12-14T00:29:39.443728+00:00",
+      "title_tr": "Gülen Gözler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_010": {
+      "failedAt": "2026-12-14T00:30:54.867773+00:00",
+      "title_tr": "Mavi Boncuk",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_011": {
+      "failedAt": "2026-12-14T00:32:10.671997+00:00",
+      "title_tr": "Züğürt Ağa",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_012": {
+      "failedAt": "2026-12-14T00:33:26.190679+00:00",
+      "title_tr": "Muhsin Bey",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_013": {
+      "failedAt": "2026-12-14T00:34:41.745507+00:00",
+      "title_tr": "Eşkıya",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_014": {
+      "failedAt": "2026-12-14T00:35:57.679359+00:00",
+      "title_tr": "Şabanoğlu Şaban",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_015": {
+      "failedAt": "2026-12-14T00:37:13.133390+00:00",
+      "title_tr": "Kapıcılar Kralı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_016": {
+      "failedAt": "2026-12-14T00:38:28.931008+00:00",
+      "title_tr": "Köyden İndim Şehire",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_017": {
+      "failedAt": "2026-12-14T00:39:45.064092+00:00",
+      "title_tr": "Canım Kardeşim",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_018": {
+      "failedAt": "2026-12-14T00:41:00.499116+00:00",
+      "title_tr": "Çiçek Abbas",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_019": {
+      "failedAt": "2026-12-14T00:42:15.836579+00:00",
+      "title_tr": "Namuslu",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_020": {
+      "failedAt": "2026-12-14T00:43:31.771906+00:00",
+      "title_tr": "Arabesk",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_021": {
+      "failedAt": "2026-12-14T00:44:47.125002+00:00",
+      "title_tr": "Salako",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_022": {
+      "failedAt": "2026-12-14T00:46:02.509342+00:00",
+      "title_tr": "Davaro",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_023": {
+      "failedAt": "2026-12-14T00:47:18.842040+00:00",
+      "title_tr": "Selamsız Bandosu",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_024": {
+      "failedAt": "2026-12-14T00:48:34.243738+00:00",
+      "title_tr": "Susuz Yaz",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_025": {
+      "failedAt": "2026-12-14T00:49:49.582622+00:00",
+      "title_tr": "Yol",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_026": {
+      "failedAt": "2026-12-14T00:51:06.522418+00:00",
+      "title_tr": "Vesikalı Yarim",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_027": {
+      "failedAt": "2026-12-14T00:52:21.846183+00:00",
+      "title_tr": "Ah Nerede",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_028": {
+      "failedAt": "2026-12-14T00:53:37.338381+00:00",
+      "title_tr": "Hababam Sınıfı Sınıfta Kaldı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_029": {
+      "failedAt": "2026-12-14T00:54:53.023699+00:00",
+      "title_tr": "Vizontele",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_030": {
+      "failedAt": "2026-12-14T00:56:08.643072+00:00",
+      "title_tr": "G.O.R.A.",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_031": {
+      "failedAt": "2026-12-14T00:57:24.302035+00:00",
+      "title_tr": "A.R.O.G.",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_032": {
+      "failedAt": "2026-12-14T00:58:39.834640+00:00",
+      "title_tr": "Yahşi Batı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_033": {
+      "failedAt": "2026-12-14T00:59:55.243274+00:00",
+      "title_tr": "Hokkabaz",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_034": {
+      "failedAt": "2026-12-14T01:01:10.926745+00:00",
+      "title_tr": "Babam ve Oğlum",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_035": {
+      "failedAt": "2026-12-14T01:02:26.905932+00:00",
+      "title_tr": "Kış Uykusu",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_036": {
+      "failedAt": "2026-12-14T01:03:42.718574+00:00",
+      "title_tr": "Bir Zamanlar Anadolu'da",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_037": {
+      "failedAt": "2026-12-14T01:04:58.329798+00:00",
+      "title_tr": "Ahlat Ağacı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_038": {
+      "failedAt": "2026-12-14T01:06:14.465114+00:00",
+      "title_tr": "Uzak",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_039": {
+      "failedAt": "2026-12-14T01:07:29.819660+00:00",
+      "title_tr": "Masumiyet",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_040": {
+      "failedAt": "2026-12-14T01:08:45.270741+00:00",
+      "title_tr": "Kader",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_041": {
+      "failedAt": "2026-12-14T01:10:01.096630+00:00",
+      "title_tr": "Gemide",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_042": {
+      "failedAt": "2026-12-14T01:11:16.627631+00:00",
+      "title_tr": "Her Şey Çok Güzel Olacak",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_043": {
+      "failedAt": "2026-12-14T01:12:32.099346+00:00",
+      "title_tr": "Pardon",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_044": {
+      "failedAt": "2026-12-14T01:13:48.040796+00:00",
+      "title_tr": "Kaybedenler Kulübü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_045": {
+      "failedAt": "2026-12-14T01:15:03.573862+00:00",
+      "title_tr": "Organize İşler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_046": {
+      "failedAt": "2026-12-14T01:16:19.131912+00:00",
+      "title_tr": "Ayla",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_047": {
+      "failedAt": "2026-12-14T01:17:35.009951+00:00",
+      "title_tr": "7. Koğuştaki Mucize",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_048": {
+      "failedAt": "2026-12-14T01:18:50.693096+00:00",
+      "title_tr": "Devrim Arabaları",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_049": {
+      "failedAt": "2026-12-14T01:20:06.015023+00:00",
+      "title_tr": "Issız Adam",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_050": {
+      "failedAt": "2026-12-14T01:22:10.541335+00:00",
+      "title_tr": "Kelebeğin Rüyası",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent?key=AIza... (Caused by NameResolutionError(\"HTTPSConnection(host='generativelanguage.googleapis.com', port=443): Failed to resolve 'generativelanguage.googleapis.com' ([Errno 11001] getaddrinfo failed)\"))"
+    },
+    "trm_051": {
+      "failedAt": "2026-12-14T01:23:27.009485+00:00",
+      "title_tr": "Düğün Dernek",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_052": {
+      "failedAt": "2026-12-14T01:24:42.466709+00:00",
+      "title_tr": "Aşk Tesadüfleri Sever",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_053": {
+      "failedAt": "2026-12-14T01:25:57.774279+00:00",
+      "title_tr": "Sakar Şakir",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_054": {
+      "failedAt": "2026-12-14T01:27:13.244348+00:00",
+      "title_tr": "Korkusuz Korkak",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_055": {
+      "failedAt": "2026-12-14T01:28:28.987453+00:00",
+      "title_tr": "Yüz Numaralı Adam",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_056": {
+      "failedAt": "2026-12-14T01:29:44.500226+00:00",
+      "title_tr": "Banker Bilo",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_057": {
+      "failedAt": "2026-12-14T01:30:59.830745+00:00",
+      "title_tr": "Ortadirek Şaban",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_058": {
+      "failedAt": "2026-12-14T01:32:15.190437+00:00",
+      "title_tr": "Milyarder",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_059": {
+      "failedAt": "2026-12-14T01:33:30.857628+00:00",
+      "title_tr": "Şekerpare",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_060": {
+      "failedAt": "2026-12-14T01:34:46.276991+00:00",
+      "title_tr": "Ah Güzel İstanbul",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_061": {
+      "failedAt": "2026-12-14T01:36:01.644559+00:00",
+      "title_tr": "Sürü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_062": {
+      "failedAt": "2026-12-14T01:37:17.379798+00:00",
+      "title_tr": "Umut",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_063": {
+      "failedAt": "2026-12-14T01:38:32.788404+00:00",
+      "title_tr": "Sevmek Zamanı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_064": {
+      "failedAt": "2026-12-14T01:39:48.120227+00:00",
+      "title_tr": "Anayurt Oteli",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_065": {
+      "failedAt": "2026-12-14T01:41:03.726455+00:00",
+      "title_tr": "Teyzem",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_066": {
+      "failedAt": "2026-12-14T01:42:19.082810+00:00",
+      "title_tr": "Aaahh Belinda",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_067": {
+      "failedAt": "2026-12-14T01:43:34.588917+00:00",
+      "title_tr": "Piano Piano Bacaksız",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_068": {
+      "failedAt": "2026-12-14T01:44:50.382215+00:00",
+      "title_tr": "Ağır Roman",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_069": {
+      "failedAt": "2026-12-14T01:46:05.719058+00:00",
+      "title_tr": "Tabutta Rövaşata",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_070": {
+      "failedAt": "2026-12-14T01:47:21.096851+00:00",
+      "title_tr": "Mustafa Hakkında Her Şey",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_071": {
+      "failedAt": "2026-12-14T01:48:37.967243+00:00",
+      "title_tr": "Ulak",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_072": {
+      "failedAt": "2026-12-14T01:49:53.505128+00:00",
+      "title_tr": "Dedemin İnsanları",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_073": {
+      "failedAt": "2026-12-14T01:51:08.834230+00:00",
+      "title_tr": "Unutursam Fısılda",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_074": {
+      "failedAt": "2026-12-14T01:52:24.988947+00:00",
+      "title_tr": "Müslüm",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_075": {
+      "failedAt": "2026-12-14T01:53:40.492224+00:00",
+      "title_tr": "Bergen",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_076": {
+      "failedAt": "2026-12-14T01:54:56.058296+00:00",
+      "title_tr": "Cep Herkülü: Naim Süleymanoğlu",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_077": {
+      "failedAt": "2026-12-14T01:56:11.812340+00:00",
+      "title_tr": "Atatürk 1881 - 1919",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_078": {
+      "failedAt": "2026-12-14T01:57:27.495709+00:00",
+      "title_tr": "Kuru Otlar Üstüne",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_079": {
+      "failedAt": "2026-12-14T01:58:43.074715+00:00",
+      "title_tr": "Kurak Günler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_080": {
+      "failedAt": "2026-12-14T01:59:58.998817+00:00",
+      "title_tr": "Tepenin Ardı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_081": {
+      "failedAt": "2026-12-14T02:01:14.350668+00:00",
+      "title_tr": "Abluka",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_082": {
+      "failedAt": "2026-12-14T02:02:29.893558+00:00",
+      "title_tr": "Kız Kardeşler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_083": {
+      "failedAt": "2026-12-14T02:03:45.877197+00:00",
+      "title_tr": "Sarmaşık",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_084": {
+      "failedAt": "2026-12-14T02:05:01.355682+00:00",
+      "title_tr": "Kelebekler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_085": {
+      "failedAt": "2026-12-14T02:06:16.747217+00:00",
+      "title_tr": "Gişe Memuru",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_086": {
+      "failedAt": "2026-12-14T02:07:32.369103+00:00",
+      "title_tr": "Çoğunluk",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_087": {
+      "failedAt": "2026-12-14T02:08:47.764186+00:00",
+      "title_tr": "Sivas",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_088": {
+      "failedAt": "2026-12-14T02:10:03.182026+00:00",
+      "title_tr": "Mustang",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_089": {
+      "failedAt": "2026-12-14T02:11:20.908343+00:00",
+      "title_tr": "Bal",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_090": {
+      "failedAt": "2026-12-14T02:12:36.282669+00:00",
+      "title_tr": "Yumurta",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_091": {
+      "failedAt": "2026-12-14T02:13:51.710217+00:00",
+      "title_tr": "Kosmos",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_092": {
+      "failedAt": "2026-12-14T02:15:07.386618+00:00",
+      "title_tr": "Takva",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_093": {
+      "failedAt": "2026-12-14T02:16:22.823491+00:00",
+      "title_tr": "Karpuz Kabuğundan Gemiler Yapmak",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_094": {
+      "failedAt": "2026-12-14T02:17:38.355730+00:00",
+      "title_tr": "Mayıs Sıkıntısı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_095": {
+      "failedAt": "2026-12-14T02:18:53.945865+00:00",
+      "title_tr": "İklimler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_096": {
+      "failedAt": "2026-12-14T02:20:09.370977+00:00",
+      "title_tr": "Üç Maymun",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_097": {
+      "failedAt": "2026-12-14T02:21:24.700011+00:00",
+      "title_tr": "Çalgı Çengi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_098": {
+      "failedAt": "2026-12-14T02:22:40.933059+00:00",
+      "title_tr": "Kelebekler Gibi / Ölümlü Dünya",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_099": {
+      "failedAt": "2026-12-14T02:23:56.273457+00:00",
+      "title_tr": "Limonata",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trm_100": {
+      "failedAt": "2026-12-14T02:25:11.766069+00:00",
+      "title_tr": "Aile Arasında",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "tr_001": {
+      "failedAt": "2026-12-14T02:26:27.171703+00:00",
+      "title_tr": "Şahsiyet",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "tr_002": {
+      "failedAt": "2026-12-14T02:27:42.627344+00:00",
+      "title_tr": "Prens",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "tr_003": {
+      "failedAt": "2026-12-14T02:28:58.771328+00:00",
+      "title_tr": "Gibi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "tr_004": {
+      "failedAt": "2026-12-14T02:30:14.643991+00:00",
+      "title_tr": "Bir Başkadır",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_007": {
+      "failedAt": "2026-12-14T02:31:30.004664+00:00",
+      "title_tr": "Ezel",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_009": {
+      "failedAt": "2026-12-14T02:32:45.403455+00:00",
+      "title_tr": "Aşk-ı Memnu",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_010": {
+      "failedAt": "2026-12-14T02:34:01.731050+00:00",
+      "title_tr": "Avrupa Yakası",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_011": {
+      "failedAt": "2026-12-14T02:35:17.345254+00:00",
+      "title_tr": "Muhteşem Yüzyıl",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_012": {
+      "failedAt": "2026-12-14T02:36:32.770022+00:00",
+      "title_tr": "İçerde",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_013": {
+      "failedAt": "2026-12-14T02:37:48.321592+00:00",
+      "title_tr": "Çukur",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_014": {
+      "failedAt": "2026-12-14T02:39:03.770457+00:00",
+      "title_tr": "Yargı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_015": {
+      "failedAt": "2026-12-14T02:40:19.117848+00:00",
+      "title_tr": "Kızılcık Şerbeti",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_016": {
+      "failedAt": "2026-12-14T02:41:34.816954+00:00",
+      "title_tr": "Kızıl Goncalar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_017": {
+      "failedAt": "2026-12-14T02:42:50.199700+00:00",
+      "title_tr": "Bahar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_018": {
+      "failedAt": "2026-12-14T02:44:05.530432+00:00",
+      "title_tr": "İnci Taneleri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_019": {
+      "failedAt": "2026-12-14T02:45:21.693047+00:00",
+      "title_tr": "Mezarlık",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_020": {
+      "failedAt": "2026-12-14T02:46:37.242962+00:00",
+      "title_tr": "Kuş Uçuşu",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_021": {
+      "failedAt": "2026-12-14T02:47:52.670311+00:00",
+      "title_tr": "Zeytin Ağacı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_022": {
+      "failedAt": "2026-12-14T02:49:08.264461+00:00",
+      "title_tr": "Pera Palas'ta Gece Yarısı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_023": {
+      "failedAt": "2026-12-14T02:50:23.791494+00:00",
+      "title_tr": "Kulüp",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_024": {
+      "failedAt": "2026-12-14T02:51:39.158856+00:00",
+      "title_tr": "Masum",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_025": {
+      "failedAt": "2026-12-14T02:52:54.631551+00:00",
+      "title_tr": "Atiye",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_026": {
+      "failedAt": "2026-12-14T02:54:10.202015+00:00",
+      "title_tr": "Hakan: Muhafız",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_027": {
+      "failedAt": "2026-12-14T02:55:25.688602+00:00",
+      "title_tr": "Fi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_028": {
+      "failedAt": "2026-12-14T02:56:41.694918+00:00",
+      "title_tr": "Poyraz Karayel",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_029": {
+      "failedAt": "2026-12-14T02:57:57.143165+00:00",
+      "title_tr": "Kuzey Güney",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_030": {
+      "failedAt": "2026-12-14T02:59:12.729259+00:00",
+      "title_tr": "Yaprak Dökümü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_031": {
+      "failedAt": "2026-12-14T03:00:28.710968+00:00",
+      "title_tr": "İkinci Bahar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_032": {
+      "failedAt": "2026-12-14T03:01:44.141453+00:00",
+      "title_tr": "Süper Baba",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_033": {
+      "failedAt": "2026-12-14T03:02:59.602034+00:00",
+      "title_tr": "Yedi Numara",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_034": {
+      "failedAt": "2026-12-14T03:04:15.669893+00:00",
+      "title_tr": "Tatlı Hayat",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_035": {
+      "failedAt": "2026-12-14T03:05:30.999282+00:00",
+      "title_tr": "İşler Güçler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_036": {
+      "failedAt": "2026-12-14T03:06:46.480222+00:00",
+      "title_tr": "Kardeş Payı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_037": {
+      "failedAt": "2026-12-14T03:08:02.171716+00:00",
+      "title_tr": "Yalan Dünya",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_038": {
+      "failedAt": "2026-12-14T03:09:17.505857+00:00",
+      "title_tr": "Jet Sosyete",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_039": {
+      "failedAt": "2026-12-14T03:10:32.843007+00:00",
+      "title_tr": "Bizimkiler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_040": {
+      "failedAt": "2026-12-14T03:11:48.568516+00:00",
+      "title_tr": "Mahallenin Muhtarları",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_041": {
+      "failedAt": "2026-12-14T03:13:04.104215+00:00",
+      "title_tr": "Deli Yürek",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_042": {
+      "failedAt": "2026-12-14T03:14:19.445749+00:00",
+      "title_tr": "Asmalı Konak",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_043": {
+      "failedAt": "2026-12-14T03:15:35.227627+00:00",
+      "title_tr": "Çemberimde Gül Oya",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_044": {
+      "failedAt": "2026-12-14T03:16:50.672724+00:00",
+      "title_tr": "Hatırla Sevgili",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_045": {
+      "failedAt": "2026-12-14T03:18:06.779974+00:00",
+      "title_tr": "Öyle Bir Geçer Zaman ki",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_046": {
+      "failedAt": "2026-12-14T03:19:22.755662+00:00",
+      "title_tr": "Diriliş: Ertuğrul",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_047": {
+      "failedAt": "2026-12-14T03:20:38.430020+00:00",
+      "title_tr": "Vatanım Sensin",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_048": {
+      "failedAt": "2026-12-14T03:21:53.786656+00:00",
+      "title_tr": "Suskunlar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_049": {
+      "failedAt": "2026-12-14T03:23:09.599990+00:00",
+      "title_tr": "Karadayı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_050": {
+      "failedAt": "2026-12-14T03:24:25.109003+00:00",
+      "title_tr": "Sıcak Kafa",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_051": {
+      "failedAt": "2026-12-14T03:25:40.431136+00:00",
+      "title_tr": "Şahmaran",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_052": {
+      "failedAt": "2026-12-14T03:26:56.389655+00:00",
+      "title_tr": "Terzi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_053": {
+      "failedAt": "2026-12-14T03:28:11.882545+00:00",
+      "title_tr": "Erşan Kuneri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "trs_054": {
+      "failedAt": "2026-12-14T03:29:27.251503+00:00",
+      "title_tr": "Ayak İşleri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_001": {
+      "failedAt": "2026-12-14T03:30:42.939214+00:00",
+      "title_tr": "İz Sürücü (Stalker)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_002": {
+      "failedAt": "2026-12-14T03:31:58.349155+00:00",
+      "title_tr": "Ayna (Mirror)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_003": {
+      "failedAt": "2026-12-14T03:33:13.700704+00:00",
+      "title_tr": "Solaris",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_004": {
+      "failedAt": "2026-12-14T03:34:29.093363+00:00",
+      "title_tr": "Persona",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_005": {
+      "failedAt": "2026-12-14T03:35:44.477284+00:00",
+      "title_tr": "Yedinci Mühür",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_006": {
+      "failedAt": "2026-12-14T03:36:59.886939+00:00",
+      "title_tr": "Yaban Çilekleri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_007": {
+      "failedAt": "2026-12-14T03:38:16.053272+00:00",
+      "title_tr": "Sekiz Buçuk (8½)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_008": {
+      "failedAt": "2026-12-14T03:39:31.441872+00:00",
+      "title_tr": "Tatlı Hayat (La Dolce Vita)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_009": {
+      "failedAt": "2026-12-14T03:40:47.290810+00:00",
+      "title_tr": "Aşk Zamanı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_010": {
+      "failedAt": "2026-12-14T03:42:03.027005+00:00",
+      "title_tr": "Chungking Express",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_011": {
+      "failedAt": "2026-12-14T03:43:18.684705+00:00",
+      "title_tr": "Mulholland Çıkmazı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_012": {
+      "failedAt": "2026-12-14T03:44:34.183540+00:00",
+      "title_tr": "Paris, Texas",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_013": {
+      "failedAt": "2026-12-14T03:45:49.939558+00:00",
+      "title_tr": "Berlin Üzerindeki Gökyüzü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_014": {
+      "failedAt": "2026-12-14T03:47:05.400836+00:00",
+      "title_tr": "Üç Renk: Mavi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_015": {
+      "failedAt": "2026-12-14T03:48:21.142619+00:00",
+      "title_tr": "Üç Renk: Kırmızı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_016": {
+      "failedAt": "2026-12-14T03:49:37.487320+00:00",
+      "title_tr": "Yakın Plan",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_017": {
+      "failedAt": "2026-12-14T03:50:53.001164+00:00",
+      "title_tr": "Kirazın Tadı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_018": {
+      "failedAt": "2026-12-14T03:52:08.558662+00:00",
+      "title_tr": "Alev Almış Bir Genç Kızın Portresi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_019": {
+      "failedAt": "2026-12-14T03:53:24.716577+00:00",
+      "title_tr": "Bir Düşüşün Anatomisi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_020": {
+      "failedAt": "2026-12-14T03:54:40.100281+00:00",
+      "title_tr": "Drive My Car",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_021": {
+      "failedAt": "2026-12-14T03:55:55.684714+00:00",
+      "title_tr": "Dünyanın En Kötü İnsanı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_022": {
+      "failedAt": "2026-12-14T03:57:11.328166+00:00",
+      "title_tr": "Roma",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_023": {
+      "failedAt": "2026-12-14T03:58:26.755193+00:00",
+      "title_tr": "Soğuk Savaş",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_024": {
+      "failedAt": "2026-12-14T03:59:42.311347+00:00",
+      "title_tr": "Ida",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "art_025": {
+      "failedAt": "2026-12-14T04:01:00.051614+00:00",
+      "title_tr": "Hayat Ağacı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_001": {
+      "failedAt": "2026-12-14T04:02:15.389820+00:00",
+      "title_tr": "3 Idiots (3 Aptal)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_002": {
+      "failedAt": "2026-12-14T04:03:30.723119+00:00",
+      "title_tr": "Dangal",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_003": {
+      "failedAt": "2026-12-14T04:04:46.387296+00:00",
+      "title_tr": "PK",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_004": {
+      "failedAt": "2026-12-14T04:06:01.936426+00:00",
+      "title_tr": "Yerdeki Yıldızlar",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_005": {
+      "failedAt": "2026-12-14T04:07:17.262060+00:00",
+      "title_tr": "Lagaan",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_006": {
+      "failedAt": "2026-12-14T04:08:33.512034+00:00",
+      "title_tr": "RRR",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_007": {
+      "failedAt": "2026-12-14T04:09:48.853086+00:00",
+      "title_tr": "Baahubali: Başlangıç",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_008": {
+      "failedAt": "2026-12-14T04:11:04.188679+00:00",
+      "title_tr": "Drishyam",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_009": {
+      "failedAt": "2026-12-14T04:12:20.213291+00:00",
+      "title_tr": "Ghajini",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_010": {
+      "failedAt": "2026-12-14T04:13:35.757737+00:00",
+      "title_tr": "Benim Adım Khan",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_011": {
+      "failedAt": "2026-12-14T04:14:51.357371+00:00",
+      "title_tr": "Cesur Yürek Gelini Alır (DDLJ)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_012": {
+      "failedAt": "2026-12-14T04:16:06.825858+00:00",
+      "title_tr": "Swades",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_013": {
+      "failedAt": "2026-12-14T04:17:22.174074+00:00",
+      "title_tr": "Bajrangi Bhaijaan",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_014": {
+      "failedAt": "2026-12-14T04:18:37.500817+00:00",
+      "title_tr": "Barfi!",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_015": {
+      "failedAt": "2026-12-14T04:19:52.958967+00:00",
+      "title_tr": "Andhadhun",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_016": {
+      "failedAt": "2026-12-14T04:21:08.280291+00:00",
+      "title_tr": "Hayat Bir Kez Yaşanır (ZNMD)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_017": {
+      "failedAt": "2026-12-14T04:22:23.787372+00:00",
+      "title_tr": "Kabhi Khushi Kabhie Gham",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_018": {
+      "failedAt": "2026-12-14T04:23:39.348004+00:00",
+      "title_tr": "Devdas",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_019": {
+      "failedAt": "2026-12-14T04:24:54.884916+00:00",
+      "title_tr": "Black (Siyah)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ind_020": {
+      "failedAt": "2026-12-14T04:26:10.641201+00:00",
+      "title_tr": "Gangs of Wasseypur",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_001": {
+      "failedAt": "2026-12-14T04:27:26.225162+00:00",
+      "title_tr": "Squid Game",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_002": {
+      "failedAt": "2026-12-14T04:28:41.716966+00:00",
+      "title_tr": "Parazit",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_003": {
+      "failedAt": "2026-12-14T04:29:57.191780+00:00",
+      "title_tr": "Crash Landing on You",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_004": {
+      "failedAt": "2026-12-14T04:31:13.105250+00:00",
+      "title_tr": "Goblin (Guardian)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_005": {
+      "failedAt": "2026-12-14T04:32:28.850494+00:00",
+      "title_tr": "Kingdom",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_006": {
+      "failedAt": "2026-12-14T04:33:44.412269+00:00",
+      "title_tr": "Reply 1988",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_007": {
+      "failedAt": "2026-12-14T04:35:00.069546+00:00",
+      "title_tr": "Vincenzo",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_008": {
+      "failedAt": "2026-12-14T04:36:15.893127+00:00",
+      "title_tr": "All of Us Are Dead",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_009": {
+      "failedAt": "2026-12-14T04:37:31.281420+00:00",
+      "title_tr": "The Glory",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_010": {
+      "failedAt": "2026-12-14T04:38:47.447661+00:00",
+      "title_tr": "Moving",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_011": {
+      "failedAt": "2026-12-14T04:40:02.911318+00:00",
+      "title_tr": "Extraordinary Attorney Woo",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_012": {
+      "failedAt": "2026-12-14T04:41:18.231173+00:00",
+      "title_tr": "Itaewon Class",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_013": {
+      "failedAt": "2026-12-14T04:42:34.143336+00:00",
+      "title_tr": "Descendants of the Sun",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_014": {
+      "failedAt": "2026-12-14T04:43:50.272951+00:00",
+      "title_tr": "Signal",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_015": {
+      "failedAt": "2026-12-14T04:45:05.607682+00:00",
+      "title_tr": "My Mister",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_016": {
+      "failedAt": "2026-12-14T04:46:21.463839+00:00",
+      "title_tr": "Mr. Sunshine",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_017": {
+      "failedAt": "2026-12-14T04:47:37.084096+00:00",
+      "title_tr": "Sweet Home",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_018": {
+      "failedAt": "2026-12-14T04:48:52.486490+00:00",
+      "title_tr": "Hospital Playlist",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_019": {
+      "failedAt": "2026-12-14T04:50:08.129391+00:00",
+      "title_tr": "Cinayet Günlüğü",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_020": {
+      "failedAt": "2026-12-14T04:51:24.634870+00:00",
+      "title_tr": "Zombi Ekspresi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_021": {
+      "failedAt": "2026-12-14T04:52:39.986108+00:00",
+      "title_tr": "Hizmetçi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "kor_022": {
+      "failedAt": "2026-12-14T04:53:55.433612+00:00",
+      "title_tr": "Alchemy of Souls",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_001": {
+      "failedAt": "2026-12-14T04:55:11.012909+00:00",
+      "title_tr": "One Piece",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_002": {
+      "failedAt": "2026-12-14T04:56:26.374338+00:00",
+      "title_tr": "Naruto",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_003": {
+      "failedAt": "2026-12-14T04:57:43.745778+00:00",
+      "title_tr": "Dragon Ball Z",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_004": {
+      "failedAt": "2026-12-14T04:58:59.318120+00:00",
+      "title_tr": "Demon Slayer (Kimetsu no Yaiba)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_005": {
+      "failedAt": "2026-12-14T05:00:14.675009+00:00",
+      "title_tr": "Jujutsu Kaisen",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_006": {
+      "failedAt": "2026-12-14T05:01:31.307960+00:00",
+      "title_tr": "Hunter x Hunter",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_007": {
+      "failedAt": "2026-12-14T05:02:46.695429+00:00",
+      "title_tr": "Cowboy Bebop",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_008": {
+      "failedAt": "2026-12-14T05:04:02.089772+00:00",
+      "title_tr": "Neon Genesis Evangelion",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_009": {
+      "failedAt": "2026-12-14T05:05:19.462334+00:00",
+      "title_tr": "Steins;Gate",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_010": {
+      "failedAt": "2026-12-14T05:06:34.906935+00:00",
+      "title_tr": "Code Geass",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_011": {
+      "failedAt": "2026-12-14T05:07:50.262404+00:00",
+      "title_tr": "Vinland Saga",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_012": {
+      "failedAt": "2026-12-14T05:09:05.766240+00:00",
+      "title_tr": "Monster",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_013": {
+      "failedAt": "2026-12-14T05:10:21.218439+00:00",
+      "title_tr": "Bleach",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_014": {
+      "failedAt": "2026-12-14T05:11:37.425763+00:00",
+      "title_tr": "My Hero Academia",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_015": {
+      "failedAt": "2026-12-14T05:12:53.072944+00:00",
+      "title_tr": "Yürüyen Şato",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_016": {
+      "failedAt": "2026-12-14T05:14:08.709765+00:00",
+      "title_tr": "Senin Adın",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_017": {
+      "failedAt": "2026-12-14T05:15:24.099532+00:00",
+      "title_tr": "Akira",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_018": {
+      "failedAt": "2026-12-14T05:16:40.763461+00:00",
+      "title_tr": "Komşum Totoro",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_019": {
+      "failedAt": "2026-12-14T05:17:56.317353+00:00",
+      "title_tr": "One Punch Man",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_020": {
+      "failedAt": "2026-12-14T05:19:11.678025+00:00",
+      "title_tr": "Chainsaw Man",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_021": {
+      "failedAt": "2026-12-14T05:20:27.576415+00:00",
+      "title_tr": "Frieren: Beyond Journey's End",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "ani_022": {
+      "failedAt": "2026-12-14T05:21:42.935581+00:00",
+      "title_tr": "Spy x Family",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_001": {
+      "failedAt": "2026-12-14T05:22:58.377165+00:00",
+      "title_tr": "Şirinler",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_002": {
+      "failedAt": "2026-12-14T05:24:14.150237+00:00",
+      "title_tr": "Taş Devri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_003": {
+      "failedAt": "2026-12-14T05:25:29.533275+00:00",
+      "title_tr": "Jetgiller",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_004": {
+      "failedAt": "2026-12-14T05:26:44.890094+00:00",
+      "title_tr": "Tom ve Jerry",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_005": {
+      "failedAt": "2026-12-14T05:28:00.611063+00:00",
+      "title_tr": "Looney Tunes (Bugs Bunny)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_006": {
+      "failedAt": "2026-12-14T05:29:16.051417+00:00",
+      "title_tr": "Scooby-Doo, Where Are You!",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_007": {
+      "failedAt": "2026-12-14T05:30:31.396802+00:00",
+      "title_tr": "Kaptan Tsubasa",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_008": {
+      "failedAt": "2026-12-14T05:31:47.003396+00:00",
+      "title_tr": "Pokémon",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_009": {
+      "failedAt": "2026-12-14T05:33:02.392911+00:00",
+      "title_tr": "Digimon Adventure",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_010": {
+      "failedAt": "2026-12-14T05:34:17.924358+00:00",
+      "title_tr": "Yu-Gi-Oh!",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_011": {
+      "failedAt": "2026-12-14T05:35:33.546761+00:00",
+      "title_tr": "Şeker Kız Candy",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_012": {
+      "failedAt": "2026-12-14T05:36:48.913006+00:00",
+      "title_tr": "Heidi",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_013": {
+      "failedAt": "2026-12-14T05:38:04.367367+00:00",
+      "title_tr": "Red Kit (Lucky Luke)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_014": {
+      "failedAt": "2026-12-14T05:39:21.672485+00:00",
+      "title_tr": "Müfettiş Gadget",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_015": {
+      "failedAt": "2026-12-14T05:40:37.586065+00:00",
+      "title_tr": "Ninja Kaplumbağalar (TMNT)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_016": {
+      "failedAt": "2026-12-14T05:41:53.026724+00:00",
+      "title_tr": "He-Man ve Evrenin Hakimleri",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_017": {
+      "failedAt": "2026-12-14T05:43:08.754202+00:00",
+      "title_tr": "Voltran",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_018": {
+      "failedAt": "2026-12-14T05:44:24.126976+00:00",
+      "title_tr": "Pembe Panter",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_019": {
+      "failedAt": "2026-12-14T05:45:39.561477+00:00",
+      "title_tr": "Temel Reis (Popeye)",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_020": {
+      "failedAt": "2026-12-14T05:46:55.244224+00:00",
+      "title_tr": "Ağaçkakan Woody",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_021": {
+      "failedAt": "2026-12-14T05:48:10.644713+00:00",
+      "title_tr": "Garfield ve Arkadaşları",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_022": {
+      "failedAt": "2026-12-14T05:49:25.993495+00:00",
+      "title_tr": "Cedric",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_024": {
+      "failedAt": "2026-12-14T05:50:41.627660+00:00",
+      "title_tr": "Samuray Jack",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_025": {
+      "failedAt": "2026-12-14T05:51:57.092024+00:00",
+      "title_tr": "Powerpuff Girls",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_026": {
+      "failedAt": "2026-12-14T05:53:12.480612+00:00",
+      "title_tr": "Dexter'ın Laboratuvarı",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_027": {
+      "failedAt": "2026-12-14T05:54:29.689984+00:00",
+      "title_tr": "Johnny Bravo",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_028": {
+      "failedAt": "2026-12-14T05:55:45.446404+00:00",
+      "title_tr": "Cesur Korkak Köpek",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_029": {
+      "failedAt": "2026-12-14T05:57:01.234407+00:00",
+      "title_tr": "Ben 10",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    },
+    "crt_030": {
+      "failedAt": "2026-12-14T05:58:17.310960+00:00",
+      "title_tr": "Sevimli Hayalet Casper",
+      "attempts": 2,
+      "error": "RuntimeError: Gemini request failed after 5 attempts: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIza..."
+    }
+  }
+}

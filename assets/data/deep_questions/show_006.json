@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_006_q01",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "2006 yapımı BBC doğa belgeseli Planet Earth'ün orijinal İngilizce versiyonunu kim seslendirmiştir?",
+    "question_en": "Who narrated the original British version of the 2006 BBC nature documentary Planet Earth?",
+    "options_tr": [
+      "David Attenborough",
+      "Sigourney Weaver",
+      "Patrick Stewart",
+      "Morgan Freeman"
+    ],
+    "options_en": [
+      "David Attenborough",
+      "Sigourney Weaver",
+      "Patrick Stewart",
+      "Morgan Freeman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Orijinal BBC versiyonunu Sir David Attenborough seslendirmiştir; Discovery Channel ABD yayınında ise Sigourney Weaver görev almıştır.",
+    "explanation_en": "Sir David Attenborough narrated the original BBC version, while Sigourney Weaver narrated the US Discovery Channel broadcast.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q02",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Planet Earth (2006) toplam kaç bölümden oluşmaktadır?",
+    "question_en": "How many episodes does Planet Earth (2006) consist of in total?",
+    "options_tr": [
+      "6 bölüm",
+      "8 bölüm",
+      "11 bölüm",
+      "14 bölüm"
+    ],
+    "options_en": [
+      "6 episodes",
+      "8 episodes",
+      "11 episodes",
+      "14 episodes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Planet Earth, her biri Dünya'daki farklı bir biyomu veya yaşam alanını ele alan 11 bölümden oluşur.",
+    "explanation_en": "Planet Earth consists of 11 episodes, each featuring a global overview of a different biome or habitat on Earth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q03",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Planet Earth'ün ABD'deki Discovery Channel yayınında David Attenborough'nun yerine anlatıcı olarak kim getirilmiştir?",
+    "question_en": "Who replaced David Attenborough as the narrator for the US Discovery Channel broadcast of Planet Earth?",
+    "options_tr": [
+      "James Earl Jones",
+      "Patrick Stewart",
+      "Liam Neeson",
+      "Sigourney Weaver"
+    ],
+    "options_en": [
+      "James Earl Jones",
+      "Patrick Stewart",
+      "Liam Neeson",
+      "Sigourney Weaver"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "ABD yayınında Amerikalı izleyicilere aşinalığı artırmak amacıyla oyuncu Sigourney Weaver anlatıcı olarak seçilmiştir.",
+    "explanation_en": "Actress Sigourney Weaver was brought in to replace David Attenborough for the US Discovery Channel broadcast.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q04",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Planet Earth'ün ödüllü orijinal müziklerini hangi besteci hazırlamıştır?",
+    "question_en": "Which composer wrote the award-winning original score for Planet Earth?",
+    "options_tr": [
+      "Hans Zimmer",
+      "David Arnold",
+      "George Fenton",
+      "Howard Shore"
+    ],
+    "options_en": [
+      "Hans Zimmer",
+      "David Arnold",
+      "George Fenton",
+      "Howard Shore"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Planet Earth'ün müzikleri George Fenton tarafından bestelenmiş ve BBC Konser Orkestrası tarafından seslendirilmiştir.",
+    "explanation_en": "The score for Planet Earth was composed by George Fenton and performed by the BBC Concert Orchestra.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q05",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Her Planet Earth bölümünün sonunda, o bölümdeki çekim zorluklarını anlatan 10 dakikalık kamera arkası bölümünün adı nedir?",
+    "question_en": "What is the name of the 10-minute behind-the-scenes segment at the end of each Planet Earth episode?",
+    "options_tr": [
+      "Planet Earth: The Future",
+      "Inside Nature",
+      "Wildscreen Notes",
+      "Planet Earth Diaries"
+    ],
+    "options_en": [
+      "Planet Earth: The Future",
+      "Inside Nature",
+      "Wildscreen Notes",
+      "Planet Earth Diaries"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Her bir saatlik bölümün son 10 dakikası, zorlu doğa çekimlerinin nasıl yapıldığını gösteren 'Planet Earth Diaries' kısmından oluşur.",
+    "explanation_en": "Each episode concludes with a 10-minute featurette called 'Planet Earth Diaries' detailing the filming challenges.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q06",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Planet Earth'ün ilk bölümü olan 'From Pole to Pole'da, Antarktika kışında dört ay boyunca karanlıkta ve yemeksiz kalarak yumurtalarını koruyan canlılar hangileridir?",
+    "question_en": "In the premiere episode 'From Pole to Pole', which animals endure four months of darkness without food in Antarctica to guard their eggs?",
+    "options_tr": [
+      "Kral penguenler",
+      "Kutup tilkileri",
+      "İmparator penguenler",
+      "Deniz filleri"
+    ],
+    "options_en": [
+      "King penguins",
+      "Arctic foxes",
+      "Emperor penguins",
+      "Elephant seals"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Erkek imparator penguenler, Antarktika kışının -70 °C'ye varan karanlığında dört ay boyunca yumurtalarını ayaklarının üzerinde korur.",
+    "explanation_en": "Male emperor penguins endure four months of Antarctic winter darkness and −70 °C temperatures to protect their eggs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q07",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sahne Planet Earth'ün hangi bölümünde incelenen biyomu temsil etmektedir?",
+    "question_en": "Which episode's biome in Planet Earth does the scene in this illustration represent?",
+    "options_tr": [
+      "Caves (Mağaralar)",
+      "Deserts (Çöller)",
+      "Jungles (Ormanlar)",
+      "Ice Worlds (Buz Dünyaları)"
+    ],
+    "options_en": [
+      "Caves",
+      "Deserts",
+      "Jungles",
+      "Ice Worlds"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dördüncü bölüm olan 'Caves', Meksika'daki cenoteler, Kırlangıçlar Mağarası ve Lechuguilla Mağarası'ndaki kristal oluşumları inceler.",
+    "explanation_en": "Episode 4, 'Caves', explores Mexico's cenotes, Cave of Swallows, and the gypsum crystal formations of Lechuguilla Cave.",
+    "imageAsset": "assets/images/questions/show_006_q07.png",
+    "visualPrompt_en": "A vast subterranean cavern with dramatic shafts of light shining down through a limestone sinkhole into crystal-clear turquoise underground water and delicate mineral crystal formations, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q08",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "'Fresh Water' bölümünde helikopter çekimleriyle gösterilen, suları neredeyse 1.000 metre kesintisiz düşerek dibe ulaşmadan sise dönüşen bu doğa harikası hangisidir?",
+    "question_en": "Featured in 'Fresh Water' via helicopter photography, what is this natural wonder whose water drops nearly 1,000 meters unbroken before turning into mist?",
+    "options_tr": [
+      "Iguazu Şelalesi",
+      "Niagara Şelalesi",
+      "Victoria Şelalesi",
+      "Angel Şelalesi"
+    ],
+    "options_en": [
+      "Iguassu Falls",
+      "Niagara Falls",
+      "Victoria Falls",
+      "Angel Falls"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Venezuela'daki Tepui dağlarından dökülen Angel Şelalesi, dünyanın en yüksek kesintisiz şelalesi olarak 'Fresh Water' bölümünde yer alır.",
+    "explanation_en": "Angel Falls in Venezuela, the world's highest free-flowing waterfall dropping from a tepui plateau, is featured in 'Fresh Water'.",
+    "imageAsset": "assets/images/questions/show_006_q08.png",
+    "visualPrompt_en": "A towering flat-topped sandstone plateau shrouded in mist with a thin, tremendously tall waterfall plunging straight down into a lush green tropical canopy and dissolving into fine spray mid-air, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q09",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "BBC'nin Planet Earth tanıtım fragmanlarında kullanılan ve büyük ilgi üzerine yeniden tekli olarak yayımlanan bu parça hangi İzlandalı gruba aittir?",
+    "question_en": "Which Icelandic band performed this track used in BBC's Planet Earth trailers, which was re-released due to widespread public demand?",
+    "options_tr": [
+      "Björk",
+      "Of Monsters and Men",
+      "Sigur Rós",
+      "Múm"
+    ],
+    "options_en": [
+      "Björk",
+      "Of Monsters and Men",
+      "Sigur Rós",
+      "Múm"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "BBC fragmanlarında Sigur Rós'un 'Takk...' albümünden 'Hoppípolla' parçası kullanılmış ve büyük ilgi üzerine tekli yeniden yayımlanmıştır.",
+    "explanation_en": "The BBC trailers featured 'Hoppípolla' by Icelandic post-rock band Sigur Rós, which was re-released as a single due to public demand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_006_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second uplifting post-rock piano and glockenspiel motif inspired by 2006 nature documentary trailers."
+  },
+  {
+    "id": "show_006_q10",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Belgesel boyunca duyulan bu orkestral tema müziği, Planet Earth'ün hangi unsuruyla özdeşleşmiştir?",
+    "question_en": "This orchestral motif heard throughout the series is associated with which aspect of Planet Earth?",
+    "options_tr": [
+      "Yüksek çözünürlüklü doğa sinematografisi",
+      "Yalnızca mağara çekimleri",
+      "ABD haber bültenleri",
+      "Çizgi film jeneriği"
+    ],
+    "options_en": [
+      "High-definition wildlife cinematography",
+      "Cave filming only",
+      "US news broadcasts",
+      "Animated sitcom credits"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "George Fenton'ın BBC Konser Orkestrası ile kaydettiği epik temalar, Planet Earth'ün görkemli doğa çekimlerinin imzasıdır.",
+    "explanation_en": "George Fenton's orchestral score recorded with the BBC Concert Orchestra defines the epic tone of Planet Earth's cinematography.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_006_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second sweeping orchestral string and brass swell recorded in a studio."
+  },
+  {
+    "id": "show_006_q11",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Planet Earth (2006), BBC tarafından çekilen ilk ne tür televizyon belgesel serisi olma özelliğini taşır?",
+    "question_en": "Planet Earth (2006) holds the distinction of being the first BBC nature documentary series filmed entirely in what format?",
+    "options_tr": [
+      "Siyah-beyaz 16mm",
+      "8K VR",
+      "3D IMAX",
+      "Yüksek çözünürlüklü (HD)"
+    ],
+    "options_en": [
+      "Black-and-white 16mm",
+      "8K VR",
+      "3D IMAX",
+      "High definition (HD)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Beş yılda tamamlanan Planet Earth, BBC'nin yüksek çözünürlüklü (HD) olarak çektiği ilk doğa belgeselidir.",
+    "explanation_en": "Five years in the making, Planet Earth was the first BBC nature documentary series filmed in high definition (HD).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q12",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Planet Earth'ün 'From Pole to Pole' bölümünde dünyadaki en nadir kedi türü olarak tanıtılan ve doğada yalnızca yaklaşık 40 bireyi kaldığı belirtilen tür hangisidir?",
+    "question_en": "In 'From Pole to Pole', which animal is highlighted as the world's rarest cat, with a wild population of around 40 individuals in eastern Russia?",
+    "options_tr": [
+      "Kar leoparı",
+      "İber vaşağı",
+      "Amur leoparı",
+      "Sumatra kaplanı"
+    ],
+    "options_en": [
+      "Snow leopard",
+      "Iberian lynx",
+      "Amur leopard",
+      "Sumatran tiger"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Doğu Rusya ormanlarında yaşayan Amur leoparı, yaklaşık 40 bireylik popülasyonuyla dünyanın en nadir kedisi olarak gösterilir.",
+    "explanation_en": "Found in the forests of eastern Russia, the Amur leopard is shown with only about 40 individuals remaining in the wild.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q13",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Mountains' bölümünde üç yıllık bir arayışın ardından ilk kez video görüntüsü kaydedilen nadir yırtıcı hangisidir?",
+    "question_en": "In 'Mountains', which rare predator had its first-ever video footage captured after a three-year quest?",
+    "options_tr": [
+      "And kondoru",
+      "Puma",
+      "Etiyopya kurdu",
+      "Kar leoparı"
+    ],
+    "options_en": [
+      "Andean condor",
+      "Puma",
+      "Ethiopian wolf",
+      "Snow leopard"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Planet Earth Diaries: Snow Leopard Quest' segmenti, kar leoparının dünyadaki ilk yakın plan video görüntüsünün 3 yılda nasıl çekildiğini anlatır.",
+    "explanation_en": "Planet Earth Diaries: Snow Leopard Quest details the three-year effort to capture the world's first-ever video footage of snow leopards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q14",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Planet Earth görüntülerinden yararlanılarak 2007'de sinemalarda gösterime giren uzun metrajlı belgesel filmin adı nedir?",
+    "question_en": "What is the title of the 2007 theatrical feature film reworked from Planet Earth television footage?",
+    "options_tr": [
+      "Deep Blue",
+      "Oceans",
+      "Earth",
+      "Our Planet"
+    ],
+    "options_en": [
+      "Deep Blue",
+      "Oceans",
+      "Earth",
+      "Our Planet"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Alastair Fothergill ve Mark Linfield'ın yönettiği 'Earth' filmi, dizinin görüntülerinin %70'ini ve %30 yeni çekimi kullanmıştır.",
+    "explanation_en": "Directed by Alastair Fothergill and Mark Linfield, the feature film 'Earth' reworked 70% footage from the series with 30% new material.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q15",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Planet Earth'e eşlik eden ve çevre sorunlarını bilim insanları ile ilahiyatçıların tartıştığı 3 bölümlük BBC Four yan serisinin adı nedir?",
+    "question_en": "What is the title of the three-part BBC Four companion series to Planet Earth featuring scientists and conservationists discussing environmental problems?",
+    "options_tr": [
+      "Planet Earth: The Future",
+      "Planet Earth: Aftermath",
+      "Fragile Earth",
+      "The Living Planet"
+    ],
+    "options_en": [
+      "Planet Earth: The Future",
+      "Planet Earth: Aftermath",
+      "Fragile Earth",
+      "The Living Planet"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "26 Kasım 2006'da BBC Four'da başlayan 3 bölümlük 'Planet Earth: The Future', diziden görüntüler eşliğinde koruma sorunlarını ele almıştır.",
+    "explanation_en": "Planet Earth: The Future aired on BBC Four in three parts, discussing environmental issues interspersed with footage from the main series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q16",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Great Plains' bölümünde gece karanlığında kızılötesi (infrared) ışık kullanılarak görüntülenen dramatik av sahnesinde aslan sürüsü hangi hayvana saldırmaktadır?",
+    "question_en": "In 'Great Plains', which animal is hunted by a pride of thirty lions in a dramatic nocturnal sequence filmed using infrared light?",
+    "options_tr": [
+      "Zürafa",
+      "Afrika mandası",
+      "Su aygırı",
+      "Afrika savan fili"
+    ],
+    "options_en": [
+      "Giraffe",
+      "Cape buffalo",
+      "Hippopotamus",
+      "African bush elephant"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kurak dönemde aynı su kaynağını paylaşan 30 kişilik aslan sürüsü, gece kızılötesi kameralarla görüntülenen sahnede bir Afrika filini avlar.",
+    "explanation_en": "Sharing a dwindling waterhole, a pride of thirty lions hunts an African bush elephant under cover of darkness using infrared cameras.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q17",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Mountains' bölümünde, Etiyopya'daki Simien Dağları'nın dik yamaçlarında yaşayan ve neredeyse tamamen otla beslenen tek primat türü olarak tanıtılan hayvan hangisidir?",
+    "question_en": "In 'Mountains', which primate living on the steep slopes of Ethiopia's Simien Mountains is noted as the only primate whose diet is almost entirely grass?",
+    "options_tr": [
+      "Babun",
+      "Makak",
+      "Gelada",
+      "Mandril"
+    ],
+    "options_en": [
+      "Baboon",
+      "Macaque",
+      "Gelada",
+      "Mandrill"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Simien Dağları'nda 800 bireylik sürüler halinde yaşayan geladalar, neredeyse yalnızca otla beslenen tek primat türüdür.",
+    "explanation_en": "Geladas live in troops 800-strong in the Simien Mountains and are the only primates whose diet consists almost entirely of grass.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q18",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "'Jungles' bölümünde böcekleri enfekte ederek başlarından filizlenen bu mantar türü hangisidir?",
+    "question_en": "In 'Jungles', which parasitic fungus is shown infecting insects and sprouting fruiting bodies from them?",
+    "options_tr": [
+      "Cordyceps",
+      "Trüf mantarı",
+      "Mürekkep mantarı",
+      "Küf mantarı"
+    ],
+    "options_en": [
+      "Cordyceps",
+      "Truffle",
+      "Inky cap",
+      "Slime mold"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Jungles' bölümü Amazon yağmur ormanlarında böcekleri parazitleyip kontrol eden cordyceps mantarını ayrıntılı olarak gösterir.",
+    "explanation_en": "The 'Jungles' episode illustrates the role of fungi in the Amazon rainforest, famously depicting the insect-infecting parasite cordyceps.",
+    "imageAsset": "assets/images/questions/show_006_q18.png",
+    "visualPrompt_en": "Macro view of a tropical rainforest ant clinging to a green leaf with a slender, curved orange-brown fungal fruiting stalk sprouting from the back of its thorax, soft mossy bokeh background, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q19",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "'Seasonal Forests' bölümünde, Kuzey Amerika'nın doğu kıyısında her 17 yılda bir topluca ortaya çıkan bu böcekler hangileridir?",
+    "question_en": "In 'Seasonal Forests', which insects emerge en masse every seventeen years on a summer night along North America's east coast?",
+    "options_tr": [
+      "Ateş böcekleri",
+      "Yusufçuklar",
+      "Çöl çekirgeleri",
+      "Periyodik ağustos böcekleri"
+    ],
+    "options_en": [
+      "Fireflies",
+      "Dragonflies",
+      "Desert locusts",
+      "Periodical cicadas"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kuzey Amerika'nın doğu kıyısındaki yaprak döken ormanlarda 17 yılda bir milyonlarca periyodik ağustos böceği çiftleşmek için toprağın altından çıkar.",
+    "explanation_en": "On North America's east coast, periodical cicadas emerge en masse every seventeen years to mate in 'Seasonal Forests'.",
+    "imageAsset": "assets/images/questions/show_006_q19.png",
+    "visualPrompt_en": "Close-up of a dark-bodied winged insect with vivid bright red compound eyes and translucent golden-veined wings resting on rough oak tree bark at twilight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q20",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "'From Pole to Pole' bölümünde gökyüzünden sarsıntısız çekim yapmak için helikopterin altına monte edilen bu kamera sistemi hangi bölümün 'Diaries' kısmında anlatılır?",
+    "question_en": "In which episode's 'Diaries' segment is this helicopter-mounted gyro-stabilized camera system ('Heligimbal') featured to film an African wild dog hunt?",
+    "options_tr": [
+      "From Pole to Pole",
+      "Great Plains",
+      "Deserts",
+      "Ocean Deep"
+    ],
+    "options_en": [
+      "From Pole to Pole",
+      "Great Plains",
+      "Deserts",
+      "Ocean Deep"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'From Pole to Pole' bölümünün Diaries kısmı 'Eye in the Sky', Afrika yaban köpeklerinin avını rahatsız etmeden çekmek için Heligimbal kullanımını gösterir.",
+    "explanation_en": "The 'Eye in the Sky' Diaries segment of 'From Pole to Pole' shows how the Heligimbal gyro-stabilized camera filmed wild dogs from a helicopter.",
+    "imageAsset": "assets/images/questions/show_006_q20.png",
+    "visualPrompt_en": "A sleek black gyro-stabilized spherical camera mount suspended beneath the nose of a helicopter flying high above golden African savanna plains, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q21",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "'Jungles' bölümünde ormanın sabah korosunu başlatan yüksek sesli primat çağrıları hangi iki türe aittir?",
+    "question_en": "In 'Jungles', the early morning forest chorus of resonant calls belongs to which two primate species?",
+    "options_tr": [
+      "Şempanze ve goril",
+      "Lemur ve makak",
+      "Siamang ve orangutan",
+      "Gelada ve babun"
+    ],
+    "options_en": [
+      "Chimpanzee and gorilla",
+      "Lemur and macaque",
+      "Siamang and orangutan",
+      "Gelada and baboon"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'Jungles' bölümünde ormanın günlük ses döngüsü, sabah siamangların ve orangutanların çağrılarıyla başlar, gece ağaç kurbağalarının korosuyla sürer.",
+    "explanation_en": "The 'Jungles' episode explores the daily soundscape starting with the early morning calls of siamangs and orangutans.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_006_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second booming tropical canopy primate vocalization and ambient jungle bird calls."
+  },
+  {
+    "id": "show_006_q22",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "'Seasonal Forests' bölümünde sıcak hava balonu kullanılarak çekilen baobab ağaçları sekansında kameramanların kullandığı araç nedir?",
+    "question_en": "In 'Seasonal Forests', what modified hot-air balloon craft did the crew use to capture aerial shots of Madagascar's flowering baobab trees?",
+    "options_tr": [
+      "Zeppelin",
+      "Heligimbal",
+      "Paramotor",
+      "Cinebulle"
+    ],
+    "options_en": [
+      "Zeppelin",
+      "Heligimbal",
+      "Paramotor",
+      "Cinebulle"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Planet Earth Diaries: Forest Fliers' segmenti, Madagaskar'daki baobab çekimleri için uyarlanmış bir sıcak hava balonu olan 'cinebulle' kullanımını anlatır.",
+    "explanation_en": "Planet Earth Diaries: Forest Fliers explains how aerial shots of the baobab trees were captured using a cinebulle, an adapted hot-air balloon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_006_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second soft propane burner whoosh followed by gentle high-altitude wind over forest canopy."
+  },
+  {
+    "id": "show_006_q23",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Planet Earth (2006) toplamda kaç Primetime Emmy Ödülü kazanmıştır?",
+    "question_en": "How many Primetime Emmy Awards did Planet Earth (2006) win in total?",
+    "options_tr": [
+      "4 Emmy",
+      "2 Emmy",
+      "6 Emmy",
+      "8 Emmy"
+    ],
+    "options_en": [
+      "4 Emmys",
+      "2 Emmys",
+      "6 Emmys",
+      "8 Emmys"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi 2007 yılında En İyi Belgesel/Kurgudışı Dizi dahil olmak üzere toplam 4 Primetime Emmy Ödülü kazanmıştır.",
+    "explanation_en": "Planet Earth won four Primetime Emmy Awards in 2007, including Outstanding Documentary or Nonfiction Series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q24",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Planet Earth'ün sinema uyarlaması olan 'Earth' (2007) filminde İngiltere ve ABD versiyonlarını sırasıyla hangi iki oyuncu seslendirmiştir?",
+    "question_en": "In the 2007 theatrical companion film 'Earth', which two actors served as narrators for the UK and US markets respectively?",
+    "options_tr": [
+      "David Attenborough ve Morgan Freeman",
+      "Sean Connery ve Sigourney Weaver",
+      "Patrick Stewart ve James Earl Jones",
+      "Liam Neeson ve Tom Hanks"
+    ],
+    "options_en": [
+      "David Attenborough and Morgan Freeman",
+      "Sean Connery and Sigourney Weaver",
+      "Patrick Stewart and James Earl Jones",
+      "Liam Neeson and Tom Hanks"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sinema filmi 'Earth'te İngiltere versiyonunu Patrick Stewart, ABD (Disneynature) versiyonunu ise James Earl Jones seslendirmiştir.",
+    "explanation_en": "For the theatrical film 'Earth', Patrick Stewart narrated the UK release while James Earl Jones narrated the US release.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q25",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Planet Earth'ün 'Deserts' bölümünde, sıvı dengesini korumak için kar yiyen ve bir günde 10 litreden fazla su içerse hayati tehlike yaşayabilen nadir tür hangisidir?",
+    "question_en": "In 'Deserts', which rare species in the Gobi Desert eats snow to maintain fluids and faces fatal consequences if it drinks more than 10 liters of water a day?",
+    "options_tr": [
+      "Vahşi Baktriya devesi",
+      "Tek hörgüçlü çöl devesi",
+      "Çöl antilobu",
+      "Moğol ceylanı"
+    ],
+    "options_en": [
+      "Wild Bactrian camel",
+      "Dromedary camel",
+      "Oryx",
+      "Mongolian gazelle"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gobi Çölü'nde yaşayan vahşi Baktriya devesi kar yiyerek sıvı alır ve günde 10 litreden fazla su içmekten kaçınmak zorundadır.",
+    "explanation_en": "The rare Wild Bactrian camel in Mongolia's Gobi Desert eats snow for moisture and must limit water intake to 10 liters a day.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q26",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'Caves' bölümünün çekimleri sırasında kameramanların dev guano yığını üzerindeki yüz binlerce hamam böceği arasında bir ay geçirdiği mağara hangisidir?",
+    "question_en": "During 'Caves', in which Borneo cave did a camera team spend a month amidst hundreds of thousands of cockroaches on a massive guano mound?",
+    "options_tr": [
+      "Lechuguilla Mağarası",
+      "Cueva de Villa Luz",
+      "Waitomo Mağarası",
+      "Gomantong Mağarası"
+    ],
+    "options_en": [
+      "Lechuguilla Cave",
+      "Cueva de Villa Luz",
+      "Waitomo Caves",
+      "Gomantong Cave"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Borneo'daki Gomantong Mağarası'nda ekip, metrelerce yüksekliğindeki yarasa gübresi (guano) yığını üzerindeki hamam böcekleri arasında bir ay çalışmıştır.",
+    "explanation_en": "In Borneo's Gomantong Cave, the crew spent a month working on a towering guano mound covered in hundreds of thousands of cockroaches.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q27",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Planet Earth'ün baş yapımcısı (Executive Producer) kimdir ve dizi fikri hangi 2001 BBC yapımının başarısı üzerine doğmuştur?",
+    "question_en": "Who was the Executive Producer of Planet Earth, and following the success of which 2001 BBC series was it conceived?",
+    "options_tr": [
+      "Alastair Fothergill — The Blue Planet",
+      "Mark Linfield — Frozen Planet",
+      "Vanessa Berlowitz — Life on Earth",
+      "Jonny Keeling — Blue Planet II"
+    ],
+    "options_en": [
+      "Alastair Fothergill — The Blue Planet",
+      "Mark Linfield — Frozen Planet",
+      "Vanessa Berlowitz — Life on Earth",
+      "Jonny Keeling — Blue Planet II"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "2001'de yayınlanan 'The Blue Planet'in küresel başarısı üzerine baş yapımcı Alastair Fothergill tüm gezegeni kapsayan Planet Earth fikrini geliştirmiştir.",
+    "explanation_en": "Following the global success of 2001's The Blue Planet, Executive Producer Alastair Fothergill developed Planet Earth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q28",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "'Shallow Seas' bölümünde Güney Afrika açıklarında büyük beyaz köpekbalığının bir saniyelik av saldırısını görüntüleyen doğa kameramanı kimdir?",
+    "question_en": "In 'Shallow Seas', which wildlife cameraman filmed the one-second strike of a great white shark off Southern Africa?",
+    "options_tr": [
+      "Simon King",
+      "Doug Allan",
+      "Martyn Colbeck",
+      "Wade Fairley"
+    ],
+    "options_en": [
+      "Simon King",
+      "Doug Allan",
+      "Martyn Colbeck",
+      "Wade Fairley"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Planet Earth Diaries: Shark Quest' segmentinde Simon King'in büyük beyaz köpekbalığının bir saniyelik saldırısını yakalamak için verdiği uğraş anlatılır.",
+    "explanation_en": "Planet Earth Diaries: Shark Quest chronicles cameraman Simon King's efforts to film the one-second breach of a great white shark.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q29",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "'Caves' bölümünün sonunda yer alan ve sülfürik asidin oluşturduğu dev jips kristalleriyle bilinen bu mağara için çekim izni almak tam iki yıl sürmüştür. Bu mağara hangisidir?",
+    "question_en": "Featured at the end of 'Caves' with ornate gypsum crystals formed by sulfuric acid, this cave took two years to obtain filming permission for. Which cave is it?",
+    "options_tr": [
+      "Carlsbad Mağaraları",
+      "Kırlangıçlar Mağarası",
+      "Lechuguilla Mağarası",
+      "Deer Mağarası"
+    ],
+    "options_en": [
+      "Carlsbad Caverns",
+      "Cave of Swallows",
+      "Lechuguilla Cave",
+      "Deer Cave"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1986'da keşfedilen New Mexico'daki Lechuguilla Mağarası'na giriş izni 2 yılda alınmış ve yetkililerin bir daha çekime izin vermeyeceği belirtilmiştir.",
+    "explanation_en": "Located in New Mexico and discovered in 1986, Lechuguilla Cave required two years to secure filming permission.",
+    "imageAsset": "assets/images/questions/show_006_q29.png",
+    "visualPrompt_en": "A dark underground cave chamber illuminated by caver headlamps, filled with giant translucent white and pale-amber chandelier-like gypsum crystal formations jutting from limestone walls, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q30",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "'Ocean Deep' bölümünde Meksika kıyılarında yem balıklarına koordineli saldırmak için renk değiştiren bu balık türü hangisidir?",
+    "question_en": "In 'Ocean Deep', which pelagic fish species off the Mexican coast changes color to signal intentions and coordinate attacks on bait fish?",
+    "options_tr": [
+      "Mavi yüzgeçli orkinos",
+      "Ay balığı (Mola mola)",
+      "Kılıç balığı",
+      "Yelken balığı"
+    ],
+    "options_en": [
+      "Bluefin tuna",
+      "Ocean sunfish (Mola mola)",
+      "Swordfish",
+      "Sailfish"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Meksika açıklarındaki yelken balıkları (sailfish), saldırılarını koordine etmek amacıyla vücut renklerini değiştirerek birbirlerine sinyal verir.",
+    "explanation_en": "Off the Mexican coast, groups of sailfish change color to signal one another and coordinate attacks on bait balls.",
+    "imageAsset": "assets/images/questions/show_006_q30.png",
+    "visualPrompt_en": "Sleek metallic-blue marine fish with towering, fan-like dorsal fins and long spear-like bills circling a shimmering silver ball of small bait fish in deep cobalt ocean water, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q31",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "'Deserts' bölümünün final sahnesinde yolundaki tüm bitki örtüsünü yok eden milyarlarca bireylik doğa olayının sesi duyulmaktadır. Bu sahne neyi gösterir?",
+    "question_en": "The final sequence of 'Deserts' features the sound of a billion-strong natural phenomenon stripping all vegetation in its path. What is it?",
+    "options_tr": [
+      "Kum fırtınası",
+      "Çöl çekirgesi istilası",
+      "Yabani fil göçü",
+      "Kızıl gagalı quelea sürüsü"
+    ],
+    "options_en": [
+      "Sahara sandstorm",
+      "Desert locust plague",
+      "Wild elephant migration",
+      "Red-billed quelea swarm"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Deserts' bölümünün son sekansı, yolundaki tüm bitki örtüsünü tüketen milyarlarca çöl çekirgesinden oluşan dev bir sürüyü gösterir.",
+    "explanation_en": "The final sequence of 'Deserts' illustrates a billion-strong plague of desert locusts devouring all vegetation in its path.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_006_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second dense buzzing and fluttering swarm sound of millions of insects sweeping across arid scrub."
+  },
+  {
+    "id": "show_006_q32",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "'Great Plains' bölümünde Afrika savanlarında kameraya alınan ve o güne kadar görüntülenmiş en büyük kuş sürüsü olan 1,5 milyarlık sürü hangi türe aittir?",
+    "question_en": "In 'Great Plains', what species forms the 1.5-billion-strong flock filmed over Africa's savannah, the largest flock of birds ever depicted?",
+    "options_tr": [
+      "Flamingo",
+      "Kızıl gagalı quelea",
+      "Kar kazı",
+      "Telli turna"
+    ],
+    "options_en": [
+      "Flamingo",
+      "Red-billed quelea",
+      "Snow goose",
+      "Demoiselle crane"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Great Plains' bölümünde Afrika savanlarında 1,5 milyar kızıl gagalı quelea kuşundan oluşan dev sürü görüntülenmiştir.",
+    "explanation_en": "Over Africa's savannah in 'Great Plains', a swarm of 1.5 billion red-billed queleas was captured on camera.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_006_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second massive rushing wingbeat roar and chirping of an enormous bird flock taking flight."
+  },
+  {
+    "id": "show_006_q33",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Planet Earth (2006) Avustralya'daki tanıtım fragmanlarında başlangıçta hangi klasik orkestra eserini kullanmış, ancak daha sonra tekrar 'Hoppípolla'ya dönmüştür?",
+    "question_en": "Which classical orchestral piece was initially used in the Australian trailers for Planet Earth before reverting to 'Hoppípolla'?",
+    "options_tr": [
+      "Vivaldi - Dört Mevsim: İlkbahar",
+      "Gustav Holst - The Planets (Jupiter)",
+      "Beethoven - 6. Senfoni",
+      "Debussy - La Mer"
+    ],
+    "options_en": [
+      "Vivaldi - The Four Seasons: Spring",
+      "Gustav Holst - The Planets (Jupiter)",
+      "Beethoven - Symphony No. 6",
+      "Debussy - La Mer"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Avustralya fragmanlarında başlangıçta Gustav Holst'un 'The Planets' süitinden 'Jupiter: The Bringer of Jollity' bölümü kullanılmıştır.",
+    "explanation_en": "Australian trailers initially used 'Jupiter: The Bringer of Jollity' from Gustav Holst's 'The Planets' before reverting to 'Hoppípolla'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q34",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Planet Earth (2006) yayınlandığında 130 ülkeye satılmış, ABD yayınında ise yüksek tanımlı (HD) disk satışları ilk iki ayda kaç milyon dolar hasılata ulaşmıştır?",
+    "question_en": "Sold to 130 countries, how much in sales did the high-definition (HD) discs of Planet Earth generate in the US in just their first two months?",
+    "options_tr": [
+      "1,2 milyon dolar",
+      "3,2 milyon dolar",
+      "7,5 milyon dolar",
+      "12 milyon dolar"
+    ],
+    "options_en": [
+      "$1.2 million",
+      "$3.2 million",
+      "$7.5 million",
+      "$12 million"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "ABD'de Planet Earth'ün HD DVD ve Blu-ray diskleri yalnızca ilk iki ayda 3,2 milyon dolar satış geliri elde etmiştir.",
+    "explanation_en": "In the United States, the high-definition (HD) discs of Planet Earth generated $3.2 million in sales in just two months.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q35",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "'Fresh Water' bölümünde, yerin 400 metre derinliğinde serbest düşüşe izin veren ve içine New York'taki Empire State Binası'nın sığabileceği kadar büyük olduğu belirtilen Meksika'daki kuyu mağara hangisidir? (Not: Bu mağara 4. bölümde yer alır)",
+    "question_en": "Featured in 'Caves', which 400-meter-deep pit cave in Mexico has a volume large enough to contain New York City's Empire State Building?",
+    "options_tr": [
+      "Cueva de Villa Luz",
+      "Kırlangıçlar Mağarası (Cave of Swallows)",
+      "Cenote Ik Kil",
+      "Son Doong Mağarası"
+    ],
+    "options_en": [
+      "Cueva de Villa Luz",
+      "Cave of Swallows",
+      "Cenote Ik Kil",
+      "Hang Sơn Đoòng"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "400 metre derinliğindeki Meksika'daki Kırlangıçlar Mağarası (Cave of Swallows), BASE atlayıcılarının atlayabildiği dünyanın en derin kuyu mağarasıdır.",
+    "explanation_en": "Mexico's 400-meter-deep Cave of Swallows is Earth's deepest pit cave freefall drop, large enough in volume to hold the Empire State Building.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q36",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Planet Earth'ün 2007'de ilk kez yayımlanan ABD HD disk sürümleri hangi teknik format farkıyla piyasaya sürülmüştür?",
+    "question_en": "In the 2007 US high-definition releases of Planet Earth, what disc layer specifications were used for the Blu-ray and HD DVD editions respectively?",
+    "options_tr": [
+      "BD-50 çift katman ve HD DVD-15",
+      "BD-25 tek katman ve HD DVD-30 çift katman",
+      "BD-50 ve HD DVD-30",
+      "BD-25 ve HD DVD-15"
+    ],
+    "options_en": [
+      "Dual-layer BD-50 and HD DVD-15",
+      "Single-layer BD-25 and dual-layer HD DVD-30",
+      "BD-50 and HD DVD-30",
+      "BD-25 and HD DVD-15"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "ABD'deki ilk 4 disklik yüksek çözünürlüklü sürümde Blu-ray tek katmanlı BD-25 disklerde, HD DVD ise çift katmanlı HD DVD-30 disklerde yayımlanmıştır.",
+    "explanation_en": "The initial four-disc US high-definition sets were released on single-layer BD-25 Blu-ray discs and dual-layer HD DVD-30 discs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q37",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "'Mountains' bölümünde uzaydan bile görülebildiği belirtilen 70 kilometre uzunluğundaki Dünya'nın en büyük dağ buzulu hangisidir?",
+    "question_en": "In 'Mountains', which 70-kilometer-long glacier in Pakistan is highlighted as Earth's largest mountain glacier and visible from space?",
+    "options_tr": [
+      "Siachen Buzulu",
+      "Baltoro Buzulu",
+      "Biafo Buzulu",
+      "Fedchenko Buzulu"
+    ],
+    "options_en": [
+      "Siachen Glacier",
+      "Baltoro Glacier",
+      "Biafo Glacier",
+      "Fedchenko Glacier"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Pakistan'daki Karakurum Dağları'nda bulunan 70 km uzunluğundaki Baltoro Buzulu, 'Mountains' bölümünde uzaydan görülebilen en büyük dağ buzulu olarak gösterilir.",
+    "explanation_en": "The 70-kilometer-long Baltoro Glacier in the Karakoram range of Pakistan is featured in 'Mountains' as Earth's biggest mountain glacier.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q38",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "'Caves' bölümünde Meksika'daki Cueva de Villa Luz mağarasında sülfürik asit akıntılarının tavanında oluşan ve yaşayan bakterilerden meydana gelen bu sarkıt yapıların adı nedir?",
+    "question_en": "In 'Caves', what are these living bacterial stalactite formations hanging from the ceiling above sulfuric acid streams in Mexico's Cueva de Villa Luz called?",
+    "options_tr": [
+      "Stalagmit",
+      "Snottite",
+      "Traverten",
+      "Fumarol"
+    ],
+    "options_en": [
+      "Stalagmite",
+      "Snottite",
+      "Travertine",
+      "Fumarole"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cueva de Villa Luz'daki sülfürik asit akıntılarının üzerinde yaşayan bakterilerin oluşturduğu bu mukus benzeri sarkıtlara 'snottite' adı verilir.",
+    "explanation_en": "Cueva de Villa Luz features flowing streams of sulfuric acid and living bacterial formations hanging from the cave ceiling called 'snottites'.",
+    "imageAsset": "assets/images/questions/show_006_q38.png",
+    "visualPrompt_en": "Close-up inside a damp dark limestone cave showing translucent, dripping, mucus-like milky stalactite filaments hanging from the cavern roof above a misty acidic stream, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_006_q39",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Planet Earth'ün ABD tanıtım fragmanlarında Sigur Rós yerine kullanılan 'The Time Has Come' adlı parça hangi fragman müziği şirketine aittir?",
+    "question_en": "Which trailer music company produced 'The Time Has Come' (by Gabriel Shadid and Tobias Marberger), used in the US promotional trailers for Planet Earth?",
+    "options_tr": [
+      "Two Steps from Hell",
+      "Epic Score",
+      "Immediate Music",
+      "Audiomachine"
+    ],
+    "options_en": [
+      "Two Steps from Hell",
+      "Epic Score",
+      "Immediate Music",
+      "Audiomachine"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "ABD'deki Discovery Channel tanıtımlarında Epic Score şirketinden Gabriel Shadid ve Tobias Marberger'in 'The Time Has Come' parçası kullanılmıştır.",
+    "explanation_en": "In the US, Planet Earth was promoted using 'The Time Has Come' from trailer music company Epic Score, composed by Gabriel Shadid and Tobias Marberger.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_006_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second dramatic hybrid choir and percussion trailer crescendo."
+  },
+  {
+    "id": "show_006_q40",
+    "showId": "show_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "'Ocean Deep' bölümünde Japonya açıklarındaki derin deniz hidrotermal bacaları ile Galápagos'taki 'Nine North' bölgesinde bacalar soğuduğunda kuruyup yok olan canlılar hangileridir?",
+    "question_en": "In 'Ocean Deep', at the Galápagos hydrothermal vents ('Nine North'), which organisms thrive on vent energy until the chimneys turn cold after nine months?",
+    "options_tr": [
+      "Kral yengeçler",
+      "Tüp solucanları (Tube worms)",
+      "Vampir kalamarlar",
+      "Nautiluslar"
+    ],
+    "options_en": [
+      "Spider crabs",
+      "Tube worms",
+      "Vampire squids",
+      "Nautiluses"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Galápagos'taki Nine North hidrotermal bacalarında tüp solucanları (tube worms) gelişir, ancak dokuz ay sonra bacalar soğuduğunda ölürler.",
+    "explanation_en": "At the Galápagos site of Nine North, hydrothermal chimneys support settlements of tube worms until the vents turn cold after nine months.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_006_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second deep-sea hydrothermal vent bubbling rumble and muffled abyssal water pressure ambience."
+  }
+]

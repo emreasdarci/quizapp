@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_010_q01",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Aragorn, Legolas ve Gimli hangi savaş yorgunu ulusa gelir?",
+    "question_en": "In The Lord of the Rings: The Two Towers, Aragorn, Legolas, and Gimli come to which war-torn nation?",
+    "options_tr": [
+      "Rohan",
+      "Gondor",
+      "Rivendell",
+      "Mordor"
+    ],
+    "options_en": [
+      "Rohan",
+      "Gondor",
+      "Rivendell",
+      "Mordor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmde Aragorn, Legolas ve Gimli savaş yorgunu Rohan ulusuna gelirler.",
+    "explanation_en": "In the film, Aragorn, Legolas, and Gimli come to the war-torn nation of Rohan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q02",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminin yönetmeni kimdir?",
+    "question_en": "Who is the director of The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "J. R. R. Tolkien",
+      "Peter Jackson",
+      "Christopher Lee",
+      "Fran Walsh"
+    ],
+    "options_en": [
+      "J. R. R. Tolkien",
+      "Peter Jackson",
+      "Christopher Lee",
+      "Fran Walsh"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Peter Jackson tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Peter Jackson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q03",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filmi hangi yıl vizyona girmiştir?",
+    "question_en": "In which year was The Lord of the Rings: The Two Towers released?",
+    "options_tr": [
+      "2003",
+      "2001",
+      "2002",
+      "1954"
+    ],
+    "options_en": [
+      "2003",
+      "2001",
+      "2002",
+      "1954"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzüklerin Efendisi: İki Kule 2002 yılında vizyona giren epik bir fantastik filmdir.",
+    "explanation_en": "The Lord of the Rings: The Two Towers is an epic fantasy film released in 2002.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q04",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Frodo ve Sam, Mordor'a doğru yolculuklarında kime katılarak müttefik olurlar?",
+    "question_en": "Frodo and Sam are allied with which character during their journey toward Mordor?",
+    "options_tr": [
+      "Gandalf",
+      "Saruman",
+      "Treebeard",
+      "Gollum"
+    ],
+    "options_en": [
+      "Gandalf",
+      "Saruman",
+      "Treebeard",
+      "Gollum"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Frodo ve Sam, yüzüğün güvenilmez eski taşıyıcısı Gollum ile müttefik olurlar.",
+    "explanation_en": "Frodo and Sam are allied with Gollum, the ring's untrustworthy former bearer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q05",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Merry ve Pippin, ork esirlerinden kaçtıktan sonra hangi Ent ile tanışır?",
+    "question_en": "After escaping their orc captors, Merry and Pippin meet which Ent?",
+    "options_tr": [
+      "Treebeard",
+      "Saruman",
+      "Gollum",
+      "Gandalf"
+    ],
+    "options_en": [
+      "Treebeard",
+      "Saruman",
+      "Gollum",
+      "Gandalf"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Merry ve Pippin ork esirlerinden kaçar ve Ağaçsakal (Treebeard) ile tanışır.",
+    "explanation_en": "Merry and Pippin escape their orc captors and meet Treebeard the Ent.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q06",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İki Kule, Yüzüklerin Efendisi üçlemesinin kaçıncı filmidir?",
+    "question_en": "The Two Towers is which instalment in the Lord of the Rings trilogy?",
+    "options_tr": [
+      "Birinci",
+      "İkinci",
+      "Üçüncü",
+      "Dördüncü"
+    ],
+    "options_en": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İki Kule, Yüzüklerin Efendisi üçlemesinin ikinci filmidir.",
+    "explanation_en": "The Two Towers is the second instalment in the Lord of the Rings trilogy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q07",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Yüzüklerin Efendisi serisinde yolculuk eden sadık hobbit ikilisi Frodo ve Sam'i hangi görsel temsil eder?",
+    "question_en": "Which visual represents Frodo and Sam, the loyal hobbit duo journeying in the series?",
+    "options_tr": [
+      "Ağaçlar arasında koşan orklar",
+      "Büyük taht odasında oturan krallar",
+      "İki küçük figürün tehlikeli bir dağ yolunda yürüyüşü",
+      "Geniş bir kütüphanede kitap okuyan büyücüler"
+    ],
+    "options_en": [
+      "Orcs running among trees",
+      "Kings sitting in a grand throne room",
+      "Two small figures walking on a perilous mountain path",
+      "Wizards reading books in a vast library"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Frodo ve Sam, Mordor'a doğru tehlikeli bir yolculuk yapmaktadır.",
+    "explanation_en": "Frodo and Sam make a perilous journey toward Mordor.",
+    "imageAsset": "assets/images/questions/movie_010_q07.png",
+    "visualPrompt_en": "clean studio illustration, no text, two fantasy hobbit companions walking together on a misty mountain path",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q08",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Filmde Rohan krallığı ve savaş temasını simgeleyen görsel hangisidir?",
+    "question_en": "Which visual symbolizes the kingdom of Rohan and the war theme in the film?",
+    "options_tr": [
+      "Sihirli iksirler hazırlayan laboratuvar",
+      "Karanlık mağaralarda parlayan değerli taşlar",
+      "Derin denizlerde yüzen yelkenli gemiler",
+      "Savaş hazırlığındaki atlılar ve kaleler"
+    ],
+    "options_en": [
+      "A laboratory preparing magic potions",
+      "Gemstones glowing in dark caves",
+      "Sailing ships floating in deep seas",
+      "Horsemen and fortresses preparing for battle"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Aragorn, Legolas ve Gimli savaş yorgunu Rohan ulusuna gelmektedir.",
+    "explanation_en": "Aragorn, Legolas, and Gimli come to the war-torn nation of Rohan.",
+    "imageAsset": "assets/images/questions/movie_010_q08.png",
+    "visualPrompt_en": "clean studio illustration, no text, medieval fantasy fortress with horse riders under a dramatic sky",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q09",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Filmde Isengard kalesine ve hain büyücü Saruman'ın ordularına atıfta bulunan fon müziği hangisidir?",
+    "question_en": "Which background music motif hints at Isengard and the treacherous wizard Saruman's armies in the film?",
+    "options_tr": [
+      "Ağır ve tehditkâr metalik perküsyon ritimleri",
+      "Hafif ve neşekâr elf flüt melodisi",
+      "Huzurlu nehir dalgaları ve kuş sesleri",
+      "Yavaş ve romantik piyano akorları"
+    ],
+    "options_en": [
+      "Heavy and threatening metallic percussion rhythms",
+      "Light and cheerful elven flute melody",
+      "Peaceful river waves and bird chirps",
+      "Slow and romantic piano chords"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Saruman'ın kalesi Isengard ve ordu hazırlıkları ağır metalik perküsyon sesleriyle özdeşleşmiştir.",
+    "explanation_en": "Isengard and Saruman's military preparations are associated with heavy metallic percussion sounds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free cinematic dark fantasy metallic percussion cue"
+  },
+  {
+    "id": "movie_010_q10",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzüklerin Efendisi dünyasında ormanların ve Entlerin doğasını yansıtan akustik tema hangisidir?",
+    "question_en": "Which acoustic theme reflects the nature of forests and Ents in the world of The Lord of the Rings?",
+    "options_tr": [
+      "Modern elektronik dans müziği",
+      "Derin ve yankılı ağaç hışırtıları ile orman sesleri",
+      "Sokaklarda çalan hareketli caz akorları",
+      "Endüstriyel fabrika makinelerinin gürültüsü"
+    ],
+    "options_en": [
+      "Modern electronic dance music",
+      "Deep and echoing tree rustles with forest ambient sounds",
+      "Upbeat jazz chords playing on streets",
+      "Industrial factory machinery noise"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ağaçsakal ve Entlerin doğasını yansıtan sahnelerde derin orman sesleri ve ağaç hışırtıları kullanılır.",
+    "explanation_en": "Scenes reflecting Treebeard and the Ents use deep forest ambient sounds and rustling trees.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free deep forest wind and ancient wood creaking sound effects"
+  },
+  {
+    "id": "movie_010_q11",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminin senaryosunda Peter Jackson ile birlikte çalışarak katkıda bulunan senaristler arasında kim yer alır?",
+    "question_en": "Who is among the screenwriters who contributed to the script of The Lord of the Rings: The Two Towers alongside Peter Jackson?",
+    "options_tr": [
+      "George Lucas",
+      "Quentin Tarantino",
+      "Fran Walsh",
+      "James Cameron"
+    ],
+    "options_en": [
+      "George Lucas",
+      "Quentin Tarantino",
+      "Fran Walsh",
+      "James Cameron"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzüklerin Efendisi: İki Kule filminin senaryosu Peter Jackson, Fran Walsh, Philippa Boyens ve Stephen Sinclair tarafından kaleme alınmıştır.",
+    "explanation_en": "The screenplay for The Lord of the Rings: The Two Towers was written by Peter Jackson, Fran Walsh, Philippa Boyens, and Stephen Sinclair.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q12",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filmi hangi yıl vizyona giren bir epik fantastik filmdir?",
+    "question_en": "In which year was the epic fantasy film The Lord of the Rings: The Two Towers released?",
+    "options_tr": [
+      "2004",
+      "2001",
+      "2003",
+      "2002"
+    ],
+    "options_en": [
+      "2004",
+      "2001",
+      "2003",
+      "2002"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İki Kule, Yüzük Kardeşliği'nin devamı olarak 2002 yılında vizyona girmiştir.",
+    "explanation_en": "The Two Towers was released in 2002 as the sequel to The Fellowship of the Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q13",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Sauron'un vasalı olan hain büyücü kimdir?",
+    "question_en": "Who is the treacherous wizard and vassal of Sauron in The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "Saruman",
+      "Gandalf",
+      "Radagast",
+      "Elrond"
+    ],
+    "options_en": [
+      "Saruman",
+      "Gandalf",
+      "Radagast",
+      "Elrond"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmde Saruman, Sauron'un vasalı olan ve Isengard kalesini yöneten hain büyücüdür.",
+    "explanation_en": "In the film, Saruman is the treacherous wizard and vassal of Sauron who rules the fortress of Isengard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q14",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi üçlemesinin ikinci filmi olan İki Kule, hangi yazarın aynı adlı romanının ikinci cildine dayanmaktadır?",
+    "question_en": "The Two Towers, the second installment of the Lord of the Rings trilogy, is based on the second volume of the novel of the same name by which author?",
+    "options_tr": [
+      "C. S. Lewis",
+      "J. R. R. Tolkien",
+      "George R. R. Martin",
+      "J. K. Rowling"
+    ],
+    "options_en": [
+      "C. S. Lewis",
+      "J. R. R. Tolkien",
+      "George R. R. Martin",
+      "J. K. Rowling"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, J. R. R. Tolkien'in 1954 yılında yayımlanan İki Kule romanına dayanmaktadır.",
+    "explanation_en": "The film is based on J. R. R. Tolkien's 1954 novel The Two Towers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q15",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Frodo ve Sam'e Mordor'a yolculuklarında güvenilmez eski taşıyıcı olarak kim eşlik etmektedir?",
+    "question_en": "Who accompanies Frodo and Sam on their journey toward Mordor as an untrustworthy former bearer in The Two Towers?",
+    "options_tr": [
+      "Elrond",
+      "Bilbo",
+      "Gollum",
+      "Faramir"
+    ],
+    "options_en": [
+      "Elrond",
+      "Bilbo",
+      "Gollum",
+      "Faramir"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Frodo ve Sam, yüzüğün güvenilmez eski taşıyıcı Gollum ile müttefik olarak Mordor'a doğru yolculuklarına devam ederler.",
+    "explanation_en": "Frodo and Sam continue their journey toward Mordor allied with Gollum, the ring's untrustworthy former bearer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q16",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminin oyuncu kadrosunda yer alan ve Aragorn karakterini canlandıran oyuncu kimdir?",
+    "question_en": "Which actor from the cast of The Two Towers portrayed the character Aragorn?",
+    "options_tr": [
+      "Ian McKellen",
+      "Orlando Bloom",
+      "John Rhys-Davies",
+      "Viggo Mortensen"
+    ],
+    "options_en": [
+      "Ian McKellen",
+      "Orlando Bloom",
+      "John Rhys-Davies",
+      "Viggo Mortensen"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Aragorn karakteri Viggo Mortensen tarafından canlandırılmıştır.",
+    "explanation_en": "The character of Aragorn was portrayed by Viggo Mortensen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q17",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde ork esirlerinden kaçan ve Ağaçsakal ile tanışan iki hobbit kimdir?",
+    "question_en": "Which two hobbits escape their orc captors and meet Treebeard in The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "Merry ve Pippin",
+      "Frodo ve Sam",
+      "Bilbo ve Frodo",
+      "Merry ve Sam"
+    ],
+    "options_en": [
+      "Merry and Pippin",
+      "Frodo and Sam",
+      "Bilbo and Frodo",
+      "Merry and Sam"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Merry ve Pippin ork esirlerinden kaçar, Ent Ağaçsakal ile tanışır ve Isengard'a saldırı planlanmasına yardım ederler.",
+    "explanation_en": "Merry and Pippin escape their orc captors, meet Treebeard the Ent, and help plan an attack on Isengard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q18",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Filmde yüzüğü yok etmek için Mordor'a doğru tehlikeli bir yolculuk yapan iki sadık hobbit yoldaşı simgeleyen görsel hangisidir?",
+    "question_en": "Which visual represents the two loyal hobbit companions embarking on a perilous journey toward Mordor to destroy the ring?",
+    "options_tr": [
+      "Büyük bir kaleyi koruyan askerler",
+      "İki küçük figürün dağlık arazide yürüyüşünü gösteren illüstrasyon",
+      "Derin bir ormanda yürüyen elf okçu",
+      "Ateşler içinde yanan bir taht"
+    ],
+    "options_en": [
+      "Soldiers defending a large fortress",
+      "Illustration showing two small figures walking across mountainous terrain",
+      "An elven archer walking in a deep forest",
+      "A throne burning in flames"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Frodo ve Sam'in Mordor yolculuğu, serinin en belirgin ikili yürüyüş sahnelerindendir.",
+    "explanation_en": "Frodo and Sam's journey toward Mordor is one of the most iconic traveling duos in the trilogy.",
+    "imageAsset": "assets/images/questions/movie_010_q18.png",
+    "visualPrompt_en": "clean studio illustration, no text, two small traveler figures walking on a rocky mountain trail",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q19",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Filmde Aragorn, Legolas ve Gimli'nin geldiği savaş yorgunu Rohan krallığını simgeleyen görsel hangisidir?",
+    "question_en": "Which visual represents the war-torn nation of Rohan where Aragorn, Legolas, and Gimli arrive?",
+    "options_tr": [
+      "Büyülü ve parlayan bir elf şehri",
+      "Karanlık ve lavlarla kaplı volkanik dağ",
+      "Geniş yeşil platolar üzerinde yükselen kaleyi simgeleyen illüstrasyon",
+      "Yeraltında maden tünelleri"
+    ],
+    "options_en": [
+      "A magical and glowing elven city",
+      "A dark and volcanic mountain covered in lava",
+      "Illustration of a fortress rising over vast green plains",
+      "Underground mining tunnels"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rohan, geniş otlakları ve Edoras kalesiyle tanınan savaş yorgunu bir krallıktır.",
+    "explanation_en": "Rohan is a war-torn nation known for its vast grassy plains and strongholds.",
+    "imageAsset": "assets/images/questions/movie_010_q19.png",
+    "visualPrompt_en": "clean studio illustration, no text, a medieval fortress situated on a green hill with plains surrounding it",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q20",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Filmde Merry ve Pippin'in tanıştığı, ağaç benzeri devasa varlıkları temsil eden görsel hangisidir?",
+    "question_en": "Which visual represents the tree-like giant creatures that Merry and Pippin encounter in the film?",
+    "options_tr": [
+      "Parlayan beyaz bir asa",
+      "Uçan devasa bir ejderha",
+      "Zırhlı bir ork savaşçısı",
+      "Yürüyen büyük ve yaşlı ağaç figürünü gösteren illüstrasyon"
+    ],
+    "options_en": [
+      "A glowing white staff",
+      "A massive flying dragon",
+      "An armored orc warrior",
+      "Illustration depicting a large and ancient walking tree figure"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Merry ve Pippin orklerden kaçarken Ağaçsakal adlı Ent ile tanışırlar.",
+    "explanation_en": "Merry and Pippin meet Treebeard the Ent while escaping from orcs.",
+    "imageAsset": "assets/images/questions/movie_010_q20.png",
+    "visualPrompt_en": "clean studio illustration, no text, an ancient walking tree creature with a wise face in a forest",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q21",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Helmet Dibi Savaşı'nda Rohan'ın umudunu yeniden yeşerten, batıdan gelen süvarilerin hücumunu simgeleyen ana müzikal motifi hangi enstrüman öne çıkarır?",
+    "question_en": "Which instrument prominently leads the main musical motif symbolizing the charge of the cavalry from the west that restores hope to Rohan during the Battle of Helm's Deep in The Two Towers?",
+    "options_tr": [
+      "Orkestra korosu eşliğinde yaylılar",
+      "Fiddle",
+      "Solo akordeon",
+      "Yalnızca bas gitar"
+    ],
+    "options_en": [
+      "Strings with orchestral choir",
+      "Fiddle",
+      "Solo accordion",
+      "Bass guitar only"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Howard Shore'un bestesinde Rohan'ın süvari hücumu, yaylı çalgıların ve orkestra korosunun güçlü uyumuyla epik bir şekilde yansıtılır.",
+    "explanation_en": "In Howard Shore's composition, the cavalry charge of Rohan is epicly reflected through the powerful harmony of strings and the orchestral choir.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free cinematic orchestral excerpt featuring dramatic strings and brass."
+  },
+  {
+    "id": "movie_010_q22",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Helm'e Çarpışması'nda Rohan'ın umudunu yeniden yeşerten süvari hücumunu vurgulayan müzikal tema hangisidir?",
+    "question_en": "Which musical theme highlights the cavalry charge that renews Rohan's hope during the Battle of Helm's Deep in The Two Towers?",
+    "options_tr": [
+      "Modern caz piyano solos",
+      "Rohan süvari süvari hücumu brass ve yaylı motifi",
+      "Pop rock gitar riff",
+      "Akordeon sokak müziği"
+    ],
+    "options_en": [
+      "Modern jazz piano solo",
+      "Rohan cavalry charge brass and string motif",
+      "Pop rock guitar riff",
+      "Accordion street music"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Helm'e Çarpışması'nın sonunda Gandalf ve Erkenbrand önderliğindeki Rohan süvarilerinin gelişi, güçlü brass ve yaylı enstrümanlarla desteklenen görkemli bir tema ile duyurulur.",
+    "explanation_en": "At the climax of the Battle of Helm's Deep, the arrival of the Rohan cavalry led by Gandalf is heralded by a majestic theme supported by powerful brass and strings.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free epic orchestral brass fanfare."
+  },
+  {
+    "id": "movie_010_q23",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Peter Jackson ile birlikte senaryoyu kaleme alan yazarlar arasında kim yer almaktadır?",
+    "question_en": "Who is among the writers who co-wrote the screenplay with Peter Jackson in The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "Steven Spielberg",
+      "George Lucas",
+      "Fran Walsh",
+      "Quentin Tarantino"
+    ],
+    "options_en": [
+      "Steven Spielberg",
+      "George Lucas",
+      "Fran Walsh",
+      "Quentin Tarantino"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Peter Jackson'ın yanı sıra Fran Walsh, Philippa Boyens ve Stephen Sinclair tarafından yazılan senaryoya dayanmaktadır.",
+    "explanation_en": "The film is based on a screenplay written by Fran Walsh, Philippa Boyens, Stephen Sinclair, and Peter Jackson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q24",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Isengard kalesinin sahibi olan hain büyücü kimdir?",
+    "question_en": "Who is the treacherous wizard and owner of the fortress of Isengard in The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "Radagast",
+      "Gandalf",
+      "Sauron",
+      "Saruman"
+    ],
+    "options_en": [
+      "Radagast",
+      "Gandalf",
+      "Sauron",
+      "Saruman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Isengard, Sauron'un vasalı olan hain büyücü Saruman'ın kalesidir.",
+    "explanation_en": "Isengard is the fortress of Sauron's vassal, the treacherous wizard Saruman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q25",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi serisinin ikinci filmi olan İki Kule, J.R.R. Tolkien'in aynı adlı eserinin hangi yıl yayımlanan ciltine dayanmaktadır?",
+    "question_en": "The Two Towers, the second film in the trilogy, is based on which year's publication of the novel volume by J.R.R. Tolkien?",
+    "options_tr": [
+      "1954",
+      "1937",
+      "1968",
+      "1974"
+    ],
+    "options_en": [
+      "1954",
+      "1937",
+      "1968",
+      "1974"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, J.R.R. Tolkien'in 1954'te yayımlanan The Two Towers (İki Kule) romanına dayanmaktadır.",
+    "explanation_en": "The film is based on 1954's The Two Towers, the second volume of the novel by J. R. R. Tolkien.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q26",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde ork esirlerinden kaçtıktan sonra Ağaçsakal (Treebeard) ile karşılaşan iki hobbit kimdir?",
+    "question_en": "Who are the two hobbits who escape their orc captors and meet Treebeard the Ent in The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "Frodo ve Sam",
+      "Merry ve Pippin",
+      "Bilbo ve Frodo",
+      "Merry ve Sam"
+    ],
+    "options_en": [
+      "Frodo and Sam",
+      "Merry and Pippin",
+      "Bilbo and Frodo",
+      "Merry and Sam"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmde Merry ve Pippin, ork esirlerinden kaçarak Ağaçsakal ile tanışır ve Isengard'a karşı plan yapılmasına yardım ederler.",
+    "explanation_en": "In the film, Merry and Pippin escape their orc captors, meet Treebeard the Ent, and help to plan an attack on Isengard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q27",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Aragorn, Legolas ve Gimli'nin karşılaştığı, hayatta kalma mücadelesi veren ve akıl sağlığını yitirdiği düşünülen Rohan Kralı Théoden'in üzerinde büyü olan kral kimdir?",
+    "question_en": "Which Rohan king, encountered by Aragorn, Legolas, and Gimli, is struggling under the spell of corruption and perceived loss of mind?",
+    "options_tr": [
+      "Boromir",
+      "Denethor",
+      "Théoden",
+      "Faramir"
+    ],
+    "options_en": [
+      "Boromir",
+      "Denethor",
+      "Théoden",
+      "Faramir"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Aragorn, Legolas ve Gimli, Rohan'a geldiklerinde Gríma Wormtongue'un etkisi ve Saruman'ın büyüsü altında zor durumdaki Kral Théoden ile karşılaşırlar.",
+    "explanation_en": "Aragorn, Legolas, and Gimli arrive in Rohan and encounter King Théoden, who is suffering under the influence and spell of Saruman exerted through Gríma Wormtongue.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q28",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Aragorn, Legolas ve Gimli'nin varış yaptığı savaş yorgunu krallık hangisidir?",
+    "question_en": "Which war-torn nation do Aragorn, Legolas, and Gimli arrive at in The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "Lothlórien",
+      "Gondor",
+      "Rivendell",
+      "Rohan"
+    ],
+    "options_en": [
+      "Lothlórien",
+      "Gondor",
+      "Rivendell",
+      "Rohan"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Aragorn, Legolas ve Gimli savaş yorgunu Rohan ulusuna gelir ve yeniden birleşmeler yaşarlar.",
+    "explanation_en": "Aragorn, Legolas, and Gimli come to the war-torn nation of Rohan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q29",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde, Isengard'da yaşayan ve ork ordularıyla tehdit oluşturan hain büyücü Saruman'ın kalesini ve gücünü simgeleyen görsel hangisidir?",
+    "question_en": "Which visual symbolizes the stronghold and power of the treacherous wizard Saruman who resides in Isengard in The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "Orta Çağ tarzı taş bir kule",
+      "Güneşli bir sahil kasabası",
+      "Modern bir gökdelen",
+      "Uzay üssü radarı"
+    ],
+    "options_en": [
+      "A medieval style stone tower",
+      "A sunny beach town",
+      "A modern skyscraper",
+      "A space station radar"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Isengard kalesini ve Saruman'ın gücünü temsil eden yapı Orta Çağ tarzı bir kuledir.",
+    "explanation_en": "A medieval style stone tower represents the fortress of Isengard and Saruman's stronghold.",
+    "imageAsset": "assets/images/questions/movie_010_q29.png",
+    "visualPrompt_en": "clean studio illustration, no text, a tall medieval stone tower standing in a dark fortress valley",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q30",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Merry ve Pippin'in tanıştığı, Fangorn Ormanı'nda yaşayan devasa ağaç benzeri varlığı (Ent) temsil eden görsel hangisidir?",
+    "question_en": "Which visual represents the giant tree-like creature (Ent) living in Fangorn Forest whom Merry and Pippin meet in The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "Parlayan neon lamba",
+      "Yürüyen antik ağaç figürü",
+      "Metalik robot",
+      "Sevimli kedi yavrusu"
+    ],
+    "options_en": [
+      "A glowing neon lamp",
+      "A walking ancient tree figure",
+      "A metallic robot",
+      "A cute kitten"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmde Ağaçsakal (Treebeard) ve diğer Entler, yaşayan ve yürüyen devasa ağaçlar olarak tasvir edilmektedir.",
+    "explanation_en": "Treebeard and the Ents in the film are depicted as living, walking giant trees.",
+    "imageAsset": "assets/images/questions/movie_010_q30.png",
+    "visualPrompt_en": "clean studio illustration, no text, an ancient sentient tree creature with a wise face walking in a misty forest",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q31",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Aragorn, Legolas ve Gimli'nin izini sürdüğü Uruk-hai grubunun lideri olan ve kamp ateşinin başında iz sürme sahnelerinde duyulan sert ritmik perküsyon temasını hangi çalgı grubu domine eder?",
+    "question_en": "Which instrument group dominates the harsh rhythmic percussion theme heard during the tracking scenes around the campfire of the Uruk-hai band pursued by Aragorn, Legolas, and Gimli in The Lord of the Rings: The Two Towers?",
+    "options_tr": [
+      "Yalnız piyano tuşları",
+      "Hafif akustik gitarlar",
+      "Vurmalı çalgılar (perküsyon) ve davullar",
+      "Sakin solo arp"
+    ],
+    "options_en": [
+      "Solo piano keys",
+      "Light acoustic guitars",
+      "Percussion and drums",
+      "Calm solo harp"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmde Uruk-hai ve ork sahneleri, genellikle ağır ve sert vurmalı çalgılar (perküsyon) ile davul ritimleriyle desteklenen müzikal temalara sahiptir.",
+    "explanation_en": "In the film, Uruk-hai and orc scenes are typically supported by musical themes featuring heavy and harsh percussion and drum rhythms.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free harsh rhythmic orchestral percussion cue evoking savage orc and Uruk-hai tracking atmosphere"
+  },
+  {
+    "id": "movie_010_q32",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Fangorn Ormanı'nın antik, gizemli ve doğayla iç içe atmosferini yansıtan orkestral tema için kullanılan başlıca çalgı grubu hangisidir?",
+    "question_en": "Which main instrument family is used for the orchestral theme reflecting the ancient, mysterious, and nature-infused atmosphere of Fangorn Forest?",
+    "options_tr": [
+      "Dans davulları",
+      "Elektronik synthesizerlar",
+      "Ağır metal gitarları",
+      "Tahta nefesliler"
+    ],
+    "options_en": [
+      "Dance drums",
+      "Electronic synthesizers",
+      "Heavy metal guitars",
+      "Woodwinds"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fangorn Ormanı ve Entlerin müzikal temalarında tahta nefesli çalgılar doğanın ve ağaçların derin, antik havasını vermek üzere öne çıkarılır.",
+    "explanation_en": "In the musical themes for Fangorn Forest and the Ents, woodwind instruments are prominently featured to evoke the deep, ancient feel of nature and trees.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free cinematic woodwind orchestral cue evoking a mystic forest atmosphere"
+  },
+  {
+    "id": "movie_010_q33",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde, Helm'in Çarpışması öncesinde Rohan halkının sığındığı ve büyük kuşatmaya sahne olan tarihi kale hangisidir?",
+    "question_en": "In The Lord of the Rings: The Two Towers, what is the name of the ancient fortress where the people of Rohan take refuge before the historic siege of Helm's Deep?",
+    "options_tr": [
+      "Hornburg (Helm Dibi)",
+      "Minas Tirith",
+      "Minas Morgul",
+      "Barad-dûr"
+    ],
+    "options_en": [
+      "Hornburg",
+      "Minas Tirith",
+      "Minas Morgul",
+      "Barad-dûr"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüzüklerin Efendisi: İki Kule filminde Rohan halkı, Isengard'ın Uruk-hai ordusunun saldırısından kaçmak için Helm Dibi'ndeki Hornburg kalesine sığınmıştır.",
+    "explanation_en": "In The Lord of the Rings: The Two Towers, the people of Rohan take refuge in the fortress of the Hornburg at Helm's Deep to escape the onslaught of Isengard's Uruk-hai army.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q34",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminin senaryosu, Peter Jackson ile birlikte hangi yazarlar tarafından kaleme alınmıştır?",
+    "question_en": "The screenplay for The Lord of the Rings: The Two Towers was written by Peter Jackson along with which other writers?",
+    "options_tr": [
+      "J.R.R. Tolkien, Christopher Lee ve Bernard Hill",
+      "Fran Walsh, Philippa Boyens ve Stephen Sinclair",
+      "Elijah Wood, Ian McKellen ve Viggo Mortensen",
+      "Sean Astin, John Rhys-Davies ve Orlando Bloom"
+    ],
+    "options_en": [
+      "J.R.R. Tolkien, Christopher Lee, and Bernard Hill",
+      "Fran Walsh, Philippa Boyens, and Stephen Sinclair",
+      "Elijah Wood, Ian McKellen, and Viggo Mortensen",
+      "Sean Astin, John Rhys-Davies, and Orlando Bloom"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Peter Jackson'ın yanı sıra Fran Walsh, Philippa Boyens ve Stephen Sinclair tarafından yazılan bir senaryoya dayanmaktadır.",
+    "explanation_en": "The film is based on a screenplay written by Fran Walsh, Philippa Boyens, Stephen Sinclair, and Jackson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q35",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filmi, J.R.R. Tolkien'in aynı adlı romanının hangi yıl yayımlanan cildine dayanmaktadır?",
+    "question_en": "The Two Towers film is based on which year's volume of J.R.R. Tolkien's novel of the same name?",
+    "options_tr": [
+      "1937",
+      "2002",
+      "1954",
+      "1955"
+    ],
+    "options_en": [
+      "1937",
+      "2002",
+      "1954",
+      "1955"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, J.R.R. Tolkien'in 1954'te yayımlanan 'İki Kule' adlı ikinci cilt romanından uyarlanmıştır.",
+    "explanation_en": "The film is based on 1954's The Two Towers, the second volume of the novel by J. R. R. Tolkien.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q36",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Merry ve Pippin, ork esirlerinden kaçtıktan sonra hangi varlıkla karşılaşırlar?",
+    "question_en": "In The Lord of the Rings: The Two Towers, who do Merry and Pippin meet after escaping their orc captors?",
+    "options_tr": [
+      "Gandalf",
+      "Gollum",
+      "Saruman",
+      "Ağaçsakal (Treebeard)"
+    ],
+    "options_en": [
+      "Gandalf",
+      "Gollum",
+      "Saruman",
+      "Treebeard the Ent"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Merry ve Pippin ork esirlerinden kaçtıktan sonra Ent olan Ağaçsakal ile tanışır ve Isengard'a saldırı planlamaya yardım ederler.",
+    "explanation_en": "Merry and Pippin escape their orc captors, meet Treebeard the Ent, and help to plan an attack on Isengard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q37",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule filminde Aragorn, Legolas ve Gimli'nin geldiği ve yeniden birleşme yaşadıkları savaş yorgunu ulus hangisidir?",
+    "question_en": "In The Lord of the Rings: The Two Towers, which war-torn nation do Aragorn, Legolas, and Gimli arrive at and experience reunions?",
+    "options_tr": [
+      "Rohan",
+      "Gondor",
+      "Rivendell",
+      "Lothlórien"
+    ],
+    "options_en": [
+      "Rohan",
+      "Gondor",
+      "Rivendell",
+      "Lothlórien"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aragorn, Legolas ve Gimli savaş yorgunu Rohan ulusuna gelir ve burada yeniden dirilen dostlarıyla yeniden birleşirler.",
+    "explanation_en": "Aragorn, Legolas, and Gimli come to the war-torn nation of Rohan and are reunited.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q38",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Filmde Sauron'un hizmetkarı hain büyücü Saruman'ın kalesi olan ve Entlerin saldırı hedefi haline gelen Isengard kalesini simgeleyen görsel hangisidir?",
+    "question_en": "Which visual represents the fortress of Isengard, the stronghold of the treacherous wizard Saruman and target of the Ents?",
+    "options_tr": [
+      "Altın süslemeli geniş bir saray ve dalgalanan at bayrağı görseli",
+      "Ortasında büyük siyah bir kule ve etrafında endüstriyel makineler bulunan taş kale görseli",
+      "Derin bir mağarada parlayan tek yüzük görseli",
+      "Ulu ağaçlarla kaplı antik bir orman yolu görseli"
+    ],
+    "options_en": [
+      "A clean studio illustration of a golden palace with horse banners",
+      "A clean studio illustration of a dark stone fortress with a central black tower and industrial machinery",
+      "A clean studio illustration of a single glowing ring in a cavern",
+      "A clean studio illustration of an ancient forest path with tall trees"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Isengard, Sauron'un vasalı olan hain büyücü Saruman'ın kalesidir ve bu kaleyi temsil eden yapı siyah kulesiyle bilinir.",
+    "explanation_en": "Isengard is the fortress of Sauron's vassal, the treacherous wizard Saruman, featuring a stark tower and machinery.",
+    "imageAsset": "assets/images/questions/movie_010_q38.png",
+    "visualPrompt_en": "A clean studio illustration of a dark stone fortress with a central black tower and industrial machinery, no text, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q39",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Filmde Rohan krallığının savaşçı ruhunu, atlı süvarilerini ve kahramanlık atmosferini yansıtan orkestra teması hangisidir?",
+    "question_en": "Which orchestral theme reflects the warrior spirit, horsemen, and heroic atmosphere of the kingdom of Rohan in the film?",
+    "options_tr": [
+      "Shire'ın neşeli ve huzurlu flüt melodisi",
+      "Mordor'un karanlık ve uğursuz davul ritimleri",
+      "Rohan'ın epik ve vurmalı çalgılarla desteklenen yaylı çalgı teması",
+      "Rivendell'in sakin ve zarif arp ezgisi"
+    ],
+    "options_en": [
+      "The cheerful and peaceful flute melody of the Shire",
+      "The dark and ominous drum beats of Mordor",
+      "The epic string-driven and brass-heavy theme of Rohan",
+      "The calm and elegant harp tune of Rivendell"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rohan halkının ve atlı süvarilerinin cesaretini simgeleyen müzikal tema, filmdeki savaş sahnelerinin en belirgin unsurlarındandır.",
+    "explanation_en": "The musical motif associated with the war-torn nation of Rohan captures its cavalry and heroic struggles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free epic orchestral brass and string motif evoking a medieval fantasy horsemen culture."
+  },
+  {
+    "id": "movie_010_q40",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Filmde Fangorn Ormanı'nın antik, derin ve doğayla iç içe gizemli atmosferini veren akustik melodi hangisidir?",
+    "question_en": "Which acoustic melody captures the ancient, deep, and mystical nature atmosphere of Fangorn Forest in the film?",
+    "options_tr": [
+      "Ölüler Bataklığı'nın ürkütücü ve fısıltılı ses manzarası",
+      "Isengard'ın endüstriyel demir dövme ve metalik ses efektleri",
+      "Helm'in Deresi'ndeki taarruz borazanları ve çelik sesleri",
+      "Ağaçsakal ve Entlerin doğa temalı derin ağaçsı nefesli çalgı melodisi"
+    ],
+    "options_en": [
+      "The eerie and whispering soundscape of the Dead Marshes",
+      "The industrial iron-forging and metallic sound effects of Isengard",
+      "The battle horns and steel clashing of Helm's Deep",
+      "The deep wooden wind instrument melody representing Treebeard and the Ents"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fangorn Ormanı'nda yaşayan Ağaçsakal ile Merry ve Pippin'in sahnelerinde doğanın köklerini ve Entleri hatırlatan derin ağaçsı tonlar kullanılır.",
+    "explanation_en": "The acoustic score cues for Fangorn Forest feature deep, organic woodwinds reflecting the ancient Ents.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free ambient organic wooden wind instruments and low acoustic tones."
+  }
+]

@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "movie_027_q01",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful (Hayat Güzeldir, 1997) filminin yönetmeni ve başrol oyuncusu kimdir?",
+    "question_en": "Who is the director and lead actor of Life Is Beautiful (1997)?",
+    "options_tr": [
+      "Roberto Benigni",
+      "Giuseppe Tornatore",
+      "Federico Fellini",
+      "Vittorio De Sica"
+    ],
+    "options_en": [
+      "Roberto Benigni",
+      "Giuseppe Tornatore",
+      "Federico Fellini",
+      "Vittorio De Sica"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film Roberto Benigni tarafından yönetilmiş ve başrolü Guido Orefice'i yine kendisi oynamıştır.",
+    "explanation_en": "The film was directed by Roberto Benigni, who also starred as Guido Orefice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q02",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Roberto Benigni ile birlikte Life Is Beautiful filminin senaryosunu kim yazmıştır?",
+    "question_en": "Who co-wrote the screenplay of Life Is Beautiful with Roberto Benigni?",
+    "options_tr": [
+      "Tonino Guerra",
+      "Vincenzo Cerami",
+      "Ennio Flaiano",
+      "Suso Cecchi d'Amico"
+    ],
+    "options_en": [
+      "Tonino Guerra",
+      "Vincenzo Cerami",
+      "Ennio Flaiano",
+      "Suso Cecchi d'Amico"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Senaryo Roberto Benigni ve Vincenzo Cerami tarafından kaleme alınmıştır.",
+    "explanation_en": "The screenplay was written by Roberto Benigni and Vincenzo Cerami.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q03",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Guido Orefice'in aşık olduğu ve evlendiği öğretmen Dora karakterini kim canlandırmaktadır?",
+    "question_en": "Who portrays Dora, the schoolteacher Guido Orefice falls in love with and marries?",
+    "options_tr": [
+      "Monica Bellucci",
+      "Sophia Loren",
+      "Nicoletta Braschi",
+      "Valeria Golino"
+    ],
+    "options_en": [
+      "Monica Bellucci",
+      "Sophia Loren",
+      "Nicoletta Braschi",
+      "Valeria Golino"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dora karakterini Roberto Benigni'nin gerçek hayattaki eşi Nicoletta Braschi canlandırmıştır.",
+    "explanation_en": "Dora is portrayed by Roberto Benigni's real-life wife Nicoletta Braschi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q04",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Guido ve Dora'nın oğullarının adı nedir?",
+    "question_en": "What is the name of Guido and Dora's son?",
+    "options_tr": [
+      "Marco",
+      "Matteo",
+      "Lorenzo",
+      "Giosuè"
+    ],
+    "options_en": [
+      "Marco",
+      "Matteo",
+      "Lorenzo",
+      "Giosuè"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çiftin oğullarının adı Giosuè Orefice'dir.",
+    "explanation_en": "Their son's name is Giosuè Orefice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q05",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Guido'nun filmde Dora'ya hitap ettiği ünlü İtalyanca replik nedir?",
+    "question_en": "What is the famous Italian line Guido uses to greet Dora?",
+    "options_tr": [
+      "Buon giorno, Principessa!",
+      "Ciao, amore!",
+      "Arrivederci, bella!",
+      "Ti amo, tesoro!"
+    ],
+    "options_en": [
+      "Buon giorno, Principessa!",
+      "Ciao, amore!",
+      "Arrivederci, bella!",
+      "Ti amo, tesoro!"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Guido, Dora'ya her fırsatta 'Buon giorno, Principessa!' (Günaydın prenses) diye seslenir.",
+    "explanation_en": "Guido famously greets Dora with 'Buon giorno, Principessa!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q06",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful filminin özgün müziklerini besteleyen ve Oscar kazanan besteci kimdir?",
+    "question_en": "Who composed the Oscar-winning original score for Life Is Beautiful?",
+    "options_tr": [
+      "Ennio Morricone",
+      "Nicola Piovani",
+      "Nino Rota",
+      "Ludovico Einaudi"
+    ],
+    "options_en": [
+      "Ennio Morricone",
+      "Nicola Piovani",
+      "Nino Rota",
+      "Ludovico Einaudi"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin müzikleri Nicola Piovani tarafından bestelenmiş ve En İyi Özgün Müzik Oscar'ını kazanmıştır.",
+    "explanation_en": "The score was composed by Nicola Piovani and won the Academy Award for Best Original Dramatic Score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q07",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Guido, toplama kampının dehşetini oğluna nasıl açıklar?",
+    "question_en": "How does Guido explain the horrors of the concentration camp to his son?",
+    "options_tr": [
+      "Bir film çekimi olarak",
+      "Bir yaz kampı olarak",
+      "Bir oyun ve puan yarışması olarak",
+      "Bir tiyatro provası olarak"
+    ],
+    "options_en": [
+      "As a film shoot",
+      "As a summer camp",
+      "As a game and points competition",
+      "As a theater rehearsal"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Guido, oğlunu korumak için kampı büyük ödülü gerçek bir tank olan bir oyun gibi anlatır.",
+    "explanation_en": "To shield his son, Guido pretends the camp is an elaborate game with a real tank as the grand prize.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q08",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful, 1998 Cannes Film Festivali'nde hangi büyük ödülü kazanmıştır?",
+    "question_en": "Which major award did Life Is Beautiful win at the 1998 Cannes Film Festival?",
+    "options_tr": [
+      "Altın Palmiye",
+      "Altın Kamera",
+      "En İyi Senaryo",
+      "Grand Prix (Jüri Büyük Ödülü)"
+    ],
+    "options_en": [
+      "Palme d'Or",
+      "Caméra d'Or",
+      "Best Screenplay",
+      "Grand Prix"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 1998 Cannes Film Festivali'nde Jüri Büyük Ödülü'nü (Grand Prix) kazanmıştır.",
+    "explanation_en": "The film won the Grand Prix at the 1998 Cannes Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q09",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "71. Akademi Ödülleri'nde (Oscar) Life Is Beautiful toplam kaç ödül kazanmıştır?",
+    "question_en": "How many Academy Awards did Life Is Beautiful win at the 71st Oscars?",
+    "options_tr": [
+      "3",
+      "2",
+      "1",
+      "5"
+    ],
+    "options_en": [
+      "3",
+      "2",
+      "1",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film; En İyi Yabancı Dilde Film, En İyi Erkek Oyuncu ve En İyi Özgün Müzik olmak üzere 3 Oscar kazanmıştır.",
+    "explanation_en": "The film won 3 Oscars: Best Foreign Language Film, Best Actor, and Best Original Dramatic Score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q10",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Roberto Benigni, Life Is Beautiful ile hangi tarihi Oscar başarısına imza atmıştır?",
+    "question_en": "What historic Oscar milestone did Roberto Benigni achieve with Life Is Beautiful?",
+    "options_tr": [
+      "En genç yönetmen ödülü",
+      "İngilizce olmayan bir performansta En İyi Erkek Oyuncu Oscar'ını kazanan ilk erkek oyuncu",
+      "Aynı anda 4 Oscar alan ilk kişi",
+      "En yaşlı senarist ödülü"
+    ],
+    "options_en": [
+      "Youngest director winner",
+      "First male actor to win Best Actor for a non-English-language performance",
+      "First person to win 4 Oscars at once",
+      "Oldest screenwriter winner"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Benigni, İngilizce dışındaki bir dildeki performansıyla En İyi Erkek Oyuncu Oscar'ını kazanan ilk erkek oyuncudur.",
+    "explanation_en": "Benigni became the first male actor to win the Academy Award for Best Actor for a non-English-language performance.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q11",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin birinci bölümü 1939 yılında İtalya'nın hangi şehrinde başlamaktadır?",
+    "question_en": "In which Italian city does the first part of the film begin in 1939?",
+    "options_tr": [
+      "Roma",
+      "Venedik",
+      "Arezzo",
+      "Napoli"
+    ],
+    "options_en": [
+      "Rome",
+      "Venice",
+      "Arezzo",
+      "Naples"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Guido Orefice, 1939'da Toskana bölgesindeki Arezzo şehrine gelerek amcasının çalıştığı otel restoranında işe başlar.",
+    "explanation_en": "In 1939, Guido arrives in Arezzo, Tuscany, to work with his uncle at a hotel restaurant.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q12",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guido'nun Arezzo'da birlikte çalıştığı amcasının adı nedir?",
+    "question_en": "What is the name of Guido's uncle with whom he works in Arezzo?",
+    "options_tr": [
+      "Bartolomeo",
+      "Rodolfo",
+      "Ferruccio",
+      "Eliseo"
+    ],
+    "options_en": [
+      "Bartolomeo",
+      "Rodolfo",
+      "Ferruccio",
+      "Eliseo"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Guido, otel restoranında başgarson olan amcası Eliseo ile çalışmaktadır.",
+    "explanation_en": "Guido works with his uncle Eliseo, an Italian-Jewish maître d'hôtel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q13",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guido, Dora'yı nişan partisinden hangi hayvanın sırtında kaçırır?",
+    "question_en": "On what animal does Guido steal Dora away from her engagement party?",
+    "options_tr": [
+      "At",
+      "Eşek",
+      "Motosiklet",
+      "Deve"
+    ],
+    "options_en": [
+      "Horse",
+      "Donkey",
+      "Motorcycle",
+      "Camel"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Guido, Dora'yı amcası Eliseo'nun Robin Hood adlı atının sırtında nişan partisinden kaçırır.",
+    "explanation_en": "Guido steals Dora from her engagement party riding Uncle Eliseo's horse, Robin Hood.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q14",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guido ve Dora evlendikten sonra hangi dükkanı açarlar?",
+    "question_en": "What kind of shop do Guido and Dora open after getting married?",
+    "options_tr": [
+      "Fırın",
+      "Kitapçı",
+      "Kafe",
+      "Terzi"
+    ],
+    "options_en": [
+      "Bakery",
+      "Bookstore",
+      "Café",
+      "Tailor shop"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Çift evlendikten sonra bir kitapçı dükkanı açarlar.",
+    "explanation_en": "After marrying and having Giosuè, they open a bookstore.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q15",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dora'nın Guido ile tanışmadan önceki ilk nişanlısının adı nedir?",
+    "question_en": "What is the name of Dora's first fiancé before Guido?",
+    "options_tr": [
+      "Vittorino",
+      "Lessing",
+      "Rodolfo",
+      "Elena"
+    ],
+    "options_en": [
+      "Vittorino",
+      "Lessing",
+      "Rodolfo",
+      "Elena"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dora, kibirli bir yerel hükümet yetkilisi olan Rodolfo ile nişanlıydı.",
+    "explanation_en": "Dora was engaged to Rodolfo, an arrogant local government official.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q16",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guido ile bilmece çözmeyi seven Alman doktorun adı nedir?",
+    "question_en": "What is the name of the German doctor who enjoys solving riddles with Guido?",
+    "options_tr": [
+      "Dr. Hosenfeld",
+      "Dr. Strasser",
+      "Dr. Mengele",
+      "Dr. Lessing"
+    ],
+    "options_en": [
+      "Dr. Hosenfeld",
+      "Dr. Strasser",
+      "Dr. Mengele",
+      "Dr. Lessing"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Restoranın müdavimi olan ve sonra kampta da karşısına çıkan Alman doktorun adı Doctor Lessing'dir.",
+    "explanation_en": "Doctor Lessing is a German regular at the restaurant who later serves as a doctor at the concentration camp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q17",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Giosuè, kampta diğer çocuklarla birlikte gaz odasına götürülmekten nasıl kurtulur?",
+    "question_en": "How does Giosuè narrowly avoid being taken to the gas chamber with the other children?",
+    "options_tr": [
+      "Banyo yapmaktan nefret ettiği için 'duş almaya' gitmeyerek",
+      "Dolaba saklanarak",
+      "Guido'nun gardiyana rüşvet vermesiyle",
+      "Hasta numarası yaparak"
+    ],
+    "options_en": [
+      "Hating to bathe and refusing to go 'take a shower'",
+      "Hiding in a closet",
+      "Guido bribing a guard",
+      "Pretending to be sick"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Giosuè banyo yapmaktan nefret ettiği için 'duş almaya' çağrılan çocukları takip etmez ve hayatta kalır.",
+    "explanation_en": "Because Giosuè hates to bathe, he does not follow the other children when ordered to 'take a shower.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q18",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dora, Yahudi olmamasına rağmen neden toplama kampına giden trene biner?",
+    "question_en": "Why does Dora board the train to the concentration camp even though she is not Jewish?",
+    "options_tr": [
+      "Yanlışlıkla tutuklandığı için",
+      "Eşi ve oğluyla birlikte kalmak için ısrar ettiğinden",
+      "Kampa gizlice silah sokmak için",
+      "Doktor olarak görevlendirildiği için"
+    ],
+    "options_en": [
+      "She is arrested by mistake",
+      "She insists on boarding to stay with her husband and son",
+      "To smuggle weapons into the camp",
+      "She is assigned as a doctor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dora, ailesinden ayrılmamak için gardiyana ısrar ederek trene biner.",
+    "explanation_en": "Dora confronts a guard and insists on boarding the train so she can stay with her family.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q19",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guido, kampta Dora'ya hayatta olduklarını bildirmek için ne yapar?",
+    "question_en": "What does Guido do in the camp to let Dora know he and Giosuè are safe?",
+    "options_tr": [
+      "Mektup gönderir",
+      "Duvara yazı yazar",
+      "Kampın hoparlörünü ele geçirip mesaj yollar",
+      "Bir gardiyanla haber yollar"
+    ],
+    "options_en": [
+      "Sends a letter",
+      "Writes on the wall",
+      "Hijacks the camp's loudspeaker to send messages",
+      "Sends word through a guard"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Guido kampın hoparlör sistemini ele geçirerek Dora'ya seslenir ve güvende olduklarını bildirir.",
+    "explanation_en": "Guido hijacks the camp's loudspeaker to send literal and symbolic messages to Dora.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q20",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guido'nun son yürüyüşünde saklanan oğlu Giosuè'ye yaptığı unutulmaz hareket nedir?",
+    "question_en": "What unforgettable gesture does Guido make to his hidden son Giosuè during his final walk?",
+    "options_tr": [
+      "El sallar",
+      "Şapka çıkarır",
+      "Islık çalar",
+      "Göz kırpar ve komik bir yürüyüş yapar"
+    ],
+    "options_en": [
+      "Waves goodbye",
+      "Tips his hat",
+      "Whistles a tune",
+      "Winks and marches comically"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Guido, bir asker tarafından götürülürken oğlunu korkutmamak için ona göz kırparak komik bir şekilde yürür.",
+    "explanation_en": "While being led away by a soldier, Guido winks and marches comically so Giosuè won't be afraid.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q21",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Giosuè kampı kurtaran Müttefiklerin hangi aracıyla karşılaşır?",
+    "question_en": "What Allied vehicle does Giosuè encounter at the end of the film?",
+    "options_tr": [
+      "Bir Amerikan tankı",
+      "Bir cip",
+      "Bir ambulans",
+      "Bir tren"
+    ],
+    "options_en": [
+      "An American tank",
+      "A jeep",
+      "An ambulance",
+      "A train"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Giosuè saklandığı yerden çıktığında bir Amerikan tankıyla karşılaşır ve 'Oyunu biz kazandık!' diye sevinir.",
+    "explanation_en": "When Giosuè emerges from hiding, he sees an American tank, believing they won the game.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q22",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful filminin İtalyanca orijinal adı nedir?",
+    "question_en": "What is the original Italian title of Life Is Beautiful?",
+    "options_tr": [
+      "Nuovo Cinema Paradiso",
+      "La vita è bella",
+      "Il postino",
+      "Ladri di biciclette"
+    ],
+    "options_en": [
+      "Nuovo Cinema Paradiso",
+      "La vita è bella",
+      "Il postino",
+      "Ladri di biciclette"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin orijinal İtalyanca adı 'La vita è bella'dır.",
+    "explanation_en": "The film's original Italian title is 'La vita è bella.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q23",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Giosuè karakterini filmde hangi çocuk oyuncu canlandırmıştır?",
+    "question_en": "Which child actor played Giosuè Orefice in the film?",
+    "options_tr": [
+      "Salvatore Cascio",
+      "Federico Ielapi",
+      "Giorgio Cantarini",
+      "Andrea Pittorino"
+    ],
+    "options_en": [
+      "Salvatore Cascio",
+      "Federico Ielapi",
+      "Giorgio Cantarini",
+      "Andrea Pittorino"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Genç Giosuè Orefice rolünü Giorgio Cantarini canlandırmıştır.",
+    "explanation_en": "Young Giosuè Orefice was portrayed by Giorgio Cantarini.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q24",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guido'nun toplama kampında amcası Eliseo'nun akıbeti ne olur?",
+    "question_en": "What happens to Guido's uncle Eliseo in the concentration camp?",
+    "options_tr": [
+      "Kaçmayı başarır",
+      "Hastaneye kaldırılır",
+      "Savaş bitene kadar saklanır",
+      "Kampa varışlarından kısa süre sonra gaz odasında öldürülür"
+    ],
+    "options_en": [
+      "He manages to escape",
+      "He is sent to a hospital",
+      "He hides until the war ends",
+      "He is murdered in a gas chamber shortly after their arrival"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Amca Eliseo, kampa vardıklarından kısa bir süre sonra gaz odasında öldürülür.",
+    "explanation_en": "Uncle Eliseo is murdered in a gas chamber shortly after their arrival at the camp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q25",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Guido, toplama kampına ve ailesinin tutuklanmasına tam olarak hangi gün maruz kalır?",
+    "question_en": "On what specific occasion are Guido, Eliseo, and Giosuè arrested?",
+    "options_tr": [
+      "Giosuè'nin doğum gününde",
+      "Noel gecesi",
+      "Evlilik yıldönümlerinde",
+      "Paskalya sabahı"
+    ],
+    "options_en": [
+      "On Giosuè's birthday",
+      "Christmas Eve",
+      "On their wedding anniversary",
+      "Easter morning"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Guido, Eliseo ve Giosuè, 1944 yılında Giosuè'nin doğum gününde tutuklanırlar.",
+    "explanation_en": "Guido, Eliseo, and Giosuè are arrested in 1944 on Giosuè's birthday.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q26",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful kısmen hangi Holokost kurtulanının kitabından esinlenmiştir?",
+    "question_en": "Life Is Beautiful was partially inspired by a book written by which Holocaust survivor?",
+    "options_tr": [
+      "Primo Levi",
+      "Rubino Romeo Salmonì",
+      "Elie Wiesel",
+      "Imre Kertész"
+    ],
+    "options_en": [
+      "Primo Levi",
+      "Rubino Romeo Salmonì",
+      "Elie Wiesel",
+      "Imre Kertész"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film kısmen Rubino Romeo Salmonì'nin 'In the End, I Beat Hitler' adlı kitabından esinlenmiştir.",
+    "explanation_en": "The film was partially inspired by Rubino Romeo Salmonì's book 'In the End, I Beat Hitler.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q27",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Roberto Benigni'nin kendi babası Luigi Benigni, II. Dünya Savaşı'nda nerede iki yıl geçirmiştir?",
+    "question_en": "Where did Roberto Benigni's father, Luigi Benigni, spend two years during World War II?",
+    "options_tr": [
+      "Auschwitz'de",
+      "Sibirya'da",
+      "Bergen-Belsen toplama/çalışma kampında",
+      "Roma'da gizlenerek"
+    ],
+    "options_en": [
+      "In Auschwitz",
+      "In Siberia",
+      "In the Bergen-Belsen concentration/labour camp",
+      "Hiding in Rome"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Luigi Benigni, II. Dünya Savaşı sırasında Bergen-Belsen kampında iki yıl geçirmiş ve çocuklarını korkutmamak için anılarını mizahla anlatmıştır.",
+    "explanation_en": "Luigi Benigni spent two years in the Bergen-Belsen camp and told his children about it humorously to avoid scaring them.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q28",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Guido ve Dora'nın adları gerçek hayatta kimlerden alınmıştır?",
+    "question_en": "In real life, who were the names Guido and Dora taken from?",
+    "options_tr": [
+      "Benigni'nin anne ve babasından",
+      "İki ünlü İtalyan şairden",
+      "Filmin yapımcılarından",
+      "Nicoletta Braschi'nin teyzesi ve anti-faşist amcasından"
+    ],
+    "options_en": [
+      "Benigni's parents",
+      "Two famous Italian poets",
+      "The film's producers",
+      "Nicoletta Braschi's aunt and anti-fascist uncle"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Karakterlerin adları Nicoletta Braschi'nin akrabaları Dora De Giovanni ve Mauthausen kampında ölen Guido Vittoriano Basile'den alınmıştır.",
+    "explanation_en": "The names were taken from Nicoletta Braschi's relatives Dora De Giovanni and Guido Vittoriano Basile, who died in Mauthausen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q29",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Guido'nun kamptaki SS subayının Almanca konuşmasını çevirir gibi yaptığı sahnede subayı kim oynamıştır?",
+    "question_en": "Who played the Waffen-SS officer whose German speech Guido purposely mistranslates?",
+    "options_tr": [
+      "Richard Sammel",
+      "Thomas Kretschmann",
+      "Christoph Waltz",
+      "Til Schweiger"
+    ],
+    "options_en": [
+      "Richard Sammel",
+      "Thomas Kretschmann",
+      "Christoph Waltz",
+      "Til Schweiger"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Waffen-SS subayını Alman oyuncu Richard Sammel canlandırmıştır.",
+    "explanation_en": "The Waffen-SS officer was played by German actor Richard Sammel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q30",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Guido'nun Arezzo'daki sakar arkadaşı ve ortağı Ferruccio'yu kim canlandırmaktadır?",
+    "question_en": "Who plays Ferruccio, Guido's friend and bumbling partner in Arezzo?",
+    "options_tr": [
+      "Massimo Troisi",
+      "Sergio Bustric",
+      "Nanni Moretti",
+      "Carlo Verdone"
+    ],
+    "options_en": [
+      "Massimo Troisi",
+      "Sergio Bustric",
+      "Nanni Moretti",
+      "Carlo Verdone"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ferruccio karakterini Sergio Bustric canlandırmıştır.",
+    "explanation_en": "Ferruccio was portrayed by Sergio Bustric.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q31",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Guido'nun bisikletten düşüp Dora'nın üzerine indiği sahne Arezzo'da hangi yapının önünde çekilmiştir?",
+    "question_en": "In front of which landmark in Arezzo was the scene where Guido falls off a bicycle onto Dora filmed?",
+    "options_tr": [
+      "Piazza Grande",
+      "Duomo di Arezzo",
+      "Badia delle Sante Flora e Lucilla",
+      "Medici Kalesi"
+    ],
+    "options_en": [
+      "Piazza Grande",
+      "Arezzo Cathedral",
+      "Badia delle Sante Flora e Lucilla",
+      "Medici Fortress"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bu ikonik sahne Arezzo'daki Badia delle Sante Flora e Lucilla kilisesinin önünde çekilmiştir.",
+    "explanation_en": "That scene was filmed in front of the Badia delle Sante Flora e Lucilla in Arezzo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q32",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmdeki toplama kampı sahneleri İtalya'da neresi dönüştürülerek çekilmiştir?",
+    "question_en": "What was converted into the concentration camp set for filming in Italy?",
+    "options_tr": [
+      "Eski bir askeri kışla",
+      "Bir tren istasyonu",
+      "Bir manastır bahçesi",
+      "Papigno (Terni) yakınlarındaki terk edilmiş eski bir fabrika"
+    ],
+    "options_en": [
+      "An old military barracks",
+      "A train station",
+      "A monastery garden",
+      "An old abandoned factory near Papigno (Terni)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Toplama kampı seti Papigno (Terni) yakınlarındaki terk edilmiş eski bir fabrikanın dönüştürülmesiyle kurulmuştur.",
+    "explanation_en": "The camp was set in an old abandoned factory near Papigno (Terni) converted for filming.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q33",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Nicola Piovani'nin özgün müzikleri dışında öne çıkan klasik müzik eseri hangisidir?",
+    "question_en": "Besides Nicola Piovani's score, which classical piece figures prominently in the film?",
+    "options_tr": [
+      "Jacques Offenbach - Belle nuit, ô nuit d'amour (Barcarolle)",
+      "Vivaldi - Dört Mevsim",
+      "Chopin - Noktürn",
+      "Verdi - La Traviata"
+    ],
+    "options_en": [
+      "Jacques Offenbach - Belle nuit, ô nuit d'amour (Barcarolle)",
+      "Vivaldi - The Four Seasons",
+      "Chopin - Nocturne",
+      "Verdi - La Traviata"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jacques Offenbach'ın 'Belle nuit, ô nuit d'amour' (Barcarolle) eseri filmde önemli bir yer tutar.",
+    "explanation_en": "Jacques Offenbach's barcarolle 'Belle nuit, ô nuit d'amour' figures prominently in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q34",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin başında ve sonunda yaşlı Giosuè olarak dış ses anlatıcılığını (uncredited) kim yapmıştır?",
+    "question_en": "Who provided the uncredited voiceover narration as older Giosuè?",
+    "options_tr": [
+      "Marcello Mastroianni",
+      "Omero Antonutti",
+      "Giancarlo Giannini",
+      "Vittorio Gassman"
+    ],
+    "options_en": [
+      "Marcello Mastroianni",
+      "Omero Antonutti",
+      "Giancarlo Giannini",
+      "Vittorio Gassman"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yaşlı Giosuè'nin anlatıcı sesini Omero Antonutti seslendirmiştir.",
+    "explanation_en": "Older Giosuè's narration was voiced (uncredited) by Omero Antonutti.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q35",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Roberto Benigni 1998 Cannes'da ödülü alırken jüri başkanı hangi yönetmenin ayaklarını öpmüştür?",
+    "question_en": "Which jury president's feet did Roberto Benigni kiss upon receiving the Grand Prix at Cannes in 1998?",
+    "options_tr": [
+      "Francis Ford Coppola",
+      "Steven Spielberg",
+      "Martin Scorsese",
+      "Clint Eastwood"
+    ],
+    "options_en": [
+      "Francis Ford Coppola",
+      "Steven Spielberg",
+      "Martin Scorsese",
+      "Clint Eastwood"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Benigni, 1998 Cannes Film Festivali'nde ödülü alırken jüri başkanı Martin Scorsese'nin ayaklarını öpmüştür.",
+    "explanation_en": "Upon receiving the Grand Prix at Cannes, Benigni kissed the feet of jury president Martin Scorsese.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q36",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Roberto Benigni, 71. Oscar töreninde En İyi Erkek Oyuncu ödülünü alırken sahneye nasıl çıkmıştır?",
+    "question_en": "How did Roberto Benigni make his way to the stage when winning Best Actor at the 71st Oscars?",
+    "options_tr": [
+      "Takla atarak",
+      "Şarkı söyleyerek",
+      "Koşarak geri geri yürüyerek",
+      "Koltukların tepesine zıplayarak"
+    ],
+    "options_en": [
+      "Doing somersaults",
+      "Singing",
+      "Running backwards",
+      "Jumping on top of the seats"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Benigni, ilk Oscar'ını almak için koltukların tepesine zıplayarak sahneye yürümüştür.",
+    "explanation_en": "Benigni famously jumped on top of the seats as he made his way to the stage.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q37",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Benigni aynı Oscar gecesinde ikinci ödülünü alırken yaptığı ünlü esprili cümle nedir?",
+    "question_en": "What famous humorous remark did Benigni make upon accepting his second Oscar that night?",
+    "options_tr": [
+      "'Bu korkunç bir hata çünkü tüm İngilizcemi bitirdim!'",
+      "'İtalyanca konuşmama izin verin!'",
+      "'Bir sonraki ödülü de istiyorum!'",
+      "'Hollywood artık benim evim!'"
+    ],
+    "options_en": [
+      "'This is a terrible mistake because I used up all my English!'",
+      "'Let me speak Italian!'",
+      "'I want the next award too!'",
+      "'Hollywood is my home now!'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Benigni, ikinci ödülünde 'This is a terrible mistake because I used up all my English!' diyerek salonu güldürmüştür.",
+    "explanation_en": "Accepting his second award, Benigni joked, 'This is a terrible mistake because I used up all my English!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q38",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "71. Oscar töreninde Roberto Benigni En İyi Erkek Oyuncu kategorisinde hangi filmiyle aday olan Edward Norton'ı geçerek ödülü kazanmıştır?",
+    "question_en": "Which film's star Edward Norton did Roberto Benigni beat for Best Actor at the 71st Oscars?",
+    "options_tr": [
+      "Fight Club",
+      "American History X",
+      "Primal Fear",
+      "Rounders"
+    ],
+    "options_en": [
+      "Fight Club",
+      "American History X",
+      "Primal Fear",
+      "Rounders"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Edward Norton, American History X'teki Derek Vinyard rolüyle aday olmuş ancak ödülü Roberto Benigni kazanmıştır.",
+    "explanation_en": "Edward Norton was nominated for American History X but lost to Roberto Benigni.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q39",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful'un görüntü yönetmeni kimdir?",
+    "question_en": "Who was the cinematographer of Life Is Beautiful?",
+    "options_tr": [
+      "Vittorio Storaro",
+      "Dante Spinotti",
+      "Tonino Delli Colli",
+      "Giuseppe Rotunno"
+    ],
+    "options_en": [
+      "Vittorio Storaro",
+      "Dante Spinotti",
+      "Tonino Delli Colli",
+      "Giuseppe Rotunno"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin görüntü yönetmenliğini Tonino Delli Colli üstlenmiştir.",
+    "explanation_en": "The cinematography was by Tonino Delli Colli.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q40",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful, İtalya'nın prestijli David di Donatello Ödülleri'nden kaç tanesini kazanmıştır?",
+    "question_en": "How many David di Donatello Awards did Life Is Beautiful win?",
+    "options_tr": [
+      "3",
+      "5",
+      "12",
+      "9"
+    ],
+    "options_en": [
+      "3",
+      "5",
+      "12",
+      "9"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, En İyi Film dahil toplam 9 David di Donatello Ödülü kazanmıştır.",
+    "explanation_en": "The film won nine David di Donatello Awards, including Best Film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q41",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful dünya genelinde gişede yaklaşık ne kadar hasılat elde etmiştir?",
+    "question_en": "Approximately how much did Life Is Beautiful gross worldwide at the box office?",
+    "options_tr": [
+      "230.1 milyon dolar",
+      "110 milyon dolar",
+      "50 milyon dolar",
+      "400 milyon dolar"
+    ],
+    "options_en": [
+      "$230.1 million",
+      "$110 million",
+      "$50 million",
+      "$400 million"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film dünya çapında 230.1 milyon dolar gişe hasılatı elde etmiştir.",
+    "explanation_en": "The film grossed $230.1 million worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q42",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Dora'nın zengin sosyetik annesini hangi İspanyol oyuncu canlandırmıştır?",
+    "question_en": "Which Spanish actress portrayed Dora's wealthy socialite mother?",
+    "options_tr": [
+      "Penélope Cruz",
+      "Marisa Paredes",
+      "Carmen Maura",
+      "Victoria Abril"
+    ],
+    "options_en": [
+      "Penélope Cruz",
+      "Marisa Paredes",
+      "Carmen Maura",
+      "Victoria Abril"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dora'nın annesini Marisa Paredes canlandırmıştır (İtalyanca dublajı Paila Pavese yapmıştır).",
+    "explanation_en": "Dora's mother was played by Marisa Paredes (dubbed by Paila Pavese).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q43",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful, 71. Oscarlarda En İyi Film ve En İyi Yönetmen dahil toplam kaç dalda aday gösterilmiştir?",
+    "question_en": "How many total Academy Award nominations did Life Is Beautiful receive at the 71st Oscars?",
+    "options_tr": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "options_en": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film toplam 7 dalda Oscar'a aday gösterilmiş ve bunlardan 3'ünü kazanmıştır.",
+    "explanation_en": "The film received 7 Academy Award nominations and won 3.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q44",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hangi Papa, Roberto Benigni ile özel bir gösterim yaptıktan sonra filmi en sevdiği ilk beş film arasına almıştır?",
+    "question_en": "Which Pope placed Life Is Beautiful in his top five favorite films after a private screening with Benigni?",
+    "options_tr": [
+      "Papa Francis",
+      "Papa I. Jean Paul",
+      "Papa XVI. Benediktus",
+      "Papa II. Jean Paul (John Paul II)"
+    ],
+    "options_en": [
+      "Pope Francis",
+      "Pope John Paul I",
+      "Pope Benedict XVI",
+      "Pope John Paul II"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Papa II. Jean Paul, Benigni ile özel gösterim izledikten sonra filmi en sevdiği beş film arasına koymuştur.",
+    "explanation_en": "Pope John Paul II received a private screening with Benigni and placed it in his top five favorite films.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q45",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful, ABD'de yabancı dildeki en yüksek hasılat yapan ikinci film unvanını hangi filmin ardından almıştır?",
+    "question_en": "Life Is Beautiful became the second-highest-grossing foreign-language film in the U.S. after which film?",
+    "options_tr": [
+      "Crouching Tiger, Hidden Dragon",
+      "Cinema Paradiso",
+      "Parasite",
+      "Amélie"
+    ],
+    "options_en": [
+      "Crouching Tiger, Hidden Dragon",
+      "Cinema Paradiso",
+      "Parasite",
+      "Amélie"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, ABD'de 57.6 milyon dolar kazanarak Crouching Tiger, Hidden Dragon'ın ardından ikinci sıraya yerleşmiştir.",
+    "explanation_en": "It became the second-highest-grossing foreign-language film in the U.S., after Crouching Tiger, Hidden Dragon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q46",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin süresi kaç dakikadır?",
+    "question_en": "What is the running time of Life Is Beautiful?",
+    "options_tr": [
+      "95 dakika",
+      "116 dakika",
+      "142 dakika",
+      "160 dakika"
+    ],
+    "options_en": [
+      "95 minutes",
+      "116 minutes",
+      "142 minutes",
+      "160 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Life Is Beautiful'un süresi 116 dakikadır.",
+    "explanation_en": "The running time of Life Is Beautiful is 116 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q47",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Roberto Benigni, Yahudi olmadığı ve bir komedyen olduğu için yapım sürecinde hangi kurumla danışmanlık yapmıştır?",
+    "question_en": "Which organization did Benigni consult throughout production since he is Gentile?",
+    "options_tr": [
+      "UNESCO",
+      "Roma Sinagogu",
+      "Milano'daki Çağdaş Yahudilik Belgeleme Merkezi",
+      "Yad Vashem"
+    ],
+    "options_en": [
+      "UNESCO",
+      "Rome Synagogue",
+      "The Center for Documentation of Contemporary Judaism in Milan",
+      "Yad Vashem"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Benigni, yapım boyunca Milano merkezli Çağdaş Yahudilik Belgeleme Merkezi'ne danışmıştır.",
+    "explanation_en": "Benigni consulted with the Milan-based Center for Documentation of Contemporary Judaism throughout production.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q48",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful'un kurgusunu kim yapmıştır?",
+    "question_en": "Who edited Life Is Beautiful?",
+    "options_tr": [
+      "Thelma Schoonmaker",
+      "Nino Baragli",
+      "Pietro Scalia",
+      "Simona Paggi"
+    ],
+    "options_en": [
+      "Thelma Schoonmaker",
+      "Nino Baragli",
+      "Pietro Scalia",
+      "Simona Paggi"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin kurgusu Simona Paggi tarafından yapılmış ve Oscar'a aday gösterilmiştir.",
+    "explanation_en": "The film was edited by Simona Paggi, earning an Oscar nomination.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q49",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Life Is Beautiful, 1998 Toronto Uluslararası Film Festivali'nde hangi ödülü kazanmıştır?",
+    "question_en": "Which award did Life Is Beautiful win at the 1998 Toronto International Film Festival?",
+    "options_tr": [
+      "Halkın Seçimi Ödülü (People's Choice Award)",
+      "Altın Aslan",
+      "En İyi Yönetmen",
+      "Eleştirmenler Ödülü"
+    ],
+    "options_en": [
+      "People's Choice Award",
+      "Golden Lion",
+      "Best Director",
+      "Critics' Award"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, 1998 Toronto Uluslararası Film Festivali'nde Halkın Seçimi Ödülü'nü kazanmıştır.",
+    "explanation_en": "It won the People's Choice Award at the 1998 Toronto International Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_027_q50",
+    "showId": "movie_027",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda tankın üzerinden inen Amerikan askerinin ardından Giosuè kimi bulup sevinir?",
+    "question_en": "Who does Giosuè reunite with at the very end of the film after seeing the American tank?",
+    "options_tr": [
+      "Amcası Eliseo'yu",
+      "Annesi Dora'yı",
+      "Doktor Lessing'i",
+      "Arkadaşı Ferruccio'yu"
+    ],
+    "options_en": [
+      "His uncle Eliseo",
+      "His mother Dora",
+      "Doctor Lessing",
+      "His friend Ferruccio"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Giosuè, kurtulan annesi Dora ile yeniden buluşur ve 'Oyunu biz kazandık!' der.",
+    "explanation_en": "Giosuè reunites with his mother Dora and exclaims that they won the game.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

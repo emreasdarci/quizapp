@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_045_q01",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Nathan for You dizisinin açılış jeneriğinde Nathan Fielder'ın her bölüm başında kendini tanıtırken vurguladığı akademik geçmişi nedir?",
+    "question_en": "In the opening narration of every Nathan for You episode, what does Nathan Fielder boast about his academic background?",
+    "options_tr": [
+      "Kanada'nın en iyi işletme okullarından birinden çok iyi notlarla mezun olduğunu",
+      "Harvard Hukuk mezunu olduğunu",
+      "Hollywood'da yönetmenlik okuduğunu",
+      "Eski bir borsa simsarı olduğunu"
+    ],
+    "options_en": [
+      "He graduated from one of Canada's top business schools with really good grades",
+      "He graduated from Harvard Law",
+      "He studied film in Hollywood",
+      "He is a former stockbroker"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Nathan Fielder'ın 'Kanada'nın en iyi işletme okullarından birinden gerçekten iyi notlarla mezun oldum' girişi dizinin ikonik repliğidir.",
+    "explanation_en": "Every episode opens with Nathan claiming he graduated from one of Canada's top business schools with really good grades.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q02",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Nathan Fielder, 2. sezonda Los Feliz'de 'adil kullanım' (fair use) ve parodi yasasına dayanarak hangi ünlü kahve zincirinin birebir sahtesini açmıştır?",
+    "question_en": "In Season 2, which famous coffee chain did Nathan Fielder parody by opening a real storefront in Los Feliz under 'fair use'?",
+    "options_tr": [
+      "Dunkin' Donuts",
+      "Starbucks ('Dumb Starbucks')",
+      "Costa Coffee",
+      "Tim Hortons"
+    ],
+    "options_en": [
+      "Dunkin' Donuts",
+      "Starbucks ('Dumb Starbucks')",
+      "Costa Coffee",
+      "Tim Hortons"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Her ürünün başına 'Dumb' ekleyerek ('Dumb Espresso', 'Dumb Norah Jones Duets') açtığı 'Dumb Starbucks' önünde dev kuyruklar oluşmuştur.",
+    "explanation_en": "Nathan opened 'Dumb Starbucks,' adding the word 'Dumb' to every item and calling it a parody art gallery.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q03",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1. sezonun ilk bölümünde Nathan Fielder, bir donmuş yoğurt dükkanına müşteri çekmek için hangi şoke edici yeni aromayı icat eder?",
+    "question_en": "In the series premiere, what shocking new flavor does Nathan introduce to boost buzz for a struggling frozen yogurt shop?",
+    "options_tr": [
+      "Benzin aroması",
+      "Sarımsak aroması",
+      "Kaka aroması (Poo flavor)",
+      "Sigara külü aroması"
+    ],
+    "options_en": [
+      "Gasoline flavor",
+      "Garlic flavor",
+      "Poo flavor",
+      "Cigarette ash flavor"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nathan gerçekten kötü kokan ve kaka tadında bir yoğurt ürettirir ve insanların bunu merak edip gelmesini hedefler.",
+    "explanation_en": "Nathan convinces the yogurt shop owner to sell 'poo-flavored' frozen yogurt to generate word-of-mouth buzz.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q04",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Nathan for You dizisinin yaratıcıları kimlerdir?",
+    "question_en": "Who co-created the Comedy Central docu-reality series Nathan for You?",
+    "options_tr": [
+      "Sacha Baron Cohen ve Nathan Fielder",
+      "Nathan Fielder ve Seth Rogen",
+      "Tim Heidecker ve Eric Wareheim",
+      "Nathan Fielder ve Michael Koman"
+    ],
+    "options_en": [
+      "Sacha Baron Cohen and Nathan Fielder",
+      "Nathan Fielder and Seth Rogen",
+      "Tim Heidecker and Eric Wareheim",
+      "Nathan Fielder and Michael Koman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Nathan Fielder ve Michael Koman tarafından yaratılan dizi 2013–2017 arasında 4 sezon (32 bölüm) yayınlanmıştır.",
+    "explanation_en": "Created by Nathan Fielder and Michael Koman, Nathan for You ran for four seasons on Comedy Central.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q05",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Nathan for You'nun epik ve dramatik açılış tema müziği olarak kullanılan, Two Steps from Hell imzalı parçanın adı nedir?",
+    "question_en": "What is the title of the epic Two Steps from Hell track used as Nathan for You's ironically grandiose opening theme?",
+    "options_tr": [
+      "Heart of Courage",
+      "Flight of the Valkyries",
+      "Time",
+      "Lux Aeterna"
+    ],
+    "options_en": [
+      "Heart of Courage",
+      "Flight of the Valkyries",
+      "Time",
+      "Lux Aeterna"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Küçük işletmelere tuhaf fikirler veren sıkılgan bir danışmanın girişinde 'Heart of Courage' gibi dev bir epik koro müziğinin çalması komediyi artırır.",
+    "explanation_en": "Two Steps from Hell's epic 'Heart of Courage' provides ironic grandeur to Nathan's awkward small-business schemes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q06",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "3. sezonda Nathan Fielder, bir nakliye şirketine bedava işçi bulmak için hangi sahte fitness akımını icat eder?",
+    "question_en": "In Season 3, what fake fitness craze does Nathan invent to trick people into providing free labor for a moving company?",
+    "options_tr": [
+      "BoxFit",
+      "The Movement (Kutu ve mobilya kaldırma sporu)",
+      "SweatMove",
+      "HeavyLift"
+    ],
+    "options_en": [
+      "BoxFit",
+      "The Movement",
+      "SweatMove",
+      "HeavyLift"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İnsanlar spor salonuna gitmek yerine ücretsiz egzersiz yaptıklarını sanarak müşterilerin ev eşyalarını taşır; hatta hayalet yazarla yazılan kitap Amazon çok satanlarına girer.",
+    "explanation_en": "Participants believe lifting household boxes and furniture is a new workout called 'The Movement,' unknowingly working for free.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q07",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki beyaz kağıt kahve bardağı ve yeşil yuvarlak logo parodisi, 2014'te tüm dünya basınında Banksy eseri sanılan hangi Nathan for You şakasını simgeler?",
+    "question_en": "Which viral 2014 Nathan for You stunt—initially rumored by crowds to be by Banksy—does this coffee cup parody symbolize?",
+    "options_tr": [
+      "The Movement",
+      "Summit Ice",
+      "Dumb Starbucks",
+      "Claw of Shame"
+    ],
+    "options_en": [
+      "The Movement",
+      "Summit Ice",
+      "Dumb Starbucks",
+      "Claw of Shame"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Los Feliz'de açılan Dumb Starbucks, sağlık müfettişleri tarafından kapatılana kadar binlerce kişiyi sıraya dizmiştir.",
+    "explanation_en": "Crowd-lined 'Dumb Starbucks' in Los Feliz sparked massive media speculation before Nathan held a press conference.",
+    "imageAsset": "assets/images/questions/show_045_q07.png",
+    "visualPrompt_en": "White disposable paper coffee cup with a green sleeve and a generic smiling mermaid-like parody emblem on a cafe counter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q08",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah softshell kışlık ceket, 3. sezonda Nathan'ın Holokost eğitimini desteklemek için kurduğu hangi gerçek kar amacı gütmeyen giyim markasını simgeler?",
+    "question_en": "Which real nonprofit winter apparel brand did Nathan launch in Season 3 to promote Holocaust education?",
+    "options_tr": [
+      "Mountain Truth",
+      "Taiga Outdoor",
+      "North Peak",
+      "Summit Ice ('Deny Nothing')"
+    ],
+    "options_en": [
+      "Mountain Truth",
+      "Taiga Outdoor",
+      "North Peak",
+      "Summit Ice"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kanadalı Taiga markasının bir Holokost inkarcısını övmesine tepki olarak kurulan Summit Ice, 150.000 dolardan fazla bağış toplamıştır.",
+    "explanation_en": "Nathan founded Summit Ice in response to Taiga's tribute to a Holocaust denier, raising over $150,000 for Holocaust education.",
+    "imageAsset": "assets/images/questions/show_045_q08.png",
+    "visualPrompt_en": "Sleek black outdoor softshell zip-up winter jacket with a minimalist white mountain peak patch on the chest, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q09",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonda Nathan'ın bir hayvanat bahçesini ünlü yapmak için internete yüklediği ve 7 milyon izlenip ana haber bültenlerine çıkan sahte viral videoyu simgeler; videoda ne oluyordu?",
+    "question_en": "In Season 1, what fake viral video did Nathan secretly film and upload to make a California petting zoo famous—fooling national news broadcasts?",
+    "options_tr": [
+      "Bir domuzun suyun altındaki yavru keçiyi kurtarması ('Pig rescues baby goat')",
+      "Bir maymunun araba sürmesi",
+      "Bir keçinin şarkı söylemesi",
+      "Bir ördeğin pizzacıya girmesi"
+    ],
+    "options_en": [
+      "A pig rescuing a baby goat stuck in a pond ('Pig rescues baby goat')",
+      "A monkey driving a car",
+      "A goat singing",
+      "A duck entering a pizzeria"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Eğitilmiş bir domuz su altındaki pleksiglas yoldan geçerek keçiyi kurtarmış gibi çekilmiş; NBC ve Today Show bile bunu gerçek sanmıştır.",
+    "explanation_en": "Nathan used an underwater plexiglass track for a trained pig to 'rescue' a goat, fooling NBC Nightly News and Today.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_045_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated gentle pond splashing followed by a cute pig oink and goat bleat."
+  },
+  {
+    "id": "show_045_q10",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 4. sezonun finali 'Finding Frances'ta Nathan'ın yaşlı Bill Heath'i eski aşkı Frances'i bulmaya götürürken ikilinin arasındaki o garip ama dokunaklı sessizliği simgeler; Errol Morris bu bölümü nasıl nitelemiştir?",
+    "question_en": "Academy Award-winning documentary filmmaker Errol Morris famously praised the Season 4 finale 'Finding Frances' using what phrase?",
+    "options_tr": [
+      "'Tam bir zaman kaybı'",
+      "'Akıl almaz derecede harika' ('Unfathomably great')",
+      "'En komik skeç'",
+      "'Sahte bir belgesel'"
+    ],
+    "options_en": [
+      "'A complete waste of time'",
+      "'Unfathomably great'",
+      "'The funniest sketch'",
+      "'A fake documentary'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bill Gates taklitçisi Bill Heath'in yıllar önceki aşkı Frances'i aradığı 84 dakikalık final, televizyon tarihinin en iyi finallerinden sayılır.",
+    "explanation_en": "Errol Morris tweeted that 'Finding Frances' was 'unfathomably great'—even joking he'd go to business school.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_045_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated quiet, melancholic highway piano notes over soft car road hum."
+  },
+  {
+    "id": "show_045_q11",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 1. bölümünde Nathan, üç farklı iş görüşmesine giderken kulaklıktan kimin söylediklerini kelimesi kelimesine tekrarlamayı dener (birinde kimin sözlerini tekrarlar)?",
+    "question_en": "In the series premiere, Nathan goes to three job interviews repeating someone else's words through an earpiece; who feeds him lines in the first interview?",
+    "options_tr": [
+      "Bir avukat",
+      "Annesi",
+      "7 yaşındaki küçük bir erkek çocuk",
+      "Bir papağan"
+    ],
+    "options_en": [
+      "A lawyer",
+      "His mother",
+      "A 7-year-old boy",
+      "A parrot"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Diğer iki görüşmede ise Nathan, kendisini sabote eden arkadaşı Jon'un sözlerini tekrarlar ve üçüncüsünde hiç konuşmayıp sözleri bir kaplumbağadan geçirir.",
+    "explanation_en": "In one interview Nathan repeats a 7-year-old boy word-for-word; in another, his friend deliberately sabotages him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q12",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda Nathan'ın bir benzin istasyonunda dükkan sahibine 'Büyükbabam her sabah 5 yaşındaki torununun çişini içerdi, korkunca içilir' hikayesini dinletip dükkan sahibinin de 'Evet, ben de torunumunkini içtim' demesi üzerine Nathan nasıl tepki verir?",
+    "question_en": "In the famous gas station rebate episode, how does Nathan react when the gas station owner genuinely agrees that drinking his grandson's pee helps when you're scared?",
+    "options_tr": [
+      "Kendisi de içer",
+      "Hemen kamerayı kapatır",
+      "Adamı kovar",
+      "Normalde hiç bozmayan Nathan şaşkınlıktan dona kalıp 'Ne? Kendi torununun çişini mi içtin?' diye gülmeye başlar"
+    ],
+    "options_en": [
+      "He drinks it too",
+      "He immediately turns off the camera",
+      "He kicks the owner out",
+      "Normally deadpan Nathan breaks character in shock, asking 'Wait... you drank your grandson's pee?'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hayran forumlarında dizinin en komik anı seçilen bu sahnede Nathan Fielder nadir anlardan birinde rolünden çıkarak şoke olur.",
+    "explanation_en": "One of the most viral moments in Nathan for You, the owner's earnest confession breaks Nathan's deadpan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q13",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Aynı benzin istasyonu bölümünde Nathan, müşterilere sadece bir kutuya 'indirim talebi' bırakmaları şartıyla ne kadarlık benzin indirimi vaat eder; ancak kutuyu nereye koyar?",
+    "question_en": "In that same episode, what absurd obstacle does Nathan create for customers trying to claim the $1.75/gallon gas rebate?",
+    "options_tr": [
+      "İndirim kutusunu dağın tepesine koyup müşterileri gece kampına ve bilmece çözmeye zorlar",
+      "Kutuyu okyanusa atar",
+      "Sadece 10 saniye açık bırakır",
+      "Kanada sınırına koyar"
+    ],
+    "options_en": [
+      "He puts the rebate drop-box atop a mountain, forcing customers into an overnight hike and riddles",
+      "He drops the box in the ocean",
+      "He opens it for 10 seconds",
+      "He puts it in Canada"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dağa tırmanan müşteriler, zirvede Nathan'ın kendilerine söylediği saçma sapan hikayeleri dinlemek zorunda kalır.",
+    "explanation_en": "Customers have to hike up a mountain and camp overnight just to drop their gas receipt in the rebate box.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q14",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonda bir elektronik mağazasının büyük zincirlerin 'Fiyat Eşitleme' (Price Match) politikasını istismar etmek için Nathan televizyonları sadece 1 dolara satar ama nasıl bir kural koyar?",
+    "question_en": "In Season 3, to exploit Best Buy's price-matching policy, Nathan advertises $1 TVs at a tiny electronics shop—but what absurd obstacle blocks buyers?",
+    "options_tr": [
+      "Mağazaya yüzerek gelmek zorundadırlar",
+      "Küçük bir kapıdan geçip canlı bir timsahın (alligator) yanından yürümek ve smokin giymek zorundadırlar",
+      "100 soruluk sınav çözmelidirler",
+      "Sadece gece 3'te satılır"
+    ],
+    "options_en": [
+      "They must swim to the store",
+      "Buyers must wear a tuxedo, squeeze through a tiny door, and walk past a live alligator",
+      "They must pass a 100-question exam",
+      "They are only sold at 3 AM"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Best Buy çalışanları bu ilanı görünce afallar; gerçek müşteriler ise timsahı görünce geri döner.",
+    "explanation_en": "Shoppers have to wear a tuxedo, crawl through a tiny door, and pass a live alligator to claim the $1 TV.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q15",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Nathan, bir pizzacıya '8 dakikada teslim edilmezse bedava' kampanyası yaptırıp teslimat gecikince müşterilere hangi boyutta 'bedava pizza' verir?",
+    "question_en": "In the premiere episode, when a pizzeria fails to deliver within 8 minutes, what tiny loophole does Nathan use for the 'free pizza'?",
+    "options_tr": [
+      "Fotoğrafını basıp verir",
+      "Sadece hamur kenarı",
+      "Bozuk para büyüklüğünde (1 inçlik) minicik bir pizza",
+      "Sadece bir dilim zeytin"
+    ],
+    "options_en": [
+      "A printed photo of a pizza",
+      "Just the crust",
+      "A tiny 1-inch mini pizza",
+      "A single olive"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Müşterilerden biri 'Eğer 8 dakikada gelmezse bu küçücük pizzayı mı yiyeceğim?' diyerek çılgına döner.",
+    "explanation_en": "Nathan delivers a coin-sized mini pizza, infuriating an unsuspecting customer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q16",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 8. bölümünde Nathan, bir kilitli kutunun içindeki 'utanç verici' şeyi önlemek için kendini hangi robotik düzeneğe bağlar (sonra şovda tekrar tekrar adı geçer)?",
+    "question_en": "In Season 1, what robotic contraption does Nathan strap himself into—threatening to expose himself to kids if he fails to escape in 90 seconds?",
+    "options_tr": [
+      "Zaman Bombası",
+      "Demir Bakire",
+      "Elektrikli Sandalye",
+      "Utanç Pençesi (The Claw of Shame)"
+    ],
+    "options_en": [
+      "The Time Bomb",
+      "The Iron Maiden",
+      "The Electric Chair",
+      "The Claw of Shame"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eğer Nathan 90 saniyede kelepçeden kurtulamazsa robot pençe pantolonunu indirecek ve önündeki çocukların önünde rezil olup suçlu sayılacaktır.",
+    "explanation_en": "If Nathan fails to escape in 90 seconds, 'The Claw of Shame' will pull down his pants in front of children and a police officer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q17",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda Nathan, yaşlı bir hediyelik eşya dükkanı müşterisinin kendisini sevmesi için Hollywood'da neye benzer sahte bir film çekip sonunda adamı kandırarak ikna etmeye çalışır?",
+    "question_en": "In Season 2's 'Souvenir Shop,' Nathan creates a fake film shoot with a Johnny Depp impersonator to boost sales; what absurd fake movie title do they shoot?",
+    "options_tr": [
+      "The Web",
+      "Dumb Pirates",
+      "Hollywood Scam",
+      "Gift Shop Hero"
+    ],
+    "options_en": [
+      "The Web",
+      "Dumb Pirates",
+      "Hollywood Scam",
+      "Gift Shop Hero"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hatta 'The Web' filminin galası için sahte bir festival düzenleyip dükkan müşterilerini kırmızı halıya çıkarır.",
+    "explanation_en": "Nathan stages a fake movie called 'The Web' with a Johnny Depp impersonator and even holds a fake premiere.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q18",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük smokin, minik kapı ve arkasındaki timsah, 3. sezonda Nathan'ın hangi büyük perakende devini köşeye sıkıştırmak için kurduğu '1 dolarlık televizyon' tuzağını simgeler?",
+    "question_en": "Which retail giant's price-matching policy did Nathan try to exploit with this tuxedo, tiny door, and live alligator setup?",
+    "options_tr": [
+      "Walmart",
+      "Best Buy",
+      "Target",
+      "Circuit City"
+    ],
+    "options_en": [
+      "Walmart",
+      "Best Buy",
+      "Target",
+      "Circuit City"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nathan'ın amacı, yerel bir mağazada 1 dolara TV satıp Best Buy'ı bu fiyatı eşitlemeye zorlamaktı.",
+    "explanation_en": "Nathan hoped Best Buy would be forced to price-match the $1 TVs—until Best Buy saw the alligator obstacle.",
+    "imageAsset": "assets/images/questions/show_045_q18.png",
+    "visualPrompt_en": "Tiny miniature wooden door in a store wall beside a formal black tuxedo on a mannequin and a green alligator tail peeking out, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q19",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dev bir balon demetiyle sandalyeye bağlanmış köpek ya da şişman biniciyi kurtarmak için atın üstüne bağlanan helyum balonları, Nathan'ın hangi işletmeye bulduğu çılgın çözümdür?",
+    "question_en": "In Season 3, for which business does Nathan attach giant helium balloons to customers to reduce weight?",
+    "options_tr": [
+      "Bir havayolu şirketi",
+      "Bir lunapark treni",
+      "Bir at biniciliği turu (Horseback Riding—ağır binicilerin ata ağır gelmemesi için)",
+      "Bir asansör tamircisi"
+    ],
+    "options_en": [
+      "An airline",
+      "A roller coaster",
+      "A horseback riding tour (to make heavy riders lighter for the horses)",
+      "An elevator company"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Aynı bölümde ('Horseback Riding/Man Zone') Nathan korkuluk/drone yerine helyum balonları ve erkekler için 'Man Zone' köşesi kurar.",
+    "explanation_en": "Nathan rigs helium balloons to lift heavy customers so they can ride horses without exceeding the weight limit.",
+    "imageAsset": "assets/images/questions/show_045_q19.png",
+    "visualPrompt_en": "Cluster of colorful giant helium weather balloons tied with harnesses above a leather horse saddle in a sunny corral, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q20",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Beni Tekrar Öp' (Kiss Me Again) yazılı film klaketi ve 100 yaşındaki yaşlı adam, 4. sezon finali 'Finding Frances'ta Bill Heath'in hangi hayalini canlandırır?",
+    "question_en": "In 'Finding Frances,' why does Nathan hire an actress to rehearse kissing Bill Heath in a diner?",
+    "options_tr": [
+      "Diner reklamı çekmek için",
+      "Ünlü bir film çekmek için",
+      "Bill'i oyunculuk okuluna sokmak için",
+      "Bill'in gençliğinde kaybettiği eski sevgilisi Frances'e kavuştuğunda nasıl davranacağını prova etmek için ('Tekrar et, seni seviyorum de')"
+    ],
+    "options_en": [
+      "To film a diner commercial",
+      "To shoot a Hollywood movie",
+      "To enroll Bill in acting school",
+      "To rehearse how Bill will talk to his long-lost love Frances—leading to the awkward 'Again' scene"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Nathan'ın aktrise sürekli 'Tekrar et... Hayır, daha içten söyle: Seni seviyorum' dedirttiği bu prova sahnesi hem çok garip hem de insanidir.",
+    "explanation_en": "Nathan repeatedly directs the actress to say 'I love you' to Bill 'Again,' blurring reality and performance.",
+    "imageAsset": "assets/images/questions/show_045_q20.png",
+    "visualPrompt_en": "Retro chrome-trimmed diner booth with two coffee cups and a small director's clapboard on the vinyl seat, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q21",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Nathan'ın 1. sezondan beri yanında çalıştırdığı ancak her seferinde sinirlenip patlayan özel dedektif Brian Wolfe'u simgeler; Wolfe, 'Nathan for You'da göründükten sonra gerçek hayatta ne elde etmiştir?",
+    "question_en": "After appearing as a grumpy private investigator on Nathan for You, what happened to Brian Wolfe in real life?",
+    "options_tr": [
+      "Investigation Discovery kanalında kendi reality dizisi 'Cry Wolfe'u aldı",
+      "Polislikten kovuldu",
+      "Nathan'ın menajeri oldu",
+      "Film yönetmeni oldu"
+    ],
+    "options_en": [
+      "He got his own reality TV series, 'Cry Wolfe,' on Investigation Discovery",
+      "He was fired from the police",
+      "He became Nathan's manager",
+      "He became a film director"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "2. sezonda Nathan, 1. sezonda çalıştığı güvenlik görevlisine de aynı şekilde kendi şovunu aldırmaya çalışır.",
+    "explanation_en": "Brian Wolfe landed his own reality series 'Cry Wolfe' after his fiery Season 1 appearance on Nathan for You.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_045_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated gruff, irritated older man scoffing at an absurd client request."
+  },
+  {
+    "id": "show_045_q22",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 4. sezonda Nathan'ın bir Uber sürücüsünü veya taksi şirketini kurtarmak için Uber'e karşı kurduğu 'Sleeper Cell' planını değil, otel odasındaki çocuklar için yaptığı ses geçirmez kutuyu simgeler; Nathan o kutuyu neden icat etmiştir?",
+    "question_en": "In Season 3 ('Hotel'), what bizarre invention does Nathan build in a hotel room so parents can have intimacy while their child is nearby?",
+    "options_tr": [
+      "Otel duvarını yıkan bir perde",
+      "Çocuğun hiçbir şey duymaması için ses geçirmez, ışıklı uzay mekiği temalı bir kutu (The Soundproof Box)",
+      "Kulaklıklı bebek arabası",
+      "Otomatik uyku robotu"
+    ],
+    "options_en": [
+      "A sound-blocking curtain",
+      "A soundproof, spaceship-themed box for the child to sit inside",
+      "Noise-canceling stroller",
+      "An automatic sleep robot"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hatta kutunun çalıştığını kanıtlamak için Nathan, içine bir çocuk koyup dışarıda yetişkin aktörlerle garip bir performans sahneler.",
+    "explanation_en": "Nathan builds a soundproof box so parents can be intimate in a hotel room, then tests it with hired actors.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_045_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated heavy padded door sealing shut into complete muffled silence."
+  },
+  {
+    "id": "show_045_q23",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonda Nathan'ın duman alarmını bir müzik enstrümanı olarak tescilletip gümrük vergisinden kaçırdığı 'The Banzai Predicament' grubunun tek şarkısının adı nedir?",
+    "question_en": "In Season 4 ('The Richards Tip'), what is the name of the band Nathan forms using a smoke detector as a musical instrument to dodge tariffs?",
+    "options_tr": [
+      "Smoke Alarm Symphony",
+      "The Deadpan Notes",
+      "The Banzai Predicament ('Orphaned Skies' şarkısıyla)",
+      "The Tariff Dodgers"
+    ],
+    "options_en": [
+      "Smoke Alarm Symphony",
+      "The Deadpan Notes",
+      "The Banzai Predicament (with the song 'Orphaned Skies')",
+      "The Tariff Dodgers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Grup, duman dedektörünün 'biip' sesini şarkının ritmine ekleyerek gerçekten iTunes'a ve canlı yayına çıkmayı başarır.",
+    "explanation_en": "Nathan's band The Banzai Predicament incorporates a smoke detector beep into 'Orphaned Skies' to classify it as a musical instrument.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q24",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda Nathan, bir antika dükkanını korumak için gece saatlerinde sarhoş müşterileri dükkana sokup kırdıkları her eşyayı ödetmek üzere hangi kuralı koyar?",
+    "question_en": "In Season 2 ('Antique Shop'), how does Nathan use the 'You break it, you buy it' rule to boost an antique shop's sales?",
+    "options_tr": [
+      "Eşyaları tavana asar",
+      "Dükkanın ışıklarını tamamen kapatır",
+      "Mağazaya patenle girme zorunluluğu koyar",
+      "Yan taraftaki bardan çıkan sarhoşlara bedava pizza dağıtıp daracık, kırılgan eşyalarla dolu mağazada sırt çantasıyla yürütür"
+    ],
+    "options_en": [
+      "He hangs antiques from the ceiling",
+      "He turns off all the lights",
+      "He makes shoppers wear roller skates",
+      "He lures drunk bar patrons with free pizza through a narrow maze of fragile antiques while wearing huge backpacks"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sarhoş bir adamın ('Shout out to J-Squad!') dev bir sırt çantasıyla antika vazoları devirmesi bölümün en meşhur anıdır.",
+    "explanation_en": "Nathan hands out free pizza next to a bar, forcing a drunk patron ('Shout out to J-Squad!') through a narrow antique maze.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q25",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonda Nathan, bir hamburger dükkanına 'Dünyanın En İyi Burgeri' reklamı yaptırıp tadını beğenmeyen herkese 100 dolar vereceğini söyler; peki kendisi beğenmeyenlere ne yapar?",
+    "question_en": "In Season 4, after Nathan promises $100 to anyone who doesn't think a restaurant's burger is the 'Best Burger in the World,' what awkward stunt does he pull when someone dislikes it?",
+    "options_tr": [
+      "Kameranın önünde ağlamaklı olup 'Benim en iyi arkadaşım mısın?' diye sorarak suçluluk duygusuyla 100 doları geri ister",
+      "Polis çağırır",
+      "Burgeri yeniden pişirtir",
+      "Müşteriyi dışarı kovar"
+    ],
+    "options_en": [
+      "He guilt-trips them face-to-face into refusing the $100 or admitting they were lying",
+      "He calls the police",
+      "He recooks the burger",
+      "He kicks them out"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüz yüze gelen müşterilerin çoğu Nathan'ın garip ısrarı karşısında utanıp parayı almaktan vazgeçer.",
+    "explanation_en": "Confronted by Nathan's intense deadpan stare, most customers feel too awkward to actually take the $100.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q26",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda ('The Anecdote') Nathan, Jimmy Kimmel Live! programına çıkmadan önce gerçekten anlatabileceği ilginç bir anısı olsun diye ne yapar?",
+    "question_en": "In Season 4's 'The Anecdote,' what elaborate scheme does Nathan execute just so he can tell a true, funny story on Jimmy Kimmel Live?",
+    "options_tr": [
+      "Sahte bir araba kazası yapar",
+      "Kendisine sahte bir düğün davetiyesi, kayıp bavul, yanlış takım elbise ve polis ceza tutanağı ayarlayıp gerçek hayatta adım adım uygular",
+      "Kimmel'ın stüdyosunu basar",
+      "Kendini kelepçeler"
+    ],
+    "options_en": [
+      "He stages a car crash",
+      "He meticulously stages every detail in real life—wrong luggage, borrowed oversized suit, fake wedding, and a real police ticket",
+      "He crashes Kimmel's studio",
+      "He handcuffs himself"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jimmy Kimmel hikayeyi dinledikten sonra Nathan ona her şeyin kanıtlarını sununca Kimmel bile şaşkına döner.",
+    "explanation_en": "Nathan engineers every bizarre beat of the anecdote in real life so he isn't lying when he tells it to Jimmy Kimmel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q27",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2023'te Paramount+ platformunun Almanya ve diğer bölgelerden Summit Ice / 'Horseback Riding' bölümünü kaldırmasına Nathan Fielder hangi sonraki dizisinde sert bir hicivle yanıt vermiştir?",
+    "question_en": "In 2025, how did Nathan Fielder respond in his HBO series 'The Rehearsal' (Season 2) to Paramount+ removing his Summit Ice episode?",
+    "options_tr": [
+      "Paramount'a dava açtı",
+      "Summit Ice'ı kapattı",
+      "Sahte bir Paramount yöneticisini Nazi tarzı bir savaş odasında canlandırarak sansürü tiye aldı",
+      "Bir daha televizyon yapmadı"
+    ],
+    "options_en": [
+      "He sued Paramount",
+      "He shut down Summit Ice",
+      "He staged a fictional Paramount executive in a Nazi-style war room to critique the censorship",
+      "He retired from television"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nathan'ın 'The Rehearsal' 2. sezon 2. bölümündeki bu tepkisi medyada geniş yankı uyandırdı.",
+    "explanation_en": "Fielder satirized Paramount+'s removal of the Summit Ice episode in Season 2 of The Rehearsal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q28",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Nathan for You'nun her 22 dakikalık bölümünü ortaya çıkarmak için ekibin yaklaşık kaç saatlik gerçek çekim (ham görüntü) yaptığı belirtilmiştir?",
+    "question_en": "Roughly how many hours of raw footage were typically shot to produce a single 22-minute episode of Nathan for You?",
+    "options_tr": [
+      "Yaklaşık 500 saat",
+      "Yaklaşık 10 saat",
+      "Yaklaşık 2 saat",
+      "Yaklaşık 90 saat"
+    ],
+    "options_en": [
+      "Roughly 500 hours",
+      "Roughly 10 hours",
+      "Roughly 2 hours",
+      "Roughly 90 hours"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İşletme çalışanlarının tepkileri gerçek olduğu için senaryo etkileşimlere göre sürekli yeniden yazılıyordu.",
+    "explanation_en": "Because employee reactions were genuine, each 22-minute episode required around 90 hours of footage.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q29",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük beyaz duman dedektörü, gitar ve bateri seti, Nathan'ın gümrük vergisinden kaçmak için kurduğu hangi grubu simgeler?",
+    "question_en": "Which band formed by Nathan to avoid shipping tariffs by classifying a smoke detector as a musical instrument is shown here?",
+    "options_tr": [
+      "The Banzai Predicament",
+      "The Movement",
+      "Dumb Starbucks",
+      "The Hunk"
+    ],
+    "options_en": [
+      "The Banzai Predicament",
+      "The Movement",
+      "Dumb Starbucks",
+      "The Hunk"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Grup, Shell şirketi için besteledikleri 'Orphaned Skies' şarkısında duman dedektörünü ritim enstrümanı olarak kullanır.",
+    "explanation_en": "The Banzai Predicament used a smoke detector's chirp as an instrument in their song 'Orphaned Skies.'",
+    "imageAsset": "assets/images/questions/show_045_q29.png",
+    "visualPrompt_en": "White ceiling smoke detector mounted on a microphone stand next to an electric guitar and drum snare in a garage, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q30",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki '2014' yılının 'The Hunk' adlı sahte flört şovu seti ve siyah perdeli oda, Nathan'ın kendi gerçek sosyal kaygısıyla yüzleşmek için çektiği hangi özel bölümü simgeler?",
+    "question_en": "In Season 2, what fake reality dating show does Nathan create for himself just to practice talking to women—and test if anyone likes him?",
+    "options_tr": [
+      "The Hero",
+      "The Hunk",
+      "Finding Frances",
+      "A Celebration"
+    ],
+    "options_en": [
+      "The Hero",
+      "The Hunk",
+      "Finding Frances",
+      "A Celebration"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nathan, 10 kadına kendisini beğendirmek için sahte bir reality şov düzenler ama tek bir kadından bile gerçek ilgi göremeyince içtenlikle sarsılır.",
+    "explanation_en": "Nathan stages a fake Bachelor-style show called 'The Hunk' to get female attention, only to confront his own awkwardness.",
+    "imageAsset": "assets/images/questions/show_045_q30.png",
+    "visualPrompt_en": "Red velvet single rose resting on a glossy black pedestal under reality-TV studio spotlights, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q31",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 3. sezonda ('The Hero') Nathan'ın hiç tanımadığı bir gencin (Corey) yerine geçip onun kılığına girerek yüksek germe ipi (tightrope) üzerinde yürüdüğü sahneyi simgeler; Nathan bunu neden yapar?",
+    "question_en": "In Season 3's 'The Hero,' why does Nathan spend weeks wearing a prosthetic disguise as a young man named Corey before walking a tightrope between buildings?",
+    "options_tr": [
+      "Para ödülü kazanmak için",
+      "Sirkte iş bulmak için",
+      "Corey'nin özgüvenini artırmak ve onu bir kahramana dönüştürmek için kendi hayatını riske atıp 'Corey' gibi davranarak",
+      "Eski sevgilisini etkilemek için"
+    ],
+    "options_en": [
+      "To win a cash prize",
+      "To get a job at a circus",
+      "To make Corey a local hero by performing a death-defying tightrope walk while disguised as him",
+      "To impress an ex-girlfriend"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nathan'ın gerçek Corey'ye bu deneyimi yaşatmak için aylarca ip yürüyüşü çalışması dizinin en absürt ve duygusal anlarındandır.",
+    "explanation_en": "Nathan trains for months to walk a high wire disguised as Corey so Corey can take credit and gain confidence.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_045_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated tense high-altitude wind whistling around taut steel cable."
+  },
+  {
+    "id": "show_045_q32",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 4. sezon finali 'Finding Frances'ta yaşlı Bill Heath'in (Bill Gates taklitçisi) Frances'i bulduktan sonra kapıda ona sorduğu ve reddedildiği son soruyu simgeler; Frances Bill'e ne der?",
+    "question_en": "At the climax of 'Finding Frances,' when Bill Heath finally calls his long-lost love Frances on the phone, what bittersweet answer does she give?",
+    "options_tr": [
+      "Bill'i hiç hatırlamaz",
+      "Hemen onunla kaçmaya karar verir",
+      "Telefonu yüzüne kapatır",
+      "Mutlu bir evliliği olduğunu söyler; Bill ise yine de eski sevgilisiyle konuşabildiği için huzur bulur"
+    ],
+    "options_en": [
+      "She doesn't remember him",
+      "She decides to run away with him",
+      "She hangs up immediately",
+      "She says she is happily married, yet Bill finds peace just hearing her voice again"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bill kapının dışında beklerken sadece telefonla konuşup vedalaşır; ardından Nathan ile arabaya dönerken duygusal anlar yaşanır.",
+    "explanation_en": "Frances tells Bill she has a happy marriage, giving Bill closure as he chooses not to disrupt her life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_045_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated gentle telephone ring followed by a warm, nostalgic female voice greeting."
+  },
+  {
+    "id": "show_045_q33",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Nathan Fielder, Nathan for You'yu yaratmadan önce Kanada'da hangi haber hicvi programında 'Nathan on Your Side' köşesini sunuyordu?",
+    "question_en": "Before creating Nathan for You, on which Canadian news satire series did Nathan Fielder host the recurring segment 'Nathan on Your Side'?",
+    "options_tr": [
+      "This Hour Has 22 Minutes",
+      "The Rick Mercer Report",
+      "Corner Gas",
+      "Kids in the Hall"
+    ],
+    "options_en": [
+      "This Hour Has 22 Minutes",
+      "The Rick Mercer Report",
+      "Corner Gas",
+      "Kids in the Hall"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Fielder, 2008–2009 yıllarında CBC'deki 'This Hour Has 22 Minutes' programında tüketici hakları savunucusu rolünü oynuyordu.",
+    "explanation_en": "Fielder played a deadpan consumer advocate on 'Nathan on Your Side' for CBC's This Hour Has 22 Minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q34",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Nathan Fielder, lisede Vancouver'daki doğaçlama (improv) komedi grubunda gelecekte çok ünlü olacak hangi aktör/komedyenle birlikte yer almıştır?",
+    "question_en": "With which future Hollywood comedy star did Nathan Fielder share a high school improv group in Vancouver?",
+    "options_tr": [
+      "Ryan Reynolds",
+      "Seth Rogen",
+      "Michael Cera",
+      "Will Arnett"
+    ],
+    "options_en": [
+      "Ryan Reynolds",
+      "Seth Rogen",
+      "Michael Cera",
+      "Will Arnett"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nathan Fielder ve Seth Rogen, Vancouver'da aynı lisede doğaçlama komedi grubundaydı.",
+    "explanation_en": "Nathan Fielder and Seth Rogen were both members of their Vancouver high school improv group.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q35",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Nathan for You, 2019'da 71. Writers Guild of America (WGA) Ödülleri'nde hangi kategoride ödül kazanmıştır?",
+    "question_en": "Which category did Nathan for You win at the 71st Writers Guild of America (WGA) Awards in 2019?",
+    "options_tr": [
+      "En İyi Animasyon",
+      "En İyi Drama Dizisi",
+      "En İyi Komedi/Varyete Skeç Dizisi (Comedy/Variety Sketch Series)",
+      "En İyi Yeni Dizi"
+    ],
+    "options_en": [
+      "Best Animated Series",
+      "Best Drama Series",
+      "Best Comedy/Variety Sketch Series",
+      "Best New Series"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizi 2017 ve 2018 adaylıklarının ardından 2019'da WGA En İyi Komedi/Varyete Skeç Dizisi ödülünü kazandı.",
+    "explanation_en": "Nathan for You won Best Comedy/Variety Sketch Series at the 2019 WGA Awards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q36",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Aralık 2018'de Amazon'un 'Bir kadın 18 ayda sadece Amazon Flex paketi dağıtarak 45 kilo verdi' haberini paylaşması üzerine Nathan Fielder kendi dizisindeki hangi fikriyle kıyaslayarak espri yapmıştır?",
+    "question_en": "In December 2018, when Amazon reported a woman lost 100 pounds delivering packages for Amazon Flex, to which Nathan for You scheme did Fielder compare it?",
+    "options_tr": [
+      "Ghost Realtor",
+      "Dumb Starbucks",
+      "Summit Ice",
+      "The Movement (Kutu taşıyarak zayıflama ve bedava nakliye işçiliği)"
+    ],
+    "options_en": [
+      "Ghost Realtor",
+      "Dumb Starbucks",
+      "Summit Ice",
+      "The Movement"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fielder, kendi icadı 'The Movement'ın yıllar sonra Amazon tarafından gerçeğe dönüştürüldüğünü söyleyerek şaka yaptı.",
+    "explanation_en": "Fielder joked that Amazon had proven his 'The Movement' workout-for-free-labor scheme was a genius idea.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q37",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "3. sezondaki 'The Movement' bölümünün yüzü ve kitabın sözde yazarı olan, hatta uydurma 'çocukluk arkadaşı Baboon' (maymunlar tarafından kaçırılan çocuk) hikayesini televizyonda anlatan vücut geliştirici kimdir?",
+    "question_en": "Who was the bodybuilder recruited by Nathan as the public face and 'author' of 'The Movement' in Season 3?",
+    "options_tr": [
+      "Jack Garbarino",
+      "Brian Wolfe",
+      "Bill Heath",
+      "Salomon Flores"
+    ],
+    "options_en": [
+      "Jack Garbarino",
+      "Brian Wolfe",
+      "Bill Heath",
+      "Salomon Flores"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jack Garbarino, gündüz kuşağı programlarında Steve Jobs ile çocukluk arkadaşı olduğu ve ormanda maymunlar tarafından kaçırılan 'Dende' adlı çocuğun hikayesini ciddiyetle anlatmıştır.",
+    "explanation_en": "Bodybuilder Jack Garbarino deadpanned absurd ghostwritten stories—including a jungle friend named Dende—on daytime TV.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q38",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Haunted House' (Hayaletli Ev) tabelası ve üzerinde duran şeytan/hayalet çıkarıcı eksorsizm mumları, 2. sezonda Nathan'ın bir emlakçıya (Sue Stanford) müşterileri ikna etmek için kazandırdığı hangi unvanı simgeler?",
+    "question_en": "In Season 2, what absurd certification does Nathan arrange for real estate agent Sue Stanford to attract buyers?",
+    "options_tr": [
+      "'Depreme Dayanıklı Ev' belgesi",
+      "'Hayaletlerden Arındırılmış Ev' (Ghost-Free / Certified Ghost Realtor) sertifikası",
+      "'Ünlülerin Yaşadığı Ev' sertifikası",
+      "'En Ucuz Ev' ödülü"
+    ],
+    "options_en": [
+      "Earthquake-Proof Certification",
+      "Certified 'Ghost-Free' Realtor",
+      "Celebrity Home Certification",
+      "Cheapest House Award"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İsviçreli hayalet çıkarıcı bir medyum tutan Nathan, emlakçının sattığı evlerin 'hayaletsiz' olduğunu resmiyete döker—ancak medyum evden çığlık atarak kaçar.",
+    "explanation_en": "Nathan hires an exorcist to certify Sue Stanford's listings as 'ghost-free,' only for the medium to claim a demon is choking her.",
+    "imageAsset": "assets/images/questions/show_045_q38.png",
+    "visualPrompt_en": "Suburban wooden real estate 'For Sale' post beside an ornate brass candlestick and a small crystal ball on a lawn, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_045_q39",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 4. sezonun finali 'Finding Frances'ta Nathan'ın çekim ekibinden uzaklaşıp gerçek bir escort olan Maci ile otel odasında otururken yaşadığı o savunmasız sahneyi simgeler; Maci ona ne sorar?",
+    "question_en": "In 'Finding Frances,' when escort Maci visits Nathan in his hotel room off the clock, what sharp question does she ask him about his feelings?",
+    "options_tr": [
+      "Bill Gates ile tanışıp tanışamayacağını",
+      "Parayı ne zaman ödeyeceğini",
+      "Kamera ve mikrofonlar olmadan onunla gerçekten zaman geçirmek isteyip istemediğini ('Beni neden buraya çağırdın?')",
+      "Programın ne zaman biteceğini"
+    ],
+    "options_en": [
+      "If she can meet Bill Gates",
+      "When he will pay her",
+      "Whether he genuinely wants to spend time with her without the cameras rolling",
+      "When the show will end"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nathan mikrofonu kapatıp kameraları dışarı çıkardıktan sonra ikili sessizce oturur ve dizi biterken izleyici 'gerçek' ile 'oyun' arasındaki sınırı sorgular.",
+    "explanation_en": "Maci challenges Nathan on whether he's still performing or genuinely connecting, leading to an unguarded moment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_045_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated soft hotel room door latch click and quiet late-night room silence."
+  },
+  {
+    "id": "show_045_q40",
+    "showId": "show_045",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonda Nathan'ın bir oto yıkamacıya daha fazla müşteri çekmek için kuşların arabaların üstüne pislemesini sağlayacak hangi tuhaf planı kurduğunu simgeler?",
+    "question_en": "In Season 1, how does Nathan try to drum up business for a struggling car wash?",
+    "options_tr": [
+      "Arabaları gizlice tozlayarak",
+      "Yoldaki çukurlara çamur dökerek",
+      "Çocuklara su tabancası vererek",
+      "Kuşları çekmek için ağaçlara yem koyup park halindeki arabaların üstüne dışkılamalarını sağlayarak"
+    ],
+    "options_en": [
+      "By dusting cars at night",
+      "By pouring mud in potholes",
+      "By giving kids water guns",
+      "By feeding birds above parked cars so they poop on them and drivers need a wash"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Nathan, park halindeki arabalara kuşların pislemesini sağlayarak hemen yanındaki oto yıkamaya müşteri yönlendirmeye çalışır.",
+    "explanation_en": "Nathan hangs bird feeders over parking spots to dirty cars right next to the car wash.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_045_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated flock of chirping pigeons fluttering followed by a soft splat on metal."
+  }
+]

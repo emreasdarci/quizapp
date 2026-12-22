@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_017_q01",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Interstellar (2014) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Interstellar (2014)?",
+    "options_tr": [
+      "Christopher Nolan",
+      "Ridley Scott",
+      "Denis Villeneuve",
+      "Alfonso Cuarón"
+    ],
+    "options_en": [
+      "Christopher Nolan",
+      "Ridley Scott",
+      "Denis Villeneuve",
+      "Alfonso Cuarón"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Interstellar, Christopher Nolan tarafından yönetilmiştir.",
+    "explanation_en": "Interstellar was directed by Christopher Nolan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q02",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde eski NASA pilotu Joseph Cooper karakterini kim canlandırmıştır?",
+    "question_en": "Who portrayed former NASA pilot Joseph Cooper in Interstellar?",
+    "options_tr": [
+      "Matt Damon",
+      "Matthew McConaughey",
+      "Christian Bale",
+      "Casey Affleck"
+    ],
+    "options_en": [
+      "Matt Damon",
+      "Matthew McConaughey",
+      "Christian Bale",
+      "Casey Affleck"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cooper rolünü Matthew McConaughey canlandırmıştır.",
+    "explanation_en": "Matthew McConaughey played Joseph Cooper.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q03",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dr. Amelia Brand karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actress portrayed Dr. Amelia Brand?",
+    "options_tr": [
+      "Anne Hathaway",
+      "Jessica Chastain",
+      "Ellen Burstyn",
+      "Mackenzie Foy"
+    ],
+    "options_en": [
+      "Anne Hathaway",
+      "Jessica Chastain",
+      "Ellen Burstyn",
+      "Mackenzie Foy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dr. Amelia Brand'i Anne Hathaway oynamıştır.",
+    "explanation_en": "Anne Hathaway played Dr. Amelia Brand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q04",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Cooper'ın kızı Murphy (Murph) Cooper'ın yetişkin halini kim canlandırmıştır?",
+    "question_en": "Who played the adult version of Cooper's daughter, Murph?",
+    "options_tr": [
+      "Ellen Burstyn",
+      "Anne Hathaway",
+      "Amy Adams",
+      "Jessica Chastain"
+    ],
+    "options_en": [
+      "Ellen Burstyn",
+      "Anne Hathaway",
+      "Amy Adams",
+      "Jessica Chastain"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yetişkin Murph karakterini Jessica Chastain canlandırmıştır.",
+    "explanation_en": "Jessica Chastain played adult Murph.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q05",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin kara delik ve solucan deliği fiziği için bilimsel danışmanlığını üstlenen Nobel ödüllü fizikçi kimdir?",
+    "question_en": "Which physicist served as scientific consultant for Interstellar's black hole and wormhole physics?",
+    "options_tr": [
+      "Neil deGrasse Tyson",
+      "Stephen Hawking",
+      "Carl Sagan",
+      "Kip Thorne"
+    ],
+    "options_en": [
+      "Neil deGrasse Tyson",
+      "Stephen Hawking",
+      "Carl Sagan",
+      "Kip Thorne"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fizikçi Kip Thorne filmin bilimsel danışmanlığını ve yürütücü yapımcılığını üstlenmiştir.",
+    "explanation_en": "Physicist Kip Thorne served as scientific consultant.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q06",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Interstellar'ın unutulmaz org ağırlıklı müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the acclaimed organ-driven score for Interstellar?",
+    "options_tr": [
+      "Ludwig Göransson",
+      "Hans Zimmer",
+      "Howard Shore",
+      "John Williams"
+    ],
+    "options_en": [
+      "Ludwig Göransson",
+      "Hans Zimmer",
+      "Howard Shore",
+      "John Williams"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin müzikleri Hans Zimmer tarafından bestelenmiştir.",
+    "explanation_en": "The score was composed by Hans Zimmer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q07",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Miller gezegeninde geçen 1 saat, Dünya'da yaklaşık kaç yıla denk gelmektedir?",
+    "question_en": "One hour on Miller's planet equals roughly how many years on Earth?",
+    "options_tr": [
+      "1 yıl",
+      "7 yıl",
+      "23 yıl",
+      "50 yıl"
+    ],
+    "options_en": [
+      "1 year",
+      "7 years",
+      "23 years",
+      "50 years"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gargantua kara deliğinin kütleçekimsel zaman genişlemesi nedeniyle Miller gezegeninde 1 saat Dünya'da 7 yıla eşittir.",
+    "explanation_en": "Due to time dilation near Gargantua, one hour on Miller's planet equals seven years on Earth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q08",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ekip Miller gezegeninden gemiye döndüğünde Dünya'dan biriken kaç yıllık video mesajını izler ve bu sahne meme haline gelmiştir?",
+    "question_en": "Upon returning from Miller's planet, how many years of video messages does Cooper watch in the viral crying scene?",
+    "options_tr": [
+      "7 yıl",
+      "23 yıl",
+      "10 yıl",
+      "40 yıl"
+    ],
+    "options_en": [
+      "7 years",
+      "23 years",
+      "10 years",
+      "40 years"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cooper 23 yıllık video mesajlarını izlerken gözyaşlarına boğulur; bu sahne 'Matthew McConaughey Crying' meme'ine dönüşmüştür.",
+    "explanation_en": "Cooper watches 23 years of messages, creating the viral 'Matthew McConaughey Crying' meme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q09",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ekşi Şeyler analizine göre Miller gezegeni sahnesinin arka plan müziğindeki 1,25 saniyelik tik-tak sesinin anlamı nedir?",
+    "question_en": "According to Ekşi Şeyler, what does each 1.25-second ticking sound in the Miller's planet soundtrack represent?",
+    "options_tr": [
+      "Dünya'da geçen 1 tam günü",
+      "Geminin yakıt kaybını",
+      "Gargantua'nın dönüş hızını",
+      "Dalgaların yüksekliğini"
+    ],
+    "options_en": [
+      "One full day passing on Earth",
+      "Ship fuel loss",
+      "Gargantua's spin rate",
+      "Wave height"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Müzikteki her bir tik sesi, Dünya'da geçen bir günü simgelemektedir.",
+    "explanation_en": "Each tick in the score represents one full day passing on Earth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q10",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Cooper'ın evden ayrılırken küçük kızı Murph'ün arkasından haykırdığı en meşhur repliklerden biri hangisidir?",
+    "question_en": "Which heartbreaking line does young Murph shout or Cooper recall in Onedio's list?",
+    "options_tr": [
+      "Gitmeme izin verme Murph! (Don't let me leave, Murph!)",
+      "Beni unutma!",
+      "Yıldızlara bak",
+      "Geri döneceğim"
+    ],
+    "options_en": [
+      "Don't let me leave, Murph!",
+      "Don't forget me!",
+      "Look at the stars",
+      "I'll be back"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tesseract içindeki Cooper geçmişteki anı görerek 'Gitmeme izin verme Murph!' diye haykırır.",
+    "explanation_en": "Cooper cries out 'Don't let me leave, Murph!' inside the tesseract.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q11",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmdeki dev kara deliğin adı nedir?",
+    "question_en": "What is the name of the supermassive black hole in Interstellar?",
+    "options_tr": [
+      "Cygnus X-1",
+      "Sagittarius A*",
+      "Chronos",
+      "Gargantua"
+    ],
+    "options_en": [
+      "Cygnus X-1",
+      "Sagittarius A*",
+      "Chronos",
+      "Gargantua"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sistemin merkezindeki devasa kara deliğin adı Gargantua'dır.",
+    "explanation_en": "The supermassive black hole is named Gargantua.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q12",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Cooper'ın uzay gemisindeki dikdörtgen prizma şeklindeki esprili robotunun adı nedir?",
+    "question_en": "What is the name of the witty, rectangular monolith-shaped robot accompanying Cooper?",
+    "options_tr": [
+      "TARS",
+      "R2-D2",
+      "HAL 9000",
+      "WALL-E"
+    ],
+    "options_en": [
+      "TARS",
+      "R2-D2",
+      "HAL 9000",
+      "WALL-E"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ekibin ana robotlarından biri TARS'tır (diğeri CASE).",
+    "explanation_en": "The primary robot is TARS (alongside CASE).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q13",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Interstellar'ın çekimlerinde Christopher Nolan özellikle hangi film formatını kullanmıştır?",
+    "question_en": "Which high-resolution film format did Christopher Nolan prominently use to shoot Interstellar?",
+    "options_tr": [
+      "16mm siyah-beyaz",
+      "35mm anamorfik sadece",
+      "IMAX 70mm",
+      "8mm"
+    ],
+    "options_en": [
+      "16mm black-and-white",
+      "35mm anamorphic only",
+      "IMAX 70mm",
+      "8mm"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, geniş ölçekli IMAX 70mm kameralarla çekilmiştir.",
+    "explanation_en": "Interstellar was shot prominently using IMAX 70mm film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q14",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Cooper'ın gizli NASA tesisinde tekrar karşılaştığı eski profesörü John Brand'i kim canlandırmıştır?",
+    "question_en": "Who played Professor John Brand in Interstellar?",
+    "options_tr": [
+      "John Lithgow",
+      "Topher Grace",
+      "Matt Damon",
+      "Michael Caine"
+    ],
+    "options_en": [
+      "John Lithgow",
+      "Topher Grace",
+      "Matt Damon",
+      "Michael Caine"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Profesör Brand rolünü Michael Caine canlandırmıştır.",
+    "explanation_en": "Michael Caine portrayed Professor John Brand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q15",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Profesör Brand'in film boyunca sıkça tekrarladığı Dylan Thomas şiiri hangi dizeyle başlar?",
+    "question_en": "Which famous Dylan Thomas poem line does Professor Brand repeatedly recite?",
+    "options_tr": [
+      "Hope is the thing with feathers",
+      "Do not go gentle into that good night",
+      "Two roads diverged in a yellow wood",
+      "The woods are lovely, dark and deep"
+    ],
+    "options_en": [
+      "Hope is the thing with feathers",
+      "Do not go gentle into that good night",
+      "Two roads diverged in a yellow wood",
+      "The woods are lovely, dark and deep"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Profesör Brand, 'Do not go gentle into that good night' şiirini tekrarlar.",
+    "explanation_en": "Professor Brand recites Dylan Thomas's 'Do not go gentle into that good night.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q16",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Murph'ün odasındaki kitaplıkta kitapları düşüren gizemli 'hayalet'in aslında kim olduğu ortaya çıkar?",
+    "question_en": "Who does the mysterious 'ghost' knocking books off Murph's shelf turn out to be?",
+    "options_tr": [
+      "Murph'ün kendi hayali",
+      "Gelecekten beş boyutlu Tesseract içinden iletişim kuran Cooper",
+      "Profesör Brand",
+      "Dr. Mann"
+    ],
+    "options_en": [
+      "Murph's imagination",
+      "Cooper communicating from inside the five-dimensional tesseract",
+      "Professor Brand",
+      "Dr. Mann"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cooper kara deliğe düştükten sonra Tesseract aracılığıyla yerçekimi dalgalarıyla Murph'e mesaj gönderir.",
+    "explanation_en": "Cooper is the ghost, sending gravitational signals through the tesseract.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q17",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cooper, Tesseract içinden yetişkin Murph'ün Dünya'yı kurtaracak denklemi çözmesi için kuantum verilerini hangi nesne üzerinden aktarır?",
+    "question_en": "Through which object does Cooper transmit the quantum data to adult Murph?",
+    "options_tr": [
+      "Bir pusula",
+      "Murph'e ayrılırken bıraktığı kol saatinin saniye ibresi",
+      "Bir dizüstü bilgisayar",
+      "Bir radyo vericisi"
+    ],
+    "options_en": [
+      "A compass",
+      "The second hand of the wristwatch he gave Murph",
+      "A laptop",
+      "A radio transmitter"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cooper, saat ibresine Mors alfabesiyle kuantum verilerini kodlar.",
+    "explanation_en": "Cooper encodes the quantum data into the second hand of Murph's wristwatch using Morse code.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q18",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ekibin keşif yaptığı üç potansiyel gezegenin adları (Lazarus görevindeki astronotların soyadları) nelerdir?",
+    "question_en": "What are the names of the three potentially habitable planets explored after passing through the wormhole?",
+    "options_tr": [
+      "TARS, CASE ve KIPP",
+      "Miller, Mann ve Edmunds",
+      "Gargantua, Pantagruel ve Kepler",
+      "Miller, Brand ve Cooper"
+    ],
+    "options_en": [
+      "TARS, CASE, and KIPP",
+      "Miller, Mann, and Edmunds",
+      "Gargantua, Pantagruel, and Kepler",
+      "Miller, Brand, and Cooper"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Üç gezegen öncü astronotlar Miller, Mann ve Edmunds'ın adlarını taşır.",
+    "explanation_en": "The three planets are Miller, Mann, and Edmunds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q19",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Buzlu gezegende sahte veriler göndererek ekibi tuzağa düşüren ve Cooper'ı öldürmeye çalışan Dr. Mann'i kim canlandırmıştır?",
+    "question_en": "Which actor played the treacherous Dr. Mann on the icy planet?",
+    "options_tr": [
+      "Timothée Chalamet",
+      "Matt Damon",
+      "Topher Grace",
+      "Casey Affleck"
+    ],
+    "options_en": [
+      "Timothée Chalamet",
+      "Matt Damon",
+      "Topher Grace",
+      "Casey Affleck"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dr. Mann rolünü Matt Damon oynamıştır.",
+    "explanation_en": "Matt Damon portrayed Dr. Mann.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q20",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cooper'ın genç oğlu Tom Cooper'ı hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor played the young version of Cooper's son, Tom?",
+    "options_tr": [
+      "Lucas Hedges",
+      "Casey Affleck",
+      "Tom Holland",
+      "Timothée Chalamet"
+    ],
+    "options_en": [
+      "Lucas Hedges",
+      "Casey Affleck",
+      "Tom Holland",
+      "Timothée Chalamet"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Genç Tom'u Timothée Chalamet, yetişkin Tom'u ise Casey Affleck oynamıştır.",
+    "explanation_en": "Timothée Chalamet played young Tom (with Casey Affleck as adult Tom).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q21",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Murph'ün yaşlı halini (film sonunda Cooper İstasyonu'nda gördüğümüz) kim canlandırmıştır?",
+    "question_en": "Who played the elderly Murph at the end of Interstellar?",
+    "options_tr": [
+      "Judi Dench",
+      "Vanessa Redgrave",
+      "Meryl Streep",
+      "Ellen Burstyn"
+    ],
+    "options_en": [
+      "Judi Dench",
+      "Vanessa Redgrave",
+      "Meryl Streep",
+      "Ellen Burstyn"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yaşlı Murph karakterini Ellen Burstyn canlandırmıştır.",
+    "explanation_en": "Ellen Burstyn played elderly Murph.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q22",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Murph'ün çocukluğunu oynayan oyuncu kimdir?",
+    "question_en": "Who played young Murph in Interstellar?",
+    "options_tr": [
+      "Chloe Grace Moretz",
+      "Elle Fanning",
+      "Millie Bobby Brown",
+      "Mackenzie Foy"
+    ],
+    "options_en": [
+      "Chloe Grace Moretz",
+      "Elle Fanning",
+      "Millie Bobby Brown",
+      "Mackenzie Foy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çocuk Murph'ü Mackenzie Foy canlandırmıştır.",
+    "explanation_en": "Mackenzie Foy portrayed young Murph.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q23",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cooper'ın kayınpederi Donald'ı kim oynamıştır?",
+    "question_en": "Who played Cooper's father-in-law, Donald?",
+    "options_tr": [
+      "Michael Caine",
+      "Robert Forster",
+      "Martin Landau",
+      "John Lithgow"
+    ],
+    "options_en": [
+      "Michael Caine",
+      "Robert Forster",
+      "Martin Landau",
+      "John Lithgow"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Donald karakterini John Lithgow canlandırmıştır.",
+    "explanation_en": "John Lithgow played Donald.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q24",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Interstellar'da TARS'ın ayarlanabilir kişilik özelliklerinden 'mizah' (humor) ayarı başlangıçta yüzde kaçtır?",
+    "question_en": "What is TARS's initial humor setting in Interstellar?",
+    "options_tr": [
+      "%75",
+      "%50",
+      "%100",
+      "%25"
+    ],
+    "options_en": [
+      "75%",
+      "50%",
+      "100%",
+      "25%"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "TARS mizah ayarının %75 olduğunu söyler, Cooper bunu önce %75'ten aşağı çekmeyi konuşur (hatta dürüstlük %90'dır).",
+    "explanation_en": "TARS states his humor setting is at 75%.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q25",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Endurance gemisinin solucan deliğine girmeden önce yörüngesinde dolaştığı Güneş Sistemi gezegeni hangisidir?",
+    "question_en": "Near which Solar System planet is the wormhole located in Interstellar?",
+    "options_tr": [
+      "Satürn",
+      "Mars",
+      "Neptün",
+      "Jüpiter"
+    ],
+    "options_en": [
+      "Saturn",
+      "Mars",
+      "Neptune",
+      "Jupiter"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Solucan deliği Satürn'ün yörüngesi yakınında ortaya çıkmıştır.",
+    "explanation_en": "The wormhole appears near Saturn.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q26",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cooper'ın 'Eskiden gökyüzüne bakardık ve yıldızların arasındaki yerimizi merak ederdik; şimdi ise...' şeklinde devam eden sözü neyi eleştirir?",
+    "question_en": "In Cooper's quote 'We used to look up at the sky and wonder at our place in the stars...', what does he say humanity now does?",
+    "options_tr": [
+      "Artık gökyüzünden korkuyoruz",
+      "Artık sadece telefonlara bakıyoruz",
+      "Artık sadece savaşları düşünüyoruz",
+      "Şimdi ise aşağıya bakıp topraktaki yerimiz için endişeleniyoruz"
+    ],
+    "options_en": [
+      "Now we fear the sky",
+      "Now we only look at screens",
+      "Now we only think of wars",
+      "Now we just look down and worry about our place in the dirt"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cooper, kıtlık ve toz fırtınaları yüzünden insanlığın 'aşağıya bakıp topraktaki yeri için endişelendiğini' söyler.",
+    "explanation_en": "Cooper says humanity now looks down and worries about its place in the dirt.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q27",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Miller gezegeninde astronot Doyle'un ölümüne neden olan doğa olayı nedir?",
+    "question_en": "What natural hazard on Miller's planet kills Doyle?",
+    "options_tr": [
+      "Volkanik patlama",
+      "Buz çığı",
+      "Dağ büyüklüğündeki dev gelgit dalgası",
+      "Asit fırtınası"
+    ],
+    "options_en": [
+      "A volcanic eruption",
+      "An ice avalanche",
+      "A mountain-sized tidal wave",
+      "An acid storm"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kara delik çekiminin yarattığı devasa dalga Doyle'u yutar.",
+    "explanation_en": "A massive mountain-like tidal wave kills Doyle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q28",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ekşi Şeyler'e göre Miller gezegeninde dalgaların yaklaşık her saat başı gelmesinin fiziksel açıklaması nedir?",
+    "question_en": "According to Ekşi Şeyler's breakdown, why do the giant waves hit Miller's planet roughly every hour?",
+    "options_tr": [
+      "Atmosfer basıncının sıfır olması",
+      "Gezegenin içindeki yanardağlar",
+      "İki uydunun çarpışması",
+      "Gezegenin kara deliğe çok yakın olması nedeniyle oluşan devasa gelgit çekimi ve yavaşlayan zaman"
+    ],
+    "options_en": [
+      "Zero atmospheric pressure",
+      "Undersea volcanoes",
+      "Colliding moons",
+      "Extreme tidal forces from orbiting close to Gargantua combined with time dilation"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gargantua'nın devasa kütleçekimi gezegendeki suyu kabarık dalgalar halinde çekerken zaman genişlemesi bu döngüyü saat başı gibi hissettirir.",
+    "explanation_en": "Gargantua's immense gravity pulls the shallow ocean into giant tidal waves.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q29",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Interstellar 87. Akademi Ödülleri'nde hangi dalda Oscar kazanmıştır?",
+    "question_en": "In which category did Interstellar win an Academy Award?",
+    "options_tr": [
+      "En İyi Görsel Efekt",
+      "En İyi Özgün Müzik",
+      "En İyi Yapım Tasarımı",
+      "En İyi Ses Kurgusu"
+    ],
+    "options_en": [
+      "Best Visual Effects",
+      "Best Original Score",
+      "Best Production Design",
+      "Best Sound Editing"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Interstellar En İyi Görsel Efekt Oscar'ını kazanmıştır.",
+    "explanation_en": "Interstellar won the Oscar for Best Visual Effects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q30",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Endurance gemisindeki dönen halka modülüne Dr. Mann'in hasarlı kenetlenmesi sonrası Cooper'ın yaptığı nefes kesici manevranın adı/türü nedir?",
+    "question_en": "After Dr. Mann damages the Endurance's airlock, what daring maneuver does Cooper perform with the Lander?",
+    "options_tr": [
+      "Lazerle kesme",
+      "Acil paraşüt inişi",
+      "Kara delikten geri çekilme",
+      "Dönen istasyonla aynı hızda dönerek kenetlenme (Spin docking)"
+    ],
+    "options_en": [
+      "Laser cutting",
+      "Parachute landing",
+      "Reversing out of the black hole",
+      "Spinning the Lander to match the Endurance's rotation and dock"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cooper 'Imkansız değil, gerekli' diyerek hızla dönen Endurance ile aynı açısal hızda dönüp kenetlenir.",
+    "explanation_en": "Cooper spins the Lander to match the Endurance's rapid rotation and dock.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q31",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Interstellar'ın açılış sahnesindeki yaşlı röportaj görüntüleri gerçekte hangi belgeselden (Ken Burns yapımı) alınmıştır?",
+    "question_en": "From which real Ken Burns documentary were some of the elderly Dust Bowl interviews at the start of Interstellar adapted/inspired?",
+    "options_tr": [
+      "The Dust Bowl",
+      "Cosmos",
+      "Baseball",
+      "The Civil War"
+    ],
+    "options_en": [
+      "The Dust Bowl",
+      "Cosmos",
+      "Baseball",
+      "The Civil War"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Açılıştaki yaşlı çiftçilerin röportajları Ken Burns'ün The Dust Bowl belgeseli tarzında/gerçek röportajlardan ilhamla kurgulanmıştır.",
+    "explanation_en": "The opening elderly interviews evoke Ken Burns's 'The Dust Bowl.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q32",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cooper'ın 'Plan A' ve 'Plan B' arasındaki acı gerçeği öğrendiği an Profesör Brand ölüm döşeğinde ne itiraf eder?",
+    "question_en": "What devastating truth does Professor Brand confess on his deathbed regarding Plan A?",
+    "options_tr": [
+      "Solucan deliğinin kapanacağını",
+      "Plan A'nın denklemini aslında yıllar önce çözdüğünü ama Dünya'daki insanları kurtarmanın imkansız olduğunu bildiğini",
+      "Plan B'deki embriyoların bozulduğunu",
+      "NASA'nın başka bir gezegen bulduğunu"
+    ],
+    "options_en": [
+      "That the wormhole was closing",
+      "That he had solved the equation years ago and knew Plan A could not save Earth without quantum data from a black hole",
+      "That Plan B's embryos failed",
+      "That NASA found another planet"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Profesör Brand, Plan A'nın sadece insanları umutla çalışmaya ikna etmek için bir aldatmaca olduğunu ve asıl amacın Plan B olduğunu itiraf eder.",
+    "explanation_en": "Brand confesses Plan A was unsolvable without black hole singularity data, making Plan B the real goal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q33",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Murph'ün okulundaki müdür ve öğretmenler Cooper'ı neden çağırır?",
+    "question_en": "Why is Cooper called into Murph's school early in the film?",
+    "options_tr": [
+      "Mısır tarlasını yakması yüzünden",
+      "Murph'ün okula geç kalması yüzünden",
+      "Murph'ün Ay'a gidişi anlatan ders kitabının 'sahte olmadığını' savunup kavga etmesi yüzünden",
+      "Matematik sınavından kalması yüzünden"
+    ],
+    "options_en": [
+      "For burning a cornfield",
+      "For Murph being tardy",
+      "Because Murph got into a fight over Apollo moon landing textbooks claiming it was not faked",
+      "For failing math"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Okuldaki revize edilmiş kitaplar Apollo inişlerinin Sovyetleri iflas ettirmek için uydurulduğunu yazmaktadır.",
+    "explanation_en": "Revised textbooks claim the Apollo landings were faked, sparking Murph's confrontation.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q34",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cooper'ın 'Bunu yapmamızın tek yolu geride bir şey bırakmak' diyerek kendini feda edip Gargantua'ya düşme kararını verdiği cümle Newton'ın hangi yasasına dayanır?",
+    "question_en": "Which law of physics does Cooper cite when detaching his Ranger to drop into Gargantua so Brand can reach Edmunds' planet?",
+    "options_tr": [
+      "Ohm Yasası",
+      "Termodinamiğin İkinci Yasası",
+      "Newton'ın Üçüncü Yasası (Etki-Tepki)",
+      "Kepler'in Birinci Yasası"
+    ],
+    "options_en": [
+      "Ohm's Law",
+      "Second Law of Thermodynamics",
+      "Newton's Third Law",
+      "Kepler's First Law"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cooper 'Newton'ın üçüncü yasası: İleri gitmenin tek yolu geride bir şey bırakmaktır' der.",
+    "explanation_en": "Cooper cites Newton's Third Law: 'The only way humans have ever figured out of getting somewhere is to leave something behind.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q35",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cooper ve Brand'in Edmunds gezegenine doğru giderken zamanı kaybetmelerine neden olan kritik manevranın adı nedir?",
+    "question_en": "What orbital maneuver around Gargantua costs Cooper and Brand 51 more Earth years?",
+    "options_tr": [
+      "Işık hızı sıçraması",
+      "Hohmann transferi",
+      "Atmosferik frenleme",
+      "Kütleçekim sapanı (Gravitational slingshot)"
+    ],
+    "options_en": [
+      "A light-speed jump",
+      "A Hohmann transfer",
+      "Aerobraking",
+      "A gravitational slingshot"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gargantua etrafında yaptıkları sapan manevrası Dünya zamanıyla 51 yıla mal olur.",
+    "explanation_en": "The gravitational slingshot around Gargantua costs them 51 Earth years.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q36",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Miller gezegeninde gemiden inip suyun sığ olduğunu gördüklerinde uzakta 'dağ' sandıkları şeyin aslında ne olduğunu fark ederler?",
+    "question_en": "On Miller's planet, what do the astronauts initially mistake for distant mountains?",
+    "options_tr": [
+      "Buzullar",
+      "Devasa gelgit dalgaları",
+      "Bulut kümeleri",
+      "Uzaylı yapıları"
+    ],
+    "options_en": [
+      "Glaciers",
+      "Giant tidal waves",
+      "Cloud formations",
+      "Alien structures"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Brand ve Doyle dağ sandıkları şeyin kendilerine yaklaşan dev bir dalga olduğunu anlarlar.",
+    "explanation_en": "They realize the 'mountains' are actually approaching giant tidal waves.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q37",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cooper ve diğer astronotların bulunduğu gizli NASA tesisi eski ne tür bir kurumun tabelası veya haritasıyla gizlenmiştir?",
+    "question_en": "Where is the secret NASA facility located when Cooper and Murph find it via binary coordinates?",
+    "options_tr": [
+      "Kuzey Amerika Hava Savunma Komutanlığı (NORAD) benzeri yeraltı tesisi / Çöl ortasında gizli bir tesis",
+      "Bir alışveriş merkezi altı",
+      "Eski bir metro istasyonu",
+      "Bir denizaltı üssü"
+    ],
+    "options_en": [
+      "A hidden underground facility in the dust-stricken plains",
+      "Under a shopping mall",
+      "An old subway station",
+      "A submarine base"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İkili koordinatlar Cooper ve Murph'ü gizli yeraltı NASA üssüne götürür.",
+    "explanation_en": "The binary coordinates lead them to the secret underground NASA facility.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q38",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Murph adını hangi ünlü yasadan/ifadeden almaktadır?",
+    "question_en": "After what famous adage is Cooper's daughter Murphy named?",
+    "options_tr": [
+      "Boyle Kanunu",
+      "Murphy'nin Altın Kuralı",
+      "Murphy Kanunu (Olabilme ihtimali olan her şey olur)",
+      "Moore Yasası"
+    ],
+    "options_en": [
+      "Boyle's Law",
+      "Murphy's Golden Rule",
+      "Murphy's Law ('Whatever can happen, will happen')",
+      "Moore's Law"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cooper, Murphy Kanunu'nun kötü bir şey olmadığını, 'olabilecek her şeyin olacağı' anlamına geldiğini söyler.",
+    "explanation_en": "Cooper explains Murphy's Law doesn't mean something bad will happen, just 'whatever can happen, will happen.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q39",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dr. Mann'in gezegeninde uyandırılmadan önce kendi kendine patlayan robotun adı nedir?",
+    "question_en": "What is the name of Dr. Mann's decommissioned robot that explodes when tampered with?",
+    "options_tr": [
+      "PLEX",
+      "KIPP",
+      "TARS",
+      "CASE"
+    ],
+    "options_en": [
+      "PLEX",
+      "KIPP",
+      "TARS",
+      "CASE"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dr. Mann, gezegenin verilerinin sahte olduğu anlaşılmasın diye KIPP robotuna tuzak kurmuştur.",
+    "explanation_en": "Dr. Mann rigged his robot, KIPP, to explode and hide the falsified data.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q40",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Interstellar'da Murph'ün odasına karla karışık ince tozun sızdığı ve kitapların düştüğü olayı Cooper ilk başta neyle açıklar?",
+    "question_en": "When dust lines form on Murph's floor, how does Cooper decode the pattern?",
+    "options_tr": [
+      "Mors alfabesi olarak",
+      "İkili sistem (binary) koordinatları olarak",
+      "Müzik notaları olarak",
+      "Richter ölçeği grafiği olarak"
+    ],
+    "options_en": [
+      "As Morse code",
+      "As binary coordinates",
+      "As musical notes",
+      "As a Richter graph"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Toz çizgilerindeki kalın ve ince aralıkları ikili (binary) koordinatlar olarak çözerler.",
+    "explanation_en": "Cooper decodes the dust lines as binary coordinates.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q41",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dr. Amelia Brand'in, sevginin zaman ve mekanı aşan tek gözlemlenebilir şey olduğunu savunduğu konuşması hangi sahnede geçer?",
+    "question_en": "During which decision do the astronauts debate Amelia Brand's speech about love transcending time and space?",
+    "options_tr": [
+      "Solucan deliğine girmeden önce",
+      "Mann'in gezegeni ile Edmunds'ın gezegeni arasında seçim yaparken",
+      "Miller gezegeninden kaçarken",
+      "Tesseract içinde"
+    ],
+    "options_en": [
+      "Before entering the wormhole",
+      "Choosing between Mann's planet and Edmunds' planet",
+      "Escaping Miller's planet",
+      "Inside the tesseract"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Brand, Edmunds'a duyduğu sevgiye rağmen Edmunds gezegeninin daha iyi bir aday olduğunu savunur.",
+    "explanation_en": "Brand gives this speech while arguing for Edmunds' planet over Mann's.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q42",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cooper İstasyonu'nun (Cooper Station) silindirik iç yapısı hangi fiziksel uzay habitatı konseptine dayanır?",
+    "question_en": "What classic space habitat concept inspires the cylindrical design of Cooper Station?",
+    "options_tr": [
+      "O'Neill silindiri",
+      "Ringworld",
+      "Dyson küresi",
+      "Stanford torusu"
+    ],
+    "options_en": [
+      "O'Neill cylinder",
+      "Ringworld",
+      "Dyson sphere",
+      "Stanford torus"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Silindirik dönen uzay istasyonu Gerard K. O'Neill'in O'Neill silindiri tasarımına dayanır.",
+    "explanation_en": "Cooper Station is modeled after an O'Neill cylinder.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q43",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cooper'ın tarlada otomatik biçerdöverlerin yönünü kaybetmesine neden olan olay nedir?",
+    "question_en": "Early in the film, what causes Cooper's automated farm harvesters to go haywire and gather at his house?",
+    "options_tr": [
+      "Odasındaki kütleçekimsel anomali (manyetik pusula bozulması)",
+      "Yazılım virüsü",
+      "Güneş patlaması",
+      "Hırsızların müdahalesi"
+    ],
+    "options_en": [
+      "The gravitational anomaly disrupting their compasses",
+      "A computer virus",
+      "A solar flare",
+      "Sabotage by thieves"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Odasındaki yerçekimi anomalisi biçerdöverlerin pusulalarını bozarak hepsini eve yönlendirir.",
+    "explanation_en": "The gravitational anomaly in the bedroom disrupts their compass navigation.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q44",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cooper çiftçi olmadan önce hangi aracı/insansız hava aracını yakalayıp güneş panellerini söker?",
+    "question_en": "Early in the film, what stray vehicle do Cooper and his kids chase down in a truck to salvage its solar cells?",
+    "options_tr": [
+      "Bir NASA uydusu",
+      "Bir Rus kargo uçağı",
+      "Bir meteoroloji balonu",
+      "Bir Hint gözetleme uçağı (Indian surveillance drone)"
+    ],
+    "options_en": [
+      "A NASA satellite",
+      "A Russian cargo plane",
+      "A weather balloon",
+      "An Indian surveillance drone"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mısır tarlasının üzerinden alçaktan uçan bir Hint insansız hava aracını ele geçirirler.",
+    "explanation_en": "They chase down and salvage an Indian surveillance drone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q45",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Interstellar'ın 2015 Empire Ödülleri'nde kazandığı ödül hangisidir (Wikipedia şablonlarında da belirtilen)?",
+    "question_en": "Which major British award did Interstellar win in 2015 according to Wikipedia templates?",
+    "options_tr": [
+      "Altın Küre En İyi Drama",
+      "Cannes Altın Palmiye",
+      "BAFTA En İyi Film",
+      "Empire En İyi Film Ödülü"
+    ],
+    "options_en": [
+      "Golden Globe Best Drama",
+      "Cannes Palme d'Or",
+      "BAFTA Best Film",
+      "Empire Award for Best Film"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Interstellar 2015 yılında Empire En İyi Film Ödülü'nü kazanmıştır.",
+    "explanation_en": "Interstellar won the 2015 Empire Award for Best Film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q46",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Solucan deliğinin küre şeklinde görünmesinin nedeni filmde nasıl açıklanır?",
+    "question_en": "How does Romilly explain the spherical appearance of the wormhole in Interstellar?",
+    "options_tr": [
+      "Üç boyutlu uzayda açılan bir deliğin küre şeklinde görünmesiyle (kağıt katlama örneği)",
+      "Optik bir illüzyonla",
+      "Buz kristallerinin yansımasıyla",
+      "Kara deliğin ışığı yutmasıyla"
+    ],
+    "options_en": [
+      "A hole in three-dimensional space appears as a sphere",
+      "An optical illusion",
+      "Ice crystal reflection",
+      "Black hole light absorption"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Romilly kağıdı katlayıp kalemle delerek 2 boyutluda daire olan deliğin 3 boyutluda küre olduğunu açıklar.",
+    "explanation_en": "Romilly demonstrates with folded paper that a hole in 3D space is a sphere.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q47",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Edmunds gezegeninde filmin sonunda Amelia Brand'in kurduğu kampın ve insanlığın geleceğinin durumu nedir?",
+    "question_en": "At the very end of the film, what is Amelia Brand doing on Edmunds' planet?",
+    "options_tr": [
+      "Uyku kapsülünde donmuştur",
+      "Plan B koloni kampını kurmuş ve tek başına kaskını çıkararak nefes alınabilir havada yaşamaktadır",
+      "Miller gezegenine geri uçmuştur",
+      "Dünya'ya geri dönmüştür"
+    ],
+    "options_en": [
+      "She is frozen in hypersleep",
+      "She has set up the Plan B colony camp in breathable air",
+      "She flew back to Miller's planet",
+      "She returned to Earth"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yaşlı Murph, Cooper'a Brand'in yeni dünyada yalnız başına kampı kurduğunu söyler ve Cooper onu bulmak için yola çıkar.",
+    "explanation_en": "Brand has established the Plan B camp in breathable air, and Cooper sets out to find her.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q48",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cooper'ın Dünya'dan ayrılmadan önce evin verandasında Murph'e sarıldığı sırada çocuk Murph'ü oynayan Mackenzie Foy ile Cooper arasındaki en duygusal temas nesnesi nedir?",
+    "question_en": "Before leaving Earth, what does Cooper give young Murph so they can compare time when he returns?",
+    "options_tr": [
+      "Bir günlük defteri",
+      "Birbirinin eşi iki kol saati",
+      "Bir teleskop",
+      "Bir uzay mekiği maketi"
+    ],
+    "options_en": [
+      "A diary",
+      "Matching wristwatches",
+      "A telescope",
+      "A space shuttle model"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cooper biri kendinde biri Murph'te kalacak iki saat vererek geri döndüğünde zamanları karşılaştıracaklarını söyler.",
+    "explanation_en": "He gives her a wristwatch matching his own to compare time upon his return.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q49",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Interstellar'da Dr. Mann'in gezegeninde ekibin en erken uyandırdığı Dr. Mann neden uyur kapsülden çıkar çıkmaz ağlar?",
+    "question_en": "Why does Dr. Mann break down crying immediately upon waking from hypersleep?",
+    "options_tr": [
+      "Gezegeni çok sevdiği için",
+      "Oksijeni bittiği için",
+      "Yıllar boyunca yalnız kalıp insan yüzü görmeyi umutsuzca beklediği için",
+      "Cooper'ı tanıyamadığı için"
+    ],
+    "options_en": [
+      "He loved the planet",
+      "His oxygen ran out",
+      "Because he had been completely alone for years and never truly expected to see another human",
+      "He didn't recognize Cooper"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yıllar süren mutlak yalnızlık Dr. Mann'i akıl sağlığının sınırına getirmiştir.",
+    "explanation_en": "Years of total isolation led him to break down upon seeing other humans.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_017_q50",
+    "showId": "movie_017",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Interstellar'ın IMAX 70mm projeksiyonlarının yanı sıra filmin ses tasarımında sinemalarda tartışma yaratan özellik neydi?",
+    "question_en": "In Interstellar's sound mix, why did Christopher Nolan intentionally make some dialogue hard to hear beneath music/effects?",
+    "options_tr": [
+      "Oyuncular sessiz konuştuğu için",
+      "Müzik ve motor seslerinin mekanik gerçekçiliğiyle izleyiciyi ortamın içine çekmek için",
+      "Ses kayıtları bozuk olduğu için",
+      "Sadece IMAX salonları bozuk olduğu için"
+    ],
+    "options_en": [
+      "Actors whispered",
+      "To create visceral immersion with the music and roaring engines",
+      "Audio recordings were corrupted",
+      "Only IMAX speakers malfunctioned"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nolan ses miksajında müzik ve efektleri baskın kullanarak izleyiciye fiziksel bir uzay deneyimi yaşatmayı hedeflemiştir.",
+    "explanation_en": "Nolan prioritized visceral, immersive sound and score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_007_q01",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü filminin yönetmeni kimdir?",
+    "question_en": "Who is the director of The Lord of the Rings: The Return of the King?",
+    "options_tr": [
+      "Peter Jackson",
+      "J. R. R. Tolkien",
+      "Fran Walsh",
+      "Philippa Boyens"
+    ],
+    "options_en": [
+      "Peter Jackson",
+      "J. R. R. Tolkien",
+      "Fran Walsh",
+      "Philippa Boyens"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Peter Jackson tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Peter Jackson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q02",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü hangi yılda vizyona girmiştir?",
+    "question_en": "In which year was The Lord of the Rings: The Return of the King released?",
+    "options_tr": [
+      "2001",
+      "2003",
+      "2002",
+      "2005"
+    ],
+    "options_en": [
+      "2001",
+      "2003",
+      "2002",
+      "2005"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film 2003 yılında vizyona girmiştir.",
+    "explanation_en": "The film was released in 2003.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q03",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü, serinin kaçıncı filmidir?",
+    "question_en": "The Lord of the Rings: The Return of the King is which installment in the trilogy?",
+    "options_tr": [
+      "Birinci",
+      "İkinci",
+      "Üçüncü",
+      "Dördüncü"
+    ],
+    "options_en": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bu film üçlemenin sonuncusu yani üçüncü filmidir.",
+    "explanation_en": "This film is the final (third) installment in the trilogy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q04",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tek Yüzük'ü yok etmek için Hüküm Dağı'na doğru Gollum'u takip eden karakterler kimlerdir?",
+    "question_en": "Which characters follow Gollum towards Mount Doom to destroy the One Ring?",
+    "options_tr": [
+      "Merry ve Pippin",
+      "Aragorn ve Legolas",
+      "Gandalf ve Gimli",
+      "Frodo ve Sam"
+    ],
+    "options_en": [
+      "Merry and Pippin",
+      "Aragorn and Legolas",
+      "Gandalf and Gimli",
+      "Frodo and Sam"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Frodo ve Sam, Tek Yüzük'ü yok etmek üzere Gollum'u takip ederler.",
+    "explanation_en": "Frodo and Sam follow Gollum towards Mount Doom to destroy the One Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q05",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi serisi hangi yazarın eserine dayanmaktadır?",
+    "question_en": "The Lord of the Rings series is based on the work of which author?",
+    "options_tr": [
+      "J. R. R. Tolkien",
+      "C. S. Lewis",
+      "George R. R. Martin",
+      "J. K. Rowling"
+    ],
+    "options_en": [
+      "J. R. R. Tolkien",
+      "C. S. Lewis",
+      "George R. R. Martin",
+      "J. K. Rowling"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Seri, J. R. R. Tolkien'in romanlarına dayanmaktadır.",
+    "explanation_en": "The series is based on novels by J. R. R. Tolkien.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q06",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film üçlemesinin üçüncü yapımı olan bu epik fantezi filmi kaç yılında vizyona girmiştir?",
+    "question_en": "In what year was this final installment of the epic fantasy film trilogy released in theaters?",
+    "options_tr": [
+      "2001",
+      "2003",
+      "2002",
+      "2004"
+    ],
+    "options_en": [
+      "2001",
+      "2003",
+      "2002",
+      "2004"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yüzüklerin Efendisi: Kralın Dönüşü, 2003 yılında vizyona girmiştir.",
+    "explanation_en": "The Lord of the Rings: The Return of the King was released in 2003.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q07",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Frodo ve Sam'in taşıdığı, tüm bu epik fantezi hikayesinin ve tehlikeli yolculuğun merkezinde yer alan bu nesne nedir?",
+    "question_en": "What is this object carried by Frodo and Sam, which is at the center of this entire epic fantasy story and perilous journey?",
+    "options_tr": [
+      "Kraliyet Kılıcı",
+      "Sihirli Asa",
+      "Tek Yüzük",
+      "Elf Yayı"
+    ],
+    "options_en": [
+      "Royal Sword",
+      "Magic Staff",
+      "The One Ring",
+      "Elven Bow"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hikayenin ve tehlikeli yolculuğun temel amacı Tek Yüzük'ü yok etmektir.",
+    "explanation_en": "The main purpose of the story and the perilous journey is to destroy the One Ring.",
+    "imageAsset": "assets/images/questions/movie_007_q07.png",
+    "visualPrompt_en": "A golden ring glowing with mysterious runes resting on a dark stone surface, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q08",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Sauron'un ordularına karşı direnişin simgesi olan bu ak kule ve sur temalı illüstrasyonda ne tasvir edilmiştir?",
+    "question_en": "What is depicted in this white tower and wall-themed illustration symbolizing the resistance against Sauron's armies?",
+    "options_tr": [
+      "Terk edilmiş bir harabe",
+      "Yeraltı maden ocağı",
+      "Büyülü bir orman kulübesi",
+      "Görkemli bir beyaz şehir ve kule"
+    ],
+    "options_en": [
+      "An abandoned ruin",
+      "An underground mine",
+      "An enchanted forest cabin",
+      "A majestic white city and tower"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Görsel, Minas Tirith şehrini ve ikonik beyaz kulesini temsil etmektedir.",
+    "explanation_en": "The visual represents the city of Minas Tirith and its iconic white tower.",
+    "imageAsset": "assets/images/questions/movie_007_q08.png",
+    "visualPrompt_en": "A majestic white citadel city with a tall tower atop a terraced hill against a dramatic sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q09",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, filmdeki devasa savaş sahnelerinin arka planında duyulan metal kılıç çarpışmaları ve kuşatma seslerini hangi tür efektle hissettirmektedir?",
+    "question_en": "What kind of effect does this audio clue use to evoke the metallic sword clashes and siege sounds heard in the film's massive battle scenes?",
+    "options_tr": [
+      "Kılıç çarpışmaları ve savaş alanı ses efekti",
+      "Dalga sesleri ve martı cıvıltıları",
+      "Yaz festivali panayır sesleri",
+      "Modern ofis ortamı sesleri"
+    ],
+    "options_en": [
+      "Sword clashes and battlefield sound effect",
+      "Ocean waves and seagulls",
+      "Summer festival fair sounds",
+      "Modern office environment sounds"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Savaş alanı ve silah sesleri, filmdeki epik mücadelelerin atmosferini yansıtır.",
+    "explanation_en": "Battlefield and weapon sounds reflect the atmosphere of the epic struggles in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free cinematic sword clashes and battlefield ambience sound effect."
+  },
+  {
+    "id": "movie_007_q10",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Howard Shore'un bu başyapıt niteliğindeki film müziğinde, Orta Dünya'nın görkemli atmosferini ve Elf ezgilerini yansıtmak için hangi nefesli çalgı sıklıkla öne çıkarılır?",
+    "question_en": "Which wind instrument is frequently featured in this masterpiece film score to reflect the majestic atmosphere of Middle-earth and Elven melodies?",
+    "options_tr": [
+      "Saksafon",
+      "Flüt (özellikle ahşap flüt ve bansuri tonları)",
+      "Klarnet",
+      "Armonika"
+    ],
+    "options_en": [
+      "Saxophone",
+      "Flute (especially woodwind and ethnic flute tones)",
+      "Clarinet",
+      "Harmonica"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Howard Shore, Orta Dünya ve özellikle Elf temaları için ahşap nefesli çalgıları ve flüt çeşitlerini yoğun bir şekilde kullanmıştır.",
+    "explanation_en": "Howard Shore heavily utilized woodwind instruments and flutes for Middle-earth and especially Elven themes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free cinematic orchestral fantasy flute score snippet."
+  },
+  {
+    "id": "movie_007_q11",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Peter Jackson ile birlikte filmin senaryosunu kaleme alan diğer yazarlar kimlerdir?",
+    "question_en": "Who are the other writers who co-wrote the screenplay of the film alongside Peter Jackson?",
+    "options_tr": [
+      "Elijah Wood ve Sean Astin",
+      "J.R.R. Tolkien ve Christopher Tolkien",
+      "Fran Walsh ve Philippa Boyens",
+      "Viggo Mortensen ve Ian McKellen"
+    ],
+    "options_en": [
+      "Elijah Wood and Sean Astin",
+      "J.R.R. Tolkien and Christopher Tolkien",
+      "Fran Walsh and Philippa Boyens",
+      "Viggo Mortensen and Ian McKellen"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Peter Jackson, Fran Walsh ve Philippa Boyens tarafından ortaklaşa yazılan bir senaryoya dayanmaktadır.",
+    "explanation_en": "The film is based on a screenplay co-written by Peter Jackson, Fran Walsh, and Philippa Boyens.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q12",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Film üçlemesinin üçüncü yapımı olan bu epik fantezi filminin ana oyuncu kadrosunda yer alan ve Frodo Baggins karakterini canlandıran oyuncu kimdir?",
+    "question_en": "Who is the actor that plays the character Frodo Baggins and is part of the main cast of this third installment in the epic fantasy film trilogy?",
+    "options_tr": [
+      "Sean Astin",
+      "Viggo Mortensen",
+      "Orlando Bloom",
+      "Elijah Wood"
+    ],
+    "options_en": [
+      "Sean Astin",
+      "Viggo Mortensen",
+      "Orlando Bloom",
+      "Elijah Wood"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmde Frodo Baggins karakterini Elijah Wood canlandırmıştır.",
+    "explanation_en": "Elijah Wood portrayed the character Frodo Baggins in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q13",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü filminin yapım süreci, yönetmen Peter Jackson'ın memleketi olan hangi ülkede gerçekleştirilmiştir?",
+    "question_en": "In which country, native to director Peter Jackson, was the production and editing of The Lord of the Rings: The Return of the King entirely carried out?",
+    "options_tr": [
+      "Yeni Zelanda",
+      "Avustralya",
+      "Birleşik Krallık",
+      "Kanada"
+    ],
+    "options_en": [
+      "New Zealand",
+      "Australia",
+      "United Kingdom",
+      "Canada"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüzüklerin Efendisi: Kralın Dönüşü filmi, tamamen Peter Jackson'ın memleketi olan Yeni Zelanda'da çekilmiş ve kurgulanmıştır.",
+    "explanation_en": "The Lord of the Rings: The Return of the King was filmed and edited entirely in Jackson's native New Zealand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q14",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Peter Jackson imzalı bu epik fantezi filminde, Tek Yüzük'ü yok etmek üzere Hüküm Dağı'na doğru yolculuk yapan Frodo ve Sam'e rehberlik eden yaratık kimdir?",
+    "question_en": "In this epic fantasy film directed by Peter Jackson, what is the name of the creature who guides Frodo and Sam on their journey toward Mount Doom to destroy the One Ring?",
+    "options_tr": [
+      "Saruman",
+      "Gollum",
+      "Elrond",
+      "Boromir"
+    ],
+    "options_en": [
+      "Saruman",
+      "Gollum",
+      "Elrond",
+      "Boromir"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Frodo ve Sam, Tek Yüzük'ü yok etmek için Hüküm Dağı'na giderken Gollum'u takip eder ve onun rehberliğinde yolculuk ederler.",
+    "explanation_en": "Frodo and Sam follow and are guided by Gollum towards Mount Doom to destroy the One Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q15",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü filminde Frodo ve Sam'e ihanet etme planları yapan karakter kimdir?",
+    "question_en": "Which character has plans to betray Frodo and Sam in The Lord of the Rings: The Return of the King?",
+    "options_tr": [
+      "Sauron",
+      "Saruman",
+      "Gollum",
+      "Witch-king"
+    ],
+    "options_en": [
+      "Sauron",
+      "Saruman",
+      "Gollum",
+      "Witch-king"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Frodo ve Sam, Yüzük'ü kendi ellerine geçirmek için ikiliye ihanet etme niyetinde olan Gollum'u takip etmektedir.",
+    "explanation_en": "Frodo and Sam are followed by Gollum, who has intentions to betray the duo to take the Ring for himself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q16",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi serisinin yazarı J.R.R. Tolkien'in tam adı nedir?",
+    "question_en": "What is the full name of J.R.R. Tolkien, the author of The Lord of the Rings series?",
+    "options_tr": [
+      "Julian Roger Raymond Tolkien",
+      "James Robert Richard Tolkien",
+      "Joseph Ryan Reginald Tolkien",
+      "John Ronald Reuel Tolkien"
+    ],
+    "options_en": [
+      "Julian Roger Raymond Tolkien",
+      "James Robert Richard Tolkien",
+      "Joseph Ryan Reginald Tolkien",
+      "John Ronald Reuel Tolkien"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Serinin yazarı John Ronald Reuel Tolkien'dir.",
+    "explanation_en": "The author of the series is John Ronald Reuel Tolkien.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q17",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi üçlemesinin ikinci filmi olan İki Kule hangi yılda vizyona girmiştir?",
+    "question_en": "In which year was the second film of the trilogy, The Lord of the Rings: The Two Towers, released?",
+    "options_tr": [
+      "2002",
+      "2001",
+      "2003",
+      "2004"
+    ],
+    "options_en": [
+      "2002",
+      "2001",
+      "2003",
+      "2004"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İki Kule filmi 2002 yılında vizyona girmiştir, Kralın Dönüşü ise 2003 yapımıdır.",
+    "explanation_en": "The Two Towers was released in 2002, while The Return of the King is from 2003.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q18",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Frodo ve Sam'in yolculuk yaptığı bu epik fantezi evrenini temsil eden temiz stüdyo illüstrasyonunda hangi nesne ön plandadır?",
+    "question_en": "Which item is prominent in this clean studio illustration representing the epic fantasy universe where Frodo and Sam journey?",
+    "options_tr": [
+      "Anduril Kılıcı",
+      "Tek Yüzük",
+      "Elven Broşu",
+      "Mithril Zırh"
+    ],
+    "options_en": [
+      "Anduril Sword",
+      "The One Ring",
+      "Elven Brooch",
+      "Mithril Shirt"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hikayenin merkezinde yer alan Tek Yüzük, Mount Doom'a doğru yapılan tehlikeli yolculuğun odak noktasıdır.",
+    "explanation_en": "The One Ring is at the center of the story and serves as the focal point of the dangerous journey towards Mount Doom.",
+    "imageAsset": "assets/images/questions/movie_007_q18.png",
+    "visualPrompt_en": "A golden ring resting on a dark stone surface, glowing subtly, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q19",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Sauron'un güçlerine karşı savunma hatlarının kurulduğu, Minas Tirith şehrinin beyaz surlarını ve görkemli kalesini simgeleyen bu yapıda ne tasvir edilmiştir?",
+    "question_en": "What is depicted in this structure symbolizing the white walls and majestic citadel of the city of Minas Tirith, where defense lines were established against Sauron's forces?",
+    "options_tr": [
+      "Barad-dûr kulesi",
+      "Helm's Deep kalesi surları",
+      "Minas Tirith'in Ak Kulesi ve surları",
+      "Orthanc kulesi"
+    ],
+    "options_en": [
+      "The tower of Barad-dûr",
+      "The fortress walls of Helm's Deep",
+      "The White Tower and walls of Minas Tirith",
+      "The tower of Orthanc"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Görsel, Gondor'un başkenti olan Minas Tirith şehrinin ak kulesini ve katmanlı surlarını temsil etmektedir.",
+    "explanation_en": "The visual represents the white tower and tiered walls of Minas Tirith, the capital of Gondor.",
+    "imageAsset": "assets/images/questions/movie_007_q19.png",
+    "visualPrompt_en": "A majestic white citadel with tiered stone walls on a hilltop under a bright sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q20",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Aragorn, Gandalf ve müttefiklerin Sauron'un ordularına karşı direnişini simgeleyen bu krallık görselindeki temiz stüdyo illüstrasyonunda ne öne çıkmaktadır?",
+    "question_en": "What stands out in this clean studio illustration representing the kingdom symbolized by Aragorn, Gandalf, and allies resisting Sauron's armies?",
+    "options_tr": [
+      "Hobbitçiğin yuvası",
+      "Yeraltı cüce salonları",
+      "Büyülü bir orman evi",
+      "Görkemli bir kale veya tahkimat"
+    ],
+    "options_en": [
+      "A hobbit hole",
+      "Underground dwarf halls",
+      "A magical tree house",
+      "A majestic castle or fortress"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İnsanların krallıklarını ve Mordor'a karşı direniş merkezlerini temsil eden görkemli kaleler bu epik fantezi evreninin vazgeçilmezidir.",
+    "explanation_en": "Majestic castles representing human kingdoms and centers of resistance against Mordor are essential to this epic fantasy universe.",
+    "imageAsset": "assets/images/questions/movie_007_q20.png",
+    "visualPrompt_en": "A majestic medieval stone fortress atop a rocky cliff during twilight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q21",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Minas Tirith kuşatmasında Sauron'un ordularının kullandığı kuşatma makineleri ve savaş gürültülerini hangi kategorideki ses efekti ile yansıtmaktadır?",
+    "question_en": "In this audio clue, what category of sound effect reflects the siege engines and battle noises used by Sauron's armies during the siege of Minas Tirith?",
+    "options_tr": [
+      "Kuşatma ve savaş alanı sfx_clue sesleri",
+      "Huzurlu ilkbahar doğa sesleri",
+      "Sakinleştirici piyano melodileri",
+      "Neşeli festival kalabalık sesleri"
+    ],
+    "options_en": [
+      "Siege and battlefield sfx_clue sounds",
+      "Peaceful spring nature sounds",
+      "Calming piano melodies",
+      "Cheerful festival crowd noises"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ses ipucu, Minas Tirith kuşatması sırasında Sauron'un ordularının yarattığı savaş ve kuşatma ortamını sfx_clue türündeki efektlerle yansıtır.",
+    "explanation_en": "The audio clue reflects the warfare and siege atmosphere created by Sauron's armies during the siege of Minas Tirith using sfx_clue type effects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free metallic battle clashes and distant siege engine impacts evoking an epic fantasy war zone."
+  },
+  {
+    "id": "movie_007_q22",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Howard Shore'un bu Oscar ödüllü film müziğinde, Rohan süvarilerinin hücum sahnelerini ve savaşın coşkusunu vurgulamak için hangi enstrüman grubu ön plana çıkarılır?",
+    "question_en": "In Howard Shore's Oscar-winning film score, which instrument group is prominently featured to emphasize the cavalry charges of Rohan and the enthusiasm of battle?",
+    "options_tr": [
+      "Yalnızca solo piyano",
+      "Bakır üflemeliler ve vurmalı çalgılar",
+      "Elektronik synthesizer",
+      "Akustik ukulele"
+    ],
+    "options_en": [
+      "Solo piano only",
+      "Brass and percussion instruments",
+      "Electronic synthesizer",
+      "Acoustic ukulele"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Howard Shore, Rohan süvarilerinin görkemli sahnelerinde ve savaş temalarında güçlü bakır üflemeliler ile vurmalı çalgıları yoğun bir şekilde kullanmıştır.",
+    "explanation_en": "Howard Shore heavily utilizes powerful brass and percussion instruments in the grand scenes of the Rohan cavalry and battle themes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free majestic orchestral fanfare snippet with brass and strings."
+  },
+  {
+    "id": "movie_007_q23",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Bu epik fantezi filminin kurgu ve çekimleri tamamen yönetmenin memleketi olan hangi ülkede gerçekleştirilmiştir?",
+    "question_en": "In which country were the filming and editing of this epic fantasy film entirely carried out, which is the director's native land?",
+    "options_tr": [
+      "Birleşik Krallık",
+      "Avustralya",
+      "Yeni Zelanda",
+      "Kanada"
+    ],
+    "options_en": [
+      "United Kingdom",
+      "Australia",
+      "New Zealand",
+      "Canada"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzüklerin Efendisi: Kralın Dönüşü filmi, yönetmen Peter Jackson'ın memleketi olan Yeni Zelanda'da çekilmiş ve kurgulanmıştır.",
+    "explanation_en": "The Lord of the Rings: The Return of the King was filmed and edited entirely in director Peter Jackson's native New Zealand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q24",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Peter Jackson'ın yönettiği bu epik fantezi filminde, roman serisinin üçüncü cildinden uyarlanan yapımda Aragorn, Gandalf ve müttefikleri hangi karanlık lordun Mordor'dan gelen lejyonlarına karşı güçlerini birleştirmektedir?",
+    "question_en": "In this epic fantasy film directed by Peter Jackson, adapted from the third volume of the novel series, Aragorn, Gandalf, and their allies join forces against the legions of which dark lord coming from Mordor?",
+    "options_tr": [
+      "Morgoth",
+      "Saruman",
+      "Witch-king of Angmar",
+      "Sauron"
+    ],
+    "options_en": [
+      "Morgoth",
+      "Saruman",
+      "Witch-king of Angmar",
+      "Sauron"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmde Aragorn, Gandalf ve müttefikleri, Sauron'un Mordor'dan gelen ordularına karşı güçlerini birleştirmektedir.",
+    "explanation_en": "In the film, Aragorn, Gandalf, and their allies join forces against Sauron and his legions from Mordor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q25",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmdeki ana karakterlerden Aragorn, Kralın Dönüşü'nde tahta çıkmadan önce hangi krallığın meşru varisidir?",
+    "question_en": "Before ascending the throne in The Return of the King, Aragorn is the rightful heir to which kingdom?",
+    "options_tr": [
+      "Gondor",
+      "Rohan",
+      "Rivendell",
+      "Mordor"
+    ],
+    "options_en": [
+      "Gondor",
+      "Rohan",
+      "Rivendell",
+      "Mordor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aragorn, film boyunca Gondor tahtının meşru varisi (İlsildur'un soyundan gelen Kral) olarak öne çıkar ve film sonunda Gondor Kralı olarak tahta geçer.",
+    "explanation_en": "Aragorn is established as the rightful heir to the throne of Gondor and eventually assumes the crown at the end of the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q26",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film üçlemesinin üçüncü yapımı olan bu epik fantezi filminin finansmanı ve dağıtımı hangi Amerikan stüdyosu tarafından üstlenilmiştir?",
+    "question_en": "Which American studio financed and distributed this third installment of the epic fantasy film trilogy?",
+    "options_tr": [
+      "Warner Bros.",
+      "New Line Cinema",
+      "Paramount Pictures",
+      "20th Century Fox"
+    ],
+    "options_en": [
+      "Warner Bros.",
+      "New Line Cinema",
+      "Paramount Pictures",
+      "20th Century Fox"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yüzüklerin Efendisi: Kralın Dönüşü, New Line Cinema adlı Amerikan stüdyosu tarafından finanse edilmiş ve dağıtılmıştır.",
+    "explanation_en": "The Return of the King was financed and distributed by American studio New Line Cinema.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q27",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü filminde, Frodo ve Sam'in iyi niyetinden habersiz olduğu ve yüzüğü ele geçirmek için ikiliye ihanet etme planları yapan karakter kimdir?",
+    "question_en": "In The Lord of the Rings: The Return of the King, who is the character unaware to Frodo and Sam, planning to betray the duo to take the Ring for himself?",
+    "options_tr": [
+      "Saruman",
+      "Sauron",
+      "Gollum",
+      "Wormtongue"
+    ],
+    "options_en": [
+      "Saruman",
+      "Sauron",
+      "Gollum",
+      "Wormtongue"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Frodo ve Sam, yüzüğü yok etmek için Hüküm Dağı'na doğru Gollum'u takip ederler ancak Gollum'un onları yüzüğü almak için ihanet etme niyetinden habersizdirler.",
+    "explanation_en": "Frodo and Sam follow Gollum towards Mount Doom, unaware of Gollum's intentions to betray the duo to take the Ring for himself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q28",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi üçlemesinin ikinci filmi olan ve Kralın Dönüşü'nden hemen önce vizyona giren film hangisidir?",
+    "question_en": "What is the title of the second film in the Lord of the Rings trilogy that was released right before The Return of the King?",
+    "options_tr": [
+      "Hobbit: Beş Ordunun Savaşı",
+      "Yüzüklerin Efendisi: Yüzük Kardeşliği",
+      "Hobbit: Beklenmedik Yolculuk",
+      "Yüzüklerin Efendisi: İki Kule"
+    ],
+    "options_en": [
+      "The Hobbit: The Battle of the Five Armies",
+      "The Lord of the Rings: The Fellowship of the Ring",
+      "The Hobbit: An Unexpected Journey",
+      "The Lord of the Rings: The Two Towers"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzüklerin Efendisi: Kralın Dönüşü, 2002 yapımı Yüzüklerin Efendisi: İki Kule filminin devamıdır.",
+    "explanation_en": "The Lord of the Rings: The Return of the King is the sequel to 2002's The Lord of the Rings: The Two Towers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q29",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Hüküm Dağı'na doğru yapılan zorlu yolculuğu ve volkanik dağ temasını simgeleyen bu görseldeki temiz stüdyo illüstrasyonunda ne vurgulanmaktadır?",
+    "question_en": "What is emphasized in this clean studio illustration featuring a volcanic mountain theme symbolizing the arduous journey towards Mount Doom?",
+    "options_tr": [
+      "Tehlikeli volkanik dağ ve ateşli krater",
+      "Büyülü orman ve yeşil yapraklar",
+      "Kraliyet sarayı ve altın taht",
+      "Huzurlu nehir ve mavi gökyüzü"
+    ],
+    "options_en": [
+      "The dangerous volcanic mountain and fiery crater",
+      "The enchanted forest and green leaves",
+      "The royal palace and golden throne",
+      "The peaceful river and blue sky"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Görsel, Frodo ve Sam'in Tek Yüzük'ü yok etmek için gittikleri Hüküm Dağı'nın volkanik ve tehlikeli yapısını simgelemektedir.",
+    "explanation_en": "The visual symbolizes the volcanic and dangerous nature of Mount Doom where Frodo and Sam journey to destroy the One Ring.",
+    "imageAsset": "assets/images/questions/movie_007_q29.png",
+    "visualPrompt_en": "Clean studio illustration, no text depicting a dark volcanic mountain with glowing lava cracks and smoke plumes in a fantasy setting.",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q30",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Sauron'un Mordor'dan gelen ordularına karşı müttefiklerin birleşmesini simgeleyen bu kalkan ve kılıç temalı illüstrasyonda ne tasvir edilmiştir?",
+    "question_en": "What is depicted in this shield and sword themed illustration symbolizing the alliance against Sauron's armies from Mordor?",
+    "options_tr": [
+      "Barışçıl bir çiftçi tırpanı ve buğday demeti",
+      "Epik bir savaşa hazırlanan antik metal kılıç ve armalı kalkan",
+      "Sihirli bir asa ve parlayan kristalküre",
+      "Denizci pusulası ve ahşap dümen"
+    ],
+    "options_en": [
+      "A peaceful farmer's scythe and wheat sheaf",
+      "An ancient metal sword and crest-bearing shield preparing for an epic battle",
+      "A magical staff and glowing crystal ball",
+      "A sailor's compass and wooden ship wheel"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Görsel, Gandalf, Aragorn ve müttefiklerin Sauron'un lejyonlarına karşı verdiği büyük savaşı temsil eden silah ve kalkan öğelerini barındırır.",
+    "explanation_en": "The visual incorporates weapon and shield elements representing the great battle fought by Gandalf, Aragorn, and allies against Sauron's legions.",
+    "imageAsset": "assets/images/questions/movie_007_q30.png",
+    "visualPrompt_en": "Clean studio illustration, no text featuring an ancient fantasy sword resting against a detailed medieval battle shield.",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q31",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Yüzüklerin Efendisi evrenindeki Mordor ordularının yürüyüşünü veya savaş atmosferini hangi tür ses efekti ile yansıtmaktadır?",
+    "question_en": "With what type of sound effect does this audio clue reflect the marching of Mordor's armies or the battle atmosphere in the Lord of the Rings universe?",
+    "options_tr": [
+      "Kuş cıvıltıları ve yaprak hışırtıları",
+      "Neşeli festival müzikleri ve kahkahalar",
+      "Ağır metal zırh sesleri ve uzaktan gelen savaş davulları",
+      "Modern araba motoru ve trafik sesleri"
+    ],
+    "options_en": [
+      "Bird chirping and leaf rustling",
+      "Cheerful festival music and laughter",
+      "Heavy metal armor clanging and distant war drums",
+      "Modern car engine and traffic sounds"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ses ipucu, Mordor lejyonlarının ve Sauron'un ordularının tehditkar ve karanlık savaş atmosferini zırh ve davul sesleriyle andırır.",
+    "explanation_en": "The audio clue evokes the threatening and dark battle atmosphere of Mordor's legions and Sauron's armies through armor and drum sounds.",
+    "audioAsset": "assets/audio/questions/movie_007_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio sound effect of heavy armor clanking and deep war drums.",
+    "imageAsset": null,
+    "visualPrompt_en": null
+  },
+  {
+    "id": "movie_007_q32",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Howard Shore'un bu Oscar ödüllü film müziklerinde, Orta Dünya'nın mitolojik ve epik atmosferini yansıtmak için hangi az bilinen veya etnografik üflemeli çalgı sıkça kullanılmıştır?",
+    "question_en": "In these Oscar-winning film scores by Howard Shore, which lesser-known or ethnographic wind instrument is frequently used to reflect the mythological and epic atmosphere of Middle-earth?",
+    "options_tr": [
+      "Elektro gitar",
+      "Bateri seti",
+      "Saksafon",
+      "Kelt arpı ve İrlanda flütü (Whistle)"
+    ],
+    "options_en": [
+      "Electric guitar",
+      "Drum kit",
+      "Saxophone",
+      "Celtic harp and Irish whistle"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Howard Shore'un bestelerinde Orta Dünya'nın farklı kültürlerini (örneğin Elfler veya Shire halkı) temsil etmek için İrlanda flütü ve Kelt arpı gibi etnografik enstrümanlar sıkça kullanılmıştır.",
+    "explanation_en": "In Howard Shore's compositions, ethnographic instruments such as Irish whistles and Celtic harps are frequently used to represent different cultures of Middle-earth, such as the Elves or the people of the Shire.",
+    "audioAsset": "assets/audio/questions/movie_007_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio orchestral score excerpt featuring Celtic harp and wind instruments evoking Middle-earth fantasy.",
+    "imageAsset": null,
+    "visualPrompt_en": null
+  },
+  {
+    "id": "movie_007_q33",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Film üçlemesinin üçüncü yapımı olan bu epik fantezi filminin, prodüksiyon ve çekim çalışmaları hangi ülkede gerçekleştirilmiştir?",
+    "question_en": "In which country were the production and filming of this third installment of the epic fantasy trilogy entirely carried out?",
+    "options_tr": [
+      "Yeni Zelanda",
+      "Birleşik Krallık",
+      "Avustralya",
+      "Kanada"
+    ],
+    "options_en": [
+      "New Zealand",
+      "United Kingdom",
+      "Australia",
+      "Canada"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüzüklerin Efendisi: Kralın Dönüşü filmi, yönetmen Peter Jackson'ın memleketi olan Yeni Zelanda'da çekilmiş ve kurgulanmıştır.",
+    "explanation_en": "The Lord of the Rings: The Return of the King was filmed and edited entirely in director Peter Jackson's native New Zealand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q34",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü, J.R.R. Tolkien'in kaleme aldığı orijinal roman serisinin kaçıncı cildine dayanmaktadır?",
+    "question_en": "The Return of the King is based on which volume of J.R.R. Tolkien's original novel series?",
+    "options_tr": [
+      "Birinci cilt",
+      "Üçüncü cilt",
+      "İkinci cilt",
+      "Dördüncü cilt"
+    ],
+    "options_en": [
+      "The first volume",
+      "The third volume",
+      "The second volume",
+      "The fourth volume"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 1955 yılında yayımlanan ve Yüzüklerin Efendisi romanının üçüncü cildi olan Kralın Dönüşü'ne dayanmaktadır.",
+    "explanation_en": "The film is based on 1955's The Return of the King, the third volume of the novel The Lord of the Rings.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q35",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Film üçlemesinin üçüncü yapımının senaryosunu yönetmen Peter Jackson ile birlikte kaleme alan yazarlar kimlerdir?",
+    "question_en": "Who are the writers who co-wrote the screenplay for the third installment of the film trilogy with director Peter Jackson?",
+    "options_tr": [
+      "Fran Walsh ve J.R.R. Tolkien",
+      "J.R.R. Tolkien ve Christopher Tolkien",
+      "Fran Walsh ve Philippa Boyens",
+      "Philippa Boyens ve Guillermo del Toro"
+    ],
+    "options_en": [
+      "Fran Walsh and J.R.R. Tolkien",
+      "J.R.R. Tolkien and Christopher Tolkien",
+      "Fran Walsh and Philippa Boyens",
+      "Philippa Boyens and Guillermo del Toro"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzüklerin Efendisi: Kralın Dönüşü'nün senaryosu Peter Jackson, Fran Walsh ve Philippa Boyens tarafından yazılmıştır.",
+    "explanation_en": "The screenplay for The Lord of the Rings: The Return of the King was written by Peter Jackson along with Fran Walsh and Philippa Boyens.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q36",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü filminde, ak Aragorn'un tahta geçmeden önce meşru varisi olduğu krallık hangisidir?",
+    "question_en": "Which kingdom is Aragorn the rightful heir to before ascending the throne in The Lord of the Rings: The Return of the King?",
+    "options_tr": [
+      "Mordor",
+      "Rohan",
+      "Rivendell",
+      "Arnor ve Gondor"
+    ],
+    "options_en": [
+      "Mordor",
+      "Rohan",
+      "Rivendell",
+      "Arnor and Gondor"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Aragorn, filmde ve ilgili eserlerde Gondor ve Arnor tahtının meşru varisi olarak Kral Elessar adıyla tahta çıkmaktadır.",
+    "explanation_en": "Aragorn is the rightful heir to the thrones of Gondor and Arnor, ascending the throne as King Elessar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q37",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü'nde Frodo ve Sam'e eşlik eden ve ikiliye ihanet edip Tek Yüzük'ü ele geçirmeyi planlayan karakter kimdir?",
+    "question_en": "Who accompanies Frodo and Sam in The Return of the King and plans to betray the duo to take the One Ring for himself?",
+    "options_tr": [
+      "Gollum",
+      "Saruman",
+      "Sauron",
+      "Grima Solucandil"
+    ],
+    "options_en": [
+      "Gollum",
+      "Saruman",
+      "Sauron",
+      "Grima Wormtongue"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Frodo ve Sam, Gollum'un yüzüğü kendisi için almak üzere ikiliye ihanet etme niyetinden habersiz bir şekilde Hüküm Dağı'na doğru onu takip ederler.",
+    "explanation_en": "Frodo and Sam follow Gollum towards Mount Doom, unaware of Gollum's intentions to betray the duo to take the Ring for himself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q38",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Hüküm Dağı'na doğru yapılan zorlu yolculuğu simgeleyen bu görseldeki temiz stüdyo illüstrasyonunda hangi coğrafi yapı odak noktasıdır?",
+    "question_en": "Which geographical structure is the focal point in this clean studio illustration depicting the arduous journey towards Mount Doom?",
+    "options_tr": [
+      "Buzullarla kaplı yüksek bir zirve",
+      "Volkanik bir dağ ve lav akıntıları",
+      "Yeşil tepelerden oluşan bir vadi",
+      "Karanlık bir mağara girişi"
+    ],
+    "options_en": [
+      "A high peak covered in glaciers",
+      "A volcanic mountain and lava flows",
+      "A valley of green hills",
+      "A dark cave entrance"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Görsel, Frodo ve Sam'in Tek Yüzük'ü yok etmek için yöneldiği Hüküm Dağı'nın volkanik doğasını temsil eder.",
+    "explanation_en": "The visual represents the volcanic nature of Mount Doom where Frodo and Sam head to destroy the One Ring.",
+    "imageAsset": "assets/movie_007_q38.png",
+    "visualPrompt_en": "A dramatic volcanic mountain with glowing lava flows under a dark stormy sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q39",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Sauron'un Mordor'dan gelen ordularının yürüyüşünü veya savaş atmosferini hangi tür ses efekti ile yansıtmaktadır?",
+    "question_en": "What type of sound effect does this audio clue use to reflect the march of Sauron's armies from Mordor or the battle atmosphere?",
+    "options_tr": [
+      "Neşeli taverna müzikleri",
+      "Hafif orman rüzgarı ve kuş cıvıltıları",
+      "Tehditkar askeri ayak sesleri ve savaş davulları",
+      "Sakin su akıntısı sesleri"
+    ],
+    "options_en": [
+      "Cheerful tavern music",
+      "Light forest wind and bird chirping",
+      "Menacing military marching footsteps and war drums",
+      "Calm water stream sounds"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sauron'un lejyonlarına karşı verilen mücadeleyi ve Mordor ordularını yansıtmak için tehditkar askeri ayak sesleri ve savaş davulları kullanılır.",
+    "explanation_en": "Menacing military marching footsteps and war drums are used to reflect the struggle against Sauron's legions and armies from Mordor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/movie_007_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free heavy marching footsteps and distant deep war drums suitable for an epic fantasy battle scene."
+  },
+  {
+    "id": "movie_007_q40",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Howard Shore'un bu Oscar ödüllü film müziklerinde, Orta Dünya'nın görkemli zafer sahnelerini ve atmosferini pekiştirmek için hangi orkestrasyon ögesi temel olarak yer alır?",
+    "question_en": "Which orchestration element is fundamentally featured in Howard Shore's Oscar-winning film scores to reinforce Middle-earth's majestic victory scenes and atmosphere?",
+    "options_tr": [
+      "Yalnızca solo akustik gitar",
+      "Sadece solo piyano",
+      "Elektronik synthesizer altyapıları",
+      "Senfonik korolar ve brass (bakır üflemeli) çalgılar"
+    ],
+    "options_en": [
+      "Only solo acoustic guitar",
+      "Only solo piano",
+      "Electronic synthesizer layers",
+      "Symphonic choirs and brass instruments"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Howard Shore'un bestelediği Yüzüklerin Efendisi müziklerinde, zafer ve epik atmosferi vermek için geniş senfonik korolar ve güçlü brass (bakır üflemeli) enstrümanlar merkezi bir rol oynar.",
+    "explanation_en": "In Howard Shore's score for The Lord of the Rings, expansive symphonic choirs and powerful brass instruments play a central role in delivering the triumphant and epic atmosphere.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/movie_007_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free epic orchestral brass and choral cue conveying a triumphant fantasy adventure feeling."
+  }
+]

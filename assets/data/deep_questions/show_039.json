@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_039_q01",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Crown dizisinin 1. ve 2. sezonlarında Kraliçe II. Elizabeth'i canlandıran ve bu rolüyle Emmy kazanan oyuncu kimdir?",
+    "question_en": "Which actress portrayed Queen Elizabeth II in Seasons 1 and 2 of The Crown?",
+    "options_tr": [
+      "Claire Foy",
+      "Olivia Colman",
+      "Imelda Staunton",
+      "Vanessa Kirby"
+    ],
+    "options_en": [
+      "Claire Foy",
+      "Olivia Colman",
+      "Imelda Staunton",
+      "Vanessa Kirby"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Claire Foy ilk iki sezonda genç Elizabeth'i canlandırmış; 3–4. sezonlarda rolü Olivia Colman, 5–6. sezonlarda Imelda Staunton devralmıştır.",
+    "explanation_en": "Claire Foy played the young Queen in Seasons 1–2 before Olivia Colman (3–4) and Imelda Staunton (5–6) took over.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q02",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1. sezonun 'Pride & Joy' bölümünde genç Kraliçe Elizabeth II, etrafında kendisinden daha güçlü görünen insanlara karşı hangi meşhur cümleyi söyler?",
+    "question_en": "In Season 1's 'Pride & Joy,' what famous declaration does young Queen Elizabeth II make about the burden of her role?",
+    "options_tr": [
+      "'Taç sadece bir mücevherdir.'",
+      "'İyi ya da kötü, taç benim başıma kondu.'",
+      "'Başbakanlar benden güçlüdür.'",
+      "'Sarayda yalnız değilim.'"
+    ],
+    "options_en": [
+      "'A crown is merely a jewel.'",
+      "'For better or worse, the crown has landed on my head.'",
+      "'Prime ministers are stronger than I am.'",
+      "'I am never alone in the palace.'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Elizabeth, etrafında işi kendisinden daha iyi yapabileceğini düşünen güçlü karakterler olsa da tacın kendi başında olduğunu vurgular.",
+    "explanation_en": "Elizabeth acknowledges strong personalities around her, concluding, 'For better or worse, the crown has landed on my head.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q03",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1. sezonda Başbakan Winston Churchill'i canlandıran ve bu performansıyla Emmy ödülü kazanan Amerikalı aktör kimdir?",
+    "question_en": "Which actor portrayed Prime Minister Winston Churchill in Season 1 of The Crown?",
+    "options_tr": [
+      "Matt Smith",
+      "Jared Harris",
+      "John Lithgow",
+      "Charles Dance"
+    ],
+    "options_en": [
+      "Matt Smith",
+      "Jared Harris",
+      "John Lithgow",
+      "Charles Dance"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "John Lithgow, yaşlanan Başbakan Winston Churchill rolüyle büyük övgü ve Emmy ödülü aldı.",
+    "explanation_en": "John Lithgow won an Emmy for his portrayal of Winston Churchill.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q04",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Crown dizisi toplam kaç sezondan oluşur ve her kaç sezonda bir ana oyuncu kadrosu yaşlandırılarak değiştirilmiştir?",
+    "question_en": "How many seasons does The Crown have, and how often was the principal cast replaced to reflect aging?",
+    "options_tr": [
+      "7 sezon; hiç değişmedi",
+      "5 sezon; her sezon yeni kadro",
+      "4 sezon; her 2 sezonda bir",
+      "6 sezon; her 2 sezonda bir yeni kadro"
+    ],
+    "options_en": [
+      "7 seasons; never recast",
+      "5 seasons; recast every season",
+      "4 seasons; recast every 2 seasons",
+      "6 seasons; recast every 2 seasons"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizi 6 sezon ve 60 bölümden oluşur; her iki sezonda bir oyuncular yaşa uygun yeni isimlerle değiştirilmiştir.",
+    "explanation_en": "The Crown ran for 6 seasons (60 episodes), with the main cast replaced every two seasons.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q05",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "4. sezonda Lady Diana Spencer'ı canlandıran ve 5–6. sezonlarda yerini Elizabeth Debicki'ye bırakan oyuncu kimdir?",
+    "question_en": "Which actor portrayed Lady Diana Spencer in Season 4 before Elizabeth Debicki took over the role in Seasons 5 and 6?",
+    "options_tr": [
+      "Emma Corrin",
+      "Vanessa Kirby",
+      "Gillian Anderson",
+      "Emerald Fennell"
+    ],
+    "options_en": [
+      "Emma Corrin",
+      "Vanessa Kirby",
+      "Gillian Anderson",
+      "Emerald Fennell"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Emma Corrin 4. sezonda Diana rolüyle Altın Küre kazanmıştır.",
+    "explanation_en": "Emma Corrin played Diana in Season 4, winning a Golden Globe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q06",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Crown'ın yaratıcısı ve ana senaristi Peter Morgan, diziyi daha önce yazdığı hangi iki eserden geliştirmiştir?",
+    "question_en": "From which two earlier works did creator Peter Morgan develop The Crown?",
+    "options_tr": [
+      "Downton Abbey ve Victoria",
+      "The Queen (2006 filmi) ve The Audience (2013 tiyatro oyunu)",
+      "The King's Speech ve Darkest Hour",
+      "Elizabeth ve Mary Queen of Scots"
+    ],
+    "options_en": [
+      "Downton Abbey and Victoria",
+      "The film The Queen (2006) and the play The Audience (2013)",
+      "The King's Speech and Darkest Hour",
+      "Elizabeth and Mary Queen of Scots"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Peter Morgan, II. Elizabeth'i konu alan 2006 tarihli The Queen filmi ve 2013 tarihli The Audience oyununu diziye uyarlamıştır.",
+    "explanation_en": "Morgan developed The Crown from his 2006 film The Queen and 2013 stage play The Audience.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q07",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki taç giyme elbisesi ve kraliyet tacı, Claire Foy'un canlandırdığı Kraliçe II. Elizabeth'in 1953'teki hangi tarihi törenini simgeler?",
+    "question_en": "Which historic 1953 ceremony starring Claire Foy does this coronation gown and crown illustration represent?",
+    "options_tr": [
+      "Gümüş Jübile töreni",
+      "Prens Philip ile düğünü",
+      "Westminster Abbey'deki Taç Giyme Töreni",
+      "İngiltere Parlamentosu açılışı"
+    ],
+    "options_en": [
+      "The Silver Jubilee",
+      "Her wedding to Prince Philip",
+      "The Coronation at Westminster Abbey",
+      "The State Opening of Parliament"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizide Westminster Abbey sahneleri için Ely Katedrali ve Winchester Katedrali kullanılmıştır.",
+    "explanation_en": "The 1953 coronation scenes were filmed using Ely and Winchester Cathedrals doubling for Westminster Abbey.",
+    "imageAsset": "assets/images/questions/show_039_q07.png",
+    "visualPrompt_en": "Ornate white embroidered coronation gown and royal purple velvet robe beside a jeweled golden crown on a velvet cushion, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q08",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah Londra kapısı ve '10' numaralı detay, Kraliçe'nin her hafta başbakanlarla gizli görüşmeler yaptığı hangi ikonik adresi simgeler?",
+    "question_en": "Which iconic address—where the Queen holds weekly private audiences with Prime Ministers—does this glossy black door represent?",
+    "options_tr": [
+      "Windsor Kalesi",
+      "Buckingham Sarayı",
+      "Balmoral Kalesi",
+      "10 Downing Street"
+    ],
+    "options_en": [
+      "Windsor Castle",
+      "Buckingham Palace",
+      "Balmoral Castle",
+      "10 Downing Street"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "10 Downing Street dış cephesi ve kabine odası setleri Elstree Stüdyoları'nda birebir inşa edilmiştir.",
+    "explanation_en": "The exterior of 10 Downing Street and the Cabinet Room were built on the Elstree Studios backlot.",
+    "imageAsset": "assets/images/questions/show_039_q08.png",
+    "visualPrompt_en": "Glossy black British Georgian townhouse front door with a brass lion knocker and white fanlight window, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q09",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, The Crown'ın görkemli ve ağırbaşlı açılış tema müziğini besteleyen ünlü film müziği bestecisini hatırlatır; bu besteci kimdir?",
+    "question_en": "Who composed the stately, dramatic main title theme music for The Crown?",
+    "options_tr": [
+      "Hans Zimmer",
+      "Ramin Djawadi",
+      "John Williams",
+      "Howard Shore"
+    ],
+    "options_en": [
+      "Hans Zimmer",
+      "Ramin Djawadi",
+      "John Williams",
+      "Howard Shore"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizinin ana tema müziği Hans Zimmer tarafından bestelenmiştir.",
+    "explanation_en": "The Crown's main theme was composed by Hans Zimmer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_039_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated majestic orchestral brass and cello swell."
+  },
+  {
+    "id": "show_039_q10",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonda Prenses Margaret'ın büyük aşkı Albay Peter Townsend ile evlenmesine izin verilmediğinde sarayda yaşanan hangi gerilimi temsil eder?",
+    "question_en": "What central Season 1 conflict does this tense palace argument cue represent regarding Princess Margaret and Group Captain Peter Townsend?",
+    "options_tr": [
+      "Margaret'ın tahta geçmek istemesi",
+      "Kraliyet Evlilikleri Yasası ve kilise kuralları yüzünden Margaret'ın Townsend ile evlenmesinin engellenmesi",
+      "Philip'in donanmaya dönmesi",
+      "Churchill'in istifa etmesi"
+    ],
+    "options_en": [
+      "Margaret demanding the throne",
+      "Princess Margaret being blocked from marrying divorced Group Captain Peter Townsend",
+      "Philip returning to the Navy",
+      "Churchill resigning"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Margaret ve Elizabeth arasındaki kız kardeşlik bağı, Peter Townsend kriziyle ilk büyük sınavını verir.",
+    "explanation_en": "Princess Margaret's forbidden romance with Peter Townsend strains her relationship with Queen Elizabeth in Season 1.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_039_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated heavy oak palace doors closing firmly in a marble hallway."
+  },
+  {
+    "id": "show_039_q11",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda Kraliçe II. Elizabeth, kendisine yalan söyleyip gerçeği sakladığını öğrendiği kabine bakanına hangi sert sözlerle çıkışır?",
+    "question_en": "In Season 1, how does Queen Elizabeth II reprimand a minister for hiding the truth from her?",
+    "options_tr": [
+      "'Sarayı terk edin!'",
+      "'Hemen istifa mektubunuzu yazın!'",
+      "'Yönetmek benim işim değil ama düzgün yönetilmesini sağlamak benim işim. Bakanlarım bana yalan söylerse bunu nasıl yaparım?'",
+      "'Churchill'i geri çağıracağım.'"
+    ],
+    "options_en": [
+      "'Leave the palace!'",
+      "'Write your resignation immediately!'",
+      "'No, it is not my job to govern, but it is my job to ensure proper governance. How can I do that if my ministers lie and hide the truth?'",
+      "'I will recall Churchill.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Elizabeth, Lord Salisbury'yi azarladığı bu sahnede anayasal monarşideki rolünü net bir şekilde savunur.",
+    "explanation_en": "Elizabeth delivers this sharp rebuke to Lord Salisbury, asserting her constitutional duty.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q12",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Winston Churchill'in 52 yıllık kamu hizmetinden çıkardığı dersi anlattığı ve 1. sezonda genç Kraliçe'ye verdiği öğüt nedir?",
+    "question_en": "What lesson from 52 years of public service does Winston Churchill share with the young Queen in Season 1?",
+    "options_tr": [
+      "'Tahtta asla gülümsemeyin.'",
+      "'Asla basına güvenmeyin.'",
+      "'Her zaman askerleri dinleyin.'",
+      "'20 dakika içinde tatmin edici şekilde çözülemeyecek kadar karmaşık hiçbir sorun ya da ciddi hiçbir kriz yoktur.'"
+    ],
+    "options_en": [
+      "'Never smile on the throne.'",
+      "'Never trust the press.'",
+      "'Always listen to the generals.'",
+      "'There is no problem so complex, nor crisis so grave that it cannot be satisfactorily resolved within 20 minutes.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Churchill bu özgüvenli cümleyi tecrübesini göstermek için kullanır.",
+    "explanation_en": "Churchill boasts that no crisis is too grave to be resolved within 20 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q13",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonda Galler'deki 1966 kömür madeni atığı faciasının ardından bölgeye geç gittiği için vicdan azabı çeken Kraliçe'nin konusu olduğu bölüm hangisidir?",
+    "question_en": "Which poignant Season 3 episode depicts the 1966 Welsh coal-tip disaster and the Queen's delayed emotional response?",
+    "options_tr": [
+      "Aberfan",
+      "Bubbikins",
+      "Tywysog Cymru",
+      "Moondust"
+    ],
+    "options_en": [
+      "Aberfan",
+      "Bubbikins",
+      "Tywysog Cymru",
+      "Moondust"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Aberfan' bölümünde Olivia Colman'ın canlandırdığı Kraliçe, felaket yerine geç gidip ağlayamaması üzerine kendi duygusal mesafesiyle yüzleşir.",
+    "explanation_en": "'Aberfan' explores the Queen's guilt over her delayed visit and inability to weep in public after the 1966 tragedy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q14",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "4. sezonda Margaret Thatcher'ı canlandıran ve bu rolüyle Emmy kazanan Amerikalı oyuncu kimdir?",
+    "question_en": "Which actress played Prime Minister Margaret Thatcher in Season 4 of The Crown?",
+    "options_tr": [
+      "Meryl Streep",
+      "Gillian Anderson",
+      "Helena Bonham Carter",
+      "Marion Bailey"
+    ],
+    "options_en": [
+      "Meryl Streep",
+      "Gillian Anderson",
+      "Helena Bonham Carter",
+      "Marion Bailey"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gillian Anderson, 4. sezonda Margaret Thatcher rolüyle Emmy ve Altın Küre ödülleri kazandı.",
+    "explanation_en": "Gillian Anderson starred as Margaret Thatcher in Season 4, winning an Emmy and Golden Globe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q15",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 'Assassins' bölümünde 80. yaş günü için hediye edilen portresini görünce öfkelenen Winston Churchill, ressam Graham Sutherland'a ne der?",
+    "question_en": "In Season 1's 'Assassins,' how does Winston Churchill react to Graham Sutherland's brutally realistic 80th-birthday portrait of him?",
+    "options_tr": [
+      "Ressama şövalyelik verir",
+      "Tabloyu Buckingham Sarayı'na asar",
+      "Kendisini yaşlı ve çaresiz gösterdiği için tablodan nefret eder; tablo daha sonra eşi Clementine tarafından yakılır",
+      "Tabloyu Parlamentoya bağışlar"
+    ],
+    "options_en": [
+      "He knights the painter",
+      "He hangs it in Buckingham Palace",
+      "He despises how frail and old it makes him look; Clementine later has it burned",
+      "He donates it to Parliament"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Stephen Dillane'in canlandırdığı Graham Sutherland ile Churchill arasındaki sanat ve yaşlılık diyaloğu dizinin en beğenilen sahnelerindendir.",
+    "explanation_en": "Churchill clashes with painter Graham Sutherland over the unflattering portrait, which Clementine ultimately burns.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q16",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "4. sezonda gece yarısı Buckingham Sarayı'nın bahçesinden tırmanıp Kraliçe Elizabeth'in yatak odasına kadar giren ve onunla sohbet eden gerçek kişi kimdir?",
+    "question_en": "In Season 4, who is the real-life intruder who breaks into Buckingham Palace at night and sits on the Queen's bed to talk to her?",
+    "options_tr": [
+      "Martin Bashir",
+      "Lord Altrincham",
+      "Derek Jennings",
+      "Michael Fagan"
+    ],
+    "options_en": [
+      "Martin Bashir",
+      "Lord Altrincham",
+      "Derek Jennings",
+      "Michael Fagan"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tom Brooke tarafından canlandırılan Michael Fagan'ın 1982'deki saray baskını 'Fagan' bölümünde işlenir.",
+    "explanation_en": "Tom Brooke portrays Michael Fagan, whose 1982 break-in into the Queen's bedroom is depicted in Season 4.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q17",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "5. sezonda Kraliçe II. Elizabeth'in 1992 yılı için yaptığı konuşmada kullandığı ünlü Latince ifade nedir?",
+    "question_en": "What famous Latin phrase does Queen Elizabeth II use in Season 5 to describe the disastrous year of 1992?",
+    "options_tr": [
+      "Annus horribilis",
+      "Veni, vidi, vici",
+      "Carpe diem",
+      "Deus ex machina"
+    ],
+    "options_en": [
+      "Annus horribilis",
+      "Veni, vidi, vici",
+      "Carpe diem",
+      "Deus ex machina"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Windsor Kalesi yangını ve çocuklarının evlilik krizlerinin yaşandığı 1992'yi Kraliçe 'annus horribilis' (korkunç yıl) olarak niteler.",
+    "explanation_en": "The Queen calls 1992—marked by the Windsor Castle fire and royal divorces—her 'annus horribilis.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q18",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki alevler içindeki kale çatısı, 5. sezonda Kraliçe'nin 'annus horribilis' dediği 1992 yılında yaşanan hangi felaketi simgeler?",
+    "question_en": "Which 1992 disaster depicted in Season 5 does this illustration of a burning castle roof represent?",
+    "options_tr": [
+      "Balmoral Yangını",
+      "Windsor Kalesi Yangını",
+      "Buckingham Sarayı Yangını",
+      "Kensington Sarayı Yangını"
+    ],
+    "options_en": [
+      "The Balmoral fire",
+      "The Windsor Castle fire",
+      "The Buckingham Palace fire",
+      "The Kensington Palace fire"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "20 Kasım 1992'de Windsor Kalesi'nde çıkan büyük yangın, kraliyetin 1992 krizlerinin sembolü olur.",
+    "explanation_en": "The November 1992 Windsor Castle fire is a centerpiece of Season 5's 'Annus Horribilis' episode.",
+    "imageAsset": "assets/images/questions/show_039_q18.png",
+    "visualPrompt_en": "Stone medieval castle tower and roof engulfed in orange flames against a dark night sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q19",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki elmas yüzük ve beyaz gelinlik detayı, 4. sezonda Lady Diana Spencer'ın Prens Charles ile yaptığı hangi düğünü simgeler?",
+    "question_en": "Which royal wedding featured in Season 4 does this sapphire engagement ring and grand ivory wedding gown represent?",
+    "options_tr": [
+      "1960 Margaret ve Tony düğünü",
+      "1947 Elizabeth ve Philip düğünü",
+      "1981 Prens Charles ve Lady Diana düğünü",
+      "2005 Charles ve Camilla düğünü"
+    ],
+    "options_en": [
+      "The 1960 wedding of Margaret and Tony",
+      "The 1947 wedding of Elizabeth and Philip",
+      "The 1981 wedding of Prince Charles and Lady Diana",
+      "The 2005 wedding of Charles and Camilla"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "4. sezonda Diana'nın ünlü uzun duvaklı gelinliği ve mutsuz evliliğinin başlangıcı ayrıntılı işlenir.",
+    "explanation_en": "Season 4 depicts the 1981 royal wedding of Charles and Diana alongside the sapphire ring.",
+    "imageAsset": "assets/images/questions/show_039_q19.png",
+    "visualPrompt_en": "Oval blue sapphire engagement ring surrounded by diamonds resting beside delicate ivory lace bridal fabric, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q20",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki şövale ve yarım kalmış yaşlı adam portresi, 1. sezonda hangi iki karakter arasındaki gerilimli sanat tartışmasını simgeler?",
+    "question_en": "Which tense artistic confrontation in Season 1 does this wooden easel and unfinished portrait represent?",
+    "options_tr": [
+      "Elizabeth ve Billy Graham",
+      "Prens Philip ve fotoğrafçı Tony Armstrong-Jones",
+      "Kraliçe Mary ve Kral George VI",
+      "Winston Churchill ve ressam Graham Sutherland"
+    ],
+    "options_en": [
+      "Elizabeth and Billy Graham",
+      "Prince Philip and photographer Tony Armstrong-Jones",
+      "Queen Mary and King George VI",
+      "Winston Churchill and painter Graham Sutherland"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Churchill, 80. yaş portresinde yaşlılığının acımasızca yansıtılmasına tepki gösterir.",
+    "explanation_en": "Churchill clashes with artist Graham Sutherland over his unflattering 80th-birthday portrait.",
+    "imageAsset": "assets/images/questions/show_039_q20.png",
+    "visualPrompt_en": "Wooden painter's easel holding a somber oil-painted portrait of an elderly statesman in an armchair, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q21",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun başında henüz genç bir prensesken Kenya'da ağaç evindeyken Elizabeth'e babası Kral VI. George'un ölüm haberinin ulaştığı anı simgeler; babasını kim canlandırmıştır?",
+    "question_en": "In Season 1, while Elizabeth is in Kenya, she receives news of her father King George VI's death; who plays King George VI?",
+    "options_tr": [
+      "Jared Harris",
+      "Alex Jennings",
+      "Jeremy Northam",
+      "Matthew Goode"
+    ],
+    "options_en": [
+      "Jared Harris",
+      "Alex Jennings",
+      "Jeremy Northam",
+      "Matthew Goode"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jared Harris'in canlandırdığı Kral VI. George'un ölümüyle Elizabeth 25 yaşında Kraliçe olur.",
+    "explanation_en": "Jared Harris portrayed King George VI, whose death in 1952 makes Elizabeth Queen while she is in Kenya.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_039_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated solemn muffled BBC-style radio static and slow tolling bell."
+  },
+  {
+    "id": "show_039_q22",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 2. sezonda Prens Philip'in Gordonstoun yatılı okulunda geçirdiği zorlu günleri anlatırken duyulan İskoç gayda ve rüzgar atmosferini simgeler; dizide hangi iki karakter burada okumuştur?",
+    "question_en": "In Season 2, which two royal figures are shown attending the strict Scottish boarding school Gordonstoun?",
+    "options_tr": [
+      "Prens William ve Prens Harry",
+      "Prens Philip ve oğlu Prens Charles",
+      "Kral George VI ve Edward VIII",
+      "Lord Mountbatten ve Tony Blair"
+    ],
+    "options_en": [
+      "Prince William and Prince Harry",
+      "Prince Philip and his son Prince Charles",
+      "King George VI and Edward VIII",
+      "Lord Mountbatten and Tony Blair"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Philip kendi sert okul yıllarını Charles'ın da yaşamasını ister; bu durum baba-oğul arasında derin bir kırgınlık yaratır.",
+    "explanation_en": "Both Philip and a reluctant young Charles attend Gordonstoun, straining their father-son relationship.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_039_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated cold Scottish highland wind and distant lone bagpipe drone."
+  },
+  {
+    "id": "show_039_q23",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda Lord Altrincham'ın (John Heffernan) monarşiyi eleştiren yazısının ardından saraya davet edilip Kraliçe'ye televizyonla ilgili verdiği öneri nedir?",
+    "question_en": "In Season 2, after Lord Altrincham writes a scathing critique of the monarchy, what modernizing suggestion does he make to the Queen?",
+    "options_tr": [
+      "Buckingham Sarayı'nı satması",
+      "Tahttan çekilmesi",
+      "Noel konuşmasını televizyondan yayınlaması ve saraydaki elitizmi azaltması",
+      "Başbakanı kovması"
+    ],
+    "options_en": [
+      "To sell Buckingham Palace",
+      "To abdicate the throne",
+      "To broadcast the Christmas message on television and open the palace up",
+      "To dismiss the Prime Minister"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Altrincham'ın cesur önerileri üzerine 1957 Noel konuşması ilk kez televizyondan canlı yayınlanır.",
+    "explanation_en": "Altrincham's proposals lead directly to the first televised Royal Christmas Message in 1957.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q24",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonda Prens Charles (Josh O'Connor) Galler Prensi unvanını almadan önce Galce öğrenmek için kimin yanına gönderilir?",
+    "question_en": "In Season 3, who tutors Prince Charles in the Welsh language before his investiture as Prince of Wales?",
+    "options_tr": [
+      "Albay Peter Townsend",
+      "Başbakan Harold Wilson",
+      "Lord Mountbatten",
+      "Galler milliyetçisi profesör Edward Millward"
+    ],
+    "options_en": [
+      "Group Captain Peter Townsend",
+      "Prime Minister Harold Wilson",
+      "Lord Mountbatten",
+      "Welsh nationalist lecturer Edward Millward"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mark Lewis Jones'un oynadığı Edward Millward, başlangıçta monarşiye soğuk baksa da Charles ile ilginç bir anlayış geliştirir.",
+    "explanation_en": "Welsh republican lecturer Edward Millward tutors Charles in Aberystwyth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q25",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonda Prens Philip, 1969 Ay inişini televizyondan izlerken astronotların hayatıyla kendi saray görevlerini kıyaslayarak nasıl bir bunalıma ('Moondust') girer?",
+    "question_en": "In Season 3's 'Moondust,' how does the 1969 Apollo 11 Moon landing affect Prince Philip?",
+    "options_tr": [
+      "Kendi hayatını anlamsız ve kısıtlanmış hissedip orta yaş bunalımına girer; astronotlarla tanışınca hayal kırıklığı yaşar",
+      "NASA'ya katılmaya karar verir",
+      "Uçak mühendisliği okumaya başlar",
+      "Kraliçe'den boşanmak ister"
+    ],
+    "options_en": [
+      "He falls into a midlife crisis questioning his purpose, then feels let down meeting the astronauts",
+      "He applies to join NASA",
+      "He studies aerospace engineering",
+      "He asks the Queen for a divorce"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Philip, Neil Armstrong ve Buzz Aldrin'den derin felsefi yanıtlar beklerken sıradan cevaplar alınca sarsılır ve papazlarla bir destek grubuna döner.",
+    "explanation_en": "Philip expects profound cosmic insight from the Apollo 11 astronauts and is disillusioned by their ordinary small talk.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q26",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda ABD Başkanı John F. Kennedy ve Jacqueline Kennedy ile tanışan Kraliçe Elizabeth, Jackie'nin kendisi ve saray hakkında gizlice ne dediğini duyunca harekete geçer?",
+    "question_en": "In Season 2, what rumored remark by Jacqueline Kennedy about Queen Elizabeth and Buckingham Palace reaches the Queen?",
+    "options_tr": [
+      "Kraliçe'nin taçlarının sahte olduğunu söylediği",
+      "Sarayı 'eski püskü/bakımsız' ve Kraliçe'yi 'orta yaşlı sıradan bir kadın' olarak nitelediği",
+      "Prens Philip'i övdüğü",
+      "İngiltere yemeklerini beğendiği"
+    ],
+    "options_en": [
+      "That the Queen's crowns were fake",
+      "That the palace was shabby and the Queen was a 'middle-aged woman so incurious, unintelligent and unremarkable'",
+      "That Prince Philip was charming",
+      "That British food was wonderful"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bunun üzerine Elizabeth, Gana gezisinde cesur bir dansla ve politika hamlesiyle kendini kanıtlamaya karar verir.",
+    "explanation_en": "Stung by Jackie's remarks, Elizabeth asserts herself during a bold diplomatic trip to Ghana.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q27",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Margaret Thatcher, Kraliçe Elizabeth'in Balmoral Kalesi'ndeki 'Balmoral Testi'nden neden geçemez?",
+    "question_en": "In Season 4, why does Margaret Thatcher fail the royal family's informal 'Balmoral Test'?",
+    "options_tr": [
+      "Prens Charles ile tartıştığı için",
+      "Avda yanlışlıkla bir geyiği vurduğu için",
+      "Kırsal giyim kurallarını bilmediği, oyunlara uyum sağlayamadığı ve kocasını alıp erken ayrıldığı için",
+      "Yemeği beğenmediği için"
+    ],
+    "options_en": [
+      "She argues with Prince Charles",
+      "She accidentally shoots a stag",
+      "She wears improper attire, struggles with their parlor games, and leaves early with her husband",
+      "She refuses the dinner"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Buna karşın Diana Spencer, Balmoral'da tüm ailenin sevgisini kazanarak testi geçer—ancak sonradan bu evliliğin bedelini ağır öder.",
+    "explanation_en": "Thatcher clashes with the royals' country rituals at Balmoral, whereas Diana passes the test.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q28",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. sezonda Prenses Diana'nın 1995 tarihli ünlü BBC röportajını ('Üç kişilik bir evlilikti') yapan gazeteci Martin Bashir'i kim canlandırır?",
+    "question_en": "Who plays BBC journalist Martin Bashir, who conducts Princess Diana's explosive 1995 interview in Season 5?",
+    "options_tr": [
+      "Bertie Carvel",
+      "Dominic West",
+      "Jonny Lee Miller",
+      "Prasanna Puwanarajah"
+    ],
+    "options_en": [
+      "Bertie Carvel",
+      "Dominic West",
+      "Jonny Lee Miller",
+      "Prasanna Puwanarajah"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Prasanna Puwanarajah, Diana'yı röportaja ikna etmek için sahte belgeler kullanan Martin Bashir'i canlandırır.",
+    "explanation_en": "Prasanna Puwanarajah portrays Martin Bashir in Season 5.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q29",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki elmas broş ve siyah-beyaz televizyon ekranı, 2. sezonda Lord Altrincham'ın önerisiyle gerçekleşen hangi dönüm noktasını simgeler?",
+    "question_en": "Which 1957 milestone championed by Lord Altrincham in Season 2 does this vintage television set represent?",
+    "options_tr": [
+      "Kraliçe'nin Noel Konuşmasının ilk kez televizyondan yayınlanması",
+      "Taç Giyme töreninin radyoda okunması",
+      "Prens Philip'in röportajı",
+      "Winston Churchill'in veda konuşması"
+    ],
+    "options_en": [
+      "The first televised Royal Christmas Message",
+      "Radio broadcast of the Coronation",
+      "Prince Philip's interview",
+      "Churchill's farewell speech"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1957'de Kraliçe II. Elizabeth ilk kez televizyon kameraları karşısında Noel mesajını okur.",
+    "explanation_en": "Queen Elizabeth II delivers her first televised Christmas broadcast in 1957.",
+    "imageAsset": "assets/images/questions/show_039_q29.png",
+    "visualPrompt_en": "1950s wooden box television set with rabbit-ear antennas glowing softly in a formal sitting room, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q30",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eski kaset çalar ve mikrofon, 5. sezonda İngiliz basınının sızdırdığı hangi skandal telefon kaydını ('Tampongate' / Camillagate) hatırlatır?",
+    "question_en": "Which leaked private phone conversation scandal depicted in Season 5 does this cassette tape and headset represent?",
+    "options_tr": [
+      "Diana ile Martin Bashir'in provası",
+      "Prens Charles ile Camilla Parker Bowles arasındaki özel telefon görüşmesi kaydı",
+      "John Major ile Kraliçe'nin görüşmesi",
+      "Tony Blair'in seçim konuşması"
+    ],
+    "options_en": [
+      "Diana and Martin Bashir's rehearsal",
+      "The leaked 1989 phone call between Prince Charles and Camilla Parker Bowles ('Tampongate')",
+      "John Major's audience with the Queen",
+      "Tony Blair's campaign speech"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1989'da kaydedilip 1992–93'te basına sızan bu konuşma, 5. sezonda kraliyet krizini derinleştirir.",
+    "explanation_en": "The leaked 'Camillagate' recording causes massive embarrassment for Charles in Season 5.",
+    "imageAsset": "assets/images/questions/show_039_q30.png",
+    "visualPrompt_en": "Vintage black microcassette tape recorder with tangled magnetic tape beside a coiled telephone cord, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q31",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 4. sezonun '48:1' bölümünde Apartheid Güney Afrika'ya yaptırım konusunda Margaret Thatcher ile Kraliçe arasındaki gerilimi simgeler; genç Claire Foy bu bölümdeki hangi sahneyle Emmy kazandı?",
+    "question_en": "In Season 4's '48:1,' Claire Foy won an Emmy for a surprise cameo appearance as young Elizabeth; what moment does she reprise?",
+    "options_tr": [
+      "Süveyş Krizi konuşmasını",
+      "İlk bebeklerinin doğum duyurusunu",
+      "21. yaş gününde Güney Afrika'dan yaptığı 'Tüm hayatım size hizmete adanacak' radyo konuşmasını",
+      "Balmoral av konuşmasını"
+    ],
+    "options_en": [
+      "The Suez Crisis speech",
+      "Announcing her first child's birth",
+      "Her 21st birthday radio broadcast from South Africa pledging her life to service",
+      "A Balmoral hunting speech"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Claire Foy'un 1947 radyo konuşması, 4. sezonda Olivia Colman'ın Commonwealth yaptırımı krizine duygusal bir ayna tutar.",
+    "explanation_en": "Claire Foy's cameo delivering the 1947 Cape Town speech earned her a Primetime Emmy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_039_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated earnest young British woman speaking into a vintage 1940s radio microphone."
+  },
+  {
+    "id": "show_039_q32",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 6. sezon finalinde Kraliçe'nin kendi cenaze töreni provası ('London Bridge') sırasında duyduğu ve üç farklı dönemdeki Elizabeth'in hayaletleriyle yüzleştiği hangi enstrümanı simgeler?",
+    "question_en": "In the series finale ('Sleep, Dearie Sleep'), as Queen Elizabeth reviews her funeral plans, what haunting instrument accompanies her reflections?",
+    "options_tr": [
+      "Keman konçertosu",
+      "Kilise orgu",
+      "Askeri trampet",
+      "İskoç gaydası (Solo Gayda)"
+    ],
+    "options_en": [
+      "Violin concerto",
+      "Church pipe organ",
+      "Military snare drum",
+      "Solo Scottish bagpipes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bölüm ve dizi, Kraliçe'nin kendi tabutunun St George Şapeli'nden yürüyüp gitmesini hayal etmesi ve gayda sesiyle sona erer.",
+    "explanation_en": "The series finale closes with solo bagpipes as the Queen contemplates her own funeral and walks out of St George's Chapel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_039_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated mournful solo Scottish bagpipe lament echoing in a stone chapel."
+  },
+  {
+    "id": "show_039_q33",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Crown'ın ilk iki sezonunda Matt Smith'in Claire Foy'dan daha yüksek ücret alması hangi kamusal tartışmayı tetiklemiş ve yapımcı şirket Left Bank nasıl bir karar almıştır?",
+    "question_en": "What controversy erupted over Matt Smith being paid more than Claire Foy for Seasons 1–2, and what did Left Bank Pictures pledge afterward?",
+    "options_tr": [
+      "Cinsiyetler arası ücret eşitsizliği tartışması; gelecekte hiçbir oyuncunun Kraliçe'yi oynayan aktristen fazla almayacağı açıklandı",
+      "Yaş sınırı tartışması; tüm oyuncular eşitlendi",
+      "Telif tartışması; dizi iki sezon ertelendi",
+      "Sendika grevi; set Londra'dan taşındı"
+    ],
+    "options_en": [
+      "A gender pay gap controversy; producers pledged no actor would be paid more than the actress playing the Queen",
+      "An age-limit dispute",
+      "A royalty dispute delaying production",
+      "A union strike moving sets out of London"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Left Bank, Matt Smith'in Doctor Who şöhreti nedeniyle yüksek ücret aldığını açıklayıp özür diledi ve gelecek sezonlarda eşitlik sözü verdi.",
+    "explanation_en": "Left Bank apologized after the pay disparity surfaced and vowed no actor would out-earn the actress portraying the Queen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q34",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1. sezonun bütçesinde yer alan Londra dışı çekimlerde hangi ülke, genç Prenses Elizabeth'in 1952'deki Kenya ziyaretini canlandırmak için kullanıldı?",
+    "question_en": "During Season 1 production, which country doubled as Kenya for Princess Elizabeth's 1952 royal tour?",
+    "options_tr": [
+      "Avustralya",
+      "Güney Afrika",
+      "İspanya",
+      "Fas"
+    ],
+    "options_en": [
+      "Australia",
+      "South Africa",
+      "Spain",
+      "Morocco"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1. sezonda Güney Afrika Kenya yerine kullanılırken, 4. sezonda İspanya (Málaga ve Almería) Avustralya sahneleri için kullanıldı.",
+    "explanation_en": "South Africa doubled for Kenya in Season 1, while Spain doubled for Australia in Season 4.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q35",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "5. sezon yayınlanmadan önce Netflix'in tanıtım sayfasına ve fragman açıklamasına eklemek zorunda kaldığı uyarı metni neydi?",
+    "question_en": "Following criticism from figures like Judi Dench and John Major before Season 5, what disclaimer did Netflix add to the series?",
+    "options_tr": [
+      "Saray onaylı belgesel olduğu notu",
+      "18+ yaş sınırı uyarısı",
+      "Dizinin gerçek olaylardan esinlenen 'kurgusal bir dramatizasyon' olduğu uyarısı",
+      "Sadece 1990'ları kapsadığı notu"
+    ],
+    "options_en": [
+      "A palace-approved documentary badge",
+      "An 18+ age rating",
+      "A disclaimer describing it as a 'fictional dramatisation' inspired by real events",
+      "A note limiting it to the 1990s"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Eski başbakanlar John Major ve Tony Blair, 5. sezondaki tahttan çekilme lobisi sahnelerine sert tepki gösterince Netflix açıklama ekledi.",
+    "explanation_en": "After backlash from Judi Dench, John Major, and Tony Blair, Netflix added a 'fictional dramatisation' disclaimer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q36",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2022'de Kraliçe II. Elizabeth'in vefatının ardından 6. sezon çekimleri neden geçici olarak durduruldu ve Peter Morgan diziyi ne olarak tanımladı?",
+    "question_en": "After Queen Elizabeth II's death in September 2022, why did Peter Morgan pause Season 6 filming, and how did he describe the series?",
+    "options_tr": [
+      "Netflix 7. sezonu istedi",
+      "Senaryo tamamen iptal edildi",
+      "Imelda Staunton rolü bıraktı",
+      "'Saygı gereği' çekimlere ara verildi; Morgan diziyi Kraliçe'ye yazılmış 'bir aşk mektubu' olarak tanımladı"
+    ],
+    "options_en": [
+      "Netflix ordered a 7th season",
+      "The scripts were scrapped",
+      "Imelda Staunton stepped down",
+      "Filming paused 'out of respect'; Morgan called the series 'a love letter' to her"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Morgan, Kraliçe'nin ölümünün ardından saygı göstergesi olarak çekimleri durdurduğunu açıkladı.",
+    "explanation_en": "Peter Morgan expected filming to pause out of respect and called The Crown 'a love letter' to the Queen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q37",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Brooklyn Museum, 'The Queen and the Crown' adlı sanal sergisinde The Crown'ın kostümlerini Netflix'in hangi diğer ünlü dizisinin kostümleriyle birlikte sergilemiştir?",
+    "question_en": "In its virtual exhibition 'The Queen and the Crown,' costumes from The Crown were displayed alongside costumes from which other hit Netflix series?",
+    "options_tr": [
+      "The Queen's Gambit",
+      "Bridgerton",
+      "Stranger Things",
+      "Peaky Blinders"
+    ],
+    "options_en": [
+      "The Queen's Gambit",
+      "Bridgerton",
+      "Stranger Things",
+      "Peaky Blinders"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Brooklyn Museum, iki 'kraliçe' temalı yapım olan The Crown ve The Queen's Gambit'in kostümlerini aynı sergide buluşturdu.",
+    "explanation_en": "The Brooklyn Museum paired costumes from The Crown with those from The Queen's Gambit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q38",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki mücevher kutusu ve açık bir arka koltuk/kamyonet kapısı motifi, Şubat 2022'de 5. sezon çekimleri sırasında Yorkshire'da yaşanan hangi gerçek hırsızlık olayını simgeler?",
+    "question_en": "Which real-life February 2022 incident during Season 5 production does this illustration of stolen ornate props in Yorkshire represent?",
+    "options_tr": [
+      "Kraliçe'nin gerçek tacının kaybolması",
+      "Dizi araçlarından 150.000 sterlin değerinde replika mücevher ve dekorun çalınması",
+      "Kostüm deposunun yanması",
+      "Kamera lenslerinin kaybolması"
+    ],
+    "options_en": [
+      "The real Crown Jewels going missing",
+      "£150,000 worth of replica jewels and props being stolen from three production vehicles",
+      "A costume warehouse fire",
+      "Camera lenses being lost"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Şubat 2022'de Yorkshire'da üç yapım aracından Fabergé yumurtası replikaları dahil yaklaşık 150.000 sterlinlik dekor çalındı.",
+    "explanation_en": "Thieves raided three production vehicles in Yorkshire in February 2022, stealing £150,000 worth of props including replica Fabergé eggs.",
+    "imageAsset": "assets/images/questions/show_039_q38.png",
+    "visualPrompt_en": "Empty velvet-lined wooden prop crate with a broken padlock inside the back of a dark van, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_039_q39",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 6. sezonda Prens William ile Catherine Middleton'ın St Andrews Üniversitesi'ndeki tanışmasının ardından Kraliyet'in nasıl devam edeceğini simgeler; 6. sezonda genç William ve Kate'i kimler canlandırmıştır?",
+    "question_en": "In Season 6, who portray university-aged Prince William and Catherine Middleton?",
+    "options_tr": [
+      "Matt Smith ve Claire Foy",
+      "Josh O'Connor ve Emma Corrin",
+      "Ed McVey ve Meg Bellamy",
+      "Luther Ford ve Vanessa Kirby"
+    ],
+    "options_en": [
+      "Matt Smith and Claire Foy",
+      "Josh O'Connor and Emma Corrin",
+      "Ed McVey and Meg Bellamy",
+      "Luther Ford and Vanessa Kirby"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "6. sezonda genç William'ı Ed McVey, Catherine Middleton'ı ise Meg Bellamy canlandırmıştır.",
+    "explanation_en": "Ed McVey played Prince William and Meg Bellamy played Catherine Middleton in Season 6.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_039_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated university campus bell chiming over distant student chatter."
+  },
+  {
+    "id": "show_039_q40",
+    "showId": "show_039",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 3. sezonun 'Bubbikins' bölümünde Prens Philip'in annesi Prenses Alice'in (Jane Lapotaire) rahibe kıyafetiyle saraya gelişini ve basına verdiği samimi röportajı simgeler; Philip annesine yıllar boyunca neden mesafeli durmuştur?",
+    "question_en": "In Season 3's 'Bubbikins,' why is Prince Philip initially resentful when his mother, Princess Alice, arrives at Buckingham Palace in a nun's habit?",
+    "options_tr": [
+      "Basına gizli mektuplar verdiği için",
+      "Yunanistan'daki mirasını sattığı için",
+      "Kraliçe Elizabeth ile anlaşamadığı için",
+      "Çocukluğunda akıl hastanesine yatırılıp ailesinin dağıldığı dönemde kendisini terk ettiğini düşündüğü için"
+    ],
+    "options_en": [
+      "Because she leaked private letters",
+      "Because she sold his Greek inheritance",
+      "Because she clashed with Queen Elizabeth",
+      "Because he felt abandoned by her during his troubled childhood when she was institutionalized"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bölümün sonunda Philip annesinin Nazi işgali sırasında Yahudi bir aileyi kurtardığını öğrenince onunla barışır.",
+    "explanation_en": "Philip reconciles with his mother after learning of her heroism sheltering a Jewish family during WWII.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_039_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated gentle footsteps on stone tiles and soft rustle of fabric in a quiet room."
+  }
+]

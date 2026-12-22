@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_012_q01",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Forrest Gump karakterini canlandıran ve bu rolle En İyi Erkek Oyuncu Oscar'ını kazanan aktör kimdir?",
+    "question_en": "Which actor portrays Forrest Gump and won the Academy Award for Best Actor for the role?",
+    "options_tr": [
+      "Tom Hanks",
+      "Robin Williams",
+      "Kevin Costner",
+      "John Travolta"
+    ],
+    "options_en": [
+      "Tom Hanks",
+      "Robin Williams",
+      "Kevin Costner",
+      "John Travolta"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tom Hanks, Forrest Gump performansıyla üst üste ikinci kez En İyi Erkek Oyuncu Oscar'ını kazanmıştır.",
+    "explanation_en": "Tom Hanks won his second consecutive Academy Award for Best Actor for his performance as Forrest Gump.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q02",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Forrest'ın çocukluk arkadaşı ve hayatı boyunca aşık olduğu kadının adı nedir?",
+    "question_en": "What is the name of Forrest's childhood friend and lifelong love?",
+    "options_tr": [
+      "Sarah",
+      "Jenny Curran",
+      "Louise",
+      "Dorothy"
+    ],
+    "options_en": [
+      "Sarah",
+      "Jenny Curran",
+      "Louise",
+      "Dorothy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jenny Curran, Forrest'ın okul otobüsünde tanıştığı ilk arkadaşı ve hayatının aşkıdır.",
+    "explanation_en": "Jenny Curran is the first friend Forrest meets on the school bus and the love of his life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q03",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Forrest, hayat hikayesini yabancı insanlara anlatırken nerede oturmaktadır?",
+    "question_en": "Where is Forrest sitting while telling his life story to strangers?",
+    "options_tr": [
+      "Tren istasyonunda",
+      "Havaalanı bekleme salonunda",
+      "Otobüs durağındaki bir bankta",
+      "Bir parktaki çeşmenin yanında"
+    ],
+    "options_en": [
+      "At a train station",
+      "In an airport lounge",
+      "On a bench at a bus stop",
+      "Beside a park fountain"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Forrest, Savannah, Georgia'daki bir otobüs durağı bankında oturarak yanına gelenlere hayatını anlatır.",
+    "explanation_en": "Forrest sits on a bus stop bench in Savannah, Georgia, recounting his life story to people waiting beside him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q04",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Forrest'ın annesinin sıkça söylediği meşhur sözde hayat neye benzetilir?",
+    "question_en": "In Forrest's mother's famous saying, what is life compared to?",
+    "options_tr": [
+      "Bir rüzgar gülüne",
+      "Bir uzun yola",
+      "Bir yapboza",
+      "Bir kutu çikolataya"
+    ],
+    "options_en": [
+      "A pinwheel",
+      "A long road",
+      "A jigsaw puzzle",
+      "A box of chocolates"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bayan Gump, 'Hayat bir kutu çikolata gibidir; içinden ne çıkacağını asla bilemezsin' sözüyle tanınır.",
+    "explanation_en": "Mrs. Gump is known for saying, 'Life is like a box of chocolates; you never know what you're gonna get.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q05",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Forrest, Vietnam'da tanıştığı en yakın arkadaşı Bubba ile birlikte hangi işi kurmayı planlar?",
+    "question_en": "What business does Forrest plan to start with his best friend Bubba, whom he meets in the Army?",
+    "options_tr": [
+      "Karides avcılığı",
+      "Çiftlik işletmeciliği",
+      "Kamyon taşımacılığı",
+      "Restoran zinciri"
+    ],
+    "options_en": [
+      "Shrimping",
+      "Farming",
+      "Trucking",
+      "A restaurant chain"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bubba ve Forrest, savaştan sonra bir karides teknesi alıp birlikte karides avcılığı yapmaya söz verirler.",
+    "explanation_en": "Bubba and Forrest agree to buy a shrimp boat and go into the shrimping business together after the war.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q06",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Forrest'ın askerdeyken iyileşme sürecinde olağanüstü bir yetenek geliştirdiği spor hangisidir?",
+    "question_en": "Which sport does Forrest develop an extraordinary talent for while recovering in the Army?",
+    "options_tr": [
+      "Tenis",
+      "Masa tenisi",
+      "Beyzbol",
+      "Golf"
+    ],
+    "options_en": [
+      "Tennis",
+      "Ping-pong",
+      "Baseball",
+      "Golf"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Forrest, hastanede iyileşirken masa tenisi oynamaya başlar ve hızla dünya çapında bir oyuncu haline gelir.",
+    "explanation_en": "Forrest picks up ping-pong while recovering in the hospital and quickly becomes a world-class player.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q07",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki beyaz tüy, filmin başında ve sonunda neyin etrafında süzülerek hikayeyi çerçeveler?",
+    "question_en": "In the opening and closing scenes, where does this floating white feather land to frame the story?",
+    "options_tr": [
+      "Bir okul otobüsünün camına",
+      "Forrest'ın askeri şapkasının üstüne",
+      "Forrest'ın ayakkabılarının dibine",
+      "Bir karides teknesinin güvertesine"
+    ],
+    "options_en": [
+      "On a school bus window",
+      "On top of Forrest's army cap",
+      "At Forrest's feet by his sneakers",
+      "On the deck of a shrimp boat"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Beyaz tüy, filmin başında rüzgarla süzülüp Forrest'ın çamurlu spor ayakkabılarının dibine konar ve sonunda yine gökyüzüne yükselir.",
+    "explanation_en": "The white feather drifts through the air and lands at Forrest's muddy sneakers at the start, then rises back into the sky at the end.",
+    "imageAsset": "assets/images/questions/movie_012_q07.png",
+    "visualPrompt_en": "A single delicate white feather drifting gently down toward a pair of worn white sneakers resting beside a vintage brown leather suitcase on a sidewalk, warm sunlit afternoon atmosphere, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q08",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki metal destekler, çocuk Forrest'ın hangi sağlık sorununu düzeltmek için takılmıştır?",
+    "question_en": "What condition were these metal leg braces fitted to correct when Forrest was a child?",
+    "options_tr": [
+      "Kırık diz kapağı",
+      "Düz tabanlık",
+      "Kas yırtılması",
+      "Omurga eğriliği"
+    ],
+    "options_en": [
+      "A fractured kneecap",
+      "Flat feet",
+      "A torn muscle",
+      "A curved spine"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Doktor, Forrest'ın bacaklarının güçlü olduğunu ancak sırtının bir soru işareti kadar eğri olduğunu söyleyerek ona bacak destekleri takar.",
+    "explanation_en": "The doctor explains that Forrest's legs are strong, but his back is as crooked as a question mark, so he is fitted with leg braces.",
+    "imageAsset": "assets/images/questions/movie_012_q08.png",
+    "visualPrompt_en": "A pair of vintage 1950s metal orthopedic leg braces with leather straps lying on a wooden porch beside classic brown children's leather shoes, warm nostalgic lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q09",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu coşkulu sesleniş, zorbalardan kaçarken Forrest'ın bacak desteklerinden kurtulup koşmaya başlamasını sağlayan kime aittir?",
+    "question_en": "Who shouts this encouraging plea that prompts Forrest to break free of his leg braces and run from bullies?",
+    "options_tr": [
+      "Jenny",
+      "Bayan Gump",
+      "Teğmen Dan",
+      "Bubba"
+    ],
+    "options_en": [
+      "Jenny",
+      "Mrs. Gump",
+      "Lieutenant Dan",
+      "Bubba"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jenny'nin 'Koş Forrest, koş!' diye bağırmasıyla Forrest hızlanır, bacak destekleri parçalanır ve olağanüstü koşu yeteneği ortaya çıkar.",
+    "explanation_en": "Jenny's shout of 'Run, Forrest, run!' spurs Forrest to sprint so fast that his leg braces break apart, revealing his incredible speed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_012_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voiceover of a young girl urgently shouting 'Run, run!' with light outdoor wind ambience, no copyrighted film audio."
+  },
+  {
+    "id": "movie_012_q10",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ritmik top sesi, Forrest'ın askeri hastanede başlayıp Çin'e kadar uzanan hangi spor macerasını simgeler?",
+    "question_en": "This rhythmic ball sound represents which sport that takes Forrest from an Army hospital all the way to China?",
+    "options_tr": [
+      "Basketbol",
+      "Masa tenisi",
+      "Bilardo",
+      "Voleybol"
+    ],
+    "options_en": [
+      "Basketball",
+      "Ping-pong",
+      "Billiards",
+      "Volleyball"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Forrest, ABD Masa Tenisi Takımı'nın bir üyesi olarak Çin'e gider ve 'Ping-Pong Diplomasisi'nin bir parçası olur.",
+    "explanation_en": "Forrest travels to China as a member of the All-American Ping-Pong Team, becoming part of 'Ping-Pong Diplomacy.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_012_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio foley recording of rapid ping-pong ball bounces and paddle hits in a crisp indoor rally."
+  },
+  {
+    "id": "movie_012_q11",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Forrest'ın doğup büyüdüğü kurgusal kasabanın adı nedir?",
+    "question_en": "What is the name of the fictional Alabama town where Forrest grows up?",
+    "options_tr": [
+      "Maycomb",
+      "Sweet Home",
+      "Greenbow",
+      "Selma"
+    ],
+    "options_en": [
+      "Maycomb",
+      "Sweet Home",
+      "Greenbow",
+      "Selma"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Forrest, Alabama eyaletindeki kurgusal Greenbow kasabasında annesinin işlettiği pansiyonda büyür.",
+    "explanation_en": "Forrest grows up in the fictional town of Greenbow, Alabama, in the boarding house run by his mother.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q12",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Forrest'ın annesinin pansiyonunda kalan ve Forrest'ın yürüyüşünden dans figürleri esinlenen ünlü müzisyen kimdir?",
+    "question_en": "Which famous musician stays at Mrs. Gump's boarding house and adopts dance moves inspired by Forrest's leg braces?",
+    "options_tr": [
+      "Chuck Berry",
+      "Johnny Cash",
+      "Buddy Holly",
+      "Elvis Presley"
+    ],
+    "options_en": [
+      "Chuck Berry",
+      "Johnny Cash",
+      "Buddy Holly",
+      "Elvis Presley"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Genç Elvis Presley pansiyonda kalırken gitar çalar ve Forrest'ın bacak destekleriyle yaptığı hareketlerden meşhur dans stilini alır.",
+    "explanation_en": "A young Elvis Presley stays at the boarding house, plays guitar, and borrows his signature hip-shaking dance style from Forrest's movements.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q13",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Forrest'ın hızlı koşma yeteneği sayesinde Amerikan futbolu bursu kazandığı üniversite hangisidir?",
+    "question_en": "Which university awards Forrest a football scholarship because of his extraordinary running speed?",
+    "options_tr": [
+      "Alabama Üniversitesi",
+      "Auburn Üniversitesi",
+      "Georgia Üniversitesi",
+      "Tennessee Üniversitesi"
+    ],
+    "options_en": [
+      "University of Alabama",
+      "Auburn University",
+      "University of Georgia",
+      "University of Tennessee"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Forrest, efsanevi koç Bear Bryant yönetimindeki Alabama Üniversitesi'nde Amerikan futbolu oynar ve All-American seçilir.",
+    "explanation_en": "Forrest plays college football at the University of Alabama under legendary coach Bear Bryant and becomes an All-American.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q14",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Vietnam'da Forrest'ın takım komutanı olan ve savaşta iki bacağını kaybeden karakter kimdir?",
+    "question_en": "Who is Forrest's platoon leader in Vietnam who loses both of his legs in the war?",
+    "options_tr": [
+      "Çavuş Sims",
+      "Teğmen Dan Taylor",
+      "Yüzbaşı Miller",
+      "Binbaşı Briggs"
+    ],
+    "options_en": [
+      "Sergeant Sims",
+      "Lieutenant Dan Taylor",
+      "Captain Miller",
+      "Major Briggs"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gary Sinise'in canlandırdığı Teğmen Dan Taylor, ailesinin savaşta ölme geleneğini bozduğu için başlarda Forrest'a öfkelenir ancak sonra ortağı olur.",
+    "explanation_en": "Portrayed by Gary Sinise, Lieutenant Dan Taylor is initially bitter that Forrest saved his life, but later becomes his business partner.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q15",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Forrest, Vietnam'daki yaralı silah arkadaşlarını kurtardığı için Başkan Lyndon B. Johnson'dan hangi madalyayı alır?",
+    "question_en": "Which military decoration does Forrest receive from President Lyndon B. Johnson for rescuing his wounded comrades in Vietnam?",
+    "options_tr": [
+      "Gümüş Yıldız",
+      "Bronz Yıldız",
+      "Onur Madalyası",
+      "Üstün Hizmet Haçı"
+    ],
+    "options_en": [
+      "Silver Star",
+      "Bronze Star",
+      "Medal of Honor",
+      "Distinguished Service Cross"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Forrest, pusu sırasında pek çok asker arkadaşını güvenli bölgeye taşıdığı için ABD'nin en yüksek askeri nişanı olan Onur Madalyası'nı alır.",
+    "explanation_en": "Forrest is awarded the Medal of Honor, the United States' highest military decoration, for carrying several wounded soldiers to safety.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q16",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Teğmen Dan, Bubba Gump Shrimp Company'nin kazancını Forrest'ın 'bir tür meyve şirketi' sandığı hangi teknoloji şirketine yatırır?",
+    "question_en": "Into which tech company—which Forrest mistakes for 'some kind of fruit company'—does Lieutenant Dan invest their shrimping profits?",
+    "options_tr": [
+      "BlackBerry",
+      "Orange",
+      "Pear",
+      "Apple"
+    ],
+    "options_en": [
+      "BlackBerry",
+      "Orange",
+      "Pear",
+      "Apple"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Teğmen Dan, parayı Apple Computer'a yatırır ve bu yatırım Forrest'ı ömür boyu maddi kaygıdan kurtarır.",
+    "explanation_en": "Lieutenant Dan invests their money in Apple Computer, making Forrest so wealthy he never has to worry about money again.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q17",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Forrest, Jenny'nin evden ayrılmasının ardından Amerika Birleşik Devletleri boyunca yaklaşık ne kadar süre koşar?",
+    "question_en": "After Jenny leaves his house, roughly how long does Forrest run across the United States?",
+    "options_tr": [
+      "3 yıl 2 ay 14 gün 16 saat",
+      "1 yıl 6 ay 10 gün",
+      "5 yıl 4 ay 2 gün",
+      "2 yıl 8 ay 20 gün"
+    ],
+    "options_en": [
+      "3 years, 2 months, 14 days, and 16 hours",
+      "1 year, 6 months, and 10 days",
+      "5 years, 4 months, and 2 days",
+      "2 years, 8 months, and 20 days"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Forrest, okyanustan okyanusa defalarca koşarak tam 3 yıl, 2 ay, 14 gün ve 16 saat sonra yorulduğunu söyleyip eve döner.",
+    "explanation_en": "Forrest runs from coast to coast repeatedly for 3 years, 2 months, 14 days, and 16 hours before suddenly deciding he is tired and going home.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q18",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Forrest'ın satın alıp bu ikonik teknede adını verdiği kişi kimdir?",
+    "question_en": "After whom does Forrest name his shrimp boat shown here?",
+    "options_tr": [
+      "Annesi",
+      "Jenny",
+      "Bubba",
+      "Teğmen Dan"
+    ],
+    "options_en": [
+      "His mother",
+      "Jenny",
+      "Bubba",
+      "Lieutenant Dan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Forrest, dünyadaki en güzel isim olduğunu söyleyerek karides teknesine 'Jenny' adını verir.",
+    "explanation_en": "Forrest names his shrimp boat 'Jenny,' calling it the most beautiful name in the wide world.",
+    "imageAsset": "assets/images/questions/movie_012_q18.png",
+    "visualPrompt_en": "A weathered classic wooden Gulf Coast shrimp trawler with outstretched netting booms anchored in calm golden bayou water at sunset, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q19",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Forrest'ın uzun koşusu sırasında yüzündeki çamuru sildiği bu sarı tişört, hangi ünlü sembolün ilham kaynağı olarak gösterilir?",
+    "question_en": "When Forrest wipes mud from his face with this yellow T-shirt during his cross-country run, which famous symbol does it inspire?",
+    "options_tr": [
+      "Barış işareti",
+      "Güneş logosu",
+      "Gülen yüz (Smiley Face)",
+      "Yıldırım simgesi"
+    ],
+    "options_en": [
+      "The peace sign",
+      "A sunburst logo",
+      "The smiley face",
+      "A lightning bolt"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Çamurlu yüzünü sarı tişörte sildiğinde ortaya çıkan iz, tişört satıcısına ikonik gülen yüz tasarımını ilham eder.",
+    "explanation_en": "Wiping his muddy face on the yellow shirt leaves behind the iconic smiley face, inspiring a struggling T-shirt designer.",
+    "imageAsset": "assets/images/questions/movie_012_q19.png",
+    "visualPrompt_en": "A bright yellow cotton T-shirt held up against a desert highway backdrop with a simple mud smudge resembling a classic smiling face in the center, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q20",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Forrest'ın bu çim biçme makinesini kullanarak ücretsiz çim biçtiği yer neresidir?",
+    "question_en": "Where does Forrest volunteer to mow the grass for free using this riding lawnmower?",
+    "options_tr": [
+      "Beyaz Saray bahçesinde",
+      "Savannah şehir parkında",
+      "Alabama Üniversitesi kampüsünde",
+      "Greenbow'daki futbol sahasında"
+    ],
+    "options_en": [
+      "On the White House lawn",
+      "In a Savannah city park",
+      "On the University of Alabama campus",
+      "On the football field in Greenbow"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Zengin olduktan sonra bile çim biçmeyi çok sevdiği için Greenbow'daki futbol sahasının çimlerini ücretsiz biçer.",
+    "explanation_en": "Even after becoming a millionaire, Forrest enjoys mowing grass so much that he cuts the grass on Greenbow's football field for free.",
+    "imageAsset": "assets/images/questions/movie_012_q20.png",
+    "visualPrompt_en": "A vintage red riding lawnmower parked on a freshly cut lush green football field with crisp white yard lines on a sunny afternoon, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q21",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu şiddetli fırtına sesi, Forrest ve Teğmen Dan'in karides teknesiyle hayatta kaldığı hangi kasırgayı hatırlatır?",
+    "question_en": "This raging storm sound recalls which hurricane that Forrest and Lieutenant Dan survive aboard their shrimp boat?",
+    "options_tr": [
+      "Carmen Kasırgası",
+      "Katrina Kasırgası",
+      "Camille Kasırgası",
+      "Andrew Kasırgası"
+    ],
+    "options_en": [
+      "Hurricane Carmen",
+      "Hurricane Katrina",
+      "Hurricane Camille",
+      "Hurricane Andrew"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1974'teki Carmen Kasırgası limandaki diğer tüm tekneleri yok eder; sadece 'Jenny' ayakta kalır ve karides avcılığında tekel olurlar.",
+    "explanation_en": "Hurricane Carmen in 1974 destroys every other shrimp boat in the harbor, leaving 'Jenny' as the only surviving boat and making them rich.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_012_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio soundscape of howling hurricane winds, crashing ocean waves, and creaking wooden boat rigging."
+  },
+  {
+    "id": "movie_012_q22",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu narin piyano teması, filmin müziklerini besteleyen hangi ünlü bestecinin imzasını taşır?",
+    "question_en": "This gentle piano theme is the signature style of which composer who wrote the film's score?",
+    "options_tr": [
+      "John Williams",
+      "Alan Silvestri",
+      "Hans Zimmer",
+      "Thomas Newman"
+    ],
+    "options_en": [
+      "John Williams",
+      "Alan Silvestri",
+      "Hans Zimmer",
+      "Thomas Newman"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Alan Silvestri, filmin unutulmaz 'Feather Theme' (Tüy Teması) dahil tüm özgün müziklerini bestelemiştir.",
+    "explanation_en": "Alan Silvestri composed the film's original score, including the iconic gentle piano 'Feather Theme.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_012_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio solo piano piece in a warm, wistful, feather-light major key style evoking nostalgic cinema, original composition."
+  },
+  {
+    "id": "movie_012_q23",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Forrest Gump filmi, 1986 yılında yayımlanan aynı adlı romanın hangi yazarına dayanmaktadır?",
+    "question_en": "Forrest Gump is based on the 1986 novel of the same name by which author?",
+    "options_tr": [
+      "John Grisham",
+      "Nicholas Sparks",
+      "Winston Groom",
+      "Pat Conroy"
+    ],
+    "options_en": [
+      "John Grisham",
+      "Nicholas Sparks",
+      "Winston Groom",
+      "Pat Conroy"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Winston Groom'un 1986 tarihli romanından Eric Roth tarafından senaryolaştırılmıştır.",
+    "explanation_en": "The film was adapted by screenwriter Eric Roth from Winston Groom's 1986 novel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q24",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Forrest Gump'ın yönetmeni kimdir?",
+    "question_en": "Who directed Forrest Gump?",
+    "options_tr": [
+      "Steven Spielberg",
+      "Ron Howard",
+      "Barry Levinson",
+      "Robert Zemeckis"
+    ],
+    "options_en": [
+      "Steven Spielberg",
+      "Ron Howard",
+      "Barry Levinson",
+      "Robert Zemeckis"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Robert Zemeckis, Forrest Gump ile En İyi Yönetmen Oscar'ını kazanmıştır.",
+    "explanation_en": "Robert Zemeckis directed Forrest Gump and won the Academy Award for Best Director for it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q25",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Bubba'nın tam adı nedir?",
+    "question_en": "What is Bubba's full name?",
+    "options_tr": [
+      "Benjamin Buford Blue",
+      "Bernard Benjamin Brooks",
+      "Bobby Buford Brown",
+      "Billy Ray Blue"
+    ],
+    "options_en": [
+      "Benjamin Buford Blue",
+      "Bernard Benjamin Brooks",
+      "Bobby Buford Brown",
+      "Billy Ray Blue"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bubba, asker otobüsünde Forrest'a kendisini 'Benjamin Buford Blue, ama insanlar bana Bubba der' şeklinde tanıtır.",
+    "explanation_en": "On the Army bus, Bubba introduces himself to Forrest as 'Benjamin Buford Blue, but people call me Bubba.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q26",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Forrest, Başkan John F. Kennedy ile Beyaz Saray'da buluştuğunda hangi içecekten yaklaşık 15 tane içtiğini söyler?",
+    "question_en": "When Forrest meets President John F. Kennedy at the White House, which drink does he say he had about fifteen of?",
+    "options_tr": [
+      "Coca-Cola",
+      "Dr Pepper",
+      "Root Beer",
+      "Limonata"
+    ],
+    "options_en": [
+      "Coca-Cola",
+      "Dr Pepper",
+      "Root Beer",
+      "Lemonade"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Forrest, ücretsiz olduğu için yaklaşık 15 şişe Dr Pepper içtiğini ve bu yüzden Başkan Kennedy'ye tuvalete gitmesi gerektiğini söylediğini anlatır.",
+    "explanation_en": "Forrest explains he drank about fifteen Dr Peppers because they were free, which leads him to tell President Kennedy he has to pee.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q27",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Forrest, Başkan Richard Nixon'ın tavsiyesiyle kaldığı hangi otelde yanlışlıkla ünlü bir siyasi skandalı ortaya çıkarır?",
+    "question_en": "At which hotel, recommended by President Richard Nixon, does Forrest accidentally report the break-in that triggers a famous political scandal?",
+    "options_tr": [
+      "Waldorf Astoria",
+      "Plaza Oteli",
+      "Watergate Oteli",
+      "Mayflower Oteli"
+    ],
+    "options_en": [
+      "Waldorf Astoria",
+      "The Plaza Hotel",
+      "The Watergate Hotel",
+      "The Mayflower Hotel"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Forrest, Watergate Oteli'ndeki odasından karşı binada el feneriyle dolaşan adamları görüp güvenliği arar ve Watergate skandalını başlatır.",
+    "explanation_en": "From his room at the Watergate Hotel, Forrest spots men with flashlights in the building across the way and calls security, sparking the Watergate scandal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q28",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Forrest'ın oğlunun (küçük Forrest) çocukluk halini canlandıran ve daha sonra 'Altıncı His' ile ünlenen oyuncu kimdir?",
+    "question_en": "Which actor, later famous for 'The Sixth Sense,' plays Forrest's young son, Forrest Jr.?",
+    "options_tr": [
+      "Macaulay Culkin",
+      "Elijah Wood",
+      "Joseph Gordon-Levitt",
+      "Haley Joel Osment"
+    ],
+    "options_en": [
+      "Macaulay Culkin",
+      "Elijah Wood",
+      "Joseph Gordon-Levitt",
+      "Haley Joel Osment"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Haley Joel Osment, ilk sinema filmi olan Forrest Gump'ta küçük Forrest karakterini canlandırmıştır.",
+    "explanation_en": "Haley Joel Osment made his feature film debut portraying Forrest Jr. in Forrest Gump.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q29",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Forrest'ın bavulunda taşıdığı ve küçük Forrest'a da okuduğu bu resimli çocuk kitabı hangisidir?",
+    "question_en": "Which classic children's picture book does Forrest carry in his suitcase and later read to his son?",
+    "options_tr": [
+      "Curious George (Meraklı George)",
+      "Goodnight Moon",
+      "Charlotte'un Ağı",
+      "Winnie-the-Pooh"
+    ],
+    "options_en": [
+      "Curious George",
+      "Goodnight Moon",
+      "Charlotte's Web",
+      "Winnie-the-Pooh"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Forrest, beyaz tüyü 'Curious George' kitabının içine koyar ve bu kitap filmin sonunda küçük Forrest'ın çantasından çıkar.",
+    "explanation_en": "Forrest tucks the white feather inside his copy of 'Curious George,' the same book his son takes to school at the end of the film.",
+    "imageAsset": "assets/images/questions/movie_012_q29.png",
+    "visualPrompt_en": "A worn vintage yellow-covered hardcover children's picture book with a playful little brown monkey motif resting on a wooden bench next to a white feather, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q30",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Jenny'nin Forrest'a hediye ettiği ve Forrest'ın Amerika boyunca koşarken giydiği bu spor ayakkabılar hangi ikonik modeldir?",
+    "question_en": "Which iconic sneaker model does Jenny gift to Forrest, which he wears on his cross-country run?",
+    "options_tr": [
+      "Converse Chuck Taylor",
+      "Nike Cortez",
+      "Adidas Superstar",
+      "Reebok Classic"
+    ],
+    "options_en": [
+      "Converse Chuck Taylor",
+      "Nike Cortez",
+      "Adidas Superstar",
+      "Reebok Classic"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jenny, Forrest'a beyaz-kırmızı-mavi renkli klasik Nike Cortez spor ayakkabıları hediye eder.",
+    "explanation_en": "Jenny gives Forrest a pair of classic white, red, and blue Nike Cortez running shoes.",
+    "imageAsset": "assets/images/questions/movie_012_q30.png",
+    "visualPrompt_en": "A pair of classic 1970s white leather retro running sneakers with a bold red side stripe and blue midsole accent sitting neatly on a wooden porch, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q31",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu akustik gitar tınısı, Jenny'nin bir kulüpte sahne aldığı sırada Forrest'ın onu savunmak için sahneye çıktığı hangi dönemi hatırlatır?",
+    "question_en": "This acoustic guitar strumming recalls the scene where Jenny performs at a club and Forrest rushes the stage to defend her; what is she performing as?",
+    "options_tr": [
+      "Caz piyanisti",
+      "Rock davulcusu",
+      "Folk gitaristi (Bobbi Dylan)",
+      "Opera sanatçısı"
+    ],
+    "options_en": [
+      "A jazz pianist",
+      "A rock drummer",
+      "A folk guitarist (Bobbi Dylan)",
+      "An opera singer"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jenny, Memphis'te bir kulüpte 'Bobbi Dylan' sahne adıyla akustik gitar eşliğinde 'Blowin' in the Wind' şarkısını söyler.",
+    "explanation_en": "Jenny performs 'Blowin' in the Wind' with an acoustic guitar at a Memphis club under the stage name 'Bobbi Dylan.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_012_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio recording of gentle 1960s folk-style acoustic guitar strumming with subtle smoky club room ambience."
+  },
+  {
+    "id": "movie_012_q32",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu mikrofon kesintisi, Forrest'ın Washington'daki savaş karşıtı mitingde hangi anıtın önünde konuşurken yaşanır?",
+    "question_en": "This microphone cutout occurs while Forrest is speaking at an anti-war rally in Washington in front of which landmark?",
+    "options_tr": [
+      "Özgürlük Anıtı",
+      "Jefferson Anıtı",
+      "Mount Rushmore",
+      "Lincoln Anıtı"
+    ],
+    "options_en": [
+      "Statue of Liberty",
+      "Jefferson Memorial",
+      "Mount Rushmore",
+      "Lincoln Memorial"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Forrest, Lincoln Anıtı'nın önünde konuşurken bir subay kabloları çeker; konuşması duyulmaz ama hemen ardından Jenny onu kalabalığın arasından görüp havuza koşar.",
+    "explanation_en": "While Forrest speaks in front of the Lincoln Memorial, an officer unplugs the cables, cutting his speech short right before Jenny spots him and runs through the Reflecting Pool.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_012_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio sound effect of an outdoor PA microphone feedback squeal followed by a sharp electrical unplug pop and distant crowd murmur."
+  },
+  {
+    "id": "movie_012_q33",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Forrest'ın çocukken yapılan zeka testinde çıkan IQ puanı kaçtır?",
+    "question_en": "What is Forrest's IQ score shown on the school principal's chart when he is a child?",
+    "options_tr": [
+      "75",
+      "68",
+      "80",
+      "70"
+    ],
+    "options_en": [
+      "75",
+      "68",
+      "80",
+      "70"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Okul müdürü, devlet okuluna kabul sınırının 80 olduğunu ve Forrest'ın IQ puanının 75 çıktığını belirtir.",
+    "explanation_en": "The school principal explains that the state cutoff for public school is 80 and Forrest's IQ tested at 75.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q34",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Forrest'ın adı, Amerikan İç Savaşı'ndan hangi tarihi figüre ithafen verilmiştir?",
+    "question_en": "Which historical figure from the American Civil War is Forrest named after?",
+    "options_tr": [
+      "Ulysses S. Grant",
+      "Nathan Bedford Forrest",
+      "Robert E. Lee",
+      "Stonewall Jackson"
+    ],
+    "options_en": [
+      "Ulysses S. Grant",
+      "Nathan Bedford Forrest",
+      "Robert E. Lee",
+      "Stonewall Jackson"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Annesi, insanlara bazen mantıklı olmayan şeyler yapıldığını hatırlatmak için ona Konfederasyon generali Nathan Bedford Forrest'ın adını vermiştir.",
+    "explanation_en": "His mother named him after Confederate general Nathan Bedford Forrest to remind him that sometimes people do things that just don't make no sense.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q35",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Forrest, Dick Cavett Show'a konuk olduğunda yanındaki hangi ünlü müzisyene 'Imagine' şarkısının sözleri için ilham verir?",
+    "question_en": "While appearing as a guest on The Dick Cavett Show, which famous musician does Forrest inadvertently inspire to write 'Imagine'?",
+    "options_tr": [
+      "Paul McCartney",
+      "Bob Dylan",
+      "John Lennon",
+      "Elton John"
+    ],
+    "options_en": [
+      "Paul McCartney",
+      "Bob Dylan",
+      "John Lennon",
+      "Elton John"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Forrest, Çin'de insanların mülkü ve dini olmadığını anlatınca John Lennon 'Hayal etmesi zor' ve 'Denersen kolay' diyerek 'Imagine'ın sözlerine gönderme yapar.",
+    "explanation_en": "When Forrest describes China as having 'no possessions' and 'no religion too,' John Lennon responds with lines that become the lyrics to 'Imagine.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q36",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Teğmen Dan, Forrest ve Jenny'nin düğününe geldiğinde yeni protez bacaklarının hangi malzemeden yapıldığını söyler?",
+    "question_en": "When Lieutenant Dan arrives at Forrest and Jenny's wedding, what material does he say his new prosthetic legs are made of?",
+    "options_tr": [
+      "Karbon fiber",
+      "Paslanmaz çelik",
+      "Alüminyum",
+      "Titanyum alaşımı"
+    ],
+    "options_en": [
+      "Carbon fiber",
+      "Stainless steel",
+      "Aluminum",
+      "Titanium alloy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Teğmen Dan, yeni bacaklarının uzay mekiğinde kullanılan malzemeyle aynı olan titanyum alaşımından yapıldığını söyler.",
+    "explanation_en": "Lieutenant Dan tells Forrest his new legs are made of titanium alloy—the same material used on the space shuttle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q37",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Forrest Gump, 67. Akademi Ödülleri'nde toplam kaç Oscar kazanmıştır?",
+    "question_en": "How many Academy Awards did Forrest Gump win at the 67th Oscars?",
+    "options_tr": [
+      "6",
+      "4",
+      "8",
+      "10"
+    ],
+    "options_en": [
+      "6",
+      "4",
+      "8",
+      "10"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Forrest Gump, 13 dalda aday gösterildiği 67. Oscar Ödülleri'nde En İyi Film, Yönetmen, Erkek Oyuncu, Uyarlama Senaryo, Kurgu ve Görsel Efekt dahil 6 Oscar kazanmıştır.",
+    "explanation_en": "Nominated for 13 Oscars, Forrest Gump won 6: Best Picture, Director, Actor, Adapted Screenplay, Film Editing, and Visual Effects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q38",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Forrest, Alabama Üniversitesi'ndeki tarihi olayda yere düşen bu defteri kime uzatır?",
+    "question_en": "During the historic integration event at the University of Alabama, to whom does Forrest hand back this dropped notebook?",
+    "options_tr": [
+      "Vali George Wallace'a",
+      "Vivian Malone'a",
+      "Rosa Parks'a",
+      "Koç Bear Bryant'a"
+    ],
+    "options_en": [
+      "Governor George Wallace",
+      "Vivian Malone",
+      "Rosa Parks",
+      "Coach Bear Bryant"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Forrest, 1963'teki 'Stand in the Schoolhouse Door' olayı sırasında üniversiteye giren ilk siyah öğrencilerden Vivian Malone'un düşürdüğü defteri yerden alıp ona verir.",
+    "explanation_en": "During the 1963 'Stand in the Schoolhouse Door' incident, Forrest picks up and returns a dropped notebook to Vivian Malone, one of the first Black students to enroll.",
+    "imageAsset": "assets/images/questions/movie_012_q38.png",
+    "visualPrompt_en": "A classic 1960s spiral-bound college notebook lying on the stone steps of a brick university auditorium in bright daylight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_012_q39",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hızlı mekanik ses, temel eğitim sırasında Forrest'ın rekor sürede söküp taktığı hangi tüfeğe aittir?",
+    "question_en": "This rapid mechanical clicking represents which rifle that Forrest assembles in record time during basic training?",
+    "options_tr": [
+      "M1 Garand",
+      "AK-47",
+      "M14",
+      "Winchester"
+    ],
+    "options_en": [
+      "M1 Garand",
+      "AK-47",
+      "M14",
+      "Winchester"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Forrest, temel eğitimde M14 piyade tüfeğini rekor hızla söküp takarak eğitim çavuşunu şaşkına çevirir.",
+    "explanation_en": "During basic training, Forrest astonishes his drill sergeant by assembling his M14 rifle in record time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_012_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio foley of rapid metallic mechanical parts snapping and locking together cleanly, like assembling a precision device."
+  },
+  {
+    "id": "movie_012_q40",
+    "showId": "movie_012",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu sakin akşam sesi eşliğinde Forrest, vefat eden Jenny'yi nereye defnetmiştir?",
+    "question_en": "Accompanied by this peaceful evening ambience, where does Forrest bury Jenny after she passes away?",
+    "options_tr": [
+      "Savannah şehir mezarlığına",
+      "Annesinin yanına şehir kilisesine",
+      "Bubba'nın ailesinin kasabasına",
+      "Çocukluklarında tırmandıkları büyük ağacın altına"
+    ],
+    "options_en": [
+      "In a Savannah city cemetery",
+      "Next to his mother at the town church",
+      "In Bubba's family hometown",
+      "Under the large tree they climbed as children"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Forrest, Jenny'yi çocukluklarında birlikte vakit geçirdikleri büyük meşe ağacının altına defneder ve ona küçük Forrest'ın mektubunu bırakır.",
+    "explanation_en": "Forrest buries Jenny beneath the large oak tree where they spent time together as children and leaves her a letter from Forrest Jr.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_012_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio nature ambience of gentle wind rustling through oak leaves with soft distant songbirds at dusk."
+  }
+]

@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_018_q01",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sıkı Dostlar (Goodfellas, 1990) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Goodfellas (1990)?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma",
+      "Sergio Leone"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma",
+      "Sergio Leone"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Goodfellas, Martin Scorsese tarafından yönetilmiştir.",
+    "explanation_en": "Goodfellas was directed by Martin Scorsese.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q02",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film, suç muhabiri Nicholas Pileggi'nin hangi kitabından uyarlanmıştır?",
+    "question_en": "From which book by crime reporter Nicholas Pileggi was Goodfellas adapted?",
+    "options_tr": [
+      "The Irishman",
+      "The Godfather",
+      "Casino",
+      "Wiseguy"
+    ],
+    "options_en": [
+      "The Irishman",
+      "The Godfather",
+      "Casino",
+      "Wiseguy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film Nicholas Pileggi'nin 'Wiseguy' kitabından uyarlanmıştır.",
+    "explanation_en": "The film was adapted from Nicholas Pileggi's book 'Wiseguy.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q03",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde ana karakter Henry Hill'i hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor portrayed the main character Henry Hill?",
+    "options_tr": [
+      "Paul Sorvino",
+      "Joe Pesci",
+      "Ray Liotta",
+      "Robert De Niro"
+    ],
+    "options_en": [
+      "Paul Sorvino",
+      "Joe Pesci",
+      "Ray Liotta",
+      "Robert De Niro"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Henry Hill rolünü Ray Liotta canlandırmıştır.",
+    "explanation_en": "Ray Liotta portrayed Henry Hill.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q04",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "James 'Jimmy' Conway rolünü kim canlandırmıştır?",
+    "question_en": "Who played James 'Jimmy' Conway in Goodfellas?",
+    "options_tr": [
+      "Al Pacino",
+      "Harvey Keitel",
+      "Ray Liotta",
+      "Robert De Niro"
+    ],
+    "options_en": [
+      "Al Pacino",
+      "Harvey Keitel",
+      "Ray Liotta",
+      "Robert De Niro"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jimmy Conway karakterini Robert De Niro oynamıştır.",
+    "explanation_en": "Robert De Niro played Jimmy Conway.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q05",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tommy DeVito rolüyle En İyi Yardımcı Erkek Oyuncu Oscar'ını kazanan oyuncu kimdir?",
+    "question_en": "Who won the Academy Award for Best Supporting Actor for playing Tommy DeVito?",
+    "options_tr": [
+      "Joe Pesci",
+      "Ray Liotta",
+      "Robert De Niro",
+      "Paul Sorvino"
+    ],
+    "options_en": [
+      "Joe Pesci",
+      "Ray Liotta",
+      "Robert De Niro",
+      "Paul Sorvino"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Joe Pesci, Tommy DeVito rolüyle Oscar kazanmıştır.",
+    "explanation_en": "Joe Pesci won the Oscar for playing Tommy DeVito.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q06",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Henry Hill'in eşi Karen Hill karakterini kim canlandırmıştır?",
+    "question_en": "Which actress portrayed Henry Hill's wife, Karen Hill?",
+    "options_tr": [
+      "Edie Falco",
+      "Michelle Pfeiffer",
+      "Sharon Stone",
+      "Lorraine Bracco"
+    ],
+    "options_en": [
+      "Edie Falco",
+      "Michelle Pfeiffer",
+      "Sharon Stone",
+      "Lorraine Bracco"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Karen Hill rolünü Lorraine Bracco oynamıştır (daha sonra The Sopranos'ta Dr. Melfi olmuştur).",
+    "explanation_en": "Lorraine Bracco played Karen Hill.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q07",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mafya lideri Paul 'Paulie' Cicero'yu canlandıran oyuncu kimdir?",
+    "question_en": "Who portrayed mafia capo Paul 'Paulie' Cicero?",
+    "options_tr": [
+      "Frank Vincent",
+      "Chazz Palminteri",
+      "Paul Sorvino",
+      "Tony Sirico"
+    ],
+    "options_en": [
+      "Frank Vincent",
+      "Chazz Palminteri",
+      "Paul Sorvino",
+      "Tony Sirico"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Paul Cicero karakterini Paul Sorvino canlandırmıştır.",
+    "explanation_en": "Paul Sorvino played Paul Cicero.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q08",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin daha genç Henry'nin sesinden duyulan en ünlü açılış cümlesi nedir?",
+    "question_en": "What is the famous opening narration line of Goodfellas?",
+    "options_tr": [
+      "New York benim şehrimdi",
+      "Para her kapıyı açar",
+      "İnsanlar mafyadan korkar",
+      "Kendimi bildim bileli hep bir gangster olmak istemişimdir (As far back as I can remember, I always wanted to be a gangster)"
+    ],
+    "options_en": [
+      "New York was my city",
+      "Money opens every door",
+      "People fear the mob",
+      "As far back as I can remember, I always wanted to be a gangster"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Henry Hill filmi 'As far back as I can remember, I always wanted to be a gangster' sözüyle açar.",
+    "explanation_en": "The film opens with 'As far back as I can remember, I always wanted to be a gangster.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q09",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Joe Pesci'nin restoran masasında Ray Liotta'yı gerdiği meşhur doğaçlama sahnesinin repliği nedir?",
+    "question_en": "What iconic line drives Joe Pesci's tense improvised restaurant confrontation with Henry Hill?",
+    "options_tr": [
+      "I smell a rat",
+      "Funny how? Like I'm a clown? (Nasıl komik? Palyaço muyum ben?)",
+      "Are you talking to me?",
+      "Say hello to my little friend"
+    ],
+    "options_en": [
+      "I smell a rat",
+      "Funny how? Like I'm a clown?",
+      "Are you talking to me?",
+      "Say hello to my little friend"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tommy'nin 'Funny how? Like I'm a clown, I amuse you?' çıkışı sinema tarihinin en ünlü gerilim anlarındandır.",
+    "explanation_en": "Tommy's 'Funny how? Like I'm a clown?' is one of cinema's most iconic improvised moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q10",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Henry ve Karen'ın arka kapıdan mutfağın içinden geçerek gece kulübüne girdiği 2 dakika 25 saniyelik tek plan sahne hangi mekanda geçer?",
+    "question_en": "In which nightclub does the famous 2-minute-25-second continuous Steadicam tracking shot take place?",
+    "options_tr": [
+      "Copacabana",
+      "Bamboo Lounge",
+      "Studio 54",
+      "Cotton Club"
+    ],
+    "options_en": [
+      "Copacabana",
+      "Bamboo Lounge",
+      "Studio 54",
+      "Cotton Club"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Copacabana gece kulübüne giriş sahnesi kesintisiz Steadicam çekimiyle sinema derslerinde okutulmaktadır.",
+    "explanation_en": "The famous tracking shot takes place entering the Copacabana nightclub.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q11",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Paulie'nin hapishanede yemek hazırlarken sarımsağı jiletle nasıl doğraması ünlüdür?",
+    "question_en": "In the prison cooking scene, how does Paulie famously slice the garlic?",
+    "options_tr": [
+      "Hiç sarımsak kullanmaz",
+      "Tavada eriyecek kadar incecik, jiletle doğrar",
+      "Rendeleyip suyunu sıkar",
+      "Büyük parçalar halinde ezer"
+    ],
+    "options_en": [
+      "He never uses garlic",
+      "So thin with a razor blade that it liquefies in the pan",
+      "Grated and squeezed",
+      "Crushed in big chunks"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Henry Hill, Paulie'nin sarımsağı jiletle tavada eriyecek kadar ince doğradığını anlatır.",
+    "explanation_en": "Henry describes Paulie slicing garlic with a razor so thin it liquefies in the pan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q12",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Goodfellas'tan toplam kaç oyuncu daha sonra HBO dizisi The Sopranos'ta rol almıştır?",
+    "question_en": "How many actors from Goodfellas later appeared in the HBO series The Sopranos?",
+    "options_tr": [
+      "10 oyuncu",
+      "5 oyuncu",
+      "27 oyuncu",
+      "50 oyuncu"
+    ],
+    "options_en": [
+      "10 actors",
+      "5 actors",
+      "27 actors",
+      "50 actors"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "The Independent ve Ekşi Şeyler'e göre Goodfellas'tan toplam 27 oyuncu The Sopranos'ta oynamıştır.",
+    "explanation_en": "A total of 27 Goodfellas actors later appeared in The Sopranos.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q13",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Spider (Örümcek) karakterini canlandıran ve daha sonra The Sopranos'ta Christopher Moltisanti olan oyuncu kimdir?",
+    "question_en": "Who played 'Spider' in Goodfellas (and later Christopher Moltisanti in The Sopranos)?",
+    "options_tr": [
+      "Tony Sirico",
+      "Vincent Pastore",
+      "Michael Imperioli",
+      "Steve Van Zandt"
+    ],
+    "options_en": [
+      "Tony Sirico",
+      "Vincent Pastore",
+      "Michael Imperioli",
+      "Steve Van Zandt"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Michael Imperioli, Tommy tarafından vurulan Spider rolünü oynamıştır.",
+    "explanation_en": "Michael Imperioli played Spider.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q14",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Billy Batts karakterini kim canlandırmıştır?",
+    "question_en": "Who played Billy Batts, who tells Tommy 'Now go home and get your shinebox'?",
+    "options_tr": [
+      "Tony Darrow",
+      "Frank Vincent",
+      "Chuck Low",
+      "Paul Sorvino"
+    ],
+    "options_en": [
+      "Tony Darrow",
+      "Frank Vincent",
+      "Chuck Low",
+      "Paul Sorvino"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Billy Batts rolünü Frank Vincent canlandırmıştır.",
+    "explanation_en": "Frank Vincent played Billy Batts.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q15",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmdeki ikonik 'F-word' (fuck ve türevleri) kelimesi toplam kaç kez kullanılmıştır (Ekşi Şeyler'e göre)?",
+    "question_en": "According to Ekşi Şeyler, roughly how many times is the word 'fuck' (and its variants) spoken in Goodfellas?",
+    "options_tr": [
+      "600 kez",
+      "321 kez",
+      "50 kez",
+      "100 kez"
+    ],
+    "options_en": [
+      "600 times",
+      "321 times",
+      "50 times",
+      "100 times"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmde 321 kez kullanılmış olup bunların yaklaşık yarısı Joe Pesci tarafından söylenmiştir.",
+    "explanation_en": "It is used 321 times, with roughly half spoken by Joe Pesci.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q16",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yapımcılar filmin adını başlangıçta 'Wise Guy' koymayı planlarken neden 'Goodfellas'ta karar kılmışlardır?",
+    "question_en": "Why did the filmmakers change the title from 'Wise Guy' to 'Goodfellas'?",
+    "options_tr": [
+      "Kitabın yazarı izin vermediği için",
+      "Stüdyo daha uzun bir isim istediği için",
+      "İtalyanca telaffuzu zor olduğu için",
+      "Brian De Palma'nın Wise Guys filmi ve aynı adlı TV dizisiyle karışmaması için"
+    ],
+    "options_en": [
+      "The author refused permission",
+      "The studio wanted a longer title",
+      "Italian pronunciation was hard",
+      "To avoid confusion with Brian De Palma's Wise Guys and the TV series Wiseguy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "1986 filmi Wise Guys ve 1987-1990 dizisi Wiseguy ile karışmaması için Goodfellas adı seçilmiştir.",
+    "explanation_en": "They chose Goodfellas to avoid confusion with Wise Guys (1986) and the TV series Wiseguy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q17",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ray Liotta, Henry Hill rolüne hazırlanmak için ne dinlemiştir?",
+    "question_en": "How did Ray Liotta prepare for his role as Henry Hill?",
+    "options_tr": [
+      "Sicilya'da altı ay yaşayarak",
+      "Gerçek Henry Hill ile her gün buluşarak",
+      "Gerçek Henry Hill'in FBI ses kasetlerini dinleyerek",
+      "Sadece The Godfather izleyerek"
+    ],
+    "options_en": [
+      "Living in Sicily for six months",
+      "Meeting the real Henry Hill daily",
+      "By listening to FBI audio tapes of the real Henry Hill",
+      "Watching only The Godfather"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Scorsese çekimlerden önce Liotta'nın gerçek Hill ile görüşmesini istememiş; Liotta FBI ses kayıtlarını dinleyerek hazırlanmıştır.",
+    "explanation_en": "Liotta listened to FBI cassette tapes of the real Henry Hill, avoiding meeting him before filming.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q18",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jimmy Conway karakteri gerçek hayatta hangi gangsterden esinlenilmiştir?",
+    "question_en": "Which real-life mobster inspired Robert De Niro's character Jimmy Conway?",
+    "options_tr": [
+      "Tommy DeSimone",
+      "Paul Vario",
+      "John Gotti",
+      "Jimmy 'The Gent' Burke"
+    ],
+    "options_en": [
+      "Tommy DeSimone",
+      "Paul Vario",
+      "John Gotti",
+      "Jimmy 'The Gent' Burke"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jimmy Conway gerçek hayattaki Jimmy 'Gent' Burke'ten esinlenilmiştir.",
+    "explanation_en": "Jimmy Conway was inspired by Jimmy 'The Gent' Burke.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q19",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tommy DeVito ve Paulie Cicero karakterleri gerçek hayatta sırasıyla hangi iki isimden uyarlanmıştır?",
+    "question_en": "Which two real-life figures inspired Tommy DeVito and Paulie Cicero respectively?",
+    "options_tr": [
+      "Lucky Luciano ve Meyer Lansky",
+      "Sammy Gravano ve Carlo Gambino",
+      "Al Capone ve Frank Nitti",
+      "Tommy 'Two Gun' DeSimone ve Paul Vario"
+    ],
+    "options_en": [
+      "Lucky Luciano and Meyer Lansky",
+      "Sammy Gravano and Carlo Gambino",
+      "Al Capone and Frank Nitti",
+      "Tommy 'Two Gun' DeSimone and Paul Vario"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tommy DeVito, Tommy DeSimone'dan; Paul Cicero ise Paul Vario'dan uyarlanmıştır.",
+    "explanation_en": "Tommy DeVito was based on Tommy DeSimone, and Paul Cicero on Paul Vario.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q20",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ekşi Şeyler'e göre Joe Pesci'nin 'Nasıl komik?' sahnesi gerçek hayatta neye dayanmaktadır?",
+    "question_en": "According to Ekşi Şeyler, what inspired Joe Pesci's 'Funny how?' scene?",
+    "options_tr": [
+      "Wiseguy kitabının ilk bölümüne",
+      "Scorsese'nin babasının bir hikayesine",
+      "Pesci'nin Chicago'da sarhoş gangsterler arasında bizzat şahit olduğu benzer bir olaya",
+      "Bir tiyatro oyununa"
+    ],
+    "options_en": [
+      "The first chapter of Wiseguy",
+      "A story from Scorsese's father",
+      "A similar real-life incident Pesci witnessed among drunk mobsters in Chicago",
+      "A stage play"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Pesci gençliğinde garsonluk yaparken bir gangsterin 'Komik olduğumu mu düşünüyorsun?' tepkisiyle karşılaştığı olayı anlatmıştır.",
+    "explanation_en": "It was inspired by a real-life incident Joe Pesci witnessed with mobsters in Chicago.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q21",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Copacabana tek plan (tracking shot) sahnesi toplam kaç kez çekilmiştir ve ışıklandırması ne kadar sürmüştür?",
+    "question_en": "How many takes did the Copacabana tracking shot require, and how long did its lighting take?",
+    "options_tr": [
+      "Tek seferde çekildi, 1 saat sürdü",
+      "25 kez çekildi, 1 gün sürdü",
+      "100 kez çekildi, 1 hafta sürdü",
+      "8 kez çekildi, ışıklandırması 2 gün sürdü"
+    ],
+    "options_en": [
+      "1 take, 1 hour",
+      "25 takes, 1 day",
+      "100 takes, 1 week",
+      "8 takes, with lighting taking 2 days"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ekşi Şeyler'e göre 2 dk 25 sn'lik sahnenin ışıklandırması 2 gün sürmüş ve sahne 8 kez çekilmiştir.",
+    "explanation_en": "Lighting took two days and the shot was filmed 8 times.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q22",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yapımcılar Copacabana sahnesinde neden gece kulübüne ön kapıdan değil arka mutfak kapısından girmiştir?",
+    "question_en": "Why did the Copacabana shot enter through the back kitchen door instead of the front?",
+    "options_tr": [
+      "Yağmur yağdığı için",
+      "Ön kapıdan girmek için izin alamadıkları için",
+      "Karen'ın babası mutfakta çalıştığı için",
+      "Mutfak dekoru daha ucuz olduğu için"
+    ],
+    "options_en": [
+      "It was raining",
+      "Because they couldn't get permission to enter through the front door",
+      "Karen's father worked there",
+      "The kitchen set was cheaper"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ön kapı çekim izni alınamayınca Scorsese ve Steadicam operatörü Larry McConkey arka kapıyı kullanmıştır.",
+    "explanation_en": "They couldn't get permission for the front entrance, leading to the iconic back-door kitchen path.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q23",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Billy Batts'in (Frank Vincent) mutfak bıçağıyla bıçaklandığı sahne deneme gösteriminde nasıl bir tepkiye yol açmıştır?",
+    "question_en": "How did test audiences react to the scene where Tommy stabs Billy Batts in the trunk/bar?",
+    "options_tr": [
+      "Herkes alkışladı",
+      "Onlarca izleyici rahatsız olup sinema salonunu terk etti",
+      "Polis çağrıldı",
+      "Kimse tepki vermedi"
+    ],
+    "options_en": [
+      "Everyone applauded",
+      "Dozens of people walked out of the theater",
+      "Police were called",
+      "No one reacted"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Billy Batts'in mutfak bıçağıyla 7 kez bıçaklandığı sahne sonrası ilk deneme gösteriminde onlarca kişi salonu terk etmiştir.",
+    "explanation_en": "Dozens of viewers walked out of the test screening due to the visceral violence.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q24",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Martin Scorsese'nin annesi ve babası (Catherine ve Charles Scorsese) filmde hangi sahnelerde yer almıştır?",
+    "question_en": "Which family members of Martin Scorsese appear in supporting roles in Goodfellas?",
+    "options_tr": [
+      "Kardeşi (polis memuru)",
+      "Annesi (Tommy'nin annesi rolünde) ve babası (hapishanede et sosuna soğan doğrayan mahkum)",
+      "Amcası (yargıç)",
+      "Kızı (genç Karen)"
+    ],
+    "options_en": [
+      "His brother as a cop",
+      "His mother (as Tommy's mother) and father (chopping onions in prison)",
+      "His uncle as a judge",
+      "His daughter as young Karen"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Catherine Scorsese Tommy'nin annesini, Charles Scorsese ise hapishanedeki mahkumlardan Vinnie'yi oynamıştır.",
+    "explanation_en": "Martin Scorsese's mother played Tommy's mother, and his father played Vinnie in prison.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q25",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Spider karakterini oynayan Michael Imperioli vurulma sahnesinde elini kesip hastaneye gittiğinde doktorlar neden paniklemiştir?",
+    "question_en": "When Michael Imperioli went to the hospital after cutting his hand during Spider's shooting scene, why did doctors panic?",
+    "options_tr": [
+      "Göğsündeki kurşun yarası makyajını gerçek sandıkları için",
+      "Yanlış kan grubu verildiği için",
+      "Alerjik şok geçirdiği için",
+      "Silahı yanında götürdüğü için"
+    ],
+    "options_en": [
+      "They mistook the fake bullet-wound makeup on his chest for real gunshot wounds",
+      "Wrong blood type",
+      "He had an allergic shock",
+      "He brought a prop gun"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Doktorlar makyajı gerçek mermi yarası sanıp telaşlanmış, makyaj olduğunu öğrenince onu sıranın en arkasına göndermişlerdir.",
+    "explanation_en": "Doctors mistook the squib makeup on his chest for real gunshot wounds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q26",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lorraine Bracco'nun canlandırdığı Karen Hill'in filmde taktığı mücevherlerin özelliği nedir?",
+    "question_en": "What was unique about the jewelry worn by Lorraine Bracco as Karen Hill?",
+    "options_tr": [
+      "Silahlı korumalar eşliğinde kiralanan gerçek altın ve değerli taşlardı",
+      "Bracco'nun kendi ailesine aitti",
+      "Kağıttan yapılmıştı",
+      "Tamamı plastikti"
+    ],
+    "options_en": [
+      "They were real gold and gems guarded by armed security",
+      "Bracco's family heirlooms",
+      "Made of paper",
+      "All plastic props"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mücevherler gerçek olup silahlı muhafızlar tarafından korunuyordu.",
+    "explanation_en": "The jewelry was genuine and protected by armed guards on set.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q27",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Genç Henry'i oynayan Christopher Serrone hangi fiziksel özelliğini Ray Liotta ile uydurmak için lens takmıştır?",
+    "question_en": "What did young Henry actor Christopher Serrone wear to match Ray Liotta's appearance?",
+    "options_tr": [
+      "Sarışın peruk",
+      "Takma burun",
+      "Mavi kontakt lensler",
+      "Boy uzatan ayakkabı"
+    ],
+    "options_en": [
+      "A blonde wig",
+      "A prosthetic nose",
+      "Blue contact lenses",
+      "Platform shoes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kahverengi gözlü Serrone, Ray Liotta'nın mavi gözlerine uyması için mavi lens takmıştır.",
+    "explanation_en": "Brown-eyed Serrone wore blue contact lenses to match Ray Liotta's eyes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q28",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Genç Henry (Serrone) ve yetişkin Henry (Liotta) arasındaki devamlılık farkı olarak Ekşi Şeyler'de hangi detay belirtilir?",
+    "question_en": "What handedness continuity detail differs between young Henry and adult Henry?",
+    "options_tr": [
+      "Büyük Henry kekemedir",
+      "Genç Henry gözlüklüdür",
+      "Genç Henry topaldır",
+      "Genç Henry sağ elini kullanırken büyük Henry (Ray Liotta) solaktır"
+    ],
+    "options_en": [
+      "Adult Henry stutters",
+      "Young Henry wears glasses",
+      "Young Henry limps",
+      "Young Henry is right-handed, while adult Henry (Ray Liotta) is left-handed"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Genç Henry sağlak, Ray Liotta ise solaktır.",
+    "explanation_en": "Young Henry uses his right hand, whereas Ray Liotta is left-handed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q29",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Goodfellas'ta 'Fat Andy' karakterini oynayan gerçek NYPD polisi Louis Eppolito 2005 yılında neyle suçlanıp hüküm giymiştir?",
+    "question_en": "What happened to former NYPD officer Louis Eppolito, who played 'Fat Andy' in Goodfellas?",
+    "options_tr": [
+      "Oscar kazandı",
+      "Belediye başkanı seçildi",
+      "Polis şefi oldu",
+      "Haraç, gasp ve cinayet suçlarından 80 yıl hapis cezasına çarptırıldı"
+    ],
+    "options_en": [
+      "He won an Oscar",
+      "He was elected mayor",
+      "He became police chief",
+      "He was convicted of racketeering, extortion, and murder"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eppolito ve ortağı 2005'te mafya adına cinayet ve gasp suçlarından tutuklanıp 80'er yıl hapis almıştır.",
+    "explanation_en": "Eppolito was arrested and sentenced for murder, extortion, and racketeering.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q30",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Harvey Keitel'ın kızı Stella Keitel hangi küçük rolde yer almıştır?",
+    "question_en": "Who appeared as one of Henry and Karen's young daughters?",
+    "options_tr": [
+      "Martin Scorsese'nin kızı",
+      "Robert De Niro'nun kızı",
+      "Harvey Keitel'ın kızı Stella Keitel",
+      "Ray Liotta'nın yeğeni"
+    ],
+    "options_en": [
+      "Martin Scorsese's daughter",
+      "Robert De Niro's daughter",
+      "Harvey Keitel's daughter, Stella Keitel",
+      "Ray Liotta's niece"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kızlardan birini Harvey Keitel'ın kızı Stella Keitel oynamıştır.",
+    "explanation_en": "Harvey Keitel's daughter Stella Keitel played one of their daughters.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q31",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Goodfellas kaç gün süren çekim takvimiyle tamamlanmıştır?",
+    "question_en": "Over how many days was Goodfellas filmed between May and August 1989?",
+    "options_tr": [
+      "365 günde",
+      "180 günde",
+      "30 günde",
+      "72 günde"
+    ],
+    "options_en": [
+      "365 days",
+      "180 days",
+      "30 days",
+      "72 days"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 3 Mayıs 1989 – 9 Ağustos 1989 arasında 72 günde çekilmiştir.",
+    "explanation_en": "It was filmed in 72 days from May 3 to August 9, 1989.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q32",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Jimmy Conway rolü için Robert De Niro'dan önce hangi oyuncu düşünülmüştü (Ekşi Şeyler'e göre)?",
+    "question_en": "According to Ekşi Şeyler, which actor was considered for Jimmy Conway?",
+    "options_tr": [
+      "Kevin Costner",
+      "Harrison Ford",
+      "John Malkovich",
+      "Tom Hanks"
+    ],
+    "options_en": [
+      "Kevin Costner",
+      "Harrison Ford",
+      "John Malkovich",
+      "Tom Hanks"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jimmy Conway rolü için John Malkovich, Henry Hill için ise Sean Penn düşünülmüştü.",
+    "explanation_en": "John Malkovich was considered for Jimmy Conway (and Sean Penn for Henry Hill).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q33",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ünlü eleştirmen Roger Ebert Goodfellas'ı nasıl nitelendirmiştir?",
+    "question_en": "How did film critic Roger Ebert describe Goodfellas?",
+    "options_tr": [
+      "Şimdiye kadar yapılmış en iyi mafya filmi",
+      "Sadece bir The Godfather taklidi",
+      "Scorsese'nin en zayıf işi",
+      "Fazla uzun bir belgesel"
+    ],
+    "options_en": [
+      "The best mafia movie ever made",
+      "Just a Godfather imitation",
+      "Scorsese's weakest work",
+      "An overly long documentary"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Roger Ebert filmi 'şimdiye kadar yapılmış en iyi mafya filmi' olarak göstermiştir.",
+    "explanation_en": "Roger Ebert hailed it as the greatest mafia film ever made.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q34",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Billy Batts'in Tommy DeVito'yu çileden çıkaran ve kavgayı başlatan ünlü sözü nedir?",
+    "question_en": "What taunt from Billy Batts enrages Tommy DeVito in the bar?",
+    "options_tr": [
+      "İtalyancan çok kötü",
+      "Patronun seni sevmiyor",
+      "Sen hiç iyi bir aşçı değilsin",
+      "Git evine, boya sandığını getir! (Now go home and get your fuckin' shinebox!)"
+    ],
+    "options_en": [
+      "Your Italian is awful",
+      "Your boss hates you",
+      "You're a terrible cook",
+      "Now go home and get your fuckin' shinebox!"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tommy'nin eski ayakkabı boyacılığına gönderme yapan 'get your shinebox' sözü olayları tetikler.",
+    "explanation_en": "Batts taunts Tommy with 'Now go home and get your fuckin' shinebox!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q35",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Henry Hill'in 'Lufthansa Soygunu'ndan sonra Jimmy Conway'in neden ekibin diğer üyelerini tek tek ortadan kaldırmaya başladığı görülür?",
+    "question_en": "After the Lufthansa heist, why does Jimmy Conway start eliminating his accomplices?",
+    "options_tr": [
+      "Tommy'ye saldırdıkları için",
+      "Parayı çaldıkları için",
+      "Polise teslim oldukları için",
+      "Dikkat çekici pahalı harcamalar yapıp polisin dikkatini çektikleri için (Morrie'nin peruğu, pembe Cadillac, kürk manto)"
+    ],
+    "options_en": [
+      "Because they attacked Tommy",
+      "Because they stole his cut",
+      "Because they surrendered to police",
+      "Because they drew police attention by buying flashy items like pink Cadillacs and mink coats"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jimmy harcama yapmamalarını söylemesine rağmen pembe Cadillac ve kürk manto alan ortaklarını panikle öldürtür.",
+    "explanation_en": "They ignored Jimmy's warnings and bought flashy items like a pink Cadillac and fur coat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q36",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tommy DeVito 'made man' (resmi mafya üyesi) yapılacağı yalanıyla götürüldüğü evde kapıyı açtığında ne söyler ve neyle karşılaşır?",
+    "question_en": "What happens when Tommy DeVito walks into an empty room expecting to be 'made'?",
+    "options_tr": [
+      "Jimmy'yi orada bulur",
+      "Yüzüğünü takar ve kutlama yapar",
+      "'Oh, no!' der ve başından vurularak Billy Batts'in intikamı için infaz edilir",
+      "Polisler tarafından tutuklanır"
+    ],
+    "options_en": [
+      "He finds Jimmy waiting there",
+      "He puts on his ring and celebrates",
+      "He realizes it's a trap, says 'Oh, no!', and is shot dead in retaliation for Billy Batts",
+      "He is arrested by police"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Billy Batts 'made man' olduğu için izinsiz öldürülmesinin bedelini Tommy aynı şekilde öder.",
+    "explanation_en": "Tommy realizes it's a setup and is executed in retaliation for killing a made man, Billy Batts.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q37",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Henry Hill'in filmdeki en kaotik gününü anlatan ve sürekli helikopter tarafından takip edildiği sahnede arka planda ne yapması gerekir?",
+    "question_en": "During Henry Hill's paranoid, cocaine-fueled final day under helicopter surveillance, what mundane domestic task is he trying to finish?",
+    "options_tr": [
+      "Arabayı tamir etmek",
+      "Evi boyamak",
+      "Ailesi için akşam yemeği sosunu ve etlerini pişirmek (ve uyuşturucu paketlemek)",
+      "Vergi beyannamesi doldurmak"
+    ],
+    "options_en": [
+      "Fixing the car",
+      "Painting the house",
+      "Cooking Sunday dinner sauce and meat while moving cocaine",
+      "Filing taxes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Henry bir yandan makarna sosunu karıştırıp kardeşine etleri kontrol ettirirken bir yandan da helikopterden kaçmaya çalışır.",
+    "explanation_en": "He frantically tries to cook dinner sauce while trafficking drugs under helicopter surveillance.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q38",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Goodfellas'ta Henry ve Karen'a yapılan gerçek federal tanık koruma teklifini yapan savcıyı filmde kim canlandırmıştır?",
+    "question_en": "Who played the federal prosecutor offering witness protection to Henry and Karen in the film?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Robert Loggia",
+      "Chazz Palminteri",
+      "Gerçek hayattaki savcı Edward McDonald kendisini oynadı"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Robert Loggia",
+      "Chazz Palminteri",
+      "Real-life prosecutor Edward McDonald played himself"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eski federal savcı Edward McDonald filmde bizzat kendisini canlandırarak doğaçlama oynamıştır.",
+    "explanation_en": "Real-life prosecutor Edward McDonald played himself in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q39",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Karen'ın Henry'nin sevgilisinin kapısına dayanıp komşulara bağırdığı ve sonradan Henry'nin yüzüne silah dayadığı sahnede Karen'ın silahı ateşlememesinin ardından ne olur?",
+    "question_en": "When Karen holds a gun to sleeping Henry's face and threatens him, what makes her stop?",
+    "options_tr": [
+      "Polisler kapıyı kırar",
+      "Silah tutukluk yapar",
+      "Henry silahı elinden alıp Karen'a karşı aynı şekilde korkutur ve evi terk eder",
+      "Çocuklar uyanır"
+    ],
+    "options_en": [
+      "Police break down the door",
+      "The gun jams",
+      "Henry wrestles the gun away and yells at her before leaving",
+      "The kids wake up"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Henry silahı elinden alır ve Karen'ı tehdit ederek ayrılır.",
+    "explanation_en": "Henry wrestles the gun from her hand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q40",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Goodfellas 1990 yılında Chicago Film Eleştirmenleri Birliği (CFCA) tarafından hangi ödülü kazanmıştır?",
+    "question_en": "Which award did Goodfellas win from the Chicago Film Critics Association in 1990?",
+    "options_tr": [
+      "En İyi Film (Best Film)",
+      "Ödül alamadı",
+      "Sadece En İyi Kurgu",
+      "Sadece En İyi Kostüm"
+    ],
+    "options_en": [
+      "Best Film",
+      "None",
+      "Only Best Editing",
+      "Only Best Costume"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Goodfellas, Chicago Film Eleştirmenleri Birliği'nin En İyi Film ödülünü kazanmıştır.",
+    "explanation_en": "It won the Chicago Film Critics Association Award for Best Film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q41",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Goodfellas çekimleri sırasında Henry Hill ve Tommy'nin gençliğini oynayan oyuncuların yanı sıra, genç Henry'nin mahallesindeki en büyük hayali neydi?",
+    "question_en": "As a teenager working at the cab stand across the street, what perks does young Henry say made him feel superior to everyone else?",
+    "options_tr": [
+      "Film yıldızı olmak",
+      "Para, park yeri sorunu olmaması, herkesin saygısı ve kurallara uymamak",
+      "Ünlü bir boksör olmak",
+      "Belediye başkanı olmak"
+    ],
+    "options_en": [
+      "Becoming a movie star",
+      "Money, no waiting in lines, respect, and being above the law",
+      "Becoming a boxer",
+      "Becoming mayor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Henry normal vatandaşların 'ölü/ezik' (schnooks) gibi kurallara uyduğunu, kendilerininse her kapıdan geçtiğini anlatır.",
+    "explanation_en": "He explains they broke rules, never waited in lines, and lived above ordinary 'schnooks.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q42",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Henry Hill'in 'Eğer bir soygun veya cinayet işlersen asla yapmaman gereken şey nedir?' kuralı Jimmy tarafından nasıl ifade edilir?",
+    "question_en": "What cardinal rule do Jimmy and Henry stress after a big score like the Lufthansa heist?",
+    "options_tr": [
+      "Hiçbir şey satın alma ve dikkat çekme (Don't buy anything!)",
+      "Ülkeyi terk et",
+      "Parayı yak",
+      "Polise rüşvet ver"
+    ],
+    "options_en": [
+      "Don't buy anything and don't draw attention",
+      "Leave the country",
+      "Burn the cash",
+      "Bribe the police"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jimmy her şey yatışana kadar kimsenin pahalı bir şey almamasını emreder.",
+    "explanation_en": "Jimmy orders everyone not to buy anything flashy until things cool down.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q43",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Paulie'nin hapishanede dahi lüks içinde yaşamasını sağlayan sistem nedir?",
+    "question_en": "How does Paulie live comfortably in prison according to Henry's narration?",
+    "options_tr": [
+      "Sadece gece dışarı çıkması",
+      "Gardiyanlara rüşvet vererek dışarıdan et, ıstakoz, şarap ve özel malzemeler sokması",
+      "Kendi restoranını açması",
+      "Müdürün akrabası olması"
+    ],
+    "options_en": [
+      "Sneaking out every night",
+      "Bribing guards to smuggle in steaks, lobster, wine, and fresh ingredients",
+      "Opening a prison restaurant",
+      "Being related to the warden"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Paulie ve ekibi gardiyanlara para vererek dışarıdan taze yiyecek ve içki getirtir.",
+    "explanation_en": "They bribe guards to bring in steaks, lobsters, and wine.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q44",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tommy DeVito'nun bar sahibi Morrie'ye sürekli sorduğu ve Morrie'yi korkutan takıntısı neydi?",
+    "question_en": "What did Morrie keep pestering Jimmy Conway about, leading to Morrie's demise?",
+    "options_tr": [
+      "Lufthansa soygunundan payını hemen almak istemesi (Morrie's wigs reklamındaki parayı)",
+      "Restoran ruhsatı",
+      "Kardeşinin borcu",
+      "Kumar borcu"
+    ],
+    "options_en": [
+      "Constantly demanding his cut of the Lufthansa heist money",
+      "A restaurant license",
+      "His brother's debt",
+      "A gambling debt"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Morrie sürekli parasını isteyince Jimmy Conway sonunda Tommy'ye onu öldürtür.",
+    "explanation_en": "Morrie endlessly badgered Jimmy for his heist cut until Jimmy had him killed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q45",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Goodfellas'ın finalinde Tanık Koruma Programı'na giren Henry Hill'in en büyük şikayeti nedir?",
+    "question_en": "At the very end of Goodfellas, what does Henry Hill complain about in witness protection?",
+    "options_tr": [
+      "Hapiste daha rahat olması",
+      "Hava durumunun soğuk olması",
+      "Sıradan bir 'ezik' (schnook) gibi yaşamak ve makarna sosu yerine ketçaplı erişte yemek zorunda kalmak",
+      "İsmini unutması"
+    ],
+    "options_en": [
+      "Prison was better",
+      "Cold weather",
+      "Living like an average 'schnook' and getting egg noodles with ketchup instead of marinara",
+      "Forgetting his new name"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Henry 'Marinara soslu makarna istedim, ketçaplı erişte geldi; artık sıradan bir eziğim' diyerek filmi bitirir.",
+    "explanation_en": "He laments ordering spaghetti with marinara and getting egg noodles and ketchup, living like a 'schnook.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q46",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Scorsese'nin Goodfellas filminde Ray Liotta ve Lorraine Bracco'nun yanı sıra senaryodaki 'nihai diyalogların çoğu' nasıl ortaya çıkmıştır?",
+    "question_en": "According to Ekşi Şeyler, how were many of the final dialogues in Goodfellas created despite Scorsese and Pileggi writing the script?",
+    "options_tr": [
+      "İtalyan gazetelerinden alınarak",
+      "Tamamen sessiz çekilip sonradan yazılarak",
+      "Seyirci anketleriyle",
+      "Oyuncu kadrosunun provalardaki doğaçlamalarının senaryoya eklenmesiyle"
+    ],
+    "options_en": [
+      "Copied from Italian newspapers",
+      "Shot silent and dubbed later",
+      "Audience surveys",
+      "Through cast improvisations during rehearsals incorporated into the script"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Wikipedia ve Ekşi Şeyler, Scorsese'nin prova doğaçlamalarını kaydedip senaryoya dahil ettiğini belirtir.",
+    "explanation_en": "Scorsese incorporated cast improvisations from rehearsals directly into the script.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q47",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Goodfellas filmi 2020'de 30. yıl dönümünde BBC ve çeşitli yayınlarda özellikle hangi çekimiyle 'sinemanın en büyük planlarından biri' olarak anılmıştır?",
+    "question_en": "Which Goodfellas sequence was celebrated at its 30th anniversary by BBC as one of cinema's greatest shots?",
+    "options_tr": [
+      "Steadicam operatörü Larry McConkey'nin çektiği Copacabana giriş sahnesi",
+      "Mezarlık sahnesi",
+      "Havaalanı kargo sahnesi",
+      "Hapishane yemek sahnesi"
+    ],
+    "options_en": [
+      "The Copacabana tracking shot filmed by Steadicam operator Larry McConkey",
+      "The cemetery scene",
+      "The airport cargo scene",
+      "The prison cooking scene"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Steadicam operatörü Larry McConkey'nin yönettiği Copacabana sahnesi 30. yılda özel olarak incelenmiştir.",
+    "explanation_en": "Larry McConkey's Copacabana Steadicam shot was celebrated as one of film's greatest shots.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q48",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Goodfellas'ta Henry Hill'in metresi Janice Rossi'nin dairesine giden Karen Hill binanın kapısında hangi eylemi yapar?",
+    "question_en": "What does Karen Hill do at the apartment building of Henry's mistress, Janice Rossi?",
+    "options_tr": [
+      "Arabasını boyar",
+      "Tüm komşuların duyacağı şekilde kapı ziline basıp onun adını bağırarak ifşa eder",
+      "Polisi arar",
+      "Bavulunu kapıya bırakır"
+    ],
+    "options_en": [
+      "She paints her car",
+      "She buzzes the intercoms to loudly expose Janice Rossi to the entire building",
+      "She calls the police",
+      "She leaves a suitcase"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Karen apartmanın zillerine basarak '2R dairesindeki Janice Rossi fahişedir!' diye bağırır.",
+    "explanation_en": "Karen buzzes the neighbors and shouts over the intercom to expose Janice Rossi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q49",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Henry Hill, Jimmy'nin Tommy'yi öldürme haberini aldığında Jimmy'nin tepkisi ne olur?",
+    "question_en": "How does Jimmy Conway react when he learns over the phone that Tommy DeVito has been killed?",
+    "options_tr": [
+      "Telefon kulübesini öfkeyle devirir ve ağlar",
+      "Kahkaha atar",
+      "Şampanya patlatır",
+      "Polise gider"
+    ],
+    "options_en": [
+      "He smashes the phone booth in anger and breaks down crying",
+      "He bursts out laughing",
+      "He pops champagne",
+      "He goes to the police"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jimmy, Tommy'nin öldürüldüğünü anlayınca telefon kulübesini parçalayıp gözyaşı döker.",
+    "explanation_en": "Jimmy violently tips over the phone booth and weeps.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_018_q50",
+    "showId": "movie_018",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Goodfellas'ın son karesinde Tommy DeVito'nun kameraya doğrudan ateş etmesi hangi klasik sessiz filme bir saygı duruşudur?",
+    "question_en": "Tommy DeVito firing a gun directly at the camera at the end of Goodfellas pays homage to which 1903 silent film?",
+    "options_tr": [
+      "Modern Times",
+      "Metropolis",
+      "M",
+      "The Great Train Robbery (Büyük Tren Soygunu)"
+    ],
+    "options_en": [
+      "Modern Times",
+      "Metropolis",
+      "M",
+      "The Great Train Robbery"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tommy'nin kameraya ateş ettiği kare, 1903 yapımı The Great Train Robbery'nin meşhur finaline göndermedir.",
+    "explanation_en": "It is an homage to the famous ending of Edwin S. Porter's 'The Great Train Robbery' (1903).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

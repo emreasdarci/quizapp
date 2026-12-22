@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_007_q01",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: Kralın Dönüşü'nün yönetmeni kimdir?",
+    "question_en": "Who directed The Lord of the Rings: The Return of the King?",
+    "options_tr": [
+      "Peter Jackson",
+      "Ridley Scott",
+      "Steven Spielberg",
+      "Christopher Nolan"
+    ],
+    "options_en": [
+      "Peter Jackson",
+      "Ridley Scott",
+      "Steven Spielberg",
+      "Christopher Nolan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Üçlemenin tamamı gibi Kralın Dönüşü de Yeni Zelandalı yönetmen Peter Jackson tarafından yönetilmiştir.",
+    "explanation_en": "Like the rest of the trilogy, The Return of the King was directed by New Zealand filmmaker Peter Jackson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q02",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Frodo, Tek Yüzük'ü yok etmek için hangi yanardağın ateşine atmak zorundadır?",
+    "question_en": "Into the fires of which volcano must Frodo cast the One Ring to destroy it?",
+    "options_tr": [
+      "Caradhras",
+      "Hüküm Dağı",
+      "Erebor",
+      "Puslu Dağlar"
+    ],
+    "options_en": [
+      "Caradhras",
+      "Mount Doom",
+      "Erebor",
+      "Misty Mountains"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tek Yüzük yalnızca dövüldüğü yer olan Mordor'daki Hüküm Dağı'nın (Orodruin) lavlarında yok edilebilir.",
+    "explanation_en": "The One Ring can only be unmade in the fires of Mount Doom (Orodruin) in Mordor, where it was forged.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q03",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Hüküm Dağı yamaçlarında yürüyemez hale gelen Frodo'yu sırtında taşıyan sadık yol arkadaşı kimdir?",
+    "question_en": "Which loyal companion carries Frodo on his back up the slopes of Mount Doom when Frodo can no longer walk?",
+    "options_tr": [
+      "Peregrin Took",
+      "Meriadoc Brandybuck",
+      "Samwise Gamgee",
+      "Aragorn"
+    ],
+    "options_en": [
+      "Peregrin Took",
+      "Meriadoc Brandybuck",
+      "Samwise Gamgee",
+      "Aragorn"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Samwise Gamgee, 'Onu senin yerine taşıyamam ama seni taşıyabilirim!' diyerek Frodo'yu dağın zirvesine çıkarır.",
+    "explanation_en": "Samwise Gamgee declares, 'I can't carry it for you, but I can carry you!' and lifts Frodo up the mountain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q04",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Savaşın kazanılmasının ardından Gondor Kralı olarak taç giyen karakter kimdir?",
+    "question_en": "Who is crowned King of Gondor after the war is won?",
+    "options_tr": [
+      "Faramir",
+      "Théoden",
+      "Éomer",
+      "Aragorn"
+    ],
+    "options_en": [
+      "Faramir",
+      "Théoden",
+      "Éomer",
+      "Aragorn"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Isildur'un varisi Aragorn, Minas Tirith'te Gandalf'ın elinden taç giyerek Gondor tahtına oturur.",
+    "explanation_en": "Aragorn, heir of Isildur, is crowned by Gandalf in Minas Tirith to claim the throne of Gondor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q05",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Hüküm Dağı'nın içinde Tek Yüzük'ü geri almak için Frodo'nun parmağını ısıran yaratık kimdir?",
+    "question_en": "Which creature bites off Frodo's finger inside Mount Doom to reclaim the One Ring?",
+    "options_tr": [
+      "Gollum",
+      "Angmar'ın Cadı Kralı",
+      "Gríma Solucandil",
+      "Saruman"
+    ],
+    "options_en": [
+      "Gollum",
+      "Witch-king of Angmar",
+      "Gríma Wormtongue",
+      "Saruman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüzük takıntısına yenik düşen Gollum, Frodo'nun parmağını ısırır ve boğuşma sırasında Yüzük'le birlikte lavlara düşer.",
+    "explanation_en": "Consumed by his obsession with the Ring, Gollum bites off Frodo's finger and plunges into the lava with it during their struggle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q06",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sauron'un orduları tarafından kuşatılan, Gondor'un beyaz taşlı başkenti neresidir?",
+    "question_en": "What is the name of Gondor's white-walled capital city besieged by Sauron's armies?",
+    "options_tr": [
+      "Edoras",
+      "Minas Tirith",
+      "Ayrıkvadi",
+      "Bree"
+    ],
+    "options_en": [
+      "Edoras",
+      "Minas Tirith",
+      "Rivendell",
+      "Bree"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yedi katlı beyaz surlarıyla ünlü Minas Tirith, Gondor'un başkenti ve Pelennor Çayırları Savaşı'nın merkezidir.",
+    "explanation_en": "Famous for its seven-tiered white walls, Minas Tirith is the capital of Gondor and the focal point of the Battle of the Pelennor Fields.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q07",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki parlak kristal şişe, Frodo'nun karanlık mağarada kullandığı hangi büyülü nesnedir?",
+    "question_en": "What magical item is the glowing crystal vial shown in the image, used by Frodo in the dark cavern?",
+    "options_tr": [
+      "Orthanc Palantír'i",
+      "Akşamyıldızı Kolyesi",
+      "Galadriel'in Şişesi",
+      "Arkentaşı"
+    ],
+    "options_en": [
+      "Palantír of Orthanc",
+      "Evenstar Pendant",
+      "Phial of Galadriel",
+      "Arkenstone"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Galadriel'in Şişesi, Eärendil'in yıldız ışığını barındırır ve Frodo ile Sam'in Shelob'un ininde karanlığı delmesine yardımcı olur.",
+    "explanation_en": "The Phial of Galadriel holds the light of Eärendil's star, helping Frodo and Sam pierce the darkness in Shelob's lair.",
+    "imageAsset": "assets/images/questions/movie_007_q07.png",
+    "visualPrompt_en": "A slender faceted crystal vial radiating brilliant silver-blue starlight inside a shadowy cobwebbed stone tunnel, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q08",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görselde kırık parçalarından yeniden dövülerek Aragorn'a sunulan bu efsanevi kılıcın adı nedir?",
+    "question_en": "What is the name of this legendary sword shown in the image, reforged from shattered shards and presented to Aragorn?",
+    "options_tr": [
+      "Sting",
+      "Glamdring",
+      "Herugrim",
+      "Andúril"
+    ],
+    "options_en": [
+      "Sting",
+      "Glamdring",
+      "Herugrim",
+      "Andúril"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Narsil'in kırık parçalarından yeniden dövülen Batı'nın Alevi Andúril, Elrond tarafından Aragorn'a teslim edilir.",
+    "explanation_en": "Reforged from the shards of Narsil, Andúril—the Flame of the West—is delivered to Aragorn by Elrond.",
+    "imageAsset": "assets/images/questions/movie_007_q08.png",
+    "visualPrompt_en": "A regal medieval longsword with a gleaming silver-and-gold crossguard and etched blade resting on dark velvet inside a war tent, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q09",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Savaş meydanında Angmar'ın Cadı Kralı'na karşı meydan okuyan ve onu alt eden bu kadın savaşçı kimdir?",
+    "question_en": "Which female warrior delivers this defiant battle cry before defeating the Witch-king of Angmar?",
+    "options_tr": [
+      "Éowyn",
+      "Arwen",
+      "Galadriel",
+      "Rosie Cotton"
+    ],
+    "options_en": [
+      "Éowyn",
+      "Arwen",
+      "Galadriel",
+      "Rosie Cotton"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Rohan'ın kalkan-kızı Éowyn, miğferini çıkarıp 'Ben erkek değilim!' diyerek Cadı Kral'ı öldürür.",
+    "explanation_en": "Éowyn, shieldmaiden of Rohan, removes her helm and declares 'I am no man!' before slaying the Witch-king.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s studio-recreated fierce female warrior voice line followed by a metallic sword thrust."
+  },
+  {
+    "id": "movie_007_q10",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Pelennor Çayırları'nda yankılanan bu gür savaş boruları hangi ordunun geldiğini müjdeler?",
+    "question_en": "The thunderous war horns echoing across the Pelennor Fields announce the arrival of which army?",
+    "options_tr": [
+      "Umbar Korsanları",
+      "Rohan Süvarileri (Rohirrim)",
+      "Lothlórien Elfleri",
+      "Erebor Cüceleri"
+    ],
+    "options_en": [
+      "Corsairs of Umbar",
+      "Riders of Rohan (Rohirrim)",
+      "Elves of Lothlórien",
+      "Dwarves of Erebor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kral Théoden önderliğindeki Rohan Süvarileri, şafak vakti borularını çalarak Minas Tirith'in yardımına koşar.",
+    "explanation_en": "Led by King Théoden, the Riders of Rohan sound their war horns at dawn as they charge to the aid of Minas Tirith.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-recreated brass war horns echoing across an open plain with distant galloping hooves."
+  },
+  {
+    "id": "movie_007_q11",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kralın Dönüşü, aday gösterildiği tüm kategorileri kazanarak toplam kaç Oscar ödülü almıştır?",
+    "question_en": "Sweeping every category in which it was nominated, how many Academy Awards did The Return of the King win?",
+    "options_tr": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "options_en": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "76. Akademi Ödülleri'nde 11 dalda aday gösterilen yapım, En İyi Film ve En İyi Yönetmen dahil 11 ödülün tamamını kazandı.",
+    "explanation_en": "Nominated in 11 categories at the 76th Academy Awards, it won all 11, including Best Picture and Best Director.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q12",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gollum'un Mordor'a giden gizli geçitte Frodo'yu tuzağa düşürdüğü dev örümceğin adı nedir?",
+    "question_en": "What is the name of the giant spider into whose lair Gollum lures Frodo along the secret stair to Mordor?",
+    "options_tr": [
+      "Ungoliant",
+      "Smaug",
+      "Sudaki Gözcü",
+      "Shelob"
+    ],
+    "options_en": [
+      "Ungoliant",
+      "Smaug",
+      "Watcher in the Water",
+      "Shelob"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cirith Ungol geçidindeki karanlık tünellerde yaşayan dev örümcek Shelob, Frodo'yu zehirleyip felç eder.",
+    "explanation_en": "Shelob, the giant spider dwelling in the dark tunnels of Cirith Ungol, stings and paralyzes Frodo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q13",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Aklını yitirip yaralı oğlu Faramir'i diri diri yakmaya kalkışan Gondor Vekilharcı kimdir?",
+    "question_en": "Who is the Steward of Gondor who loses his mind and attempts to burn his wounded son Faramir alive?",
+    "options_tr": [
+      "Denethor",
+      "Théoden",
+      "Elrond",
+      "Celeborn"
+    ],
+    "options_en": [
+      "Denethor",
+      "Théoden",
+      "Elrond",
+      "Celeborn"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gondor Vekilharcı II. Denethor, Faramir'in öldüğünü sanarak odun yığını hazırlar ancak Gandalf ve Pippin Faramir'i kurtarır.",
+    "explanation_en": "Denethor II, Steward of Gondor, builds a funeral pyre believing Faramir is dead, until Gandalf and Pippin rescue him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q14",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Orthanc Palantír'ine gizlice bakarak Sauron'la doğrudan temas kuran Hobbit kimdir?",
+    "question_en": "Which Hobbit secretly looks into the Palantír of Orthanc and comes face-to-face with Sauron's vision?",
+    "options_tr": [
+      "Merry (Meriadoc Brandybuck)",
+      "Pippin (Peregrin Took)",
+      "Samwise Gamgee",
+      "Bilbo Baggins"
+    ],
+    "options_en": [
+      "Merry (Meriadoc Brandybuck)",
+      "Pippin (Peregrin Took)",
+      "Samwise Gamgee",
+      "Bilbo Baggins"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Merakına yenik düşen Pippin, Gandalf uyurken Palantír'e dokunur ve yanan Ak Ağaç görüsünü görür.",
+    "explanation_en": "Driven by curiosity, Pippin touches the Palantír while Gandalf sleeps and sees a vision of the burning White Tree.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q15",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kral Théoden'in emrine rağmen Merry'yi atına alarak gizlice Pelennor Çayırları Savaşı'na giden kimdir?",
+    "question_en": "Who defies King Théoden's orders by taking Merry on horseback and riding secretly into the Battle of the Pelennor Fields?",
+    "options_tr": [
+      "Éomer",
+      "Gamling",
+      "Éowyn",
+      "Háma"
+    ],
+    "options_en": [
+      "Éomer",
+      "Gamling",
+      "Éowyn",
+      "Háma"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Zırh kuşanıp kimliğini gizleyen Éowyn, geride bırakılan Merry'yi de yanına alarak Rohan ordusuyla birlikte savaşa katılır.",
+    "explanation_en": "Disguised in armor, Éowyn lifts Merry onto her horse and rides secretly with the army of Rohan into battle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q16",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Minas Tirith'in büyük kapısını kırmak için getirilen alevli kurt başı şeklindeki dev koçbaşının adı nedir?",
+    "question_en": "What is the name of the massive flaming wolf-headed battering ram brought to smash the great gate of Minas Tirith?",
+    "options_tr": [
+      "Glamdring",
+      "Orthanc",
+      "Barad-dûr",
+      "Grond"
+    ],
+    "options_en": [
+      "Glamdring",
+      "Orthanc",
+      "Barad-dûr",
+      "Grond"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Orkların adını haykırarak ilerlettiği devasa koçbaşı Grond, birkaç darbede Minas Tirith'in kapısını parçalar.",
+    "explanation_en": "Chanted forward by the Orcs, the colossal battering ram Grond shatters the great gate of Minas Tirith.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q17",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dunharrow kampında Aragorn'a yeniden dövülen Andúril kılıcını getiren Elf lordu kimdir?",
+    "question_en": "Which Elven lord rides to the encampment at Dunharrow to bring the reforged sword Andúril to Aragorn?",
+    "options_tr": [
+      "Elrond",
+      "Legolas",
+      "Celeborn",
+      "Haldir"
+    ],
+    "options_en": [
+      "Elrond",
+      "Legolas",
+      "Celeborn",
+      "Haldir"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ayrıkvadi Lordu Elrond, Arwen'in kaderinin Yüzük'e bağlı olduğunu söyleyerek Andúril'i Aragorn'a teslim eder.",
+    "explanation_en": "Lord Elrond of Rivendell delivers Andúril to Aragorn, warning him that Arwen's fate is tied to the One Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q18",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Karlı dağ zirveleri boyunca sırayla yakılan bu ateşler Gondor'un Rohan'dan yardım istediği hangi sistemdir?",
+    "question_en": "What signaling system is depicted by these fires lit sequentially across snow-capped mountain peaks to summon Rohan?",
+    "options_tr": [
+      "Moria Meşaleleri",
+      "Gondor'un Uyarı Ateşleri",
+      "Hüküm Dağı Alevleri",
+      "Fangorn Fenerleri"
+    ],
+    "options_en": [
+      "Torches of Moria",
+      "Warning Beacons of Gondor",
+      "Fires of Mount Doom",
+      "Lanterns of Fangorn"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Pippin'in Minas Tirith'teki ilk ateşi yakmasıyla Gondor'un Uyarı Ateşleri dağlar boyunca Rohan'a kadar ulaşır.",
+    "explanation_en": "Once Pippin lights the first pyre in Minas Tirith, the Warning Beacons of Gondor ignite from peak to peak all the way to Rohan.",
+    "imageAsset": "assets/images/questions/movie_007_q18.png",
+    "visualPrompt_en": "A chain of blazing signal bonfires burning atop dramatic snow-covered alpine mountain peaks above clouds at dusk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q19",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Haradrim savaşçılarının sırtında okçu kuleleriyle savaşa sürdüğü görseldeki dev yaratıklar nasıl adlandırılır?",
+    "question_en": "What are these towering war beasts shown in the image, ridden into battle by the Haradrim with archer towers on their backs?",
+    "options_tr": [
+      "Kanatlı Canavar (Fellbeast)",
+      "Mağara Trolü",
+      "Mûmakil (Oliphaunt)",
+      "Warg"
+    ],
+    "options_en": [
+      "Fellbeast",
+      "Cave Troll",
+      "Mûmakil (Oliphaunt)",
+      "Warg"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Haradrim'in Pelennor Çayırları'na sürdüğü dev fil benzeri savaş yaratıkları Mûmakil (Hobbitlerce Oliphaunt) olarak bilinir.",
+    "explanation_en": "The colossal elephant-like war beasts driven by the Haradrim onto the Pelennor Fields are called Mûmakil (or Oliphaunts).",
+    "imageAsset": "assets/images/questions/movie_007_q19.png",
+    "visualPrompt_en": "A gigantic elephant-like war beast with massive curved tusks wrapped in red banners carrying a wooden battle tower on its back, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q20",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Frodo, Bilbo ve Gandalf'ın Orta Dünya'dan ayrılmak üzere beyaz gemiye bindiği görseldeki liman neresidir?",
+    "question_en": "What is the name of the harbor shown in the image, where Frodo, Bilbo, and Gandalf board the white ship to leave Middle-earth?",
+    "options_tr": [
+      "Pelargir",
+      "Osgiliath",
+      "Dol Amroth",
+      "Gri Limanlar"
+    ],
+    "options_en": [
+      "Pelargir",
+      "Osgiliath",
+      "Dol Amroth",
+      "Grey Havens"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzük Taşıyıcıları, Batı'daki Ölümsüz Topraklar'a yelken açmak için Gri Limanlar'dan (Mithlond) ayrılır.",
+    "explanation_en": "The Ring-bearers depart from the Grey Havens (Mithlond) to sail westward to the Undying Lands.",
+    "imageAsset": "assets/images/questions/movie_007_q20.png",
+    "visualPrompt_en": "A graceful white Elven sailing ship moored at a carved stone harbor bathed in warm golden sunset light beside calm sea waters, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q21",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Faramir Osgiliath'a doğru intihar saldırısına giderken Denethor'un salonunda bu hüzünlü şarkıyı söyleyen karakter kimdir?",
+    "question_en": "Which character sings this haunting lament in Denethor's hall while Faramir rides out to Osgiliath?",
+    "options_tr": [
+      "Pippin (Billy Boyd)",
+      "Merry (Dominic Monaghan)",
+      "Aragorn (Viggo Mortensen)",
+      "Legolas (Orlando Bloom)"
+    ],
+    "options_en": [
+      "Pippin (Billy Boyd)",
+      "Merry (Dominic Monaghan)",
+      "Aragorn (Viggo Mortensen)",
+      "Legolas (Orlando Bloom)"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Billy Boyd'un canlandırdığı Pippin, Denethor yemek yerken 'The Edge of Night' (Home is behind...) şarkısını söyler.",
+    "explanation_en": "Pippin, played by Billy Boyd, sings 'The Edge of Night' ('Home is behind...') as Denethor feasts.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-recreated unaccompanied melancholic male tenor vocal phrase in a resonant stone hall."
+  },
+  {
+    "id": "movie_007_q22",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Minas Tirith surları üzerinde askerleri dehşete düşüren bu kulak tırmalayıcı çığlık hangi binek yaratıklara aittir?",
+    "question_en": "This ear-splitting screech that terrorizes the defenders atop the walls of Minas Tirith belongs to which winged mounts?",
+    "options_tr": [
+      "Büyük Kartallar",
+      "Nazgûl Kanatlı Canavarları (Fellbeasts)",
+      "Dunland Kargaları (Crebain)",
+      "Dol Guldur Dev Yarasaları"
+    ],
+    "options_en": [
+      "Great Eagles",
+      "Nazgûl Fellbeasts",
+      "Crebain of Dunland",
+      "Giant Bats of Dol Guldur"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yüzük Tayfları (Nazgûl), kuşatma sırasında surlara saldıran ve askerleri korkuya boğan kanatlı canavarlara biner.",
+    "explanation_en": "The Ringwraiths (Nazgûl) ride terrifying winged Fellbeasts that dive upon the battlements during the siege.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-recreated piercing reptilian aerial shriek accompanied by heavy leathery wing beats."
+  },
+  {
+    "id": "movie_007_q23",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Açılış sahnesinde Sméagol'un Tek Yüzük'ü ele geçirmek için öldürdüğü balıkçı kuzeninin adı nedir?",
+    "question_en": "What is the name of the cousin whom Sméagol murders in the opening prologue to take the One Ring?",
+    "options_tr": [
+      "Bandobras",
+      "Gorbag",
+      "Déagol",
+      "Lobelia"
+    ],
+    "options_en": [
+      "Bandobras",
+      "Gorbag",
+      "Déagol",
+      "Lobelia"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nehir dibinde Tek Yüzük'ü bulan Déagol, doğum günü hediyesi olarak Yüzük'ü isteyen Sméagol tarafından boğulur.",
+    "explanation_en": "Déagol finds the One Ring on the riverbed and is strangled by Sméagol, who demands it as a birthday present.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q24",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Aragorn'un Ölüler Yolu'na girerek eski yeminlerini yerine getirmeleri için çağırdığı lanetli ordu hangisidir?",
+    "question_en": "Which cursed force does Aragorn summon from the Paths of the Dead to fulfill their ancient oath?",
+    "options_tr": [
+      "Ithilien Kolcuları",
+      "Haradrim",
+      "Dunlandlılar",
+      "Ölüler Ordusu (Yeminbozanlar)"
+    ],
+    "options_en": [
+      "Rangers of Ithilien",
+      "Haradrim",
+      "Dunlendings",
+      "Army of the Dead (Oathbreakers)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Isildur'a verdikleri sözü tutmadıkları için lanetlenen Ölüler Ordusu, Pelennor Çayırları'nda savaşarak yeminlerinden kurtulur.",
+    "explanation_en": "Cursed for breaking their oath to Isildur, the Army of the Dead fights at the Pelennor Fields to be released from their curse.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q25",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gondor Vekilharcı II. Denethor karakterini hangi oyuncu canlandırmaktadır?",
+    "question_en": "Which actor portrays Denethor II, the Steward of Gondor?",
+    "options_tr": [
+      "John Noble",
+      "Bernard Hill",
+      "Karl Urban",
+      "David Wenham"
+    ],
+    "options_en": [
+      "John Noble",
+      "Bernard Hill",
+      "Karl Urban",
+      "David Wenham"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Avustralyalı oyuncu John Noble, Gondor Vekilharcı II. Denethor'a hayat vermektedir.",
+    "explanation_en": "Australian actor John Noble portrays Denethor II, the Steward of Gondor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q26",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Éowyn öldürücü darbeyi indirmeden hemen önce Angmar'ın Cadı Kralı'nı bacağından bıçaklayarak diz çöktüren kimdir?",
+    "question_en": "Who stabs the Witch-king of Angmar from behind, bringing him to his knees right before Éowyn delivers the fatal blow?",
+    "options_tr": [
+      "Pippin (Peregrin Took)",
+      "Merry (Meriadoc Brandybuck)",
+      "Éomer",
+      "Théoden"
+    ],
+    "options_en": [
+      "Pippin (Peregrin Took)",
+      "Merry (Meriadoc Brandybuck)",
+      "Éomer",
+      "Théoden"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Merry arkadan saldırıp Cadı Kral'ı dizinin arkasından bıçaklayarak onun savunmasını kırar ve Éowyn'e fırsat yaratır.",
+    "explanation_en": "Merry creeps up behind the Witch-king and stabs him in the leg, breaking his defenses so Éowyn can strike.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q27",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Shelob tarafından felç edilen Frodo, Orklar tarafından Mordor sınırındaki hangi kuleye götürülür?",
+    "question_en": "To which tower on the border of Mordor do Orcs carry the paralyzed Frodo after Shelob stings him?",
+    "options_tr": [
+      "Orthanc",
+      "Minas Morgul",
+      "Cirith Ungol Kulesi",
+      "Barad-dûr"
+    ],
+    "options_en": [
+      "Orthanc",
+      "Minas Morgul",
+      "Tower of Cirith Ungol",
+      "Barad-dûr"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Orklar Frodo'yu Cirith Ungol Kulesi'ne götürür; Sam ise Orkların kendi aralarındaki kavgadan yararlanıp onu kurtarır.",
+    "explanation_en": "The Orcs take Frodo to the Tower of Cirith Ungol, where Sam rescues him after the Orcs turn on each other.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q28",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kralın Dönüşü'nün En İyi Özgün Müzik Oscar'ını kazanan bestecisi kimdir?",
+    "question_en": "Who composed the Academy Award-winning musical score for The Return of the King?",
+    "options_tr": [
+      "Hans Zimmer",
+      "John Williams",
+      "James Horner",
+      "Howard Shore"
+    ],
+    "options_en": [
+      "Hans Zimmer",
+      "John Williams",
+      "James Horner",
+      "Howard Shore"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kanadalı besteci Howard Shore, Kralın Dönüşü ile hem En İyi Özgün Müzik hem de En İyi Özgün Şarkı dallarında Oscar kazandı.",
+    "explanation_en": "Canadian composer Howard Shore won Oscars for both Best Original Score and Best Original Song for The Return of the King.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q29",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Minas Tirith'in en üst avlusunda yer alan ve kralın dönüşünün habercisi olarak yeniden çiçek açan bu ağaç hangisidir?",
+    "question_en": "Which tree stands in the highest courtyard of Minas Tirith and blossoms anew as a sign of the king's return?",
+    "options_tr": [
+      "Gondor'un Ak Ağacı",
+      "Hobbiton Parti Ağacı",
+      "Lothlórien Mallorn'u",
+      "Ent Meclisi Meşesi"
+    ],
+    "options_en": [
+      "White Tree of Gondor",
+      "Party Tree of Hobbiton",
+      "Mallorn of Lothlórien",
+      "Entmoot Oak"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gondor'un Ak Ağacı uzun yıllar kuru kalmış, ancak Aragorn'un yaklaşmasıyla tek bir beyaz çiçek açarak umudu simgelemiştir.",
+    "explanation_en": "The White Tree of Gondor stood dead for years until a single white blossom appeared as Aragorn drew near, symbolizing renewed hope.",
+    "imageAsset": "assets/images/questions/movie_007_q29.png",
+    "visualPrompt_en": "A gnarled pale-barked leafless tree standing in a white marble citadel courtyard with a single delicate white blossom blooming on a branch, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q30",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Aragorn'un Sauron'un dikkatini Frodo'dan uzaklaştırmak için ordusuyla önüne yürüdüğü görseldeki dev yapı nedir?",
+    "question_en": "What is the name of this colossal barrier shown in the image, to which Aragorn marches his army to distract Sauron from Frodo?",
+    "options_tr": [
+      "Moria Kapısı",
+      "Kara Kapı (Morannon)",
+      "Hornburg Kapısı",
+      "Erebor Kapısı"
+    ],
+    "options_en": [
+      "Gate of Moria",
+      "The Black Gate (Morannon)",
+      "Hornburg Gate",
+      "Gate of Erebor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mordor'un kuzey girişini kapatan Kara Kapı (Morannon), Sauron'un Gözü'nü oyalamak için verilen son meydan muharebesinin yeridir.",
+    "explanation_en": "Sealing the northern entrance to Mordor, the Black Gate (Morannon) is the site of the final diversionary battle to distract the Eye of Sauron.",
+    "imageAsset": "assets/images/questions/movie_007_q30.png",
+    "visualPrompt_en": "A colossal spiked black iron fortress gate wedged between jagged volcanic cliffs under ash-filled stormy skies, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q31",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Kara Kapı önündeki son çarpışmadan önce askerlere cesaret veren bu ünlü konuşmayı yapan lider kimdir?",
+    "question_en": "Which leader delivers this famous rallying speech to the soldiers before the final stand at the Black Gate?",
+    "options_tr": [
+      "Théoden",
+      "Gandalf",
+      "Aragorn",
+      "Faramir"
+    ],
+    "options_en": [
+      "Théoden",
+      "Gandalf",
+      "Aragorn",
+      "Faramir"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Aragorn, at sırtında askerlerin önünde ilerleyerek 'İnsanların cesaretinin tükeneceği bir gün gelebilir... ama bugün o gün değil!' konuşmasını yapar.",
+    "explanation_en": "Riding before his troops, Aragorn delivers the iconic speech: 'A day may come when the courage of men fails... but it is not this day!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-recreated inspiring male commander speech over distant wind and clinking armor."
+  },
+  {
+    "id": "movie_007_q32",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Kapanış jeneriğinde çalan ve En İyi Özgün Şarkı Oscar'ını kazanan duygusal parçanın adı nedir?",
+    "question_en": "What is the title of the emotional end-credits song that won the Academy Award for Best Original Song?",
+    "options_tr": [
+      "May It Be",
+      "Gollum's Song",
+      "The Last Goodbye",
+      "Into the West"
+    ],
+    "options_en": [
+      "May It Be",
+      "Gollum's Song",
+      "The Last Goodbye",
+      "Into the West"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Fran Walsh, Howard Shore ve Annie Lennox tarafından yazılan 'Into the West', 76. Akademi Ödülleri'nde En İyi Özgün Şarkı ödülünü kazandı.",
+    "explanation_en": "Written by Fran Walsh, Howard Shore, and Annie Lennox, 'Into the West' won Best Original Song at the 76th Academy Awards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-recreated soaring orchestral string swell with gentle acoustic guitar arpeggios."
+  },
+  {
+    "id": "movie_007_q33",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Oscar ödüllü kapanış şarkısı 'Into the West'i seslendiren İskoç sanatçı kimdir?",
+    "question_en": "Which Scottish singer performed the Oscar-winning end-credits song 'Into the West'?",
+    "options_tr": [
+      "Annie Lennox",
+      "Enya",
+      "Emilíana Torrini",
+      "Loreena McKennitt"
+    ],
+    "options_en": [
+      "Annie Lennox",
+      "Enya",
+      "Emilíana Torrini",
+      "Loreena McKennitt"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Eurythmics grubunun solisti Annie Lennox, 'Into the West'i hem seslendirmiş hem de ortak yazarı olarak Oscar kazanmıştır.",
+    "explanation_en": "Eurythmics vocalist Annie Lennox performed 'Into the West' and shared the Oscar as one of its co-writers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q34",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Osgiliath baskınında ve Minas Tirith kuşatmasında Sauron'un güçlerine komuta eden yaralı yüzlü Ork komutanın adı nedir?",
+    "question_en": "What is the name of the disfigured Orc commander who leads Sauron's forces at Osgiliath and the siege of Minas Tirith?",
+    "options_tr": [
+      "Lurtz",
+      "Gothmog",
+      "Uglúk",
+      "Azog"
+    ],
+    "options_en": [
+      "Lurtz",
+      "Gothmog",
+      "Uglúk",
+      "Azog"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lawrence Makoare tarafından canlandırılan Gothmog, Pelennor Çayırları'nda Ork ordusunu yöneten teğmendir.",
+    "explanation_en": "Portrayed by Lawrence Makoare, Gothmog is the Orc lieutenant commanding the siege of Minas Tirith.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q35",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Kralın Dönüşü ile En İyi Uyarlama Senaryo Oscar'ını paylaşan üç isim hangisidir?",
+    "question_en": "Which trio shared the Academy Award for Best Adapted Screenplay for The Return of the King?",
+    "options_tr": [
+      "Peter Jackson, Barrie M. Osborne ve Richard Taylor",
+      "Fran Walsh, Howard Shore ve Peter Jackson",
+      "Fran Walsh, Philippa Boyens ve Peter Jackson",
+      "Philippa Boyens, Andrew Lesnie ve Peter Jackson"
+    ],
+    "options_en": [
+      "Peter Jackson, Barrie M. Osborne, and Richard Taylor",
+      "Fran Walsh, Howard Shore, and Peter Jackson",
+      "Fran Walsh, Philippa Boyens, and Peter Jackson",
+      "Philippa Boyens, Andrew Lesnie, and Peter Jackson"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "J.R.R. Tolkien'in romanını senaryolaştıran Fran Walsh, Philippa Boyens ve Peter Jackson, En İyi Uyarlama Senaryo Oscar'ını birlikte aldı.",
+    "explanation_en": "Fran Walsh, Philippa Boyens, and Peter Jackson won Best Adapted Screenplay together for adapting J.R.R. Tolkien's novel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q36",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Denethor'un, Faramir'i umutsuz bir süvari saldırısıyla geri alması için gönderdiği harabe nehir şehri hangisidir?",
+    "question_en": "What is the name of the ruined Gondorian river city that Denethor orders Faramir to retake in a near-suicidal cavalry charge?",
+    "options_tr": [
+      "Pelargir",
+      "Cair Andros",
+      "Dol Amroth",
+      "Osgiliath"
+    ],
+    "options_en": [
+      "Pelargir",
+      "Cair Andros",
+      "Dol Amroth",
+      "Osgiliath"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Anduin Nehri kıyısındaki eski başkent Osgiliath, Orklarca ele geçirildikten sonra Faramir babasının emriyle geri alma saldırısına çıkar.",
+    "explanation_en": "Osgiliath, the ruined former capital on the River Anduin, is overrun by Orcs before Denethor orders Faramir to charge back into it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q37",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Kralın Dönüşü, 11 Oscar kazanarak Akademi Ödülleri tarihindeki rekoru hangi iki yapımla paylaşmıştır?",
+    "question_en": "By winning 11 Academy Awards, The Return of the King tied the all-time Oscar record held by which two predecessors?",
+    "options_tr": [
+      "Ben-Hur ve Titanic",
+      "Rüzgar Gibi Geçti ve Titanic",
+      "Batı Yakasının Hikayesi ve Ben-Hur",
+      "Baba ve Ben-Hur"
+    ],
+    "options_en": [
+      "Ben-Hur and Titanic",
+      "Gone with the Wind and Titanic",
+      "West Side Story and Ben-Hur",
+      "The Godfather and Ben-Hur"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "11 Oscar ile Kralın Dönüşü, Ben-Hur (1959) ve Titanic (1997) ile birlikte tüm zamanların en çok Oscar kazanan yapımları arasına girdi.",
+    "explanation_en": "With 11 Oscars, The Return of the King tied Ben-Hur (1959) and Titanic (1997) for the most Academy Awards ever won.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q38",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "İki yanında deniz kuşu kanatları bulunan görseldeki bu gümüş taç hangi krallığın egemenlik simgesidir?",
+    "question_en": "Adorned with twin sea-bird wings, this silver crown shown in the image is the royal emblem of which realm?",
+    "options_tr": [
+      "Rohan",
+      "Gondor",
+      "Kuyutorman",
+      "Lothlórien"
+    ],
+    "options_en": [
+      "Rohan",
+      "Gondor",
+      "Mirkwood",
+      "Lothlórien"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kanatlı gümüş Gondor Tacı, taç giyme töreninde Gandalf tarafından Aragorn'un başına yerleştirilir.",
+    "explanation_en": "The winged silver Crown of Gondor is placed upon Aragorn's head by Gandalf during his coronation.",
+    "imageAsset": "assets/images/questions/movie_007_q38.png",
+    "visualPrompt_en": "An ornate polished silver medieval crown featuring sculpted twin sea-bird wings along its sides resting on a dark blue velvet cushion, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_007_q39",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Taç giyme töreninde Elendil'in Quenya dilindeki kadim yeminini ezgiyle okuyan karakter kimdir?",
+    "question_en": "Which character sings Elendil's ancient oath in Quenya during the coronation ceremony?",
+    "options_tr": [
+      "Elrond",
+      "Gandalf",
+      "Aragorn",
+      "Legolas"
+    ],
+    "options_en": [
+      "Elrond",
+      "Gandalf",
+      "Aragorn",
+      "Legolas"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Aragorn, taç giydikten sonra 'Et Eärello Endorenna utúlien...' sözleriyle başlayan Elendil'in yeminini bizzat söyler.",
+    "explanation_en": "After being crowned, Aragorn himself sings Elendil's oath beginning with 'Et Eärello Endorenna utúlien...'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q39.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-recreated solemn baritone ceremonial chant echoing across a sunlit stone plaza."
+  },
+  {
+    "id": "movie_007_q40",
+    "showId": "movie_007",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Barad-dûr kulesinin yıkılışı ve yerin yarılmasıyla duyulan bu sarsıcı ses hangi kritik olayı müjdeler?",
+    "question_en": "The earth-shattering rumble of Barad-dûr collapsing and the ground splitting open signals which climactic event?",
+    "options_tr": [
+      "Hornburg Surlarının Yıkılması",
+      "Khazad-dûm Köprüsünün Çökmesi",
+      "Isengard'ın Su Basması",
+      "Tek Yüzük'ün Yok Edilmesi"
+    ],
+    "options_en": [
+      "Fall of the Hornburg Wall",
+      "Collapse of the Bridge of Khazad-dûm",
+      "Flooding of Isengard",
+      "Destruction of the One Ring"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tek Yüzük Hüküm Dağı'nın ateşinde eridiği anda Sauron'un gücü dağılır, Barad-dûr çöker ve Mordor ordusu bozguna uğrar.",
+    "explanation_en": "The moment the One Ring melts in Mount Doom, Sauron's power shatters, Barad-dûr collapses, and Mordor's army is undone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_007_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-recreated deep seismic rumble of crumbling obsidian stone and booming shockwave."
+  }
+]

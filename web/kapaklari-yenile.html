@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuiZapp · Kapaklar</title>
+<style>
+  body { margin:0; background:#111113; color:white; font:16px system-ui;
+         display:grid; place-items:center; min-height:100vh; text-align:center }
+  a { color:#ffbc47 }
+</style>
+<main>
+  <h1>QuiZapp</h1>
+  <p role="status">Kapaklar yenileniyor…</p>
+  <a href="./">Uygulamaya dön</a>
+</main>
+<script type="module">
+  const status = document.querySelector('[role=status]');
+  async function refresh(path) {
+    const response = await fetch('assets/' + path, {cache:'reload'});
+    if (!response.ok) throw new Error(path);
+    return response;
+  }
+  try {
+    const pack = await (await refresh('assets/data/quiz_pack.json')).json();
+    const paths = new Set(pack.categories.map(category => category.coverAsset));
+    await Promise.all([...paths].map(async path => {
+      if (!/^assets\/images\/covers\/[\w.-]+$/.test(path)) throw new Error(path);
+      const image = await (await refresh(path)).blob();
+      (await createImageBitmap(image)).close();
+    }));
+    location.replace('./?kapaklar=' + Date.now());
+  } catch (error) {
+    console.error(error);
+    status.textContent = 'Bazı kapaklar yüklenemedi. Tekrar denemek için sayfayı yenile.';
+  }
+</script>
+</html>

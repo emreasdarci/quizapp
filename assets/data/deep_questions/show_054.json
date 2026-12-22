@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_054_q01",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Atlanta dizisinin yaratıcısı ve Princeton Üniversitesi'ni yarıda bırakmış menajer Earnest 'Earn' Marks karakterini canlandıran sanatçı kimdir?",
+    "question_en": "Who created Atlanta and stars as Princeton dropout and music manager Earnest 'Earn' Marks?",
+    "options_tr": [
+      "Donald Glover",
+      "Brian Tyree Henry",
+      "LaKeith Stanfield",
+      "Hiro Murai"
+    ],
+    "options_en": [
+      "Donald Glover",
+      "Brian Tyree Henry",
+      "LaKeith Stanfield",
+      "Hiro Murai"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Müzik dünyasında Childish Gambino adıyla da tanınan Donald Glover, diziyi yaratmış ve başrolünü oynamıştır.",
+    "explanation_en": "Donald Glover (also known musically as Childish Gambino) created and stars in Atlanta.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q02",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Earn'ün kuzeni olan ve Atlanta hip-hop sahnesinde yükselmeye çalışan rapçi Alfred Miles'ın sahne adı nedir?",
+    "question_en": "What is the stage name of Earn's cousin Alfred Miles, an up-and-coming Atlanta rapper?",
+    "options_tr": [
+      "Clark County",
+      "Paper Boi",
+      "Lil Bibby",
+      "Yung Earn"
+    ],
+    "options_en": [
+      "Clark County",
+      "Paper Boi",
+      "Lil Bibby",
+      "Yung Earn"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Brian Tyree Henry'nin canlandırdığı Alfred 'Paper Boi' Miles, şöhretin getirdiği depresyon ve ahlaki ikilemlerle boğuşur.",
+    "explanation_en": "Played by Brian Tyree Henry, Alfred Miles raps under the stage name 'Paper Boi'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q03",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Paper Boi ve Earn'ün her zaman derin ama absürt felsefi gözlemler yapan ('Everything is made up, stay woke') eksantrik arkadaşları kimdir?",
+    "question_en": "Who is Alfred and Earn's eccentric, philosophical friend known for deadpan surreal observations like 'Everything is made up, stay woke'?",
+    "options_tr": [
+      "Tracy",
+      "Bibby",
+      "Darius",
+      "Earnest"
+    ],
+    "options_en": [
+      "Tracy",
+      "Bibby",
+      "Darius",
+      "Earnest"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "LaKeith Stanfield'ın canlandırdığı Darius, dizinin en sevilen ve en gizemli karakterlerinden biridir.",
+    "explanation_en": "Played by LaKeith Stanfield, Darius is beloved by fans for his offbeat philosophical remarks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q04",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Zazie Beetz'in canlandırdığı, Earn'ün kızı Lottie'nin annesi olan karakterin adı nedir?",
+    "question_en": "What is the name of the character played by Zazie Beetz, who is Earn's on-again-off-again partner and Lottie's mother?",
+    "options_tr": [
+      "Tanya",
+      "Lottie",
+      "Monique",
+      "Vanessa 'Van' Kiefer"
+    ],
+    "options_en": [
+      "Tanya",
+      "Lottie",
+      "Monique",
+      "Vanessa 'Van' Kiefer"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Van, eski bir ilkokul fen bilgisi öğretmenidir ve hem Earn ile ilişkisini hem de kızı Lottie'nin bakımını dengelemeye çalışır.",
+    "explanation_en": "Vanessa 'Van' Kiefer is a former grade-school science teacher and Lottie's mother.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q05",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Teddy Perkins' bölümünde yüzü bembeyaz makyajlı, ince sesli ve ürkütücü münzevi karakter Teddy Perkins'i aslında hangi oyuncu canlandırmıştır?",
+    "question_en": "In the Season 2 episode 'Teddy Perkins', which cast member is completely unrecognizable under prosthetics playing Teddy Perkins?",
+    "options_tr": [
+      "Donald Glover",
+      "LaKeith Stanfield",
+      "Brian Tyree Henry",
+      "Katt Williams"
+    ],
+    "options_en": [
+      "Donald Glover",
+      "LaKeith Stanfield",
+      "Brian Tyree Henry",
+      "Katt Williams"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Donald Glover, ağır makyaj ve protezle Teddy Perkins'i oynamış, sette bile karakterden hiç çıkmamıştır.",
+    "explanation_en": "Donald Glover played Teddy Perkins under heavy prosthetics and stayed in character on set.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q06",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Atlanta dizisinin kaç sezonu yayınlanmıştır ve 3. sezon ağırlıklı olarak nerede geçmektedir?",
+    "question_en": "How many seasons did Atlanta run, and where is Season 3 primarily set?",
+    "options_tr": [
+      "3 sezon / New York",
+      "4 sezon / Avrupa turnesi (Londra, Amsterdam, Paris)",
+      "5 sezon / Los Angeles",
+      "2 sezon / Chicago"
+    ],
+    "options_en": [
+      "3 seasons / New York",
+      "4 seasons / Europe (London, Amsterdam, Paris)",
+      "5 seasons / Los Angeles",
+      "2 seasons / Chicago"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizi 4 sezon (41 bölüm) sürmüş; 3. sezonda Paper Boi'un Avrupa turnesi anlatılmıştır.",
+    "explanation_en": "Atlanta ran for 4 seasons (41 episodes), with Season 3 following Paper Boi's European tour.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q07",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki altın parıltılı tavuk kanatları paketi, 1. sezonun 2. bölümünde ('Streets on Lock') Pulp Fiction'daki gizemli çantaya gönderme yaparak açılan hangi yerel yiyecektir?",
+    "question_en": "The glowing golden chicken wings takeout box shown here spoofs the 'Pulp Fiction' briefcase in Season 1 Episode 2—what flavor are they?",
+    "options_tr": [
+      "Barbekü soslu kanat",
+      "Acılı Buffalo",
+      "Lemon Pepper Wet (Limon-biber soslu kanat)",
+      "Ballı hardallı"
+    ],
+    "options_en": [
+      "Barbecue wings",
+      "Spicy Buffalo",
+      "Lemon Pepper Wet",
+      "Honey mustard"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Paper Boi ve Darius'un J.R. Crickets'tan aldığı 'Lemon pepper wet' kanatlar, açıldığında altın ışık yayar ve Atlanta yemek kültürünü dünyaya tanıtmıştır.",
+    "explanation_en": "Paper Boi and Darius open a glowing box of 'Lemon pepper wet' wings from J.R. Crickets in a direct nod to Pulp Fiction.",
+    "imageAsset": "assets/images/questions/show_054_q07.png",
+    "visualPrompt_en": "An open white styrofoam takeout box emitting a warm golden Pulp-Fiction-like glow over crispy glazed lemon-pepper chicken wings, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q08",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eski devekuşu yumurtası ve büyük kuyruklu piyano, Darius'un 2. sezonun en korkutucu bölümünde almaya gittiği hangi evi simgeler?",
+    "question_en": "The grand piano and large ostrich egg shown here symbolize which iconic, terrifying Season 2 bottle episode?",
+    "options_tr": [
+      "Alligator Man",
+      "Barbershop",
+      "Woods",
+      "Teddy Perkins"
+    ],
+    "options_en": [
+      "Alligator Man",
+      "Barbershop",
+      "Woods",
+      "Teddy Perkins"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Darius, ücretsiz piyano almaya gittiği malikanede Teddy Perkins'in devekuşu yumurtası ikramıyla ve karanlık geçmişiyle karşılaşır.",
+    "explanation_en": "Darius visits Teddy Perkins's eerie mansion to pick up a free piano and is offered a soft-boiled ostrich egg.",
+    "imageAsset": "assets/images/questions/show_054_q08.png",
+    "visualPrompt_en": "A gleaming black grand piano in a shadowy antique mansion beside a large pale ostrich egg resting in a porcelain cup, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q09",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hipnotik, derin ve biraz hüzünlü 'Paper Boi' nakaratı, dizide Alfred'in şöhrete kavuşmasını sağlayan hangi tek şarkılık çıkış parçasını simgeler?",
+    "question_en": "This laid-back Southern trap beat represents the breakout single that makes Alfred Miles famous—what is the track called?",
+    "options_tr": [
+      "Paper Boi",
+      "Atlanta Nights",
+      "Muckin'",
+      "3005"
+    ],
+    "options_en": [
+      "Paper Boi",
+      "Atlanta Nights",
+      "Muckin'",
+      "3005"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Alfred'in 'Paper Boi, Paper Boi, always 'bout that paper, boy' şarkısı yerel radyolarda çalarak tüm hikayeyi başlatır.",
+    "explanation_en": "Alfred's track 'Paper Boi' ('All about that paper, boy') kicks off his rise in the Atlanta rap scene.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_054_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated atmospheric Southern hip-hop trap beat with deep 808 bass and haunting piano loop."
+  },
+  {
+    "id": "show_054_q10",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sakin, tekdüze sesli 'Can I measure your tree?' sorusu, Darius'un 1. sezonun ilk bölümünde Earn'ün babasının kapısında kurduğu hangi absürt diyalogdur?",
+    "question_en": "This deadpan, polite voice asking 'Can I measure your tree?' belongs to Darius in the pilot episode—how does Earn's dad respond?",
+    "options_tr": [
+      "Memnuniyetle!",
+      "'No, not right now.' (Hayır, şu an olmaz — Darius ise 'That basically means no' der)",
+      "Polisi ararım!",
+      "Ne kadar ödeyeceksin?"
+    ],
+    "options_en": [
+      "Sure, go ahead!",
+      "'No, not right now.' (to which Darius replies, 'That basically means no, man')",
+      "I'm calling the cops!",
+      "How much will you pay?"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Darius'un elinde mezurayla 'Can I measure your tree?' diye sorması dizinin sürreal mizahını daha ilk bölümden özetler.",
+    "explanation_en": "Darius politely asks Earn's dad 'Can I measure your tree?' with a tape measure, setting the show's surreal tone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_054_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated calm, spacey young male voice politely asking 'Can I measure your tree?'"
+  },
+  {
+    "id": "show_054_q11",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezondaki 'Nobody Beats the Biebs' bölümünde yardım basketbol maçında yer alan Justin Bieber karakteri dizide nasıl tasvir edilmiştir?",
+    "question_en": "In Season 1's 'Nobody Beats the Biebs', what is the surreal twist about the character of Justin Bieber?",
+    "options_tr": [
+      "Bir robot olarak",
+      "Yaşlı bir adam olarak",
+      "Siyahi bir genç olarak (ve kimse bunu garipsemez)",
+      "Çizgi film karakteri olarak"
+    ],
+    "options_en": [
+      "As a robot",
+      "As an old man",
+      "He is portrayed as a Black teenager, and nobody in the show treats it as unusual",
+      "As an animated character"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Atlanta'nın sürreal evreninde Justin Bieber siyahi bir aktör tarafından oynanır ve karakterler bunu tamamen normal karşılar.",
+    "explanation_en": "In Atlanta's surreal world, Justin Bieber is played by a Black actor with zero explanation.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q12",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda 'The Club' bölümünde Earn ve Paper Boi'un kulüp sahibinden paralarını almaya çalışırken karşılaştıkları, Marcus'un bahsettiği ama kimsenin göremediği absürt araba olayı nedir?",
+    "question_en": "In Season 1's 'The Club', what surreal stunt does club promoter Marcus Miles pull outside the club at the end of the episode?",
+    "options_tr": [
+      "Uçan araba",
+      "Ters giden limuzin",
+      "Altın kaplama tank",
+      "Görünmez arabaya (Invisible car) binip kalabalığın içinden geçerek iki kişiye çarpması"
+    ],
+    "options_en": [
+      "A flying car",
+      "A backwards limousine",
+      "A gold-plated tank",
+      "Driving away in an actual invisible car and knocking people over"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Darius'un daha önce bahsettiği 'invisible car' esprisi bölüm sonunda gerçek olur ve havada süzülen insanlar yere savrulur.",
+    "explanation_en": "Marcus Miles speeds away in a literal invisible car, sending clubgoers flying into the air.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q13",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonun alt başlığı nedir ve bu isim nereden gelir?",
+    "question_en": "What is the official subtitle of Atlanta Season 2?",
+    "options_tr": [
+      "Atlanta: Robbin' Season",
+      "Atlanta: Trap Season",
+      "Atlanta: Tour Season",
+      "Atlanta: Ghost Season"
+    ],
+    "options_en": [
+      "Atlanta: Robbin' Season",
+      "Atlanta: Trap Season",
+      "Atlanta: Tour Season",
+      "Atlanta: Ghost Season"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Noel öncesi Atlanta'da hırsızlıkların arttığı döneme verilen 'Robbin' Season' adı 2. sezonun tüm temasına hakimdir.",
+    "explanation_en": "'Robbin' Season' refers to the pre-holiday spike in robberies in Atlanta, shaping Season 2's tense atmosphere.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q14",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 7. bölümü 'B.A.N.' (Black American Network) tamamen hangi formatta çekilmiştir?",
+    "question_en": "What unique format does the acclaimed Season 1 episode 'B.A.N.' (Black American Network) use for its entire runtime?",
+    "options_tr": [
+      "Sessiz film",
+      "Kurgusal bir televizyon sohbet programı ('Montague') ve içindeki parodi reklamlar",
+      "Siyah-beyaz belgesel",
+      "Animasyon"
+    ],
+    "options_en": [
+      "Silent film",
+      "A fictional TV talk show ('Montague') complete with satirical commercial breaks",
+      "Black-and-white documentary",
+      "Animation"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Paper Boi'un katıldığı talk şov ve içindeki '35 yaşındaki beyaz adam olduğuna inanan siyahi genç' bölümü ile kurgusal reklamlar Emmy kazanmıştır.",
+    "explanation_en": "Presented as an episode of the talk show 'Montague' with fake commercials, 'B.A.N.' won Donald Glover an Emmy for directing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q15",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezondaki 'Barbershop' bölümünde Paper Boi, berberi Bibby ile saçını kestirebilmek için gün boyu neden şehirde sürüklenir?",
+    "question_en": "In Season 2's 'Barbershop', why does Paper Boi spend an entire chaotic day driving around Atlanta with his barber Bibby?",
+    "options_tr": [
+      "Yeni makas almak için",
+      "Dükkan yandığı için",
+      "Bibby'nin yarıda kestiği tıraşı bırakıp 'bir işim var' diyerek hırsızlık, inşaat ve kaza gibi tuhaf maceralara girmesi yüzünden",
+      "Polisten kaçtıkları için"
+    ],
+    "options_en": [
+      "To buy new clippers",
+      "The shop burned down",
+      "Bibby leaves Alfred's haircut half-finished to run shady errands, construction jobs, and a hit-and-run",
+      "They are running from police"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bibby'nin 'Come on, man, you know I dabble in construction' gibi bahaneleri hayranların en sevdiği repliklerdendir.",
+    "explanation_en": "Bibby drags a half-shaved Paper Boi across town with excuses like 'You know I dabble in construction.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q16",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Earn'ün 1. sezonda parası olmadığı için yaptığı ve Darius'un 'Fakir insanların yatırım yapacak zamanı yoktur' diyerek eleştirdiği ticaret/takas fikri nedir?",
+    "question_en": "In Season 1's 'The Streisand Effect', why does Darius mock Earn's desperation when he trades Earn's phone for a sword to breed dogs?",
+    "options_tr": [
+      "Çok pahalıya sattığı için",
+      "Köpek kaçtığı için",
+      "Kılıç sahte çıktığı için",
+      "Darius uzun vadeli bir köpek üretme planı yapar, Earn ise 'Fakir insanların yatırım yapacak zamanı yoktur!' diye çıkışır"
+    ],
+    "options_en": [
+      "He sold it too high",
+      "The dog ran away",
+      "The sword was fake",
+      "Darius pitches a long-term dog-breeding scheme while Earn snaps, 'Poor people don't have time for investments!'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Earn'ün 'Poor people don't have time for investments!' repliği dizinin sınıf ve yoksulluk eleştirisinin en keskin cümlelerindendir.",
+    "explanation_en": "Earn's sharp line 'Poor people don't have time for investments!' is one of the show's most quoted social observations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q17",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "4. sezonun 8. bölümü 'The Goof Who Sat By the Door', hangi ünlü Disney animasyon filminin arkasındaki 'kurgusal siyah yönetmen' belgeselini anlatır?",
+    "question_en": "The Season 4 mockumentary episode 'The Goof Who Sat By the Door' tells the fictional story of the Black animator behind which 1995 Disney film?",
+    "options_tr": [
+      "A Goofy Movie",
+      "The Lion King",
+      "Aladdin",
+      "Hercules"
+    ],
+    "options_en": [
+      "A Goofy Movie",
+      "The Lion King",
+      "Aladdin",
+      "Hercules"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sahte belgesel, Thomas Washington adlı siyahi bir animatörün 'A Goofy Movie'yi nasıl 'en siyah Disney filmi' haline getirdiğini anlatır.",
+    "explanation_en": "The mockumentary follows fictional animator Thomas Washington turning 'A Goofy Movie' into 'the Blackest movie of all time.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q18",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki altın FUBU tişörtü, 2. sezondaki 'FUBU' bölümünde genç Earn ve okul arkadaşının başına nasıl bir trajedi/utanca yol açar?",
+    "question_en": "The golden FUBU jersey shown here is at the center of which heartbreaking Season 2 flashback episode?",
+    "options_tr": [
+      "The Jacket",
+      "FUBU (Sahte tişört yüzünden okulda alay konusu olan çocuğun intiharı)",
+      "Woods",
+      "Money Bag Shawty"
+    ],
+    "options_en": [
+      "The Jacket",
+      "FUBU (where Earn's classmate Devin is bullied for a fake jersey and later dies by suicide)",
+      "Woods",
+      "Money Bag Shawty"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Genç Earn ve sınıf arkadaşı Devin aynı FUBU tişörtünü giyer; ikisinden birininki sahtedir ve alay edilen Devin ertesi gün intihar eder.",
+    "explanation_en": "Young Earn and classmate Devin wear matching FUBU shirts; one is fake, and Devin is bullied into taking his own life.",
+    "imageAsset": "assets/images/questions/show_054_q18.png",
+    "visualPrompt_en": "A bright gold-and-navy vintage 1990s hip-hop athletic jersey hanging on a school locker door, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q19",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki timsah ve banyo kapısı, 2. sezonun açılış bölümü 'Alligator Man'de Earn'ün amcası Willy'nin evinde sakladığı hangi gerçeği simgeler?",
+    "question_en": "The alligator emerging from a house door shown here symbolizes which Season 2 premiere character played by Emmy-winner Katt Williams?",
+    "options_tr": [
+      "Paper Boi'un evcil hayvanı",
+      "Darius'un rüyası",
+      "Earn'ün amcası Willy ('Alligator Man') ve evinde beslediği gerçek timsah",
+      "Florida Man"
+    ],
+    "options_en": [
+      "Paper Boi's pet",
+      "Darius's dream",
+      "Earn's uncle Willy ('The Alligator Man') who keeps a live alligator in his house",
+      "Florida Man"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Katt Williams bu bölümdeki 'Alligator Man' performansıyla Primetime Emmy Ödülü kazanmıştır.",
+    "explanation_en": "Katt Williams won a Primetime Emmy Award for playing Earn's eccentric uncle Willy, 'The Alligator Man.'",
+    "imageAsset": "assets/images/questions/show_054_q19.png",
+    "visualPrompt_en": "A large green alligator casually crawling out through the front screen door of a suburban Georgia brick house, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q20",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki parlak işlemeli bomber ceket, 1. sezon finali 'The Jacket'te Earn'ün sarhoş bir gecenin ardından tüm şehri gezerek aradığı hangi eşyadır?",
+    "question_en": "The embroidered bomber jacket shown here is the exact item Earn spends the entire Season 1 finale searching for because...",
+    "options_tr": [
+      "İçinde pırlanta yüzük vardır",
+      "Çok pahalıdır",
+      "Paper Boi'un hediyesidir",
+      "İçinde yaşadığı depo/ev anahtarı vardır"
+    ],
+    "options_en": [
+      "A diamond ring is inside",
+      "It's a designer collector piece",
+      "It's a gift from Paper Boi",
+      "The key to his storage-unit home is inside the pocket"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Earn o dönem bir depoda (storage unit) yaşamaktadır ve ceketinin cebindeki anahtarı bulmak için gece boyunca peşine düşer.",
+    "explanation_en": "Earn is secretly living in a storage unit and desperately needs the jacket pocket's key.",
+    "imageAsset": "assets/images/questions/show_054_q20.png",
+    "visualPrompt_en": "A stylish black satin bomber jacket with gold dragon embroidery hanging over a neon-lit nightclub barstool, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q21",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1970'ler soul/funk melodisi ('Alligator Man' bölümünde Stevie Wonder veya Delfonics havasında), Atlanta'nın hangi yönetmeni ve görsel ortağı tarafından her sezon özenle kurgulanmıştır?",
+    "question_en": "This soulful 1970s-inspired needle drop reflects the signature tone of Atlanta—who directed the majority of the show's episodes?",
+    "options_tr": [
+      "Hiro Murai (ve Donald Glover)",
+      "Jordan Peele",
+      "Spike Lee",
+      "Barry Jenkins"
+    ],
+    "options_en": [
+      "Hiro Murai (alongside Donald Glover)",
+      "Jordan Peele",
+      "Spike Lee",
+      "Barry Jenkins"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hiro Murai, Atlanta'nın afro-sürrealist atmosferini kuran baş yönetmendir ve 'Teddy Perkins' gibi başyapıtları yönetmiştir.",
+    "explanation_en": "Hiro Murai directed many of Atlanta's most acclaimed episodes, establishing its signature Afro-surrealist atmosphere.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_054_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated warm 1970s vintage soul ballad with Rhodes electric piano and soft strings."
+  },
+  {
+    "id": "show_054_q22",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu komik ama ürpertici fısıltılı 'Florida Man' anlatımı, Darius'un 2. sezonda 'Florida Man'in aslında kim olduğunu açıkladığı hangi teorisine aittir?",
+    "question_en": "This deadpan monologue voice belongs to Darius explaining his theory about 'Florida Man'—who does he claim Florida Man actually is?",
+    "options_tr": [
+      "Bir uzaylı",
+      "İnsanların Siyahilere karşı korkularını beslemek için devlet tarafından kullanılan tek bir efsanevi kişi",
+      "Earn'ün kuzeni",
+      "Bir rapçi"
+    ],
+    "options_en": [
+      "An alien",
+      "A single mythical person invented to keep people from moving to Florida (or a real single agent of chaos)",
+      "Earn's cousin",
+      "A rapper"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Darius'un 'Florida Man' monoloğu hayranların en çok paylaştığı repliklerden biridir ('Who is Florida Man?').",
+    "explanation_en": "Darius's surreal 'Florida Man' monologue in Season 2 is one of the show's most widely quoted moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_054_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated calm, philosophical young male voice saying 'Every weird news story starts with Florida Man.'"
+  },
+  {
+    "id": "show_054_q23",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonun ilk bölümü 'Three Slaps'te yer alan ve siyah çocukları evlat edinip onları sömüren beyaz aile hikayesi hangi gerçek olaydan esinlenilmiştir?",
+    "question_en": "The haunting Season 3 premiere 'Three Slaps' (about Loquareeous) was inspired by which real-life 2018 tragedy?",
+    "options_tr": [
+      "O.J. Simpson davası",
+      "Watergate skandalı",
+      "Hart ailesinin (Hart family murders) evlat edindikleri çocuklarla birlikte uçurumdan atlaması",
+      "Atlanta çocuk cinayetleri"
+    ],
+    "options_en": [
+      "The O.J. Simpson trial",
+      "The Watergate scandal",
+      "The 2018 Hart family murders tragedy",
+      "The Atlanta child murders"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bölüm sonunda rüyadan uyanan kişinin aslında 'Earnest Marks' adındaki beyaz bir adam çıkması 3. sezonun ana gizemlerinden birini başlatır.",
+    "explanation_en": "Based on the 2018 Hart family tragedy, 'Three Slaps' ends with a white man named Earnest Marks waking up from the dream.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q24",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonda Londra'daki 'Cancel Club' sahnesinde kendi gerçek hayatındaki ırkçı açıklamalarıyla yüzleşip Paper Boi ile içki içen ünlü aktör kimdir?",
+    "question_en": "Which real-life actor makes a self-deprecating cameo in Season 3's 'New Jazz' at the 'Cancel Club', referencing his own past controversy?",
+    "options_tr": [
+      "Mel Gibson",
+      "Johnny Depp",
+      "Kevin Spacey",
+      "Liam Neeson"
+    ],
+    "options_en": [
+      "Mel Gibson",
+      "Johnny Depp",
+      "Kevin Spacey",
+      "Liam Neeson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Liam Neeson, 2019'da verdiği tartışmalı röportaja doğrudan gönderme yaparak Paper Boi'a 'En iyisi siyahilerden nefret etmemeyi öğrenmektir' der.",
+    "explanation_en": "Liam Neeson cameos at the Cancel Club in 'New Jazz', directly addressing his controversial 2019 interview.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q25",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Earn'ün kendisinden intikam almak için yıllar boyunca sabırla bir çocuk kitabı yazdırıp aileyi tuzağa düşürdüğü 'The Homeliest Little Horse' bölümünde Earn kimi cezalandırır?",
+    "question_en": "In Season 4's 'The Homeliest Little Horse', who does Earn execute an elaborate, petty revenge plot against using a fake children's book?",
+    "options_tr": [
+      "Havaalanında kızı Lottie'ye ve kendisine ırkçı/kaba davranan TSA görevlisi kadını (Lisa)",
+      "Eski okul müdürü",
+      "Paper Boi'un eski menajeri",
+      "Tracy"
+    ],
+    "options_en": [
+      "Lisa, the TSA agent who harassed him and his family at the airport years earlier",
+      "His old principal",
+      "Paper Boi's old manager",
+      "Tracy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Earn'ün yıllar süren sabırlı ve deha dolu intikam planı, terapi seansındaki 'güvenli miyim?' konuşmasıyla birleşerek 4. sezonun zirvelerinden olur.",
+    "explanation_en": "Earn spends years orchestrating a children's book scam to ruin Lisa, the TSA agent who humiliated him at the airport.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q26",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Atlanta dizisinin yazar odasının (writers' room) Amerikan kablolu televizyon tarihindeki en nadir ve önemli özelliği neydi?",
+    "question_en": "What made Atlanta's writers' room virtually unprecedented in American cable television?",
+    "options_tr": [
+      "Sadece müzisyenlerden oluşması",
+      "Tamamının Siyahi yazarlardan oluşması (All-Black writing staff)",
+      "Senaryosuz olması",
+      "Sadece 2 kişiden oluşması"
+    ],
+    "options_en": [
+      "Made up entirely of musicians",
+      "An all-Black writing staff led by Donald and Stephen Glover",
+      "Completely unscripted",
+      "Only two writers"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Donald Glover, kardeşi Stephen Glover, Stefani Robinson ve ekibi tamamen siyahi yazarlardan oluşan bir kadroyla Altın Küre ve Emmy'ler kazanmıştır.",
+    "explanation_en": "Atlanta was one of the very few American cable series to feature an all-Black writing staff.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q27",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonda Alexander Skarsgård'ın kendisinin sapkın bir versiyonunu oynadığı ve Van'ın Paris'te 'Amélie' gibi davrandığı gerilimli final bölümünün adı nedir?",
+    "question_en": "In which Season 3 finale episode does Alexander Skarsgård cameo as himself while Van acts like a French character in Paris?",
+    "options_tr": [
+      "New Jazz",
+      "White Fashion",
+      "Tarrare",
+      "Three Slaps"
+    ],
+    "options_en": [
+      "New Jazz",
+      "White Fashion",
+      "Tarrare",
+      "Three Slaps"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'Tarrare' bölümünde Van'ın Paris'te geçirdiği psikolojik kriz ve elleriyle servis ettiği yemek sahnesi izleyicileri şoke etmiştir.",
+    "explanation_en": "In 'Tarrare', Van spirals in Paris while Alexander Skarsgård plays a disturbingly depraved version of himself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q28",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezon finali 'It Was All a Dream'de Darius'un 'gerçeklikte mi yoksa duyusal yoksunluk tankında (sensory deprivation tank) mı?' olduğunu anlamak için kullandığı işaret (totem) nedir?",
+    "question_en": "In the series finale 'It Was All a Dream', what recurring visual sign does Darius check to figure out whether he is still trapped inside a sensory deprivation tank?",
+    "options_tr": [
+      "Dönen topaç",
+      "Uçan saat",
+      "Kırık ayna",
+      "Kalın pembe / Judge Judy (kalın Judge Judy!) — 'Thick Judge Judy'"
+    ],
+    "options_en": [
+      "A spinning top",
+      "A flying clock",
+      "A broken mirror",
+      "'Thick Judge Judy' on television"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Darius finalde arkadaşlarıyla balkonda otururken TV'ye bakıp 'Thick Judge Judy'yi gördüğünde gülümser ve ekran kararır (Inception sonu gibi yoruma açık kalır).",
+    "explanation_en": "Just as Earn, Al, and Van hear sirens, Darius checks the TV for 'Thick Judge Judy' and smiles right before the screen cuts to black.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q29",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Popeyes' sandviç zinciri ve kasa önünde kuyruk bekleyen müşteriler değil; 4. sezonda Paper Boi'un peşine düştüğü ve sadece 'Crank Dat' dansıyla hedeflerini vuran hangi gizemli katili simgeler?",
+    "question_en": "The vintage 2000s flip-phone and viral dance motif shown here symbolize which Season 4 episode starring Soulja Boy's legacy?",
+    "options_tr": [
+      "Crank Dat Killer",
+      "Snipe Hunt",
+      "Light Skinned-ed",
+      "Work Ethic!"
+    ],
+    "options_en": [
+      "Crank Dat Killer",
+      "Snipe Hunt",
+      "Light Skinned-ed",
+      "Work Ethic!"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Crank Dat Killer'da yıllar önce YouTube'da Soulja Boy dansı videosu yükleyen herkes tek tek hedef alınır.",
+    "explanation_en": "In 'Crank Dat Killer', everyone who uploaded a 'Crank That' dance video years earlier is targeted by a mysterious assassin.",
+    "imageAsset": "assets/images/questions/show_054_q29.png",
+    "visualPrompt_en": "A retro 2007 silver flip phone displaying a tiny dancing stick-figure silhouette inside an empty shopping mall food court, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q30",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 1. sezonun 9. bölümünü simgeleyen lüks konak partisi ve beyaz maskeler, Earn ile Van'ın kölelik ve sınıf üzerine katıldığı hangi tuhaf davetiyedir?",
+    "question_en": "The upscale suburban mansion party and awkward dinner table shown here represent which Season 1 episode exploring race and class?",
+    "options_tr": [
+      "Value",
+      "Juneteenth",
+      "The Club",
+      "Go for Broke"
+    ],
+    "options_en": [
+      "Value",
+      "Juneteenth",
+      "The Club",
+      "Go for Broke"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Juneteenth' bölümünde Earn, Van'ın hatırına zengin bir siyah-beyaz çiftin tuhaf Juneteenth partisinde 'sevimli' davranmaya çalışır.",
+    "explanation_en": "In 'Juneteenth', Earn tries to behave for Van at a wealthy interracial couple's bizarrely appropriative Juneteenth party.",
+    "imageAsset": "assets/images/questions/show_054_q30.png",
+    "visualPrompt_en": "A grand white Southern-style mansion veranda decorated with red, black, and green cocktail napkins and a tray of themed drinks, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q31",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu Stevie Wonder tarzı sıcak ve umut dolu 'Evil' / 'I Believe' soul şarkısı atmosferi, 2. sezonun 'Teddy Perkins' bölümünün sonunda Darius malikaneden ayrılırken çalan hangi sanatçıyı hatırlatır?",
+    "question_en": "This warm, emotional 1970s soul ballad recalls the Stevie Wonder song that plays as Darius drives away from Teddy Perkins' mansion—who sings it?",
+    "options_tr": [
+      "Marvin Gaye",
+      "Al Green",
+      "Stevie Wonder ('Evil')",
+      "Curtis Mayfield"
+    ],
+    "options_en": [
+      "Marvin Gaye",
+      "Al Green",
+      "Stevie Wonder ('Evil')",
+      "Curtis Mayfield"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Malikanedeki korkunç olayların ardından Darius'un arabasında çalan Stevie Wonder'ın 'Evil' şarkısı sahneye tüyler ürpertici bir hüzün katar.",
+    "explanation_en": "Stevie Wonder's 'Evil' plays as Darius drives away in shock at the end of 'Teddy Perkins', creating an unforgettable contrast.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_054_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated bittersweet 1970s soulful electric piano and harmonica outro."
+  },
+  {
+    "id": "show_054_q32",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu şaşkın ve hafif öfkeli 'Man, all you need is some money' / 'That's some dumb ass shit' tonlaması, Paper Boi ve Van'ın Atlanta'nın absürt olaylarına verdiği hangi klasik tepkidir?",
+    "question_en": "This exasperated, deadpan reaction recalls Paper Boi's frustration with the absurdities of Atlanta's music industry—what happened when he got stuck in the woods in Season 2's 'Woods'?",
+    "options_tr": [
+      "Bir ayı tarafından kovalanır",
+      "Polis tarafından durdurulur",
+      "Klip çeker",
+      "Soygun sonrası ormanda kaybolup gizemli bir yaşlı adamla hayatı sorgular"
+    ],
+    "options_en": [
+      "Chased by a bear",
+      "Gets pulled over",
+      "Shoots a music video",
+      "After being mugged, he gets lost in the woods and has a surreal, life-or-death encounter with an eccentric old man"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Woods' bölümünde Paper Boi, şöhret ve hayatta kalma üzerine en derin yüzleşmesini yaşar.",
+    "explanation_en": "In 'Woods', Paper Boi is mugged and lost in the forest, forced into a surreal confrontation about his apathy and fame.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_054_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated deep, weary Atlanta male voice sighing 'Man, that is some dumb shit right there.'"
+  },
+  {
+    "id": "show_054_q33",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Donald Glover, 2017 yılında Atlanta dizisiyle Primetime Emmy Ödülleri'nde hangi kategoride ödül kazanarak Amerikan televizyon tarihinde bir ilke imza atmıştır?",
+    "question_en": "At the 2017 Primetime Emmy Awards, what historic milestone did Donald Glover achieve with Atlanta?",
+    "options_tr": [
+      "Komedi Dizisinde En İyi Yönetmen (Outstanding Directing for a Comedy Series) ödülünü kazanan ilk Siyahi yönetmen",
+      "En İyi Drama Yazarı",
+      "En İyi Müzik",
+      "En Genç Yapımcı"
+    ],
+    "options_en": [
+      "First African American to win Outstanding Directing for a Comedy Series (for 'B.A.N.')",
+      "Best Drama Writer",
+      "Best Original Score",
+      "Youngest Producer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Glover, 'B.A.N.' bölümüyle bu ödülü kazanan ilk Afrikalı-Amerikalı yönetmen olmuş, aynı gece En İyi Erkek Oyuncu ödülünü de almıştır.",
+    "explanation_en": "Donald Glover became the first African American to win Outstanding Directing for a Comedy Series, also winning Lead Actor that night.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q34",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Donald Glover bir röportajında Atlanta'nın 2. sezonunun ('Robbin' Season') anlatım yapısı için hangi çizgi film klasiğinden ilham aldığını açıklamıştır?",
+    "question_en": "In an interview, Donald Glover revealed that Atlanta Season 2 ('Robbin' Season') took structural inspiration from which animated classic?",
+    "options_tr": [
+      "Looney Tunes",
+      "Tiny Toon Adventures (özellikle 'How I Spent My Vacation')",
+      "Tom & Jerry",
+      "DuckTales"
+    ],
+    "options_en": [
+      "Looney Tunes",
+      "Tiny Toon Adventures (specifically 'How I Spent My Vacation')",
+      "Tom & Jerry",
+      "DuckTales"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Glover, karakterlerin ayrı yollara gidip sonra tekrar birleştiği bu klasik çizgi film yapısından esinlendiğini söylemiştir.",
+    "explanation_en": "Glover noted that Season 2's loosely connected vignettes were inspired by 'Tiny Toon Adventures: How I Spent My Vacation'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q35",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Atlanta'nın 1. sezonunda Migos grubu (Quavo, Offset, Takeoff) henüz 'Bad and Boujee' ile küresel patlama yapmadan önce hangi rolde konuk olmuştur?",
+    "question_en": "Before 'Bad and Boujee' blew up globally, in what role did the hip-hop trio Migos cameo in Atlanta Season 1?",
+    "options_tr": [
+      "Radyo DJ'leri",
+      "Kulüp korumaları",
+      "Paper Boi'un ormandaki uyuşturucu tedarikçileri",
+      "Plak şirketi yöneticileri"
+    ],
+    "options_en": [
+      "Radio DJs",
+      "Nightclub bouncers",
+      "Alfred's drug suppliers in the woods ('Go for Broke')",
+      "Record label executives"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Donald Glover Altın Küre konuşmasında da Migos'a 'Bad and Boujee' için teşekkür etmiştir.",
+    "explanation_en": "Migos appeared in Season 1 Episode 3 ('Go for Broke') as drug suppliers in the Georgia woods.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q36",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "4. sezondaki 'Andrew Wyeth. Alfred's World.' bölümünün adı, hangi ünlü Amerikalı ressamın 'Christina's World' tablosuna göndermedir ve bu bölüm neyi anlatır?",
+    "question_en": "The Season 4 episode 'Andrew Wyeth. Alfred's World.' references which famous painting as Alfred buys a farm and faces a wild hog?",
+    "options_tr": [
+      "American Gothic",
+      "Whistler's Mother",
+      "Nighthawks",
+      "Andrew Wyeth'ın 'Christina's World' tablosu"
+    ],
+    "options_en": [
+      "American Gothic",
+      "Whistler's Mother",
+      "Nighthawks",
+      "Andrew Wyeth's 'Christina's World'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Christian Sprenger bu bölümdeki görüntü yönetmenliğiyle Emmy Ödülü kazanmıştır.",
+    "explanation_en": "Alfred retreats to a rural farm, echoing 'Christina's World', in an episode that won Christian Sprenger an Emmy for Cinematography.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q37",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "3. sezonun çeşitli bölümlerinde (örneğin 'Three Slaps' ve 'The Big Payback') aniden ortaya çıkan beyaz 'Earnest Marks' karakterini hangi aktör canlandırmıştır?",
+    "question_en": "Who plays the mysterious white man also named Earnest Marks who appears sporadically throughout Atlanta Season 3?",
+    "options_tr": [
+      "Tobias Segal",
+      "Jesse Plemons",
+      "Paul Dano",
+      "Michael Cera"
+    ],
+    "options_en": [
+      "Tobias Segal",
+      "Jesse Plemons",
+      "Paul Dano",
+      "Michael Cera"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tobias Segal'ın oynadığı beyaz 'Earnest Marks', 3. sezonun antoloji bölümleri arasındaki sürreal bağı kurar.",
+    "explanation_en": "Tobias Segal portrays the white 'Earnest Marks', linking Season 3's standalone anthology episodes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q38",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki boş, karanlık bir koridorda parlayan 'Siyah Amerikan Ağı' (B.A.N.) televizyon ekranı değil; 1. sezonda Earn'ün otobüste karşılaştığı 'Nutella sandviçli' gizemli adamın sorduğu hangi soruyu simgeler?",
+    "question_en": "The quiet night-bus seat and foil-wrapped Nutella sandwich shown here recall which eerie pilot-episode stranger who asks Earn...",
+    "options_tr": [
+      "Para ister",
+      "'Isırır mısın?' ('You wanna bite?' / 'Bite this sandwich') ve ardından köpekle birlikte kaybolur",
+      "Bilet sorar",
+      "Saat kaç der"
+    ],
+    "options_en": [
+      "Asks for money",
+      "'You wanna bite?' (offering a Nutella sandwich before mysteriously vanishing)",
+      "Asks for a ticket",
+      "Asks for the time"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Pilot bölümde otobüste Earn'e Nutella sandviç uzatıp bilgece sözler söyledikten sonra kaybolan adam dizinin ilk sürreal anıdır.",
+    "explanation_en": "In the pilot, a mysterious man on the bus offers Earn a Nutella sandwich and vanishes into the woods with a three-legged dog.",
+    "imageAsset": "assets/images/questions/show_054_q38.png",
+    "visualPrompt_en": "A half-eaten white-bread sandwich spread with dark chocolate hazelnut spread resting on an empty night-city bus seat, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_054_q39",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1990'lar R&B/soul esintili melankolik akorlar, Donald Glover'ın Atlanta dizisinde sadece müzik danışmanlığıyla değil, kendi ekibinden kimlerin yazar ve müzik süpervizörü olarak çalışmasıyla ortaya çıktığını gösterir?",
+    "question_en": "Which Atlanta music supervisor—working alongside Glover's Royalty collective manager Fam Udeorji—won a Guild of Music Supervisors Award for the show in 2020?",
+    "options_tr": [
+      "Ludwig Göransson",
+      "Quincy Jones",
+      "Jen Malone (ve Adam Leber)",
+      "Pharrell Williams"
+    ],
+    "options_en": [
+      "Ludwig Göransson",
+      "Quincy Jones",
+      "Jen Malone (and Adam Leber)",
+      "Pharrell Williams"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jen Malone ve Fam Udeorji, Atlanta'nın ödüllü müzik seçkilerini hazırlayarak dizinin ruhunu belirlemiştir.",
+    "explanation_en": "Music supervisor Jen Malone (alongside Fam Udeorji) curated Atlanta's acclaimed soundtrack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_054_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated atmospheric, dreamy late-night R&B electric piano and vinyl crackle."
+  },
+  {
+    "id": "show_054_q40",
+    "showId": "show_054",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sakin 'The only thing that matters is...' değil; 3. sezonda ('New Jazz') Alfred'in Amsterdam'da halüsinasyonlar görürken Liam Neeson ile karşılaştığı barda duyulan hangi ses/müzik atmosferini yansıtır?",
+    "question_en": "This hazy, reverb-heavy psychedelic jazz bar ambience recalls Season 3's 'New Jazz', where Alfred hallucinates in Amsterdam—what does 'Cancel Club' signify?",
+    "options_tr": [
+      "Bir caz kulübü",
+      "Bir otel",
+      "Bir plak şirketi",
+      "İptal kültürüne uğramış ünlülerin saklandığı sürreal mekan"
+    ],
+    "options_en": [
+      "A jazz club",
+      "A hotel",
+      "A record label",
+      "A surreal VIP lounge where canceled celebrities hide out"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Amsterdam'daki bu gerçeküstü barda Alfred, Liam Neeson ile ırkçılık ve bağışlama üzerine tuhaf bir sohbet eder.",
+    "explanation_en": "In the surreal 'Cancel Club' in Amsterdam, Paper Boi shares a drink with Liam Neeson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_054_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated hazy, echoing Amsterdam jazz lounge ambience with muted trumpet and clinking glasses."
+  }
+]

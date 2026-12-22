@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "movie_013_q01",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rüyalardan bilgi çalan uzman 'çıkarıcı' Dom Cobb karakterini kim canlandırmaktadır?",
+    "question_en": "Who portrays Dom Cobb, the skilled 'extractor' who steals secrets from dreams?",
+    "options_tr": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Tom Hardy",
+      "Cillian Murphy"
+    ],
+    "options_en": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Tom Hardy",
+      "Cillian Murphy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dom Cobb karakterine Leonardo DiCaprio hayat vermektedir.",
+    "explanation_en": "Leonardo DiCaprio stars as the protagonist Dom Cobb.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q02",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Hikayenin yönetmeni ve senaristi kimdir?",
+    "question_en": "Who wrote and directed the story?",
+    "options_tr": [
+      "Denis Villeneuve",
+      "Christopher Nolan",
+      "Ridley Scott",
+      "David Fincher"
+    ],
+    "options_en": [
+      "Denis Villeneuve",
+      "Christopher Nolan",
+      "Ridley Scott",
+      "David Fincher"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yapım, Christopher Nolan tarafından yazılmış ve yönetilmiştir.",
+    "explanation_en": "The project was written and directed by Christopher Nolan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q03",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dom Cobb'un gerçeklikte mi yoksa rüyada mı olduğunu anlamak için kullandığı kişisel nesne (totem) nedir?",
+    "question_en": "What personal object (totem) does Dom Cobb use to determine whether he is in reality or a dream?",
+    "options_tr": [
+      "Ağırlıklı bir zar",
+      "Bir satranç piyonu",
+      "Küçük metal bir topaç",
+      "Bir poker fişi"
+    ],
+    "options_en": [
+      "A loaded die",
+      "A chess pawn",
+      "A small metal spinning top",
+      "A poker chip"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cobb, durmadan dönüp dönmediğini kontrol etmek için eşinden kalan metal bir topaç kullanır.",
+    "explanation_en": "Cobb uses a small metal spinning top that once belonged to his wife to test if it keeps spinning.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q04",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Bir kişinin bilinçaltından fikir çalmak yerine, zihnine yeni bir fikir yerleştirmeye ne ad verilir?",
+    "question_en": "What is the term for planting a new idea into a person's subconscious rather than stealing one?",
+    "options_tr": [
+      "Çıkarma (Extraction)",
+      "Yansıtma (Projection)",
+      "Araf (Limbo)",
+      "Başlangıç (Inception)"
+    ],
+    "options_en": [
+      "Extraction",
+      "Projection",
+      "Limbo",
+      "Inception"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bir zihnin derinliklerine yeni bir fikir ekme işlemine 'Başlangıç' (Inception) adı verilir.",
+    "explanation_en": "Planting an idea deep inside a target's subconscious is called Inception.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q05",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Cobb'un ekibine rüya mimarı olarak katılan genç mimarlık öğrencisinin adı nedir?",
+    "question_en": "What is the name of the young architecture student who joins Cobb's team as the dream architect?",
+    "options_tr": [
+      "Ariadne",
+      "Mal",
+      "Phillipa",
+      "Nash"
+    ],
+    "options_en": [
+      "Ariadne",
+      "Mal",
+      "Phillipa",
+      "Nash"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Paris'te mimarlık okuyan Ariadne, ekibin yeni rüya mimarı olarak işe alınır.",
+    "explanation_en": "Ariadne, an architecture student in Paris, is recruited as the team's new dream architect.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q06",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Cobb'un rüyalarında sık sık karşısına çıkarak görevleri sabote eden vefat etmiş eşinin adı nedir?",
+    "question_en": "What is the name of Cobb's deceased wife who frequently appears in his dreams to sabotage missions?",
+    "options_tr": [
+      "Ariadne",
+      "Mal",
+      "Claire",
+      "Elena"
+    ],
+    "options_en": [
+      "Ariadne",
+      "Mal",
+      "Claire",
+      "Elena"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Marion Cotillard'ın canlandırdığı Mal, Cobb'un suçluluk duygusunun bir yansıması olarak rüyalarda belirir.",
+    "explanation_en": "Portrayed by Marion Cotillard, Mal manifests in dreams as a projection of Cobb's guilt.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q07",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gibi bir Paris sokağının gökyüzüne doğru katlandığı sahne neyi temsil etmektedir?",
+    "question_en": "What does the scene showing a Paris street folding upward into the sky represent?",
+    "options_tr": [
+      "Bir zaman makinesinin çalışmasını",
+      "Bir uzaylı istilasını",
+      "Ariadne'nin rüya fiziğini manipüle etmesini",
+      "Gerçek dünyada yaşanan bir depremi"
+    ],
+    "options_en": [
+      "A time machine activating",
+      "An alien invasion",
+      "Ariadne manipulating dream physics",
+      "A real-world earthquake"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ariadne, Cobb ile ilk eğitim rüyasında Paris şehrini kendi üzerine katlayarak rüya inşasını öğrenir.",
+    "explanation_en": "During her first training dream with Cobb, Ariadne folds the city of Paris onto itself while learning dream architecture.",
+    "imageAsset": "assets/images/questions/movie_013_q07.png",
+    "visualPrompt_en": "A dramatic surreal Parisian street with classic stone buildings and cafes folding vertically upward at a ninety degree angle into the sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q08",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görselde yer alan gümüş renkli bu metal çanta, ekibin rüyalara bağlanmak için kullandığı hangi cihazı taşır?",
+    "question_en": "What device does this silver metal briefcase carry for the team to connect into shared dreams?",
+    "options_tr": [
+      "Bir hologram projektörü",
+      "Bir uydu takip cihazı",
+      "Bir şifre kırıcı bilgisayar",
+      "PASIV rüya paylaşım cihazı"
+    ],
+    "options_en": [
+      "A hologram projector",
+      "A satellite tracker",
+      "A code-breaking computer",
+      "The PASIV dream-sharing device"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gümüş çanta, uyuyanları serum tüpleriyle birbirine bağlayan PASIV (Portable Automated Somnacin IntraVenous) cihazını içerir.",
+    "explanation_en": "The silver briefcase houses the PASIV device, which links dreamers together via intravenous sedative lines.",
+    "imageAsset": "assets/images/questions/movie_013_q08.png",
+    "visualPrompt_en": "An open brushed silver metallic briefcase containing coiled clear medical intravenous tubes, small vials of amber liquid, and brass timer dials, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q09",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Rüyadan uyanma anının yaklaştığını haber vermek için ekibin kullandığı bu klasik Fransız şarkısı kime aittir?",
+    "question_en": "Who performs the classic French song that the team uses to signal an upcoming wake-up kick from a dream?",
+    "options_tr": [
+      "Édith Piaf",
+      "Charles Aznavour",
+      "Jacques Brel",
+      "Serge Gainsbourg"
+    ],
+    "options_en": [
+      "Édith Piaf",
+      "Charles Aznavour",
+      "Jacques Brel",
+      "Serge Gainsbourg"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ekip, 'düşüş' (kick) öncesinde uyarı sinyali olarak Édith Piaf'ın 'Non, je ne regrette rien' şarkısını kullanır.",
+    "explanation_en": "The team uses Édith Piaf's 'Non, je ne regrette rien' as the musical cue warning of an imminent kick.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_013_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-recreated vintage French accordion and brass waltz motif inspired by 1960s chanson, no copyrighted master."
+  },
+  {
+    "id": "movie_013_q10",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Ahşap bir masa üzerinde dönen bu küçük metal nesnenin sesi, Cobb için neyi test etmektedir?",
+    "question_en": "What is Cobb testing with the sound of this small metal object spinning on a wooden table?",
+    "options_tr": [
+      "Odanın ses yalıtımını",
+      "Hâlâ bir rüyada olup olmadığını",
+      "Masadaki gizli bir mekanizmayı",
+      "Rüzgarın hızını"
+    ],
+    "options_en": [
+      "The room's soundproofing",
+      "Whether he is still in a dream",
+      "A hidden mechanism in the table",
+      "The speed of the wind"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cobb, topacın dönme sesini ve sonunda yalpalayıp düşmesini bekleyerek gerçek dünyada olduğundan emin olmaya çalışır.",
+    "explanation_en": "Cobb listens for the spinning top to wobble and fall to confirm he is in the real world rather than a dream.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_013_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio foley recording of a small metal spinning top whirring steadily on a polished wooden table with a slight wobble."
+  },
+  {
+    "id": "movie_013_q11",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cobb'a ABD'ye çocuklarının yanına dönebilmesi karşılığında 'başlangıç' görevini teklif eden iş insanı kimdir?",
+    "question_en": "Which businessman offers Cobb a way back to the United States to see his children in exchange for performing inception?",
+    "options_tr": [
+      "Maurice Fischer",
+      "Peter Browning",
+      "Saito",
+      "Miles"
+    ],
+    "options_en": [
+      "Maurice Fischer",
+      "Peter Browning",
+      "Saito",
+      "Miles"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ken Watanabe'nin canlandırdığı Japon iş insanı Saito, Cobb'un sabıka kaydını temizleme sözü vererek onu işe alır.",
+    "explanation_en": "Japanese businessman Saito, played by Ken Watanabe, hires Cobb in exchange for clearing his criminal record.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q12",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ekibin zihnine 'babasının enerji imparatorluğunu bölme' fikrini yerleştirmeye çalıştığı hedef kişi kimdir?",
+    "question_en": "Who is the target into whose mind the team attempts to plant the idea of breaking up his father's energy empire?",
+    "options_tr": [
+      "Arthur",
+      "Eames",
+      "Yusuf",
+      "Robert Fischer"
+    ],
+    "options_en": [
+      "Arthur",
+      "Eames",
+      "Yusuf",
+      "Robert Fischer"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cillian Murphy'nin canlandırdığı Robert Fischer, babası Maurice Fischer'ın şirketinin varisidir.",
+    "explanation_en": "Robert Fischer, played by Cillian Murphy, is the heir to his father Maurice Fischer's energy conglomerate.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q13",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tom Hardy'nin canlandırdığı ve rüyalarda başka insanların kılığına girebilen 'sahteci' (forger) karakter kimdir?",
+    "question_en": "Which 'forger' character, played by Tom Hardy, can impersonate other people inside dreams?",
+    "options_tr": [
+      "Eames",
+      "Arthur",
+      "Yusuf",
+      "Nash"
+    ],
+    "options_en": [
+      "Eames",
+      "Arthur",
+      "Yusuf",
+      "Nash"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Eames, rüya içinde hedef kişinin tanıdığı insanların kimliğine bürünme konusunda uzman bir sahtecidir.",
+    "explanation_en": "Eames is a skilled forger who can take on the physical appearance and mannerisms of others inside a dream.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q14",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rüyadaki bir kişiyi uyandırmak için kullanılan ani düşme hissine ne ad verilir?",
+    "question_en": "What is the sudden sensation of falling used to jolt a dreamer awake called?",
+    "options_tr": [
+      "Şok (Shock)",
+      "Düşüş / Tekme (Kick)",
+      "Sıçrama (Leap)",
+      "Kırılma (Snap)"
+    ],
+    "options_en": [
+      "The Shock",
+      "The Kick",
+      "The Leap",
+      "The Snap"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İç kulaktaki denge duyusunun uykuda da çalışması sayesinde yaratılan düşme hissine 'Kick' denir.",
+    "explanation_en": "A 'kick' uses the inner ear's sense of balance to create a falling sensation that wakes the dreamer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q15",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ekibin üç katmanlı rüya görevini gerçekleştirmek için kullandığı uzun uçuş hangi iki şehir arasındadır?",
+    "question_en": "Between which two cities does the long-haul flight take place during the team's three-level dream mission?",
+    "options_tr": [
+      "Londra - New York",
+      "Tokyo - Paris",
+      "Sidney - Los Angeles",
+      "Mombasa - Londra"
+    ],
+    "options_en": [
+      "London to New York",
+      "Tokyo to Paris",
+      "Sydney to Los Angeles",
+      "Mombasa to London"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Saito, Robert Fischer ile aynı 10 saatlik Sidney - Los Angeles uçuşunda birinci sınıf kabini kapatır.",
+    "explanation_en": "Saito buys the airline so the team can share the 10-hour Sydney to Los Angeles flight with Robert Fischer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q16",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ağır sakinleştirici etkisi altındayken bir rüyada ölen kişi nereye düşer?",
+    "question_en": "Where does a dreamer fall if they die inside a dream while under heavy sedation?",
+    "options_tr": [
+      "Gerçek dünyaya",
+      "Bir önceki rüya katmanına",
+      "Koma odasına",
+      "Araf'a (Limbo)"
+    ],
+    "options_en": [
+      "The real world",
+      "The previous dream level",
+      "A coma ward",
+      "Limbo"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yusuf'un güçlü sakinleştiricisi nedeniyle rüyada ölmek uyanmak yerine sınırsız bilinçaltı alanı olan Araf'a (Limbo) düşmeye yol açar.",
+    "explanation_en": "Because of Yusuf's heavy sedative, dying in the dream drops the dreamer into Limbo, an unconstructed dream space.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q17",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Joseph Gordon-Levitt'in canlandırdığı ve Cobb'un en yakın araştırma ortağı olan 'point man' kimdir?",
+    "question_en": "Who is Cobb's loyal 'point man' and research partner portrayed by Joseph Gordon-Levitt?",
+    "options_tr": [
+      "Arthur",
+      "Eames",
+      "Yusuf",
+      "Miles"
+    ],
+    "options_en": [
+      "Arthur",
+      "Eames",
+      "Yusuf",
+      "Miles"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Arthur, görevlerin detaylarını araştıran ve otel katmanında yerçekimsiz ortamda savaşan ekip üyesidir.",
+    "explanation_en": "Arthur handles mission research and famously fights guards in a zero-gravity hotel corridor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q18",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yerçekimsiz otel koridoru sahnesi, bir üst rüya katmanında yaşanan hangi olayın sonucudur?",
+    "question_en": "The zero-gravity hotel corridor shown here is the result of what event occurring one dream level above?",
+    "options_tr": [
+      "Uçağın türbülansa girmesinin",
+      "Yusuf'un kullandığı minibüsün köprüden serbest düşüşe geçmesinin",
+      "Kar kalesindeki çığ düşmesinin",
+      "Bir asansör halatının kopmasının"
+    ],
+    "options_en": [
+      "The airplane hitting turbulence",
+      "Yusuf's van entering free fall off a bridge",
+      "An avalanche at the snow fortress",
+      "An elevator cable snapping"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Birinci katmanda minibüs köprüden düşerken oluşan serbest düşüş, ikinci katmandaki otelde yerçekiminin kaybolmasına neden olur.",
+    "explanation_en": "As the van falls off the bridge in level one, the free fall removes gravity inside the level-two hotel.",
+    "imageAsset": "assets/images/questions/movie_013_q18.png",
+    "visualPrompt_en": "A long luxury vintage hotel corridor with warm wall sconces and patterned carpet rotating sideways in zero gravity, floating debris in midair, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q19",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sonsuz merdiven paradoksunu Arthur, Ariadne'ye hangi mimari konsepti öğretmek için gösterir?",
+    "question_en": "Which architectural concept does Arthur demonstrate to Ariadne using the endless staircase shown here?",
+    "options_tr": [
+      "Altın oran",
+      "Gökyüzü köprüsü",
+      "Penrose merdivenleri (kapalı döngü paradoksu)",
+      "Aynalı labirent"
+    ],
+    "options_en": [
+      "The golden ratio",
+      "A skybridge",
+      "Penrose stairs (paradoxical closed loop)",
+      "A mirror maze"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Arthur, rüyalarda paradoksal mimari kullanılarak takipçilerin şaşırtılabileceğini Penrose merdivenleriyle gösterir.",
+    "explanation_en": "Arthur uses the impossible Penrose staircase to teach Ariadne how paradoxical architecture works in dreams.",
+    "imageAsset": "assets/images/questions/movie_013_q19.png",
+    "visualPrompt_en": "An impossible Penrose stone staircase forming a continuous ascending square loop in a sunlit architectural courtyard, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q20",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki karlı dağ kalesi, Robert Fischer'a yönelik operasyonun kaçıncı rüya katmanında yer alır?",
+    "question_en": "Which dream level of the Robert Fischer mission features the snowy mountain fortress shown here?",
+    "options_tr": [
+      "Birinci katman",
+      "İkinci katman",
+      "Dördüncü katman",
+      "Üçüncü katman"
+    ],
+    "options_en": [
+      "First level",
+      "Second level",
+      "Fourth level",
+      "Third level"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Birinci katman yağmurlu şehir, ikinci katman otel ve üçüncü katman Eames'in rüyası olan karlı dağ hastanesi/kalesidir.",
+    "explanation_en": "Level one is the rainy city, level two is the hotel, and level three is the snowy mountain fortress dreamed by Eames.",
+    "imageAsset": "assets/images/questions/movie_013_q20.png",
+    "visualPrompt_en": "A brutalist concrete fortress perched atop a steep snow-covered alpine mountain peak under overcast winter clouds, ski tracks below, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q21",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Şehir caddesinin ortasında aniden beliren bu güçlü yük treni sesi, kimin bilinçaltından fırlayan bir yansımadır?",
+    "question_en": "Whose subconscious projection manifests as the sudden freight train roaring through the middle of a city street?",
+    "options_tr": [
+      "Dom Cobb",
+      "Robert Fischer",
+      "Saito",
+      "Yusuf"
+    ],
+    "options_en": [
+      "Dom Cobb",
+      "Robert Fischer",
+      "Saito",
+      "Yusuf"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yük treni, Cobb'un Mal ile Araf'tan uyanmak için raylara uzandığı travmatik anının bilinçaltı yansımasıdır.",
+    "explanation_en": "The freight train is a projection from Cobb's subconscious, tied to how he and Mal escaped Limbo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_013_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio sound design of a heavy freight train horn blaring with thundering steel wheels on wet asphalt."
+  },
+  {
+    "id": "movie_013_q22",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Derin bakır üflemelilerle (BRAAAM) ikonikleşen ve Oscar'a aday gösterilen bu müziklerin bestecisi kimdir?",
+    "question_en": "Who composed this Oscar-nominated score famous for its deep brass blasts?",
+    "options_tr": [
+      "John Williams",
+      "Hans Zimmer",
+      "Howard Shore",
+      "Ludwig Göransson"
+    ],
+    "options_en": [
+      "John Williams",
+      "Hans Zimmer",
+      "Howard Shore",
+      "Ludwig Göransson"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Müzikler Hans Zimmer tarafından bestelenmiş olup, derin bakır üflemeli tınılar Édith Piaf şarkısının yavaşlatılmış halinden türetilmiştir.",
+    "explanation_en": "Hans Zimmer composed the score, deriving its signature low brass motif from a slowed-down version of the Édith Piaf song.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_013_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-synthesized deep cinematic low brass swell with subtle ticking percussion, original composition."
+  },
+  {
+    "id": "movie_013_q23",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Michael Caine'in canlandırdığı ve Cobb'u Ariadne ile tanıştıran profesörün Cobb ile akrabalık bağı nedir?",
+    "question_en": "What is the family relationship between Cobb and the professor played by Michael Caine who introduces him to Ariadne?",
+    "options_tr": [
+      "Cobb'un öz babasıdır",
+      "Cobb'un amcasıdır",
+      "Cobb'un kayınpederidir",
+      "Cobb'un ağabeyidir"
+    ],
+    "options_en": [
+      "He is Cobb's biological father",
+      "He is Cobb's uncle",
+      "He is Cobb's father-in-law",
+      "He is Cobb's older brother"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Profesör Stephen Miles, Mal'in babası yani Cobb'un kayınpederidir.",
+    "explanation_en": "Professor Stephen Miles is Mal's father, making him Cobb's father-in-law.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q24",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Birinci rüya katmanında (yağmurlu şehir) ekibin rüya sahibi kimdir ve yağmurun yağma sebebi nedir?",
+    "question_en": "Who is the dreamer of the first dream level (the rainy city), and why is it raining?",
+    "options_tr": [
+      "Arthur; uçağın dışındaki fırtına yüzünden",
+      "Eames; şehri kasvetli tasarladığı için",
+      "Cobb; Mal'i özlediği için",
+      "Yusuf; uçakta çok fazla şampanya içip tuvalete gitme ihtiyacı duyduğu için"
+    ],
+    "options_en": [
+      "Arthur; because of a storm outside the plane",
+      "Eames; because he designed a gloomy city",
+      "Cobb; because he misses Mal",
+      "Yusuf; because he drank too much champagne on the plane and needs to urinate"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Birinci katmanın rüya sahibi kimyager Yusuf'tur ve uçakta çok fazla şampanya içmesi rüyasında şiddetli yağmura neden olur.",
+    "explanation_en": "Yusuf the chemist is the dreamer of level one, and drinking too much champagne on the plane causes the torrential rain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q25",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Arthur'un kendi totemi nedir?",
+    "question_en": "What is Arthur's personal totem?",
+    "options_tr": [
+      "Ağırlıklı kırmızı bir zar",
+      "İçi oyuk bir satranç piyonu",
+      "Eski bir cep saati",
+      "Gümüş bir bozuk para"
+    ],
+    "options_en": [
+      "A loaded red die",
+      "A hollowed-out chess pawn",
+      "An antique pocket watch",
+      "A silver coin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Arthur, yalnızca kendisinin ağırlık dengesini bildiği hileli (ağırlıklı) kırmızı bir zar kullanır.",
+    "explanation_en": "Arthur uses a loaded red die whose exact weight and balance only he knows.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q26",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ariadne'nin kendi totemi olarak oymayı seçtiği nesne nedir?",
+    "question_en": "What object does Ariadne carve to serve as her personal totem?",
+    "options_tr": [
+      "Küçük bir metal anahtar",
+      "Pirinç bir satranç fili",
+      "Ahşap bir düğme",
+      "Cam bir bilye"
+    ],
+    "options_en": [
+      "A small metal key",
+      "A brass chess bishop",
+      "A wooden button",
+      "A glass marble"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ariadne, tabanını oyarak belirli bir yöne devrilmesini sağladığı pirinç bir satranç filini totem yapar.",
+    "explanation_en": "Ariadne hollows out the base of a brass chess bishop so that it tips in a specific way.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q27",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cobb, Eames ve Yusuf'u ekibe katmak için hangi Afrika şehrinde buluştuktan sonra Cobol Engineering ajanlarından kaçar?",
+    "question_en": "In which African city does Cobb recruit Eames and Yusuf before fleeing Cobol Engineering agents?",
+    "options_tr": [
+      "Kahire",
+      "Kazablanka",
+      "Mombasa",
+      "Nairobi"
+    ],
+    "options_en": [
+      "Cairo",
+      "Casablanca",
+      "Mombasa",
+      "Nairobi"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cobb, Kenya'nın Mombasa şehrinde Eames ve kimyager Yusuf ile buluşur ve dar sokaklarda kovalanır.",
+    "explanation_en": "Cobb meets Eames and chemist Yusuf in Mombasa, Kenya, where he is chased through narrow alleys.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q28",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Açılış görevinde Saito, bir rüyanın içinde olduğunu hangi detay sayesinde fark eder?",
+    "question_en": "During the opening heist, what detail makes Saito realize he is inside a dream?",
+    "options_tr": [
+      "Pencereden görünen şehrin ters olması",
+      "Saatlerin geri çalışması",
+      "Çayının hiç soğumaması",
+      "Yerdeki halının yün yerine polyester olması"
+    ],
+    "options_en": [
+      "The city outside the window being upside down",
+      "Clocks running backward",
+      "His tea never cooling down",
+      "The carpet being made of polyester instead of wool"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Saito yere düştüğünde dokunduğu halının gerçek dairesindeki gibi yün değil polyester olduğunu hissederek rüyada olduğunu anlar.",
+    "explanation_en": "When pushed to the floor, Saito feels that the carpet is polyester rather than the wool carpet in his real apartment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q29",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kağıt rüzgar gülü, Robert Fischer'ın zihnine fikrin yerleştiği kritik sahnede nerede bulunur?",
+    "question_en": "Where is the paper pinwheel shown here found during the pivotal scene where the idea is planted in Robert Fischer's mind?",
+    "options_tr": [
+      "Babasının başucundaki kasanın içinde",
+      "Otel odasındaki yastığın altında",
+      "Uçaktaki koltuk cebinde",
+      "Kar kalesinin giriş kapısında"
+    ],
+    "options_en": [
+      "Inside the safe beside his father's bed",
+      "Under the pillow in the hotel room",
+      "In the airplane seat pocket",
+      "At the entrance gate of the snow fortress"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Robert, kar kalesindeki kasayı açtığında babasının vasiyetinin yanında çocukluğunda yaptığı kağıt rüzgar gülünü bulur.",
+    "explanation_en": "When Robert opens the safe in the snow fortress, he finds the paper pinwheel beside his father's will.",
+    "imageAsset": "assets/images/questions/movie_013_q29.png",
+    "visualPrompt_en": "A small folded paper pinwheel resting inside an open heavy steel wall safe next to a cream envelope, moody dramatic lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q30",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki okyanus kıyısında yıkılmaya yüz tutmuş bu gökdelenler hangi rüya alanını temsil eder?",
+    "question_en": "Which dream realm is represented by these crumbling skyscrapers along an ocean shore?",
+    "options_tr": [
+      "Birinci katmandaki yağmurlu şehri",
+      "Cobb ve Mal'in birlikte inşa ettiği Araf'ı (Limbo)",
+      "Ariadne'nin Paris'teki okulunu",
+      "Saito'nun Tokyo'daki şatosunu"
+    ],
+    "options_en": [
+      "The rainy city of level one",
+      "Limbo, built together by Cobb and Mal",
+      "Ariadne's school in Paris",
+      "Saito's castle in Tokyo"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cobb ve Mal, Araf'ta geçirdikleri on yıllar boyunca bu dev kıyı şehrini inşa etmişlerdir; zamanla yapılar okyanusa dökülmektedir.",
+    "explanation_en": "Cobb and Mal built this vast coastal metropolis during their decades in Limbo, now eroding into the sea.",
+    "imageAsset": "assets/images/questions/movie_013_q30.png",
+    "visualPrompt_en": "Row of towering pale concrete skyscrapers crumbling into a calm misty ocean along a sandy beach under an overcast sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q31",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Ağır bir mekanik kasa kadranının çevrilme sesi, Robert Fischer'ın hangi şifreyi girdiği sahneye aittir?",
+    "question_en": "The turning of a heavy mechanical safe dial belongs to the scene where Robert Fischer enters which combination?",
+    "options_tr": [
+      "1-9-8-4-0-1",
+      "0-0-0-0-0-0",
+      "5-2-8-4-9-1",
+      "7-3-1-9-4-2"
+    ],
+    "options_en": [
+      "1-9-8-4-0-1",
+      "0-0-0-0-0-0",
+      "5-2-8-4-9-1",
+      "7-3-1-9-4-2"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fischer'ın zihninden ilk katmanda rastgele çıkardığı '528491' sayısı, üçüncü katmandaki kasanın şifresi haline gelir.",
+    "explanation_en": "The six-digit number '528491' that Fischer blurts out in level one becomes the safe combination in level three.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_013_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s studio foley of a heavy steel combination safe dial clicking precisely into place followed by a metallic latch release."
+  },
+  {
+    "id": "movie_013_q32",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Otel katmanında 'Bay Charles' taktiğini uygulayan Cobb, Robert Fischer'ı neye ikna etmeye çalışır?",
+    "question_en": "Using the 'Mr. Charles' gambit in the hotel level, what does Cobb try to convince Robert Fischer of?",
+    "options_tr": [
+      "Babasının hâlâ hayatta olduğuna",
+      "Uçağın kaçırıldığına",
+      "Saito'nun kendi kardeşi olduğuna",
+      "Rüyada olduğuna ve Cobb'un onun bilinçaltı güvenlik şefi olduğuna"
+    ],
+    "options_en": [
+      "That his father is still alive",
+      "That the airplane has been hijacked",
+      "That Saito is his brother",
+      "That he is dreaming and Cobb is his subconscious security chief"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bay Charles taktiğinde Cobb, Fischer'a rüyada olduğunu açıkça söyler ve onu korumakla görevli güvenlik uzmanı rolüne bürünür.",
+    "explanation_en": "In the Mr. Charles gambit, Cobb tells Fischer he is dreaming and poses as his subconscious security head.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_013_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio voiceover by an actor speaking calmly in a hotel bar ambiance: 'You are dreaming right now, and I am here to protect your mind.'"
+  },
+  {
+    "id": "movie_013_q33",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Cobb'un gerçek dünyada çocuklarının isimleri nelerdir?",
+    "question_en": "What are the names of Cobb's two children in the real world?",
+    "options_tr": [
+      "Phillipa ve James",
+      "Claire ve Thomas",
+      "Sophie ve Lucas",
+      "Emma ve Henry"
+    ],
+    "options_en": [
+      "Phillipa and James",
+      "Claire and Thomas",
+      "Sophie and Lucas",
+      "Emma and Henry"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cobb'un kızı Phillipa ve oğlu James'tir; hikaye boyunca onlarla kavuşmak için mücadele eder.",
+    "explanation_en": "Cobb's children are named Phillipa and James, and reuniting with them is his primary motivation.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q34",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Otel katmanında Cobb ve Robert Fischer'ın girdiği iki otel odasının numaraları nelerdir?",
+    "question_en": "What are the two hotel room numbers entered by Cobb and Robert Fischer in the hotel dream level?",
+    "options_tr": [
+      "301 ve 201",
+      "528 ve 491",
+      "104 ve 208",
+      "612 ve 512"
+    ],
+    "options_en": [
+      "301 and 201",
+      "528 and 491",
+      "104 and 208",
+      "612 and 512"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Otel odalarının numaraları 528 ve 491'dir; bu sayılar Fischer'ın zihnindeki 528491 kombinasyonunun ikiye bölünmüş halidir.",
+    "explanation_en": "The hotel rooms are 528 and 491, splitting the six-digit number 528491 from Fischer's subconscious.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q35",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Cobb, Mal'in Araf'tan ayrılmayı reddetmesi üzerine onun zihnine ilk 'başlangıç' (inception) fikrini nasıl yerleştirmiştir?",
+    "question_en": "How did Cobb perform the first inception on Mal when she refused to leave Limbo?",
+    "options_tr": [
+      "Ona sahte bir gazete okutarak",
+      "Onu bir otel odasına kilitleyerek",
+      "Kasadaki topacını gizlice döndürerek dünyanın gerçek olmadığı fikrini ekerek",
+      "Rüyadaki evlerini yakarak"
+    ],
+    "options_en": [
+      "By having her read a fake newspaper",
+      "By locking her in a hotel room",
+      "By secretly spinning her top inside her safe to plant the idea that her world was not real",
+      "By burning down their dream house"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cobb, Mal'in çocukluk evindeki kasaya kilitlediği topacı gizlice döndürerek bulunduğu dünyanın gerçek olmadığı fikrini zihnine ekmiştir.",
+    "explanation_en": "Cobb broke into the safe in Mal's childhood home and spun her top, planting the idea that her world was not real.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q36",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Cobb'un gerçek dünyadaki gizli totemi olarak hayranlar ve eleştirmenler tarafından sıkça işaret edilen, yalnızca rüyalarda taktığı aksesuar nedir?",
+    "question_en": "What accessory, worn by Cobb only in dream sequences, is widely noted as his true personal totem?",
+    "options_tr": [
+      "Gümüş bir kol saati",
+      "Siyah deri eldiven",
+      "Altın bir kravat iğnesi",
+      "Alyansı (evlilik yüzüğü)"
+    ],
+    "options_en": [
+      "A silver wristwatch",
+      "Black leather gloves",
+      "A gold tie clip",
+      "His wedding ring"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cobb, tüm rüya sahnelerinde sol elinde alyansını takarken, gerçek dünya sahnelerinde yüzüğü takmamaktadır.",
+    "explanation_en": "Cobb wears his wedding ring on his left hand in every dream sequence, whereas it is absent in real-world scenes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q37",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "83. Akademi Ödülleri'nde (Oscar) yapım toplamda kaç ödül kazanmıştır?",
+    "question_en": "How many Academy Awards did the film win at the 83rd Oscars?",
+    "options_tr": [
+      "4",
+      "2",
+      "6",
+      "8"
+    ],
+    "options_en": [
+      "4",
+      "2",
+      "6",
+      "8"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yapım, 8 adaylıktan En İyi Görüntü Yönetimi, En İyi Görsel Efekt, En İyi Ses Kurgusu ve En İyi Ses Miksajı dahil 4 Oscar kazanmıştır.",
+    "explanation_en": "Out of 8 nominations, it won 4 Oscars: Best Cinematography, Visual Effects, Sound Editing, and Sound Mixing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q38",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki geleneksel Japon yemek salonu sahnesinde, yaşlanmış Saito masada hangi iki nesneyi görerek Cobb'u hatırlar?",
+    "question_en": "In the traditional Japanese dining hall shown here, which two objects on the table help the aged Saito remember Cobb?",
+    "options_tr": [
+      "Bir saat ve bir mektup",
+      "Bir tabanca ve metal topaç",
+      "Bir çay fincanı ve bir zar",
+      "Bir anahtar ve bir fotoğraf"
+    ],
+    "options_en": [
+      "A watch and a letter",
+      "A handgun and the metal spinning top",
+      "A teacup and a die",
+      "A key and a photograph"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Araf'ta yaşlanmış olan Saito, masadaki metal topacı ve tabancayı görünce Cobb'un kendisine verdiği sözü ve gerçek dünyayı hatırlar.",
+    "explanation_en": "Seeing the spinning top and handgun on the table jogs the aged Saito's memory of Cobb and their pact.",
+    "imageAsset": "assets/images/questions/movie_013_q38.png",
+    "visualPrompt_en": "A dark wooden traditional Japanese dining table with a small pewter spinning top and a classic semi-automatic handgun resting side by side in warm lantern light, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_013_q39",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Eames'in kar kalesindeki saldırıda Arthur'a söylediği ikonik replik hangisidir?",
+    "question_en": "Which iconic line does Eames deliver to Arthur during the snow fortress assault?",
+    "options_tr": [
+      "Zamanımız doldu, uyanmalıyız.",
+      "Bu katman çöküyor, geri çekil.",
+      "Biraz daha büyük hayal etmekten korkmamalısın, tatlım.",
+      "Kasa boş, her şeyi kaybettik."
+    ],
+    "options_en": [
+      "Our time is up, we must wake up.",
+      "This level is collapsing, fall back.",
+      "You mustn't be afraid to dream a little bigger, darling.",
+      "The safe is empty, we lost everything."
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Eames, Arthur'un silahını küçük bulup bir bombaatar çıkarırken bu meşhur repliği söyler.",
+    "explanation_en": "Eames delivers this famous line right before pulling out a grenade launcher to outgun Arthur's rifle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_013_q39.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio voiceover by a British male voice actor with wry confidence over faint snowy wind ambiance."
+  },
+  {
+    "id": "movie_013_q40",
+    "showId": "movie_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "action",
+      "thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Final sahnesinde Cobb evine dönüp çocuklarına kavuşurken çalan duygusal piyano ve yaylı parçasının adı nedir?",
+    "question_en": "What is the title of the emotional piano and strings track that plays during the finale as Cobb returns home to his children?",
+    "options_tr": [
+      "Dream Is Collapsing",
+      "Mombasa",
+      "Half Remembered Dream",
+      "Time"
+    ],
+    "options_en": [
+      "Dream Is Collapsing",
+      "Mombasa",
+      "Half Remembered Dream",
+      "Time"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hans Zimmer'ın bestelediği 'Time' adlı parça, final sahnesinde Cobb'un eve dönüşüne eşlik eden ikonik eserdir.",
+    "explanation_en": "Hans Zimmer's 'Time' is the iconic piece accompanying Cobb's emotional return home in the finale.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_013_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-recorded emotional minimalist piano arpeggio with swelling warm string chords, original composition."
+  }
+]

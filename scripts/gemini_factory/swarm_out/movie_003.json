@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_003_q01",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Gotham'ı kaosa sürükleyen anarşist suç dehası Joker karakterini kim canlandırmaktadır?",
+    "question_en": "Who portrays the anarchic criminal mastermind the Joker who plunges Gotham into chaos?",
+    "options_tr": [
+      "Heath Ledger",
+      "Joaquin Phoenix",
+      "Jack Nicholson",
+      "Jared Leto"
+    ],
+    "options_en": [
+      "Heath Ledger",
+      "Joaquin Phoenix",
+      "Jack Nicholson",
+      "Jared Leto"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Heath Ledger, Joker performansıyla ölümünden sonra En İyi Yardımcı Erkek Oyuncu Oscar'ını kazanmıştır.",
+    "explanation_en": "Heath Ledger won a posthumous Academy Award for Best Supporting Actor for his performance as the Joker.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q02",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Hikayenin başında 'Gotham'ın Beyaz Şövalyesi' olarak anılan Harvey Dent'in resmi görevi nedir?",
+    "question_en": "What is the official title of Harvey Dent, known as 'Gotham's White Knight' at the start of the story?",
+    "options_tr": [
+      "Belediye Başkanı",
+      "Bölge Savcısı",
+      "Emniyet Müdürü",
+      "Federal Hakim"
+    ],
+    "options_en": [
+      "Mayor",
+      "District Attorney",
+      "Police Commissioner",
+      "Federal Judge"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Harvey Dent, Gotham'ın mafyayla cesurca mücadele eden Bölge Savcısıdır.",
+    "explanation_en": "Harvey Dent serves as Gotham's District Attorney, fearlessly prosecuting the city's mob.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q03",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Açılıştaki Gotham Ulusal Bankası soygununun sonunda Joker paralarla nasıl kaçar?",
+    "question_en": "How does the Joker escape with the money at the end of the opening Gotham National Bank heist?",
+    "options_tr": [
+      "Çatıdan helikopterle havalanarak",
+      "Metro tünellerine inerek",
+      "Sarı okul otobüsleri konvoyuna karışarak",
+      "Zırhlı polis aracı çalarak"
+    ],
+    "options_en": [
+      "Lifting off from the roof by helicopter",
+      "Descending into the subway tunnels",
+      "Blending into a line of yellow school buses",
+      "Stealing an armored police van"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Joker, bankanın duvarını yıkan sarı bir okul otobüsüne binip caddeden geçen okul otobüsü konvoyunun arasına karışarak izini kaybettirir.",
+    "explanation_en": "The Joker drives a yellow school bus out of the bank lobby and seamlessly merges into a passing line of school buses.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q04",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Alt geçitteki kovalamacada Tumbler ağır hasar aldığında içinden hangi iki tekerlekli araç çıkar?",
+    "question_en": "Which two-wheeled vehicle ejects from the heavily damaged Tumbler during the underpass chase?",
+    "options_tr": [
+      "Batwing",
+      "Batboat",
+      "Batmobile MK-II",
+      "Batpod"
+    ],
+    "options_en": [
+      "Batwing",
+      "Batboat",
+      "Batmobile MK-II",
+      "Batpod"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tumbler roketatarla hasar gördüğünde Batman, aracın ön tekerleklerinden oluşan Batpod motosikletiyle yola devam eder.",
+    "explanation_en": "After the Tumbler is hit by an RPG, Batman ejects on the Batpod, a sleek motorcycle built from the Tumbler's front wheels.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q05",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Harvey Dent kritik kararlarını verirken sürekli hangi nesneyi havaya atar?",
+    "question_en": "What object does Harvey Dent repeatedly flip into the air when making key decisions?",
+    "options_tr": [
+      "İki yüzü de tura olan gümüş madeni para",
+      "Altın bir cep saati",
+      "Kırmızı bir kumar zarı",
+      "Metal bir polis rozeti"
+    ],
+    "options_en": [
+      "A double-headed silver coin",
+      "A gold pocket watch",
+      "A red casino die",
+      "A metal police badge"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Harvey Dent, 'Kendi şansımı kendim yaratırım' diyerek iki yüzü de aynı olan gümüş bir dolar kullanır.",
+    "explanation_en": "Saying 'I make my own luck,' Harvey Dent uses a double-headed silver dollar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q06",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Finalde Gotham halkının umudunu korumak için Harvey Dent'in işlediği cinayetlerin suçunu kim üstlenir?",
+    "question_en": "Who takes the blame for Harvey Dent's murders at the end so Gotham's hope stays intact?",
+    "options_tr": [
+      "Komiser James Gordon",
+      "Batman",
+      "Alfred Pennyworth",
+      "Lucius Fox"
+    ],
+    "options_en": [
+      "Commissioner James Gordon",
+      "Batman",
+      "Alfred Pennyworth",
+      "Lucius Fox"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Batman, Harvey Dent'in temiz mirasını ve mafya mahkumiyetlerini korumak adına tüm suçu üstlenerek kaçar.",
+    "explanation_en": "Batman takes the blame for Dent's crimes so Harvey's untarnished legacy and the mob convictions remain intact.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q07",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki imza oyun kartını suç mahallerine bırakan kötü karakter kimdir?",
+    "question_en": "Which villain leaves the signature playing card shown in the image at crime scenes?",
+    "options_tr": [
+      "Scarecrow",
+      "Sal Maroni",
+      "Joker",
+      "Two-Face"
+    ],
+    "options_en": [
+      "Scarecrow",
+      "Sal Maroni",
+      "The Joker",
+      "Two-Face"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Joker, tıpkı Batman'in yarasa simgesi gibi kendi imzası olarak suç mahallerinde joker oyun kartları bırakır.",
+    "explanation_en": "The Joker leaves weathered joker playing cards as his calling card at crime scenes.",
+    "imageAsset": "assets/images/questions/movie_003_q07.png",
+    "visualPrompt_en": "A weathered vintage joker playing card resting in a clear evidence bag on a dark metal desk under dramatic cool lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q08",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki çatıda duran yarasa simgeli projektörü final sahnesinde baltayla parçalayan kişi kimdir?",
+    "question_en": "Who smashes the rooftop bat-emblem spotlight shown in the image with an axe in the final scene?",
+    "options_tr": [
+      "Belediye Başkanı Anthony Garcia",
+      "Harvey Dent",
+      "Bruce Wayne",
+      "Komiser James Gordon"
+    ],
+    "options_en": [
+      "Mayor Anthony Garcia",
+      "Harvey Dent",
+      "Bruce Wayne",
+      "Commissioner James Gordon"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Komiser Gordon, Batman'i kanun kaçağı ilan ettikten sonra gökyüzüne yansıyan Bat-Signal projektörünü baltayla kırar.",
+    "explanation_en": "After declaring Batman a fugitive, Commissioner Gordon smashes the Bat-Signal spotlight on the rooftop with an axe.",
+    "imageAsset": "assets/images/questions/movie_003_q08.png",
+    "visualPrompt_en": "A large industrial steel searchlight with a dark bat silhouette lens shattered on a wet concrete rooftop at night, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q09",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan 'Neden bu kadar ciddisin?' repliğini yara izi hikayesini anlatırken kullanan karakter kimdir?",
+    "question_en": "Which character uses the menacing 'Why so serious?' catchphrase heard in the clip while telling his scar story?",
+    "options_tr": [
+      "Joker",
+      "Scarecrow",
+      "Sal Maroni",
+      "Gambol"
+    ],
+    "options_en": [
+      "The Joker",
+      "Scarecrow",
+      "Sal Maroni",
+      "Gambol"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Joker, Gambol'a yüzündeki yara izlerinin hikayesini anlatırken bu unutulmaz cümleyi tekrarlar.",
+    "explanation_en": "The Joker repeats this chilling catchphrase while telling Gambol his story about how he got his scars.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_003_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s studio voice-actor recreation delivering an eerie, teasing whisper: 'Why so serious?' with subtle room reverb, no copyrighted master audio."
+  },
+  {
+    "id": "movie_003_q10",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan art arda bina patlaması sesleri Joker'in hemşire kılığında havaya uçurduğu hangi yapıya aittir?",
+    "question_en": "The sequential building explosions heard in the clip belong to which structure blown up by the Joker in a nurse disguise?",
+    "options_tr": [
+      "Wayne Kulesi",
+      "Gotham Merkez Hastanesi",
+      "Arkham Akıl Hastanesi",
+      "Gotham Ulusal Bankası"
+    ],
+    "options_en": [
+      "Wayne Tower",
+      "Gotham General Hospital",
+      "Arkham Asylum",
+      "Gotham National Bank"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Joker, Harvey Dent'i ziyaret ettikten sonra Gotham Merkez Hastanesini art arda patlatarak okul otobüsüne biner.",
+    "explanation_en": "After visiting Harvey Dent, the Joker detonates Gotham General Hospital in a staggered sequence of blasts before boarding a bus.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_003_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio sound design of distant staggered structural demolitions pausing briefly before a final heavy blast, no copyrighted master audio."
+  },
+  {
+    "id": "movie_003_q11",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bruce Wayne, Gotham mafyasının muhasebecisi Lau'yu yakalamak için hangi şehre gider?",
+    "question_en": "To which city does Bruce Wayne travel to capture the Gotham mob's accountant, Lau?",
+    "options_tr": [
+      "Tokyo",
+      "Singapur",
+      "Hong Kong",
+      "Şanghay"
+    ],
+    "options_en": [
+      "Tokyo",
+      "Singapore",
+      "Hong Kong",
+      "Shanghai"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lau, Gotham yargı yetkisinden kaçıp Hong Kong'daki gökdelenine sığınır; Batman onu oradan kaçırıp polise teslim eder.",
+    "explanation_en": "Lau flees Gotham's jurisdiction to his skyscraper in Hong Kong, where Batman abducts him and delivers him to the police.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q12",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Joker, mafya liderlerinin kendisine vadettiği devasa nakit para yığınındaki kendi payına ne yapar?",
+    "question_en": "What does the Joker do to his half of the mob's massive pyramid of cash?",
+    "options_tr": [
+      "Gotham sokaklarına dağıtır",
+      "Yurt dışı hesaplarına aktarır",
+      "Silah kaçakçılarına öder",
+      "Üzerine benzin döküp yakar"
+    ],
+    "options_en": [
+      "Scatters it across Gotham's streets",
+      "Transfers it to offshore accounts",
+      "Pays arms smugglers with it",
+      "Douses it in gasoline and burns it"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joker, 'Mesele para değil, mesaj vermek' diyerek Lau'nun da tepesinde oturduğu devasa para yığınını ateşe verir.",
+    "explanation_en": "Declaring 'It's not about money, it's about sending a message,' the Joker sets the huge pile of cash—with Lau atop it—on fire.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q13",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Wayne Enterprises'ın CEO'su olan ve Batman'in yüksek teknolojili ekipmanlarını sağlayan karakter kimdir?",
+    "question_en": "Who is the CEO of Wayne Enterprises who supplies Batman's advanced high-tech equipment?",
+    "options_tr": [
+      "Lucius Fox",
+      "Coleman Reese",
+      "Alfred Pennyworth",
+      "William Earle"
+    ],
+    "options_en": [
+      "Lucius Fox",
+      "Coleman Reese",
+      "Alfred Pennyworth",
+      "William Earle"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Morgan Freeman'ın canlandırdığı Lucius Fox, Wayne Enterprises'ın başındadır ve Batman'in yeni zırhı ile teknolojik araçlarını hazırlar.",
+    "explanation_en": "Played by Morgan Freeman, Lucius Fox runs Wayne Enterprises and equips Batman with his upgraded suit and gadgets.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q14",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Joker, sivilleri ve mahkumları taşıyan iki feribota nasıl bir sosyal deney dayatır?",
+    "question_en": "What twisted social experiment does the Joker force upon the two ferries carrying civilians and convicts?",
+    "options_tr": [
+      "Yolcuların lider seçip Joker'e teslim olması",
+      "Gece yarısına kadar diğer feribotu patlatmazlarsa ikisinin de havaya uçması",
+      "Kıyıya ilk ulaşan feribotun kurtulması",
+      "Mahkumların sivillerle yer değiştirmesi"
+    ],
+    "options_en": [
+      "Passengers must elect a leader to hand over to the Joker",
+      "Detonate the other ferry before midnight or both will be blown up",
+      "Only the first ferry to reach the shore survives",
+      "The convicts must trade places with the civilians"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Joker her iki feribota diğerinin fünyesini bırakır ve gece yarısına kadar biri diğerini patlatmazsa her ikisini de havaya uçuracağını söyler.",
+    "explanation_en": "The Joker places the detonator for each ferry on the other, threatening to blow up both at midnight unless one destroys the other first.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q15",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bruce Wayne'in acısını artırmamak için Rachel Dawes'un veda mektubunu gizlice yakan kişi kimdir?",
+    "question_en": "Who secretly burns Rachel Dawes's farewell letter to spare Bruce Wayne further heartbreak?",
+    "options_tr": [
+      "James Gordon",
+      "Lucius Fox",
+      "Alfred Pennyworth",
+      "Harvey Dent"
+    ],
+    "options_en": [
+      "James Gordon",
+      "Lucius Fox",
+      "Alfred Pennyworth",
+      "Harvey Dent"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Alfred, Rachel'ın aslında Harvey'i seçtiğini yazdığı mektubu okuyup Bruce'un umudunu kırmamak için yakar.",
+    "explanation_en": "After reading that Rachel actually chose Harvey Dent, Alfred burns the letter so Bruce can hold on to his faith in her.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q16",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Joker, mafya patronlarının toplantısına izinsiz girdiğinde ölümcül 'sihirbazlık numarası' için hangi sıradan nesneyi kullanır?",
+    "question_en": "What everyday object does the Joker use for his lethal 'magic trick' when he crashes the mob bosses' meeting?",
+    "options_tr": [
+      "Bir kibrit kutusu",
+      "Bir cam bardak",
+      "Bir çakı",
+      "Bir kurşun kalem"
+    ],
+    "options_en": [
+      "A matchbox",
+      "A drinking glass",
+      "A pocketknife",
+      "A pencil"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joker masaya diktiği kurşun kalemi kendisine saldıran Gambol'un adamının kafasına bastırarak 'kayboldu' şakası yapar.",
+    "explanation_en": "The Joker stands a pencil upright on the table and slams a charging henchman's head onto it, making it 'disappear.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q17",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Teğmen James Gordon cenaze törenindeki suikast girişiminin ardından neden kendi ölümünü sahte olarak duyurur?",
+    "question_en": "Why does Lieutenant James Gordon fake his own death following the assassination attempt at the funeral parade?",
+    "options_tr": [
+      "Ailesini Joker'in hedefi olmaktan korumak için",
+      "Belediye başkanını görevden almak için",
+      "Mafyanın içine sızmak için",
+      "Batman'i tuzağa düşürmek için"
+    ],
+    "options_en": [
+      "To protect his family from becoming targets of the Joker",
+      "To force the mayor to resign",
+      "To go undercover inside the mob",
+      "To set a trap for Batman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gordon, Joker'in ailesine zarar vermesini engellemek amacıyla öldüğü haberini yayar ve Joker'i yakalayana kadar gizlenir.",
+    "explanation_en": "Gordon stages his death to keep his wife and children safe from the Joker while operating covertly to capture him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q18",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş madeni paranın bir yüzünün tamamen yanıp kararmasına hangi olay yol açar?",
+    "question_en": "Which event causes one side of the silver coin shown in the image to become scorched and blackened?",
+    "options_tr": [
+      "Gotham Merkez Bankası soygunu",
+      "Harvey Dent'in yaralandığı depo patlaması",
+      "Zırhlı konvoy çatışması",
+      "Hong Kong gökdelen operasyonu"
+    ],
+    "options_en": [
+      "The Gotham National Bank heist",
+      "The warehouse explosion that injures Harvey Dent",
+      "The armored convoy ambush",
+      "The Hong Kong skyscraper extraction"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Depodaki patlamada yüzünün yarısı yanan Harvey Dent'in yanındaki şans parasının da bir yüzü alevlerle kararır.",
+    "explanation_en": "The same warehouse explosion that burns half of Harvey Dent's face also chars one side of his lucky coin.",
+    "imageAsset": "assets/images/questions/movie_003_q18.png",
+    "visualPrompt_en": "Close-up of a silver dollar coin tilted to show one pristine gleaming side and the opposite side heavily scorched and scratched black on a dark slate surface, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q19",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki tüm şehri üç boyutlu haritalayan mavi ekran duvarı hangi teknolojiyle çalışır?",
+    "question_en": "Which technology powers the wall of glowing blue monitors mapping the entire city in 3D shown in the image?",
+    "options_tr": [
+      "Uydu termal kameraları",
+      "Trafik ışıklarındaki lazer sensörleri",
+      "Cep telefonları üzerinden yüksek frekanslı sonar",
+      "Metro hatlarındaki sismik algılayıcılar"
+    ],
+    "options_en": [
+      "Satellite thermal imaging",
+      "Laser sensors inside traffic lights",
+      "High-frequency sonar via cell phones",
+      "Seismic detectors in subway tunnels"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Batman, Gotham'daki her cep telefonunu yüksek frekanslı bir sonar verici-alıcısına dönüştürerek Joker'in yerini tespit eder.",
+    "explanation_en": "Batman turns every cell phone in Gotham into a high-frequency sonar generator and receiver to track down the Joker.",
+    "imageAsset": "assets/images/questions/movie_003_q19.png",
+    "visualPrompt_en": "A dark high-tech control room featuring a curved wall of dozens of glowing electric-blue monitors displaying 3D wireframe city sonar silhouettes, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q20",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı burunlu ve mavi göz boyalı palyaço maskesi hangi ikonik sahnede kullanılır?",
+    "question_en": "In which iconic sequence is the painted clown mask shown in the image worn?",
+    "options_tr": [
+      "Belediye başkanı cenaze töreni",
+      "Bruce Wayne'in bağış daveti",
+      "Prewitt Binası rehine kurtarma",
+      "Açılıştaki mafya bankası soygunu"
+    ],
+    "options_en": [
+      "The mayor's funeral parade",
+      "Bruce Wayne's penthouse fundraiser",
+      "The Prewitt Building hostage rescue",
+      "The opening mob-bank robbery"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joker ve çetesi, açılış sahnesindeki Gotham Ulusal Bankası soygununda birbirinden farklı palyaço maskeleri takar.",
+    "explanation_en": "The Joker and his accomplices wear distinct clown masks during the opening Gotham National Bank heist.",
+    "imageAsset": "assets/images/questions/movie_003_q20.png",
+    "visualPrompt_en": "A weathered white rubber clown mask with blue painted eye triangles, a red nose, and messy red-brown hair tufts resting on a dark concrete table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q21",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan keskin metalik yazı-tura sesiyle kurbanlarının yaşayıp yaşamayacağına karar veren karakter kimdir?",
+    "question_en": "Which character uses the crisp metallic coin flip heard in the clip to decide whether his victims live or die?",
+    "options_tr": [
+      "İki Yüz (Harvey Dent)",
+      "Joker",
+      "Sal Maroni",
+      "Scarecrow"
+    ],
+    "options_en": [
+      "Two-Face (Harvey Dent)",
+      "The Joker",
+      "Sal Maroni",
+      "Scarecrow"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İki Yüz'e dönüşen Harvey Dent, intikam peşindeyken herkesin kaderini yanık şans parasının sonucuna bağlar.",
+    "explanation_en": "After becoming Two-Face, Harvey Dent leaves everyone's fate to the flip of his scarred silver dollar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_003_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s studio foley recording of a heavy silver coin flicked into the air with a bright metallic ring and caught sharply in a palm."
+  },
+  {
+    "id": "movie_003_q22",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan tempolu yaylı ve güçlü bakır nefesli orkestra müziklerini hangi besteci ikilisi hazırlamıştır?",
+    "question_en": "Which composer duo created the driving orchestral string and brass score style heard in the clip?",
+    "options_tr": [
+      "John Williams ve Alan Silvestri",
+      "Hans Zimmer ve James Newton Howard",
+      "Danny Elfman ve Howard Shore",
+      "Ludwig Göransson ve Michael Giacchino"
+    ],
+    "options_en": [
+      "John Williams and Alan Silvestri",
+      "Hans Zimmer and James Newton Howard",
+      "Danny Elfman and Howard Shore",
+      "Ludwig Göransson and Michael Giacchino"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Müzikler, aksiyon ve gerilimi harmanlayan Hans Zimmer ile James Newton Howard ortaklığıyla bestelenmiştir.",
+    "explanation_en": "The score was co-composed by Hans Zimmer and James Newton Howard, blending urgent string ostinatos with bold brass.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_003_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s original studio orchestral cue featuring driving low string ostinatos, pulsing taiko percussion, and dramatic brass swells inspired by modern crime-thriller scores."
+  },
+  {
+    "id": "movie_003_q23",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Batman'in gerçek kimliğini belgelerden çözüp Lucius Fox'a şantaj yapmaya çalışan Wayne Enterprises muhasebecisi kimdir?",
+    "question_en": "Who is the Wayne Enterprises accountant who deduces Batman's identity from company files and tries to blackmail Lucius Fox?",
+    "options_tr": [
+      "Mike Engel",
+      "Thomas Schiff",
+      "Coleman Reese",
+      "Gerard Stephens"
+    ],
+    "options_en": [
+      "Mike Engel",
+      "Thomas Schiff",
+      "Coleman Reese",
+      "Gerard Stephens"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Coleman Reese, Uygulamalı Bilimler projelerini inceleyerek Bruce Wayne'in Batman olduğunu anlar ve canlı yayına çıkmak üzereyken Joker'in hedefi olur.",
+    "explanation_en": "Coleman Reese uncovers Applied Sciences blueprints linking Bruce Wayne to Batman and later becomes the Joker's target after going on TV.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q24",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Joker, Ağır Suçlar Birimi (MCU) nezarethanesinden nasıl kaçmayı başarır?",
+    "question_en": "How does the Joker manage to escape from the Major Crimes Unit (MCU) holding cell?",
+    "options_tr": [
+      "Havalandırma kanalından çatıya çıkarak",
+      "Gardiyanların anahtarını çalarak",
+      "Dışarıdan gelen bir zırhlı araçla duvarı yıkarak",
+      "Başka bir tutuklunun karnına dikilmiş cep telefonlu bombayı patlatarak"
+    ],
+    "options_en": [
+      "Climbing through the ventilation shaft to the roof",
+      "Pickpocketing the guard's keyring",
+      "Having an armored truck ram the exterior wall",
+      "Detonating a cell phone bomb sewn inside a fellow detainee's stomach"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joker, tek telefon hakkını kullanarak aynı koğuştaki adamının karnına yerleştirilen cep telefonlu bombayı arayıp patlatır.",
+    "explanation_en": "Using his one phone call, the Joker triggers a bomb sewn inside the stomach of a fellow detainee in the holding cell.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q25",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Mahkumları taşıyan feribotta dövmeli iri mahkum, gardiyanın elinden aldığı patlayıcı kumandasına ne yapar?",
+    "question_en": "On the convict ferry, what does the large tattooed prisoner do after taking the detonator from the guard?",
+    "options_tr": [
+      "Pencereden dışarı, suya fırlatır",
+      "Hemen düğmeye basar",
+      "Diğer mahkumlar arasında oylamaya sunar",
+      "Kaptan köşküne kilitler"
+    ],
+    "options_en": [
+      "Throws it out the window into the water",
+      "Immediately presses the button",
+      "Puts it to a vote among the other inmates",
+      "Locks it inside the captain's cabin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dövmeli mahkum, 'On dakika önce yapman gerekeni yapacağım' diyerek kumandayı alıp soğukkanlılıkla pencereden nehre atar.",
+    "explanation_en": "Saying 'I'll do what you should've done ten minutes ago,' the tattooed inmate calmly tosses the detonator out the window into the water.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q26",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Prewitt Binası'ndaki final çatışmasında Joker, SWAT ekibini tuzağa düşürmek için nasıl bir hile yapar?",
+    "question_en": "How does the Joker trick the SWAT team during the climactic standoff at the Prewitt Building?",
+    "options_tr": [
+      "Binanın tüm merdivenlerine tuzak kurar",
+      "Rehineleri palyaço, silahlı adamlarını ise doktor ve rehine gibi giydirir",
+      "SWAT telsiz frekansını taklit eder",
+      "Bina dışına sahte keskin nişancılar yerleştirir"
+    ],
+    "options_en": [
+      "Booby-traps every stairwell in the building",
+      "Dresses the hostages as clowns and his armed henchmen as doctors and hostages",
+      "Spoofs the SWAT radio channel",
+      "Places decoy snipers on the exterior ledges"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Joker, rehinelerin ellerine silah bantlayıp onlara palyaço maskesi takar; gerçek adamlarını ise doktor önlüğüyle gizleyerek SWAT'ı yanıltır.",
+    "explanation_en": "The Joker puts clown masks on the hostages with unloaded guns taped to their hands while disguising his own armed men as doctors.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q27",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Lucius Fox, etik bulmadığı şehir çapındaki sonar takip makinesini imha etmek için sisteme hangi şifreyi yazar?",
+    "question_en": "What password does Lucius Fox type into the city-wide sonar surveillance machine to trigger its self-destruction?",
+    "options_tr": [
+      "Bruce Wayne",
+      "Gotham",
+      "Lucius Fox",
+      "Dark Knight"
+    ],
+    "options_en": [
+      "Bruce Wayne",
+      "Gotham",
+      "Lucius Fox",
+      "Dark Knight"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Batman makineyi yalnızca Lucius Fox'un kendi adını yazarak yok edebileceği şekilde programlamıştır.",
+    "explanation_en": "Batman specifically programmed the sonar machine so it would self-destruct as soon as Lucius Fox typed his own name.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q28",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Bruce Wayne, Lau'yu kaçırmak üzere gizlice Hong Kong'a giderken basına ve çevresine nasıl bir kılıf uydurur?",
+    "question_en": "What cover story does Bruce Wayne use while secretly traveling to Hong Kong to abduct Lau?",
+    "options_tr": [
+      "İsviçre Alpleri'nde kayak tatiline çıkmak",
+      "Avrupa'da yeni bir Wayne oteli açmak",
+      "Afrika'da hayır kurumunu ziyaret etmek",
+      "Rus Balesi topluluğunu yatıyla geziye çıkarmak"
+    ],
+    "options_en": [
+      "Going on a ski trip in the Swiss Alps",
+      "Opening a new Wayne hotel in Europe",
+      "Visiting a charity project in Africa",
+      "Taking the Russian Ballet troupe on his yacht"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bruce, Gotham'daki gösterilerini iptal ettirip tüm Rus Balesi topluluğunu yatıyla tatile çıkarır ve tekneden gizlice Hong Kong'a geçer.",
+    "explanation_en": "Bruce takes the entire Russian Ballet troupe aboard his yacht as a lavish distraction before slipping away to Hong Kong.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q29",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dorsesinde sprey boyayla 'S' harfi eklenmiş tır hangi kovalamaca sırasında Batman tarafından takla attırılır?",
+    "question_en": "During which chase does Batman flip the semi-truck with the red spray-painted 'S' on its trailer shown in the image?",
+    "options_tr": [
+      "Harvey Dent'i taşıyan zırhlı konvoy kovalamacası",
+      "Scarecrow'un otopark baskını",
+      "Gotham Ulusal Bankası kaçışı",
+      "Prewitt Binası baskını"
+    ],
+    "options_en": [
+      "The armored convoy chase transporting Harvey Dent",
+      "The Scarecrow parking garage bust",
+      "The Gotham National Bank getaway",
+      "The Prewitt Building assault"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Harvey Dent'i taşıyan konvoya saldıran Joker'in tırı, Batman'in Batpod ile gerdiği çelik kablolara takılıp caddede dikey takla atar.",
+    "explanation_en": "During the convoy ambush transporting Harvey Dent, Batman strings steel cables from the Batpod to flip the Joker's 18-wheeler end-over-end.",
+    "imageAsset": "assets/images/questions/movie_003_q29.png",
+    "visualPrompt_en": "A massive white 18-wheeler cargo truck overturned upside down on a rain-slicked city avenue surrounded by glowing streetlights and steel cables, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q30",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki beyaz hemşire üniformasını giyen Joker, hastane odasında kimi ziyaret ederek kaosa sürükler?",
+    "question_en": "Whom does the Joker visit and corrupt in a hospital room while wearing the white nurse's uniform shown in the image?",
+    "options_tr": [
+      "Komiser James Gordon",
+      "Harvey Dent",
+      "Coleman Reese",
+      "Sal Maroni"
+    ],
+    "options_en": [
+      "Commissioner James Gordon",
+      "Harvey Dent",
+      "Coleman Reese",
+      "Sal Maroni"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hemşire kılığıyla odaya giren Joker, yüzü yanan Harvey Dent'i 'biraz anarşi' fikriyle İki Yüz'e dönüşmeye ikna eder.",
+    "explanation_en": "Entering in a nurse disguise, the Joker convinces the scarred Harvey Dent to embrace chaos and become Two-Face.",
+    "imageAsset": "assets/images/questions/movie_003_q30.png",
+    "visualPrompt_en": "A crisp white vintage hospital nurse uniform dress with a small clipped badge and a pale blue surgical mask folded neatly on a metal hospital tray, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q31",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan 'hokey pedi' vurgulu alaycı yanıtı Batman otopark baskınında kimlere verir?",
+    "question_en": "To whom does Batman deliver the dry 'hockey pads' remark heard in the clip during the parking garage bust?",
+    "options_tr": [
+      "Scarecrow'un adamlarına",
+      "SWAT komandolarına",
+      "Silahlı Batman taklitçilerinden oluşan bir gruba",
+      "Sal Maroni'nin korumalarına"
+    ],
+    "options_en": [
+      "Scarecrow's thugs",
+      "SWAT officers",
+      "A group of armed Batman copycats",
+      "Sal Maroni's bodyguards"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Taktik zırh yerine hokey koruyucuları giyen Batman taklitçileri aralarındaki farkı sorunca Batman bu soğuk espriyi yapar.",
+    "explanation_en": "When a captured Batman copycat wearing hockey gear asks what gives Batman the right, Batman replies that he is not wearing hockey pads.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_003_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s studio voice-actor recreation in a deep, gravelly whisper delivering: 'I'm not wearing hockey pads,' with concrete garage acoustics."
+  },
+  {
+    "id": "movie_003_q32",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan tiz elektrik motoru uğultusu ve geniş lastiklerin yana dönme sesi hangi taktiksel manevraya eşlik eder?",
+    "question_en": "The high-pitched electric whine and heavy tires rotating sideways heard in the clip accompany which tactical maneuver?",
+    "options_tr": [
+      "Tumbler'ın çatıdan çatıya atlaması",
+      "Hong Kong gökdeleninden paraşütle iniş",
+      "Zırhlı aracın alt geçitten çıkışı",
+      "Batpod'un hasarlı Tumbler'dan fırlayıp hızlanması"
+    ],
+    "options_en": [
+      "The Tumbler leaping between rooftops",
+      "Gliding off the Hong Kong skyscraper",
+      "The armored van exiting the underpass",
+      "The Batpod ejecting from the wrecked Tumbler and accelerating"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Batpod'un ikonik yüksek tizli motor sesi, hasarlı Tumbler'dan ayrılıp dar sokaklarda hızla manevra yaptığı sahneyi belirler.",
+    "explanation_en": "The Batpod's distinctive electric whine and pivoting wide tires mark its ejection from the wrecked Tumbler.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_003_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio sound design of mechanical latches releasing, a high-pitched electric turbine whine, and heavy rubber tires screeching on asphalt."
+  },
+  {
+    "id": "movie_003_q33",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Joker'in Gotham Merkez Hastanesinde taktığı hemşire üniformasının yaka kartında hangi isim yazmaktadır?",
+    "question_en": "What name is printed on the nurse's name badge worn by the Joker at Gotham General Hospital?",
+    "options_tr": [
+      "Matilda",
+      "Martha",
+      "Rachel",
+      "Clara"
+    ],
+    "options_en": [
+      "Matilda",
+      "Martha",
+      "Rachel",
+      "Clara"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yaka kartında Heath Ledger'ın kızının adı olan 'Matilda' yazması yapımın en ünlü gizli detaylarından biridir.",
+    "explanation_en": "The name tag reads 'Matilda,' a subtle personal tribute to Heath Ledger's daughter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q34",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Sorgu odasında Joker adresleri bilerek ters söylediğinde Batman, Rachel'ı kurtarmak ümidiyle hangi adrese gider?",
+    "question_en": "After the Joker intentionally swaps the addresses in the interrogation room, which address does Batman race to expecting to find Rachel?",
+    "options_tr": [
+      "Avenue X ve Cicero kesişimi",
+      "250 52. Cadde",
+      "412 Lower Fifth Caddesi",
+      "108 Gotham Limanı"
+    ],
+    "options_en": [
+      "Avenue X at Cicero",
+      "250 52nd Street",
+      "412 Lower Fifth Street",
+      "108 Gotham Docks"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Joker, Rachel'ın 250 52. Cadde'de olduğunu söyler; ancak Batman oraya ulaştığında karşısında Harvey Dent'i bulur.",
+    "explanation_en": "The Joker tells Batman that Rachel is at 250 52nd Street, but when Batman arrives there he finds Harvey Dent instead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q35",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Batman, Hong Kong'daki gökdelenden Lau'yu alçaktan geçen bir uçağa çekmek için hangi gerçek hava kurtarma sistemini kullanır?",
+    "question_en": "Which real-world aerial extraction system does Batman use to yank Lau off the Hong Kong skyscraper onto a passing plane?",
+    "options_tr": [
+      "HALO paraşüt kancası",
+      "Harrier dikey vinç",
+      "Fulton Skyhook kurtarma sistemi",
+      "Osprey manyetik halatı"
+    ],
+    "options_en": [
+      "HALO parachute tether",
+      "Harrier vertical winch",
+      "Fulton Skyhook recovery system",
+      "Osprey magnetic towline"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lucius Fox'un tanıttığı CIA kökenli Fulton Skyhook sistemi, gökyüzüne yükselen balon kablosunun bir C-130 uçağı tarafından yakalanmasıyla çalışır.",
+    "explanation_en": "Introduced by Lucius Fox, the real CIA-developed Fulton Skyhook lifts a tethered cable via balloon for a C-130 aircraft to snag mid-air.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q36",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "81. Akademi Ödülleri'nde 8 dalda aday gösterilen yapım hangi iki Oscar ödülünü kazanmıştır?",
+    "question_en": "Nominated for eight Oscars at the 81st Academy Awards, which two categories did it win?",
+    "options_tr": [
+      "En İyi Görüntü Yönetimi ve En İyi Kurgu",
+      "En İyi Özgün Müzik ve En İyi Görsel Efekt",
+      "En İyi Yönetmen ve En İyi Uyarlama Senaryo",
+      "En İyi Yardımcı Erkek Oyuncu ve En İyi Ses Kurgusu"
+    ],
+    "options_en": [
+      "Best Cinematography and Best Film Editing",
+      "Best Original Score and Best Visual Effects",
+      "Best Director and Best Adapted Screenplay",
+      "Best Supporting Actor and Best Sound Editing"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yapım, Heath Ledger ile En İyi Yardımcı Erkek Oyuncu ve Richard King ile En İyi Ses Kurgusu ödüllerini kazanmıştır.",
+    "explanation_en": "It won Best Supporting Actor for Heath Ledger and Best Sound Editing for Richard King.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q37",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Açılıştaki banka soygununda Joker'in kendi taktığı palyaço maskesine verilen kod adı nedir?",
+    "question_en": "What is the codename assigned to the Joker's own clown mask during the opening bank heist?",
+    "options_tr": [
+      "Bozo",
+      "Grumpy",
+      "Chuckles",
+      "Dopey"
+    ],
+    "options_en": [
+      "Bozo",
+      "Grumpy",
+      "Chuckles",
+      "Dopey"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Soygun ekibindeki Grumpy, Dopey, Happy ve Chuckles birbirini elerken, Joker'in taktığı maskenin kod adı Bozo'dur.",
+    "explanation_en": "While Grumpy, Dopey, Happy, and Chuckles eliminate one another, the Joker's own clown persona in the heist is codenamed Bozo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q38",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 70 mm IMAX kamera formatıyla bu yapımın yaklaşık kaç dakikalık aksiyon bölümü çekilmiştir?",
+    "question_en": "Approximately how many minutes of the action sequences were filmed using the 70mm IMAX camera format shown in the image?",
+    "options_tr": [
+      "Yaklaşık 10 dakika",
+      "Yaklaşık 28 dakika",
+      "Yaklaşık 65 dakika",
+      "Tamamı 152 dakika"
+    ],
+    "options_en": [
+      "About 10 minutes",
+      "About 28 minutes",
+      "About 65 minutes",
+      "All 152 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Christopher Nolan ve Wally Pfister, açılış soygunu ile konvoy kovalamacası dahil yaklaşık 28 dakikalık bölümü 70 mm IMAX kameralarla çekmiştir.",
+    "explanation_en": "Christopher Nolan and Wally Pfister shot roughly 28 minutes—including the opening bank heist and convoy chase—on 70mm IMAX cameras.",
+    "imageAsset": "assets/images/questions/movie_003_q38.png",
+    "visualPrompt_en": "A heavy industrial 70mm large-format IMAX motion picture film camera with dual film reels mounted on a professional cinema tripod in a dark studio, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_003_q39",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan tek notalı, giderek tizleşen ve metalik sürtünmeli çello motifi hangi karakterin gerilimini simgeler?",
+    "question_en": "The unsettling single-note rising cello drone with a metallic scrape heard in the clip represents which character's tension?",
+    "options_tr": [
+      "Harvey Dent",
+      "Batman",
+      "Joker",
+      "Scarecrow"
+    ],
+    "options_en": [
+      "Harvey Dent",
+      "Batman",
+      "The Joker",
+      "Scarecrow"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hans Zimmer, Joker'in öngörülemez gerilimini tek bir notanın sürekli yukarı bükülmesi ve teller üzerindeki jilet benzeri sürtünme efektiyle tasarlamıştır.",
+    "explanation_en": "Hans Zimmer crafted the Joker's unnerving motif around a single rising note played with razor-like scraping tension on electric cello strings.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_003_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio-created dissonant single-note cello glissando slowly rising in pitch with metallic bow-scrape overtones, no copyrighted master audio."
+  },
+  {
+    "id": "movie_003_q40",
+    "showId": "movie_003",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan pencere camı kırılması ve bir taksinin tavanına ağır çarpma sesi hangi kurtarma anının sonunda yaşanır?",
+    "question_en": "The shattering window glass and heavy impact onto a taxi roof heard in the clip conclude which rescue moment?",
+    "options_tr": [
+      "Batman'in Lau'yu gökdelenden indirmesi",
+      "Gordon'un belediye başkanını kurtarması",
+      "Batman'in Gordon'un oğlunu yakalaması",
+      "Batman'in çatı katından düşen Rachel Dawes'u yakalaması"
+    ],
+    "options_en": [
+      "Batman extracting Lau from the skyscraper",
+      "Gordon shielding the mayor",
+      "Batman catching Gordon's son",
+      "Batman catching Rachel Dawes after she falls from Bruce Wayne's penthouse"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joker, bağış davetinde Rachel Dawes'u çatı katı penceresinden bırakır; Batman peşinden atlayıp onu yakalar ve bir Gotham taksisinin tavanına inerler.",
+    "explanation_en": "When the Joker drops Rachel Dawes from the penthouse window during the fundraiser, Batman dives after her and they crash onto a Gotham cab.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_003_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s studio foley of rushing wind followed by a heavy metallic thud onto a car roof, cracking windshield glass, and a brief car alarm chirp."
+  }
+]

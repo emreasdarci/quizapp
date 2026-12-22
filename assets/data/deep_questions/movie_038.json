@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_038_q01",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "American History X (Geçmişin Gölgesinde, 1998) filminin yönetmeni kimdir?",
+    "question_en": "Who directed American History X (1998)?",
+    "options_tr": [
+      "David Fincher",
+      "Darren Aronofsky",
+      "Tony Kaye",
+      "Spike Lee"
+    ],
+    "options_en": [
+      "David Fincher",
+      "Darren Aronofsky",
+      "Tony Kaye",
+      "Spike Lee"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Tony Kaye'in ilk uzun metraj yönetmenlik denemesidir.",
+    "explanation_en": "American History X was directed by Tony Kaye in his feature directorial debut.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q02",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde eski neo-Nazi lideri Derek Vinyard karakterini kim canlandırmıştır?",
+    "question_en": "Who starred as former neo-Nazi Derek Vinyard in American History X?",
+    "options_tr": [
+      "Brad Pitt",
+      "Ethan Hawke",
+      "Joaquin Phoenix",
+      "Edward Norton"
+    ],
+    "options_en": [
+      "Brad Pitt",
+      "Ethan Hawke",
+      "Joaquin Phoenix",
+      "Edward Norton"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Edward Norton, Derek Vinyard rolüyle En İyi Erkek Oyuncu Oscar'ına aday gösterilmiştir.",
+    "explanation_en": "Edward Norton starred as Derek Vinyard and was nominated for Best Actor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q03",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Derek'in küçük kardeşi Danny Vinyard'ı kim canlandırmaktadır?",
+    "question_en": "Who plays Derek's younger brother Danny Vinyard?",
+    "options_tr": [
+      "Edward Furlong",
+      "Leonardo DiCaprio",
+      "Elijah Wood",
+      "Joseph Gordon-Levitt"
+    ],
+    "options_en": [
+      "Edward Furlong",
+      "Leonardo DiCaprio",
+      "Elijah Wood",
+      "Joseph Gordon-Levitt"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Danny Vinyard rolünü Edward Furlong oynamıştır.",
+    "explanation_en": "Edward Furlong portrays Danny Vinyard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q04",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Derek ve Danny'nin eski öğretmeni, okul müdürü Dr. Bob Sweeney'yi kim canlandırmıştır?",
+    "question_en": "Who portrayed school principal Dr. Bob Sweeney?",
+    "options_tr": [
+      "Morgan Freeman",
+      "Avery Brooks",
+      "Samuel L. Jackson",
+      "Laurence Fishburne"
+    ],
+    "options_en": [
+      "Morgan Freeman",
+      "Avery Brooks",
+      "Samuel L. Jackson",
+      "Laurence Fishburne"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dr. Bob Sweeney karakterini Avery Brooks canlandırmıştır.",
+    "explanation_en": "Dr. Bob Sweeney was played by Avery Brooks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q05",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dr. Sweeney'nin Danny'ye 'American History X' adını verdiği ödevde incelemesini istediği konu nedir?",
+    "question_en": "What topic does Dr. Sweeney assign Danny to write a paper on for 'American History X'?",
+    "options_tr": [
+      "II. Dünya Savaşı",
+      "Amerikan İç Savaşı",
+      "Ağabeyi Derek Vinyard'ın hayatı ve hapisten çıkışı",
+      "Sivil Haklar Hareketi"
+    ],
+    "options_en": [
+      "World War II",
+      "The American Civil War",
+      "His older brother Derek Vinyard",
+      "The Civil Rights Movement"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Danny'nin Mein Kampf üzerine ödev yazmasının ardından Dr. Sweeney, ondan ağabeyi Derek üzerine bir yazı yazmasını ister.",
+    "explanation_en": "Dr. Sweeney assigns Danny to write a paper on his older brother, Derek.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q06",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dr. Sweeney'nin Derek'e hastanede sorduğu ve filmin en bilinen sorusu olan replik nedir?",
+    "question_en": "What famous question does Dr. Sweeney ask Derek that becomes the film's central theme?",
+    "options_tr": [
+      "'Why did you do it?'",
+      "'Do you want to go home?'",
+      "'Are you sorry?'",
+      "'Yaptığın herhangi bir şey hayatını daha iyi hale getirdi mi?' ('Has anything you've done made your life better?')"
+    ],
+    "options_en": [
+      "'Why did you do it?'",
+      "'Do you want to go home?'",
+      "'Are you sorry?'",
+      "'Has anything you've done made your life better?'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Has anything you've done made your life better?' repliği filmin en çok paylaşılan sözüdür.",
+    "explanation_en": "'Has anything you've done made your life better?' is one of the film's most famous lines.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q07",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "American History X ağırlıklı olarak hangi ABD şehrinde geçmektedir?",
+    "question_en": "In which U.S. city is American History X set?",
+    "options_tr": [
+      "Los Angeles (Venice Beach)",
+      "New York",
+      "Chicago",
+      "Miami"
+    ],
+    "options_en": [
+      "Los Angeles (Venice Beach)",
+      "New York",
+      "Chicago",
+      "Miami"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Los Angeles'ta (özellikle Venice Beach bölgesinde) geçmektedir.",
+    "explanation_en": "The film follows the Vinyard brothers in Los Angeles (Venice Beach).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q08",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Derek Vinyard hapse girmeden önce hangi suçu işlemiştir?",
+    "question_en": "What crime lands Derek Vinyard in prison for three years?",
+    "options_tr": [
+      "Banka soygunu",
+      "Kamyonetini çalmaya çalışan iki çete üyesini öldürmek",
+      "Polise saldırmak",
+      "Uyuşturucu ticareti"
+    ],
+    "options_en": [
+      "Bank robbery",
+      "Killing two gang members trying to steal his truck",
+      "Assaulting a police officer",
+      "Drug trafficking"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Derek, kamyonetini çalmaya çalışan iki Crips üyesini vurup öldürür (ikincisine kaldırım taşı/curb stomp uygular) ve 3 yıl hapis cezası alır.",
+    "explanation_en": "Derek fatally shoots one and curb stomps the other of two Crips trying to steal his truck.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q09",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Danny Vinyard nasıl ölür?",
+    "question_en": "How does Danny Vinyard die at the end of the film?",
+    "options_tr": [
+      "Araba kazasında",
+      "Çete kavgasında bıçaklanarak",
+      "Okul tuvaletinde bir gün önce tartıştığı siyahi öğrenci tarafından vurularak",
+      "Aşırı dozdan"
+    ],
+    "options_en": [
+      "In a car crash",
+      "Stabbed in a gang fight",
+      "Shot in the school restroom by the Black student he confronted the day before",
+      "From an overdose"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Danny, okul tuvaletinde bir gün önce tartıştığı öğrenci tarafından silahla vurularak öldürülür.",
+    "explanation_en": "In the restroom before class, Danny is shot and killed by the Black student he confronted the day before.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q10",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin senaryosunu kim yazmıştır?",
+    "question_en": "Who wrote the screenplay for American History X?",
+    "options_tr": [
+      "Tony Kaye",
+      "Andrew Kevin Walker",
+      "Edward Norton",
+      "David McKenna"
+    ],
+    "options_en": [
+      "Tony Kaye",
+      "Andrew Kevin Walker",
+      "Edward Norton",
+      "David McKenna"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Senaryo David McKenna tarafından yazılmıştır.",
+    "explanation_en": "The screenplay was written by David McKenna.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q11",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek ve Danny'nin itfaiyeci babası Dennis Vinyard nasıl ölmüştür?",
+    "question_en": "How did Derek and Danny's firefighter father, Dennis Vinyard, die?",
+    "options_tr": [
+      "Compton'daki bir uyuşturucu evinde yangın söndürürken siyahi bir uyuşturucu satıcısı tarafından vurularak",
+      "Kalp krizinden",
+      "Trafik kazasında",
+      "Binanın çökmesiyle"
+    ],
+    "options_en": [
+      "Shot and killed by a Black drug dealer while extinguishing a fire at a crack house in Compton",
+      "Heart attack",
+      "Car crash",
+      "Building collapse"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İtfaiyeci Dennis Vinyard, Compton'da bir yangını söndürürken vurularak öldürülmüştür.",
+    "explanation_en": "Dennis Vinyard was shot and killed by a Black drug dealer while extinguishing a fire at a crack house in Compton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q12",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek ve Cameron Alexander'ın kurduğu beyaz üstünlükçü çetenin adı nedir?",
+    "question_en": "What is the name of the white supremacist gang formed by Derek and Cameron Alexander?",
+    "options_tr": [
+      "Aryan Brotherhood",
+      "Disciples of Christ (D.O.C.)",
+      "The Nords",
+      "Sons of Liberty"
+    ],
+    "options_en": [
+      "Aryan Brotherhood",
+      "Disciples of Christ (D.O.C.)",
+      "The Nords",
+      "Sons of Liberty"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Derek ve Cameron Alexander, Disciples of Christ (D.O.C.) adlı şiddet yanlısı çeteyi kurarlar.",
+    "explanation_en": "They form a violent white supremacist gang called the Disciples of Christ (D.O.C.).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q13",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Neo-Nazi akıl hocası Cameron Alexander'ı hangi oyuncu canlandırmıştır?",
+    "question_en": "Who played neo-Nazi mentor Cameron Alexander?",
+    "options_tr": [
+      "William Russ",
+      "Elliott Gould",
+      "Stacy Keach",
+      "Paul Le Mat"
+    ],
+    "options_en": [
+      "William Russ",
+      "Elliott Gould",
+      "Stacy Keach",
+      "Paul Le Mat"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cameron Alexander rolünü Stacy Keach canlandırmıştır.",
+    "explanation_en": "Cameron Alexander was played by Stacy Keach.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q14",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek'in hapishane çamaşırhanesinde birlikte çalıştığı ve zamanla arkadaş olduğu siyahi mahkum kimdir?",
+    "question_en": "Who is the Black inmate Derek befriends while working in the prison laundry?",
+    "options_tr": [
+      "Marcus",
+      "Sweeney",
+      "Murray",
+      "Lamont"
+    ],
+    "options_en": [
+      "Marcus",
+      "Sweeney",
+      "Murray",
+      "Lamont"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Guy Torry'nin canlandırdığı Lamont, Derek'in hapishanede arkadaşlık kurduğu ve hayatını kurtaran mahkumdur.",
+    "explanation_en": "Derek befriends Lamont (Guy Torry), his co-worker in the prison laundry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q15",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek hapishanede neden Aryan Brotherhood'dan ayrılır ve bunun sonucunda başına ne gelir?",
+    "question_en": "Why does Derek leave the Aryan Brotherhood in prison, and what happens in retaliation?",
+    "options_tr": [
+      "Onların uyuşturucu ticareti yapan ikiyüzlü bir suç çetesi olduğunu fark ettiği için; duşta saldırıya ve tecavüze uğrar",
+      "Başka hapishaneye nakledildiği için; hücre hapsine konur",
+      "Tahliye olduğu için; hiçbir şey olmaz",
+      "Gardiyanlar zorladığı için; dövülür"
+    ],
+    "options_en": [
+      "He realizes they are a hypocritical criminal gang; they beat and gang-rape him in the shower",
+      "He transfers prisons; solitary confinement",
+      "He is paroled; nothing happens",
+      "Guards force him; he is beaten"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Derek çetenin ikiyüzlülüğünü görünce ayrılır; misilleme olarak duşta saldırıya uğrar.",
+    "explanation_en": "Realizing it is a criminal gang using white supremacy as a facade, Derek leaves; in retaliation, they beat and gang-rape him in the shower.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q16",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek'in annesi Doris Vinyard'ı ve kız kardeşi Davina'yı kimler canlandırmıştır?",
+    "question_en": "Who played Derek's mother Doris and sister Davina?",
+    "options_tr": [
+      "Fairuza Balk ve Diane Keaton",
+      "Beverly D'Angelo ve Jennifer Lien",
+      "Ellen Burstyn ve Scarlett Johansson",
+      "Meryl Streep ve Claire Danes"
+    ],
+    "options_en": [
+      "Fairuza Balk and Diane Keaton",
+      "Beverly D'Angelo and Jennifer Lien",
+      "Ellen Burstyn and Scarlett Johansson",
+      "Meryl Streep and Claire Danes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Anne Doris Vinyard'ı Beverly D'Angelo, kız kardeş Davina'yı ise Jennifer Lien oynamıştır.",
+    "explanation_en": "Beverly D'Angelo played Doris Vinyard and Jennifer Lien played Davina Vinyard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q17",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Annesinin Yahudi olan erkek arkadaşı ve tarih öğretmeni Murray'yi kim oynamıştır?",
+    "question_en": "Who played Murray, Danny's Jewish history teacher who dated Derek's mother?",
+    "options_tr": [
+      "Avery Brooks",
+      "Stacy Keach",
+      "Elliott Gould",
+      "Ethan Suplee"
+    ],
+    "options_en": [
+      "Avery Brooks",
+      "Stacy Keach",
+      "Elliott Gould",
+      "Ethan Suplee"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Murray rolünü Elliott Gould canlandırmıştır.",
+    "explanation_en": "Murray was played by Elliott Gould.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q18",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek'in kız arkadaşı Stacey'yi ve çete üyesi Seth Ryan'ı kimler canlandırmıştır?",
+    "question_en": "Who played Derek's ex-girlfriend Stacey and D.O.C. member Seth Ryan?",
+    "options_tr": [
+      "Neve Campbell ve Skeet Ulrich",
+      "Jennifer Lien ve Guy Torry",
+      "Beverly D'Angelo ve William Russ",
+      "Fairuza Balk ve Ethan Suplee"
+    ],
+    "options_en": [
+      "Neve Campbell and Skeet Ulrich",
+      "Jennifer Lien and Guy Torry",
+      "Beverly D'Angelo and William Russ",
+      "Fairuza Balk and Ethan Suplee"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Stacey'yi Fairuza Balk, Seth Ryan'ı ise Ethan Suplee canlandırmıştır.",
+    "explanation_en": "Fairuza Balk played Stacey and Ethan Suplee played Seth Ryan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q19",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Danny, okulda kimin üzerine ödev yazarak Yahudi tarih öğretmeni Murray'yi kızdırmıştı?",
+    "question_en": "Writing an essay on which book causes Danny to antagonize his Jewish history teacher, Mr. Murray?",
+    "options_tr": [
+      "Mein Kampf",
+      "The Prince",
+      "Das Kapital",
+      "1984"
+    ],
+    "options_en": [
+      "Mein Kampf",
+      "The Prince",
+      "Das Kapital",
+      "1984"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Danny, Adolf Hitler'in 'Mein Kampf' kitabı üzerine bir ödev yazarak öğretmeni Murray'yi kışkırtır.",
+    "explanation_en": "Danny antagonizes Mr. Murray by writing an essay on 'Mein Kampf.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q20",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek ve kardeşleri eve döndükten sonra yatak odalarında ne yaparlar?",
+    "question_en": "What do Derek and Danny do in their shared bedroom after Derek tells him about his prison experiences?",
+    "options_tr": [
+      "Eşyalarını toplarlar",
+      "Duvardaki tüm neo-Nazi posterlerini sökerler",
+      "Duvarı siyaha boyarlar",
+      "Kaçış planı yaparlar"
+    ],
+    "options_en": [
+      "Pack their bags",
+      "Remove the neo-Nazi posters from their bedroom",
+      "Paint the wall black",
+      "Plan an escape"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Değişen Danny ve Derek, ortak yatak odalarındaki tüm neo-Nazi posterlerini sökerler.",
+    "explanation_en": "Returning home, they remove neo-Nazi posters from their shared bedroom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q21",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin son dış sesinde Danny, ödevinin son satırlarında hangi ABD başkanının ilk göreve başlama konuşmasından (first inaugural address) alıntı yapar?",
+    "question_en": "In the final voiceover, Danny quotes the closing lines of which U.S. president's first inaugural address?",
+    "options_tr": [
+      "George Washington",
+      "Thomas Jefferson",
+      "Abraham Lincoln",
+      "Franklin D. Roosevelt"
+    ],
+    "options_en": [
+      "George Washington",
+      "Thomas Jefferson",
+      "Abraham Lincoln",
+      "Franklin D. Roosevelt"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Danny ödevinin sonunda Abraham Lincoln'ün ilk göreve başlama konuşmasından alıntı yapar.",
+    "explanation_en": "Danny quotes the final lines of Abraham Lincoln's first inaugural address.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q22",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "American History X filminin müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the music for American History X?",
+    "options_tr": [
+      "Howard Shore",
+      "Hans Zimmer",
+      "Thomas Newman",
+      "Anne Dudley"
+    ],
+    "options_en": [
+      "Howard Shore",
+      "Hans Zimmer",
+      "Thomas Newman",
+      "Anne Dudley"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin müzikleri Anne Dudley tarafından bestelenmiştir.",
+    "explanation_en": "The music was composed by Anne Dudley.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q23",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "American History X'in süresi kaç dakikadır?",
+    "question_en": "What is the running time of American History X?",
+    "options_tr": [
+      "119 dakika",
+      "102 dakika",
+      "135 dakika",
+      "144 dakika"
+    ],
+    "options_en": [
+      "119 minutes",
+      "102 minutes",
+      "135 minutes",
+      "144 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin süresi 119 dakikadır.",
+    "explanation_en": "The running time of American History X is 119 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q24",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Derek Vinyard rolü ilk olarak hangi oyuncuya teklif edilmiş ancak ilgilenmediği için reddetmiştir?",
+    "question_en": "Which actor was originally offered the role of Derek Vinyard but wasn't interested?",
+    "options_tr": [
+      "Brad Pitt",
+      "Joaquin Phoenix",
+      "Matt Damon",
+      "Christian Bale"
+    ],
+    "options_en": [
+      "Brad Pitt",
+      "Joaquin Phoenix",
+      "Matt Damon",
+      "Christian Bale"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Rol ilk olarak Joaquin Phoenix'e teklif edilmiş, ancak Phoenix ilgilenmeyince Edward Norton seçilmiştir.",
+    "explanation_en": "Joaquin Phoenix was offered the role of Derek Vinyard, but he was not interested.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q25",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Edward Norton başlangıçta projeye sıcak bakmazken onu oynamaya kim ikna etmiştir?",
+    "question_en": "Who convinced a reluctant Edward Norton to take the role in American History X?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "Francis Ford Coppola",
+      "Oliver Stone"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "Francis Ford Coppola",
+      "Oliver Stone"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Edward Norton başlangıçta kararsızdı ancak Francis Ford Coppola onu rolü kabul etmeye ikna etti.",
+    "explanation_en": "Norton was initially reluctant until Francis Ford Coppola convinced him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q26",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Edward Norton, Derek Vinyard rolüne hazırlanmak için fiziksel olarak ne yapmıştır?",
+    "question_en": "How did Edward Norton physically prepare for the role of Derek Vinyard?",
+    "options_tr": [
+      "20 kilo verdi",
+      "Saçını uzattı",
+      "Dövüş sanatları öğrendi",
+      "Kalori alımını artırıp spor salonunda saatler geçirerek 11 kg (25 pound) kas kütlesi kazandı"
+    ],
+    "options_en": [
+      "Lost 40 pounds",
+      "Grew his hair long",
+      "Learned martial arts",
+      "Increased his calorie intake and worked out to gain 25 pounds (11 kg) of muscle"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Norton, rol için kalori alımını artırıp spor salonunda çalışarak 11 kg (25 pound) kas kütlesi kazanmıştır.",
+    "explanation_en": "Norton increased his calorie intake and spent hours in the gym to gain 25 pounds (11 kg) of muscle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q27",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Edward Norton bu rol için normaldeki 1 milyon dolarlık ücretinden ne kadar kesintiyi kabul etmiştir?",
+    "question_en": "How much of a pay cut from his usual $1 million fee did Edward Norton agree to take?",
+    "options_tr": [
+      "500.000 dolardan fazla",
+      "100.000 dolardan fazla",
+      "250.000 dolar",
+      "Ücretsiz oynadı"
+    ],
+    "options_en": [
+      "More than $500,000",
+      "More than $100,000",
+      "$250,000",
+      "Worked for free"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Norton, başrolü alabilmek için normal ücretinden 500.000 dolardan fazla kesintiyi kabul etmiştir.",
+    "explanation_en": "Norton agreed to a pay cut of more than $500,000 from his usual $1 million fee.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q28",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek hapisten çıktıktan sonraki partide çete lideri Cameron Alexander'a ne yapar?",
+    "question_en": "What does Derek do to Cameron Alexander at the D.O.C. party after returning from prison?",
+    "options_tr": [
+      "Ona para öder",
+      "Danny'yi kullanmalarını yasaklar ve alay edilince Cameron'ı feci şekilde döver",
+      "Polise ihbar eder",
+      "Özür diler"
+    ],
+    "options_en": [
+      "Pays him money",
+      "Forbids them from using Danny and brutally beats Cameron when mocked",
+      "Reports him to police",
+      "Apologizes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Derek çeteden ayrıldığını ilan eder, Danny'yi kullanmalarını yasaklar ve kendisiyle alay edilince Cameron'ı döver.",
+    "explanation_en": "Derek declares his departure, forbids them to use Danny, and brutally beats Cameron when mocked.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q29",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek'in Venice Beach'teki basketbol sahasının kontrolü için Crips üyeleriyle yaptığı maçı kim kazanır?",
+    "question_en": "What is the outcome of the basketball game Derek plays against the Crips for territorial rights to the court?",
+    "options_tr": [
+      "Crips kazanır",
+      "Polis maçı yarıda keser",
+      "Derek ve takımı kazanır",
+      "Berabere biter"
+    ],
+    "options_en": [
+      "The Crips win",
+      "Police stop the game",
+      "Derek challenges and defeats the Crips",
+      "It ends in a tie"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Derek, Venice Beach'teki sahanın hakimiyeti için Crips'e meydan okur ve maçı kazanır.",
+    "explanation_en": "Derek challenges and defeats the Crips in a basketball game for territorial rights to the court.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q30",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "American History X'in bütçesi ve gişe hasılatı ne kadardır?",
+    "question_en": "What were the budget and box office gross of American History X?",
+    "options_tr": [
+      "10 milyon dolar bütçe, 45 milyon dolar hasılat",
+      "5 milyon dolar bütçe, 80 milyon dolar hasılat",
+      "50 milyon dolar bütçe, 100 milyon dolar hasılat",
+      "20 milyon dolar bütçe, 23.8 milyon dolar hasılat"
+    ],
+    "options_en": [
+      "$10 million budget, $45 million gross",
+      "$5 million budget, $80 million gross",
+      "$50 million budget, $100 million gross",
+      "$20 million budget, $23.8 million gross"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "20 milyon dolar bütçeli film gişede 23.8 milyon dolar hasılat elde etmiştir.",
+    "explanation_en": "On a $20 million budget, the film grossed $23.8 million.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q31",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Danny Vinyard, 1997'de okul tuvaletinde başka bir beyaz öğrenciye zorbalık yapan siyahi öğrenciye nasıl karşılık verir?",
+    "question_en": "How does Danny confront the Black youth bullying a White student in the school restroom?",
+    "options_tr": [
+      "Yüzüne sigara dumanı üfleyerek",
+      "Onu döverek",
+      "Müdürü çağırarak",
+      "Kapıyı kilitleyerek"
+    ],
+    "options_en": [
+      "Blows cigarette smoke in his face",
+      "Beats him up",
+      "Calls the principal",
+      "Locks the door"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Danny, zorbanın yüzüne sigara dumanı üfleyerek karşılık verir ve zorba oradan ayrılır.",
+    "explanation_en": "Danny confronts the bully by blowing cigarette smoke in his face, and the bully leaves.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q32",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek ve D.O.C. çetesi, göçmen işçileri çalıştırdığı gerekçesiyle nereye saldırır?",
+    "question_en": "What local business does the D.O.C. gang attack for employing illegal immigrants?",
+    "options_tr": [
+      "Bir restoran",
+      "Yerel bir süpermarket",
+      "Bir inşaat alanı",
+      "Bir fabrika"
+    ],
+    "options_en": [
+      "A restaurant",
+      "A local supermarket",
+      "A construction site",
+      "A factory"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "D.O.C. çetesi, kaçak göçmen çalıştıran yerel bir süpermarkete saldırı düzenler.",
+    "explanation_en": "The gang attacks a local supermarket employing illegal immigrants.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q33",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1994 yılındaki aile yemeğinde tartışma hangi olaylar üzerine çıkar?",
+    "question_en": "At the 1994 family dinner, what topics does Derek escalate an argument over with Murray?",
+    "options_tr": [
+      "Vietnam Savaşı",
+      "Ekonomik kriz",
+      "Rodney King ve 1992 Los Angeles ayaklanmaları",
+      "Başkanlık seçimi"
+    ],
+    "options_en": [
+      "Vietnam War",
+      "Economic crisis",
+      "Rodney King and the 1992 Los Angeles riots",
+      "Presidential election"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Derek, Rodney King ve 1992 Los Angeles ayaklanmaları üzerine çıkan tartışmayı tırmandırır, kız kardeşine saldırır ve Murray'ye hakaret eder.",
+    "explanation_en": "Derek escalates an argument about Rodney King and the 1992 Los Angeles riots.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q34",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Annesi Doris, o akşamki yemek tartışmasının ardından Derek'e ne yapar?",
+    "question_en": "What does Derek's mother Doris do after he assaults his sister and insults Murray at dinner?",
+    "options_tr": [
+      "Polisi arar",
+      "Özür diler",
+      "Ağlayarak odasına gider",
+      "Derek'i evden kovar (banish)"
+    ],
+    "options_en": [
+      "Calls the police",
+      "Apologizes",
+      "Cries in her room",
+      "Banishes Derek from the house"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Annesi Doris, bu davranışları üzerine Derek'i evden kovar.",
+    "explanation_en": "Derek assaults his sister and insults Murray for being Jewish, causing Doris to banish Derek.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q35",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek, kamyonetini çalan çete üyelerinden birini vurduktan sonra diğerine hangi acımasız saldırıyı yapar?",
+    "question_en": "What brutal act does Derek commit on the surviving car thief in front of Danny?",
+    "options_tr": [
+      "Kaldırım taşına başını koydurup ezer (curb stomp)",
+      "Bıçaklar",
+      "Arabayla ezer",
+      "İple bağlar"
+    ],
+    "options_en": [
+      "Curb stomps him",
+      "Stabs him",
+      "Runs him over",
+      "Ties him up"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Derek, diğer çete üyesini 'Bite the curb!' diyerek kaldırım taşına yatırıp ezer (curb stomp).",
+    "explanation_en": "Derek fatally shoots one and curb stomps the other in front of Danny.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q36",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek, iki çete üyesini öldürmekten hangi suçlamayla ve kaç yıl hapis cezasına çarptırılır?",
+    "question_en": "For what charge and sentence is Derek imprisoned?",
+    "options_tr": [
+      "10 yıl cinayet",
+      "Kasıtsız adam öldürme (voluntary manslaughter) suçundan 3 yıl hapis",
+      "Müebbet hapis",
+      "5 yıl gasp"
+    ],
+    "options_en": [
+      "10 years for murder",
+      "Three years in prison for voluntary manslaughter",
+      "Life imprisonment",
+      "5 years for robbery"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Derek, voluntary manslaughter suçundan 3 yıl hapis cezası alır.",
+    "explanation_en": "Derek is sentenced to three years in prison for voluntary manslaughter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q37",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hapishaneden çıkıp hastaneye yattığında Dr. Sweeney, Derek'e hangi sırrını itiraf eder?",
+    "question_en": "When visiting the hospitalized Derek, what does Dr. Sweeney reveal about his own past?",
+    "options_tr": [
+      "Eski bir polis olduğunu",
+      "Danny'nin babasını tanıdığını",
+      "Kendisinin de gençliğinde ırkçı bir geçmişi olduğunu",
+      "Hapiste yattığını"
+    ],
+    "options_en": [
+      "He was a cop",
+      "He knew Danny's father",
+      "He reveals his own racist past",
+      "He served time in prison"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dr. Sweeney kendi ırkçı geçmişini itiraf eder ve Derek'e D.O.C.'nin Danny'yi zehirlediğini söyler.",
+    "explanation_en": "Sweeney reveals his own racist past and informs Derek that the D.O.C. is indoctrinating Danny.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q38",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek hapishaneden çıktıktan sonra diğer mahkumların intikamından kimin müdahalesi sayesinde kurtulur?",
+    "question_en": "Thanks to whose intervention is Derek never harmed in prison after publicly snubbing the Aryan Brotherhood?",
+    "options_tr": [
+      "Dr. Sweeney'nin",
+      "Cameron Alexander'ın",
+      "Gardiyanların",
+      "Siyahi mahkum arkadaşı Lamont'un"
+    ],
+    "options_en": [
+      "Dr. Sweeney's",
+      "Cameron Alexander's",
+      "The guards'",
+      "His Black friend Lamont's intervention"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lamont, Derek'i uyarsa da kendi müdahalesiyle Derek'in zarar görmesini engeller; Derek çıkmadan önce Lamont'a teşekkür eder.",
+    "explanation_en": "Derek is never harmed due to Lamont's intervention; before leaving prison, Derek thanks Lamont.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q39",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek, D.O.C. partisinde Seth silah çektiğinde ne yapar?",
+    "question_en": "What does Derek do when Seth pulls a gun on him at the D.O.C. party?",
+    "options_tr": [
+      "Seth'in silahını elinden alır, herkesi silah zoruyla tutup kaçtıktan sonra silahı çöp konteynerine atar",
+      "Vurulur",
+      "Polisi arar",
+      "Teslim olur"
+    ],
+    "options_en": [
+      "Disarms Seth, holds everyone at gunpoint, flees, and tosses the gun into a dumpster",
+      "Gets shot",
+      "Calls police",
+      "Surrenders"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Derek, Seth'i silahsızlandırır, herkesi uzak tutarak kaçar ve silahı yakındaki bir çöp konteynerine atar.",
+    "explanation_en": "Derek disarms Seth and holds everyone at gunpoint before fleeing and tossing the gun into a nearby dumpster.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q40",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin son sabahında Dr. Sweeney ve bir polis memuru okula giden Derek ve Danny'ye hangi haberi verirler?",
+    "question_en": "What news do Sweeney and a police officer give Derek and Danny on the final morning?",
+    "options_tr": [
+      "Lamont'un tahliye olduğunu",
+      "Seth ve Cameron'ın önceki gece saldırıya uğrayıp yoğun bakımda olduklarını",
+      "Okulun tatil edildiğini",
+      "Doris'in hastaneye kaldırıldığını"
+    ],
+    "options_en": [
+      "Lamont was released",
+      "Seth and Cameron were attacked the night before and are in an intensive care unit",
+      "School is closed",
+      "Doris was hospitalized"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Seth ve Cameron'ın saldırıya uğrayıp yoğun bakımda (ICU) olduklarını bildirirler; Derek bir ilgisi olmadığını söyler.",
+    "explanation_en": "They inform them that Seth and Cameron were attacked the night before and are in an intensive care unit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q41",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "American History X'in ABD'deki vizyon tarihi nedir?",
+    "question_en": "When was American History X released in the United States?",
+    "options_tr": [
+      "10 Temmuz 1998",
+      "15 Ocak 1999",
+      "30 Ekim 1998",
+      "25 Aralık 1997"
+    ],
+    "options_en": [
+      "July 10, 1998",
+      "January 15, 1999",
+      "October 30, 1998",
+      "December 25, 1997"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, 30 Ekim 1998'de ABD'de vizyona girmiştir.",
+    "explanation_en": "American History X was released in the United States on October 30, 1998.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q42",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "American History X'in dağıtımını hangi stüdyo yapmıştır?",
+    "question_en": "Which studio distributed American History X?",
+    "options_tr": [
+      "Miramax",
+      "Paramount Pictures",
+      "Warner Bros.",
+      "New Line Cinema"
+    ],
+    "options_en": [
+      "Miramax",
+      "Paramount Pictures",
+      "Warner Bros.",
+      "New Line Cinema"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin yapım ve dağıtım şirketlerinden biri New Line Cinema'dır.",
+    "explanation_en": "The film was distributed by New Line Cinema.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q43",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Empire dergisi, Edward Norton'ın American History X ile Roberto Benigni'ye kaybettiği En İyi Erkek Oyuncu Oscar'ını hangi listede anmıştır?",
+    "question_en": "On which list did Empire magazine include Edward Norton's Oscar loss to Roberto Benigni?",
+    "options_tr": [
+      "'22 İnanılmaz Şok Edici Oscar Adaletsizliği' ('22 Incredibly Shocking Oscars Injustices')",
+      "En İyi 100 Film",
+      "En İyi Çıkışlar",
+      "En Kötü Törenler"
+    ],
+    "options_en": [
+      "'22 Incredibly Shocking Oscars Injustices'",
+      "Top 100 Films",
+      "Best Debuts",
+      "Worst Ceremonies"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Empire dergisi, Norton'ın bu kaybını '22 İnanılmaz Şok Edici Oscar Adaletsizliği' listesine almıştır.",
+    "explanation_en": "Norton's loss was included on Empire's list of '22 Incredibly Shocking Oscars Injustices.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q44",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "American History X, Türk Sinema Yazarları Derneği (SİYAD / Turkish Film Critics Association) ödüllerinde Yabancı Film dalında kaçıncı sırada yer almıştır?",
+    "question_en": "Where did American History X place in the Turkish Film Critics Association Awards for Best Foreign Film?",
+    "options_tr": [
+      "1. sıra",
+      "14. sıra",
+      "5. sıra",
+      "20. sıra"
+    ],
+    "options_en": [
+      "1st place",
+      "14th place",
+      "5th place",
+      "20th place"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Türk Sinema Yazarları Derneği ödüllerinde En İyi Yabancı Film sıralamasında 14. olmuştur.",
+    "explanation_en": "It placed 14th in the Turkish Film Critics Association Awards for Best Foreign Film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q45",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Edward Norton, American History X'teki performansıyla hangi ödüllerde En İyi Erkek Oyuncu ödülünü kazanmıştır?",
+    "question_en": "Which Best Actor awards did Edward Norton win for American History X?",
+    "options_tr": [
+      "Oscar ve Altın Küre",
+      "BAFTA ve SAG",
+      "Satellite Ödülleri, Southeastern Film Critics ve Taormina Uluslararası Film Festivali",
+      "Cannes ve Venedik"
+    ],
+    "options_en": [
+      "Oscar and Golden Globe",
+      "BAFTA and SAG",
+      "Satellite Awards, Southeastern Film Critics, and Taormina International Film Festival",
+      "Cannes and Venice"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Norton, Satellite Ödülleri, Southeastern Film Eleştirmenleri ve Taormina Film Festivali'nde En İyi Erkek Oyuncu ödüllerini kazanmıştır.",
+    "explanation_en": "Norton won Best Actor at the Satellite Awards, Southeastern Film Critics Association, and Taormina International Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q46",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Derek'in hapishaneden eve döndüğünde kardeşi Danny'yi ne halde bulması onu dehşete düşürür?",
+    "question_en": "What shocks Derek about Danny when Derek returns home from prison?",
+    "options_tr": [
+      "Danny'nin evi terk ettiğini",
+      "Danny'nin evlendiğini",
+      "Danny'nin uyuşturucu sattığını",
+      "Danny'nin D.O.C. dövmeli bir dazlak (skinhead) haline geldiğini"
+    ],
+    "options_en": [
+      "Danny left home",
+      "Danny got married",
+      "Danny is selling drugs",
+      "Danny has become a D.O.C.-tattooed skinhead"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Derek eve döndüğünde Danny'nin D.O.C. dövmeli bir dazlağa dönüştüğünü görür ve onu gruptan çıkarmaya çalışır.",
+    "explanation_en": "Derek returns home to find Danny has become a D.O.C.-tattooed skinhead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q47",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Danny, Dr. Sweeney için yazdığı 'American History X' ödevini ne zaman tamamlar?",
+    "question_en": "When does Danny complete his paper for American History X?",
+    "options_tr": [
+      "Derek'in hapishane deneyimlerini dinleyip yatak odasındaki posterleri söktükleri gecenin ertesi sabahında",
+      "Hapishanede",
+      "Okuldan atıldıktan sonra",
+      "Bir ay sonra"
+    ],
+    "options_en": [
+      "The morning after Derek tells his story and they remove the neo-Nazi posters",
+      "In prison",
+      "After being expelled",
+      "A month later"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ertesi sabah Danny ödevini tamamlar ve Derek'in ırkçı görüşleri nasıl babalarından aldığını değerlendirir.",
+    "explanation_en": "The next morning, Danny completes his paper, reflecting on how Derek adopted racist views from their father.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q48",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Derek, okulda vurulan kardeşi Danny'nin kanlı bedenini kucağında tutarken ne yapar?",
+    "question_en": "At the end of the film, what does Derek do while cradling Danny's bloodied corpse?",
+    "options_tr": [
+      "İntikam yemini eder",
+      "Gözyaşları ve sinir krizi içinde Danny'nin görüş ve eylemlerini etkilediği için kendini suçlar",
+      "Polise saldırır",
+      "Kaçar"
+    ],
+    "options_en": [
+      "Swears revenge",
+      "In hysterics, blames himself for influencing Danny's views and actions",
+      "Attacks the police",
+      "Runs away"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Derek, Danny'nin kanlı bedenini kucağında tutarken büyük bir yıkım içinde kendisini suçlar.",
+    "explanation_en": "Cradling Danny's bloodied corpse in hysterics, Derek blames himself for influencing Danny's views and actions.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q49",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dr. Sweeney, Danny'ye Mein Kampf ödevi üzerine hangi iki seçenekten birini sunar?",
+    "question_en": "What ultimatum does Dr. Sweeney give Danny after his essay on Mein Kampf?",
+    "options_tr": [
+      "Özür dilemek veya sınıf tekrarı",
+      "Polise gitmek veya ceza almak",
+      "'American History X' adı altında doğrudan kendisinden güncel olaylar üzerinden tarih dersi almak ya da okuldan atılmak",
+      "Okul değiştirmek"
+    ],
+    "options_en": [
+      "Apologize or repeat the grade",
+      "Go to police or detention",
+      "Study history directly under him as 'American History X' or be expelled",
+      "Change schools"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dr. Sweeney, Danny'ye doğrudan kendisiyle 'American History X' dersini alma ya da okuldan atılma ültimatomu verir.",
+    "explanation_en": "Sweeney gives Danny an ultimatum to study history directly under him, branded 'American History X,' or be expelled.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_038_q50",
+    "showId": "movie_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Babasının ölümünün hemen ardından Derek'in ilk büyük ırkçı çıkışı nerede gerçekleşir?",
+    "question_en": "What does Derek do immediately after his father is killed by a Black drug dealer?",
+    "options_tr": [
+      "Polise başvurur",
+      "Şehri terk eder",
+      "Okuldan ayrılır",
+      "Televizyonda ırkçı bir nefret söylemi (televised, racially motivated tirade) yapar"
+    ],
+    "options_en": [
+      "Goes to police",
+      "Leaves the city",
+      "Drops out of school",
+      "Erupts in a televised, racially motivated tirade"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Babasının ölümünün hemen ardından televizyon kameraları önünde ırkçı bir konuşma yapar ve ardından Cameron Alexander akıl hocası olur.",
+    "explanation_en": "Immediately afterwards, Derek erupts in a televised, racially motivated tirade.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

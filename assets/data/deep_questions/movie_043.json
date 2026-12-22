@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_043_q01",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies (Ateşböceklerinin Mezarı, 1988) filminin yazarı ve yönetmeni kimdir?",
+    "question_en": "Who wrote and directed Grave of the Fireflies (1988)?",
+    "options_tr": [
+      "Isao Takahata",
+      "Hayao Miyazaki",
+      "Makoto Shinkai",
+      "Mamoru Hosoda"
+    ],
+    "options_en": [
+      "Isao Takahata",
+      "Hayao Miyazaki",
+      "Makoto Shinkai",
+      "Mamoru Hosoda"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Studio Ghibli kurucularından Isao Takahata tarafından yazılıp yönetilmiştir.",
+    "explanation_en": "Grave of the Fireflies was written and directed by Isao Takahata.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q02",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmdeki iki yetim kardeşin adları ve yaşları nedir?",
+    "question_en": "What are the names and ages of the two orphaned siblings in Grave of the Fireflies?",
+    "options_tr": [
+      "10 yaşındaki Shinji ve 6 yaşındaki Rei",
+      "14 yaşındaki Seita ve 4 yaşındaki Setsuko",
+      "16 yaşındaki Ashitaka ve 8 yaşındaki San",
+      "12 yaşındaki Satsuki ve 4 yaşındaki Mei"
+    ],
+    "options_en": [
+      "10-year-old Shinji and 6-year-old Rei",
+      "14-year-old Seita and 4-year-old Setsuko",
+      "16-year-old Ashitaka and 8-year-old San",
+      "12-year-old Satsuki and 4-year-old Mei"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 14 yaşındaki ağabey Seita ile 4 yaşındaki kız kardeşi Setsuko'nun hayatta kalma mücadelesini anlatır.",
+    "explanation_en": "The film follows 14-year-old Seita and his 4-year-old sister, Setsuko.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q03",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film II. Dünya Savaşı'nın son aylarında Japonya'nın hangi şehrinin bombalanmasının ardından geçer?",
+    "question_en": "In which Japanese city is Grave of the Fireflies set after its bombing in March 1945?",
+    "options_tr": [
+      "Hiroşima",
+      "Nagazaki",
+      "Kobe",
+      "Kyoto"
+    ],
+    "options_en": [
+      "Hiroshima",
+      "Nagasaki",
+      "Kobe",
+      "Kyoto"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Mart 1945'te Amerikan bombardıman uçaklarının Kobe şehrini yıkmasının ardından geçer.",
+    "explanation_en": "The film is set in Kobe shortly after its bombing in March 1945.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q04",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Seita'nın kız kardeşi Setsuko için sakladığı ve filmin en simgesel nesnesi olan metal kutuda ne vardır?",
+    "question_en": "What is inside the iconic tin box that Seita gives to Setsuko?",
+    "options_tr": [
+      "Mektuplar",
+      "Çay yaprakları",
+      "Altın paralar",
+      "Sakuma Drops (meyveli şekerler)"
+    ],
+    "options_en": [
+      "Letters",
+      "Tea leaves",
+      "Gold coins",
+      "Sakuma drops (fruit candies)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Seita, toprak altından çıkardığı erzaklar arasından bir kutu meyveli şekeri (Sakuma drops) Setsuko'ya verir.",
+    "explanation_en": "Seita gives Setsuko a tin of Sakuma drops.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q05",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Setsuko ateşböceklerini gömerken ağlayarak sorduğu unutulmaz soru nedir?",
+    "question_en": "What heartbreaking question does Setsuko tearfully ask as she buries the dead fireflies?",
+    "options_tr": [
+      "'Ateşböcekleri neden bu kadar çabuk ölmek zorunda?' ('Why do fireflies have to die so soon?')",
+      "'Annem ne zaman gelecek?'",
+      "'Yarın yemek yiyecek miyiz?'",
+      "'Savaş bitti mi?'"
+    ],
+    "options_en": [
+      "'Why do fireflies have to die so soon?'",
+      "'When is Mother coming?'",
+      "'Will we eat tomorrow?'",
+      "'Is the war over?'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Setsuko, ölen ateşböceklerini gömerken gözyaşları içinde 'Ateşböcekleri neden bu kadar çabuk ölmek zorunda?' diye sorar.",
+    "explanation_en": "Setsuko buries the fireflies and tearfully asks, 'Why do fireflies have to die so soon?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q06",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film, Seita'nın açılış cümlesiyle nasıl başlar?",
+    "question_en": "With what chilling opening line does Seita begin the film?",
+    "options_tr": [
+      "'Savaş yeni başlamıştı'",
+      "'21 Eylül 1945. O gece öldüğüm geceydi.' ('September 21, 1945. That was the night I died.')",
+      "'Kobe çok güzel bir şehirdi'",
+      "'Setsuko beni bekle'"
+    ],
+    "options_en": [
+      "'The war had just begun'",
+      "'September 21, 1945. That was the night I died.'",
+      "'Kobe was a beautiful city'",
+      "'Wait for me, Setsuko'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Seita'nın '21 Eylül 1945. O gece öldüğüm geceydi' sözleriyle açılır.",
+    "explanation_en": "The film opens with Seita's line: 'September 21, 1945. That was the night I died.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q07",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies hangi yazarın 1967 tarihli yarı otobiyografik kısa öyküsünden uyarlanmıştır?",
+    "question_en": "Based on whose 1967 semi-autobiographical short story was Grave of the Fireflies adapted?",
+    "options_tr": [
+      "Haruki Murakami",
+      "Yukio Mishima",
+      "Akiyuki Nosaka",
+      "Kenzaburō Ōe"
+    ],
+    "options_en": [
+      "Haruki Murakami",
+      "Yukio Mishima",
+      "Akiyuki Nosaka",
+      "Kenzaburō Ōe"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Akiyuki Nosaka'nın kendi savaş deneyimlerine dayanan 1967 tarihli öyküsünden uyarlanmıştır.",
+    "explanation_en": "It is based on Akiyuki Nosaka's 1967 semi-autobiographical short story.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q08",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies, 1988'de Japonya'da sinemalarda hangi Studio Ghibli filmiyle çifte gösterim (double feature) olarak vizyona girmiştir?",
+    "question_en": "With which light-hearted Studio Ghibli film was Grave of the Fireflies released as a double feature in 1988?",
+    "options_tr": [
+      "Ruhların Kaçışı",
+      "Gökteki Kale",
+      "Küçük Cadı Kiki",
+      "Komşum Totoro (My Neighbor Totoro)"
+    ],
+    "options_en": [
+      "Spirited Away",
+      "Castle in the Sky",
+      "Kiki's Delivery Service",
+      "My Neighbor Totoro"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 16 Nisan 1988'de Hayao Miyazaki'nin 'Komşum Totoro' (My Neighbor Totoro) filmiyle aynı seansta gösterime girmiştir.",
+    "explanation_en": "Its initial Japanese release was accompanied by Hayao Miyazaki's 'My Neighbor Totoro' as a double feature.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q09",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Seita ve Setsuko'nun babası orduda hangi görevdedir?",
+    "question_en": "What is the rank/role of Seita and Setsuko's father?",
+    "options_tr": [
+      "Japon İmparatorluk Donanması'nda yüzbaşı/komutan (Imperial Japanese Navy captain)",
+      "Hava kuvvetleri pilotu",
+      "Kara ordusu doktoru",
+      "Demiryolu mühendisi"
+    ],
+    "options_en": [
+      "Imperial Japanese Navy captain",
+      "Air force pilot",
+      "Army doctor",
+      "Railway engineer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Babaları Japon İmparatorluk Donanması'nda bir gemi kaptanıdır (Maya ağır kruvazörünün kaptanı olduğu belirtilir).",
+    "explanation_en": "They are the children of an Imperial Japanese Navy captain (of the heavy cruiser Maya).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q10",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Seita ve Setsuko teyzelerinin evinden ayrıldıktan sonra nereye taşınırlar?",
+    "question_en": "Where do Seita and Setsuko move after leaving their resentful aunt's house?",
+    "options_tr": [
+      "Bir tapınağa",
+      "Terk edilmiş bir hava saldırısı sığınağına (abandoned bomb shelter)",
+      "Bir okul binasına",
+      "Bir balıkçı kulübesine"
+    ],
+    "options_en": [
+      "To a temple",
+      "Into an abandoned bomb shelter",
+      "To a school building",
+      "To a fishing hut"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kardeşler, bir hava saldırısının ardından terk edilmiş bir sığınağa taşınırlar ve geceleri ateşböcekleriyle aydınlatırlar.",
+    "explanation_en": "Following an air raid, the siblings move into an abandoned bomb shelter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q11",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the music for Grave of the Fireflies (1988)?",
+    "options_tr": [
+      "Joe Hisaishi",
+      "Ryuichi Sakamoto",
+      "Michio Mamiya",
+      "Tōru Takemitsu"
+    ],
+    "options_en": [
+      "Joe Hisaishi",
+      "Ryuichi Sakamoto",
+      "Michio Mamiya",
+      "Tōru Takemitsu"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin müzikleri Michio Mamiya tarafından bestelenmiştir.",
+    "explanation_en": "The music was composed by Michio Mamiya.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q12",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Japonya'da 1988'de Seita ve Setsuko'yu kimler seslendirmiştir?",
+    "question_en": "Who voiced Seita and Setsuko in the 1988 Japanese version?",
+    "options_tr": [
+      "Yōji Matsuda ve Yuriko Ishida",
+      "Miyu Irino ve Rumi Hiiragi",
+      "Takuya Kimura ve Chieko Baishō",
+      "Tsutomu Tatsumi ve Ayano Shiraishi"
+    ],
+    "options_en": [
+      "Yōji Matsuda and Yuriko Ishida",
+      "Miyu Irino and Rumi Hiiragi",
+      "Takuya Kimura and Chieko Baishō",
+      "Tsutomu Tatsumi and Ayano Shiraishi"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Seita'yı Tsutomu Tatsumi, 5 yaşındaki Ayano Shiraishi ise Setsuko'yu seslendirmiştir.",
+    "explanation_en": "Tsutomu Tatsumi voiced Seita and Ayano Shiraishi voiced Setsuko.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q13",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Setsuko öldükten sonra Seita onun küllerini neyin içinde taşır?",
+    "question_en": "Where does Seita carry Setsuko's ashes after cremating her?",
+    "options_tr": [
+      "Şeker kutusunda (the Sakuma drops candy tin)",
+      "Tahta bir kutuda",
+      "Bir mendilde",
+      "Bir vazoda"
+    ],
+    "options_en": [
+      "In the candy tin",
+      "In a wooden box",
+      "In a handkerchief",
+      "In a vase"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Seita, Setsuko'yu oyuncak bebeğiyle birlikte yaktıktan sonra küllerini şeker kutusunun içinde, babasının fotoğrafıyla birlikte taşır.",
+    "explanation_en": "Seita carries Setsuko's ashes in the candy tin along with his father's photograph.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q14",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita nerede açlıktan ölür?",
+    "question_en": "Where does Seita die of starvation a few weeks after Setsuko's death?",
+    "options_tr": [
+      "Sığınakta",
+      "Sannomiya tren istasyonunda (Sannomiya train station)",
+      "Teyzesinin kapısında",
+      "Kobe limanında"
+    ],
+    "options_en": [
+      "In the shelter",
+      "At a Sannomiya train station",
+      "At his aunt's doorstep",
+      "At Kobe port"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Seita birkaç hafta sonra Sannomiya tren istasyonunda diğer açlık çeken insanlarla birlikte hayatını kaybeder.",
+    "explanation_en": "Seita dies of starvation a few weeks later at a Sannomiya train station.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q15",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "İstasyondaki temizlik görevlisi Seita'nın eşyaları arasından şeker kutusunu bulup tarlaya fırlattığında kutudan ne çıkar?",
+    "question_en": "What happens when a janitor finds the candy tin and throws it into a field?",
+    "options_tr": [
+      "Şekerler dökülür",
+      "Bir fotoğraf düşer",
+      "Setsuko'nun külleri saçılır ve ruhu Seita'nın ruhu ile ateşböcekleri bulutu eşliğinde ortaya çıkar",
+      "Mektup çıkar"
+    ],
+    "options_en": [
+      "Candies spill out",
+      "A photo falls out",
+      "Setsuko's ashes spread out and her spirit springs forth, joined by Seita's spirit and a cloud of fireflies",
+      "A letter appears"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Setsuko'nun külleri yayılır ve ruhu kutudan çıkarak Seita'nın ruhu ve ateşböcekleriyle buluşur.",
+    "explanation_en": "Setsuko's ashes spread out, and her spirit springs from the container, joined by Seita's spirit and a cloud of fireflies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q16",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin süresi kaç dakikadır?",
+    "question_en": "What is the running time of Grave of the Fireflies (1988)?",
+    "options_tr": [
+      "75 dakika",
+      "105 dakika",
+      "124 dakika",
+      "89 dakika"
+    ],
+    "options_en": [
+      "75 minutes",
+      "105 minutes",
+      "124 minutes",
+      "89 minutes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin süresi 89 dakikadır.",
+    "explanation_en": "The running time of Grave of the Fireflies is 89 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q17",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies'in kurgucusu kimdir?",
+    "question_en": "Who edited Grave of the Fireflies?",
+    "options_tr": [
+      "Takeshi Seyama",
+      "Hayao Miyazaki",
+      "Hisashi Sagara",
+      "Nobuo Koyama"
+    ],
+    "options_en": [
+      "Takeshi Seyama",
+      "Hayao Miyazaki",
+      "Hisashi Sagara",
+      "Nobuo Koyama"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin kurgusu (daha sonra Spirited Away'i de kurgulayan) Takeshi Seyama tarafından yapılmıştır.",
+    "explanation_en": "The film was edited by Takeshi Seyama.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q18",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Teyzesi Seita'yı pirinç alabilmek için annelerinin hangi eşyasını satmaya ikna eder, bu durum Setsuko'yu çok üzer?",
+    "question_en": "What belonging of their mother does the aunt convince Seita to sell for rice, devastating Setsuko?",
+    "options_tr": [
+      "Altın yüzüğünü",
+      "İpek kimonolarını (silk kimonos)",
+      "Dikiş makinesini",
+      "Porselenlerini"
+    ],
+    "options_en": [
+      "Her gold ring",
+      "Her silk kimonos",
+      "Her sewing machine",
+      "Her porcelain"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Teyzesi, pirinç karşılığında annelerinin ipek kimonolarını satmaya ikna eder; bu durum Setsuko'yu çok üzer.",
+    "explanation_en": "The aunt convinces Seita to sell his mother's silk kimonos for rice, which devastates Setsuko.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q19",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita, annesinin ölümünü Setsuko'ya başlangıçta neden söylemez?",
+    "question_en": "What does Seita conceal from 4-year-old Setsuko after the Kobe bombing?",
+    "options_tr": [
+      "Savaşın bittiğini",
+      "Babasının gemisinin battığını",
+      "Annelerinin öldüğünü (conceals their mother's death)",
+      "Evlerinin yandığını"
+    ],
+    "options_en": [
+      "That the war ended",
+      "Their father's ship sank",
+      "Their mother's death",
+      "Their house burned"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Seita küçük kardeşini korumak için annelerinin öldüğünü gizler; Setsuko bunu daha sonra teyzesinden öğrenir.",
+    "explanation_en": "Seita conceals their mother's death from Setsuko; she later reveals their aunt told her.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q20",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Doktor, hastalanan Setsuko'yu muayene ettiğinde neyden muzdarip olduğunu söyler?",
+    "question_en": "What does a doctor diagnose Setsuko as suffering from?",
+    "options_tr": [
+      "Tüberküloz",
+      "Sıtma",
+      "Zatürre",
+      "Yetersiz beslenme (malnutrition)"
+    ],
+    "options_en": [
+      "Tuberculosis",
+      "Malaria",
+      "Pneumonia",
+      "Malnutrition"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Doktor, Setsuko'nun ağır yetersiz beslenmeden (malnutrition) muzdarip olduğunu açıklar.",
+    "explanation_en": "A doctor explains that Setsuko is suffering from malnutrition.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q21",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Renk koordinatörü Michiyo Yasuda, anime tarihinde bir ilk olarak filmdeki çizgi hatlarının (outlines) çoğunda siyah yerine hangi rengi kullanmıştır?",
+    "question_en": "To give the film a softer feel, what color did color coordinator Michiyo Yasuda use for most of the illustration outlines instead of black?",
+    "options_tr": [
+      "Kahverengi (brown)",
+      "Gri",
+      "Koyu mavi",
+      "Kırmızı"
+    ],
+    "options_en": [
+      "Brown",
+      "Gray",
+      "Dark blue",
+      "Red"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Michiyo Yasuda filme daha yumuşak bir his vermek için alışılmış siyah yerine kahverengi dış çizgiler kullanmıştır.",
+    "explanation_en": "Color coordinator Michiyo Yasuda used brown outlines instead of customary black to give the film a softer feel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q22",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Setsuko'yu seslendiren 5 yaşındaki Ayano Shiraishi'nin ses kayıtları animasyonda alışılmışın dışında hangi yöntemle alınmıştır?",
+    "question_en": "What unusual recording method did Takahata use for 5-year-old Ayano Shiraishi's voice acting as Setsuko?",
+    "options_tr": [
+      "Dublaj (animasyondan sonra)",
+      "Ön kayıt (prescoring — animasyon tamamlanmadan önce sesin kaydedilmesi)",
+      "Doğaçlama fısıltı",
+      "Yankı odası"
+    ],
+    "options_en": [
+      "Post-scoring",
+      "Prescoring (recording the voice before the animation is completed)",
+      "Whispered improvisation",
+      "Echo chamber"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Takahata, oyuncunun nefesini ve zamanlamasını animasyona katabilmek için Japonya'da nadir görülen 'prescoring' (ön kayıt) yöntemini kullanmıştır.",
+    "explanation_en": "Takahata recorded her voice using the 'prescoring' method before the animation was completed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q23",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Isao Takahata, filmin başında Seita ve Setsuko'nun öldüğünü izleyiciye hemen göstermesinin sebebini nasıl açıklamıştır?",
+    "question_en": "Why did Isao Takahata reveal at the very beginning of the film that Seita and Setsuko die?",
+    "options_tr": [
+      "Sürprizi bozmak için",
+      "Senaryo hatası nedeniyle",
+      "İzleyicinin acısını hafifletmek ve filmi izlemeye daha hazırlıklı olmasını sağlamak için",
+      "Süre kısaltmak için"
+    ],
+    "options_en": [
+      "To spoil the ending",
+      "Due to a script error",
+      "To lessen the audience's pain by preparing them to watch the film",
+      "To shorten runtime"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Takahata, izleyicinin kalbinin parçalanmasını bir nebze azaltmak için sonu baştan gösterdiğini söylemiştir.",
+    "explanation_en": "Takahata explained he tried to lessen the audience's pain by revealing their fate at the beginning.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q24",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Isao Takahata, Batılı eleştirmenlerin aksine film hakkında şaşırtıcı şekilde neyi reddetmiştir?",
+    "question_en": "Unlike Western critics, what label for Grave of the Fireflies did Isao Takahata repeatedly deny?",
+    "options_tr": [
+      "Bir animasyon filmi olduğunu",
+      "Trajik olduğunu",
+      "Kobe'de geçtiğini",
+      "Savaş karşıtı bir film (anti-war film) olduğunu"
+    ],
+    "options_en": [
+      "That it is an animated film",
+      "That it is tragic",
+      "That it is set in Kobe",
+      "That it is an anti-war film"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Takahata, filmin 'savaş karşıtı bir anime olmadığını'; bunun yerine toplumdan izole olan iki kardeşin trajik yaşamına odaklandığını belirtmiştir.",
+    "explanation_en": "Takahata repeatedly denied that it was an anti-war film, saying it focused on siblings living a failed life due to isolation from society.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q25",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies, Studio Ghibli'nin From Up on Poppy Hill öncesindeki filmleri arasında Kuzey Amerika dağıtım hakları açısından hangi istisnaya sahiptir?",
+    "question_en": "How is Grave of the Fireflies unique among theatrical Studio Ghibli films prior to From Up on Poppy Hill regarding Disney?",
+    "options_tr": [
+      "Disney'in Kuzey Amerika dağıtım haklarına asla sahip olmadığı tek filmdir (haklar Tokuma Shoten yerine Shinchosha'daydı)",
+      "Disney tarafından 3D yapıldı",
+      "Disney'in en çok kazanan filmiydi",
+      "Sadece sinemalarda yasaklandı"
+    ],
+    "options_en": [
+      "It is the only one to which Disney never had North American distribution rights (produced for Shinchosha)",
+      "Disney made it 3D",
+      "Disney's highest-grossing release",
+      "Banned in theaters"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Tokuma Shoten yerine öykünün yayıncısı Shinchosha için yapıldığından Disney Kuzey Amerika haklarına sahip olmamıştır.",
+    "explanation_en": "Disney never had North American distribution rights because it was produced for Shinchosha rather than Tokuma Shoten.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q26",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Takahata, 1945 dönemi sıkışık Japon evlerini ve ölçülü oyunculuğu yansıtmak için ekibine hangi ünlü Japon yönetmenin filmlerini izletmiştir?",
+    "question_en": "Which classic Japanese director's films ('Tokyo Story' and 'Good Morning') did the staff watch for inspiration?",
+    "options_tr": [
+      "Akira Kurosawa",
+      "Yasujirō Ozu",
+      "Kenji Mizoguchi",
+      "Mikio Naruse"
+    ],
+    "options_en": [
+      "Akira Kurosawa",
+      "Yasujirō Ozu",
+      "Kenji Mizoguchi",
+      "Mikio Naruse"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ekip, 1945 dönemi Japon evlerini incelemek için Yasujirō Ozu'nun 'Tokyo Story' ve 'Good Morning' filmlerini izlemiştir.",
+    "explanation_en": "The staff watched Yasujirō Ozu's 'Tokyo Story' and 'Good Morning' for inspiration.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q27",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Japonca başlıkta ('Hotaru no Haka') Takahata neden 'ateşböceği' için normal kanji (蛍) yerine 'ateş damlaları' (火垂る) anlamındaki kanjileri seçmiştir?",
+    "question_en": "Why did Takahata use the kanji meaning 'drops of fire' (火垂る) instead of the usual character for firefly (蛍)?",
+    "options_tr": [
+      "Yazım hatası olduğu için",
+      "Daha kısa olduğu için",
+      "Yanan ahşap evleri ve B-29 bombardıman uçaklarından yağan yangın bombalarını çağrıştırmak için",
+      "Çocuklara öğretmek için"
+    ],
+    "options_en": [
+      "Typo",
+      "It was shorter",
+      "To evoke burning wooden houses and incendiary bombs raining from B-29s",
+      "To teach children"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bu tercih, ateşböceklerinin güzelliği ile şehri yakan yangın bombalarının yıkımı arasındaki paralelliği vurgular.",
+    "explanation_en": "It emphasizes parallels between fireflies and the devastation of incendiary bombs raining from B-29s.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q28",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita ve Setsuko'nun babalarının komutanı olduğu ve 23 Ekim 1944'te Leyte Körfezi Savaşı'nda batırılan ağır kruvazörün adı nedir?",
+    "question_en": "What was the name of the heavy cruiser commanded by the protagonists' father, sunk at the Battle of Leyte Gulf?",
+    "options_tr": [
+      "Yamato",
+      "Akagi",
+      "Musashi",
+      "IJN Maya"
+    ],
+    "options_en": [
+      "Yamato",
+      "Akagi",
+      "Musashi",
+      "IJN Maya"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmde babalarının Leyte Körfezi Savaşı'nda batırılan ağır kruvazör 'Maya'nın kaptanı olduğu belirtilir.",
+    "explanation_en": "In the film, it is stated their father was captain of the heavy cruiser Maya, sunk during the Battle of Leyte Gulf.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q29",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yazar Akiyuki Nosaka, öyküsünün canlı çekim (live-action) uyarlama tekliflerini neden reddetmiş, ancak animasyona ikna olmuştur?",
+    "question_en": "Why did author Akiyuki Nosaka decline live-action offers for his story before approving the animated version?",
+    "options_tr": [
+      "Yanmış çorak toprakları yaratmanın ve günümüz çocuklarının o dönemi inandırıcı oynamasının imkansız olduğunu düşündüğü için",
+      "Bütçe yetmediği için",
+      "Oyuncuları beğenmediği için",
+      "Sadece siyah-beyaz istediği için"
+    ],
+    "options_en": [
+      "He argued it was impossible to recreate the scorched earth and for contemporary children to convincingly play the characters",
+      "Low budget",
+      "Disliked the actors",
+      "Wanted black-and-white only"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Nosaka, çoraklaşmış toprakları ve dönemin çocuklarını gerçek oyuncularla vermenin imkansız olduğunu düşünmüş, animasyon taslaklarını görünce ikna olmuştur.",
+    "explanation_en": "Nosaka argued it was impossible to create the barren, scorched earth or for contemporary children to convincingly play the roles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q30",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies, Rotten Tomatoes'da yüzde kaçlık bir eleştirmen puanına sahiptir?",
+    "question_en": "What rating does Grave of the Fireflies hold on Rotten Tomatoes?",
+    "options_tr": [
+      "%90",
+      "%100",
+      "%95",
+      "%84"
+    ],
+    "options_en": [
+      "90%",
+      "100%",
+      "95%",
+      "84%"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Rotten Tomatoes'da %100 eleştirmen puanına sahip filmler arasındadır.",
+    "explanation_en": "Grave of the Fireflies is on the list of films with a 100% rating on Rotten Tomatoes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q31",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies (1988) filminin yapımcılığını hangi stüdyo ve yapımcı üstlenmiştir?",
+    "question_en": "Which studio produced Grave of the Fireflies (1988) and who was its producer?",
+    "options_tr": [
+      "Toei Animation / Hayao Miyazaki",
+      "Madhouse / Toshio Suzuki",
+      "Studio Ghibli / Toru Hara",
+      "Kyoto Animation / Isao Takahata"
+    ],
+    "options_en": [
+      "Toei Animation / Hayao Miyazaki",
+      "Madhouse / Toshio Suzuki",
+      "Studio Ghibli / Toru Hara",
+      "Kyoto Animation / Isao Takahata"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film Studio Ghibli yapımıdır ve yapımcısı Toru Hara'dır.",
+    "explanation_en": "It was produced by Studio Ghibli, with Toru Hara as producer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q32",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies, Japonya'da hangi dağıtım şirketi tarafından ve hangi tarihte vizyona sokulmuştur?",
+    "question_en": "Which company distributed Grave of the Fireflies in Japan and on what release date?",
+    "options_tr": [
+      "Shochiku / 10 Mayıs 1988",
+      "Kadokawa / 21 Eylül 1988",
+      "Toei / 1 Ağustos 1988",
+      "Toho / 16 Nisan 1988"
+    ],
+    "options_en": [
+      "Shochiku / May 10, 1988",
+      "Kadokawa / September 21, 1988",
+      "Toei / August 1, 1988",
+      "Toho / April 16, 1988"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film Toho dağıtımcılığında 16 Nisan 1988'de Japonya'da vizyona girmiştir.",
+    "explanation_en": "Distributed by Toho, it was released in Japan on 16 April 1988.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q33",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin görüntü yönetmeni kimdir?",
+    "question_en": "Who served as the cinematographer for Grave of the Fireflies?",
+    "options_tr": [
+      "Nobuo Koyama",
+      "Takeshi Seyama",
+      "Michio Mamiya",
+      "Toru Hara"
+    ],
+    "options_en": [
+      "Nobuo Koyama",
+      "Takeshi Seyama",
+      "Michio Mamiya",
+      "Toru Hara"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin görüntü yönetmeni Nobuo Koyama'dır.",
+    "explanation_en": "Nobuo Koyama was the cinematographer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q34",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita ve Setsuko'nun annesi hava saldırısında hayatını kaybettiğinde nereye gömülür/yakılır?",
+    "question_en": "What happens to Seita and Setsuko's mother's remains after she dies in the Kobe bombing?",
+    "options_tr": [
+      "Aile mezarlığına gömülür",
+      "Toplu bir mezarda yakılır ve Seita küllerini küçük ahşap bir kutuda taşır",
+      "Denize bırakılır",
+      "Teyzelerinin evinin bahçesine gömülür"
+    ],
+    "options_en": [
+      "Buried in a family plot",
+      "Cremated in a mass grave, and Seita carries her ashes in a small wooden box",
+      "Scattered at sea",
+      "Buried at the aunt's house"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Anneleri toplu bir mezarda yakılır; Seita küllerin bulunduğu küçük ahşap kutuyu teyzesinin bahçesine saklar.",
+    "explanation_en": "She is cremated in a mass grave outside and Seita carries a small wooden box containing her ashes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q35",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita bombalamadan önce toprağa gömdüğü erzak deposunu çıkardığında teyzesine her şeyi verir; ancak sadece neyi Setsuko için ayırır?",
+    "question_en": "When Seita retrieves his buried supply cache for his aunt, what is the only item he keeps for Setsuko?",
+    "options_tr": [
+      "Bir oyuncak bebek",
+      "Bir şişe süt",
+      "Bir kutu Sakuma Drops (meyveli şeker)",
+      "İpek bir mendil"
+    ],
+    "options_en": [
+      "A doll",
+      "A bottle of milk",
+      "A tin of Sakuma drops",
+      "A silk handkerchief"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Seita erzakların tamamını teyzesine verir, sadece bir kutu Sakuma Drops şekerini Setsuko'ya verir.",
+    "explanation_en": "Seita gives everything to his aunt, except for a tin of Sakuma drops, which he gives to Setsuko.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q36",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Teyzeleri neden Seita'ya karşı giderek daha kırıcı ve öfkeli davranmaya başlar?",
+    "question_en": "Why does the aunt become increasingly resentful of Seita and Setsuko?",
+    "options_tr": [
+      "Kardeşler evden eşya çaldığı için",
+      "Setsuko sürekli hastalandığı için",
+      "Babalarının borcu olduğu için",
+      "Erzaklar azaldığı ve Seita teyzesinin hazırladığı yemeği hak edecek bir iş yapmadığı için"
+    ],
+    "options_en": [
+      "They stole from her",
+      "Setsuko kept getting sick",
+      "Their father owed her money",
+      "As rations dwindle and Seita does nothing to earn the food she prepares for them"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Karneler azaldıkça teyze, Seita'nın çalışıp yiyecek getirmemesinden dolayı çocuklara içerlemeye başlar.",
+    "explanation_en": "As rations dwindle, the aunt becomes resentful as Seita does nothing to earn the food she prepares.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q37",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita ve Setsuko terk edilmiş sığınakta ışık olması için bataklıktan ne yakalayıp sığınağa salarlar?",
+    "question_en": "What do Seita and Setsuko capture from the marshes to light up their abandoned bomb shelter?",
+    "options_tr": [
+      "Ateşböcekleri",
+      "Küçük balıklar",
+      "Kelebekler",
+      "Işıldayan mantarlar"
+    ],
+    "options_en": [
+      "Fireflies",
+      "Small fish",
+      "Butterflies",
+      "Glowing mushrooms"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bataklıktan ateşböcekleri yakalayıp karanlık sığınağı aydınlatmak için içeri salarlar; ertesi sabah ateşböcekleri ölmüştür.",
+    "explanation_en": "They capture fireflies from the marshes and release them into the refuge for light.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q38",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Setsuko ateşböceklerini gömerken ağlayarak Seita'ya anneleri hakkında neyi itiraf eder?",
+    "question_en": "While burying the dead fireflies, what does Setsuko tearfully reveal to Seita?",
+    "options_tr": [
+      "Babalarının geri döndüğünü",
+      "Teyzelerinin ona annelerinin öldüğünü söylediğini",
+      "Şeker kutusunu kaybettiğini",
+      "Eve dönmek istemediğini"
+    ],
+    "options_en": [
+      "That their father returned",
+      "That their aunt told her their mother died",
+      "That she lost the candy tin",
+      "That she didn't want to go home"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Setsuko ateşböceklerini gömerken teyzelerinin kendisine annelerinin öldüğünü söylediğini açıklar.",
+    "explanation_en": "Setsuko buries them and reveals their aunt told her their mother died.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q39",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Pirinçleri tükendiğinde dost canlısı bir çiftçi Seita'ya ne tavsiye eder, ancak Seita bunu neden yapmaz?",
+    "question_en": "When they run out of rice, what does a friendly farmer recommend Seita do, which Seita refuses?",
+    "options_tr": [
+      "Orduya katılmasını",
+      "Başka şehre göç etmesini",
+      "Gururunu yenip teyzesinin evine dönmesini",
+      "Çiftlikte çalışmasını"
+    ],
+    "options_en": [
+      "Join the army",
+      "Move to another city",
+      "Swallow his pride and return to his aunt",
+      "Work on the farm"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Çiftçi teyzesinin yanına dönmesini önerir ama Seita bunu reddedip tarlalardan ürün ve hava saldırılarında evlerden eşya çalmaya başlar.",
+    "explanation_en": "A friendly farmer recommends that Seita swallow his pride and return to his aunt, but he refuses.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q40",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita bir çiftçiden ürün çalarken yakalanıp karakola götürüldüğünde polis memuru ne yapar?",
+    "question_en": "What does the policeman do when a farmer catches Seita stealing crops and brings him to the police station?",
+    "options_tr": [
+      "Onu hapse atar",
+      "Para cezası keser",
+      "Teyzesini çağırır",
+      "Halinden anlayıp sempati duyduğu için onu serbest bırakır"
+    ],
+    "options_en": [
+      "Imprisons him",
+      "Fines him",
+      "Calls his aunt",
+      "The sympathetic policeman lets him go"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Duruma sempati duyan polis memuru Seita'yı serbest bırakır.",
+    "explanation_en": "The sympathetic policeman lets him go.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q41",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita annesinin banka hesabındaki son parayı çekerken ne öğrenip yıkılır?",
+    "question_en": "What devastating news does Seita learn while withdrawing the last of the money from his mother's bank account?",
+    "options_tr": [
+      "Japonya'nın teslim olduğunu ve donanmanın büyük kısmı battığı için babasının büyük ihtimalle öldüğünü",
+      "Bankanın battığını",
+      "Teyzesinin öldüğünü",
+      "Sığınağın yıkıldığını"
+    ],
+    "options_en": [
+      "That Japan has surrendered and his father is most likely dead as most of the naval fleet was sunk",
+      "The bank went bankrupt",
+      "His aunt died",
+      "The shelter collapsed"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Seita, Japonya'nın teslim olduğunu ve deniz filosunun çoğunun battığını öğrenerek babasının da muhtemelen öldüğünü anlar.",
+    "explanation_en": "He is distraught to learn that Japan has surrendered and his father is most likely dead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q42",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita, Setsuko'nun bedenini ve oyuncağını yakarken neyin içinde yakar ve yanında şeker kutusuyla birlikte ne taşır?",
+    "question_en": "What does Seita cremate Setsuko and her doll in, and what else does he carry with the candy tin?",
+    "options_tr": [
+      "Ahşap bir tabut / annesinin kolyesi",
+      "Hasır bir tabut (straw casket) / babasının fotoğrafı",
+      "Bez bir çuval / bir kitap",
+      "Metal bir sandık / bir harita"
+    ],
+    "options_en": [
+      "A wooden coffin / his mother's necklace",
+      "A straw casket / his father's photograph",
+      "A cloth sack / a book",
+      "A metal chest / a map"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Seita, Setsuko'yu ve bebeğini hasır bir tabutta yakar; küllerini koyduğu şeker kutusunun yanında babasının fotoğrafını taşır.",
+    "explanation_en": "Seita cremates Setsuko's body and her doll in a straw casket, carrying her ashes in the candy tin along with his father's photograph.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q43",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda temizlik görevlisinin tarlaya fırlattığı şeker kutusundan neler çıkar?",
+    "question_en": "At the end of the film, what happens when the janitor throws the candy tin into a field?",
+    "options_tr": [
+      "Kutunun içi boş çıkar",
+      "Kutu bir çocuk tarafından bulunur",
+      "Setsuko'nun külleri saçılır, ruhu Seita'nın ruhu ve ateşböcekleri bulutuyla buluşur",
+      "İçinden bir mektup çıkar"
+    ],
+    "options_en": [
+      "The tin is empty",
+      "A child finds the tin",
+      "Setsuko's ashes spread out and her spirit springs forth, joined by Seita's spirit and a cloud of fireflies",
+      "A letter falls out"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Setsuko'nun külleri yayılır, ruhu kutudan çıkarak Seita'nın ruhu ve ateşböcekleri bulutuyla birleşir.",
+    "explanation_en": "Setsuko's ashes spread out, and her spirit springs from the container, joined by Seita's spirit and a cloud of fireflies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q44",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Seita ve Setsuko'nun ruhları hayalet trene bindikten sonra varış noktaları neresi olur?",
+    "question_en": "Where do Seita and Setsuko's spirits arrive after boarding the ghostly train at the end?",
+    "options_tr": [
+      "Eski evlerinin bahçesi",
+      "Teyzelerinin köyü",
+      "Tokyo istasyonu",
+      "Günümüz Kobe şehrine bakan bir tepedeki bank"
+    ],
+    "options_en": [
+      "Their old garden",
+      "Their aunt's village",
+      "Tokyo Station",
+      "A hilltop bench overlooking present-day Kobe, surrounded by fireflies"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sağlıklı ve mutlu görünen ruhları, ateşböcekleriyle çevrili olarak günümüz Kobe'sine bakan bir tepedeki banka ulaşır.",
+    "explanation_en": "Their healthy and content spirits arrive at a hilltop bench overlooking present-day Kobe, surrounded by fireflies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q45",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "My Neighbor Totoro ile birlikte çifte gösterim (double feature) olarak vizyona girmesi Studio Ghibli'yi finansal olarak nasıl etkilemiştir?",
+    "question_en": "How did the double feature release with My Neighbor Totoro affect Studio Ghibli financially?",
+    "options_tr": [
+      "Totoro oyuncak ve peluş satışları şirket için büyük kâr sağlayarak sonraki Ghibli yapımlarını istikrara kavuşturdu",
+      "Stüdyonun kapanmasına yol açtı",
+      "Hiçbir etkisi olmadı",
+      "Film sadece televizyonda yayınlandı"
+    ],
+    "options_en": [
+      "Totoro merchandise sold extremely well, stabilizing subsequent Studio Ghibli productions",
+      "Led to studio closure",
+      "Had no effect",
+      "It only aired on TV"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ateşböceklerinin Mezarı'nın trajik yapısı izleyiciyi zorlasa da Totoro ve Catbus oyuncaklarının yüksek satışı Studio Ghibli'nin sonraki projelerini güvenceye almıştır.",
+    "explanation_en": "Totoro and Catbus merchandise sold extremely well after the film, stabilizing subsequent Studio Ghibli productions.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q46",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies, 1989'da ve 1994'te hangi ödülleri kazanmıştır?",
+    "question_en": "Which awards did Grave of the Fireflies win in 1989 and 1994?",
+    "options_tr": [
+      "Oscar ve Altın Küre",
+      "1989 Blue Ribbon Özel Ödülü ile 1994 Şikago Uluslararası Çocuk Filmleri Festivali Animasyon Jüri ve Çocuk Hakları Ödülleri",
+      "Cannes Altın Palmiye",
+      "Venedik Altın Aslan"
+    ],
+    "options_en": [
+      "Oscar and Golden Globe",
+      "1989 Blue Ribbon Special Award and 1994 Chicago International Children's Film Festival Jury & Rights of the Child Awards",
+      "Cannes Palme d'Or",
+      "Venice Golden Lion"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film 1989 Blue Ribbon Özel Ödülü'nü ve 1994 Şikago Uluslararası Çocuk Filmleri Festivali'nde iki ödülü kazanmıştır.",
+    "explanation_en": "It won the 1989 Blue Ribbon Special Award and two awards at the 1994 Chicago International Children's Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q47",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Japonya'da II. Dünya Savaşı'nın bitişinin 60. yılı anısına 2005'te yayınlanan canlı çekim (live-action) TV dramasında teyzeyi kim canlandırmıştır?",
+    "question_en": "In the 2005 Japanese live-action TV drama of Grave of the Fireflies, who starred as the aunt?",
+    "options_tr": [
+      "Keiko Matsuzaka",
+      "Seiko Matsuda",
+      "Nanako Matsushima",
+      "Rina Hatakeyama"
+    ],
+    "options_en": [
+      "Keiko Matsuzaka",
+      "Seiko Matsuda",
+      "Nanako Matsushima",
+      "Rina Hatakeyama"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1 Kasım 2005'te NTV'de yayınlanan televizyon filminde teyzeyi Nanako Matsushima oynamıştır.",
+    "explanation_en": "The 2005 NTV live-action drama starred Nanako Matsushima as the aunt.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q48",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5 Temmuz 2008'de vizyona giren ikinci Japon canlı çekim (live-action) uyarlamasında Seita ve Setsuko'yu kimler canlandırmıştır?",
+    "question_en": "Who played Seita and Setsuko in the 2008 live-action version of Grave of the Fireflies?",
+    "options_tr": [
+      "Keiko Matsuzaka ve Seiko Matsuda",
+      "Tsutomu Tatsumi ve Ayano Shiraishi",
+      "Mao Inoue ve Nanako Matsushima",
+      "Reo Yoshitake ve Rina Hatakeyama"
+    ],
+    "options_en": [
+      "Keiko Matsuzaka and Seiko Matsuda",
+      "Tsutomu Tatsumi and Ayano Shiraishi",
+      "Mao Inoue and Nanako Matsushima",
+      "Reo Yoshitake and Rina Hatakeyama"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "2008 canlı çekim filminde Seita'yı Reo Yoshitake, Setsuko'yu Rina Hatakeyama canlandırmıştır.",
+    "explanation_en": "The 2008 live-action film featured Reo Yoshitake as Seita and Rina Hatakeyama as Setsuko.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q49",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Grave of the Fireflies filminin Japonya ve yurt dışı gişe hasılatı yaklaşık ne kadardır?",
+    "question_en": "What was the approximate box office gross of Grave of the Fireflies in Japan and overseas?",
+    "options_tr": [
+      "Japonya'da 1.7 milyar yen, yurt dışında 4.7 milyon dolar",
+      "Japonya'da 10 milyar yen, yurt dışında 50 milyon dolar",
+      "Japonya'da 200 milyon yen",
+      "Sadece festival gösterimi yapılmıştır"
+    ],
+    "options_en": [
+      "¥1.7 billion in Japan, $4.7 million overseas",
+      "¥10 billion in Japan, $50 million overseas",
+      "¥200 million in Japan",
+      "Only shown at festivals"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film Japonya'da 1.7 milyar yen, yurt dışında ise 4.7 milyon dolar hasılat elde etmiştir.",
+    "explanation_en": "Its box office was ¥1.7 billion in Japan and $4.7 million overseas.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_043_q50",
+    "showId": "movie_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Setsuko hastalanınca doktorun koyduğu teşhis nedir?",
+    "question_en": "When Setsuko falls ill, what does the doctor explain she is suffering from?",
+    "options_tr": [
+      "Zatürre",
+      "Yetersiz beslenme (malnutrition)",
+      "Tifo",
+      "Verem"
+    ],
+    "options_en": [
+      "Pneumonia",
+      "Malnutrition",
+      "Typhoid",
+      "Tuberculosis"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Doktor, Setsuko'nun yetersiz beslenmeden (malnutrition) muzdarip olduğunu açıklar.",
+    "explanation_en": "A doctor explains she is suffering from malnutrition.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

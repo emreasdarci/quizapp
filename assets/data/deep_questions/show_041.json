@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_041_q01",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dexter Morgan, Miami Metro Polis Departmanı'nda hangi adli tıp uzmanlığı görevini yürütür?",
+    "question_en": "What forensic specialty does Dexter Morgan perform at the Miami Metro Police Department?",
+    "options_tr": [
+      "Kan sıçrama/leke deseni analizi (Blood spatter analyst)",
+      "Balistik inceleme",
+      "Parmak izi taraması",
+      "Adli muhasebe"
+    ],
+    "options_en": [
+      "Bloodstain pattern analysis (blood spatter analyst)",
+      "Ballistics",
+      "Fingerprint analysis",
+      "Forensic accounting"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dexter gündüzleri Miami Metro için kan lekelerini analiz eder, geceleri ise adaletten kaçan katilleri avlar.",
+    "explanation_en": "By day, Dexter is a blood spatter analyst for Miami Metro; by night, he is a vigilante serial killer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q02",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dexter'ın içindeki öldürme dürtüsüne ve karanlık sese verdiği ad nedir?",
+    "question_en": "What name does Dexter Morgan give to his inner homicidal urge?",
+    "options_tr": [
+      "Kanlı Gölge",
+      "Karanlık Yolcu (Dark Passenger)",
+      "Gece Avcısı",
+      "İçteki Şeytan"
+    ],
+    "options_en": [
+      "The Blood Shadow",
+      "The Dark Passenger",
+      "The Night Hunter",
+      "The Inner Demon"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dexter öldürme dürtüsüne karşı koyamadığında 'Karanlık Yolcu'nun direksiyona geçmesine izin verdiğini' söyler.",
+    "explanation_en": "Dexter refers to his urge to kill as his 'Dark Passenger,' letting it 'do the driving' when he hunts.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q03",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dexter'a çocukken yalnızca diğer katilleri öldürmesi ve asla yakalanmaması gerektiğini öğreten 'Harry'nin Yasası'nı (Code of Harry) kim kurmuştur?",
+    "question_en": "Who taught young Dexter 'The Code'—the two-rule system of only killing proven murderers and never getting caught?",
+    "options_tr": [
+      "Yüzbaşı María LaGuerta",
+      "Kız kardeşi Debra Morgan",
+      "Üvey babası polis memuru Harry Morgan",
+      "Dedektif James Doakes"
+    ],
+    "options_en": [
+      "Lt. María LaGuerta",
+      "His sister Debra Morgan",
+      "His adoptive father, Miami cop Harry Morgan",
+      "Sgt. James Doakes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "James Remar'ın canlandırdığı Harry Morgan, Dexter'ın dürtülerini 'Harry'nin Yasası' ile kontrol altına almaya çalışır.",
+    "explanation_en": "Adoptive father Harry Morgan channeled Dexter's urges into the Code of Harry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q04",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "2. sezonda Dexter'dan sürekli şüphelenen Çavuş James Doakes'un konteynerde onu suçüstü yakaladığında söylediği ve internet meme'ine dönüşen repliği nedir?",
+    "question_en": "In Season 2, what famous two-word catchphrase does Sgt. James Doakes utter when he catches Dexter off guard at the shipping yard?",
+    "options_tr": [
+      "'Hello, Dexter!'",
+      "'Gotcha, Morgan!'",
+      "'Freeze, killer!'",
+      "'Surprise, motherfucker!'"
+    ],
+    "options_en": [
+      "'Hello, Dexter!'",
+      "'Gotcha, Morgan!'",
+      "'Freeze, killer!'",
+      "'Surprise, motherfucker!'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Erik King'in canlandırdığı James Doakes'un 'Surprise, motherfucker!' repliği dizinin en ikonik anlarından biridir.",
+    "explanation_en": "Erik King's Sgt. Doakes delivers the legendary 'Surprise, motherfucker!' when cornering Dexter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q05",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dexter'ın ilk bölümünün neredeyse her cümlesini başlatan ve kurbanını yakaladığında söylediği klasik iç ses cümlesi nedir?",
+    "question_en": "What iconic opening line does Dexter's inner monologue deliver at the very start of the pilot episode?",
+    "options_tr": [
+      "'Bu gece o gece.' ('Tonight's the night.')",
+      "'Kan asla yalan söylemez.'",
+      "'Miami sıcak bir şehir.'",
+      "'Her şey Harry ile başladı.'"
+    ],
+    "options_en": [
+      "'Tonight's the night.'",
+      "'Blood never lies.'",
+      "'Miami is a hot city.'",
+      "'It all started with Harry.'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dexter pilot bölümün açılışında 'Tonight's the night. And it's going to happen again and again' diyerek izleyiciye seslenir.",
+    "explanation_en": "Dexter opens the pilot with, 'Tonight's the night. And it's going to happen again and again.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q06",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dexter'ın öldürdüğü kurbanlarından hatıra (trophy) olarak aldığı ve ahşap bir kutuda klima arkasında sakladığı şey nedir?",
+    "question_en": "What trophy does Dexter collect from each of his victims and hide inside a wooden box behind his air conditioner?",
+    "options_tr": [
+      "Kurbanların saatleri",
+      "İki cam lam arasına sıkıştırılmış bir damla kan örneği",
+      "Kurbanların sürücü ehliyetleri",
+      "Bir tutam saç"
+    ],
+    "options_en": [
+      "Their wristwatches",
+      "A drop of blood pressed between two glass microscope slides",
+      "Their driver's licenses",
+      "A lock of hair"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dexter her kurbanından bir damla kan alıp mikroskop lamına koyar ve klimasının arkasındaki kutuda saklar.",
+    "explanation_en": "Dexter preserves a single drop of each victim's blood on a glass slide inside a wooden box.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q07",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı kan damlalı cam mikroskop lamları ve ahşap kutu, Dexter'ın hangi gizli ritüelini simgeler?",
+    "question_en": "Which secret ritual of Dexter Morgan's does this wooden box of glass blood slides represent?",
+    "options_tr": [
+      "Rita'ya aldığı düğün hediyesi",
+      "Adli tıp laboratuvarındaki sabah testleri",
+      "Kurbanlarından aldığı kan hatıralarını klimasının arkasında saklaması",
+      "Ice Truck Killer'ın imzası"
+    ],
+    "options_en": [
+      "A wedding gift for Rita",
+      "Morning lab tests at Miami Metro",
+      "Collecting a blood slide trophy from every victim and hiding it behind his AC unit",
+      "The Ice Truck Killer's signature"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "2. sezonda Doakes, Dexter'ın dairesindeki klimanın arkasında bu kan lamı kutusunu bularak gerçeğe ulaşır.",
+    "explanation_en": "Doakes eventually discovers this wooden box of blood slides hidden behind Dexter's air conditioner.",
+    "imageAsset": "assets/images/questions/show_041_q07.png",
+    "visualPrompt_en": "Small dark wooden box holding neatly lined glass microscope slides each marked with a single red blood drop, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q08",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki tamamen şeffaf naylonla kaplanmış oda ve metal masa, Dexter'ın kurbanlarıyla yüzleştiği mekanın dizideki adı nedir?",
+    "question_en": "What does Dexter call the plastic-wrapped execution space illustrated here?",
+    "options_tr": [
+      "Kan Laboratuvarı",
+      "Karanlık Oda (Dark Room)",
+      "Soğuk Depo (Cold Storage)",
+      "Ölüm Odası (Kill Room)"
+    ],
+    "options_en": [
+      "Blood Lab",
+      "Dark Room",
+      "Cold Storage",
+      "Kill Room"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dexter kurbanının fotoğraflarını duvarlara asıp odayı naylonla kapladığı bu mekana 'Kill Room' adını verir.",
+    "explanation_en": "Dexter meticulously lines his execution spaces with plastic sheeting, calling each one a 'kill room.'",
+    "imageAsset": "assets/images/questions/show_041_q08.png",
+    "visualPrompt_en": "Room completely wrapped in clear plastic sheeting with a metal table, rolls of duct tape, and a small toolkit, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q09",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Dexter'ın her bölümün açılış jeneriğinde kahvaltısını hazırlarken (yumurta, jambon, kan portakalı suyu, kahve) duyulan sesleri temsil eder; bu jeneriğin arkasındaki besteci kimdir?",
+    "question_en": "Who composed the quirky, Latin-tinged opening title theme played over Dexter's morning routine of eggs, ham, and blood orange juice?",
+    "options_tr": [
+      "Rolfe Kent",
+      "Daniel Licht",
+      "Michael Giacchino",
+      "Ramin Djawadi"
+    ],
+    "options_en": [
+      "Rolfe Kent",
+      "Daniel Licht",
+      "Michael Giacchino",
+      "Ramin Djawadi"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Açılış tema müziğini Rolfe Kent bestelemiş, bölüm içi müzikleri ise Daniel Licht yapmıştır.",
+    "explanation_en": "Rolfe Kent composed the 'Dexter Main Title,' while Daniel Licht composed the series score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_041_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated sizzling ham in a pan, crisp knife slice through a blood orange, and coffee pour."
+  },
+  {
+    "id": "show_041_q10",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 4. sezon finalinde Dexter'ın eşi Rita'nın ölümünü öğrendiği anı ve evdeki telesekreteri simgeler; 4. sezonun ana kötüsü 'Trinity Killer'ı kim canlandırmıştır?",
+    "question_en": "Who won a Golden Globe and Emmy for playing Season 4's 'Trinity Killer' Arthur Mitchell, responsible for the devastating finale twist?",
+    "options_tr": [
+      "Jimmy Smits",
+      "John Lithgow",
+      "Keith Carradine",
+      "Colin Hanks"
+    ],
+    "options_en": [
+      "Jimmy Smits",
+      "John Lithgow",
+      "Keith Carradine",
+      "Colin Hanks"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "John Lithgow, dışarıdan örnek bir aile babası görünüp aslında dörtlü cinayet döngüsü işleyen Arthur Mitchell rolüyle övgü toplamıştır.",
+    "explanation_en": "John Lithgow portrayed Arthur Mitchell, the Trinity Killer, earning Golden Globe and Emmy wins.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_041_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated home answering machine beep followed by a baby crying softly in a quiet bathroom."
+  },
+  {
+    "id": "show_041_q11",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonda cesetleri kansız bırakarak parçalara ayıran ve Dexter ile kişisel bir kedi-fare oyunu oynayan 'Ice Truck Killer' gerçekte kim çıkar?",
+    "question_en": "In Season 1, who is revealed to be the 'Ice Truck Killer' who leaves bloodless body parts for Dexter to find?",
+    "options_tr": [
+      "Savcı Miguel Prado",
+      "Dedektif Angel Batista",
+      "Dexter'ın öz ağabeyi Brian Moser (Rudy Cooper)",
+      "Adli tıpçı Vince Masuka"
+    ],
+    "options_en": [
+      "ADA Miguel Prado",
+      "Det. Angel Batista",
+      "Dexter's biological brother Brian Moser (Rudy Cooper)",
+      "Forensics tech Vince Masuka"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Brian Moser, Debra ile nişanlanıp Dexter'a geçmişini hatırlatmaya çalışır; finalde Dexter kız kardeşi Debra'yı korumak için öz abisini öldürür.",
+    "explanation_en": "Brian Moser, posing as Rudy Cooper, turns out to be Dexter's biological brother who remembers their mother's murder.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q12",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda okyanus dibinde bulunan ceset poşetleri nedeniyle Miami Metro polisinin kendi içindeki seri katile verdiği lakap nedir?",
+    "question_en": "In Season 2, when Dexter's underwater dumping ground is discovered by divers, what media nickname is given to the killer?",
+    "options_tr": [
+      "Üçlü Katil",
+      "Buz Kamyonu Katili",
+      "Kıyamet Katili",
+      "Körfez Limanı Kasabı (The Bay Harbor Butcher)"
+    ],
+    "options_en": [
+      "The Trinity Killer",
+      "The Ice Truck Killer",
+      "The Doomsday Killer",
+      "The Bay Harbor Butcher"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Doakes'un suçu üstlenip patlamada ölmesiyle Miami Metro, 'Bay Harbor Butcher' dosyasını Doakes'un üzerine yıkarak kapatır.",
+    "explanation_en": "The press dubs him 'The Bay Harbor Butcher,' and Doakes is ultimately framed for the killings.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q13",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "4. sezonda Trinity Killer (Arthur Mitchell) elinde baltayla Miami Metro karakoluna girip Dexter'la yüz yüze geldiğinde ona hangi 3 kelimelik selamı verir?",
+    "question_en": "In Season 4, when Arthur Mitchell walks right into Miami Metro Homicide and confronts Dexter at his desk, what three-word greeting does he use?",
+    "options_tr": [
+      "'Merhaba, Dexter Morgan.' ('Hello, Dexter Morgan.')",
+      "'Seni buldum, katil.'",
+      "'Sıra sende, evlat.'",
+      "'Güzel bir gün.'"
+    ],
+    "options_en": [
+      "'Hello, Dexter Morgan.'",
+      "'I found you, killer.'",
+      "'You're next, son.'",
+      "'Lovely day today.'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Arthur Mitchell'ın 'Hello, Dexter Morgan' repliği sezonun en gerilimli final öncesi sahnesidir.",
+    "explanation_en": "Arthur Mitchell walks up to Dexter's desk with his visitor badge and chillingly says, 'Hello, Dexter Morgan.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q14",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dexter'ın kurbanlarını atmak için kullandığı teknesinin adı nedir?",
+    "question_en": "What is the name of Dexter Morgan's boat, which he uses to dump his victims into the Gulf Stream?",
+    "options_tr": [
+      "Dark Passenger",
+      "Slice of Life",
+      "Miami Breeze",
+      "Code of Harry"
+    ],
+    "options_en": [
+      "Dark Passenger",
+      "Slice of Life",
+      "Miami Breeze",
+      "Code of Harry"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dexter'ın kara mizah içeren tekne adı 'Slice of Life'tır.",
+    "explanation_en": "Dexter's boat is fittingly named 'Slice of Life.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q15",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dexter'ın ağzından sık sık duyduğumuz 'İnsanlar başka biriyle bağ kurmayı ne kadar kolay gösteriyor, sanki kimse onlara bunun dünyanın en zor şeyi olduğunu söylememiş gibi' sözü, onun hangi yönünü vurgular?",
+    "question_en": "What recurring struggle of Dexter's is captured by his quote: 'They make it look so easy, connecting with another human being, it's like no one told them it's the hardest thing in the world'?",
+    "options_tr": [
+      "Polislik sınavını geçememesi",
+      "Araba kullanamaması",
+      "Gerçek insan duyguları ve empati kurmakta zorlanması",
+      "Yüzme bilmemesi"
+    ],
+    "options_en": [
+      "Failing the police exam",
+      "His inability to drive",
+      "His struggle to form genuine human connections and emotions",
+      "Not knowing how to swim"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dexter ilk sezonlarda Rita ile sadece 'normal görünmek' için çıkar ama zamanla ona ve çocuklara gerçekten bağlanır.",
+    "explanation_en": "Dexter initially views Rita as a normal cover, gradually realizing how difficult real human connection is for him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q16",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonda Dexter ile dost olup 'Harry'nin Yasası'nı öğrenen ancak sonra kuralları çiğneyip masum avukat Ellen Wolf'u öldüren savcı kimdir?",
+    "question_en": "In Season 3, which Assistant District Attorney befriends Dexter, learns the Code, and then breaks it by murdering defense attorney Ellen Wolf?",
+    "options_tr": [
+      "Stan Liddy",
+      "Frank Lundy",
+      "Joey Quinn",
+      "Miguel Prado"
+    ],
+    "options_en": [
+      "Stan Liddy",
+      "Frank Lundy",
+      "Joey Quinn",
+      "Miguel Prado"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jimmy Smits'in canlandırdığı Miguel Prado, Dexter'ı manipüle ettiğini düşününce Dexter onu kurban masasına yatırır.",
+    "explanation_en": "Played by Jimmy Smits, ADA Miguel Prado abuses Dexter's trust and breaks the Code, forcing Dexter to kill him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q17",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dizinin her bölümünde Dexter'ın cesetleri bıraktığı Miami okyanus akıntısının adı nedir?",
+    "question_en": "In which Atlantic Ocean current off Miami does Dexter dump his weighted garbage bags so they will never wash ashore?",
+    "options_tr": [
+      "Gulf Stream",
+      "Kuroshio Akıntısı",
+      "Humboldt Akıntısı",
+      "Labrador Akıntısı"
+    ],
+    "options_en": [
+      "The Gulf Stream",
+      "The Kuroshio Current",
+      "The Humboldt Current",
+      "The Labrador Current"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dexter 1. sezonda çöp torbalarını Gulf Stream akıntısına bırakır; 2. sezonda dalgıçlar mezarlığı bulunca akıntının dışına açılır.",
+    "explanation_en": "Dexter relies on the Gulf Stream to carry his weighted bags out to sea.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q18",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki donmuş oyuncak bebek ve rengarenk boyanmış tırnaklar, 1. sezondaki hangi seri katilin Dexter'a bıraktığı gizemli ipucunu simgeler?",
+    "question_en": "Which Season 1 serial killer leaves this dismembered doll with brightly painted fingernails as a personal message for Dexter?",
+    "options_tr": [
+      "Trinity Killer",
+      "Ice Truck Killer (Brian Moser)",
+      "Doomsday Killer",
+      "Brain Surgeon"
+    ],
+    "options_en": [
+      "The Trinity Killer",
+      "The Ice Truck Killer (Brian Moser)",
+      "The Doomsday Killer",
+      "The Brain Surgeon"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Boyalı tırnaklar, Dexter ve Brian'ın annesi Laura Moser'ın tırnaklarına yapılan çocukluk göndermesidir.",
+    "explanation_en": "The painted fingernails on the Barbie doll trigger Dexter's repressed memories of his mother Laura.",
+    "imageAsset": "assets/images/questions/show_041_q18.png",
+    "visualPrompt_en": "Disassembled plastic doll head and hand with each fingernail painted a different bright color resting on ice cubes, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q19",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki büyük mavi çöp kutusu ve testere izi, Dexter'ın 3 yaşında annesi Laura Moser'ın öldürülüşüne tanık olduğu hangi travmatik mekanı simgeler?",
+    "question_en": "Which traumatic childhood location where 3-year-old Dexter witnessed his mother Laura's murder does this shipping container interior represent?",
+    "options_tr": [
+      "Bir okul otobüsü",
+      "Bir hastane bodrumu",
+      "Bir yük gemisi / liman nakliye konteyneri (Shipping container)",
+      "Bir motel odası"
+    ],
+    "options_en": [
+      "A school bus",
+      "A hospital basement",
+      "A cargo shipping container at the docks",
+      "A motel room"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dexter üç yaşındayken ağabeyi Brian ile birlikte annesinin motorlu testereyle öldürülmesinin ardından iki gün bu kan gölü konteynerde kalmıştır.",
+    "explanation_en": "Dexter and Brian sat in a pool of their mother's blood inside a shipping container for days before Harry rescued Dexter.",
+    "imageAsset": "assets/images/questions/show_041_q19.png",
+    "visualPrompt_en": "Dark rusted steel shipping container interior with a single bare overhead bulb and a red chainsaw silhouette in shadow, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q20",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küvet ve yere düşmüş pembe banyo halısı, 4. sezon finalinde Dexter'ın eve döndüğünde karşılaştığı hangi şoke edici sahneyi simgeler?",
+    "question_en": "Which shocking Season 4 finale discovery does this white porcelain bathtub with a faint red overflow symbolize?",
+    "options_tr": [
+      "Lumen'in kaçması",
+      "Debra'nın yaralanması",
+      "Laguerta'nın tutuklanması",
+      "Rita'nın Trinity Killer tarafından küvette öldürülmesi ve bebek Harrison'ın yerde ağlaması"
+    ],
+    "options_en": [
+      "Lumen escaping",
+      "Debra being injured",
+      "LaGuerta being arrested",
+      "Finding Rita murdered in the bathtub by the Trinity Killer while baby Harrison cries on the floor"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Harrison'ın annesinin kanı içinde oturması, Dexter'ın 3 yaşındayken yaşadığı kendi travmasının birebir tekrarıdır.",
+    "explanation_en": "Dexter finds Rita dead in the tub and baby Harrison sitting in her blood, echoing Dexter's own origin.",
+    "imageAsset": "assets/images/questions/show_041_q20.png",
+    "visualPrompt_en": "White porcelain bathroom tub rim beside a small baby bottle and a single red droplet on white tile floor, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q21",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 6. sezon finalinde Debra Morgan'ın kilisede el feneriyle neye tanık olmasıyla tüm dizinin gidişatını değiştirdiğini simgeler?",
+    "question_en": "In the Season 6 finale, what shocking act does Debra Morgan witness inside the abandoned church?",
+    "options_tr": [
+      "Dexter'ın Travis Marshall'ı (Doomsday Killer) bıçaklayarak öldürmesi",
+      "Dexter'ın kendi babasını görmesi",
+      "Masuka'nın kanıt çalması",
+      "Quinn'in rüşvet alması"
+    ],
+    "options_en": [
+      "Dexter plunging a knife into Travis Marshall (the Doomsday Killer)",
+      "Dexter meeting his real father",
+      "Masuka stealing evidence",
+      "Quinn taking a bribe"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Debra'nın kilisede Dexter'ı 'Oh God' diyerek suçüstü görmesi 7. ve 8. sezonların tüm psikolojik temelini oluşturur.",
+    "explanation_en": "Debra walks into the church right as Dexter kills Travis Marshall, shattering her view of her brother.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_041_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated creaking heavy church door opening into tense, echoing silence."
+  },
+  {
+    "id": "show_041_q22",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezondan 8. sezona kadar her bölümün karanlık anlarında duyulan Daniel Licht imzalı 'Blood Theme' parçasını simgeler; Dexter bu müzik eşliğinde genellikle ne yapar?",
+    "question_en": "Daniel Licht's 'Blood Theme' plays throughout Dexter's darkest rituals; what activity does it most famously accompany?",
+    "options_tr": [
+      "Miami Metro ofis partisi",
+      "Dexter'ın gece teknesiyle açılıp kurbanlarının poşetlerini suya bırakması veya kan lamlarını incelemesi",
+      "Rita ile düğün dansı",
+      "Angel Batista'nın restoran açılışı"
+    ],
+    "options_en": [
+      "A Miami Metro office party",
+      "Dexter dumping weighted bags into the ocean or examining his blood slides at night",
+      "His wedding dance with Rita",
+      "Angel Batista opening a restaurant"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Daniel Licht'in minimalist ve gerilimli 'Blood Theme' bestesi dizinin en tanınan müzik motifidir.",
+    "explanation_en": "Daniel Licht's 'Blood Theme' underscores Dexter's nocturnal rituals and closing credits.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_041_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated eerie minimalist marimba, cello pluck, and soft glass chime."
+  },
+  {
+    "id": "show_041_q23",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Miami Metro'nun küfürbaz ama sadık dedektifi Debra Morgan'ın, şaşkınlık veya öfke anlarında sürekli kullandığı en meşhur uydurma/karma küfür kalıbı nedir?",
+    "question_en": "What absurd, creative profanity habit is Debra Morgan (Jennifer Carpenter) famous for throughout the series?",
+    "options_tr": [
+      "Hiç küfür etmemesi",
+      "Sadece Latince küfürler",
+      "'Christ on a cracker!' / 'Holy Frankenfuck!' gibi yaratıcı küfür kombinasyonları",
+      "Sadece İspanyolca konuşması"
+    ],
+    "options_en": [
+      "Never swearing at all",
+      "Only Latin curses",
+      "Inventive compound profanities like 'Christ on a cracker!' and 'Holy Frankenfuck!'",
+      "Only speaking Spanish"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hayran forumlarında Debra'nın en sevilen yönlerinden biri her kriz anında türettiği benzersiz küfür kalıplarıdır.",
+    "explanation_en": "Debra's inventive swear combinations are a beloved running hallmark among Dexter fans.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q24",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda Dexter, kendi katil yanını gizlemek için katıldığı uyuşturucu bağımlıları (NA) destek grubunda ayağa kalkıp kendini nasıl tanıtır?",
+    "question_en": "In Season 2, when Dexter attends a Narcotics Anonymous meeting as a cover, how does he introduce himself?",
+    "options_tr": [
+      "'Ben Harry'nin oğluyum.'",
+      "'Ben Dexter, katilim.'",
+      "'Ben Dexter, adli tıp uzmanıyım.'",
+      "'Ben Dexter ve ne olduğumdan emin değilim.' ('I'm Dexter, and I'm not sure what I am.')"
+    ],
+    "options_en": [
+      "'I'm Harry's son.'",
+      "'I'm Dexter, I'm a killer.'",
+      "'I'm Dexter, a blood analyst.'",
+      "'I'm Dexter, and I'm not sure what I am.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dexter bu toplantıda ilk kez 'Karanlık Yolcu'sunu (Dark Passenger) dışarıdan birine isimlendirir—herkes onu uyuşturucu bağımlısı sanır.",
+    "explanation_en": "Dexter admits he isn't sure what he is and talks about his Dark Passenger while the group assumes he means drugs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q25",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonda İngiliz sanatçı Lila West'in (Jaime Murray) Dexter'a olan saplantısı yüzünden Rita'nın çocuklarını ve Dexter'ı kaçırıp ateş açtığı yerde Dexter ona nasıl veda eder?",
+    "question_en": "In Season 2, how does Dexter finally deal with his obsessive British ex-lover Lila West?",
+    "options_tr": [
+      "Paris'e kaçan Lila'yı oradaki dairesinde yakalayıp kalbinden bıçaklar",
+      "Polise teslim eder",
+      "Doakes'a bırakır",
+      "Miami'de hapse attırır"
+    ],
+    "options_en": [
+      "He tracks her down in Paris and fatally stabs her in the heart",
+      "He turns her in to police",
+      "He leaves her with Doakes",
+      "He jails her in Miami"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lila, Doakes'u öldürüp Dexter'ı koruduğunu sansa da Dexter 'Masumları öldürmeme' kuralı gereği onu Paris'te öldürür.",
+    "explanation_en": "After Lila kills Doakes and threatens Rita's kids, Dexter tracks her to Paris and kills her.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q26",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. sezonda Dexter, travmatik bir çeteden kurtardığı Lumen Pierce'ı (Julia Stiles) intikamında destekledikten sonra sezon sonunda neden ayrı düşerler?",
+    "question_en": "In Season 5, after Dexter helps survivor Lumen Pierce take revenge on Jordan Chase's gang, why does she leave him in the finale?",
+    "options_tr": [
+      "Miami Metro tarafından tutuklanır",
+      "İntikamı tamamlanınca içindeki 'karanlık' kaybolur; Dexter'ın karanlığının ise kalıcı olduğunu anlar",
+      "Rita'nın ailesi onu kovar",
+      "İngiltere'ye taşınır"
+    ],
+    "options_en": [
+      "She is arrested by Miami Metro",
+      "Once her vengeance is complete, her darkness vanishes—whereas Dexter's Dark Passenger will never leave",
+      "Rita's family kicks her out",
+      "She moves to England"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lumen 'Benim karanlığım gitti, ama senin karanlığın hiç gitmeyecek' diyerek Dexter'a veda eder.",
+    "explanation_en": "Lumen realizes her need for revenge is over, telling Dexter she can't stay with someone whose darkness is permanent.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q27",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "7. sezonda Dexter'ın gizemli katil Hannah McKay ile yakınlaştığı masada, Hannah ona zehirli bitkilerle ilgili ne söyler?",
+    "question_en": "In Season 7, which actress plays poisoner Hannah McKay, who becomes Dexter's love interest despite knowing his secret?",
+    "options_tr": [
+      "Jaime Murray",
+      "Julia Stiles",
+      "Yvonne Strahovski",
+      "Charlotte Rampling"
+    ],
+    "options_en": [
+      "Jaime Murray",
+      "Julia Stiles",
+      "Yvonne Strahovski",
+      "Charlotte Rampling"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yvonne Strahovski'nin oynadığı Hannah McKay, zehirli kurtboğan (aconite) çiçeğiyle kurbanlarını öldürür ve Dexter'ın gerçek doğasını kabul eden tek sevgilisi olur.",
+    "explanation_en": "Yvonne Strahovski played Hannah McKay, the poisoner who accepts both sides of Dexter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q28",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "8. sezonda Harry Morgan ile birlikte 'Harry'nin Yasası'nı gerçekte tasarlayan nöropsikiyatrist karakter kimdir?",
+    "question_en": "In Season 8, who is the neuropsychiatrist revealed to have helped Harry Morgan design 'The Code' for young Dexter?",
+    "options_tr": [
+      "Dr. James Gellar",
+      "Dr. Rudy Cooper",
+      "Dr. Frank Lundy",
+      "Dr. Evelyn Vogel (Charlotte Rampling)"
+    ],
+    "options_en": [
+      "Dr. James Gellar",
+      "Dr. Rudy Cooper",
+      "Dr. Frank Lundy",
+      "Dr. Evelyn Vogel (Charlotte Rampling)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Charlotte Rampling'in canlandırdığı Dr. Vogel, Dexter'ı 'mükemmel psikopat' vakası olarak görür.",
+    "explanation_en": "Charlotte Rampling plays Dr. Evelyn Vogel, who co-created the Code with Harry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q29",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dört parçalı döngü (küvet, anne, atlayış, sopa) Arthur Mitchell'ın 4. sezonda her şehirde tekrarladığı hangi seri katil imzasını temsil eder?",
+    "question_en": "What four-part ritual pattern earns Arthur Mitchell his nickname 'The Trinity Killer' in Season 4?",
+    "options_tr": [
+      "Her döngüde sırayla bir genç kadını küvette, iki çocuklu anneyi atlayarak, iki çocuklu babayı sopayla—ve sonradan eklenen küçük bir çocuğu—öldürmesi",
+      "Her cinayeti üç bıçak darbesiyle işlemesi",
+      "Üç farklı şehirde aynı gün saldırması",
+      "Üç polis memurunu hedef alması"
+    ],
+    "options_en": [
+      "A cycle of drowning a young woman in a tub, forcing a mother to jump, bludgeoning a father (plus a kidnapped boy)",
+      "Stabbing every victim three times",
+      "Attacking three cities on the same day",
+      "Targeting three police officers"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "FBI ajanı Frank Lundy, aslında her döngünün başında kaçırılan küçük bir çocuğun da bulunduğunu fark eder.",
+    "explanation_en": "Special Agent Lundy uncovers Arthur Mitchell's ritualistic pattern across decades.",
+    "imageAsset": "assets/images/questions/show_041_q29.png",
+    "visualPrompt_en": "Four small minimalist forensic icons arranged in a square—a bathtub, a high ledge, a wooden hammer, and a toy—on dark evidence paper, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q30",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kalın kışlık oduncu gömleği ve dev tomruk kamyonu, 8. sezonun tartışmalı finalinde Dexter'ın sahte ölümünün ardından nerede saklandığını simgeler?",
+    "question_en": "In the controversial Season 8 series finale, what unexpected new life does this lumberjack flannel and logging truck symbolize for Dexter?",
+    "options_tr": [
+      "Alaska'da polis şefi olması",
+      "Kasırgada öldü süsü verip Oregon'da izole bir oduncu (lumberjack) olarak yaşamaya başlaması",
+      "Arjantin'de Hannah ile kafe açması",
+      "Miami'de hapishaneye girmesi"
+    ],
+    "options_en": [
+      "Becoming a police chief in Alaska",
+      "Faking his death in a hurricane and living in isolation as a lumberjack in Oregon",
+      "Opening a cafe in Argentina with Hannah",
+      "Going to prison in Miami"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "8. sezon finali %35 Rotten Tomatoes skoruyla hayranlar ve eleştirmenlerce çok tartışılmış, bu yüzden 2021'de 'Dexter: New Blood' çekilmiştir.",
+    "explanation_en": "Dexter fakes his death and becomes a lumberjack in Oregon—an ending so polarizing it led to 'Dexter: New Blood.'",
+    "imageAsset": "assets/images/questions/show_041_q30.png",
+    "visualPrompt_en": "Red-and-black plaid flannel shirt hanging beside a heavy logging chainsaw in a misty Pacific Northwest wooden cabin, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q31",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 4. sezon finalinde Arthur Mitchell'ın (Trinity Killer) Dexter'ın ölüm masasında streç filme sarılıyken söylediği hangi kaderci sözü simgeler?",
+    "question_en": "In Season 4, while strapped to Dexter's kill table, what chilling parting truth does Arthur Mitchell tell Dexter?",
+    "options_tr": [
+      "'Oğlun senin gibi olacak.'",
+      "'Debra seni bulacak.'",
+      "'Zaten bitti.' ('It's already over.')",
+      "'Harry seni kandırdı.'"
+    ],
+    "options_en": [
+      "'Your son will be like you.'",
+      "'Debra will find you.'",
+      "'It's already over.'",
+      "'Harry lied to you.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dexter o an bunu kendi ölümü sanır; oysa Arthur çoktan eve gidip Rita'yı öldürmüştür.",
+    "explanation_en": "Dexter thinks Arthur means his own life is over—not realizing Arthur has already murdered Rita at home.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_041_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated calm, eerie older male voice whispering over taut plastic wrap crinkling."
+  },
+  {
+    "id": "show_041_q32",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 2. sezonda kulübede kilitli kalan Çavuş Doakes'un ölümüne yol açan patlamayı simgeler; kulübeyi patlatarak Doakes'u öldüren ve Dexter'ı kurtaran kişi kimdir?",
+    "question_en": "In Season 2, who blows up the Everglades cabin with a propane tank, killing Sgt. James Doakes inside?",
+    "options_tr": [
+      "Vince Masuka",
+      "Dexter Morgan",
+      "Miguel Prado",
+      "Lila West"
+    ],
+    "options_en": [
+      "Vince Masuka",
+      "Dexter Morgan",
+      "Miguel Prado",
+      "Lila West"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dexter Doakes'u polise teslim etmeyi düşünürken Lila kulübeyi bulup gaz tüpünü açarak havaya uçurur.",
+    "explanation_en": "While Dexter hesitates over what to do with Doakes, Lila finds the cabin and ignites the propane tank.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_041_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated hissing propane gas leak followed by a sharp fiery cabin explosion."
+  },
+  {
+    "id": "show_041_q33",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dexter dizisinin yaratılmasında esin kaynağı olan gerçek hayattaki Brezilyalı seri katil (kendi gibi 70'ten fazla suçluyu öldürdüğü bilinen 'Pedrinho Matador') kimdir?",
+    "question_en": "Which real-life Brazilian vigilante killer—known for targeting other criminals—was cited as an inspiration for the creation of Dexter?",
+    "options_tr": [
+      "Pedro Rodrigues Filho ('Pedrinho Matador')",
+      "Ted Bundy",
+      "Jeffrey Dahmer",
+      "John Wayne Gacy"
+    ],
+    "options_en": [
+      "Pedro Rodrigues Filho ('Pedrinho Matador')",
+      "Ted Bundy",
+      "Jeffrey Dahmer",
+      "John Wayne Gacy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "71 cinayetten hüküm giyen Pedro Rodrigues Filho'nun suçluları hedef alması Dexter karakterinin temel fikrine ilham vermiştir.",
+    "explanation_en": "Pedro Rodrigues Filho ('Killer Petey'), a Brazilian killer who targeted other criminals, influenced Dexter's creation.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q34",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Miami'de geçmesine rağmen Dexter'ın dış çekimlerinin ve özellikle 6. sezondaki üniversite sahnelerinin büyük kısmı aslında hangi şehirde çekilmiştir?",
+    "question_en": "Although set in Miami, Florida, in which California city were most of Dexter's exterior and Season 6 campus scenes actually filmed?",
+    "options_tr": [
+      "San Diego, Kaliforniya",
+      "Long Beach (ve Los Angeles), Kaliforniya",
+      "Tampa, Florida",
+      "Atlanta, Georgia"
+    ],
+    "options_en": [
+      "San Diego, California",
+      "Long Beach (and Los Angeles), California",
+      "Tampa, Florida",
+      "Atlanta, Georgia"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cal State Long Beach kampüsü ve Long Beach sahili dizi boyunca Miami olarak kullanılmıştır.",
+    "explanation_en": "Much of Dexter was filmed in Long Beach and Los Angeles, including Cal State Long Beach doubling for Miami.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q35",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2021'deki 'Dexter: New Blood' ve 2025'teki 'Dexter: Resurrection' devam dizilerinde Dexter'ın hangi karakteri bir 'hayalet/vicdan sesi' olarak geri dönüp ona eşlik eder?",
+    "question_en": "In 'Dexter: New Blood' (2021), which deceased character replaces Harry Morgan as the imaginary conscience haunting Dexter's mind?",
+    "options_tr": [
+      "James Doakes",
+      "Rita Bennett",
+      "Debra Morgan (Jennifer Carpenter)",
+      "Brian Moser"
+    ],
+    "options_en": [
+      "James Doakes",
+      "Rita Bennett",
+      "Debra Morgan (Jennifer Carpenter)",
+      "Brian Moser"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "New Blood'da Harry'nin yerine Dexter'ın zihninde sürekli konuşan figür kız kardeşi Debra Morgan olur.",
+    "explanation_en": "Jennifer Carpenter returned in 'New Blood' as the imaginary version of Debra guiding and tormenting Dexter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q36",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2008'de CBS kanalı yazarlar grevi sırasında Dexter'ın ilk sezonunu açık televizyonda (sansürleyerek) yayınladığında hangi kuruluş reklamverenlere boykot çağrısı yapmıştır?",
+    "question_en": "When CBS aired censored reruns of Dexter Season 1 on broadcast television during the 2007–08 writers' strike, which group protested the broadcast?",
+    "options_tr": [
+      "Miami Police Union",
+      "Motion Picture Association",
+      "Screen Actors Guild",
+      "Parents Television Council (PTC)"
+    ],
+    "options_en": [
+      "The Miami Police Union",
+      "The Motion Picture Association",
+      "The Screen Actors Guild",
+      "The Parents Television Council (PTC)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "PTC, dizinin izleyicileri bir seri katille empati kurmaya yönelttiğini savunarak CBS yayınını protesto etmişti.",
+    "explanation_en": "The Parents Television Council protested CBS's broadcast, arguing the show made viewers root for a serial killer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q37",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "7. sezonda Miami Metro'da kendisiyle kişisel bir kan davası güden Ukraynalı mafya lideri Isaak Sirko'yu hangi aktör canlandırmıştır?",
+    "question_en": "Which actor portrayed Ukrainian mob boss Isaak Sirko in Season 7, who wages a personal vendetta against Dexter?",
+    "options_tr": [
+      "Ray Stevenson",
+      "Mads Mikkelsen",
+      "Peter Stormare",
+      "Stellan Skarsgård"
+    ],
+    "options_en": [
+      "Ray Stevenson",
+      "Mads Mikkelsen",
+      "Peter Stormare",
+      "Stellan Skarsgård"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ray Stevenson'ın canlandırdığı Isaak Sirko, sevgilisi Viktor Baskov'u öldürdüğü için Dexter'ın peşine düşer.",
+    "explanation_en": "Ray Stevenson played Koshka Brotherhood mobster Isaak Sirko in Season 7.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q38",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki üzerinde 'Jim Lindsay' yazılı sahte kimlik ve karlı bir kasaba polis kulübesi, 2021 devam dizisi 'Dexter: New Blood'daki yeni mekanı simgeler; bu kasabanın adı nedir?",
+    "question_en": "What is the name of the snowy New York town where Dexter lives under the alias 'Jim Lindsay' in 'Dexter: New Blood'?",
+    "options_tr": [
+      "Twin Peaks, Washington",
+      "Iron Lake, New York",
+      "Fargo, North Dakota",
+      "Derry, Maine"
+    ],
+    "options_en": [
+      "Twin Peaks, Washington",
+      "Iron Lake, New York",
+      "Fargo, North Dakota",
+      "Derry, Maine"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dexter, Iron Lake kasabasında yazar Jeff Lindsay'e gönderme yapan 'Jim Lindsay' adıyla yaşarken oğlu Harrison onu bulur.",
+    "explanation_en": "Dexter hides in Iron Lake, New York under the alias 'Jim Lindsay'—a nod to author Jeff Lindsay.",
+    "imageAsset": "assets/images/questions/show_041_q38.png",
+    "visualPrompt_en": "Snowy small-town hardware store window beside a laminated store-clerk name tag and pine trees in winter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_041_q39",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 7. sezonda Yüzbaşı María LaGuerta'nın Doakes'un masum olduğuna inanıp konteynerde Dexter ile karşılaştığı sahneyi simgeler; bu sahnede tetiği kim çeker?",
+    "question_en": "In the Season 7 finale, when LaGuerta corners Dexter in a shipping container, who fatally shoots LaGuerta to protect Dexter?",
+    "options_tr": [
+      "Joey Quinn",
+      "Angel Batista",
+      "Debra Morgan",
+      "Hannah McKay"
+    ],
+    "options_en": [
+      "Joey Quinn",
+      "Angel Batista",
+      "Debra Morgan",
+      "Hannah McKay"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "LaGuerta 'Bana ateş et Deb, o iyi bir adam değil' dese de Debra, Dexter'ı kurtarmak için LaGuerta'yı vurur ve bu olayla yıkılır.",
+    "explanation_en": "Forced to choose between LaGuerta and her brother, Debra shoots LaGuerta—a trauma that haunts her through Season 8.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_041_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated single sharp gunshot echoing inside a hollow metal shipping container."
+  },
+  {
+    "id": "show_041_q40",
+    "showId": "show_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonda Harry Morgan'ın ölümünden önceki sözlerinden uyarlanan ve Dexter'ın 'Karanlık Yolcu'nun aslında Harry değil, kendi travması olduğunu anladığı sahneyi simgeler; Dexter ve ağabeyi Brian'ın annesinin adı nedir?",
+    "question_en": "What is the name of Dexter and Brian Moser's biological mother, whose brutal chainsaw murder gave birth to Dexter's Dark Passenger?",
+    "options_tr": [
+      "Evelyn Vogel",
+      "Doris Morgan",
+      "Camilla Figg",
+      "Laura Moser"
+    ],
+    "options_en": [
+      "Evelyn Vogel",
+      "Doris Morgan",
+      "Camilla Figg",
+      "Laura Moser"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Laura Moser'ın muhbirliği ortaya çıkınca Santos Jimenez tarafından konteynerde öldürülmesi Dexter'ın tüm hayatını şekillendirmiştir.",
+    "explanation_en": "Laura Moser's murder in front of 3-year-old Dexter and Brian created his Dark Passenger.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_041_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated distant low mechanical hum fading into a child's quiet breathing."
+  }
+]

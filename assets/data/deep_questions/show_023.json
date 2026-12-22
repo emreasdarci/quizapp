@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_023_q01",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Scam 1992: The Harshad Mehta Story dizisinde başrol karakteri Harshad Mehta'yı hangi oyuncu canlandırmaktadır?",
+    "question_en": "Which actor portrays the protagonist Harshad Mehta in Scam 1992: The Harshad Mehta Story?",
+    "options_tr": [
+      "Pratik Gandhi",
+      "Rajkummar Rao",
+      "Vikrant Massey",
+      "Pankaj Tripathi"
+    ],
+    "options_en": [
+      "Pratik Gandhi",
+      "Rajkummar Rao",
+      "Vikrant Massey",
+      "Pankaj Tripathi"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gujarati tiyatro oyuncusu Pratik Gandhi, dizide Harshad Mehta rolünü üstlenmiştir.",
+    "explanation_en": "Gujarati theatre actor Pratik Gandhi plays Harshad Mehta in the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q02",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Harshad Mehta'nın borsa dolandırıcılığını ortaya çıkaran finans gazetecisi Sucheta Dalal karakterini kim oynamaktadır?",
+    "question_en": "Who plays financial journalist Sucheta Dalal, who exposed Harshad Mehta's stock market scam?",
+    "options_tr": [
+      "Radhika Apte",
+      "Shreya Dhanwanthary",
+      "Konkona Sen Sharma",
+      "Sobhita Dhulipala"
+    ],
+    "options_en": [
+      "Radhika Apte",
+      "Shreya Dhanwanthary",
+      "Konkona Sen Sharma",
+      "Sobhita Dhulipala"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Shreya Dhanwanthary, dizide paralel başrol olarak gazeteci Sucheta Dalal'ı canlandırmaktadır.",
+    "explanation_en": "Shreya Dhanwanthary portrays journalist Sucheta Dalal as the parallel lead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q03",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Scam 1992 dizisi ilk olarak hangi dijital yayın platformunda yayınlanmıştır?",
+    "question_en": "On which streaming platform did Scam 1992 originally premiere?",
+    "options_tr": [
+      "Netflix",
+      "Amazon Prime Video",
+      "SonyLIV",
+      "Disney+ Hotstar"
+    ],
+    "options_en": [
+      "Netflix",
+      "Amazon Prime Video",
+      "SonyLIV",
+      "Disney+ Hotstar"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizi 9 Ekim 2020 tarihinde SonyLIV platformunda yayınlanmıştır.",
+    "explanation_en": "The series premiered on SonyLIV on October 9, 2020.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q04",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin yönetmenliğini oğlu Jai Mehta ile birlikte üstlenen ünlü Hint yönetmen kimdir?",
+    "question_en": "Who is the acclaimed Indian filmmaker who directed the series alongside his son Jai Mehta?",
+    "options_tr": [
+      "Anurag Kashyap",
+      "Zoya Akhtar",
+      "Vikramaditya Motwane",
+      "Hansal Mehta"
+    ],
+    "options_en": [
+      "Anurag Kashyap",
+      "Zoya Akhtar",
+      "Vikramaditya Motwane",
+      "Hansal Mehta"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Scam 1992, Hansal Mehta tarafından yönetilmiş ve Jai Mehta yardımcı yönetmen olarak görev yapmıştır.",
+    "explanation_en": "Scam 1992 was directed by Hansal Mehta, with Jai Mehta serving as co-director.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q05",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Harshad Mehta'nın kardeşi Ashwin Mehta ile birlikte kurduğu danışmanlık şirketinin adı nedir?",
+    "question_en": "What is the name of the consulting firm Harshad Mehta founded with his brother Ashwin Mehta?",
+    "options_tr": [
+      "Growmore",
+      "Dalal Capital",
+      "BullRun India",
+      "Mehta Securities"
+    ],
+    "options_en": [
+      "Growmore",
+      "Dalal Capital",
+      "BullRun India",
+      "Mehta Securities"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Harshad ve Ashwin Mehta, komisyon üzerinden çalışmak üzere Growmore adlı şirketi kurmuşlardır.",
+    "explanation_en": "Harshad and Ashwin Mehta founded the consulting firm Growmore.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q06",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin ilk bölümünde State Bank of India çalışanı Sharad Bellary, Times of India ofisine giderek kaç rupi değerinde bir dolandırıcılığı ihbar eder?",
+    "question_en": "In the first episode, State Bank of India employee Sharad Bellary visits the Times of India office to report a fraud worth how much?",
+    "options_tr": [
+      "₹100 crore",
+      "₹500 crore",
+      "₹50 crore",
+      "₹2.000 crore"
+    ],
+    "options_en": [
+      "₹100 crore",
+      "₹500 crore",
+      "₹50 crore",
+      "₹2,000 crore"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sharad Bellary, 22 Nisan 1992'de Sucheta Dalal'a ₹500 crore tutarındaki usulsüzlüğü bildirir.",
+    "explanation_en": "Sharad Bellary reports a ₹500 crore fraud to Sucheta Dalal on April 22, 1992.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q07",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki borsa sembolü, dizide Harshad Mehta'nın piyasadaki yükselişini simgeleyen hangi lakabını temsil etmektedir?",
+    "question_en": "Which nickname of Harshad Mehta, symbolizing his rise in the stock market, is represented by this visual clue?",
+    "options_tr": [
+      "Kara Cuma Ayısı",
+      "Beyaz Köpekbalığı",
+      "Büyük Boğa (Big Bull)",
+      "Altın Şahin"
+    ],
+    "options_en": [
+      "Black Friday Bear",
+      "White Shark",
+      "The Big Bull",
+      "Golden Falcon"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Harshad Mehta, Bombay Borsası'ndaki agresif alımları nedeniyle 'Big Bull' (Büyük Boğa) olarak anılıyordu.",
+    "explanation_en": "Harshad Mehta was famously known as the 'Big Bull' of the Bombay Stock Exchange.",
+    "imageAsset": "assets/images/questions/show_023_q07.png",
+    "visualPrompt_en": "Minimalist bronze charging bull figurine on a dark marble desk beside vintage stock ticker tape, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q08",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gazete ve daktilo kompozisyonu, dizide hangi karakterin gerçeği ortaya çıkarma mücadelesini simgeler?",
+    "question_en": "Which character's investigative struggle to uncover the truth is symbolized by this newspaper and typewriter scene?",
+    "options_tr": [
+      "Harshad Mehta",
+      "Bhushan Bhatt",
+      "K. Madhavan",
+      "Sucheta Dalal"
+    ],
+    "options_en": [
+      "Harshad Mehta",
+      "Bhushan Bhatt",
+      "K. Madhavan",
+      "Sucheta Dalal"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Finans gazetecisi Sucheta Dalal, Times of India için yaptığı araştırmayla skandalı ortaya çıkarmıştır.",
+    "explanation_en": "Financial journalist Sucheta Dalal uncovered the scandal through her reporting for the Times of India.",
+    "imageAsset": "assets/images/questions/show_023_q08.png",
+    "visualPrompt_en": "Vintage 1990s newsroom desk with a mechanical typewriter, folded broadsheet newspaper, and fountain pen under a warm lamp, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q09",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 3 saniyelik jenerik melodisi hangi enstrüman üçlüsü ve vokal döngüsüyle öne çıkan Scam 1992 tema müziğine aittir?",
+    "question_en": "This 3-second theme clip belongs to Scam 1992's title track, built around which instrumental trio and vocal loop?",
+    "options_tr": [
+      "Bas gitar, davul, yaylılar ve uzatılmış 'Hey' vokali",
+      "Sitar, tabla ve flüt solosundan oluşan klasik raga",
+      "Saksafon, piyano ve caz fırça davulları",
+      "Akustik gitar ve armonika eşliğinde folk ezgisi"
+    ],
+    "options_en": [
+      "Bass guitar, drums, strings, and a stretched 'Hey' vocal loop",
+      "Classical raga with sitar, tabla, and flute",
+      "Saxophone, piano, and jazz brush drums",
+      "Folk melody with acoustic guitar and harmonica"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Besteci Achint Thakkar, tema müziğini bas gitar, davul, yaylılar ve döngüye alınmış 'Hey' vokaliyle oluşturmuştur.",
+    "explanation_en": "Composer Achint Thakkar built the theme from bass guitar, drums, strings, and a looped 'Hey' vocal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_023_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio recreation of a punchy retro-electronic bassline, drumbeat, and string motif."
+  },
+  {
+    "id": "show_023_q10",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kısa ses ipucu, dizinin en önemli mekanlarından biri olan hangi kurumdaki kaotik çalışma ortamını yansıtır?",
+    "question_en": "This brief audio clue evokes the chaotic trading floor of which key institution in the series?",
+    "options_tr": [
+      "Hindistan Merkez Bankası (RBI) kasası",
+      "Bombay Borsası (BSE) işlem halkası",
+      "Thane Sivil Hastanesi acil servisi",
+      "Times of India matbaa salonu"
+    ],
+    "options_en": [
+      "Reserve Bank of India (RBI) vault",
+      "Bombay Stock Exchange (BSE) trading ring",
+      "Thane Civil Hospital emergency ward",
+      "Times of India printing press"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1980'ler ve 1990'lardaki Bombay Borsası'nın açık artırma halkası bağırış ve zil sesleriyle meşhurdu.",
+    "explanation_en": "The Bombay Stock Exchange trading ring of the 1980s and 1990s was known for its loud shouting and bell.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_023_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio crowd murmur and vintage brass trading bell sound effect."
+  },
+  {
+    "id": "show_023_q11",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Scam 1992 dizisi, Sucheta Dalal ve Debashish Basu'nun 1992 yılında yayımlanan hangi kitabından uyarlanmıştır?",
+    "question_en": "Scam 1992 is adapted from which 1992 book by Sucheta Dalal and Debashish Basu?",
+    "options_tr": [
+      "The Big Bull of Dalal Street",
+      "The Great Indian Market Crash",
+      "The Scam: Who Won, Who Lost, Who Got Away",
+      "Bulls, Bears and Bankers"
+    ],
+    "options_en": [
+      "The Big Bull of Dalal Street",
+      "The Great Indian Market Crash",
+      "The Scam: Who Won, Who Lost, Who Got Away",
+      "Bulls, Bears and Bankers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizi, gazeteci Sucheta Dalal ve Debashish Basu'nun 'The Scam: Who Won, Who Lost, Who Got Away' kitabına dayanmaktadır.",
+    "explanation_en": "The series is adapted from Sucheta Dalal and Debashish Basu's book 'The Scam: Who Won, Who Lost, Who Got Away'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q12",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dizide CBI (Merkezi Soruşturma Bürosu) Ortak Direktörü K. Madhavan rolünü hangi deneyimli oyuncu canlandırmıştır?",
+    "question_en": "Which veteran actor portrayed CBI Joint Director K. Madhavan in the series?",
+    "options_tr": [
+      "Anant Mahadevan",
+      "Lalit Parimoo",
+      "K. K. Raina",
+      "Rajat Kapoor"
+    ],
+    "options_en": [
+      "Anant Mahadevan",
+      "Lalit Parimoo",
+      "K. K. Raina",
+      "Rajat Kapoor"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Rajat Kapoor, soruşturmayı yürüten CBI Ortak Direktörü K. Madhavan karakterine hayat vermiştir.",
+    "explanation_en": "Rajat Kapoor portrayed CBI Joint Director K. Madhavan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q13",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harshad Mehta rolüne fiziksel olarak hazırlanmak için başrol oyuncusu Pratik Gandhi kaç kilogram almıştır?",
+    "question_en": "How many kilograms did lead actor Pratik Gandhi gain to physically prepare for the role of Harshad Mehta?",
+    "options_tr": [
+      "18 kilogram",
+      "8 kilogram",
+      "25 kilogram",
+      "12 kilogram"
+    ],
+    "options_en": [
+      "18 kilograms",
+      "8 kilograms",
+      "25 kilograms",
+      "12 kilograms"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Pratik Gandhi, Harshad Mehta karakterinin görünümüne uyum sağlamak için 18 kg almıştır.",
+    "explanation_en": "Pratik Gandhi stated he gained 18 kilograms to fit into the role of Harshad Mehta.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q14",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dizinin ilk bölümü olan 'Risk Se Ishq'ta Harshad Mehta'nın piyasadaki ilk yükselişini engelleyen 1982 'Kara Cuma' çöküşünü hangi grup tetikler?",
+    "question_en": "In the first episode 'Risk Se Ishq', which group triggers the 1982 Black Friday crash that wipes out ₹10 lakh for the Mehta brothers?",
+    "options_tr": [
+      "Delhi Yatırım Konseyi",
+      "BSE Ayı Karteli (Bear Cartel) ve Ajay Kedia",
+      "RBI Denetim Kurulu",
+      "İngiliz Çay İhracatçıları Birliği"
+    ],
+    "options_en": [
+      "Delhi Investment Council",
+      "BSE Bear Cartel and Ajay Kedia",
+      "RBI Audit Board",
+      "British Tea Exporters Guild"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1982 Kara Cuma çöküşü BSE Ayı Karteli ve Ajay Kedia'nın hamleleri nedeniyle yaşanmış, Mehta kardeşler ₹10 lakh kaybetmiştir.",
+    "explanation_en": "The 1982 Black Friday crash was triggered by the BSE Bear Cartel and Ajay Kedia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q15",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dizide Hindistan Merkez Bankası (RBI) Başkanı S. Venkitaramanan'ı canlandıran oyuncu kimdir?",
+    "question_en": "Which actor plays RBI Governor S. Venkitaramanan in Scam 1992?",
+    "options_tr": [
+      "Satish Kaushik",
+      "Mamik Singh",
+      "Anant Mahadevan",
+      "Vivek Vaswani"
+    ],
+    "options_en": [
+      "Satish Kaushik",
+      "Mamik Singh",
+      "Anant Mahadevan",
+      "Vivek Vaswani"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Anant Mahadevan, dizide RBI Başkanı S. Venkitaramanan rolünü üstlenmiştir.",
+    "explanation_en": "Anant Mahadevan portrayed RBI Governor S. Venkitaramanan in the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q16",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "9. bölümde ('Ek Crore Ka Suitcase') Harshad Mehta ve avukatı Ram Jethmalani, düzenledikleri basın toplantısında hangi Başbakana ₹1 crore tutarında rüşvet çantası verdiklerini iddia ederler?",
+    "question_en": "In episode 9 ('Ek Crore Ka Suitcase'), Harshad Mehta and his lawyer Ram Jethmalani allege in a press conference that they gave a ₹1 crore briefcase to which Prime Minister?",
+    "options_tr": [
+      "Rajiv Gandhi",
+      "Indira Gandhi",
+      "Atal Bihari Vajpayee",
+      "P. V. Narasimha Rao"
+    ],
+    "options_en": [
+      "Rajiv Gandhi",
+      "Indira Gandhi",
+      "Atal Bihari Vajpayee",
+      "P. V. Narasimha Rao"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Basın toplantısında dönemin Başbakanı P. V. Narasimha Rao'ya ₹1 crore verildiği öne sürülür.",
+    "explanation_en": "They publicly claimed that then-Prime Minister P. V. Narasimha Rao was given a briefcase containing ₹1 crore.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q17",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Scam 1992, 2021 Filmfare OTT Ödülleri'nde 14 adaylık arasından toplam kaç ödül kazanarak geceye damga vurmuştur?",
+    "question_en": "Out of 14 nominations at the 2021 Filmfare OTT Awards, how many awards did Scam 1992 win?",
+    "options_tr": [
+      "11 ödül",
+      "5 ödül",
+      "8 ödül",
+      "14 ödül"
+    ],
+    "options_en": [
+      "11 awards",
+      "5 awards",
+      "8 awards",
+      "14 awards"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi 14 adaylıktan 11'ini (En İyi Drama Dizisi, En İyi Yönetmen ve En İyi Erkek Oyuncu dahil) kazanmıştır.",
+    "explanation_en": "Scam 1992 won a leading 11 awards out of 14 nominations at the 2021 Filmfare OTT Awards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q18",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah evrak çantası, dizinin 9. bölümüne adını veren hangi kritik iddiayı simgelemektedir?",
+    "question_en": "This black briefcase symbolizes which pivotal allegation that gives episode 9 of Scam 1992 its title?",
+    "options_tr": [
+      "RBI kasasından çalınan altın külçeler",
+      "Başbakana teslim edildiği iddia edilen 1 crore rupi dolu çanta",
+      "CBI'ın el koyduğu gizli hisse senetleri",
+      "Bhushan Bhatt'ın İsviçre banka belgeleri"
+    ],
+    "options_en": [
+      "Gold bars stolen from the RBI vault",
+      "The briefcase allegedly containing ₹1 crore delivered to the Prime Minister",
+      "Secret share certificates seized by the CBI",
+      "Bhushan Bhatt's Swiss bank records"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "9. bölümün adı olan 'Ek Crore Ka Suitcase', Harshad Mehta'nın Başbakan P. V. Narasimha Rao'ya verdiğini iddia ettiği 1 crore rupilik çantaya atıfta bulunur.",
+    "explanation_en": "Episode 9, 'Ek Crore Ka Suitcase', refers to the ₹1 crore briefcase Harshad Mehta alleged he delivered to the Prime Minister.",
+    "imageAsset": "assets/images/questions/show_023_q18.png",
+    "visualPrompt_en": "Sleek black leather briefcase slightly open showing neatly stacked bundles of vintage Indian currency notes on a polished wooden table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q19",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki çay yaprakları, 2. bölümde Growmore'un borçlarını ödeyip tekrar işlem açabilmek için hedef aldığı hangi sektör fırsatını gösterir?",
+    "question_en": "These tea leaves represent which market opportunity Growmore targeted in episode 2 to clear its debts?",
+    "options_tr": [
+      "Sri Lanka kauçuk ihracatı",
+      "Assam ipek dokumacılığı",
+      "Afrika'daki yağışlar nedeniyle yükselen Hint çay şirketleri",
+      "Güney Hindistan kahve tekeli"
+    ],
+    "options_en": [
+      "Sri Lankan rubber exports",
+      "Assam silk weaving",
+      "Indian tea companies benefiting from reduced African production",
+      "South Indian coffee monopoly"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "2. bölümde Afrika'daki mevsim dışı yağışların çay üretimini düşürmesi üzerine Growmore Hint çay hisselerine yönelir.",
+    "explanation_en": "In episode 2, Growmore targets Indian tea companies after unseasonal rainfall reduces African tea production.",
+    "imageAsset": "assets/images/questions/show_023_q19.png",
+    "visualPrompt_en": "Close-up of fresh green tea leaves beside a small ceramic cup of steaming black tea and a financial ledger book, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q20",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki lüks otomobil, dizinin 8. bölümüne adını veren ve Harshad Mehta'nın servetini simgeleyen hangi aracı temsil eder?",
+    "question_en": "This luxury car represents which vehicle that gives episode 8 of Scam 1992 its title and symbolizes Harshad Mehta's wealth?",
+    "options_tr": [
+      "Rolls-Royce Silver Spirit",
+      "Mercedes-Benz 500SEL",
+      "Jaguar XJ6",
+      "Lexus LS 400 (Matador)"
+    ],
+    "options_en": [
+      "Rolls-Royce Silver Spirit",
+      "Mercedes-Benz 500SEL",
+      "Jaguar XJ6",
+      "Lexus LS 400 (Matador)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "8. bölümün başlığı 'Matador'dur ve Harshad Mehta'nın ithal lüks otomobillere olan düşkünlüğü dizide önemli bir simgedir.",
+    "explanation_en": "Episode 8 is titled 'Matador', reflecting Harshad Mehta's iconic luxury vehicle collection.",
+    "imageAsset": "assets/images/questions/show_023_q20.png",
+    "visualPrompt_en": "Glossy dark metallic early-1990s luxury sedan parked under warm evening streetlights on a wide Mumbai boulevard, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q21",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kısa müzik parçası, son bölümün kapanış sahnelerinde çalan 'Matkar Maya Ko Ahankar' parçasının hangi folk grubuna ait olduğunu hatırlatır?",
+    "question_en": "This brief folk-fusion clip evokes 'Matkar Maya Ko Ahankar', played in the finale scenes of Scam 1992 by which band?",
+    "options_tr": [
+      "Kabir Café",
+      "Indian Ocean",
+      "Agnee",
+      "Euphoria"
+    ],
+    "options_en": [
+      "Kabir Café",
+      "Indian Ocean",
+      "Agnee",
+      "Euphoria"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Final sahnelerinde 15. yüzyıl şairi Kabirdas'ın sözlerinden esinlenen Kabir Café grubunun 'Matkar Maya Ko Ahankar' parçası çalar.",
+    "explanation_en": "The final scenes feature 'Matkar Maya Ko Ahankar' by folk band Kabir Café, based on 15th-century saint Kabirdas's poetry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_023_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio acoustic folk motif with gentle plucked strings and soft hand percussion."
+  },
+  {
+    "id": "show_023_q22",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 2 saniyelik kalp monitörü ve hastane koridoru sesi, 31 Aralık 2001 tarihinde Thane Sivil Hastanesi'nde yaşanan hangi olayı simgeler?",
+    "question_en": "This 2-second heart monitor and hospital corridor sound signifies which event at Thane Civil Hospital on December 31, 2001?",
+    "options_tr": [
+      "Ashwin Mehta'nın kalp ameliyatı",
+      "Harshad Mehta'nın cezaevinde kalp krizi geçirip vefat etmesi",
+      "Sucheta Dalal'ın trafik kazası",
+      "Manu Mundra'nın hastaneye kaldırılması"
+    ],
+    "options_en": [
+      "Ashwin Mehta's heart surgery",
+      "Harshad Mehta suffering fatal cardiac arrest in custody",
+      "Sucheta Dalal's traffic accident",
+      "Manu Mundra's hospitalization"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "10. bölümde Harshad Mehta 31 Aralık 2001'de kalp krizi geçirir ve Thane'deki sivil hastanede zamanında müdahale edilemeyince hayatını kaybeder.",
+    "explanation_en": "In episode 10, Harshad Mehta suffers a cardiac arrest on December 31, 2001, and dies at Thane Civil Hospital.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_023_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second medical flatline beep transitioning into quiet ambient room tone."
+  },
+  {
+    "id": "show_023_q23",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dizide radyo ve televizyondaki borsa çevrelerinin sert rakibi Manu Mundra karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor portrayed Harshad Mehta's rival Manu Mundra in Scam 1992?",
+    "options_tr": [
+      "Paresh Ganatra",
+      "Nikhil Dwivedi",
+      "Satish Kaushik",
+      "Shadaab Khan"
+    ],
+    "options_en": [
+      "Paresh Ganatra",
+      "Nikhil Dwivedi",
+      "Satish Kaushik",
+      "Shadaab Khan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Satish Kaushik, dizide Harshad Mehta'nın itibarını sarsmaya çalışan Manu Mundra'yı canlandırmıştır.",
+    "explanation_en": "Satish Kaushik played Manu Mundra in the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q24",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Scam 1992'nin çekimleri Güney Mumbai başta olmak üzere toplam kaç farklı mekanda ve kaç günde tamamlanmıştır?",
+    "question_en": "Across how many locations and in how many days was Scam 1992 filmed before the March 2020 lockdown?",
+    "options_tr": [
+      "50 mekan, 45 gün",
+      "120 mekan, 60 gün",
+      "80 mekan, 110 gün",
+      "200 mekan, 85 gün"
+    ],
+    "options_en": [
+      "50 locations, 45 days",
+      "120 locations, 60 days",
+      "80 locations, 110 days",
+      "200 locations, 85 days"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çekimler Mumbai'de 200 farklı mekanda 85 gün (Hansal Mehta'nın notuna göre 85-89 gün arası) sürmüştür.",
+    "explanation_en": "Filming took place across 200 locations in Mumbai within 85 days, wrapping in March 2020.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q25",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dizide The Times Group'un 1990'lardaki merkez ofisi Mumbai'deki hangi sette yeniden inşa edilmiştir?",
+    "question_en": "Where in Mumbai was The Times Group's 1990s office headquarters recreated for Scam 1992?",
+    "options_tr": [
+      "Vile Parle'deki Golden Tobacco Compound",
+      "Film City Goregaon Stüdyosu 4",
+      "Dadar Merkez Postanesi",
+      "Nariman Point Eski Borsa Binası"
+    ],
+    "options_en": [
+      "Golden Tobacco Compound in Vile Parle",
+      "Film City Goregaon Studio 4",
+      "Dadar Central Post Office",
+      "Old Nariman Point Exchange"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yapım ekibi, The Times Group ofisini Vile Parle'deki Golden Tobacco Compound'da kurulan büyük bir sette yeniden inşa etmiştir.",
+    "explanation_en": "The crew recreated The Times Group headquarters at a large set built in the Golden Tobacco Compound in Vile Parle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q26",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Harshad Mehta'nın Worli'deki lüks dairesinin dış ve iç çekimleri hangi iki lokasyonda gerçekleştirilmiştir?",
+    "question_en": "Which two Mumbai locations were modified to portray the exterior and interior of Harshad Mehta's upscale Worli apartment?",
+    "options_tr": [
+      "Bandra Kalesi ve Juhu Oteli",
+      "Malvani (Malad West) binası ve Madh Island bungalovu",
+      "Colaba rıhtımı ve Powai Gölü villası",
+      "Andheri stüdyosu ve Marine Drive"
+    ],
+    "options_en": [
+      "Bandra Fort and Juhu Hotel",
+      "A building in Malvani (Malad West) and a bungalow in Madh Island",
+      "Colaba dock and Powai Lake villa",
+      "Andheri studio and Marine Drive"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dış cephe Malvani'deki (Malad West) bir binada, iç mekanlar ise Madh Island'daki bir bungalovda çekilmiştir.",
+    "explanation_en": "Exteriors were shot at a building in Malvani (Malad West) and interiors inside a bungalow on Madh Island.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q27",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dizinin senaryosu Hansal Mehta'nın üç yıllık çalışması boyunca kaç sayfalık bir metin olarak kaleme alınmıştır?",
+    "question_en": "How many pages long was the script developed over three years for Scam 1992?",
+    "options_tr": [
+      "320 sayfa",
+      "410 sayfa",
+      "550 sayfa",
+      "720 sayfa"
+    ],
+    "options_en": [
+      "320 pages",
+      "410 pages",
+      "550 pages",
+      "720 pages"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hansal Mehta üç yıl boyunca 550 sayfalık senaryo üzerinde çalışmıştır.",
+    "explanation_en": "Hansal Mehta worked for three years on the 550-page script.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q28",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dizide Hindistan'ın ünlü karikatüristi R. K. Laxman karakterini kim canlandırmıştır?",
+    "question_en": "Who portrayed renowned Indian cartoonist R. K. Laxman in Scam 1992?",
+    "options_tr": [
+      "Sharad Jagtiani",
+      "Faisal Rashid",
+      "Ivan Rodrigues",
+      "Asif Ali Beg"
+    ],
+    "options_en": [
+      "Sharad Jagtiani",
+      "Faisal Rashid",
+      "Ivan Rodrigues",
+      "Asif Ali Beg"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Asif Ali Beg dizide ünlü karikatürist R. K. Laxman'ı canlandırmıştır.",
+    "explanation_en": "Asif Ali Beg portrayed R. K. Laxman in the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q29",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bina, yapım ekibinin dönem danışmanı ve tarihi bir kitap yardımıyla kısa izinlerle çekim yaptığı hangi gerçek mekandır?",
+    "question_en": "This building represents which real-life location where the crew secured brief permits using a historical reference book?",
+    "options_tr": [
+      "Bombay Borsası (BSE) binası",
+      "Hindistan Yüksek Mahkemesi",
+      "CBI Genel Merkezi",
+      "State Bank of India Ana Şubesi"
+    ],
+    "options_en": [
+      "Bombay Stock Exchange (BSE) building",
+      "Supreme Court of India",
+      "CBI Headquarters",
+      "State Bank of India Main Branch"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yapım ekibi, Bombay Borsası (BSE) binasında kısa süreli çekim izni almış ve kurumun sağladığı tarih kitabından yararlanmıştır.",
+    "explanation_en": "The crew filmed for short durations inside the Bombay Stock Exchange using a history book provided by the BSE as reference.",
+    "imageAsset": "assets/images/questions/show_023_q29.png",
+    "visualPrompt_en": "Architectural illustration of a grand 1980s modernist financial tower in South Mumbai with a wide plaza and steps, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q30",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kağıt makbuz ve damga, Harshad Mehta'nın bankalar arası fonları borsaya aktarmak için istismar ettiği hangi finansal aracı simgeler?",
+    "question_en": "This paper receipt and stamp symbolize which financial instrument Harshad Mehta exploited to divert bank funds into the stock market?",
+    "options_tr": [
+      "Hazinenin altın sertifikası",
+      "Banka Makbuzu (Bank Receipt / BR)",
+      "Kripto tahvil senedi",
+      "Gümrük ihracat faturası"
+    ],
+    "options_en": [
+      "Treasury gold certificate",
+      "Bank Receipt (BR)",
+      "Crypto bond note",
+      "Customs export invoice"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1992 menkul kıymetler skandalının merkezinde, karşılıksız veya sahte Banka Makbuzları (BR) üzerinden bankalar arası fon aktarımı yer alıyordu.",
+    "explanation_en": "The 1992 securities scam centered on diverting inter-bank funds using fraudulent or unbacked Bank Receipts (BRs).",
+    "imageAsset": "assets/images/questions/show_023_q30.png",
+    "visualPrompt_en": "Vintage 1990s banking ledger paper with an official ink stamp and handwritten figures beside a brass paperweight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q31",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 3 saniyelik stüdyo beatbox ritmi, Aralık 2020'de YouTube'da viral olarak 970.000 izlenmeye ulaşan hangi ekibin Scam 1992 tema uyarlamasına gönderme yapar?",
+    "question_en": "This 3-second beatbox rhythm references which group's viral December 2020 cover of the Scam 1992 theme?",
+    "options_tr": [
+      "İngiliz bir akapella korosu",
+      "Japon bir taiko davul topluluğu",
+      "Fransız bir beatbox grubu",
+      "Alman bir elektronik orkestra"
+    ],
+    "options_en": [
+      "A British a cappella choir",
+      "A Japanese taiko drum ensemble",
+      "A French beatbox band",
+      "A German electronic orchestra"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fransa'dan bir beatbox grubunun Scam 1992 tema müziğini yeniden yorumladığı video 4 Aralık 2020'de yayınlanıp viral olmuştur.",
+    "explanation_en": "A beatbox band from France recreated the Scam 1992 title track, going viral on YouTube in December 2020.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_023_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second vocal percussion beatbox loop mimicking a bassline and snare hit."
+  },
+  {
+    "id": "show_023_q32",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 2 saniyelik daktilo ve matbaa sesi, Times of India baskı öncesi hangi kritik 24 saatlik gerilimi anlatan 6. bölüme işaret eder?",
+    "question_en": "This 2-second typewriter and printing press sound points to episode 6, which centers on a critical 24-hour race titled what?",
+    "options_tr": [
+      "Risk Se Ishq",
+      "Dalal Street Ka Dariya",
+      "Kundli Mein Shani",
+      "Stop Press"
+    ],
+    "options_en": [
+      "Risk Se Ishq",
+      "Dalal Street Ka Dariya",
+      "Kundli Mein Shani",
+      "Stop Press"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "6. bölüm 'Stop Press', Sucheta Dalal'ın Bellary'den aldığı ihbarla ₹500 crore skandalını 24 saat içinde basına yetiştirme mücadelesini anlatır.",
+    "explanation_en": "Episode 6, 'Stop Press', follows Sucheta Dalal's 24-hour race to publish the ₹500 crore fraud exposé.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_023_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second rapid mechanical typewriter clatter followed by a printing press roller whoosh."
+  },
+  {
+    "id": "show_023_q33",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin 1. bölümünde Harshad Mehta'nın ilk borsa temellerini öğrendiği, ancak 10. bölümde CBI baskısı altında hisselerini satarak ona ihanet eden Bhushan Bhatt karakterini kim canlandırmıştır?",
+    "question_en": "Who portrayed Bhushan Bhatt, the character who taught Harshad the basics in episode 1 and later sold out under CBI pressure in episode 10?",
+    "options_tr": [
+      "Chirag Vohra",
+      "Hemant Kher",
+      "Jay Upadhyay",
+      "Kavin Dave"
+    ],
+    "options_en": [
+      "Chirag Vohra",
+      "Hemant Kher",
+      "Jay Upadhyay",
+      "Kavin Dave"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Chirag Vohra, Sudhir Mehta ve Ketan Parekh'ten esinlenilen Bhushan Bhatt karakterini canlandırmıştır.",
+    "explanation_en": "Chirag Vohra played Bhushan Bhatt, a character loosely based on Sudhir Mehta and Ketan Parekh.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q34",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizide Sucheta Dalal'ın 'Karamchand' lakaplı gizli kaynağını canlandıran oyuncu kimdir?",
+    "question_en": "Which actor played Sucheta Dalal's confidential source nicknamed 'Karamchand' in Scam 1992?",
+    "options_tr": [
+      "Rajesh Jais",
+      "Raghav Raj Kakker",
+      "Nagesh Bhosale",
+      "Kartik Krishnan"
+    ],
+    "options_en": [
+      "Rajesh Jais",
+      "Raghav Raj Kakker",
+      "Nagesh Bhosale",
+      "Kartik Krishnan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Raghav Raj Kakker, Sucheta Dalal'ın 'Karamchand' lakaplı kaynağını canlandırmıştır.",
+    "explanation_en": "Raghav Raj Kakker portrayed Sucheta's source, nicknamed Karamchand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q35",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Scam 1992'nin sinematografisini (görüntü yönetmenliğini) hangi isim üstlenmiştir?",
+    "question_en": "Who served as the cinematographer for Scam 1992?",
+    "options_tr": [
+      "Anshuman Mahaley",
+      "Avik Mukhopadhyay",
+      "Pratham Mehta",
+      "Sylvester Fonseca"
+    ],
+    "options_en": [
+      "Anshuman Mahaley",
+      "Avik Mukhopadhyay",
+      "Pratham Mehta",
+      "Sylvester Fonseca"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizinin görüntü yönetmenliği Pratham Mehta tarafından yapılmıştır (Filmfare OTT Ödülü kazanmıştır).",
+    "explanation_en": "Pratham Mehta served as the cinematographer and won the Filmfare OTT Award for his work.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q36",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "SonyLIV ve Applause Entertainment, Mart 2021'de Scam serisinin ikinci yapımı olarak hangi skandalı konu alan ve Tushar Hiranandani'nin yöneteceği projeyi duyurdu?",
+    "question_en": "In March 2021, SonyLIV and Applause Entertainment announced the second installment of the Scam franchise, directed by Tushar Hiranandani, focusing on which scandal?",
+    "options_tr": [
+      "1997 Harshad Mehta Vergi Davası",
+      "2008 Satyam Bilgisayar Skandalı",
+      "2010 2G Spektrum Davası",
+      "2003 Abdul Karim Telgi Damga Pulu Skandalı (Scam 2003)"
+    ],
+    "options_en": [
+      "1997 Harshad Mehta Tax Case",
+      "2008 Satyam Scandal",
+      "2010 2G Spectrum Case",
+      "2003 Abdul Karim Telgi Stamp Paper Scam (Scam 2003)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mart 2021'de Abdul Karim Telgi'nin 2003 damga pulu skandalını konu alan 'Scam 2003' duyurulmuştur.",
+    "explanation_en": "In March 2021, 'Scam 2003' based on the 2003 Stamp Paper Scam by Abdul Karim Telgi was announced.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q37",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizide ünlü yatırımcı Rakesh Jhunjhunwala karakterini Kavin Dave canlandırırken, Radhakishan Damani'den esinlenilen R. K. Maheshwari rolünü kim oynamıştır?",
+    "question_en": "While Kavin Dave played Rakesh Jhunjhunwala, who portrayed R. K. Maheshwari (based on Radhakishan Damani) in Scam 1992?",
+    "options_tr": [
+      "Paresh Ganatra",
+      "Vivek Vaswani",
+      "Jaimini Pathak",
+      "Mithilesh Chaturvedi"
+    ],
+    "options_en": [
+      "Paresh Ganatra",
+      "Vivek Vaswani",
+      "Jaimini Pathak",
+      "Mithilesh Chaturvedi"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Paresh Ganatra, Radhakishan Damani'den esinlenilen R. K. Maheshwari karakterini canlandırmıştır.",
+    "explanation_en": "Paresh Ganatra played R. K. Maheshwari, based on Radhakishan Damani.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q38",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gezegen ve Satürn halkaları, 5. bölümün adına ilham veren ve RBI'ın Harshad'ın SBI hesabındaki şüpheli hareketleri fark etmesini simgeleyen hangi başlığı işaret eder?",
+    "question_en": "This Saturn motif alludes to which episode 5 title, marking the moment the RBI flags suspicious transactions in Harshad's SBI account?",
+    "options_tr": [
+      "Dalal Street Ka Dariya",
+      "Kundli Mein Shani",
+      "Cobra Killer",
+      "Paise Ki Dukaan"
+    ],
+    "options_en": [
+      "Dalal Street Ka Dariya",
+      "Kundli Mein Shani",
+      "Cobra Killer",
+      "Paise Ki Dukaan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "5. bölümün adı 'Kundli Mein Shani'dir (Doğum Haritasında Satürn); Harshad'ın talihinin dönmeye başladığı kırılmayı anlatır.",
+    "explanation_en": "Episode 5 is titled 'Kundli Mein Shani', marking the astrological omen of trouble as the RBI scrutinizes Harshad's SBI account.",
+    "imageAsset": "assets/images/questions/show_023_q38.png",
+    "visualPrompt_en": "Minimalist brass astrolabe and a ringed planet sphere resting on a dark velvet cloth beside a ledger, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_023_q39",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 3 saniyelik enstrümantal parça, Kabir Café grubunun 15. yüzyıl azizi Kabirdas'ın şiirine dayanan ve dizide kullanılan diğer şarkısı hangisine gönderme yapar?",
+    "question_en": "This 3-second folk motif references Kabir Café's other track featured in Scam 1992, based on Kabirdas's poetry—what is its title?",
+    "options_tr": [
+      "Risk Se Ishq",
+      "Bambai Meri Jaan",
+      "Do Din Ki Zindagi Hai, Do Din Ka Mela",
+      "Dalal Street Blues"
+    ],
+    "options_en": [
+      "Risk Se Ishq",
+      "Bambai Meri Jaan",
+      "Do Din Ki Zindagi Hai, Do Din Ka Mela",
+      "Dalal Street Blues"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizide Kabir Café'nin 'Matkar Maya Ko Ahankar' dışında 'Do Din Ki Zindagi Hai, Do Din Ka Mela' şarkısı da yer almaktadır.",
+    "explanation_en": "Alongside 'Matkar Maya Ko Ahankar', the series features Kabir Café's 'Do Din Ki Zindagi Hai, Do Din Ka Mela'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_023_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second Indian folk acoustic guitar and light percussion loop."
+  },
+  {
+    "id": "show_023_q40",
+    "showId": "show_023",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 2 saniyelik arşiv kayıt efekti, 10. bölümün en sonunda Sucheta Dalal'ın dış sesinin ardından ekrana gelen hangi gerçek görüntünün ses dokusunu temsil eder?",
+    "question_en": "This 2-second archival tape sound represents the closing clip at the very end of episode 10, featuring whom?",
+    "options_tr": [
+      "CBI Direktörü K. Das'ın meclis ifadesi",
+      "Pratik Gandhi'nin kamera arkası teşekkür konuşması",
+      "Hansal Mehta'nın set günlüğü kaydı",
+      "Gerçek Harshad Mehta'nın bir röportajından video kesiti"
+    ],
+    "options_en": [
+      "CBI Director K. Das's parliamentary testimony",
+      "Pratik Gandhi's behind-the-scenes speech",
+      "Hansal Mehta's set diary recording",
+      "An archival interview video excerpt featuring the real Harshad Mehta"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Final bölümü Sucheta Dalal'ın dış sesi ve gerçek Harshad Mehta'nın yer aldığı bir röportaj kesitiyle sona erer.",
+    "explanation_en": "Episode 10 concludes with Sucheta Dalal's voiceover followed by a video excerpt of an interview with the real Harshad Mehta.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_023_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second vintage 1990s VHS broadcast static and faint muffled studio interview ambience."
+  }
+]

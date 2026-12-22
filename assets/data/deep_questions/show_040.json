@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_040_q01",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İngiliz bilim kurgu antoloji dizisi Black Mirror'ın yaratıcısı ve neredeyse tüm bölümlerinin yazarı kimdir?",
+    "question_en": "Who created the British sci-fi anthology series Black Mirror and wrote nearly all of its episodes?",
+    "options_tr": [
+      "Charlie Brooker",
+      "Russell T Davies",
+      "Steven Moffat",
+      "J.J. Abrams"
+    ],
+    "options_en": [
+      "Charlie Brooker",
+      "Russell T Davies",
+      "Steven Moffat",
+      "J.J. Abrams"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Charlie Brooker, diziyi Alacakaranlık Kuşağı'ndan (The Twilight Zone) esinlenerek yaratmıştır.",
+    "explanation_en": "Charlie Brooker created Black Mirror, drawing inspiration from The Twilight Zone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q02",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Black Mirror'ın adı neye gönderme yapar?",
+    "question_en": "What does the title 'Black Mirror' refer to?",
+    "options_tr": [
+      "Karanlık bir ortaçağ kehanetine",
+      "Kapalı haldeki telefon, televizyon ve bilgisayar ekranlarının yansıttığı karanlık ekrana",
+      "Uzaydaki bir kara deliğe",
+      "Gizli bir İngiliz istihbarat birimine"
+    ],
+    "options_en": [
+      "A dark medieval prophecy",
+      "The cold, shiny dark screen of a turned-off phone, monitor, or TV",
+      "A black hole in space",
+      "A secret British spy unit"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Brooker'a göre her duvarda, her masada ve her avuç içinde bulunan 'kara ayna' teknolojiyle ilişkimizi yansıtır.",
+    "explanation_en": "The title refers to the black, reflective screens of smartphones, monitors, and TVs when switched off.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q03",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Black Mirror ilk iki sezonunu İngiltere'de hangi kanalda yayınladıktan sonra Netflix'e geçmiştir?",
+    "question_en": "On which British network did Black Mirror air its first two series and 'White Christmas' before moving to Netflix?",
+    "options_tr": [
+      "ITV",
+      "BBC One",
+      "Channel 4",
+      "Sky Atlantic"
+    ],
+    "options_en": [
+      "ITV",
+      "BBC One",
+      "Channel 4",
+      "Sky Atlantic"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizi 2011–2014 arasında Channel 4'ta yayınlandıktan sonra 2016'da 3. sezonla birlikte Netflix'e geçti.",
+    "explanation_en": "The first two series and the 2014 special aired on Channel 4 before Netflix acquired the show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q04",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "3. sezonun 'Nosedive' bölümünde Lacie Pound'ın takıntılı olduğu sistemde herkes birbirine ne üzerinden puan verir?",
+    "question_en": "In Season 3's 'Nosedive,' how do people rate every single social interaction in Lacie Pound's world?",
+    "options_tr": [
+      "Yüz tanıma kameralarının alkışıyla",
+      "Banka kredisiyle",
+      "Kırmızı ve yeşil kartlarla",
+      "Akıllı telefonlardaki 1'den 5'e kadar yıldız puanlamasıyla"
+    ],
+    "options_en": [
+      "Facial-recognition applause",
+      "Bank credit scores",
+      "Red and green cards",
+      "A 1-to-5 star rating system via smartphones and eye implants"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yıldız puanı 4.5'in altına düştüğünde ev kiralayamayan Lacie, bölüm sonunda hapiste tüm puanlama sisteminden kurtulup küfürleşerek özgürleşir.",
+    "explanation_en": "In 'Nosedive,' a 1-to-5 star rating dictates social status, until Lacie loses everything and finds freedom in jail.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q05",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "2018'de yayınlanan ve izleyicinin ana karakter Stefan Butler adına seçimler yapabildiği etkileşimli Black Mirror filminin adı nedir?",
+    "question_en": "What is the title of the 2018 interactive Black Mirror film where viewers make choices for programmer Stefan Butler?",
+    "options_tr": [
+      "Bandersnatch",
+      "White Christmas",
+      "San Junipero",
+      "Black Museum"
+    ],
+    "options_en": [
+      "Bandersnatch",
+      "White Christmas",
+      "San Junipero",
+      "Black Museum"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Black Mirror: Bandersnatch, izleyicinin yönlendirdiği dallanan senaryosuyla büyük ses getirmiştir.",
+    "explanation_en": "Black Mirror: Bandersnatch lets viewers make branching decisions for young game programmer Stefan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q06",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "3. sezonun 'San Junipero' bölümünde Kelly ve Yorkie karakterlerinin buluştuğu, 1980'ler atmosferindeki mekanın adı nedir?",
+    "question_en": "In Season 3's 'San Junipero,' what is the name of the simulated coastal town where Kelly and Yorkie meet?",
+    "options_tr": [
+      "Tucker's",
+      "San Junipero",
+      "Saint Juniper",
+      "Juniper Bay"
+    ],
+    "options_en": [
+      "Tucker's",
+      "San Junipero",
+      "Saint Juniper",
+      "Juniper Bay"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Belinda Carlisle'ın 'Heaven Is a Place on Earth' şarkısıyla hafızalara kazınan 'San Junipero', diziye ilk Emmy ödüllerini kazandırdı.",
+    "explanation_en": "San Junipero is the simulated nostalgia town that earned the series consecutive Emmy wins.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q07",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 4.2 puanlı pembe akıllı telefon arayüzü, hangi ünlü Black Mirror bölümünün temel mekaniğini simgeler?",
+    "question_en": "Which famous Black Mirror episode is symbolized by this pastel-pink smartphone showing a 4.2-star rating?",
+    "options_tr": [
+      "Joan Is Awful",
+      "Smithereens",
+      "Nosedive",
+      "Shut Up and Dance"
+    ],
+    "options_en": [
+      "Joan Is Awful",
+      "Smithereens",
+      "Nosedive",
+      "Shut Up and Dance"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bryce Dallas Howard'ın oynadığı Lacie, 4.5 puana ulaşmak için çabalarken puanı hızla düşer.",
+    "explanation_en": "In 'Nosedive,' Lacie desperately tries to boost her 4.2 rating to 4.5.",
+    "imageAsset": "assets/images/questions/show_040_q07.png",
+    "visualPrompt_en": "Pastel pink smartphone displaying five star icons with four filled in gold on a soft cream background, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q08",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el yapımı beyaz çatal sembolü, 2. sezonun 'White Bear' bölümünde her gün hafızası silinen Victoria'nın etrafındaki izleyicilerin telefonlarında ve maskelerinde görülen hangi semboldür?",
+    "question_en": "Which Season 2 episode features this eerie white three-pronged glyph worn by masked hunters and bystanders?",
+    "options_tr": [
+      "Metalhead",
+      "White Christmas",
+      "Shut Up and Dance",
+      "White Bear"
+    ],
+    "options_en": [
+      "Metalhead",
+      "White Christmas",
+      "Shut Up and Dance",
+      "White Bear"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Beyaz sembol, 'White Bear Adalet Parkı'ndaki cezalandırma döngüsünün ve dizinin en bilinen sürpriz sonunun simgesidir.",
+    "explanation_en": "The three-pronged glyph is the emblem of the White Bear Justice Park.",
+    "imageAsset": "assets/images/questions/show_040_q08.png",
+    "visualPrompt_en": "Glowing white three-pronged Y-shaped glyph on a pitch-black smartphone screen, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q09",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 'The Entire History of You' bölümünde insanların kulaklarının arkasına yerleştirilen ve tüm anıları geri sarıp oynatabilen 'grain' cihazının sesini simgeler; Liam bu cihazla neyi ortaya çıkarır?",
+    "question_en": "In 'The Entire History of You,' what painful truth does Liam uncover by obsessing over his 'grain' memory recordings?",
+    "options_tr": [
+      "Eşi Ffion'ın kendisini Jonas ile aldattığını",
+      "İşteki patronunun hırsız olduğunu",
+      "Kendi çocukluk anılarının silindiğini",
+      "Komşusunun katil olduğunu"
+    ],
+    "options_en": [
+      "That his wife Ffion cheated on him with Jonas",
+      "That his boss was stealing",
+      "That his childhood memories were erased",
+      "That his neighbor was a killer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bölümün sonunda Liam, jilet alıp kendi kulağının arkasındaki 'grain' çipini kesip çıkarır.",
+    "explanation_en": "Liam forces Ffion to replay her memories, proving her affair with Jonas, before cutting out his own grain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_040_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated high-tech digital rewind whir and soft optical chime."
+  },
+  {
+    "id": "show_040_q10",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 'Fifteen Million Merits' bölümünde insanların sürekli sabit bisiklet çevirerek kazandığı 'merit' puanlarını simgeler; Bing Madsen sahneye çıktığında elinde ne vardır?",
+    "question_en": "In 'Fifteen Million Merits,' after Bing Madsen pedals endlessly to reach the 'Hot Shot' stage, what does he hold to his throat during his furious speech?",
+    "options_tr": [
+      "Bir mikrofon",
+      "Kırık bir cam parçası",
+      "Bir elma",
+      "Bir saat"
+    ],
+    "options_en": [
+      "A microphone",
+      "A shard of broken glass",
+      "An apple",
+      "A watch"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bing cam parçasını boğazına dayayıp sistemi yerden yere vurur; ancak jüriler bunu 'harika bir performans' sanıp ona kendi programını verir.",
+    "explanation_en": "Bing holds a shard of glass to his neck and rants against the system, only for the judges to commodify his rage into a show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_040_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated steady mechanical exercise-bike whirring followed by a sharp glass chime."
+  },
+  {
+    "id": "show_040_q11",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun açılış bölümü 'The National Anthem'da Başbakan Michael Callow, kaçırılan prensesin serbest bırakılması için gelen şantajı duyunca ilk tepkisi ne olur?",
+    "question_en": "In the series premiere 'The National Anthem,' what is Prime Minister Michael Callow's blunt first reaction to the kidnapper's demand?",
+    "options_tr": [
+      "'Fidye ne kadarsa ödeyin.'",
+      "'Hemen orduyu gönderin.'",
+      "'Domuzla falan yatmayacağım. Birinci sayfa kuralı, bu olmayacak.'",
+      "'Basına hiçbir şey söylemeyin.'"
+    ],
+    "options_en": [
+      "'Pay whatever ransom they want.'",
+      "'Send in the army immediately.'",
+      "'Well, I'm not fucking a pig. Page one, that's not happening.'",
+      "'Tell the press nothing.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ancak kamuoyu baskısı artınca Başbakan canlı yayında talebi yerine getirmek zorunda kalır—üstelik prensesin 30 dakika önce serbest bırakıldığı ortaya çıkar.",
+    "explanation_en": "Callow flatly refuses at first, only for public pressure to force him on air—unaware the princess was already released.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q12",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'White Christmas' özel bölümünde Matt Trent (Jon Hamm), bir kullanıcının bilincinin dijital kopyasına ('Cookie') ne yaparak itaat etmesini sağlar?",
+    "question_en": "In 'White Christmas,' how does Matt Trent (Jon Hamm) break a digital consciousness ('Cookie') into obeying its host?",
+    "options_tr": [
+      "Elektrik şoku vererek",
+      "Şifrelerini çalarak",
+      "Ona sahte anılar yükleyerek",
+      "Zaman algısını hızlandırıp boşlukta aylar/yıllar geçirterek"
+    ],
+    "options_en": [
+      "By using electric shocks",
+      "By stealing its passwords",
+      "By uploading false memories",
+      "By speeding up its perception of time so months pass in isolation"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bölümün sonunda ise Joe'nun Cookie'sinin zaman ayarı dakikada bin yıla çıkarılıp Noel boyunca hapsolmaya bırakılır.",
+    "explanation_en": "Matt speeds up time inside the Cookie until boredom breaks it; at the end, Joe's Cookie is set to 1,000 years per minute.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q13",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'USS Callister' bölümünde Robert Daly, iş arkadaşlarının dijital DNA klonlarını neden her istediğini yaptırmakla tehdit eder ve Walton neden karşı koyamaz?",
+    "question_en": "In 'USS Callister,' why does Walton refuse to rebel against Robert Daly's tyranny inside the Space Fleet simulation?",
+    "options_tr": [
+      "Daly, Walton'ın 6 yaşındaki oğlu Tommy'nin kopyasını hava kilidinden uzaya atıp öldürerek babasına izlettiği için",
+      "Daly şirketin tüm hisselerine sahip olduğu için",
+      "Walton hafızasını kaybettiği için",
+      "Gemi yakıtı bittiği için"
+    ],
+    "options_en": [
+      "Because Daly cloned Walton's 6-year-old son Tommy and threw him out an airlock in front of Walton",
+      "Because Daly owned the company",
+      "Because Walton lost his memory",
+      "Because the ship ran out of fuel"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bölümün sonunda Nanette ve ekip kaçarken Walton, Daly'ye 'Oğlumu hava kilidinden attın, cehenneme kadar yolun var!' diye haykırır.",
+    "explanation_en": "Walton reveals Daly cloned his young son Tommy from a lollipop and ejected him into space, keeping Walton compliant.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q14",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Black Museum' bölümünde Jack'in ölen eşi Carrie'nin bilinci, Jack ve yeni sevgilisi tarafından sonunda hangi nesnenin içine hapsedilir ve sadece hangi iki cümleyi söyleyebilir?",
+    "question_en": "In 'Black Museum,' into what object is Carrie's consciousness eventually transferred, limiting her to only two phrases?",
+    "options_tr": [
+      "Bir kahve makinesine; 'Coffee ready' ve 'Good morning'",
+      "Oyuncak bir maymunun içine; 'Monkey loves you' ve 'Monkey needs a hug'",
+      "Bir akvaryum balığına; 'Feed me' ve 'Swim'",
+      "Bir robota; 'Yes' ve 'No'"
+    ],
+    "options_en": [
+      "A coffee maker; 'Coffee ready' and 'Good morning'",
+      "A stuffed toy monkey; 'Monkey loves you' and 'Monkey needs a hug'",
+      "A robotic fish; 'Feed me' and 'Swim'",
+      "A tablet; 'Yes' and 'No'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "BM'nin bilinçlerin en az 5 duygu ifade edemeyen formatlara aktarılmasını yasaklaması üzerine maymun müzede suç kanıtı olarak sergilenir.",
+    "explanation_en": "Trapped inside the plush monkey, Carrie can only say 'Monkey loves you' and 'Monkey needs a hug.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q15",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Shut Up and Dance' bölümünde Kenny'yi bisikletle banka soygununa ve ormanda ölümüne dövüşe kadar zorlayan anonim şantajcılar, sonunda tüm kurbanlara ne gönderir?",
+    "question_en": "In 'Shut Up and Dance,' after forcing Kenny through a bank robbery and a fight to the death, what image do the blackmailers text him right as they leak his secret?",
+    "options_tr": [
+      "Siyah ayna logosu",
+      "Kuru kafa",
+      "Trollface (İnternet trolü yüzü)",
+      "Saat ikonu"
+    ],
+    "options_en": [
+      "The Black Mirror logo",
+      "A skull",
+      "A Trollface meme",
+      "A clock icon"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Annesi ağlayarak arayıp 'Çocuklara baktığını söylüyorlar Kenny!' dediğinde telefona sadece bir Trollface mesajı gelir.",
+    "explanation_en": "Right as Kenny's mother calls in tears over the leaked video, the hackers send him a Trollface meme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q16",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Hang the DJ' bölümünde Amy ve Frank'in flört uygulaması 'Coach'a isyan edip duvardan tırmanarak kaçtıkları an aslında neyin gerçekleştiğini ortaya çıkarır?",
+    "question_en": "In 'Hang the DJ,' what does Amy and Frank climbing over the wall together reveal about their entire world?",
+    "options_tr": [
+      "Uzay gemisinde uyuduklarını",
+      "İkisinin de yapay zeka virüsü olduğunu",
+      "Bir hapishane deneyinde olduklarını",
+      "Gerçek dünyadaki bir flört uygulamasının 1000 simülasyonundan 998'inde isyan edip %99.8 eşleşme skoru çıkardıklarını"
+    ],
+    "options_en": [
+      "That they are asleep on a spaceship",
+      "That they are both computer viruses",
+      "That they are in a prison experiment",
+      "That they are inside 1,000 app simulations—and rebelling together 998 times proves their 99.8% real-world match"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gerçek hayattaki barda uygulama ikisine '%99.8 Eşleşme' sonucunu verir ve The Smiths'in 'Panic' şarkısı çalar.",
+    "explanation_en": "In reality, the dating app calculates a 99.8% match because 998 out of 1,000 simulations chose to rebel together.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q17",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "6. sezonun 'Joan Is Awful' bölümünde Streamberry platformu, sıradan bir kadın olan Joan'ın hayatını gerçek zamanlı diziye dönüştürmek için kimi kendi dijital ikizi (deepfake) olarak kullanır?",
+    "question_en": "In Season 6's 'Joan Is Awful,' which actress's digital likeness plays Joan in Streamberry's real-time AI adaptation of her life?",
+    "options_tr": [
+      "Salma Hayek",
+      "Cate Blanchett",
+      "Anne Hathaway",
+      "Sandra Bullock"
+    ],
+    "options_en": [
+      "Salma Hayek",
+      "Cate Blanchett",
+      "Anne Hathaway",
+      "Sandra Bullock"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gerçek Joan (Annie Murphy) bile başka bir katmanın kurgusal versiyonudur; dizideki Joan'ı Salma Hayek, onun altındaki katmanı ise Cate Blanchett simgeler.",
+    "explanation_en": "Salma Hayek plays the Streamberry version of Joan, who herself turns out to be a 'fictitious level' of the real Joan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q18",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki peluş oyuncak maymun, 4. sezonun 'Black Museum' bölümündeki hangi iki ürpertici cümleyle hafızalara kazınmıştır?",
+    "question_en": "Which two haunting phrases from 'Black Museum' are associated with this plush toy monkey?",
+    "options_tr": [
+      "'Monkey wants out' ve 'Monkey is sad'",
+      "'Monkey loves you' ve 'Monkey needs a hug'",
+      "'Hello Jack' ve 'Help me'",
+      "'Play with me' ve 'Don't leave'"
+    ],
+    "options_en": [
+      "'Monkey wants out' and 'Monkey is sad'",
+      "'Monkey loves you' and 'Monkey needs a hug'",
+      "'Hello Jack' and 'Help me'",
+      "'Play with me' and 'Don't leave'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jack'in merhum eşi Carrie, bu oyuncak maymuna hapsedildiği için sadece bu iki ifadeyle iletişim kurabilir.",
+    "explanation_en": "Carrie's consciousness is trapped inside the toy monkey, able only to say 'Monkey loves you' and 'Monkey needs a hug.'",
+    "imageAsset": "assets/images/questions/show_040_q18.png",
+    "visualPrompt_en": "Small brown plush toy monkey sitting inside a glass museum display case under a spotlight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q19",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük metalik robot arı, 3. sezon finali 'Hated in the Nation'da hangi sosyal medya etiketinin kurbanlarını hedef alır?",
+    "question_en": "In Season 3's 'Hated in the Nation,' what social media hashtag triggers these autonomous mechanical bees to hunt their targets?",
+    "options_tr": [
+      "#WhiteBear",
+      "#CancelNow",
+      "#DeathTo",
+      "#Nosedive"
+    ],
+    "options_en": [
+      "#WhiteBear",
+      "#CancelNow",
+      "#DeathTo",
+      "#Nosedive"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İnsanlar şaka sanarak '#DeathTo' etiketiyle oy verdikçe otonom arılar (ADI) hedefteki kişileri öldürür—finalde ise oy veren herkes hedef olur.",
+    "explanation_en": "Whoever tops the daily '#DeathTo' poll is killed by the hacked Autonomous Drone Insects.",
+    "imageAsset": "assets/images/questions/show_040_q19.png",
+    "visualPrompt_en": "Tiny silver mechanical robotic honeybee with translucent wings hovering beside a black smartphone, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q20",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük beyaz disk ve cam tüp dolusu LOLIPOP şeker, 'USS Callister' bölümünde Robert Daly'nin buzdolabında neyi saklamak için kullandığı nesneyi simgeler?",
+    "question_en": "In 'USS Callister,' what does Robert Daly store inside his bedroom mini-fridge to trap his coworkers in his private game?",
+    "options_tr": [
+      "Şirket hisselerini",
+      "Gizli sunucu şifrelerini",
+      "Eski oyun disketlerini",
+      "İş arkadaşlarının DNA örneklerini (kahve bardağı, lolipop vb.)"
+    ],
+    "options_en": [
+      "Company stock certificates",
+      "Secret server passwords",
+      "Vintage game floppies",
+      "DNA samples of his coworkers (from coffee cups, a lollipop, etc.)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Daly, kahve fincanlarından ve Tommy'nin lolipopundan aldığı DNA'larla ofis çalışanlarını kendi dijital uzay gemisine klonlar.",
+    "explanation_en": "Daly steals DNA from office items and Tommy's lollipop to clone sentient digital copies into his private Space Fleet build.",
+    "imageAsset": "assets/images/questions/show_040_q20.png",
+    "visualPrompt_en": "Mini fridge door slightly open revealing small labeled DNA sample vials beside a red-wrapped lollipop, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q21",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Nosedive' bölümünün sonunda hücredeki iki yabancı—Lacie ve diğer mahkum—göz lensleri olmadan ilk kez puan korkusu duymadan birbirlerine nasıl bağırıp gülerek özgürleşir?",
+    "question_en": "At the end of 'Nosedive,' freed from their rating eye-implants in jail, what do Lacie and the man in the opposite cell happily shout at each other?",
+    "options_tr": [
+      "Birbirlerinin görünüşüyle dalga geçip kahkahalarla 'Fuck you!' diye bağırırlar",
+      "Ağlayarak af dilerler",
+      "Yıldız puanı isterler",
+      "Şarkı söylerler"
+    ],
+    "options_en": [
+      "They trade escalating insults and laugh while yelling 'Fuck you!' at each other",
+      "They cry and beg for mercy",
+      "They ask for 5-star ratings",
+      "They sing a duet"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Puan kaybetme korkusu kalmayınca Lacie hayatında ilk kez içten bir öfke ve kahkaha patlaması yaşar.",
+    "explanation_en": "Without eye implants, Lacie and the man relish the freedom to insult each other honestly and laugh.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_040_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated man and woman trading playful insults and bursting into liberated laughter in a tiled room."
+  },
+  {
+    "id": "show_040_q22",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Playtest' bölümünde Cooper'ın sanal korku oyunu testinde telefonunun çalmasının neye yol açtığını simgeler; Cooper'ın ağzından çıkan son kelime nedir?",
+    "question_en": "In 'Playtest,' when Cooper's phone rings during the neural horror test, it interferes with the upload and kills him; what is his final word?",
+    "options_tr": [
+      "'Katie'",
+      "'Mom' (Anne)",
+      "'Game over'",
+      "'Help'"
+    ],
+    "options_en": [
+      "'Katie'",
+      "'Mom'",
+      "'Game over'",
+      "'Help'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tüm test sadece 0.04 saniye sürmüştür; telefon sinyali çakışınca Cooper'ın beyni yanar ve son sözü 'Mom' olur.",
+    "explanation_en": "The entire ordeal lasts 0.04 seconds; after his mom's call causes interference, Saito asks what he shouted and Katie replies, 'Mom.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_040_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated smartphone vibration buzz followed by a sharp neural static zap."
+  },
+  {
+    "id": "show_040_q23",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'Be Right Back' bölümünde Martha, ölen eşi Ash'in yapay zeka robot kopyasını uçurumdan atlamaya zorladığında robot neden bunu reddeder ve Martha ona ne der?",
+    "question_en": "In 'Be Right Back,' when Martha orders the Ash-2 android to jump off a cliff and it refuses, what heartbreaking truth does she tell him?",
+    "options_tr": [
+      "'Gerçek Ash yüzme bilirdi.'",
+      "'Çok pahalıya mal oldun.'",
+      "'Sen sadece onun düşünmeden yaptığı şeylerin bir performansısın ve bu yeterli değil.'",
+      "'Telefonun şarjı bitiyor.'"
+    ],
+    "options_en": [
+      "'The real Ash knew how to swim.'",
+      "'You cost too much.'",
+      "'You're just a few ripples of you. There's no history to you. You're just a performance of stuff he performed without thinking, and it's not enough.'",
+      "'Your battery is dying.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Gerçek Ash olsa itiraz etmeyeceğini bilen Martha, robotun 'ben hiç intihar düşüncesi belirtmedim' yanıtıyla sarsılır.",
+    "explanation_en": "When the android protests he never expressed suicidal thoughts, Martha realizes he lacks Ash's real history and depth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q24",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "2. sezonun 'The Waldo Moment' bölümünde mavi çizgi film ayısı Waldo'yu seslendiren komedyen Jamie Salter, politikacılara karşı canlı yayında ne der?",
+    "question_en": "In 'The Waldo Moment,' what does comedian Jamie Salter (as the blue cartoon bear Waldo) tell politician Liam Monroe during a live debate?",
+    "options_tr": [
+      "'Vergileri sıfırlayacağım.'",
+      "'Bana oy vermeyin, ben bir robotum.'",
+      "'İngiltere'nin kralı benim.'",
+      "'Sen bir şakasın. Ben uydurma bir ayıyım ama sen benden bile daha az insan görünüyorsun.'"
+    ],
+    "options_en": [
+      "'I will abolish taxes.'",
+      "'Don't vote for me, I'm a robot.'",
+      "'I am the king of England.'",
+      "'You're a joke. You look less human than I do, and I'm a made-up bear.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jamie daha sonra 'Bana oy vermeyin, ben bir hakaretim!' diye yalvarsa da yapımcı Jack Waldo'yu ele geçirir.",
+    "explanation_en": "Jamie mocks Monroe as less human than a cartoon bear—before losing control of Waldo to cynical producer Jack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q25",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "7. sezonun açılış bölümü 'Common People'da Amanda'nın beynindeki Rivermind çipi standart pakette kalınca ders anlatırken ağzından istemsizce ne çıkmaya başlar?",
+    "question_en": "In Season 7's 'Common People,' when Amanda remains on the basic Rivermind tier, what involuntary interruption begins coming out of her mouth mid-sentence?",
+    "options_tr": [
+      "Duruma uygun reklam metinleri ('Honey Nugs' vb.)—Amanda bunu 'ticari Tourette' diye niteler",
+      "Rastgele şarkı sözleri",
+      "Eski sevgilisinin adı",
+      "Japonca kelimeler"
+    ],
+    "options_en": [
+      "Contextually targeted advertisements ('Honey Nugs', etc.)—which Amanda calls 'commercial fucking Tourette's'",
+      "Random song lyrics",
+      "Her ex's name",
+      "Japanese phrases"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Reklamları kapatmanın tek yolu 'Rivermind Plus'a yükseltmektir; çift bunu karşılayamaz.",
+    "explanation_en": "Amanda involuntarily recites ads mid-lesson unless they pay to upgrade to Rivermind Plus.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q26",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. sezonun 'Smithereens' bölümünde kaçırdığı gencin şirketin CEO'su değil sadece bir stajyer olduğunu öğrenen Chris Gillhaney nasıl bir sinir krizi geçirir?",
+    "question_en": "In Season 5's 'Smithereens,' why does kidnapper Chris Gillhaney erupt in anger upon learning his hostage Jaden is just an intern?",
+    "options_tr": [
+      "CEO'nun tatilde olduğunu öğrendiği için",
+      "Modern şirketlerde herkesin çok genç giyindiğini ve hiyerarşinin anlaşılmadığını söyleyip 'Neden stajyer gibi giyinmedin?!' diye bağırır",
+      "Arabasının benzini bittiği için",
+      "Telefonunun şifresini unuttuğu için"
+    ],
+    "options_en": [
+      "Because the CEO was on vacation",
+      "He rants that everyone at modern tech firms looks like gap-year kids and yells, 'Why didn't you dress like a fucking intern?!'",
+      "Because his car ran out of gas",
+      "Because he forgot his password"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Andrew Scott'ın canlandırdığı Chris, herkesin telefonlara bağımlı hale gelmesini 'zincirleme sigara içmek' gibi diye eleştirir.",
+    "explanation_en": "Andrew Scott's Chris rants about modern tech culture and phone addiction after realizing he kidnapped an intern.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q27",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "6. sezonun 'Demon 79' bölümünde Nida üç günde üç insan öldürme görevinde başarısız olunca şeytan Gaap ona nasıl bir teklif sunar?",
+    "question_en": "In Season 6's 'Demon 79,' when Nida fails to complete the three murders and Gaap is cast into eternal oblivion, what offer does Gaap make her?",
+    "options_tr": [
+      "Başka birini kurban etmesini ister",
+      "Zamanı üç gün geri alır",
+      "Kurallardaki bir boşluk sayesinde insan bir yoldaşla birlikte sonsuz hiçliğe gelebileceğini söyler ve Nida kabul eder",
+      "Polise teslim olmasını söyler"
+    ],
+    "options_en": [
+      "He picks another victim",
+      "He rewinds time by three days",
+      "He finds a loophole allowing a human companion to join him in eternal oblivion, and Nida agrees",
+      "He tells her to surrender to police"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dışarıda nükleer kıyamet başlarken Nida, 'Deneyeyim bari' diyerek Gaap ile hiçliğe yürür.",
+    "explanation_en": "As nuclear apocalypse erupts outside, Nida accepts Gaap's offer to accompany him into eternal oblivion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q28",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "7. sezonun 'USS Callister: Into Infinity' bölümü Black Mirror tarihinde hangi ilki gerçekleştirmiştir?",
+    "question_en": "What franchise first did the 2025 Season 7 episode 'USS Callister: Into Infinity' mark for Black Mirror?",
+    "options_tr": [
+      "Tamamen animasyon olması",
+      "Tamamen siyah-beyaz olması",
+      "3 saat sürmesi",
+      "Doğrudan devam bölümü (sequel episode) çekilen ilk Black Mirror hikayesi olması"
+    ],
+    "options_en": [
+      "The first fully animated episode",
+      "The first black-and-white episode",
+      "The first 3-hour episode",
+      "The first Black Mirror episode to serve as a direct sequel to an earlier installment"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "4. sezonun Emmy ödüllü 'USS Callister' bölümü, 7. sezonda 'Into Infinity' ile devam ettirilmiştir.",
+    "explanation_en": "'USS Callister: Into Infinity' marked the first direct continuation of a previous Black Mirror story.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q29",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki tek gözlü siyah-beyaz robot köpek, 4. sezonun tamamen siyah-beyaz çekilen ve tek bir hayatta kalma kovalamacasını anlatan hangi bölümünü simgeler?",
+    "question_en": "Which stark black-and-white Season 4 survival episode is represented by this four-legged robotic hound?",
+    "options_tr": [
+      "Metalhead",
+      "Crocodile",
+      "Arkangel",
+      "Men Against Fire"
+    ],
+    "options_en": [
+      "Metalhead",
+      "Crocodile",
+      "Arkangel",
+      "Men Against Fire"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Maxine Peake'in oynadığı Bella, bir kutu dolusu peluş oyuncak ayı için bu acımasız 'köpek' robotlarından kaçar.",
+    "explanation_en": "In 'Metalhead,' Bella is relentlessly hunted by robotic 'dogs' after scavenging a warehouse.",
+    "imageAsset": "assets/images/questions/show_040_q29.png",
+    "visualPrompt_en": "Four-legged matte-gray robotic guard dog with a single glowing camera eye on a desolate rocky moor, black and white, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q30",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki banyo küvetinde duran küçük dijital bebek/robot oyuncak (Ashley Too), 5. sezonda hangi ünlü şarkıcının canlandırdığı pop yıldızının beyninden kopyalanmıştır?",
+    "question_en": "Which real-life singer plays pop star Ashley O, whose brain is copied into this talking 'Ashley Too' doll in Season 5?",
+    "options_tr": [
+      "Lady Gaga",
+      "Miley Cyrus",
+      "Taylor Swift",
+      "Billie Eilish"
+    ],
+    "options_en": [
+      "Lady Gaga",
+      "Miley Cyrus",
+      "Taylor Swift",
+      "Billie Eilish"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sınırlayıcısı kırılan Ashley Too küfür etmeye ve gerçek Ashley'nin tüm benliğini yansıtmaya başlar.",
+    "explanation_en": "Miley Cyrus plays Ashley O and voices Ashley Too, whose personality explodes once her limiter is removed.",
+    "imageAsset": "assets/images/questions/show_040_q30.png",
+    "visualPrompt_en": "Small purple-haired futuristic plastic doll with glowing blue eyes sitting on a workbench beside a snapped computer chip, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q31",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Fifteen Million Merits' bölümünde Abi'nin tuvalette şarkı söylerken Bing tarafından duyulduğu sahneyi simgeler; Abi hangi şarkıyı söyler?",
+    "question_en": "In 'Fifteen Million Merits,' what song does Bing hear Abi singing in the bathroom before gifting her his 15 million merits?",
+    "options_tr": [
+      "The Smiths – 'Panic'",
+      "Belinda Carlisle – 'Heaven Is a Place on Earth'",
+      "Irma Thomas – 'Anyone Who Knows What Love Is (Will Understand)'",
+      "ABBA – 'Chiquitita'"
+    ],
+    "options_en": [
+      "The Smiths – 'Panic'",
+      "Belinda Carlisle – 'Heaven Is a Place on Earth'",
+      "Irma Thomas – 'Anyone Who Knows What Love Is (Will Understand)'",
+      "ABBA – 'Chiquitita'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bu şarkı daha sonra Black Mirror evreninin birçok bölümünde (White Christmas, Men Against Fire, Crocodile vb.) gizli bir motif olarak tekrar çalar.",
+    "explanation_en": "Abi's song 'Anyone Who Knows What Love Is' becomes a recurring musical Easter egg across multiple Black Mirror episodes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_040_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated soulful 1960s-style slow ballad vocal hum with light room reverb."
+  },
+  {
+    "id": "show_040_q32",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'USS Callister' bölümünde Robert Daly'nin simülasyondan çıkmak istediğinde söylediği komutu ve finalde gemisi silinirken çaresizce bağırdığı cümleyi simgeler; bu komut nedir?",
+    "question_en": "In 'USS Callister,' what voice command does Robert Daly normally use to leave the game—and scream hysterically at the end when trapped?",
+    "options_tr": [
+      "'Delete build!'",
+      "'Log out!'",
+      "'Pause simulation!'",
+      "'Exit game!'"
+    ],
+    "options_en": [
+      "'Delete build!'",
+      "'Log out!'",
+      "'Pause simulation!'",
+      "'Exit game!'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Klonlar wormhole'dan geçip oyun derlemesini silerken Daly 'EXIT FUCKING GAME!' diye haykırır ama gerçek bedeninin içinde hapsolur.",
+    "explanation_en": "As his private build is deleted around him, Daly screams 'EXIT FUCKING GAME!' to no avail.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_040_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated panicked male voice shouting a command into an empty digital void."
+  },
+  {
+    "id": "show_040_q33",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Black Mirror hangi 3 bölümüyle üst üste üç kez Primetime Emmy 'En İyi Televizyon Filmi' (Outstanding Television Movie) ödülünü kazanmıştır?",
+    "question_en": "Which three Black Mirror episodes won the Primetime Emmy Award for Outstanding Television Movie consecutively?",
+    "options_tr": [
+      "San Junipero, USS Callister ve Bandersnatch",
+      "White Christmas, Nosedive ve Black Museum",
+      "Fifteen Million Merits, White Bear ve Shut Up and Dance",
+      "Hang the DJ, Metalhead ve Joan Is Awful"
+    ],
+    "options_en": [
+      "San Junipero, USS Callister, and Bandersnatch",
+      "White Christmas, Nosedive, and Black Museum",
+      "Fifteen Million Merits, White Bear, and Shut Up and Dance",
+      "Hang the DJ, Metalhead, and Joan Is Awful"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi, 'San Junipero', 'USS Callister' ve etkileşimli film 'Bandersnatch' ile üç kez üst üste bu Emmy'yi kazandı.",
+    "explanation_en": "Black Mirror won three consecutive Television Movie Emmys for 'San Junipero,' 'USS Callister,' and 'Bandersnatch.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q34",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Hangi ünlü Hollywood oyuncusu, 1. sezonun 'The Entire History of You' bölümünü sinema filmine uyarlamak için haklarını almakla ilgilendiğini açıklamıştır?",
+    "question_en": "Which Hollywood actor famously expressed interest in adapting the Season 1 episode 'The Entire History of You' into a feature film?",
+    "options_tr": [
+      "Leonardo DiCaprio",
+      "Robert Downey Jr.",
+      "Brad Pitt",
+      "Matt Damon"
+    ],
+    "options_en": [
+      "Leonardo DiCaprio",
+      "Robert Downey Jr.",
+      "Brad Pitt",
+      "Matt Damon"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Robert Downey Jr. bu bölümün film haklarını alıp uyarlamayı düşündüğünü açıklamıştı.",
+    "explanation_en": "Robert Downey Jr. famously optioned 'The Entire History of You' for a potential film adaptation.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q35",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "7. sezonun 'Plaything' bölümünde efsanevi oyun tasarımcısı Colin Ritman, Cameron Walker'a çoğu oyunun aksine 'Thronglets' yazılımının amacının ne olmadığını söyler?",
+    "question_en": "In Season 7's 'Plaything,' what does game designer Colin Ritman say the Thronglets are NOT about compared to most games?",
+    "options_tr": [
+      "Yarış oyunu olduğunu",
+      "Para kazanma oyunu olduğunu",
+      "'Çatışma, öldürme, fethetme gibi mağara adamı işleri' olmadığını; onları kontrol edemeyeceğini söyler",
+      "Zaman yolculuğu simülasyonu olduğunu"
+    ],
+    "options_en": [
+      "A racing game",
+      "A money-making game",
+      "'Conflict. Killing. Conquering. Caveman stuff'—and tells him he cannot control them",
+      "A time-travel simulation"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ritman, Thronglets'in Sonic gibi kuklalar olmadığını, kolektif bir zihinle büyüyen canlı bireyler olduğunu vurgular.",
+    "explanation_en": "Ritman tells Cameron that Thronglets are living individuals bound by a collective mind, not puppets like Sonic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q36",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "3. sezonun 'Men Against Fire' bölümünde askerlerin düşmanları 'Roaches' (Hamam böcekleri) olarak görmesini sağlayan nöral implant sisteminin adı nedir?",
+    "question_en": "In Season 3's 'Men Against Fire,' what is the name of the neural implant system that makes soldiers perceive targeted humans as monstrous 'roaches'?",
+    "options_tr": [
+      "Cookie",
+      "Grain",
+      "Arkangel",
+      "MASS"
+    ],
+    "options_en": [
+      "Cookie",
+      "Grain",
+      "Arkangel",
+      "MASS"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "MASS implantı, askerlerin empatisini bastırmak için hedef aldıkları köylüleri canavarca gösterir ve kokularını maskeler.",
+    "explanation_en": "The MASS neural implant alters soldiers' sight, hearing, and smell so they dehumanize their targets.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q37",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "4. sezonun 'USS Callister' bölümünün sonunda, uzay boşluğunda çalışan çevrimiçi 'Infinity' evrenine açılan ekip hangi sesli oyuncu tarafından seslendirilen 'Gamer691' ile karşılaşır?",
+    "question_en": "At the end of 'USS Callister,' which famous actor makes an uncredited voice cameo as the rude online player 'Gamer691'?",
+    "options_tr": [
+      "Aaron Paul",
+      "Bryan Cranston",
+      "Jesse Plemons",
+      "Jon Hamm"
+    ],
+    "options_en": [
+      "Aaron Paul",
+      "Bryan Cranston",
+      "Jesse Plemons",
+      "Jon Hamm"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aaron Paul'ün seslendirdiği Gamer691, 'Noel'in kutlu olsun... Ticaret mi yapacağız yoksa birbirimizi mi patlatacağız?' diyerek ekibi tehdit eder.",
+    "explanation_en": "Aaron Paul voices Gamer691, who threatens to blast them out of his quadrant unless they trade.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q38",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki '1984' tarihli ahşap masa ve 'Bandersnatch' yazılı eski kaset oyunu kutusu, Stefan'ın hangi seçimi yaparken sürekli aynı karanlık döngüye girdiğini simgeler?",
+    "question_en": "Which pivotal choice in 'Black Mirror: Bandersnatch' does this 1984 ZX Spectrum cassette and desk symbolize?",
+    "options_tr": [
+      "Kraliçe Elizabeth'e suikast düzenlemesi",
+      "Tuckersoft'ta oyunu tek başına evden mi yoksa stüdyodan mı yazacağına karar vermesi ve babasıyla çatışması",
+      "San Junipero'ya yüklenmesi",
+      "Ash robotunu satın alması"
+    ],
+    "options_en": [
+      "Assassinating Queen Elizabeth",
+      "Choosing whether to accept Tuckersoft's in-house offer or work alone at home while spiraling with his father",
+      "Uploading to San Junipero",
+      "Buying an Ash android"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Stefan, Tuckersoft'ta çalışmayı kabul ederse oyun aceleye gelip kötü puan alır ve zaman çizelgesi başa sarar.",
+    "explanation_en": "Accepting Mohan Thakur's offer to develop the game in-house results in a rushed flop, forcing the viewer to try another branch.",
+    "imageAsset": "assets/images/questions/show_040_q38.png",
+    "visualPrompt_en": "1980s retro computer cassette tape beside a small CRT monitor and branching flowchart notes on a cluttered wooden desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_040_q39",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'White Bear' bölümünün sonunda Victoria Skillane'in tüm yaşadıklarının aslında ne olduğunu anladığı anda arkadan gelen alkış ve telefon kamerası seslerini simgeler; Victoria'nın işlediği gerçek suç nedir?",
+    "question_en": "At the end of 'White Bear,' when the set reveals a live audience applauding Victoria's torment, what was her real crime?",
+    "options_tr": [
+      "Başbakanı kaçırması",
+      "Banka soygunu yapması",
+      "Nişanlısının küçük bir kızı kaçırıp öldürmesini telefonla videoya çekip izlemesi",
+      "Bir Cookie'yi silmesi"
+    ],
+    "options_en": [
+      "Kidnapping the Prime Minister",
+      "Robbing a bank",
+      "Filming her fiancé abducting and murdering a young girl",
+      "Deleting a Cookie"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Victoria her gün hafızası silinerek ziyaretçilerin telefonlarıyla çektiği aynı işkence parkında cezalandırılır.",
+    "explanation_en": "Victoria's memory is wiped daily so park visitors can film her terror as punishment for filming a child's murder.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_040_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated smartphone camera shutter clicks mixed with eerie theatrical applause."
+  },
+  {
+    "id": "show_040_q40",
+    "showId": "show_040",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Crocodile' bölümünde sigorta müfettişi Shazia'nın insanların anılarını doğrulamak için kullandığı 'Recaller' cihazının sesini simgeler; Shazia bölümün sonunda katilin kimliğini nasıl ele verir?",
+    "question_en": "In 'Crocodile,' Shazia uses a 'Recaller' memory device to investigate an accident; how do police ultimately catch Mia at the very end?",
+    "options_tr": [
+      "Mia'nın itirafıyla",
+      "Mia'nın telefonunu dinleyerek",
+      "Güvenlik kamerası bularak",
+      "Olay yerindeki kör bebeğin değil, kafesteki kobayın (guinea pig) hafızasını tarayarak"
+    ],
+    "options_en": [
+      "Through Mia's confession",
+      "By tapping Mia's phone",
+      "By finding CCTV footage",
+      "By scanning the memories of a witness's pet guinea pig"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Polis, Mia'nın öldürdüğü ailenin evindeki kobayın hafızasını tarayarak Mia'nın yüzünü görür.",
+    "explanation_en": "Police use the Recaller on the murdered family's pet guinea pig, which saw Mia's face.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_040_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated soft electronic memory-scan hum followed by a tiny guinea pig squeak."
+  }
+]

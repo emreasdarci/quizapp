@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_013_q01",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1959–1964 yılları arasında CBS'te yayınlanan klasik antoloji dizisi The Twilight Zone'un yaratıcısı ve sunucusu kimdir?",
+    "question_en": "Who was the creator and host of the classic 1959–1964 CBS anthology series The Twilight Zone?",
+    "options_tr": [
+      "Orson Welles",
+      "Alfred Hitchcock",
+      "Rod Serling",
+      "Richard Matheson"
+    ],
+    "options_en": [
+      "Orson Welles",
+      "Alfred Hitchcock",
+      "Rod Serling",
+      "Richard Matheson"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "The Twilight Zone, her bölümün başında ve sonunda unutulmaz monologlar sunan Rod Serling tarafından yaratılmıştır.",
+    "explanation_en": "The Twilight Zone was created and hosted by Rod Serling, who delivered the iconic opening and closing narrations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q02",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Orijinal The Twilight Zone dizisi toplam kaç sezon ve kaç bölüm sürmüştür?",
+    "question_en": "How many seasons and total episodes did the original The Twilight Zone series run for?",
+    "options_tr": [
+      "3 sezon, 78 bölüm",
+      "4 sezon, 120 bölüm",
+      "6 sezon, 180 bölüm",
+      "5 sezon, 156 bölüm"
+    ],
+    "options_en": [
+      "3 seasons, 78 episodes",
+      "4 seasons, 120 episodes",
+      "6 seasons, 180 episodes",
+      "5 seasons, 156 episodes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizi 2 Ekim 1959'dan 19 Haziran 1964'e kadar 5 sezon ve toplam 156 bölüm yayınlanmıştır.",
+    "explanation_en": "The original series ran for five seasons on CBS from 1959 to 1964, totaling 156 episodes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q03",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rod Serling dizinin 156 bölümünün kaç tanesini bizzat yazmış veya ortak yazarlığını yapmıştır?",
+    "question_en": "Out of the 156 episodes of The Twilight Zone, how many did Rod Serling write or co-write?",
+    "options_tr": [
+      "45 bölüm",
+      "68 bölüm",
+      "92 bölüm",
+      "127 bölüm"
+    ],
+    "options_en": [
+      "45 episodes",
+      "68 episodes",
+      "92 episodes",
+      "127 episodes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Başyazar ve yürütücü yapımcı olan Rod Serling, 156 bölümün 92'sini tek başına ya da ortak yazar olarak kaleme almıştır.",
+    "explanation_en": "Serling served as head writer and wrote or co-wrote 92 of the show's 156 episodes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q04",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Twilight Zone ile özdeşleşen klasik açılış anlatımında bu gizemli alan 'ışık ile gölge, bilim ile batıl inanç arasındaki' kaçıncı boyut olarak tanımlanır?",
+    "question_en": "In the famous opening narration of The Twilight Zone, this dimension between light and shadow, science and superstition is described as which dimension?",
+    "options_tr": [
+      "Dördüncü boyut",
+      "Altıncı boyut",
+      "Beşinci boyut",
+      "Yedinci boyut"
+    ],
+    "options_en": [
+      "The fourth dimension",
+      "The sixth dimension",
+      "The fifth dimension",
+      "The seventh dimension"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rod Serling'in açılış konuşması diziyi 'insanoğlunun bildiklerinin ötesinde beşinci bir boyut' sözleriyle tanıtır.",
+    "explanation_en": "Serling's iconic narration opens with: 'There is a fifth dimension, beyond that which is known to man.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q05",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rod Serling dışında ilk üç sezonda dizinin senaryolarının büyük çoğunluğunu üreten iki ünlü bilim kurgu/korku yazarı kimlerdir?",
+    "question_en": "Aside from Rod Serling, which two writers formed the core trio responsible for 127 of the series' 156 episodes?",
+    "options_tr": [
+      "Ray Bradbury ve Harlan Ellison",
+      "Stephen King ve Robert Bloch",
+      "Isaac Asimov ve Arthur C. Clarke",
+      "Charles Beaumont ve Richard Matheson"
+    ],
+    "options_en": [
+      "Ray Bradbury and Harlan Ellison",
+      "Stephen King and Robert Bloch",
+      "Isaac Asimov and Arthur C. Clarke",
+      "Charles Beaumont and Richard Matheson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Rod Serling, Charles Beaumont ve Richard Matheson üçlüsü dizideki 156 bölümün 127'sinin senaryosunu yazmıştır.",
+    "explanation_en": "The trio of Rod Serling, Charles Beaumont, and Richard Matheson wrote 127 of the 156 episodes in the series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q06",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "William Shatner'ın bir uçak penceresinin dışında kanatta yaratık gördüğü ünlü 5. sezon bölümünün adı nedir?",
+    "question_en": "What is the title of the famous Season 5 episode starring William Shatner, in which a passenger sees a creature on an airplane wing?",
+    "options_tr": [
+      "The Monsters Are Due on Maple Street",
+      "The Odyssey of Flight 33",
+      "Time Enough at Last",
+      "Nightmare at 20,000 Feet"
+    ],
+    "options_en": [
+      "The Monsters Are Due on Maple Street",
+      "The Odyssey of Flight 33",
+      "Time Enough at Last",
+      "Nightmare at 20,000 Feet"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "William Shatner'ın başrolünde oynadığı ve Richard Matheson'ın yazdığı 'Nightmare at 20,000 Feet', dizinin en ikonik bölümlerindendir.",
+    "explanation_en": "Starring William Shatner, 'Nightmare at 20,000 Feet' is one of the most celebrated Season 5 episodes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q07",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "4. sezon açılış sekansında boşlukta süzülen bu nesneler dizinin hangi ikonik temasına gönderme yapar?",
+    "question_en": "Featured floating in space in the Season 4 opening sequence, these objects represent which iconic theme of The Twilight Zone?",
+    "options_tr": [
+      "Uzaylı istilası",
+      "Zaman yolculuğu makinesi",
+      "Hayal gücünün anahtarıyla açılan başka bir boyut",
+      "Nükleer sığınak"
+    ],
+    "options_en": [
+      "An alien invasion",
+      "A time travel machine",
+      "Another dimension unlocked with the key of imagination",
+      "A nuclear fallout shelter"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "4. sezon açılışında uzayda süzülen kapı, göz ve pencere; 'Bu kapıyı hayal gücünün anahtarıyla açarsınız' anlatımını simgeler.",
+    "explanation_en": "The Season 4 opening shows a door, eye, and window suspended in space, matching 'You unlock this door with the key of imagination.'",
+    "imageAsset": "assets/images/questions/show_013_q07.png",
+    "visualPrompt_en": "A surreal black-and-white composition of a wooden door, an open human eye, and a floating window frame suspended in deep starry space amidst swirling mist, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q08",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Burgess Meredith'in kitap okumayı çok seven bir banka memurunu oynadığı 'Time Enough at Last' bölümünün unutulmaz trajik finalini simgeleyen görsel hangisidir?",
+    "question_en": "This illustration symbolizes the tragic twist ending of which classic Burgess Meredith episode about an avid reader?",
+    "options_tr": [
+      "The Obsolete Man",
+      "Eye of the Beholder",
+      "A Nice Place to Visit",
+      "Time Enough at Last"
+    ],
+    "options_en": [
+      "The Obsolete Man",
+      "Eye of the Beholder",
+      "A Nice Place to Visit",
+      "Time Enough at Last"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Nükleer felaketten sağ kurtulan Henry Bemis, sonunda kitap okuyacak sınırsız zamana kavuştuğunda kalın gözlüklerinin düşüp kırılmasıyla yıkılır.",
+    "explanation_en": "In 'Time Enough at Last', book-loving Henry Bemis survives an apocalypse with endless time to read, only for his thick glasses to shatter.",
+    "imageAsset": "assets/images/questions/show_013_q08.png",
+    "visualPrompt_en": "A pair of thick black-rimmed eyeglasses with shattered lenses lying on stone steps beside a neat stack of hardcover books against a desolate gray sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q09",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "2. sezondan itibaren dizinin efsanevi jenerik müziği haline gelen bu gerilimli gitar ve bongo temasını kim bestelemiştir?",
+    "question_en": "Who composed this iconic, dissonant guitar-and-bongo main theme used for The Twilight Zone from Season 2 onward?",
+    "options_tr": [
+      "Bernard Herrmann",
+      "Fred Steiner",
+      "Jerry Goldsmith",
+      "Marius Constant"
+    ],
+    "options_en": [
+      "Bernard Herrmann",
+      "Fred Steiner",
+      "Jerry Goldsmith",
+      "Marius Constant"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "2. sezondan itibaren kullanılan unutulmaz gitar ve bongo teması, Fransız avangart besteci Marius Constant tarafından yazılmıştır.",
+    "explanation_en": "From Season 2 onward, Bernard Herrmann's theme was replaced by French avant-garde composer Marius Constant's guitar-and-bongo theme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_013_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second eerie four-note electric guitar ostinato with dry bongo percussion."
+  },
+  {
+    "id": "show_013_q10",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "1. sezonda dizinin ilk açılış temasını besteleyen ve ayrıca 'Where Is Everybody?' dahil yedi bölümün müziklerini yazan ünlü besteci kimdir?",
+    "question_en": "Who composed the stately original Season 1 theme and scored seven episodes including the pilot 'Where Is Everybody?'?",
+    "options_tr": [
+      "Franz Waxman",
+      "Marius Constant",
+      "Bernard Herrmann",
+      "Leonard Rosenman"
+    ],
+    "options_en": [
+      "Franz Waxman",
+      "Marius Constant",
+      "Bernard Herrmann",
+      "Leonard Rosenman"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Alfred Hitchcock filmleriyle de tanınan Bernard Herrmann, 1. sezon jenerik müziğini ve yedi bölümün özgün müziklerini bestelemiştir.",
+    "explanation_en": "Bernard Herrmann composed the original Season 1 title theme and wrote original scores for seven episodes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_013_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second mysterious 1950s orchestral celesta, harp, and muted brass television motif."
+  },
+  {
+    "id": "show_013_q11",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rod Serling'in 1957'de yazıp rafa kaldırılan ve 1958'de Desilu Playhouse'da yayımlanarak The Twilight Zone'un önünü açan zaman yolculuğu pilot senaryosunun adı nedir?",
+    "question_en": "What was the title of Serling's 1957 time-travel script about Pearl Harbor that aired on Desilu Playhouse in 1958 and paved the way for The Twilight Zone?",
+    "options_tr": [
+      "Where Is Everybody?",
+      "Walking Distance",
+      "The Time Element",
+      "Noon on Doomsday"
+    ],
+    "options_en": [
+      "Where Is Everybody?",
+      "Walking Distance",
+      "The Time Element",
+      "Noon on Doomsday"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1941 Honolulu'suna dönüp Pearl Harbor saldırısını engellemeye çalışan bir adamı anlatan 'The Time Element', 1958'deki başarısıyla dizinin önünü açmıştır.",
+    "explanation_en": "'The Time Element' aired on Desilu Playhouse in 1958 and its success enabled Rod Serling to begin production on The Twilight Zone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q12",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Twilight Zone'un 1. sezonundaki son bölüm olan 'A World of His Own' hariç, Rod Serling ilk sezonda bölümlerin içinde kamera karşısına nasıl çıkmıştır?",
+    "question_en": "With the exception of the Season 1 finale 'A World of His Own', how was Rod Serling present during Season 1 episodes?",
+    "options_tr": [
+      "Hiç yer almayarak",
+      "Her bölümde yan karakter oynayarak",
+      "Sadece seslendirme anlatıcısı (voice-over) olarak",
+      "Sadece kapanış jeneriğinde yürüyerek"
+    ],
+    "options_en": [
+      "Not appearing or speaking at all",
+      "Playing a background extra in every episode",
+      "Only as a voice-over narrator",
+      "Only walking in the closing credits"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Serling, 1. sezonda bölümlerin içinde yalnızca dış ses (voice-over) olarak yer almış; 2. sezondan itibaren açılış konuşmaları için kamera karşısına geçmiştir.",
+    "explanation_en": "Except for 'A World of His Own', Serling was only a voice-over narrator in Season 1 before stepping on camera in Season 2.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q13",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Twilight Zone'un 4. sezonu (1963), CBS'in 'Fair Exchange' dizisinin yerini doldurmak amacıyla hangi format değişikliğiyle yayınlanmıştır?",
+    "question_en": "In Season 4 (1963), what runtime format change was forced on Twilight Zone to replace CBS's 'Fair Exchange'?",
+    "options_tr": [
+      "Dizi renkli çekilmeye başlandı",
+      "Bölümler 15 dakikaya indirildi",
+      "Bölümler 25 dakikadan yaklaşık 51 dakikalık 1 saatlik formata çıkarıldı",
+      "Canlı tiyatro yayınına geçildi"
+    ],
+    "options_en": [
+      "The series switched to color filming",
+      "Episodes were cut to 15 minutes",
+      "Episodes were expanded from 25 minutes to hour-long (51-minute) episodes",
+      "It switched to live theater broadcasts"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "4. sezonda CBS diziyi bir saatlik zaman dilimine yerleştirdiği için 18 bölüm 51 dakikalık formatta çekilmiş, 5. sezonda tekrar yarım saate dönülmüştür.",
+    "explanation_en": "For Season 4, CBS expanded each episode to an hour-long (51-minute) format, which Serling disliked; Season 5 returned to half-hour episodes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q14",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Twilight Zone'da dörder kez başrol oynayarak en çok başrol rekorunu paylaşan üç oyuncu kimlerdir?",
+    "question_en": "Which three actors are tied for the most starring roles in The Twilight Zone, each starring in four episodes?",
+    "options_tr": [
+      "William Shatner, Robert Redford, Telly Savalas",
+      "Peter Falk, Dennis Hopper, Martin Landau",
+      "Leonard Nimoy, Lee Marvin, Buster Keaton",
+      "Jack Klugman, Burgess Meredith, John Anderson"
+    ],
+    "options_en": [
+      "William Shatner, Robert Redford, Telly Savalas",
+      "Peter Falk, Dennis Hopper, Martin Landau",
+      "Leonard Nimoy, Lee Marvin, Buster Keaton",
+      "Jack Klugman, Burgess Meredith, John Anderson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jack Klugman, Burgess Meredith ve John Anderson, dörder bölümde başrol oynayarak dizinin en çok başrol rekorunu paylaşmaktadır.",
+    "explanation_en": "Jack Klugman, Burgess Meredith, and John Anderson are tied for the most starring roles in the series, with four episodes each.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q15",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ünlü bilim kurgu yazarı Ray Bradbury, The Twilight Zone için hangi 3. sezon bölümünün senaryosunu yazmıştır?",
+    "question_en": "Which Season 3 episode of The Twilight Zone was written by acclaimed sci-fi author Ray Bradbury?",
+    "options_tr": [
+      "To Serve Man",
+      "Little Girl Lost",
+      "It's a Good Life",
+      "I Sing the Body Electric"
+    ],
+    "options_en": [
+      "To Serve Man",
+      "Little Girl Lost",
+      "It's a Good Life",
+      "I Sing the Body Electric"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ray Bradbury, 3. sezonda robot bir büyükanneyi konu alan 'I Sing the Body Electric' bölümünün senaryosunu kaleme almıştır.",
+    "explanation_en": "The Season 3 episode 'I Sing the Body Electric' was written by Ray Bradbury.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q16",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda CBS yöneticisi James Aubrey maliyetleri düşürmek için 6 bölümün film yerine hangi ucuz ortamda çekilmesini emretmiştir?",
+    "question_en": "In Season 2, to cut costs, CBS executive James Aubrey ordered six episodes to be shot on what cheaper medium instead of film?",
+    "options_tr": [
+      "8mm amatör film",
+      "Sessiz kineskop",
+      "16mm siyah-beyaz",
+      "Video kaset (Videotape)"
+    ],
+    "options_en": [
+      "8mm amateur film",
+      "Silent kinescope",
+      "16mm black-and-white",
+      "Videotape"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'The Lateness of the Hour' ve 'The Night of the Meek' gibi 6 bölüm maliyet düşürmek için video kasete çekilmiş, ancak bölüm başı sadece 6.000 dolar tasarruf sağlayınca deneyden vazgeçilmiştir.",
+    "explanation_en": "Six Season 2 episodes were shot on videotape using four studio cameras to cut costs, saving only $6,000 per episode before being abandoned.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q17",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezon sonunda reytingler nedeniyle sponsorlar çekilmek üzereyken CBS'in Rod Serling'in yerine sunucu olarak teklif götürdüğü, ancak teklifi reddeden ünlü isim kimdir?",
+    "question_en": "When The Twilight Zone's future was in jeopardy after Season 1, whom did CBS reportedly offer to replace Rod Serling as host before the person declined?",
+    "options_tr": [
+      "Alfred Hitchcock",
+      "Vincent Price",
+      "Boris Karloff",
+      "Orson Welles"
+    ],
+    "options_en": [
+      "Alfred Hitchcock",
+      "Vincent Price",
+      "Boris Karloff",
+      "Orson Welles"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "CBS'in daha prestijli bir sunucu arayışıyla Orson Welles'e teklif götürdüğü, Welles'in teklifi reddetmesinin ardından kanalın Serling'in rolünü genişlettiği belirtilir.",
+    "explanation_en": "CBS reportedly offered the hosting role to Orson Welles, who turned it down; the network then expanded Serling's on-screen hosting role.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q18",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "3. sezonun unutulmaz bölümü 'To Serve Man'de Kanamit adlı uzaylıların Dünya'ya getirdiği bu kitabın aslında ne olduğu ortaya çıkar?",
+    "question_en": "In the classic Season 3 episode 'To Serve Man', what does this book brought to Earth by the alien Kanamits turn out to be?",
+    "options_tr": [
+      "Bir barış antlaşması",
+      "Uzay gemisi kullanım kılavuzu",
+      "Dünya tarihi ansiklopedisi",
+      "İnsan eti yemek tarifleri içeren bir yemek kitabı"
+    ],
+    "options_en": [
+      "A peace treaty",
+      "A spaceship manual",
+      "An encyclopedia of Earth history",
+      "A cookbook for eating humans"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İnsanlığa hizmet için geldiğini sanılan uzaylıların 'To Serve Man' adlı kitabının aslında insanları pişirme tarifleri içeren bir yemek kitabı olduğu anlaşılır.",
+    "explanation_en": "The Kanamits' book titled 'To Serve Man' is famously revealed in the twist ending to be a cookbook.",
+    "imageAsset": "assets/images/questions/show_013_q18.png",
+    "visualPrompt_en": "A thick silver-bound hardcover alien book embossed with strange geometric symbols resting on a metallic table under dramatic noir shadows, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q19",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Rod Serling'in kendi favori bölümlerinden biri olarak gösterdiği, Agnes Moorehead'in tek başına diyalogsuz oynadığı ve uzaylıların evine saldırdığı bölüm hangisidir?",
+    "question_en": "Named by Serling as one of his favorites, which nearly dialogue-free episode starring Agnes Moorehead features tiny space invaders attacking a farmhouse?",
+    "options_tr": [
+      "The Monsters Are Due on Maple Street",
+      "The Shelter",
+      "The Invaders",
+      "Will the Real Martian Please Stand Up?"
+    ],
+    "options_en": [
+      "The Monsters Are Due on Maple Street",
+      "The Shelter",
+      "The Invaders",
+      "Will the Real Martian Please Stand Up?"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'The Invaders' bölümünde izole bir çiftlik evindeki kadın minyatür uzaylılarla savaşır; finalde uzaylıların aslında Amerikalı astronotlar olduğu ortaya çıkar.",
+    "explanation_en": "In 'The Invaders', Agnes Moorehead battles tiny intruders in an isolated cabin, which turn out to be human astronauts from Earth.",
+    "imageAsset": "assets/images/questions/show_013_q19.png",
+    "visualPrompt_en": "Inside a dimly lit rustic wooden cabin, a tiny miniature silver flying saucer rests on the floorboards beside an oversized antique rocking chair and kerosene lantern, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q20",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "5. sezonda Telly Savalas'ın oynadığı ve üvey kızının elindeki oyuncağın kendisine tehditler savurduğu korku bölümü hangisidir?",
+    "question_en": "Which Season 5 episode stars Telly Savalas as a man threatened by his stepdaughter's talking toy?",
+    "options_tr": [
+      "Miniature",
+      "Living Doll",
+      "The Dummy",
+      "Five Characters in Search of an Exit"
+    ],
+    "options_en": [
+      "Miniature",
+      "Living Doll",
+      "The Dummy",
+      "Five Characters in Search of an Exit"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Living Doll' bölümünde Talky Tina adlı oyuncak bebek, sahibinin sert üvey babasına 'Benim adım Talky Tina ve senden pek hoşlanmıyorum' diyerek dehşet saçar.",
+    "explanation_en": "In 'Living Doll', the talking doll Talky Tina threatens Telly Savalas's character in one of Season 5's most memorable episodes.",
+    "imageAsset": "assets/images/questions/show_013_q20.png",
+    "visualPrompt_en": "A vintage 1960s porcelain-faced female doll in a frilly polka-dot dress sitting upright on a dark wooden staircase step with a single sharp spotlight casting a long shadow, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q21",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "1961'de Marty Manning Orkestrası'nın yayımladığı 'The Twilight Zone: A Sound Adventure in Space' albümünde hangi elektronik enstrümanlar öne çıkmıştır?",
+    "question_en": "On the 1961 LP 'The Twilight Zone: A Sound Adventure in Space' by Marty Manning, which rare electronic instruments were credited?",
+    "options_tr": [
+      "Synthesizer ve bateri",
+      "Ondioline ve Ondes Martenot",
+      "Elektro gitar ve saksafon",
+      "Akordeon ve org"
+    ],
+    "options_en": [
+      "Synthesizer and drums",
+      "Ondioline and Ondes Martenot",
+      "Electric guitar and saxophone",
+      "Accordion and organ"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1961 tarihli Columbia Records albümünde Marty Manning, Ondioline ve Ondes Martenot çalmış, Teo Macero ise ses efektlerini hazırlamıştır.",
+    "explanation_en": "The 1961 LP featured Marty Manning playing the serpent, Ondioline, and Ondes Martenot, with special effects by Teo Macero.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_013_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second eerie 1960s Ondes Martenot and theremin-like space-age glissando over vibraphone."
+  },
+  {
+    "id": "show_013_q22",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "2002 yılında BBC Radio 4 Extra için uyarlanan The Twilight Zone radyo dramalarında Rod Serling'in anlatıcı rolünü hangi oyuncu üstlenmiştir?",
+    "question_en": "Which actor took over Rod Serling's role as narrator for the 2002 BBC Radio 4 Extra radio drama adaptations of The Twilight Zone?",
+    "options_tr": [
+      "James Earl Jones",
+      "Forest Whitaker",
+      "Stacy Keach",
+      "Jordan Peele"
+    ],
+    "options_en": [
+      "James Earl Jones",
+      "Forest Whitaker",
+      "Stacy Keach",
+      "Jordan Peele"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "2002'de Carl Amari tarafından hazırlanan radyo uyarlamalarında Rod Serling'in anlatıcı rolünü Stacy Keach seslendirmiştir.",
+    "explanation_en": "In the 2002 radio drama series produced for BBC Radio 4 Extra, Stacy Keach served in Rod Serling's role as narrator.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_013_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second dramatic mid-century radio announcer voice-over style with subtle tape hiss."
+  },
+  {
+    "id": "show_013_q23",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Twilight Zone 5. sezonunda yayınlanan ve aslında 1962 yapımı bir Fransız kısa filmi olup En İyi Kısa Film Oscar'ını kazanan bölüm hangisidir?",
+    "question_en": "Which Season 5 episode was actually a slightly modified 1962 French short film that won an Academy Award for Best Short Film?",
+    "options_tr": [
+      "The Encounter",
+      "An Occurrence at Owl Creek Bridge",
+      "The Masks",
+      "A Kind of a Stopwatch"
+    ],
+    "options_en": [
+      "The Encounter",
+      "An Occurrence at Owl Creek Bridge",
+      "The Masks",
+      "A Kind of a Stopwatch"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ambrose Bierce'ın öyküsünden uyarlanan Fransız kısa filmi 'An Occurrence at Owl Creek Bridge', 5. sezonda yayınlanmıştır.",
+    "explanation_en": "Adapted from Ambrose Bierce's story, the Oscar-winning 1962 French short film 'An Occurrence at Owl Creek Bridge' aired as a Season 5 episode.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q24",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Marius Constant'ın ünlü 2. sezon jenerik müziği, CBS kütüphanesi için hazırlanan hangi iki kısa parçanın birleştirilmesiyle oluşturulmuştur?",
+    "question_en": "Marius Constant's famous Twilight Zone theme was spliced together from which two short CBS library cues?",
+    "options_tr": [
+      "'Darkness 1' ve 'Mystery 4'",
+      "'Etrange 3 (Strange No. 3)' ve 'Milieu 2 (Middle No. 2)'",
+      "'Shadow 2' ve 'Substance 1'",
+      "'Twilight 1' ve 'Zone 5'"
+    ],
+    "options_en": [
+      "'Darkness 1' and 'Mystery 4'",
+      "'Etrange 3 (Strange No. 3)' and 'Milieu 2 (Middle No. 2)'",
+      "'Shadow 2' and 'Substance 1'",
+      "'Twilight 1' and 'Zone 5'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yayındaki jenerik müziği, Constant'ın CBS kütüphanesi için yazdığı 'Etrange 3' ve 'Milieu 2' parçalarının birleştirilmesinden oluşur; gitarı Howard Roberts çalmıştır.",
+    "explanation_en": "The theme was a splicing of two library cues by Marius Constant: 'Etrange 3 (Strange No. 3)' and 'Milieu 2 (Middle No. 2)', with Howard Roberts on guitar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q25",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Twilight Zone 1960, 1961 ve 1962 yıllarında üst üste üç kez En İyi Dramatik Sunum Hugo Ödülü'nü kazanarak kırdığı rekoru hangi dizi 2008'de egale etmiştir?",
+    "question_en": "After winning three consecutive Hugo Awards for Best Dramatic Presentation (1960–1962), which series finally tied The Twilight Zone's record in 2008?",
+    "options_tr": [
+      "Star Trek",
+      "Doctor Who",
+      "The X-Files",
+      "Battlestar Galactica"
+    ],
+    "options_en": [
+      "Star Trek",
+      "Doctor Who",
+      "The X-Files",
+      "Battlestar Galactica"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "The Twilight Zone'un üç kez Hugo Ödülü kazanma rekoru, 2008 yılında Doctor Who tarafından egale edilene kadar tek başına kalmıştır.",
+    "explanation_en": "The Twilight Zone was the only three-time Hugo Award recipient for Best Dramatic Presentation until Doctor Who tied it in 2008.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q26",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1. sezondan sonra 'The Twilight Zone'da tam 32 bölümde (çoğunlukla adı geçmeyen rollerde) görünerek en sık yer alan oyuncu kimdir?",
+    "question_en": "Which actor appeared in 32 episodes of The Twilight Zone—the most of any performer, though almost all in uncredited roles?",
+    "options_tr": [
+      "Robert McCord",
+      "Burgess Meredith",
+      "Jack Klugman",
+      "Vito Scotti"
+    ],
+    "options_en": [
+      "Robert McCord",
+      "Burgess Meredith",
+      "Jack Klugman",
+      "Vito Scotti"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Karakter oyuncusu Robert McCord, çoğu jenerikte adı geçmeyen (uncredited) rollerde olmak üzere tam 32 bölümde yer almıştır.",
+    "explanation_en": "Actor Robert McCord appeared in 32 episodes of The Twilight Zone, almost all of them in uncredited roles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q27",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rod Serling dizinin ilk üç sezonunda yapımcı Buck Houghton ile çalıştıktan sonra, 4. ve 5. sezonlarda sırasıyla hangi yapımcılar görev yapmıştır?",
+    "question_en": "After Buck Houghton left following Season 3, which three producers successively took over during Seasons 4 and 5?",
+    "options_tr": [
+      "Herbert Hirschman, Bert Granet, William Froug",
+      "Howard Roberts, Del Reisman, John Brahm",
+      "Richard Matheson, Charles Beaumont, Earl Hamner",
+      "George T. Clemens, Montgomery Pittman, Jerry Sohl"
+    ],
+    "options_en": [
+      "Herbert Hirschman, Bert Granet, William Froug",
+      "Howard Roberts, Del Reisman, John Brahm",
+      "Richard Matheson, Charles Beaumont, Earl Hamner",
+      "George T. Clemens, Montgomery Pittman, Jerry Sohl"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "4. sezonda Herbert Hirschman ve Bert Granet, 5. sezonda ise Bert Granet'in ardından William Froug yapımcılığı devralmıştır.",
+    "explanation_en": "Herbert Hirschman produced most of Season 4 before Bert Granet took over, and William Froug replaced Granet midway through Season 5.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q28",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. sezon bölümlerinden 'The Encounter' uzun yıllar ABD sendikasyon yayınlarından neden çıkarılmıştır?",
+    "question_en": "Why was the Season 5 episode 'The Encounter' kept out of US syndication packages for decades after its initial broadcast?",
+    "options_tr": [
+      "Telif hakkı davası nedeniyle",
+      "Pearl Harbor ile ilgili ırksal alt metinleri ve şikayetler nedeniyle",
+      "Ses kaydının kaybolması nedeniyle",
+      "Çok uzun süreli olması nedeniyle"
+    ],
+    "options_en": [
+      "Due to a copyright lawsuit",
+      "Due to racial overtones regarding Pearl Harbor",
+      "Because the audio track was lost",
+      "Because of its excessive runtime"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "George Takei'nin de rol aldığı 'The Encounter', ırksal alt metinleri nedeniyle ilk yayınından sonra sendikasyondan çekilmiş, ilk kez 2016'da Syfy'da yeniden yayınlanmıştır.",
+    "explanation_en": "'The Encounter' was pulled from syndication after its initial showing due to racial overtones surrounding Pearl Harbor and did not air in syndication until 2016 on Syfy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q29",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "2. sezonun ünlü 'Eye of the Beholder' bölümünde yüzü sargılı olan hastanın güzellik anlayışıyla sarsıldığı sahne hangi tıbbi ortamda geçer?",
+    "question_en": "In the famous Season 2 episode 'Eye of the Beholder', in what setting does a bandaged patient await the verdict of an experimental procedure?",
+    "options_tr": [
+      "Bir hastane odası",
+      "Bir uzay gemisi reviri",
+      "Bir mahkeme salonu",
+      "Bir otel lobisi"
+    ],
+    "options_en": [
+      "A hospital room",
+      "A spaceship infirmary",
+      "A courtroom",
+      "A hotel lobby"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Eye of the Beholder'da yüzü sargılı Janet Tyler hastane odasında sargıların açılmasını bekler; finalde toplumun standart yüzünün domuz benzeri olduğu görülür.",
+    "explanation_en": "In 'Eye of the Beholder', Janet Tyler waits in a dimly lit hospital room for her facial bandages to be removed.",
+    "imageAsset": "assets/images/questions/show_013_q29.png",
+    "visualPrompt_en": "A stark, shadowy 1960s hospital room with a patient's head completely wrapped in white gauze bandages sitting up in a metal bed, dramatic chiaroscuro noir lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q30",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "2. sezonda William Shatner'ın yeni evli bir çift olarak mola verdikleri kafede 'Mystic Seer' adlı fal makinesine bağımlı hale geldiği bölüm hangisidir?",
+    "question_en": "Which Season 2 episode features William Shatner becoming obsessed with a tabletop 'Mystic Seer' fortune-telling napkin dispenser in a diner?",
+    "options_tr": [
+      "Nick of Time",
+      "Will the Real Martian Please Stand Up?",
+      "The Hitch-Hiker",
+      "Shadow Play"
+    ],
+    "options_en": [
+      "Nick of Time",
+      "Will the Real Martian Please Stand Up?",
+      "The Hitch-Hiker",
+      "Shadow Play"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Nick of Time' bölümünde arabaları bozulan genç çift, bir lokantadaki şeytan başlı fal makinesinin kehanetlerine saplanıp kalır.",
+    "explanation_en": "In 'Nick of Time', a newlywed couple stops at a diner where a coin-operated fortune teller called the Mystic Seer predicts their future.",
+    "imageAsset": "assets/images/questions/show_013_q30.png",
+    "visualPrompt_en": "A retro 1950s chrome diner napkin dispenser topped with a bobbing red devil head holding a small white fortune card, sitting on a checkered tabletop, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q31",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "1. sezonun ilk beş bölümünün sonunda ve 2. sezonun ilk üç bölümünde yer alan 'göz' açılışında duyulan kısa müzik hangi besteciye aittir?",
+    "question_en": "Who composed the truncated orchestral theme used during the closing eye opening montage at the end of Season 1 and start of Season 2?",
+    "options_tr": [
+      "Bernard Herrmann",
+      "Marius Constant",
+      "Nathan Van Cleave",
+      "Jerry Goldsmith"
+    ],
+    "options_en": [
+      "Bernard Herrmann",
+      "Marius Constant",
+      "Nathan Van Cleave",
+      "Jerry Goldsmith"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1. sezonun son 5 bölümünde 'pit and summit' montajının yerini alan kapanan göz sekansında Bernard Herrmann'ın temasının kısaltılmış versiyonu kullanılmıştır.",
+    "explanation_en": "The closing eye opening montage in the final five Season 1 episodes used a truncated version of Bernard Herrmann's theme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_013_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second eerie orchestral sting with descending harp and muted brass."
+  },
+  {
+    "id": "show_013_q32",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "5. sezonda 'The Monsters Are Due on Maple Street' değil, mahalle sakinlerinin birbirinden şüphelendiği hangi 3. sezon bölümünde nükleer saldırı sireni/radyo anonsu gerilimi tetikler?",
+    "question_en": "Which Season 3 episode features neighbors turning on each other when a radio announcement triggers panic over an imminent nuclear attack and only one family has a fallout shelter?",
+    "options_tr": [
+      "The Shelter",
+      "The Monsters Are Due on Maple Street",
+      "Two",
+      "Third from the Sun"
+    ],
+    "options_en": [
+      "The Shelter",
+      "The Monsters Are Due on Maple Street",
+      "Two",
+      "Third from the Sun"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'The Shelter' (3. sezon), yaklaşan nükleer saldırı anonsu üzerine tek sığınağa sahip komşularına saldıran mahalleliyi konu alır.",
+    "explanation_en": "In Season 3's 'The Shelter', neighbors turn hostile when a civil defense alert announces an impending nuclear attack and only one family built a shelter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_013_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second vintage 1960s CONELRAD civil defense radio tone and distant air-raid siren."
+  },
+  {
+    "id": "show_013_q33",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Twilight Zone'un sendikasyon paketinden telif hakkı davaları nedeniyle ilk başta çıkarılan üç bölüm hangileridir?",
+    "question_en": "Which three episodes were originally omitted from The Twilight Zone's syndication package due to copyright infringement lawsuits?",
+    "options_tr": [
+      "'Time Enough at Last', 'The Shelter', 'To Serve Man'",
+      "'Sounds and Silences', 'Miniature', 'A Short Drink From a Certain Fountain'",
+      "'The Invaders', 'Living Doll', 'The Masks'",
+      "'Walking Distance', 'A Stop at Willoughby', 'The After Hours'"
+    ],
+    "options_en": [
+      "'Time Enough at Last', 'The Shelter', 'To Serve Man'",
+      "'Sounds and Silences', 'Miniature', 'A Short Drink From a Certain Fountain'",
+      "'The Invaders', 'Living Doll', 'The Masks'",
+      "'Walking Distance', 'A Stop at Willoughby', 'The After Hours'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Sounds and Silences', 'Miniature' ve 'A Short Drink From a Certain Fountain' telif davaları nedeniyle ilk sendikasyon paketine dahil edilmemiştir.",
+    "explanation_en": "'Sounds and Silences', 'Miniature', and 'A Short Drink From a Certain Fountain' were initially excluded from syndication due to copyright infringement lawsuits.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q34",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "George Clayton Johnson'ın 'Tick of Time' adlı senaryosunu 5. sezon yapımcısı William Froug'un Richard deRoy'a baştan yazdırıp 'Ninety Years Without Slumbering' adıyla yayınlaması üzerine Johnson jenerikte hangi takma adı kullanmıştır?",
+    "question_en": "After Season 5 producer William Froug had 'Tick of Time' completely rewritten as 'Ninety Years Without Slumbering', what pseudonym did George Clayton Johnson insist on using in the credits?",
+    "options_tr": [
+      "Richard deRoy",
+      "Johnson Smith",
+      "Buck Houghton",
+      "Alan Smithee"
+    ],
+    "options_en": [
+      "Richard deRoy",
+      "Johnson Smith",
+      "Buck Houghton",
+      "Alan Smithee"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Senaryonun basitleştirilmesine tepki gösteren George Clayton Johnson, bölümde adının 'Johnson Smith' olarak geçmesini şart koşmuş ve diziye son kez katkıda bulunmuştur.",
+    "explanation_en": "Upset by the rewrite of 'Tick of Time', George Clayton Johnson insisted on being credited as 'Johnson Smith' on 'Ninety Years Without Slumbering'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q35",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1961 yılında 'Televizyon ve Kamu Yararı' (Television and the Public Interest) konuşmasında televizyonu 'uçsuz bucaksız bir çöl' (vast wasteland) olarak nitelendirirken The Twilight Zone'u istisnai kaliteli yapımlardan biri olarak öven FCC başkanı kimdir?",
+    "question_en": "Who praised The Twilight Zone as 'dramatic and moving' in his landmark 1961 'Vast Wasteland' speech?",
+    "options_tr": [
+      "Newton Minow",
+      "James Aubrey",
+      "Bert Granet",
+      "William Paley"
+    ],
+    "options_en": [
+      "Newton Minow",
+      "James Aubrey",
+      "Bert Granet",
+      "William Paley"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "FCC Başkanı Newton Minow, 9 Mayıs 1961 tarihli tarihi konuşmasında The Twilight Zone'u kalite istisnası olarak övmüştür.",
+    "explanation_en": "Newton Minow praised The Twilight Zone in his May 9, 1961 speech 'Television and the Public Interest'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q36",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1. sezonda yazılan tüm senaryolar arasında Rod Serling, Charles Beaumont ve Richard Matheson üçlüsü dışında başka bir yazar tarafından kaleme alınan tek bölüm hangisidir?",
+    "question_en": "In Season 1, which was the only episode not written by Rod Serling, Charles Beaumont, or Richard Matheson?",
+    "options_tr": [
+      "The Chaser",
+      "The Fever",
+      "Elegy",
+      "Mirror Image"
+    ],
+    "options_en": [
+      "The Chaser",
+      "The Fever",
+      "Elegy",
+      "Mirror Image"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1. sezonda 'The Chaser' (John Collier'ın öyküsünden Robert Presnell Jr. uyarlaması) dışındaki tüm bölümler Serling, Beaumont ve Matheson tarafından yazılmıştır.",
+    "explanation_en": "With the exception of 'The Chaser', every Season 1 episode was written by Rod Serling, Charles Beaumont, or Richard Matheson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q37",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Rod Serling 1964'te The Twilight Zone'daki %40 hissesini CBS'e sattıktan sonra, doğaüstü projelere hangi yıl ve hangi diziyle geri dönmüştür?",
+    "question_en": "After selling his 40% share in The Twilight Zone to CBS in 1964, in what year and with which series did Rod Serling return to supernatural television?",
+    "options_tr": [
+      "1966 — The Outer Limits",
+      "1969 — Night Gallery",
+      "1971 — Tales of the Unexpected",
+      "1968 — Planet of the Apes"
+    ],
+    "options_en": [
+      "1966 — The Outer Limits",
+      "1969 — Night Gallery",
+      "1971 — Tales of the Unexpected",
+      "1968 — Planet of the Apes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Serling, %40 hissesini CBS'e sattıktan sonra 1969 yılında 'Night Gallery' dizisinin çıkışına kadar doğaüstü projelerden uzak durmuştur.",
+    "explanation_en": "After selling his 40% stake to CBS, Serling stayed away from supernatural projects until Night Gallery debuted in 1969.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q38",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "5. sezon finaline yakın bölümlerden 'The Masks'ta, açgözlü mirasçıların gece yarısına kadar takmak zorunda kaldıkları bu nesneler gece yarısı neye yol açar?",
+    "question_en": "In the Season 5 episode 'The Masks', what happens to the greedy relatives forced to wear these masks until midnight during Mardi Gras?",
+    "options_tr": [
+      "Yüzleri kalıcı olarak maskelerin şeklini alır",
+      "Tüm serveti kaybedip hafızalarını yitirirler",
+      "Görünmez olurlar",
+      "19. yüzyıla ışınlanırlar"
+    ],
+    "options_en": [
+      "Their faces permanently transform to match the masks",
+      "They lose their memories and wealth",
+      "They turn invisible",
+      "They are transported to the 19th century"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ölmek üzere olan Jason Foster'ın mirası için takılan grotesk maskeler gece yarısı çıkarıldığında, akrabaların gerçek yüzleri maskelerdeki çirkinliklere dönüşmüştür.",
+    "explanation_en": "In 'The Masks', when midnight strikes and the masks are removed, the greedy heirs' faces have permanently deformed to resemble the grotesque masks.",
+    "imageAsset": "assets/images/questions/show_013_q38.png",
+    "visualPrompt_en": "Four grotesque, exaggerated Mardi Gras papier-mâché masks representing greed, cruelty, cowardice, and vanity arranged on a dark velvet cushion under candlelight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_013_q39",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Rod Serling'in sonradan yayımlanan DVD/Blu-ray setlerinde 'Mr. Denton on Doomsday' ve 'A Passage for Trumpet' bölümlerinin restorasyonunda hangi teknik hata yaşanmıştır?",
+    "question_en": "On DVD and Blu-ray reissues, what error occurred during the restoration of the Season 1 openings for 'Mr. Denton on Doomsday' and 'A Passage for Trumpet'?",
+    "options_tr": [
+      "Yanlış açılış sekansları ve müzikleri yerleştirilmiştir",
+      "Bölümler renkli olarak basılmıştır",
+      "Ses kanalı tamamen silinmiştir",
+      "2. sezon görüntüleri 1. sezona eklenmiştir"
+    ],
+    "options_en": [
+      "Incorrect opening sequences were restored onto them",
+      "They were mistakenly colorized",
+      "The audio tracks were erased",
+      "Season 2 footage was spliced into the endings"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1961 yaz tekrarları için 2. sezon açılışı yapıştırılmış bölümler sonradan restore edilirken, bu iki bölümde yanlış açılış sekansları kullanılmıştır.",
+    "explanation_en": "When restoring the original Season 1 openings from the 1961 re-themed summer repeats, incorrect openings were restored on 'Mr. Denton on Doomsday' and 'A Passage for Trumpet'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_013_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second abrupt tape splice sound transitioning between an orchestral chord and a dissonant guitar riff."
+  },
+  {
+    "id": "show_013_q40",
+    "showId": "show_013",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "sci_fi",
+      "mystery"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "1990'ların sonunda Seattle'daki 'Theater Schmeater' tiyatrosunda gece yarısı sahnelenen canlı The Twilight Zone oyunlarında reklam aralarında ne yapılırdı?",
+    "question_en": "During the late-1990s live-theater performances of The Twilight Zone by Seattle's Theater Schmeater, what filled the 'commercial breaks'?",
+    "options_tr": [
+      "CBS'in 1960'lar reklam filmleri",
+      "Tiyatro tanıtımları ve büfe reklamları",
+      "Rod Serling ses kayıtları",
+      "Seyirci bilgi yarışması"
+    ],
+    "options_en": [
+      "Original 1960s CBS commercials",
+      "Promotions for the theater and concession stand ads",
+      "Archival Rod Serling audio clips",
+      "Audience trivia contests"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "CBS'ten lisans alan Theater Schmeater, gece geç saatlerde sahnelediği canlı bölümlerdeki reklam aralarını tiyatro ve büfe tanıtımlarıyla dolduruyordu.",
+    "explanation_en": "Theater Schmeater's late-night live stagings featured 'commercial breaks' promoting the theater itself and its concession stand.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_013_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second cheerful live stage announcer pitch over light mid-century organ background."
+  }
+]

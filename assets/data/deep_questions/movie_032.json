@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_032_q01",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Harakiri (Seppuku, 1962) filminin yönetmeni kimdir?",
+    "question_en": "Who directed the 1962 Japanese film Harakiri (Seppuku)?",
+    "options_tr": [
+      "Akira Kurosawa",
+      "Yasujirō Ozu",
+      "Masaki Kobayashi",
+      "Kenji Mizoguchi"
+    ],
+    "options_en": [
+      "Akira Kurosawa",
+      "Yasujirō Ozu",
+      "Masaki Kobayashi",
+      "Kenji Mizoguchi"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Harakiri, Masaki Kobayashi tarafından yönetilmiştir.",
+    "explanation_en": "Harakiri was directed by Masaki Kobayashi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q02",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin ana karakteri rōnin Hanshirō Tsugumo'yu hangi efsanevi Japon oyuncu canlandırmaktadır?",
+    "question_en": "Which legendary Japanese actor plays the rōnin Hanshirō Tsugumo?",
+    "options_tr": [
+      "Toshirō Mifune",
+      "Rentarō Mikuni",
+      "Takashi Shimura",
+      "Tatsuya Nakadai"
+    ],
+    "options_en": [
+      "Toshirō Mifune",
+      "Rentarō Mikuni",
+      "Takashi Shimura",
+      "Tatsuya Nakadai"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hanshirō Tsugumo karakterini Tatsuya Nakadai canlandırmıştır.",
+    "explanation_en": "Hanshirō Tsugumo is played by Tatsuya Nakadai.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q03",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Harakiri filminin senaryosunu kim yazmıştır?",
+    "question_en": "Who wrote the screenplay for Harakiri (1962)?",
+    "options_tr": [
+      "Shinobu Hashimoto",
+      "Hideo Oguni",
+      "Masaki Kobayashi",
+      "Ryūzō Kikushima"
+    ],
+    "options_en": [
+      "Shinobu Hashimoto",
+      "Hideo Oguni",
+      "Masaki Kobayashi",
+      "Ryūzō Kikushima"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Senaryo, Yasuhiko Takiguchi'nin hikayesinden Shinobu Hashimoto tarafından uyarlanmıştır.",
+    "explanation_en": "The screenplay was written by Shinobu Hashimoto.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q04",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film hangi tarihi Japon döneminde geçmektedir?",
+    "question_en": "During which historical Japanese period does Harakiri take place?",
+    "options_tr": [
+      "Meiji Dönemi",
+      "Edo Dönemi (Tokugawa şogunluğu, 1619–1630)",
+      "Sengoku Dönemi",
+      "Heian Dönemi"
+    ],
+    "options_en": [
+      "Meiji period",
+      "Edo period (Tokugawa shogunate, 1619–1630)",
+      "Sengoku period",
+      "Heian period"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hikaye 1619 ile 1630 yılları arasında Edo döneminde geçmektedir.",
+    "explanation_en": "The story takes place between 1619 and 1630 during the Edo period.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q05",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Damadı Motome Chijiiwa'nın harakiri yaparken kullanmaya zorlandığı kılıç neyden yapılmıştı?",
+    "question_en": "What was the sword made of that Motome Chijiiwa was forced to use for seppuku?",
+    "options_tr": [
+      "Paslı demir",
+      "Tahta",
+      "Bambu (bamboo)",
+      "Bakır"
+    ],
+    "options_en": [
+      "Rusty iron",
+      "Wood",
+      "Bamboo",
+      "Copper"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Motome gerçek kılıçlarını sattığı için kınından bambu kılıç çıkar ve Iyi klanı onu kendi bambu kılıcıyla intihara zorlar.",
+    "explanation_en": "His blades were made of bamboo, and the House of Iyi forced him to disembowel himself with his own bamboo blade.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q06",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Hanshirō Tsugumo, seppuku ritüeli için hangi klanın malikanesine gider?",
+    "question_en": "To which clan's estate does Hanshirō Tsugumo go to request seppuku?",
+    "options_tr": [
+      "Takeda klanı",
+      "Shimazu klanı",
+      "Oda klanı",
+      "Iyi (Ii) klanı"
+    ],
+    "options_en": [
+      "Takeda clan",
+      "Shimazu clan",
+      "Oda clan",
+      "House of Iyi (Ii clan)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hanshirō, Iyi (Ii) klanının Edo'daki malikanesine gider.",
+    "explanation_en": "Hanshirō arrives at the estate of the Iyi clan in Edo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q07",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Harakiri (1962) filminin müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the score for Harakiri (1962)?",
+    "options_tr": [
+      "Tōru Takemitsu",
+      "Fumio Hayasaka",
+      "Joe Hisaishi",
+      "Masaru Satō"
+    ],
+    "options_en": [
+      "Tōru Takemitsu",
+      "Fumio Hayasaka",
+      "Joe Hisaishi",
+      "Masaru Satō"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin elektronik ve geleneksel öğeler içeren müziklerini Tōru Takemitsu bestelemiştir.",
+    "explanation_en": "The music was composed by Tōru Takemitsu.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q08",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Harakiri, 1963 Cannes Film Festivali'nde hangi ödülü kazanmıştır?",
+    "question_en": "Which award did Harakiri win at the 1963 Cannes Film Festival?",
+    "options_tr": [
+      "Altın Palmiye",
+      "Jüri Özel Ödülü (Special Jury Award)",
+      "En İyi Yönetmen",
+      "En İyi Erkek Oyuncu"
+    ],
+    "options_en": [
+      "Palme d'Or",
+      "Special Jury Award",
+      "Best Director",
+      "Best Actor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Altın Palmiye'yi The Leopard'a kaptırmış ancak Jüri Özel Ödülü'nü kazanmıştır.",
+    "explanation_en": "Harakiri received the Special Jury Award at the 1963 Cannes Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q09",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Motome neden gerçek kılıçlarını satıp yerine bambu kılıç koymak zorunda kalmıştır?",
+    "question_en": "Why did Motome pawn/sell his real swords and replace them with bamboo blades?",
+    "options_tr": [
+      "Kumar borcunu ödemek için",
+      "Yeni bir ev almak için",
+      "Hasta olan eşi Miho ve oğlu Kingo için doktor/ilaç parası bulmak amacıyla",
+      "Kılıç ustası olmak için"
+    ],
+    "options_en": [
+      "To pay gambling debts",
+      "To buy a new house",
+      "To raise money for a doctor for his sick wife Miho and son Kingo",
+      "To become a swordsmith"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Miho ve oğulları Kingo hastalandığında Motome, doktor tutabilmek için kılıçlarını satmak zorunda kalmıştır.",
+    "explanation_en": "When Miho and their son Kingo fell ill, Motome sold his swords to raise money for a doctor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q10",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō, Iyi klanının sarayında kendisinin başını kesecek (kaishakunin) kişi olarak sırayla kimlerin adını verir?",
+    "question_en": "Whom does Hanshirō successively name to behead him during his seppuku ceremony?",
+    "options_tr": [
+      "Saitō'nun oğullarını",
+      "Kendi eski dostlarını",
+      "Klanın en genç üç askerini",
+      "Motome'nin ölümüne zorlayan üç kıdemli samurayı (Hayato, Umenosuke ve Hikokuro)"
+    ],
+    "options_en": [
+      "Saitō's sons",
+      "His own old friends",
+      "The three youngest guards",
+      "The three senior samurai who coerced Motome's suicide (Hayato, Umenosuke, and Hikokuro)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hanshirō, Motome'yi zorlayan üç samuray Yazaki Hayato, Kawabe Umenosuke ve Omodaka Hikokuro'yu seçer.",
+    "explanation_en": "Hanshirō successively names Hayato, Umenosuke, and Hikokuro—the three samurai who coerced Motome's suicide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q11",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Adı verilen üç samuray haberciler gönderildiğinde neden gelmeyi reddederler?",
+    "question_en": "Why do all three named samurai decline to attend when messengers are sent for them?",
+    "options_tr": [
+      "Her biri hasta olduğunu iddia ettiği için",
+      "Şehirden ayrıldıkları için",
+      "Savaşa gittikleri için",
+      "İzinli oldukları için"
+    ],
+    "options_en": [
+      "Each claims to be too ill to attend",
+      "They left the city",
+      "They went to war",
+      "They are on leave"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Üçü de utançlarından dolayı hasta olduklarını öne sürerek gelmeyi reddeder.",
+    "explanation_en": "All three decline to come, with each claiming to be too ill to attend.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q12",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō, klanı küçük düşürmek için o üç samuraydan kılıçlarıyla değil neyini kesip alarak intikam almıştır?",
+    "question_en": "What did Hanshirō cut off from the three samurai as proof of their disgrace before coming to the estate?",
+    "options_tr": [
+      "Kulaklarını",
+      "Saç topuzlarını (topknots / chonmage)",
+      "Parmaklarını",
+      "Sakallarını"
+    ],
+    "options_en": [
+      "Their ears",
+      "Their topknots",
+      "Their fingers",
+      "Their beards"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hanshirō, samuray onurunun simgesi olan saç topuzlarını (chonmage) kesip etiketleyerek kimonosunun içinden avluya fırlatır.",
+    "explanation_en": "Hanshirō cut off their topknots, labelled them, and cast them onto the palace courtyard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q13",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Iyi klanının baş danışmanı Saitō Kageyu'yu kim canlandırmaktadır?",
+    "question_en": "Who plays Saitō Kageyu, the senior counselor of the House of Iyi?",
+    "options_tr": [
+      "Tatsuya Nakadai",
+      "Tetsurō Tamba",
+      "Rentarō Mikuni",
+      "Kei Satō"
+    ],
+    "options_en": [
+      "Tatsuya Nakadai",
+      "Tetsurō Tamba",
+      "Rentarō Mikuni",
+      "Kei Satō"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Saitō Kageyu rolünü Rentarō Mikuni canlandırmıştır.",
+    "explanation_en": "Saitō Kageyu is played by Rentarō Mikuni.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q14",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō'nun kulübesine gelip onunla düello yapan ancak kılıcı kırılıp saç topuzu kesilen Omodaka Hikokuro'yu kim oynamıştır?",
+    "question_en": "Who plays Omodaka Hikokuro, who duels Hanshirō and loses his topknot?",
+    "options_tr": [
+      "Yoshio Inaba",
+      "Akira Ishihama",
+      "Ichirō Nakatani",
+      "Tetsurō Tamba"
+    ],
+    "options_en": [
+      "Yoshio Inaba",
+      "Akira Ishihama",
+      "Ichirō Nakatani",
+      "Tetsurō Tamba"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Omodaka Hikokuro'yu Tetsurō Tamba canlandırmıştır.",
+    "explanation_en": "Omodaka Hikokuro was played by Tetsurō Tamba.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q15",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Iyi klanının geçmiş zaferlerini simgeleyen ve Hanshirō'nun savaş sırasında paramparça ettiği nesne nedir?",
+    "question_en": "What symbol of the House of Iyi's glorious history does Hanshirō smash into pieces during the final fight?",
+    "options_tr": [
+      "Antika samuray zırhı (suit of armor)",
+      "Bir savaş davulu",
+      "Şogun'un mektubu",
+      "Altın bir kılıç"
+    ],
+    "options_en": [
+      "The antique suit of armor",
+      "A war drum",
+      "The Shōgun's letter",
+      "A golden sword"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hanshirō, Iyi klanının kutsadığı antika zırhı alaycı bir şekilde kalkan gibi kullanıp yere çarparak parçalar.",
+    "explanation_en": "Hanshirō contemptuously smashes the antique suit of armor symbolizing the glorious history of the House of Iyi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q16",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Iyi klanı en sonunda Hanshirō'yu kılıçlarla değil hangi silahla köşeye sıkıştırıp vurur?",
+    "question_en": "With what weapons does the Iyi clan finally corner and shoot Hanshirō?",
+    "options_tr": [
+      "Ok ve yaylarla",
+      "Üç fitilli tüfekle (three matchlock guns)",
+      "Mızraklarla",
+      "Büyük bir topla"
+    ],
+    "options_en": [
+      "Bows and arrows",
+      "Three matchlock guns",
+      "Spears",
+      "A cannon"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hanshirō seppuku yaparken üç fitilli tüfekli asker tarafından aynı anda vurulur.",
+    "explanation_en": "The clan prepares to kill him with three matchlock guns; as Hanshirō commits seppuku, he is simultaneously shot.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q17",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Saitō, dışarıya rezil olmamak için Hanshirō'nun öldürdüğü adamların ve intihar eden üç samurayın ölümlerini resmi kayıtlara nasıl geçirtir?",
+    "question_en": "How does Saitō order all the deaths caused by Hanshirō and the three disgraced samurai to be recorded in official records?",
+    "options_tr": [
+      "Savaş şehidi olarak",
+      "Kaza olarak",
+      "'Hastalık' (illness) nedeniyle ölmüş gibi",
+      "Zehirlenme olarak"
+    ],
+    "options_en": [
+      "As war martyrs",
+      "As accidents",
+      "Explained by 'illness'",
+      "As poisoning"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Klanın kapatılmasından korkan Saitō, tüm ölümlerin resmi kayıtlara 'hastalık' olarak yazılmasını emreder.",
+    "explanation_en": "Terrified the clan will be abolished, Saitō announces that all those deaths shall be explained by 'illness.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q18",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda işçiler avludaki kanı temizlerken yerde ne bulurlar?",
+    "question_en": "What does one of the workers find while scrubbing the blood from the courtyard at the end?",
+    "options_tr": [
+      "Bir bambu kılıç",
+      "Bir mektup",
+      "Bir altın sikke",
+      "Kesilmiş bir saç topuzu (severed topknot)"
+    ],
+    "options_en": [
+      "A bamboo sword",
+      "A letter",
+      "A gold coin",
+      "A severed topknot"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İşçilerden biri yerde kesilmiş bir saç topuzu bulup su kovasına atar.",
+    "explanation_en": "One of the workers finds a severed topknot and places it in his work bucket.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q19",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chijiiwa Motome karakterini kim canlandırmıştır?",
+    "question_en": "Who played Chijiiwa Motome?",
+    "options_tr": [
+      "Akira Ishihama",
+      "Tatsuya Nakadai",
+      "Shima Iwashita",
+      "Kei Satō"
+    ],
+    "options_en": [
+      "Akira Ishihama",
+      "Tatsuya Nakadai",
+      "Shima Iwashita",
+      "Kei Satō"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Chijiiwa Motome rolünü Akira Ishihama canlandırmıştır.",
+    "explanation_en": "Chijiiwa Motome was played by Akira Ishihama.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q20",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō'nun kızı ve Motome'nin eşi Miho'yu kim canlandırmıştır?",
+    "question_en": "Who played Hanshirō's daughter Miho?",
+    "options_tr": [
+      "Machiko Kyō",
+      "Shima Iwashita",
+      "Setsuko Hara",
+      "Hideko Takamine"
+    ],
+    "options_en": [
+      "Machiko Kyō",
+      "Shima Iwashita",
+      "Setsuko Hara",
+      "Hideko Takamine"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tsugumo Miho rolünü Shima Iwashita oynamıştır.",
+    "explanation_en": "Tsugumo Miho was played by Shima Iwashita.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q21",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1619 yılında Hanshirō'nun klanı lağvedildiğinde, lordunun yanında seppuku yapmak isteyen Hanshirō'nun yerine kim ölmüştür?",
+    "question_en": "When Hanshirō's clan was abolished in 1619, who took his place to die alongside their lord?",
+    "options_tr": [
+      "Oğlu",
+      "Kardeşi",
+      "En yakın arkadaşı (Motome'nin babası Chijiiwa Jinai)",
+      "Hizmetkarı"
+    ],
+    "options_en": [
+      "His son",
+      "His brother",
+      "Hanshirō's closest friend (Motome's father)",
+      "His servant"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hanshirō'nun en yakın arkadaşı onun yerine geçerek seppuku yapmış ve oğlu Motome'yi Hanshirō'ya emanet etmiştir.",
+    "explanation_en": "Hanshirō's closest friend took his place instead, leaving Hanshirō responsible for his teenage son, Motome.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q22",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō Edo'nun kenar mahallelerinde geçimini sağlamak için hangi el işini yaparak çalışmıştır?",
+    "question_en": "What craft did Hanshirō take up in the slums of Edo to support Motome and Miho?",
+    "options_tr": [
+      "Ayakkabıcılık",
+      "Çömlekçilik",
+      "Demircilik",
+      "Yelpaze ve şemsiye ustalığı (fan and umbrella craftsman)"
+    ],
+    "options_en": [
+      "Shoemaking",
+      "Pottery",
+      "Blacksmithing",
+      "Fan and umbrella craftsman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hanshirō, yelpaze ve şemsiye yaparak ailesini geçindirmiştir.",
+    "explanation_en": "Hanshirō took up work as a fan and umbrella craftsman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q23",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harakiri (1962) filminin süresi kaç dakikadır?",
+    "question_en": "What is the running time of Harakiri (1962)?",
+    "options_tr": [
+      "133 dakika",
+      "105 dakika",
+      "158 dakika",
+      "90 dakika"
+    ],
+    "options_en": [
+      "133 minutes",
+      "105 minutes",
+      "158 minutes",
+      "90 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin süresi 133 dakikadır.",
+    "explanation_en": "The running time of Harakiri (1962) is 133 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q24",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Harakiri'nin görüntü yönetmeni kimdir?",
+    "question_en": "Who was the cinematographer of Harakiri (1962)?",
+    "options_tr": [
+      "Kazuo Miyagawa",
+      "Yoshio Miyajima",
+      "Asakazu Nakai",
+      "Takao Saitō"
+    ],
+    "options_en": [
+      "Kazuo Miyagawa",
+      "Yoshio Miyajima",
+      "Asakazu Nakai",
+      "Takao Saitō"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin görüntü yönetmenliğini Yoshio Miyajima yapmıştır.",
+    "explanation_en": "The cinematography was by Yoshio Miyajima.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q25",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Harakiri (1962) hangi Japon yönetmen tarafından 2011 yılında 3D olarak yeniden çekilmiştir?",
+    "question_en": "Which Japanese director remade Harakiri as a 3D film in 2011 ('Hara-Kiri: Death of a Samurai')?",
+    "options_tr": [
+      "Takeshi Kitano",
+      "Hirokazu Kore-eda",
+      "Takashi Miike",
+      "Kiyoshi Kurosawa"
+    ],
+    "options_en": [
+      "Takeshi Kitano",
+      "Hirokazu Kore-eda",
+      "Takashi Miike",
+      "Kiyoshi Kurosawa"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Takashi Miike, filmi 2011 yılında 'Hara-Kiri: Death of a Samurai' adıyla 3D olarak yeniden çekmiştir.",
+    "explanation_en": "The film was remade by Takashi Miike as a 3D film titled 'Hara-Kiri: Death of a Samurai' (2011).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q26",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Masaki Kobayashi, Harakiri dahil tüm filmlerinin ana temasını nasıl özetlemiştir?",
+    "question_en": "How did Masaki Kobayashi summarize the central theme of his films, including Harakiri?",
+    "options_tr": [
+      "'Doğayla barış içinde yaşamak'",
+      "'Savaşın kaçınılmazlığı'",
+      "'Aşkın her şeyi yenmesi'",
+      "'Kökleşmiş bir güce / otoriteye direnmek (resisting an entrenched power)'"
+    ],
+    "options_en": [
+      "'Living in peace with nature'",
+      "'The inevitability of war'",
+      "'Love conquers all'",
+      "'Resisting an entrenched power / challenging authority'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kobayashi, tüm filmlerinin kökleşmiş bir güce direnmek ve otoriteyi sorgulamakla ilgili olduğunu belirtmiştir.",
+    "explanation_en": "Kobayashi stated that all of his pictures are concerned with resisting an entrenched power and challenging authority.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q27",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Hanshirō, Iyi klanının sarayındaki son çatışmada kaç samurayı öldürür ve kaçını yaralar?",
+    "question_en": "In the fierce final battle at the Iyi estate, how many samurai does Hanshirō kill and wound?",
+    "options_tr": [
+      "4 öldürür, 8 yaralar",
+      "2 öldürür, 3 yaralar",
+      "10 öldürür, 5 yaralar",
+      "1 öldürür, 2 yaralar"
+    ],
+    "options_en": [
+      "Kills 4, wounds 8",
+      "Kills 2, wounds 3",
+      "Kills 10, wounds 5",
+      "Kills 1, wounds 2"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hanshirō, klanın adamlarıyla savaşırken 4 samurayı öldürür ve 8 samurayı yaralar.",
+    "explanation_en": "In the fierce battle, Hanshirō kills four samurai and wounds eight.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q28",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Harakiri, Rotten Tomatoes'da 11 eleştirmen yorumuna göre yüzde kaçlık bir puana sahiptir?",
+    "question_en": "What rating does Harakiri (1962) hold on Rotten Tomatoes based on 11 critic reviews?",
+    "options_tr": [
+      "%88",
+      "%100",
+      "%95",
+      "%91"
+    ],
+    "options_en": [
+      "88%",
+      "100%",
+      "95%",
+      "91%"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Rotten Tomatoes'da %100 eleştirmen puanına sahiptir.",
+    "explanation_en": "On Rotten Tomatoes, Harakiri has a 100% rating based on 11 critic reviews.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q29",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Harakiri'nin yapım ve dağıtımını üstlenen Japon stüdyosu hangisidir?",
+    "question_en": "Which Japanese studio produced and distributed Harakiri (1962)?",
+    "options_tr": [
+      "Toho",
+      "Daiei",
+      "Shochiku",
+      "Nikkatsu"
+    ],
+    "options_en": [
+      "Toho",
+      "Daiei",
+      "Shochiku",
+      "Nikkatsu"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Shochiku stüdyosu tarafından yapılıp dağıtılmıştır.",
+    "explanation_en": "Harakiri was produced and distributed by Shochiku.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q30",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō, Saitō'ya tek bir şartla tek kelime etmeden öleceğini söyler. O şart nedir?",
+    "question_en": "Under what single condition does Hanshirō offer to die without saying another word?",
+    "options_tr": [
+      "Klanın ona para vermesi",
+      "Oğlunun mezarını ziyaret etmek",
+      "Kılıçlarını geri vermeleri",
+      "Saitō'nun Motome, Miho ve Kingo için bir pişmanlık / özür ifadesi dile getirmesi"
+    ],
+    "options_en": [
+      "If the clan pays him",
+      "To visit his son's grave",
+      "If they return his swords",
+      "If Saitō conveys a statement of regret to Motome, Miho, and Kingo"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hanshirō, Saitō'dan Motome, Miho ve Kingo'ya ileteceği bir pişmanlık ifadesi ister; ancak Saitō bunu reddeder.",
+    "explanation_en": "Hanshirō asks Saitō if he has any statement of regret to convey to Motome, Miho, and Kingo, which Saitō refuses.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q31",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yazaki Hayato ve Kawabe Umenosuke, Hanshirō'nun saç topuzlarını kestikten sonra nasıl ölürler?",
+    "question_en": "How do Yazaki Hayato and Kawabe Umenosuke die at the end of the film?",
+    "options_tr": [
+      "Saitō'nun emriyle kefaret olarak seppuku yapmaya zorlanırlar",
+      "Hanshirō tarafından öldürülürler",
+      "Hastalıktan ölürler",
+      "Ülkeden kaçarlar"
+    ],
+    "options_en": [
+      "Saitō orders them to commit seppuku as atonement for losing their topknots",
+      "Killed by Hanshirō",
+      "Die of illness",
+      "Flee the country"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Saitō, topuzlarını kaybettikleri için utanç duyan Hayato ve Umenosuke'nin zorla seppuku yapmasını emreder.",
+    "explanation_en": "Saitō angrily orders Hayato and Umenosuke to commit seppuku as atonement for losing their topknots.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q32",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Omodaka Hikokuro'nun sonu ne olur?",
+    "question_en": "What happens to Omodaka Hikokuro?",
+    "options_tr": [
+      "Kaçmayı başarır",
+      "Haberci gelmeden bir gün önce zaten intihar etmiştir",
+      "Saitō tarafından affedilir",
+      "Hapse atılır"
+    ],
+    "options_en": [
+      "He escapes",
+      "He had already killed himself the day before",
+      "He is pardoned by Saitō",
+      "He is imprisoned"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Geri dönen haberci, Hikokuro'nun bir gün önce zaten intihar ettiğini bildirir.",
+    "explanation_en": "A messenger reports that Hikokuro had already killed himself the day before.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q33",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Harakiri'nin başında ve sonunda görülen klanın günlük kayıt defteri tematik olarak neyi simgeler?",
+    "question_en": "What does the clan's daily record book shown at the beginning and end of the film symbolize?",
+    "options_tr": [
+      "Samurayların zenginliğini",
+      "Dini inançları",
+      "'Tarihin kayıtlı yalanlarını' ve adaletsiz güç yapısının kendini korumasını",
+      "Ekonomik krizi"
+    ],
+    "options_en": [
+      "Samurai wealth",
+      "Religious beliefs",
+      "'The recorded lies of history' protecting an unjust power structure",
+      "Economic crisis"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kayıt defteri, klanın kendi yüzünü korumak için gerçeği örtbas eden 'tarihin kayıtlı yalanlarını' temsil eder.",
+    "explanation_en": "The daily record book represents 'the recorded lies of history' to protect the facade of an unjust power structure.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q34",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Japonya'da 1962 yılında hangi tarihte vizyona girmiştir?",
+    "question_en": "When was Harakiri released in Japan in 1962?",
+    "options_tr": [
+      "15 Aralık 1962",
+      "1 Ocak 1962",
+      "20 Temmuz 1962",
+      "16 Eylül 1962"
+    ],
+    "options_en": [
+      "15 December 1962",
+      "1 January 1962",
+      "20 July 1962",
+      "16 September 1962"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 16 Eylül 1962'de Japonya'da gösterime girmiştir.",
+    "explanation_en": "Harakiri was released in Japan on 16 September 1962.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q35",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Motome hayatta iken mesleği neydi?",
+    "question_en": "What profession did Motome take up while living with Hanshirō and Miho?",
+    "options_tr": [
+      "Öğretmen",
+      "Tüccar",
+      "Doktor",
+      "Demirci"
+    ],
+    "options_en": [
+      "Teacher",
+      "Merchant",
+      "Doctor",
+      "Blacksmith"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hanshirō yelpaze ve şemsiye yaparken Motome öğretmen olarak çalışıyordu.",
+    "explanation_en": "Hanshirō worked as a fan and umbrella craftsman while Motome became a teacher.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q36",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō, Motome ile kızı Miho'nun evlenmesini sağladıktan sonra doğan torunlarının adı nedir?",
+    "question_en": "What is the name of Motome and Miho's son (Hanshirō's grandson)?",
+    "options_tr": [
+      "Jinai",
+      "Kingo",
+      "Tango",
+      "Hayato"
+    ],
+    "options_en": [
+      "Jinai",
+      "Kingo",
+      "Tango",
+      "Hayato"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Motome ve Miho'nun evliliğinden Kingo adında bir oğulları olur.",
+    "explanation_en": "Motome and Miho marry and have a son named Kingo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q37",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Miho ve küçük Kingo hangi hastalık nedeniyle hayatlarını kaybederler?",
+    "question_en": "What illness afflicts Miho, leading to tragedy for the family?",
+    "options_tr": [
+      "Veba",
+      "Kolera",
+      "Tüberküloz (verem / tuberculosis)",
+      "Sıtma"
+    ],
+    "options_en": [
+      "Plague",
+      "Cholera",
+      "Tuberculosis",
+      "Malaria"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Miho tüberküloza (verem) yakalanır, ardından Kingo da hastalanır ve ikisi de ölür.",
+    "explanation_en": "Miho becomes ill with tuberculosis; later Kingo also falls ill and dies, and Miho loses the will to live.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q38",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Motome, seppuku töreninden önce neden birkaç gün erteleme talep etmiştir?",
+    "question_en": "Why did Motome actually request a couple of days' delay before his seppuku?",
+    "options_tr": [
+      "Kaçmak için",
+      "Lorddan af dilemek için",
+      "Gerçek kılıç bulmak için",
+      "Hasta ailesini ziyaret edip işlerini yoluna koymak için"
+    ],
+    "options_en": [
+      "To escape",
+      "To beg the lord for mercy",
+      "To find a real sword",
+      "To visit his sick family and put his affairs in order"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Motome, evde hasta yatan eşi ve oğluna son kez bakıp işlerini yoluna koymak için birkaç gün erteleme istemiştir.",
+    "explanation_en": "Motome had requested a delay so he could visit his sick family and put his affairs in order.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q39",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō'nun Iyi malikanesinde yüzleştiği ve Motome'yi ölüme zorlayan üç samuraydan biri olan Yazaki Hayato'yu kim canlandırmıştır?",
+    "question_en": "Who played Yazaki Hayato, one of the three samurai named by Hanshirō?",
+    "options_tr": [
+      "Ichirō Nakatani",
+      "Yoshiro Aoki",
+      "Kei Satō",
+      "Masao Mishima"
+    ],
+    "options_en": [
+      "Ichirō Nakatani",
+      "Yoshiro Aoki",
+      "Kei Satō",
+      "Masao Mishima"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yazaki Hayato karakterini Ichirō Nakatani canlandırmıştır.",
+    "explanation_en": "Yazaki Hayato was played by Ichirō Nakatani.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q40",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Üçüncü samuray Kawabe Umenosuke'yi kim canlandırmıştır?",
+    "question_en": "Who played Kawabe Umenosuke?",
+    "options_tr": [
+      "Masao Mishima",
+      "Yoshiro Aoki",
+      "Yoshio Inaba",
+      "Akira Ishihama"
+    ],
+    "options_en": [
+      "Masao Mishima",
+      "Yoshiro Aoki",
+      "Yoshio Inaba",
+      "Akira Ishihama"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kawabe Umenosuke rolünü Yoshiro Aoki oynamıştır.",
+    "explanation_en": "Kawabe Umenosuke was played by Yoshiro Aoki.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q41",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō, Iyi klanının yücelttiği samuray ahlak yasası için ne der?",
+    "question_en": "What does Hanshirō call the samurai moral code 'bushido,' provoking Saitō's laughter?",
+    "options_tr": [
+      "Kutsal bir kanun",
+      "Tanrıların emri",
+      "Sadece bir aldatmaca / dış görünüş (a facade)",
+      "En yüce erdem"
+    ],
+    "options_en": [
+      "A sacred law",
+      "Command of the gods",
+      "A facade",
+      "The highest virtue"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hanshirō, samuray ahlak yasası bushido'nun sadece bir aldatmaca (facade) olduğunu söyleyerek klanın ikiyüzlülüğünü yüzlerine vurur.",
+    "explanation_en": "Hanshirō calls the samurai moral code bushido a facade.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q42",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Harakiri'nin kurgusunu kim yapmıştır?",
+    "question_en": "Who edited Harakiri (1962)?",
+    "options_tr": [
+      "Yoshio Miyajima",
+      "Akira Kurosawa",
+      "Takeshi Seyama",
+      "Hisashi Sagara"
+    ],
+    "options_en": [
+      "Yoshio Miyajima",
+      "Akira Kurosawa",
+      "Takeshi Seyama",
+      "Hisashi Sagara"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin kurgusu Hisashi Sagara tarafından yapılmıştır.",
+    "explanation_en": "Harakiri was edited by Hisashi Sagara.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q43",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Harakiri'nin yapımcısı kimdir?",
+    "question_en": "Who produced Harakiri (1962)?",
+    "options_tr": [
+      "Tatsuo Hosoya",
+      "Ryūzō Kikushima",
+      "Toshio Suzuki",
+      "Tomoyuki Tanaka"
+    ],
+    "options_en": [
+      "Tatsuo Hosoya",
+      "Ryūzō Kikushima",
+      "Toshio Suzuki",
+      "Tomoyuki Tanaka"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin yapımcılığını Tatsuo Hosoya üstlenmiştir.",
+    "explanation_en": "Harakiri was produced by Tatsuo Hosoya.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q44",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin uyarlandığı 'Ibunronin ki' hikayesinin yazarı kimdir?",
+    "question_en": "Who wrote 'Ibunronin ki,' the story on which Harakiri is based?",
+    "options_tr": [
+      "Shūsaku Endō",
+      "Yasuhiko Takiguchi",
+      "Ryūnosuke Akutagawa",
+      "Yukio Mishima"
+    ],
+    "options_en": [
+      "Shūsaku Endō",
+      "Yasuhiko Takiguchi",
+      "Ryūnosuke Akutagawa",
+      "Yukio Mishima"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Yasuhiko Takiguchi'nin 'Ibunronin ki' adlı eserinden uyarlanmıştır.",
+    "explanation_en": "Harakiri is based on 'Ibunronin ki' by Yasuhiko Takiguchi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q45",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Şogun'un Iyi klanına gönderdiği mektupta ne yazar?",
+    "question_en": "What does the Shōgun's letter read at the end of Harakiri?",
+    "options_tr": [
+      "Klanın kapatıldığı",
+      "Saitō'nun idam edildiği",
+      "Iyi hanedanını ve samuraylarını bushido'nun örnekleri olarak övdüğü",
+      "Hanshirō'ya anıt dikildiği"
+    ],
+    "options_en": [
+      "That the clan is abolished",
+      "That Saitō is executed",
+      "Praising the House of Iyi and their samurai as exemplars of bushido",
+      "That a monument is built for Hanshirō"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Şogun, tüm gerçeği gizleyen Iyi klanını 'bushido örneği' olarak överek acı bir ironi yaratır.",
+    "explanation_en": "The Shōgun praises the House of Iyi and their samurai as exemplars of bushido.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q46",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Motome, Iyi klanının sarayına gerçekte ne umuduyla gitmişti?",
+    "question_en": "What were impoverished rōnin like Motome actually hoping for when requesting to commit seppuku at a clan's manor?",
+    "options_tr": [
+      "Savaş eğitimi almak",
+      "Zırh çalmak",
+      "Lordla evlenmek",
+      "Reddedilip sadaka / iş verilmesi (alms)"
+    ],
+    "options_en": [
+      "Combat training",
+      "To steal armor",
+      "To marry into the clan",
+      "To be turned away and given alms"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yoksul düşmüş rōninler arasında, seppuku izni isteyip merhameten sadaka veya iş alma ('intihar blöfü') yaygındı.",
+    "explanation_en": "Rōnin requested seppuku on the clan's land hoping to be turned away and given alms.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q47",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō'nun samurayları yenmek için kullandığı taktikte Omodaka Hikokuro ile yaptığı düello nerede geçer?",
+    "question_en": "Where does Omodaka Hikokuro challenge Hanshirō to a sword fight?",
+    "options_tr": [
+      "Hanshirō'nun kenar mahalledeki kulübesinde (hovel)",
+      "Iyi sarayının avlusunda",
+      "Bir tapınakta",
+      "Bir köprü üzerinde"
+    ],
+    "options_en": [
+      "At Hanshirō's hovel",
+      "In the Iyi courtyard",
+      "In a temple",
+      "On a bridge"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hikokuro, Hanshirō'nun kulübesine gelip düello teklif eder ancak kılıcı kırılır ve saç topuzunu kaybeder.",
+    "explanation_en": "Hikokuro visits Hanshirō's hovel and challenges him to a duel, suffering a broken sword and losing his topknot.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q48",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hanshirō'nun Japonca tam karakter adı (soyadı ve adı) nedir?",
+    "question_en": "What is Hanshirō's full name in the film?",
+    "options_tr": [
+      "Chijiiwa Motome",
+      "Tsugumo Hanshirō",
+      "Saitō Kageyu",
+      "Shimada Kambei"
+    ],
+    "options_en": [
+      "Chijiiwa Motome",
+      "Tsugumo Hanshirō",
+      "Saitō Kageyu",
+      "Shimada Kambei"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ana karakterin adı Tsugumo Hanshirō'dur.",
+    "explanation_en": "The protagonist's name is Tsugumo Hanshirō.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q49",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Eleştirmen Donald Richie'nin aktardığına göre Kobayashi'nin akıl hocası Keisuke Kinoshita, Harakiri'yi nasıl değerlendirmiştir?",
+    "question_en": "How did Kobayashi's mentor Keisuke Kinoshita rank Harakiri?",
+    "options_tr": [
+      "Kötü bir uyarlama olarak",
+      "Sadece ortalama bir samuray filmi olarak",
+      "Tüm zamanların en iyi beş Japon filminden biri olarak",
+      "En iyi komedi filmi olarak"
+    ],
+    "options_en": [
+      "As a poor adaptation",
+      "As an average samurai film",
+      "Among the top five greatest Japanese films of all time",
+      "As a comedy"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Keisuke Kinoshita, Harakiri'yi tüm zamanların en iyi beş Japon filminden biri olarak adlandırmıştır.",
+    "explanation_en": "Keisuke Kinoshita named Harakiri among the top five greatest Japanese films of all time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_032_q50",
+    "showId": "movie_032",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde klanın eski görkemini simgeleyen boş samuray zırhı hangi sahnede tekrar temizlenip dikilir?",
+    "question_en": "What happens to the empty suit of armor at the very end of the film after Hanshirō smashes it?",
+    "options_tr": [
+      "Yakılır",
+      "Müzeye gönderilir",
+      "Nehre atılır",
+      "Temizlenip yeniden ayağa dikilir"
+    ],
+    "options_en": [
+      "It is burned",
+      "It is sent to a museum",
+      "It is thrown into the river",
+      "It is cleaned and re-erected"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Finalde zırh temizlenip yeniden dikilir ve hiçbir şey olmamış gibi tarih yeniden yazılır.",
+    "explanation_en": "At the end, the suit of armor is cleaned and re-erected as if nothing happened.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

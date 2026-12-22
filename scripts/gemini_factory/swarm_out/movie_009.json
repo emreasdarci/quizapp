@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_009_q01",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tek Yüzük'ü yok etme görevini üstlenen genç hobbit Frodo Baggins'i hangi oyuncu canlandırmaktadır?",
+    "question_en": "Which actor portrays Frodo Baggins, the young hobbit tasked with destroying the One Ring?",
+    "options_tr": [
+      "Elijah Wood",
+      "Sean Astin",
+      "Dominic Monaghan",
+      "Billy Boyd"
+    ],
+    "options_en": [
+      "Elijah Wood",
+      "Sean Astin",
+      "Dominic Monaghan",
+      "Billy Boyd"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Elijah Wood, Shire'dan ayrılıp Hüküm Dağı'na doğru yola çıkan Frodo Baggins'i canlandırmıştır.",
+    "explanation_en": "Elijah Wood portrays Frodo Baggins, who leaves the Shire on the quest to Mount Doom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q02",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tek Yüzük yalnızca hangi yanardağın ateşinde yok edilebilir?",
+    "question_en": "In the fires of which volcano can the One Ring alone be destroyed?",
+    "options_tr": [
+      "Yalnız Dağ",
+      "Hüküm Dağı",
+      "Caradhras",
+      "Puslu Dağlar"
+    ],
+    "options_en": [
+      "The Lonely Mountain",
+      "Mount Doom",
+      "Caradhras",
+      "The Misty Mountains"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sauron'un Tek Yüzük'ü dövdüğü Mordor'daki Hüküm Dağı (Mount Doom), yüzüğün yok edilebileceği tek yerdir.",
+    "explanation_en": "Mount Doom in Mordor, where Sauron forged the One Ring, is the only place where it can be unmade.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q03",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzük Kardeşliği toplam kaç kişiden oluşmaktadır?",
+    "question_en": "How many members make up the Fellowship of the Ring in total?",
+    "options_tr": [
+      "Yedi",
+      "Sekiz",
+      "Dokuz",
+      "On iki"
+    ],
+    "options_en": [
+      "Seven",
+      "Eight",
+      "Nine",
+      "Twelve"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kardeşlik dört hobbit, iki insan, bir büyücü, bir elf ve bir cüce olmak üzere dokuz yolcudan oluşur.",
+    "explanation_en": "The Fellowship consists of nine companions: four hobbits, two men, a wizard, an elf, and a dwarf.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q04",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Frodo'ya Shire'dan itibaren en sadık şekilde eşlik eden bahçıvan arkadaşı kimdir?",
+    "question_en": "Who is Frodo's loyal gardener and friend who accompanies him from the Shire?",
+    "options_tr": [
+      "Peregrin Took",
+      "Meriadoc Brandybuck",
+      "Bilbo Baggins",
+      "Samwise Gamgee"
+    ],
+    "options_en": [
+      "Peregrin Took",
+      "Meriadoc Brandybuck",
+      "Bilbo Baggins",
+      "Samwise Gamgee"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Samwise Gamgee, Gandalf'ın isteğiyle Frodo'nun yanından hiç ayrılmamaya söz verir ve yolculuk boyunca onu korur.",
+    "explanation_en": "Samwise Gamgee promises Gandalf never to leave Frodo and faithfully protects him throughout the journey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q05",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Gri Gandalf'ı canlandıran ve bu rolüyle Oscar'a aday gösterilen oyuncu kimdir?",
+    "question_en": "Who portrays Gandalf the Grey and earned an Academy Award nomination for the role?",
+    "options_tr": [
+      "Ian McKellen",
+      "Christopher Lee",
+      "Viggo Mortensen",
+      "Sean Bean"
+    ],
+    "options_en": [
+      "Ian McKellen",
+      "Christopher Lee",
+      "Viggo Mortensen",
+      "Sean Bean"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ian McKellen, Gri Gandalf performansıyla En İyi Yardımcı Erkek Oyuncu dalında Oscar adayı olmuştur.",
+    "explanation_en": "Ian McKellen received an Academy Award nomination for Best Supporting Actor for his performance as Gandalf the Grey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q06",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzük Kardeşliği'nin kurulduğu ve Elrond'un başkanlık ettiği konsey nerede toplanır?",
+    "question_en": "Where is the council presided over by Elrond held, at which the Fellowship of the Ring is formed?",
+    "options_tr": [
+      "Bree",
+      "Ayrıkvadi",
+      "Lothlórien",
+      "Isengard"
+    ],
+    "options_en": [
+      "Bree",
+      "Rivendell",
+      "Lothlórien",
+      "Isengard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Elrond'un Konseyi, elf sığınağı Ayrıkvadi'de (Rivendell) toplanır ve Yüzük Kardeşliği burada kurulur.",
+    "explanation_en": "The Council of Elrond convenes in the elven refuge of Rivendell, where the Fellowship of the Ring is formed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q07",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görselde ateşle ısındığında üzerinde parlayan yazılar beliren altın yüzük kime aittir?",
+    "question_en": "To whom does the gold ring in the image, whose fiery inscription appears when heated, belong?",
+    "options_tr": [
+      "Elrond",
+      "Saruman",
+      "Sauron",
+      "Galadriel"
+    ],
+    "options_en": [
+      "Elrond",
+      "Saruman",
+      "Sauron",
+      "Galadriel"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tek Yüzük, Karanlık Lord Sauron tarafından diğer tüm Güç Yüzükleri'ne hükmetmek için dövülmüştür.",
+    "explanation_en": "The One Ring was forged by the Dark Lord Sauron to rule all the other Rings of Power.",
+    "imageAsset": "assets/images/questions/movie_009_q07.png",
+    "visualPrompt_en": "A plain polished gold ring resting on dark stone with glowing fiery orange runes etched along its inner and outer band, warm ember light, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q08",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yuvarlak yeşil kapılı tepenin içine oyulmuş ev hangi bölgede yer alır?",
+    "question_en": "In which region is the hillside home with the round green door shown in the image located?",
+    "options_tr": [
+      "Gondor",
+      "Mordor",
+      "Rohan",
+      "Shire"
+    ],
+    "options_en": [
+      "Gondor",
+      "Mordor",
+      "Rohan",
+      "The Shire"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çıkın Çıkmazı (Bag End), hobbitlerin barışçıl yurdu Shire'da bulunan meşhur yuvarlak yeşil kapılı evdir.",
+    "explanation_en": "Bag End is the famous round green-doored hobbit-hole located in the peaceful Shire.",
+    "imageAsset": "assets/images/questions/movie_009_q08.png",
+    "visualPrompt_en": "A cozy round green wooden door with a brass knob set into a lush grassy hillside, stone garden path, blooming flowers, warm sunlight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q09",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu sesteki taş köprüde yankılanan 'Geçemezsin!' haykırışını hangi karakter kime karşı söyler?",
+    "question_en": "Which character shouts 'You shall not pass!' on the stone bridge in this audio clip, and against whom?",
+    "options_tr": [
+      "Gandalf, Balrog'a karşı",
+      "Aragorn, Lurtz'a karşı",
+      "Boromir, Cadı Kral'a karşı",
+      "Legolas, mağara trolüne karşı"
+    ],
+    "options_en": [
+      "Gandalf against the Balrog",
+      "Aragorn against Lurtz",
+      "Boromir against the Witch-king",
+      "Legolas against the cave troll"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gandalf, Moria Madenleri'ndeki Khazad-dûm Köprüsü'nde Kardeşliği korumak için Balrog'un karşısına çıkar.",
+    "explanation_en": "Gandalf stands against the Balrog on the Bridge of Khazad-dûm in the Mines of Moria to protect the Fellowship.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voice acting: deep resonant elderly wizard voice booming 'You shall not pass!' over subtle cavernous echo and wooden staff thud on stone."
+  },
+  {
+    "id": "movie_009_q10",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli teneke düdük ve yaylı melodisi Orta Dünya'nın hangi bölgesinin atmosferini yansıtır?",
+    "question_en": "The atmosphere of which Middle-earth region is evoked by this cheerful tin whistle and string melody?",
+    "options_tr": [
+      "Moria",
+      "Shire",
+      "Mordor",
+      "Isengard"
+    ],
+    "options_en": [
+      "Moria",
+      "The Shire",
+      "Mordor",
+      "Isengard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Pastoral teneke düdük ve sıcak yaylı ezgileri, hobbitlerin huzurlu yurdu Shire'ın müzikal kimliğini oluşturur.",
+    "explanation_en": "Pastoral tin whistle and warm string melodies define the musical identity of the hobbits' peaceful Shire.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free original pastoral Celtic-inspired cue with solo tin whistle and gentle acoustic strings evoking a peaceful rural village."
+  },
+  {
+    "id": "movie_009_q11",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bilbo Baggins, Shire'daki veda partisinde kaçıncı yaş gününü kutlamaktadır?",
+    "question_en": "Which birthday is Bilbo Baggins celebrating at his farewell party in the Shire?",
+    "options_tr": [
+      "100.",
+      "101.",
+      "111.",
+      "121."
+    ],
+    "options_en": [
+      "100th",
+      "101st",
+      "111th",
+      "121st"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bilbo Baggins, 111. ('eleventy-first') yaş gününü kutlarken yüzüğü takıp ortadan kaybolur.",
+    "explanation_en": "Bilbo Baggins celebrates his 111th ('eleventy-first') birthday before slipping on the Ring and vanishing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q12",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Frodo ve arkadaşlarının Bree kasabasında Aragorn (Yolkolcu) ile tanıştıkları hanın adı nedir?",
+    "question_en": "What is the name of the inn in Bree where Frodo and his friends meet Aragorn (Strider)?",
+    "options_tr": [
+      "Yeşil Ejderha",
+      "Altın Tünemiş",
+      "Beyaz Ağaç",
+      "Sıçrayan Midilli"
+    ],
+    "options_en": [
+      "The Green Dragon",
+      "The Golden Perch",
+      "The White Tree",
+      "The Prancing Pony"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hobbitler, Gandalf ile buluşmak üzere Bree'deki Sıçrayan Midilli (The Prancing Pony) hanına giderler ve burada Aragorn ile karşılaşırlar.",
+    "explanation_en": "The hobbits go to The Prancing Pony in Bree to meet Gandalf and encounter Aragorn there instead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q13",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Frodo, Fırtınabaşı'nda (Weathertop) Nazgûl lideri tarafından hangi tür silahla yaralanır?",
+    "question_en": "With what type of weapon is Frodo wounded by the leader of the Nazgûl on Weathertop?",
+    "options_tr": [
+      "Morgul bıçağı",
+      "Uruk-hai palası",
+      "Cüce baltası",
+      "Elf hançeri"
+    ],
+    "options_en": [
+      "A Morgul-blade",
+      "An Uruk-hai scimitar",
+      "A dwarven axe",
+      "An elven dagger"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cadı Kral, Frodo'yu omzundan bir Morgul bıçağıyla yaralar; bu yara onu yavaşça bir tayfa dönüştürmektedir.",
+    "explanation_en": "The Witch-king stabs Frodo in the shoulder with a Morgul-blade, whose curse slowly turns him into a wraith.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q14",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ayrıkvadi'de Bilbo'nun Frodo'ya hediye ettiği, orklar yaklaştığında mavi parlayan kılıcın adı nedir?",
+    "question_en": "What is the name of the sword Bilbo gives Frodo in Rivendell that glows blue when orcs are near?",
+    "options_tr": [
+      "Glamdring",
+      "Sting",
+      "Narsil",
+      "Orcrist"
+    ],
+    "options_en": [
+      "Glamdring",
+      "Sting",
+      "Narsil",
+      "Orcrist"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bilbo, eski macerasından kalma elf yapımı hançeri Sting'i ve mithril zırh gömleğini Frodo'ya verir.",
+    "explanation_en": "Bilbo gives Frodo his elven blade Sting along with his mithril shirt before the Fellowship departs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q15",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Saruman'ın Isengard'da orkları goblin-insanlarla melezleyerek ürettiği güçlü savaşçı ırkı hangisidir?",
+    "question_en": "What is the name of the powerful warrior breed Saruman creates in Isengard by crossing orcs with goblin-men?",
+    "options_tr": [
+      "Nazgûl",
+      "Haradrim",
+      "Uruk-hai",
+      "Dúnedain"
+    ],
+    "options_en": [
+      "Nazgûl",
+      "Haradrim",
+      "Uruk-hai",
+      "Dúnedain"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Saruman'ın Isengard çukurlarında ürettiği Uruk-hai'ler güneş ışığında koşabilen iri ve acımasız savaşçılardır.",
+    "explanation_en": "Bred in the pits of Isengard by Saruman, the Uruk-hai are large, ruthless warriors able to travel in daylight.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q16",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Moria Madenleri'nde Frodo'yu mağara trolünün mızrak darbesinden ne kurtarır?",
+    "question_en": "What saves Frodo from the cave troll's spear thrust in the Mines of Moria?",
+    "options_tr": [
+      "Elrond'un büyülü tılsımı",
+      "Galadriel'in pelerini",
+      "Aragorn'un kalkanı",
+      "Mithril gömleği"
+    ],
+    "options_en": [
+      "Elrond's enchanted amulet",
+      "Galadriel's cloak",
+      "Aragorn's shield",
+      "His mithril shirt"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bilbo'nun hediye ettiği, tüy kadar hafif ama ejderha pulları kadar sert mithril gömlek Frodo'nun hayatını kurtarır.",
+    "explanation_en": "The mithril shirt given to him by Bilbo—light as a feather and hard as dragon scales—saves Frodo's life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q17",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kardeşlik Lothlórien'den ayrılırken Galadriel'in Frodo'ya verdiği ışık şişesinde neyin ışığı bulunur?",
+    "question_en": "Whose light is captured inside the phial that Galadriel gives Frodo as the Fellowship leaves Lothlórien?",
+    "options_tr": [
+      "Eärendil'in yıldızının ışığı",
+      "Hüküm Dağı'nın ateşi",
+      "Ayrıkvadi şelalelerinin parıltısı",
+      "Gondor'un Beyaz Ağacı'nın ışığı"
+    ],
+    "options_en": [
+      "The light of Eärendil's star",
+      "The fire of Mount Doom",
+      "The shimmer of Rivendell's waterfalls",
+      "The light of the White Tree of Gondor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Galadriel, diğer tüm ışıklar söndüğünde karanlık yerlerde yol göstermesi için Eärendil'in ışığını içeren kristal şişeyi Frodo'ya verir.",
+    "explanation_en": "Galadriel gives Frodo the Phial of Galadriel containing the light of Eärendil, to be a light in dark places when all other lights go out.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q18",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırık kılıç parçaları, Sauron'un parmağından Tek Yüzük'ü kesen hangi kadim silaha aittir?",
+    "question_en": "To which ancient weapon, which cut the One Ring from Sauron's hand, do the broken sword shards in the image belong?",
+    "options_tr": [
+      "Sting",
+      "Narsil",
+      "Glamdring",
+      "Herugrim"
+    ],
+    "options_en": [
+      "Sting",
+      "Narsil",
+      "Glamdring",
+      "Herugrim"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kral Elendil'in kırılan kılıcı Narsil'in parçaları Ayrıkvadi'de saklanır; Isildur, Sauron'un yüzüğünü bu kılıcın parçasıyla kesmiştir.",
+    "explanation_en": "The shards of King Elendil's broken sword Narsil are kept in Rivendell; Isildur used its broken hilt-blade to cut the Ring from Sauron's hand.",
+    "imageAsset": "assets/images/questions/movie_009_q18.png",
+    "visualPrompt_en": "Shards of a shattered medieval silver broadsword carefully arranged on a dark velvet pedestal inside an ornate elven alcove, soft diffused light, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q19",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah kristal küre aracılığıyla Saruman kiminle iletişim kurmaktadır?",
+    "question_en": "With whom does Saruman communicate through the black crystal orb shown in the image?",
+    "options_tr": [
+      "Elrond",
+      "Denethor",
+      "Sauron",
+      "Gollum"
+    ],
+    "options_en": [
+      "Elrond",
+      "Denethor",
+      "Sauron",
+      "Gollum"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Saruman, Orthanc kulesindeki Palantír (gören taş) aracılığıyla Mordor'daki Sauron ile iletişim kurar ve onun etkisine girer.",
+    "explanation_en": "Saruman uses the Palantír (seeing-stone) in Orthanc to communicate with Sauron in Mordor and falls under his sway.",
+    "imageAsset": "assets/images/questions/movie_009_q19.png",
+    "visualPrompt_en": "A glossy black obsidian crystal sphere resting on a dark sculpted stone pedestal, a faint fiery orange eye glowing deep within its core, moody lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q20",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş yaprak broşu, Kardeşlik üyelerine hangi elf diyarından ayrılırken armağan edilir?",
+    "question_en": "Upon leaving which elven realm are the members of the Fellowship gifted the silver leaf brooch shown in the image?",
+    "options_tr": [
+      "Ayrıkvadi",
+      "Kuyutorman",
+      "Gri Limanlar",
+      "Lothlórien"
+    ],
+    "options_en": [
+      "Rivendell",
+      "Mirkwood",
+      "The Grey Havens",
+      "Lothlórien"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lothlórien'den ayrılırken her yolcuya elf pelerini ve yeşil-gümüş yaprak şeklinde bir broş hediye edilir.",
+    "explanation_en": "Before departing Lothlórien, each companion receives an elven cloak clasped with a silver-and-green leaf brooch.",
+    "imageAsset": "assets/images/questions/movie_009_q20.png",
+    "visualPrompt_en": "An ornate elven cloak brooch shaped like a slender emerald-green leaf veined with delicate filigree silver, centered on a neutral slate background, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q21",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Amon Hen ormanında yardım çağırmak için çalınan bu güçlü boru hangi karaktere aittir?",
+    "question_en": "To which character does this powerful war horn, blown in the woods of Amon Hen to summon aid, belong?",
+    "options_tr": [
+      "Boromir",
+      "Gimli",
+      "Aragorn",
+      "Faramir"
+    ],
+    "options_en": [
+      "Boromir",
+      "Gimli",
+      "Aragorn",
+      "Faramir"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gondor Borusu'nu taşıyan Boromir, Merry ve Pippin'i Uruk-hai saldırısından korurken yardım çağırmak için borusunu çalar.",
+    "explanation_en": "Boromir carries the Horn of Gondor and blows it to summon help while defending Merry and Pippin from the Uruk-hai.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free sound effect: deep resonant medieval war horn blast echoing through a dense forest."
+  },
+  {
+    "id": "movie_009_q22",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Moria'nın derinliklerinde yankılanan bu ritmik davul sesleri hangi tehdidin yaklaştığını haber verir?",
+    "question_en": "These rhythmic drumbeats echoing in the depths of Moria herald the approach of which threat?",
+    "options_tr": [
+      "Nazgûl süvarileri",
+      "Moria orkları ve mağara trolü",
+      "Rohan atlıları",
+      "Isengard Uruk-hai ordusu"
+    ],
+    "options_en": [
+      "The Nazgûl riders",
+      "Moria orcs and the cave troll",
+      "The riders of Rohan",
+      "The Uruk-hai army of Isengard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Pippin'in kuyuya düşürdüğü zırh ve kova, Moria'nın derinliklerindeki orkları uyandırır ve 'Derinlerde davullar' yankılanmaya başlar.",
+    "explanation_en": "After Pippin knocks armor and a bucket down the well, 'drums in the deep' signal the approaching Moria orcs and cave troll.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free sound effect: ominous slow booming war drums reverberating inside a vast underground stone cavern."
+  },
+  {
+    "id": "movie_009_q23",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Moria'nın Batı Kapısı'nı açmak için Gandalf'ın Elfçe söylemesi gereken 'dost' kelimesi nedir?",
+    "question_en": "What is the Elvish word for 'friend' that Gandalf must speak to open the West-gate of Moria?",
+    "options_tr": [
+      "Elen",
+      "Mithril",
+      "Mellon",
+      "Namárië"
+    ],
+    "options_en": [
+      "Elen",
+      "Mithril",
+      "Mellon",
+      "Namárië"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Frodo bilmecenin gerçek anlamını fark eder: 'Dost de ve gir' ifadesi, Sindarin dilinde 'dost' anlamına gelen 'Mellon' kelimesini söylemeyi gerektirir.",
+    "explanation_en": "Frodo realizes the riddle means literally speaking the Sindarin word for 'friend'—'Mellon'—to open the Doors of Durin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q24",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gandalf, Isengard'daki Orthanc kulesinin tepesinde Saruman tarafından hapsedildiğinde nasıl kaçar?",
+    "question_en": "How does Gandalf escape after Saruman imprisons him atop the tower of Orthanc in Isengard?",
+    "options_tr": [
+      "Aragorn'un gizli baskınıyla",
+      "Kendi büyüsüyle kulenin kapısını kırarak",
+      "Elrond'un gönderdiği elf okçularıyla",
+      "Bir güve aracılığıyla çağırdığı dev kartal Gwaihir ile"
+    ],
+    "options_en": [
+      "Through a secret raid by Aragorn",
+      "By shattering the tower gate with his own magic",
+      "With elven archers sent by Elrond",
+      "On the giant eagle Gwaihir summoned via a moth"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gandalf bir güveye fısıldayarak yardım ister ve Kartalların Efendisi Gwaihir gelip onu Orthanc'ın zirvesinden kurtarır.",
+    "explanation_en": "Gandalf whispers a message to a moth, and Gwaihir the Windlord arrives to carry him away from the pinnacle of Orthanc.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q25",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Arwen, yaralı Frodo'yu at sırtında Ayrıkvadi'ye götürürken Nazgûl'ları hangi nehrin sularıyla durdurur?",
+    "question_en": "While carrying the wounded Frodo on horseback to Rivendell, which river's waters does Arwen summon to stop the Nazgûl?",
+    "options_tr": [
+      "Bruinen Nehri",
+      "Anduin Nehri",
+      "Brandywine Nehri",
+      "Isen Nehri"
+    ],
+    "options_en": [
+      "The River Bruinen",
+      "The River Anduin",
+      "The Brandywine River",
+      "The River Isen"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Arwen, Bruinen Geçidi'nde nehre büyüyle çağrıda bulunarak at şeklindeki dev dalgaların Nazgûl'ları süpürmesini sağlar.",
+    "explanation_en": "At the Ford of Bruinen, Arwen invokes a spell that sends foaming horse-shaped waves surging down the river to sweep away the Nazgûl.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q26",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Amon Hen savaşında Boromir'i oklarıyla ölümcül şekilde yaralayan Uruk-hai liderinin adı nedir?",
+    "question_en": "What is the name of the Uruk-hai leader who fatally shoots Boromir with arrows at the battle of Amon Hen?",
+    "options_tr": [
+      "Uglúk",
+      "Lurtz",
+      "Gothmog",
+      "Azog"
+    ],
+    "options_en": [
+      "Uglúk",
+      "Lurtz",
+      "Gothmog",
+      "Azog"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Saruman'ın yetiştirdiği Uruk-hai komutanı Lurtz, Boromir'i üç okla yaralar ve ardından Aragorn tarafından öldürülür.",
+    "explanation_en": "Lurtz, the Uruk-hai commander bred by Saruman, shoots Boromir with three arrows before being slain by Aragorn.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q27",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gimli, Moria Madenleri'nde kimin mezarıyla karşılaşarak yıkılır?",
+    "question_en": "Whose tomb does Gimli discover in the Mines of Moria, leaving him devastated?",
+    "options_tr": [
+      "Thorin Meşekalkan'ın",
+      "Glóin'in",
+      "Balin'in",
+      "Dáin'in"
+    ],
+    "options_en": [
+      "Thorin Oakenshield's",
+      "Glóin's",
+      "Balin's",
+      "Dáin's"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kardeşlik, Mazarbul Odası'nda Gimli'nin kuzeni ve Moria Efendisi Balin'in mezarını bulur.",
+    "explanation_en": "In the Chamber of Mazarbul, the Fellowship discovers the tomb of Gimli's cousin Balin, Lord of Moria.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q28",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kardeşlik, Anduin Nehri'nden kayıklarla geçerken hangi iki dev kral heykelinin arasından süzülür?",
+    "question_en": "Which pair of colossal king statues does the Fellowship paddle past on the River Anduin?",
+    "options_tr": [
+      "Orthanc Kuleleri",
+      "Amon Sûl Sütunları",
+      "Durin Kapıları",
+      "Argonath"
+    ],
+    "options_en": [
+      "The Towers of Orthanc",
+      "The Pillars of Amon Sûl",
+      "The Doors of Durin",
+      "The Argonath"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gondor'un kuzey sınırını işaret eden Argonath (Kralların Sütunları), Isildur ve Anárion'un devasa heykelleridir.",
+    "explanation_en": "The Argonath (Pillars of the Kings) are colossal statues of Isildur and Anárion marking the northern border of Gondor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q29",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş yıldız kolyesini Arwen, ölümsüzlüğünden vazgeçişinin simgesi olarak kime verir?",
+    "question_en": "To whom does Arwen give the silver star pendant shown in the image as a symbol of choosing a mortal life?",
+    "options_tr": [
+      "Aragorn",
+      "Frodo",
+      "Elrond",
+      "Legolas"
+    ],
+    "options_en": [
+      "Aragorn",
+      "Frodo",
+      "Elrond",
+      "Legolas"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Arwen, Akşamyıldızı (Evenstar) kolyesini aşkının ve ölümlü yaşamı seçişinin simgesi olarak Aragorn'a verir.",
+    "explanation_en": "Arwen gives the Evenstar pendant to Aragorn as a token of her love and her choice to share a mortal life with him.",
+    "imageAsset": "assets/images/questions/movie_009_q29.png",
+    "visualPrompt_en": "A delicate elven silver pendant shaped like a radiant seven-pointed star with swirling filigree curves and sparkling white gemstones, suspended on a fine silver chain, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q30",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki su dolu taş çanağa bakan Frodo, kimin rehberliğinde olası bir geleceği görür?",
+    "question_en": "Under whose guidance does Frodo look into the water-filled stone basin shown in the image to glimpse a possible future?",
+    "options_tr": [
+      "Arwen",
+      "Galadriel",
+      "Celeborn",
+      "Elrond"
+    ],
+    "options_en": [
+      "Arwen",
+      "Galadriel",
+      "Celeborn",
+      "Elrond"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lothlórien Hanımı Galadriel, Frodo'ya geçmişi, şimdiki zamanı ve henüz olmamış şeyleri gösteren Galadriel'in Aynası'nı sunar.",
+    "explanation_en": "Lady Galadriel of Lothlórien invites Frodo to look into the Mirror of Galadriel, which reveals things that were, things that are, and some things that have not yet come to pass.",
+    "imageAsset": "assets/images/questions/movie_009_q30.png",
+    "visualPrompt_en": "A graceful carved silver-stone pedestal basin filled with still reflective water in a moonlit forest glade, soft starlight shimmering on the surface, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q31",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu boğuk ve tıslayan 'Kıymetlimisss' fısıltısı, Kardeşliği Moria'da gizlice takip eden hangi yaratığa aittir?",
+    "question_en": "To which creature secretly trailing the Fellowship through Moria does this raspy, hissing whisper belong?",
+    "options_tr": [
+      "Balrog",
+      "Sudaki Gözcü",
+      "Gollum",
+      "Cadı Kral"
+    ],
+    "options_en": [
+      "The Balrog",
+      "The Watcher in the Water",
+      "Gollum",
+      "The Witch-king"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzüğün eski sahibi Gollum (Sméagol), Kardeşliği Moria'nın karanlığında gizlice takip eder.",
+    "explanation_en": "Gollum (Sméagol), the Ring's former bearer, secretly stalks the Fellowship through the darkness of Moria.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio voice acting: eerie, raspy, breathy creature whisper hissing 'My preciousss' with damp cave reverb."
+  },
+  {
+    "id": "movie_009_q32",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kahramanca bakır üflemeli ve yaylı tema, özellikle hangi grubun yolculuğunu temsil eder?",
+    "question_en": "The journey of which group is specifically represented by this heroic brass and string theme?",
+    "options_tr": [
+      "Isengard orkları",
+      "Sauron'un ordusu",
+      "Moria cüceleri",
+      "Yüzük Kardeşliği"
+    ],
+    "options_en": [
+      "The orcs of Isengard",
+      "Sauron's army",
+      "The dwarves of Moria",
+      "The Fellowship of the Ring"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Howard Shore'un bestelediği yükselen kornolar ve yaylılardan oluşan ana tema, Yüzük Kardeşliği'nin birliğini ve cesaretini simgeler.",
+    "explanation_en": "Howard Shore's soaring brass and string motif symbolizes the unity and courage of the Fellowship of the Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free original heroic fantasy orchestral cue featuring noble French horns and sweeping strings in a resolute marching cadence."
+  },
+  {
+    "id": "movie_009_q33",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Filmde açılış anlatısını (prolog) seslendiren karakter ve oyuncu ikilisi hangisidir?",
+    "question_en": "Which character and actress pair narrates the film's opening prologue?",
+    "options_tr": [
+      "Galadriel — Cate Blanchett",
+      "Arwen — Liv Tyler",
+      "Gandalf — Ian McKellen",
+      "Elrond — Hugo Weaving"
+    ],
+    "options_en": [
+      "Galadriel — Cate Blanchett",
+      "Arwen — Liv Tyler",
+      "Gandalf — Ian McKellen",
+      "Elrond — Hugo Weaving"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin başında Güç Yüzükleri'nin dövülüşünü ve Son İttifak Savaşı'nı Cate Blanchett'in canlandırdığı Galadriel anlatır.",
+    "explanation_en": "Cate Blanchett as Galadriel narrates the opening prologue detailing the forging of the Rings of Power and the War of the Last Alliance.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q34",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "74. Akademi Ödülleri'nde 13 dalda aday gösterilen film, toplam kaç Oscar kazanmıştır?",
+    "question_en": "Nominated in 13 categories at the 74th Academy Awards, how many Oscars did the film win in total?",
+    "options_tr": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "options_en": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film; En İyi Görüntü Yönetimi, En İyi Makyaj, En İyi Özgün Müzik (Howard Shore) ve En İyi Görsel Efekt dallarında 4 Oscar kazanmıştır.",
+    "explanation_en": "The film won 4 Oscars: Best Cinematography, Best Makeup, Best Original Score (Howard Shore), and Best Visual Effects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q35",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Filmin kapanış jeneriğinde çalan ve Oscar'a aday gösterilen 'May It Be' şarkısını kim seslendirmiştir?",
+    "question_en": "Who performed the Oscar-nominated end-credits song 'May It Be'?",
+    "options_tr": [
+      "Annie Lennox",
+      "Emiliana Torrini",
+      "Enya",
+      "Loreena McKennitt"
+    ],
+    "options_en": [
+      "Annie Lennox",
+      "Emiliana Torrini",
+      "Enya",
+      "Loreena McKennitt"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İrlandalı sanatçı Enya, 'May It Be' şarkısını bestelemiş ve seslendirerek En İyi Özgün Şarkı dalında Oscar adayı olmuştur.",
+    "explanation_en": "Irish singer Enya composed and performed 'May It Be', earning an Academy Award nomination for Best Original Song.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q36",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Peter Jackson'ın filmde kısa bir cameo (konuk görünüm) yaptığı sahne nerede geçmektedir?",
+    "question_en": "Where does director Peter Jackson's brief cameo appearance in the film take place?",
+    "options_tr": [
+      "Ayrıkvadi Konseyi'nde",
+      "Shire'daki doğum günü partisinde",
+      "Lothlórien ormanında",
+      "Bree kasabasında havuç yiyen bir adam olarak"
+    ],
+    "options_en": [
+      "At the Council of Elrond",
+      "At the Shire birthday party",
+      "In the forest of Lothlórien",
+      "In Bree as a man eating a carrot"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Peter Jackson, hobbitler yağmur altında Bree'ye girerken Sıçrayan Midilli'nin dışında havuç ısıran bir kasabalı olarak kısa bir cameo yapar.",
+    "explanation_en": "Peter Jackson makes a brief cameo as a rain-soaked townsman biting into a carrot outside The Prancing Pony in Bree.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q37",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Moria'nın Batı Kapısı önündeki gölde Kardeşliğe saldıran dokunaçlı yaratığın adı nedir?",
+    "question_en": "What is the name of the tentacled creature that attacks the Fellowship in the lake outside the West-gate of Moria?",
+    "options_tr": [
+      "Sudaki Gözcü",
+      "Shelob",
+      "Glaurung",
+      "Kralın Kâbusu"
+    ],
+    "options_en": [
+      "The Watcher in the Water",
+      "Shelob",
+      "Glaurung",
+      "The King's Nightmare"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sudaki Gözcü (The Watcher in the Water), Moria kapısının önündeki karanlık gölden çıkarak Frodo'yu yakalar ve kapıyı arkalarından yıkar.",
+    "explanation_en": "The Watcher in the Water emerges from the dark pool outside Moria, seizes Frodo, and collapses the West-gate behind the Fellowship.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q38",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş çizgili kemerli taş kapı, cücelerin hangi kadim yeraltı krallığının Batı girişidir?",
+    "question_en": "Of which ancient dwarven underground kingdom is the silver-lined arched stone door in the image the West-gate?",
+    "options_tr": [
+      "Erebor",
+      "Khazad-dûm",
+      "Nogrod",
+      "Belegost"
+    ],
+    "options_en": [
+      "Erebor",
+      "Khazad-dûm",
+      "Nogrod",
+      "Belegost"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Durin'in Kapıları, cücelerin kadim yeraltı krallığı Khazad-dûm'un (Moria) ay ışığında parlayan ithildin işlemeli Batı girişidir.",
+    "explanation_en": "The Doors of Durin are the ithildin-inlaid West-gate of Khazad-dûm (Moria), glowing softly in the moonlight.",
+    "imageAsset": "assets/images/questions/movie_009_q38.png",
+    "visualPrompt_en": "An ancient arched stone cliff doorway inlaid with glowing silver-blue line engravings of twin trees, a crown, and a seven-pointed star under pale moonlight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_009_q39",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu keskin, tiz ve tüyler ürpertici çığlık, Orta Dünya'da hangi karanlık hizmetkârların yaklaştığını gösterir?",
+    "question_en": "This piercing, high-pitched, chilling shriek signals the approach of which dark servants in Middle-earth?",
+    "options_tr": [
+      "Uruk-hai gözcüleri",
+      "Moria goblinleri",
+      "Nazgûl (Yüzüktayfları)",
+      "Crebain kargaları"
+    ],
+    "options_en": [
+      "Uruk-hai scouts",
+      "Moria goblins",
+      "The Nazgûl (Ringwraiths)",
+      "Crebain crows"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dokuz Yüzüktayfı (Nazgûl), Tek Yüzük'ün izini sürerken insanın kanını donduran karakteristik çığlıklarıyla tanınır.",
+    "explanation_en": "The Nine Ringwraiths (Nazgûl) are known for their blood-curdling shrieks as they hunt for the One Ring.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free sound effect: eerie, piercing spectral wraith shriek blended with cold wind howling through dead trees."
+  },
+  {
+    "id": "movie_009_q40",
+    "showId": "movie_009",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır demir örs vuruşları ve kaba bakır üflemeli 5/4'lük ritim, hangi karanlık kalenin endüstriyel gücünü simgeler?",
+    "question_en": "This heavy metallic anvil percussion and harsh brass 5/4 rhythm symbolizes the industrial might of which dark fortress?",
+    "options_tr": [
+      "Barad-dûr",
+      "Minas Morgul",
+      "Dol Guldur",
+      "Isengard"
+    ],
+    "options_en": [
+      "Barad-dûr",
+      "Minas Morgul",
+      "Dol Guldur",
+      "Isengard"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Howard Shore'un örs vuruşları ve 5/4'lük ölçüyle oluşturduğu Isengard teması, Saruman'ın savaş makinelerini ve sanayileşen karanlığını temsil eder.",
+    "explanation_en": "Howard Shore's Isengard theme uses anvil strikes and a 5/4 meter to represent Saruman's war industry and machinery.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_009_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free original dark industrial fantasy cue with metallic anvil clangs and menacing low brass in a driving 5/4 rhythm."
+  }
+]

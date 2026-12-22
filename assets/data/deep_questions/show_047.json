@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_047_q01",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "South Park dizisinin ilk beş sezonunda neredeyse her bölümde ölen ve bir sonraki bölümde açıklamasız geri dönen turuncu kapüşonlu karakter kimdir?",
+    "question_en": "Which orange-parka-wearing character died in almost every episode of South Park's first five seasons only to return without explanation?",
+    "options_tr": [
+      "Kenny McCormick",
+      "Stan Marsh",
+      "Kyle Broflovski",
+      "Butters Stotch"
+    ],
+    "options_en": [
+      "Kenny McCormick",
+      "Stan Marsh",
+      "Kyle Broflovski",
+      "Butters Stotch"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kenny McCormick öldüğünde Stan ve Kyle'ın 'Oh my God, they killed Kenny!' / 'You bastards!' repliği dizinin en ünlü kalıbıdır.",
+    "explanation_en": "Whenever Kenny McCormick died, Stan and Kyle's 'Oh my God, they killed Kenny!' / 'You bastards!' became a signature catchphrase.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q02",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Eric Cartman'ın işler istediği gibi gitmediğinde sıkça söylediği meşhur rest çekme repliği hangisidir?",
+    "question_en": "What is Eric Cartman's famous catchphrase whenever things don't go his way and he walks out on his friends?",
+    "options_tr": [
+      "I'm telling my mom!",
+      "Screw you guys, I'm going home!",
+      "Don't mess with me!",
+      "Whatever, I do what I want!"
+    ],
+    "options_en": [
+      "I'm telling my mom!",
+      "Screw you guys, I'm going home!",
+      "Don't mess with me!",
+      "Whatever, I do what I want!"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Screw you guys, I'm going home!' Cartman'ın erken sezonlardaki en bilinen sloganıdır.",
+    "explanation_en": "'Screw you guys, I'm going home!' is one of Cartman's most recognizable early-season catchphrases.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q03",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Okul rehber öğretmeni Mr. Mackey'nin neredeyse her cümlenin sonuna eklediği meşhur sözcük nedir?",
+    "question_en": "What catchphrase does school counselor Mr. Mackey add to the end of almost every sentence?",
+    "options_tr": [
+      "All righty",
+      "Gotcha",
+      "M'kay",
+      "You see"
+    ],
+    "options_en": [
+      "All righty",
+      "Gotcha",
+      "M'kay",
+      "You see"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mr. Mackey, 'Drugs are bad, m'kay' gibi cümleleriyle tanınır.",
+    "explanation_en": "Mr. Mackey is famous for ending his lectures with 'm'kay', such as 'Drugs are bad, m'kay.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q04",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "South Park kasabası gerçekte ABD'nin hangi eyaletinde yer almaktadır?",
+    "question_en": "In which US state is the fictional town of South Park located?",
+    "options_tr": [
+      "Utah",
+      "Wyoming",
+      "Montana",
+      "Colorado"
+    ],
+    "options_en": [
+      "Utah",
+      "Wyoming",
+      "Montana",
+      "Colorado"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dizi, Colorado'daki gerçek South Park havzası ve Fairplay kasabasından esinlenmiştir.",
+    "explanation_en": "The series is set in Colorado, inspired by the real-life South Park basin and the town of Fairplay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q05",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "South Park'ın yaratıcıları Trey Parker ve Matt Stone, dizinin neredeyse tüm erkek karakterlerini seslendirmenin yanı sıra hangi Oscar adaylığı alan 1999 filmini de yapmışlardır?",
+    "question_en": "Creators Trey Parker and Matt Stone also made which 1999 theatrical South Park film that earned an Academy Award nomination?",
+    "options_tr": [
+      "South Park: Bigger, Longer & Uncut",
+      "Team America",
+      "The Spirit of Christmas",
+      "Imaginationland"
+    ],
+    "options_en": [
+      "South Park: Bigger, Longer & Uncut",
+      "Team America",
+      "The Spirit of Christmas",
+      "Imaginationland"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1999 yapımı müzikal filmdeki 'Blame Canada' şarkısı En İyi Özgün Şarkı Oscar'ına aday gösterilmiştir.",
+    "explanation_en": "The 1999 musical film 'South Park: Bigger, Longer & Uncut' earned an Oscar nomination for 'Blame Canada'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q06",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "4. sınıfa geçmeden önce, ilk üç sezonda Stan, Kyle, Cartman ve Kenny hangi sınıfta okumaktaydılar?",
+    "question_en": "Before moving up to fourth grade in Season 4, which grade were Stan, Kyle, Cartman, and Kenny in during the first three seasons?",
+    "options_tr": [
+      "2. sınıf",
+      "3. sınıf",
+      "1. sınıf",
+      "5. sınıf"
+    ],
+    "options_en": [
+      "2nd grade",
+      "3rd grade",
+      "1st grade",
+      "5th grade"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Çocuklar ilk üç sezonda 3. sınıftadır; 4. sezondan itibaren 4. sınıfa geçerler.",
+    "explanation_en": "The boys were in third grade for the first three seasons before moving to fourth grade in Season 4.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q07",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki güneş gözlüğü ve polis rozeti, Eric Cartman'ın geçici polis memuru olduğunda haykırdığı hangi efsanevi repliği simgeler?",
+    "question_en": "The aviator sunglasses and toy badge shown here symbolize which iconic line shouted by Eric Cartman when made a temporary police deputy?",
+    "options_tr": [
+      "I am the law!",
+      "Freeze, dirtbag!",
+      "Respect my authoritah!",
+      "You're under arrest!"
+    ],
+    "options_en": [
+      "I am the law!",
+      "Freeze, dirtbag!",
+      "Respect my authoritah!",
+      "You're under arrest!"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'Chickenlover' bölümünde Officer Barbrady'nin yardımcısı olan Cartman herkese 'Respect my authoritah!' diye bağırır.",
+    "explanation_en": "Made a temporary deputy in 'Chickenlover', Cartman relentlessly yells 'Respect my authoritah!'",
+    "imageAsset": "assets/images/questions/show_047_q07.png",
+    "visualPrompt_en": "A pair of oversized mirrored aviator sunglasses beside a shiny gold plastic toy police badge on a snowy wooden bench, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q08",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı bere ve siyah ponpon, dört ana çocuktan hangisinin ikonik şapkasıdır?",
+    "question_en": "The red winter knit hat with a blue cuff and red pom-pom belongs to which of the four main boys?",
+    "options_tr": [
+      "Eric Cartman",
+      "Butters Stotch",
+      "Kyle Broflovski",
+      "Stan Marsh"
+    ],
+    "options_en": [
+      "Eric Cartman",
+      "Butters Stotch",
+      "Kyle Broflovski",
+      "Stan Marsh"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Stan Marsh her zaman kırmızı ponponlu mavi-kırmızı beresiyle tanınır (Cartman turkuaz-sarı bere, Kyle yeşil kulaklıklı şapka takar).",
+    "explanation_en": "Stan Marsh wears the blue knit hat with a red cuff and red pom-pom (Cartman wears teal/yellow, Kyle wears a green ushanka).",
+    "imageAsset": "assets/images/questions/show_047_q08.png",
+    "visualPrompt_en": "A minimalist blue winter knit beanie with a bright red brim and a red pom-pom on top, resting on snow, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q09",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu komik aksanlı kalabalık bağırışı, kasabadaki işsiz kalan yetişkinlerin göçmenleri veya yapay zekayı suçlarken söylediği hangi meşhur repliktir?",
+    "question_en": "This exaggerated crowd chant is spoken by unemployed South Park townsfolk blaming immigrants or AI—what is the line?",
+    "options_tr": [
+      "They took our jobs! ('Dey took our jerbs!')",
+      "We want our jobs!",
+      "Not in our town!",
+      "Rabble rabble rabble!"
+    ],
+    "options_en": [
+      "They took our jobs! ('Dey took our jerbs!')",
+      "We want our jobs!",
+      "Not in our town!",
+      "Rabble rabble rabble!"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İlk kez 'Goobacks' bölümünde çıkan 'They took our jobs!' repliği zamanla 'Dey terk er jerbs!' şeklinde bozulup kültleşmiştir.",
+    "explanation_en": "First introduced in 'Goobacks', 'They took our jobs!' degrades into 'Dey took our jerbs!' as a recurring joke.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_047_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated exaggerated Southern-drawl angry male voices chanting 'Dey took our jerbs!'"
+  },
+  {
+    "id": "show_047_q10",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli ve hafif hırıltılı banço/folk-rock açılış rifini hangi grup South Park jeneriği için bestelemiştir?",
+    "question_en": "Which band performs South Park's iconic banjo and bass-heavy opening theme music?",
+    "options_tr": [
+      "Tenacious D",
+      "Primus",
+      "Ween",
+      "Blink-182"
+    ],
+    "options_en": [
+      "Tenacious D",
+      "Primus",
+      "Ween",
+      "Blink-182"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Les Claypool'un liderliğindeki Primus grubu, açılış jeneriğini seslendirmektedir.",
+    "explanation_en": "Led by Les Claypool, the band Primus performs South Park's opening theme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_047_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated quirky slapped bass and upbeat acoustic banjo riff."
+  },
+  {
+    "id": "show_047_q11",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "5. sezonun 'Scott Tenorman Must Die' bölümünde Cartman, kendisini 16 dolar 12 sent dolandıran Scott Tenorman'a nasıl korkunç bir intikam alır?",
+    "question_en": "In the Season 5 classic 'Scott Tenorman Must Die', how does Cartman take revenge on Scott Tenorman for conning him out of $16.12?",
+    "options_tr": [
+      "Evini yakar",
+      "Onu başka şehre sürer",
+      "Scott'un anne ve babasını öldürtüp onları chili yemeğinin içine katarak Scott'a yedirir",
+      "Okuldan attırır"
+    ],
+    "options_en": [
+      "Burns down his house",
+      "Gets him expelled from school",
+      "Gets Scott's parents killed and feeds them to him in a bowl of chili",
+      "Sends him to military school"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hayran forumlarında Cartman'ın masum çocuktan tam bir psikopata dönüşümünün dönüm noktası sayılan bu bölümde Radiohead de konuk olur.",
+    "explanation_en": "Fans widely cite this episode—which also features Radiohead—as the turning point where Cartman became a full-fledged sociopath.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q12",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Chef'in babasının Loch Ness Canavarı ile ilgili anlattığı her hikayenin sonunda canavarın istediği meşhur miktar nedir?",
+    "question_en": "In Chef's father's recurring stories about the Loch Ness Monster, what exact amount of money does the monster always ask for?",
+    "options_tr": [
+      "Five bucks",
+      "Ninety-nine cents",
+      "Ten dollars",
+      "Three fifty ('Tree fiddy')"
+    ],
+    "options_en": [
+      "Five bucks",
+      "Ninety-nine cents",
+      "Ten dollars",
+      "Three fifty ('Tree fiddy')"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'I need about tree fiddy' ($3.50), Reddit ve sözlüklerde South Park'ın en sevilen tekrar eden şakalarındandır.",
+    "explanation_en": "'I need about tree fiddy' ($3.50) is one of South Park's most beloved running gags in fan forums.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q13",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2006 yapımı 'Make Love, Not Warcraft' bölümünde çocuklar World of Warcraft'ta herkesi öldüren yenilmez oyuncuyu alt etmek için hangi efsanevi kılıcı ele geçirir?",
+    "question_en": "In 'Make Love, Not Warcraft', what legendary weapon must the boys obtain to defeat the unbeatable griefer?",
+    "options_tr": [
+      "The Sword of a Thousand Truths",
+      "Excalibur",
+      "Frostmourne",
+      "Ashbringer"
+    ],
+    "options_en": [
+      "The Sword of a Thousand Truths",
+      "Excalibur",
+      "Frostmourne",
+      "Ashbringer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Blizzard ile iş birliği içinde machinima tekniğiyle yapılan bölüm Emmy Ödülü kazanmıştır.",
+    "explanation_en": "Produced partly in machinima with Blizzard's cooperation, the episode won a Primetime Emmy Award.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q14",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Erken sezonlarda okul aşçısı Chef'i seslendiren ve 2006'da diziden ayrılmasının ardından karakteri öldürülen ünlü soul sanatçısı kimdir?",
+    "question_en": "Which famous soul musician voiced school chef Chef before leaving the show in 2006?",
+    "options_tr": [
+      "Barry White",
+      "Isaac Hayes",
+      "Lou Rawls",
+      "Stevie Wonder"
+    ],
+    "options_en": [
+      "Barry White",
+      "Isaac Hayes",
+      "Lou Rawls",
+      "Stevie Wonder"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Isaac Hayes 1997–2006 arasında Chef'i seslendirmiştir.",
+    "explanation_en": "Isaac Hayes voiced Chef from 1997 until 2006.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q15",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Stan'in babası Randy Marsh'ın 22. sezonda ailesini taşıyıp kenevir yetiştirmeye başladığı çiftliğin adı nedir?",
+    "question_en": "What is the name of the cannabis farm that Stan's father Randy Marsh moves his family to in Season 22?",
+    "options_tr": [
+      "Marsh Farms",
+      "Colorado Greens",
+      "Tegridy Farms",
+      "South Park Harvest"
+    ],
+    "options_en": [
+      "Marsh Farms",
+      "Colorado Greens",
+      "Tegridy Farms",
+      "South Park Harvest"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Randy Marsh, 'Tegridy' (integrity - dürüstlük) kelimesinden türettiği 'Tegridy Farms' çiftliğini kurar.",
+    "explanation_en": "Randy Marsh establishes 'Tegridy Farms' (from 'integrity') and becomes obsessed with selling weed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q16",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "South Park'ta Kanadalı karakterler (örneğin Terrance ve Phillip) çizim stili olarak nasıl ayırt edilir?",
+    "question_en": "How are Canadian characters (like Terrance and Phillip) visually distinguished in South Park's animation style?",
+    "options_tr": [
+      "Mavi tenli olmalarıyla",
+      "Üç boyutlu olmalarıyla",
+      "Sadece şapka takmalarıyla",
+      "Küçük boncuk gözleri ve konuşurken kafalarının üst yarısının tamamen ayrılıp açılmasıyla"
+    ],
+    "options_en": [
+      "Blue skin tone",
+      "Being drawn in 3D",
+      "Always wearing hockey helmets",
+      "Simple beady eyes and the top halves of their heads flapping up and down when they speak"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kanadalılar boncuk gözlü ve konuşurken kafalarının üst kısmı menteşeli gibi açılan minimalist tasarıma sahiptir.",
+    "explanation_en": "Canadians are drawn with beady eyes and hinged, flapping top-half heads whenever they talk.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q17",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bölümlerin başında ekrana gelen uyarı metninde, gerçek kişilere dayanan karakterler ve ünlü seslendirmeleri hakkında hangi alaycı ifade yer alır?",
+    "question_en": "What tongue-in-cheek disclaimer appears at the beginning of South Park episodes regarding celebrity voices?",
+    "options_tr": [
+      "Tüm ünlü sesleri taklit edilmiştir... hem de kötü bir şekilde",
+      "Tüm ünlüler kendi sesleriyle katılmıştır",
+      "Bu program gerçek belgeseldir",
+      "Sesler yapay zekayla üretilmiştir"
+    ],
+    "options_en": [
+      "All celebrity voices are impersonated.....poorly",
+      "All celebrities voiced themselves",
+      "This program is a true documentary",
+      "All voices are AI-generated"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Açılış uyarısında 'All celebrity voices are impersonated.....poorly' ifadesi yer alır.",
+    "explanation_en": "The disclaimer famously reads: 'All celebrity voices are impersonated.....poorly.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q18",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki konuşan mavi havlu karakteri, özellikle 'Don't forget to bring a towel!' repliğiyle bilinen hangi yan karakterdir?",
+    "question_en": "The talking blue towel shown here is which recurring character known for saying 'Don't forget to bring a towel!'?",
+    "options_tr": [
+      "Mr. Hankey",
+      "Towelie",
+      "Timmy",
+      "Jimmy"
+    ],
+    "options_en": [
+      "Mr. Hankey",
+      "Towelie",
+      "Timmy",
+      "Jimmy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Vernon Chatman tarafından seslendirilen Towelie, genelde sarhoş/kafası güzel halde ortaya çıkıp havlu tavsiyesi verir.",
+    "explanation_en": "Voiced by Vernon Chatman, Towelie pops up offering towel advice while usually getting high.",
+    "imageAsset": "assets/images/questions/show_047_q18.png",
+    "visualPrompt_en": "A bright sky-blue rectangular bath towel with big goofy cartoon eyes, tiny arms, and white stripes, standing upright, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q19",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki pembe Meksika restoranı cephesi, Cartman'ın Butters'ı bir sığınağa kilitleyip yerine gitmek için can attığı Denver'daki gerçek mekan hangisidir?",
+    "question_en": "The pink Mexican restaurant shown here is the real-life Colorado landmark Cartman locks Butters in a bomb shelter to visit—what is it?",
+    "options_tr": [
+      "Chipotle",
+      "Taco Bell",
+      "Casa Bonita",
+      "El Paso"
+    ],
+    "options_en": [
+      "Chipotle",
+      "Taco Bell",
+      "Casa Bonita",
+      "El Paso"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kyle'ın doğum günü için gidilen Casa Bonita, 2021'de Trey Parker ve Matt Stone tarafından gerçek hayatta da satın alınmıştır.",
+    "explanation_en": "Casa Bonita is a real-life Denver landmark featured in Season 7 that Trey Parker and Matt Stone actually bought in 2021.",
+    "imageAsset": "assets/images/questions/show_047_q19.png",
+    "visualPrompt_en": "A grand pink Spanish-colonial style restaurant facade with a fountain and indoor cliff-diving waterfall motif, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q20",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el işi kağıttan kesilmiş sahne düzeni, South Park'ın sadece ilk bölümü olan hangi teknikle üretilmiştir?",
+    "question_en": "The construction-paper cutout style shown here was physically used only for the pilot episode—what is the pilot's title?",
+    "options_tr": [
+      "Jesus vs. Santa",
+      "Weight Gain 4000",
+      "Volcano",
+      "Cartman Gets an Anal Probe"
+    ],
+    "options_en": [
+      "Jesus vs. Santa",
+      "Weight Gain 4000",
+      "Volcano",
+      "Cartman Gets an Anal Probe"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İlk bölüm 'Cartman Gets an Anal Probe' gerçek el işi kağıtlarla stop-motion yapılmış, sonraki tüm bölümler bilgisayarda bu görünümü taklit etmiştir.",
+    "explanation_en": "The pilot 'Cartman Gets an Anal Probe' was made with real construction paper cutouts; all later episodes used software to mimic that look.",
+    "imageAsset": "assets/images/questions/show_047_q20.png",
+    "visualPrompt_en": "Layered colorful construction paper cutouts of snowy mountains and a small school bus stop sign under a night sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q21",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu boğuk ve anlaşılmaz kapüşonlu konuşma sesi, South Park jeneriğinde Kenny McCormick'in söylediği sözlerin neden sansürlenmeden geçebildiğini açıklar?",
+    "question_en": "This muffled, indistinct speech under a tight winter hood explains how Kenny McCormick's opening theme lyrics got past censors—why?",
+    "options_tr": [
+      "Kapüşon yüzünden kelimeler boğuk çıktığı için cinsel içerikli sözler anlaşılmaz",
+      "Sözler Latincedir",
+      "Sadece tersten çalınır",
+      "Müzik sesini bastırır"
+    ],
+    "options_en": [
+      "His parka hood muffles the sexually explicit lyrics so they aren't clearly audible",
+      "The lyrics are in Latin",
+      "It's played backwards",
+      "He just hums"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kenny'nin açılış şarkısındaki sözleri sezonlara göre değişir ve normalde oldukça müstehcendir.",
+    "explanation_en": "Kenny's muffled opening lines are usually sexually explicit, hidden behind his heavy parka muffle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_047_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated muffled gibberish voice as if speaking through a thick winter coat hood."
+  },
+  {
+    "id": "show_047_q22",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli ve tiz çocuksu şarkı sesi, Butters Stotch'un sıkça kendi kendine mırıldandığı hangi küçük nakarattır?",
+    "question_en": "This cheerful, innocent little tune is the signature song Butters Stotch hums to himself—what is it?",
+    "options_tr": [
+      "Blame Canada",
+      "Loo loo loo, I've got some apples...",
+      "Kyle's Mom's a Bitch",
+      "Poker Face"
+    ],
+    "options_en": [
+      "Blame Canada",
+      "Loo loo loo, I've got some apples...",
+      "Kyle's Mom's a Bitch",
+      "Poker Face"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Butters neredeyse her kötü olaydan hemen önce 'Loo loo loo, I've got some apples, loo loo loo, you've got some too' diye şarkı söyler.",
+    "explanation_en": "Butters routinely sings 'Loo loo loo, I've got some apples, loo loo loo, you've got some too' right before something goes wrong.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_047_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated high-pitched cheerful boyish voice singing a bouncy 'loo loo loo' melody."
+  },
+  {
+    "id": "show_047_q23",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Fox kanalının South Park'ı yayınlamayı reddetmesinin asıl sebebi olarak Parker ve Stone hangi karakteri çıkarmayı reddettiklerini anlatır?",
+    "question_en": "Which talking character did Trey Parker and Matt Stone refuse to remove when Fox executives demanded it, leading them to take the show to Comedy Central?",
+    "options_tr": [
+      "Towelie",
+      "Saddam Hussein",
+      "Mr. Hankey, the Christmas Poo",
+      "ManBearPig"
+    ],
+    "options_en": [
+      "Towelie",
+      "Saddam Hussein",
+      "Mr. Hankey, the Christmas Poo",
+      "ManBearPig"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fox yöneticileri konuşan bir dışkı karakteri olan Mr. Hankey'yi istemeyince yaratıcılar Fox ile yollarını ayırmıştır.",
+    "explanation_en": "When Fox executives demanded the removal of talking stool character Mr. Hankey, Parker and Stone walked away and went to Comedy Central.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q24",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezondan itibaren South Park bölümlerinin çoğunun güncel olaylara günler içinde tepki verebilmesini sağlayan ünlü '6 Days to Air' üretim süresi ne kadardır?",
+    "question_en": "Starting around Season 4, how long does it typically take the South Park studio to write, animate, and deliver a complete episode?",
+    "options_tr": [
+      "6 hafta",
+      "24 saat",
+      "3 ay",
+      "Yaklaşık 1 hafta (6 gün)"
+    ],
+    "options_en": [
+      "6 weeks",
+      "24 hours",
+      "3 months",
+      "About 1 week (6 days)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Perşembe beyin fırtınasıyla başlayan süreç Çarşamba günü uyduya gönderilerek tamamlanır; bu sayede Obama'nın seçim zaferi gibi olaylar 24 saat içinde bölüme girmiştir.",
+    "explanation_en": "Each episode is typically written and produced in 6 days, allowing rapid satire of events like the 2008 election within 24 hours.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q25",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Stan'in eski sınıf arkadaşı Token Black'in adının aslında 'Tolkien Black' olduğu hangi sezonda ve nasıl bir şakayla ortaya çıkarılmıştır?",
+    "question_en": "In a major Season 25 retcon gag, what was revealed to be the actual spelling and origin of Token Black's first name?",
+    "options_tr": [
+      "Tolkien Black (babasının Yüzüklerin Efendisi hayranlığı yüzünden)",
+      "Toby Black",
+      "Tony Black",
+      "Tyler Black"
+    ],
+    "options_en": [
+      "Tolkien Black (named after J.R.R. Tolkien)",
+      "Toby Black",
+      "Tony Black",
+      "Tyler Black"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "25. sezonda karakterin adının aslında J.R.R. Tolkien'den geldiği ve Stan'in bunu yıllarca yanlış anladığı şakası yapılmıştır.",
+    "explanation_en": "Season 25 retconned his name to 'Tolkien Black' after J.R.R. Tolkien, gaslighting Stan (and viewers) for thinking it was 'Token'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q26",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Eski sezonlarda her bölümün sonunda Stan veya Kyle'ın çıkardığı dersi özetlerken kullandığı klasik giriş cümlesi nedir?",
+    "question_en": "In earlier seasons, what classic phrase did Stan or Kyle routinely use to begin their end-of-episode moral speech?",
+    "options_tr": [
+      "Listen up, everyone...",
+      "You know, I've learned something today...",
+      "The moral of the story is...",
+      "So next time you think..."
+    ],
+    "options_en": [
+      "Listen up, everyone...",
+      "You know, I've learned something today...",
+      "The moral of the story is...",
+      "So next time you think..."
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Çocukların 'You know, I've learned something today...' diyerek olayı özetlemesi erken sezonların değişmez kapanışıydı.",
+    "explanation_en": "The boys' closing speech regularly began with a variation of 'You know, I've learned something today...'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q27",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1999 yılında South Park'ın ilk sezonlarında George Clooney, Jerry Seinfeld gibi yıldızlar seslendirme yapmak istediklerinde Parker ve Stone onlara şaka olarak nasıl roller teklif etmiştir?",
+    "question_en": "When A-list stars like George Clooney and Jerry Seinfeld asked to guest-star in early seasons, what kind of roles did Parker and Stone jokingly offer?",
+    "options_tr": [
+      "Başrol",
+      "Kendilerinin parodisi",
+      "Köpek havlaması, kedi miyavlaması veya 'Hindi #2' gibi konuşmasız/saçma roller",
+      "Öğretmen rolleri"
+    ],
+    "options_en": [
+      "Lead roles",
+      "Parodies of themselves",
+      "Low-profile non-speaking animal noises or 'Turkey #2'",
+      "School teachers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "George Clooney Stan'in köpeği Sparky'yi havlamış, Jay Leno Cartman'ın kedisini miyavlamış, Seinfeld ise 'Turkey #2' rolünü reddetmiştir.",
+    "explanation_en": "Clooney barked as Sparky the dog and Jay Leno meowed as Cartman's cat, while Seinfeld turned down 'Turkey #2'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q28",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "South Park'ın 5. sezonundaki 'Super Best Friends' ve 14. sezonundaki '200' ile '201' bölümleri neden dijital platformlardan ve tekrar yayınlardan çıkarılmıştır?",
+    "question_en": "Why were the episodes 'Super Best Friends', '200', and '201' pulled from streaming and syndication?",
+    "options_tr": [
+      "Telif hakkı ihlali yüzünden",
+      "Ses kalitesi bozuk olduğu için",
+      "Süre sınırını aştığı için",
+      "Hz. Muhammed tasviri ve buna bağlı tartışmalar/tehditler nedeniyle"
+    ],
+    "options_en": [
+      "Copyright infringement",
+      "Corrupted audio tracks",
+      "Exceeding runtime limits",
+      "Depictions of Muhammad and the surrounding controversies/threats"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "2010'daki '200' ve '201' bölümlerinin ardından yaşanan tartışmalar nedeniyle bu üç bölüm yayın dışına alınmıştır.",
+    "explanation_en": "Following controversies and threats over depicting Muhammad in '200' and '201', all three episodes were pulled from streaming.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q29",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki melez yaratık silüeti, Al Gore'un varlığına takıntılı olduğu ve 22. sezonda gerçekten var olduğu ortaya çıkan hangi kurgusal canavarı simgeler?",
+    "question_en": "The bizarre three-part creature silhouette shown here represents which monster Al Gore is obsessed with warning the town about?",
+    "options_tr": [
+      "ManBearPig (Yarı Adam, Yarı Ayı, Yarı Domuz)",
+      "Chupacabra",
+      "Crab People",
+      "Mecha-Streisand"
+    ],
+    "options_en": [
+      "ManBearPig",
+      "Chupacabra",
+      "Crab People",
+      "Mecha-Streisand"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İklim değişikliği alegorisi olarak yaratılan ManBearPig ('half man, half bear, half pig'), 22. sezonda gerçekten kasabaya saldırır.",
+    "explanation_en": "Created as a climate-change allegory, ManBearPig ('half man, half bear, half pig') actually attacks South Park in Season 22.",
+    "imageAsset": "assets/images/questions/show_047_q29.png",
+    "visualPrompt_en": "A humorous comic silhouette combining a bear paw, a pig snout, and a human suit tie against a dramatic red warning triangle, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q30",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küresel kaşif ikilisi, 'The Spirit of Christmas' adlı hangi 1992/1995 kısa filmlerinin doğrudan South Park'a dönüştüğünü simgeler?",
+    "question_en": "The holiday clash depicted here represents which 1992 and 1995 viral short films that led to the creation of South Park?",
+    "options_tr": [
+      "Frosty's Revenge",
+      "Jesus vs. Frosty / Jesus vs. Santa (The Spirit of Christmas)",
+      "Cartman's Christmas",
+      "South Park Origins"
+    ],
+    "options_en": [
+      "Frosty's Revenge",
+      "Jesus vs. Frosty / Jesus vs. Santa (The Spirit of Christmas)",
+      "Cartman's Christmas",
+      "South Park Origins"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1995 tarihli 'Jesus vs. Santa' kısa filmi internette ilk viral videolardan biri olmuş ve dizinin önünü açmıştır.",
+    "explanation_en": "The 1995 short 'Jesus vs. Santa' became one of the first viral internet videos, directly launching the TV series.",
+    "imageAsset": "assets/images/questions/show_047_q30.png",
+    "visualPrompt_en": "A red Santa hat and a golden halo facing off across a snowy construction-paper boxing ring, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q31",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu koro ve piyano ezgisi, Cartman'ın 1999 filminde Kyle'ın annesi hakkında söylediği ve canlı şovlarda hala söylenen hangi şarkıya aittir?",
+    "question_en": "This Broadway-style piano and chorus parody belongs to which infamous Cartman song about Kyle's mother from the 1999 film?",
+    "options_tr": [
+      "Blame Canada",
+      "Uncle Fucka",
+      "Kyle's Mom's a Bitch",
+      "What Would Brian Boitano Do?"
+    ],
+    "options_en": [
+      "Blame Canada",
+      "Uncle Fucka",
+      "Kyle's Mom's a Bitch",
+      "What Would Brian Boitano Do?"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cartman'ın 'Weeeell, Kyle's mom's a bitch...' diye başlayan şarkısı dizinin en bilinen müzikal parçalarındandır.",
+    "explanation_en": "Cartman's showtune 'Kyle's Mom's a Bitch' is one of the most famous musical numbers in the franchise.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_047_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated jaunty Broadway ragtime piano vamp."
+  },
+  {
+    "id": "show_047_q32",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hızlı ve sinirli yüksek perdeli ses, bir yetişkinin 'Goth Kids' veya 'Crab People' değil; öfkeli bir çocuğun hangi repliğini taklit eder: 'I'm not fat, I'm...!'?",
+    "question_en": "This defensive, whining high-pitched cadence recalls Eric Cartman's classic excuse whenever someone calls him fat—what does he insist he is?",
+    "options_tr": [
+      "Kaslı",
+      "Ağır sıklet",
+      "Şişkin",
+      "İri kemikli ('Big-boned')"
+    ],
+    "options_en": [
+      "Muscular",
+      "Heavyweight",
+      "Bloated",
+      "Big-boned"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cartman'ın 'I'm not fat, I'm big-boned!' (Ben şişman değilim, iri kemikliyim!) repliği erken sezonların klasiğidir.",
+    "explanation_en": "Cartman's classic defense 'I'm not fat, I'm big-boned!' is a staple of early South Park.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_047_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated nasally, defensive cartoonish kid voice whining 'I'm not fat, I'm big-boned!'"
+  },
+  {
+    "id": "show_047_q33",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2013 yılında 17. sezonun 'Goth Kids 3: Dawn of the Posers' bölümü neden South Park tarihinde ilk kez yayın tarihini kaçırıp bir hafta ertelenmiştir?",
+    "question_en": "Why did Season 17's 'Goth Kids 3: Dawn of the Posers' become the only episode in South Park history to miss its airdate?",
+    "options_tr": [
+      "Stüdyoda yaşanan elektrik kesintisi nedeniyle bölüm zamanında tamamlanamadığı için",
+      "Sansür kurulu yasakladığı için",
+      "Seslendirme sanatçıları greve gittiği için",
+      "Sunucu çöktüğü için"
+    ],
+    "options_en": [
+      "A power outage at South Park Studios prevented the episode from being finished in time",
+      "Network censorship ban",
+      "Voice actor strike",
+      "Satellite uplink failure"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "15 Ekim 2013'teki elektrik kesintisi nedeniyle 6 günlük üretim takvimi aksamış ve bölüm bir hafta ertelenmiştir.",
+    "explanation_en": "An October 15, 2013 power outage at the studio forced the show to miss its deadline for the first and only time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q34",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "South Park'ın 4. sınıf çocuklarının sesleri stüdyoda nasıl elde edilir?",
+    "question_en": "How are the child characters' voices created during South Park's audio production?",
+    "options_tr": [
+      "Gerçek ilkokul çocukları tarafından seslendirilir",
+      "Yetişkin seslendirme sanatçıları çocuksu tonlamayla konuşur, ardından Pro Tools ile ses perdesi (pitch) yükseltilir",
+      "Tamamen sentetik metin okuma yazılımı kullanılır",
+      "Helyum gazı solunarak kaydedilir"
+    ],
+    "options_en": [
+      "Voiced by real fourth-grade children",
+      "Adult actors record with childlike inflection and the pitch is raised in Pro Tools",
+      "Fully synthetic text-to-speech software",
+      "Recorded after inhaling helium"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Parker ve Stone normal aralıkta çocuksu vurguyla konuşup Pro Tools ile sesin perdesini yükseltir.",
+    "explanation_en": "Parker and Stone record in their normal range with childlike inflection, then pitch-shift the audio in Pro Tools.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q35",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "South Park dizisi ilk 12 sezonunun ardından hangi sezonda ve yılda 16:9 yüksek çözünürlüklü (HD 1080p) formata geçmiştir?",
+    "question_en": "After 12 seasons in 4:3 standard definition, in which season and year did South Park switch to 16:9 1080p high definition?",
+    "options_tr": [
+      "10. sezon (2006)",
+      "15. sezon (2011)",
+      "13. sezon (2009)",
+      "17. sezon (2013)"
+    ],
+    "options_en": [
+      "Season 10 (2006)",
+      "Season 15 (2011)",
+      "Season 13 (2009)",
+      "Season 17 (2013)"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "13. sezon (2009) ile birlikte 16:9 HD yayına geçilmiş, daha sonra ilk 12 sezon da 16:9 HD olarak yeniden render edilmiştir.",
+    "explanation_en": "Season 13 (2009) marked the transition to 16:9 HD, and the first 12 seasons were later re-rendered in widescreen HD.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q36",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Parker ve Stone, ilk sezondan itibaren animasyonları elle çizmek yerine 5. sezondan itibaren temel olarak hangi 3D animasyon yazılımına geçmiştir?",
+    "question_en": "Starting in Season 5, which primary 3D computer animation software did South Park Studios adopt to replace PowerAnimator?",
+    "options_tr": [
+      "Blender",
+      "Adobe Animate",
+      "Cinema 4D",
+      "Autodesk Maya"
+    ],
+    "options_en": [
+      "Blender",
+      "Adobe Animate",
+      "Cinema 4D",
+      "Autodesk Maya"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İlk sezonlarda PowerAnimator kullanan ekip, 5. sezondan itibaren Autodesk Maya yazılımına geçmiştir.",
+    "explanation_en": "After using PowerAnimator in early seasons, South Park Studios switched to Autodesk Maya beginning in Season 5.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q37",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "South Park, ABD televizyon tarihinde hangi yaş sınırı derecelendirmesini (rating) alan ilk haftalık program olma özelliğini taşır?",
+    "question_en": "South Park holds the distinction of being the first weekly television program to receive which content rating?",
+    "options_tr": [
+      "TV-MA",
+      "TV-14",
+      "TV-PG",
+      "NC-17"
+    ],
+    "options_en": [
+      "TV-MA",
+      "TV-14",
+      "TV-PG",
+      "NC-17"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "South Park, haftalık yayınlanan programlar arasında TV-MA derecelendirmesini alan ilk yapımdır.",
+    "explanation_en": "South Park was the first weekly television program to be rated TV-MA.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q38",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki rotoskop/heavy-metal estetiği, Kenny'nin kedi idrarına (cat piss / 'cheesing') bağımlı olduğu hangi 12. sezon bölümüne saygı duruşudur?",
+    "question_en": "The surreal fantasy aesthetic shown here pays homage to the 1981 film 'Heavy Metal' in which Season 12 episode?",
+    "options_tr": [
+      "Imaginationland",
+      "Major Boobage",
+      "Make Love, Not Warcraft",
+      "Over Logging"
+    ],
+    "options_en": [
+      "Imaginationland",
+      "Major Boobage",
+      "Make Love, Not Warcraft",
+      "Over Logging"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "12. sezon bölümü 'Major Boobage', 1981 yapımı Heavy Metal animasyon filmine rotoskop tekniğiyle gönderme yapar.",
+    "explanation_en": "Season 12's 'Major Boobage' uses rotoscoping to parody the 1981 animated film 'Heavy Metal'.",
+    "imageAsset": "assets/images/questions/show_047_q38.png",
+    "visualPrompt_en": "A retro 1980s neon-lit fantasy sports car floating through a starry violet canyon in heavy-metal comic art style, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_047_q39",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kısa ve telaşlı gitar/mandolin geçiş melodisi, South Park'ta sahne değişikliklerinde (establishing shots) kimin bestelediği imza leitmotividir?",
+    "question_en": "This brief acoustic guitar and mandolin transitional motif was established for South Park's scene changes by which original series composer?",
+    "options_tr": [
+      "Danny Elfman",
+      "John Williams",
+      "Adam Berry",
+      "Hans Zimmer"
+    ],
+    "options_en": [
+      "Danny Elfman",
+      "John Williams",
+      "Adam Berry",
+      "Hans Zimmer"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizinin ilk dönem bestecisi Adam Berry, kasaba geçişleri için bu karakteristik akustik gitar ve mandolin motiflerini yaratmıştır.",
+    "explanation_en": "Original score composer Adam Berry created the signature acoustic guitar and mandolin cues for the show's establishing shots.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_047_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated brisk acoustic guitar and mandolin mountain-town scene transition cue."
+  },
+  {
+    "id": "show_047_q40",
+    "showId": "show_047",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sert ve kısa 'bip' sansür sesi, South Park'ın 2001 tarihli hangi rekor kıran bölümünde tam 162 kez (veya sansürsüz versiyonunda hiç sansürsüz) kullanılmıştır?",
+    "question_en": "Which 2001 Season 5 episode broke television records for uncensored use of the word 'shit' 162 times, marked by a running on-screen counter?",
+    "options_tr": [
+      "Scott Tenorman Must Die",
+      "Kenny Dies",
+      "Terrance and Phillip: Behind the Blow",
+      "It Hits the Fan"
+    ],
+    "options_en": [
+      "Scott Tenorman Must Die",
+      "Kenny Dies",
+      "Terrance and Phillip: Behind the Blow",
+      "It Hits the Fan"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "5. sezonun açılış bölümü 'It Hits the Fan', ekrandaki sayaç eşliğinde bu kelimeyi 162 kez kullanmasıyla televizyon tarihine geçmiştir.",
+    "explanation_en": "Season 5 premiere 'It Hits the Fan' famously featured an on-screen counter tracking 162 uses of the word.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_047_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated rapid television broadcast censor bleep tone followed by a digital counter ding."
+  }
+]

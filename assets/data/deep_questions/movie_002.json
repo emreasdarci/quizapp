@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_002_q01",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film hangi yazarın aynı adlı romanından uyarlanmıştır?",
+    "question_en": "The film is adapted from the novel of the same name by which author?",
+    "options_tr": [
+      "Mario Puzo",
+      "Francis Ford Coppola",
+      "Stephen King",
+      "Mario Vargas Llosa"
+    ],
+    "options_en": [
+      "Mario Puzo",
+      "Francis Ford Coppola",
+      "Stephen King",
+      "Mario Vargas Llosa"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Baba, Mario Puzo'nun aynı adlı romanından uyarlanmıştır.",
+    "explanation_en": "The Godfather is adapted from Mario Puzo's best-selling novel of the same name.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q02",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin yönetmenliğini kim yapmıştır?",
+    "question_en": "Who directed the film?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Stanley Kubrick",
+      "Quentin Tarantino"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Stanley Kubrick",
+      "Quentin Tarantino"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin yönetmeni Francis Ford Coppola'dır.",
+    "explanation_en": "The film was directed by Francis Ford Coppola.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q03",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin başrollerinde yer alan ve Vito Corleone ile Michael Corleone karakterlerini canlandıran iki ünlü oyuncu kimdir?",
+    "question_en": "Who are the two lead actors who starred as Vito Corleone and Michael Corleone?",
+    "options_tr": [
+      "Robert De Niro ve Al Pacino",
+      "Marlon Brando ve Robert Duvall",
+      "Marlon Brando ve Al Pacino",
+      "James Caan ve Robert De Niro"
+    ],
+    "options_en": [
+      "Robert De Niro and Al Pacino",
+      "Marlon Brando and Robert Duvall",
+      "Marlon Brando and Al Pacino",
+      "James Caan and Robert De Niro"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmde Marlon Brando ve Al Pacino başrolleri paylaşmıştır.",
+    "explanation_en": "The film stars Marlon Brando and Al Pacino in the lead roles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q04",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin hikâyesi hangi yıl başlamaktadır?",
+    "question_en": "In what year does the story of the film begin?",
+    "options_tr": [
+      "1939",
+      "1972",
+      "1950",
+      "1945"
+    ],
+    "options_en": [
+      "1939",
+      "1972",
+      "1950",
+      "1945"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin hikâyesi II. Dünya Savaşı'nın bittiği yıl olan 1945'te başlar.",
+    "explanation_en": "The story begins in 1945, the year World War II ended.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q05",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin olayları temel olarak nerede geçmektedir?",
+    "question_en": "Where do the main events of the film primarily take place?",
+    "options_tr": [
+      "New York",
+      "Los Angeles",
+      "Chicago",
+      "Boston"
+    ],
+    "options_en": [
+      "New York",
+      "Los Angeles",
+      "Chicago",
+      "Boston"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, New York'ta yaşayan güçlü bir İtalyan mafya ailesinin hikâyesini anlatır.",
+    "explanation_en": "The film tells the story of a powerful Italian mafia family living in New York.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q06",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Aşağıdaki ülkelerden hangisi film çekimlerinin yapıldığı ana mekânlar arasında yer alır?",
+    "question_en": "Which of the following countries is among the primary shooting locations of the film?",
+    "options_tr": [
+      "Fransa",
+      "İtalya (Sicilya)",
+      "İspanya",
+      "Yunanistan"
+    ],
+    "options_en": [
+      "France",
+      "Italy (Sicily)",
+      "Spain",
+      "Greece"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin çekimleri New York City çevresi ve Sicilya'da gerçekleştirilmiştir.",
+    "explanation_en": "Filming took place primarily in locations around New York City and Sicily.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q07",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Don Vito Corleone'nin kızı Connie Corleone'nin düğün gününde geleneksel olarak başvurduğu ve çalışma odasında gerçekleşen görüşmeleri simgeleyen klasik eşya aşağıdakilerden hangisidir?",
+    "question_en": "Which of the following is the classic item symbolizing the meetings that take place in the study room where Don Vito Corleone traditionally receives requests on his daughter Connie's wedding day?",
+    "options_tr": [
+      "Spor araba direksiyonu",
+      "Modern cam sehpa",
+      "Klasik deri koltuk ve ahşap çalışma masası",
+      "Plaj şemsiyesi ve şezlong"
+    ],
+    "options_en": [
+      "A sports car steering wheel",
+      "A modern glass coffee table",
+      "A classic leather armchair and a wooden office desk",
+      "A beach umbrella and lounge chair"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Don Vito Corleone'nin çalışma odasında kızının düğünü sırasında insanlardan ricada bulunduğu ve işleri görüştüğü sahnelerle başlar.",
+    "explanation_en": "The film opens with scenes in Don Vito Corleone's study room where he receives favors and conducts business during his daughter's wedding.",
+    "imageAsset": "assets/movie_002_q07.png",
+    "visualPrompt_en": "A classic dark wood office desk and an armchair in a dramatic moody room, cinematic lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q08",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Filmin geçiş yaptığı Sicilya kökenlerini ve kırsal atmosferini simgeleyen görsel unsur aşağıdakilerden hangisidir?",
+    "question_en": "Which of the following visual elements symbolizes the Sicilian roots and rural atmosphere featured in the film?",
+    "options_tr": [
+      "Çöl ortasında bir motel",
+      "Neon ışıklı bir Tokyo sokağı",
+      "Karlı bir dağ kulübesi",
+      "Geleneksel bir İtalyan kır evi ve zeytin ağaçları"
+    ],
+    "options_en": [
+      "A motel in the middle of the desert",
+      "A neon-lit Tokyo street",
+      "A snowy mountain cabin",
+      "A traditional Italian countryside house and olive trees"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Görsel ipucu, Corleone ailesinin köklerine dayanan Sicilya manzaralarına ve kırsal atmosfere gönderme yapar.",
+    "explanation_en": "The visual clue refers to the Sicilian landscapes and rural atmosphere tied to the roots of the Corleone family.",
+    "imageAsset": "assets/movie_002_q08.png",
+    "visualPrompt_en": "A traditional stone house in the Italian countryside surrounded by olive trees, warm afternoon sunlight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q09",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Film müziğinde ağırlıklı olarak hangi müzikal tarz ve enstrümanlar ön plana çıkmaktadır?",
+    "question_en": "Which musical style and instruments prominently feature in the film's score?",
+    "options_tr": [
+      "Nino Rota imzalı orkestral ve İtalyan esintili melodiler",
+      "Elektronik synthesizer ritimleri",
+      "Modern pop ve rock gitarları",
+      "Hızlı tempolu caz davulları"
+    ],
+    "options_en": [
+      "Orchestral and Italian-inspired melodies composed by Nino Rota",
+      "Electronic synthesizer beats",
+      "Modern pop and rock guitars",
+      "Fast-paced jazz drums"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin müzikleri temel olarak Nino Rota tarafından bestelenmiştir.",
+    "explanation_en": "The score was composed principally by Nino Rota, featuring iconic cinematic orchestrations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/movie_002_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Cinematic orchestral theme snippet with a dramatic Italian flair, royalty-free studio recording."
+  },
+  {
+    "id": "movie_002_q10",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Filmde, Don Vito Corleone'nin en sadık adamlarından ve consigliere'si (danışmanı) olan, sonradan aileye avukatlık da yapan karakter kimdir?",
+    "question_en": "In the film, who is the character that serves as Don Vito Corleone's loyal consigliere (advisor) and family lawyer?",
+    "options_tr": [
+      "Peter Clemenza",
+      "Tom Hagen",
+      "Salvatore Tessio",
+      "Luca Brasi"
+    ],
+    "options_en": [
+      "Peter Clemenza",
+      "Tom Hagen",
+      "Salvatore Tessio",
+      "Luca Brasi"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Robert Duvall tarafından canlandırılan Tom Hagen, Don Vito Corleone'nin evlat edindiği ve ailenin consigliere'si olan karakterdir.",
+    "explanation_en": "Tom Hagen, portrayed by Robert Duvall, is Don Vito Corleone's adopted son and the family's consigliere.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/movie_002_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Dramatic suspenseful orchestral cue fitting a mafia drama, royalty-free studio recording."
+  },
+  {
+    "id": "movie_002_q11",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde, Corleone ailesine uzun yıllar hizmet eden ve ailenin hem avukatlığını hem de consigliere'liğini üstlenen sadık karakter kimdir?",
+    "question_en": "Who is the loyal character that serves the Corleone family for years as both their lawyer and consigliere?",
+    "options_tr": [
+      "Salvatore Tessio",
+      "Peter Clemenza",
+      "Tom Hagen",
+      "Luca Brasi"
+    ],
+    "options_en": [
+      "Salvatore Tessio",
+      "Peter Clemenza",
+      "Tom Hagen",
+      "Luca Brasi"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Robert Duvall tarafından canlandırılan Tom Hagen karakteri, Don Vito Corleone'nin evlat edindiği ve ailenin hem avukatı hem de danışmanı (consigliere) olarak görev yapan sadık bir figürdür.",
+    "explanation_en": "Tom Hagen, portrayed by Robert Duvall, is the adopted son of Don Vito Corleone and serves as the family's loyal lawyer and consigliere.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q12",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Paramount Pictures stüdyosu, Mario Puzo'nun çok satan romanının sinema haklarını, eser henüz popülerleşmeden önce hangi bedelle satın almıştır?",
+    "question_en": "For how much did Paramount Pictures purchase the rights to the novel before it gained popularity?",
+    "options_tr": [
+      "200.000 dolar",
+      "50.000 dolar",
+      "120.000 dolar",
+      "80.000 dolar"
+    ],
+    "options_en": [
+      "$200,000",
+      "$50,000",
+      "$120,000",
+      "$80,000"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Paramount Pictures, Mario Puzo'nun romanının haklarını eser henüz popülerleşmeden önce 80.000 dolara satın almıştır.",
+    "explanation_en": "Paramount Pictures obtained the rights to the novel for $80,000, before it gained popularity.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q13",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Film müziğini esas olarak besteleyen, mafya draması atmosferini yaratan başlıca müzisyen kimdir?",
+    "question_en": "Who is the principal composer of the film's score, which established its iconic mafia drama atmosphere?",
+    "options_tr": [
+      "Nino Rota",
+      "Ennio Morricone",
+      "John Williams",
+      "Hans Zimmer"
+    ],
+    "options_en": [
+      "Nino Rota",
+      "Ennio Morricone",
+      "John Williams",
+      "Hans Zimmer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film müziği esas olarak Nino Rota tarafından bestelenmiştir, ayrıca Carmine Coppola'nın da ek parçaları bulunmaktadır.",
+    "explanation_en": "The score was composed principally by Nino Rota, with additional pieces by Carmine Coppola.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q14",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin baş karakterlerinden Michael Corleone'yi canlandıran oyuncu kimdir?",
+    "question_en": "Which actor portrayed the main character Michael Corleone?",
+    "options_tr": [
+      "Marlon Brando",
+      "Al Pacino",
+      "James Caan",
+      "Robert Duvall"
+    ],
+    "options_en": [
+      "Marlon Brando",
+      "Al Pacino",
+      "James Caan",
+      "Robert Duvall"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Al Pacino, aileye uzak duran bir yabancıdan acımasız bir mafya patronuna dönüşen Michael Corleone karakterini canlandırmıştır.",
+    "explanation_en": "Al Pacino portrayed Michael Corleone, who transforms from a reluctant family outsider into a ruthless Mafia boss.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q15",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Aşağıdaki oyunculardan hangisi filmde yardımcı rollerden birini üstlenen isimler arasında yer almaz?",
+    "question_en": "Which of the following actors does not appear in a supporting role in the film?",
+    "options_tr": [
+      "Robert Duvall",
+      "James Caan",
+      "Harrison Ford",
+      "Diane Keaton"
+    ],
+    "options_en": [
+      "Robert Duvall",
+      "James Caan",
+      "Harrison Ford",
+      "Diane Keaton"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmde James Caan, Robert Duvall, Diane Keaton ve John Cazale gibi isimler yardımcı rollerde yer alırken Harrison Ford kadroda yoktur.",
+    "explanation_en": "The ensemble cast includes James Caan, Robert Duvall, Diane Keaton, and John Cazale in supporting roles, but not Harrison Ford.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q16",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Amerikan Film Enstitüsü'nün (AFI) hazırladığı \"AFI's 100 Years... 100 Movies\" listesinin hangi yıl güncellenen versiyonunda film 2. sırada yer almıştır?",
+    "question_en": "In which updated version of the American Film Institute's (AFI) \"AFI's 100 Years... 100 Movies\" list was the film ranked 2nd?",
+    "options_tr": [
+      "2012",
+      "1998",
+      "1990",
+      "2007"
+    ],
+    "options_en": [
+      "2012",
+      "1998",
+      "1990",
+      "2007"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, AFI'nin hazırladığı \"AFI's 100 Years... 100 Movies\" listesinin 1998 edisyonunda 3., 2007 edisyonunda ise 2. sırada yer almıştır.",
+    "explanation_en": "The film was ranked 3rd in the 1998 edition and 2nd in the 2007 edition of the AFI's 100 Years... 100 Movies list.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q17",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Film, ABD Kongre Kütüphanesi tarafından National Film Registry'de kültürel, tarihi ve estetik açıdan önemli bulunarak hangi yıl koruma altına alınmıştır?",
+    "question_en": "In which year was the film selected for preservation in the United States National Film Registry by the Library of Congress?",
+    "options_tr": [
+      "1990",
+      "1972",
+      "1985",
+      "1998"
+    ],
+    "options_en": [
+      "1990",
+      "1972",
+      "1985",
+      "1998"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, 1990 yılında Kongre Kütüphanesi tarafından kültürel, tarihi ve estetik açıdan önemli bulunarak Ulusal Film Arşivi'nde (National Film Registry) koruma altına alınmıştır.",
+    "explanation_en": "The Godfather was selected for preservation in the United States National Film Registry by the Library of Congress in 1990.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q18",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "New York City'de geçen bu suç destanında mafya ailelerinin gücünü simgeleyen sembolik mekanlardan biri neresidir?",
+    "question_en": "Which of these locations serves as the primary setting for this crime epic alongside Sicily?",
+    "options_tr": [
+      "Chicago",
+      "New York City",
+      "Los Angeles",
+      "Boston"
+    ],
+    "options_en": [
+      "Chicago",
+      "New York City",
+      "Los Angeles",
+      "Boston"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film çekimleri temel olarak New York City ve çevresindeki lokasyonlar ile Sicilya'da gerçekleştirilmiştir.",
+    "explanation_en": "Filming took place primarily in locations around New York City and Sicily.",
+    "imageAsset": "https://images.unsplash.com/photo-1485871981521-5b1fd3805eee",
+    "visualPrompt_en": "clean studio illustration, no text, cinematic city street view representing New York City mafia era",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q19",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Corleone ailesinin köklerine dayanan ve hikâyenin önemli bir kısmının geçtiği Akdeniz adası hangisidir?",
+    "question_en": "Which Mediterranean island serves as part of the primary filming locations and character heritage?",
+    "options_tr": [
+      "Korsika",
+      "Sardinya",
+      "Sicilya",
+      "Malta"
+    ],
+    "options_en": [
+      "Corsica",
+      "Sardinia",
+      "Sicily",
+      "Malta"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin çekimleri New York City'nin yanı sıra Sicilya'da gerçekleştirilmiştir.",
+    "explanation_en": "Filming took place primarily in locations around New York City and Sicily.",
+    "imageAsset": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963",
+    "visualPrompt_en": "clean studio illustration, no text, scenic old Italian coastal village representing Sicily",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q20",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Hikâyenin başlangıç yılı olan ve II. Dünya Savaşı'nın sona erdiği tarih hangisidir?",
+    "question_en": "In what year does the story of the film begin, coinciding with the end of World War II?",
+    "options_tr": [
+      "1941",
+      "1950",
+      "1939",
+      "1945"
+    ],
+    "options_en": [
+      "1941",
+      "1950",
+      "1939",
+      "1945"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin hikâyesi II. Dünya Savaşı'nın bittiği yıl olan 1945'te başlar.",
+    "explanation_en": "The story of the film begins in 1945, the year World War II ended.",
+    "imageAsset": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675",
+    "visualPrompt_en": "clean studio illustration, no text, vintage calendar showing year 1945 with classic dark atmosphere",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q21",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Film için hazırlanan bu müzik parçasında, Nino Rota ile birlikte özgün eklemeler yapan bestecinin eserine yer verilmiştir. Bu besteci kimdir?",
+    "question_en": "This musical cue for the film features contributions by another composer alongside Nino Rota. Who is this composer?",
+    "options_tr": [
+      "Carmine Coppola",
+      "Ennio Morricone",
+      "John Williams",
+      "Bernard Herrmann"
+    ],
+    "options_en": [
+      "Carmine Coppola",
+      "Ennio Morricone",
+      "John Williams",
+      "Bernard Herrmann"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin müzikleri ağırlıklı olarak Nino Rota tarafından bestelenmiş, ek parçalar ise Carmine Coppola tarafından hazırlanmıştır.",
+    "explanation_en": "The film's score was principally composed by Nino Rota, with additional pieces provided by Carmine Coppola.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "https://actions.google.com/sounds/v1/ambiences/coffee_shop.ogg",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free instrumental Italian mafia drama theme cue."
+  },
+  {
+    "id": "movie_002_q22",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Nino Rota'nın bestelediği film müziklerine ek olarak ek parçalarla katkı sağlayan diğer besteci kimdir?",
+    "question_en": "Who is the other composer who contributed additional pieces to the film score composed by Nino Rota?",
+    "options_tr": [
+      "Ennio Morricone",
+      "Carmine Coppola",
+      "John Williams",
+      "Bernard Herrmann"
+    ],
+    "options_en": [
+      "Ennio Morricone",
+      "Carmine Coppola",
+      "John Williams",
+      "Bernard Herrmann"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film müziği esas olarak Nino Rota tarafından bestelenmiş, Carmine Coppola ise ek parçalarla katkıda bulunmuştur.",
+    "explanation_en": "The film score was principally composed by Nino Rota, with additional pieces contributed by Carmine Coppola.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "https://actions.google.com/sounds/v1/ambiences/restaurant_chatter.ogg",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free dramatic orchestral score cue."
+  },
+  {
+    "id": "movie_002_q23",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Corleone ailesinin en büyük oğlu ve Vito Corleone'nin ilk çocuğunu canlandıran oyuncu kimdir?",
+    "question_en": "Who is the actor that portrayed the eldest son of the Corleone family and the first child of Vito Corleone in the film?",
+    "options_tr": [
+      "Robert Duvall",
+      "John Cazale",
+      "James Caan",
+      "Al Pacino"
+    ],
+    "options_en": [
+      "Robert Duvall",
+      "John Cazale",
+      "James Caan",
+      "Al Pacino"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmde Corleone ailesinin en büyük oğlu Santino 'Sonny' Corleone karakterini James Caan canlandırmıştır.",
+    "explanation_en": "James Caan portrayed Santino 'Sonny' Corleone, the eldest son of the Corleone family in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q24",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Vito Corleone'nin en küçük oğlu olan ve gönülsüz bir aile üyesinden acımasız bir mafya patronuna dönüşen karakter kimdir?",
+    "question_en": "Which character in the film is Vito Corleone's youngest son who transforms from a reluctant family outsider into a ruthless mafia boss?",
+    "options_tr": [
+      "Fredo Corleone",
+      "Santino 'Sonny' Corleone",
+      "Tom Hagen",
+      "Michael Corleone"
+    ],
+    "options_en": [
+      "Fredo Corleone",
+      "Santino 'Sonny' Corleone",
+      "Tom Hagen",
+      "Michael Corleone"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Al Pacino'nun canlandırdığı Michael Corleone, Vito Corleone'nin en küçük oğludur ve hikâye boyunca gönülsüz bir aile üyesinden acımasız bir mafya patronuna dönüşür.",
+    "explanation_en": "Played by Al Pacino, Michael Corleone is Vito Corleone's youngest son who transforms from a reluctant family outsider into a ruthless mafia boss throughout the story.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q25",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Amerikan Film Enstitüsü'nün (AFI) hazırladığı ve en iyi 100 Amerikan filminin yer aldığı 2007 listesinde film hangi sırada yer almıştır?",
+    "question_en": "Where did the film rank in the American Film Institute's (AFI) 100 Years... 100 Movies list from 2007?",
+    "options_tr": [
+      "2. sıra",
+      "1. sıra",
+      "3. sıra",
+      "5. sıra"
+    ],
+    "options_en": [
+      "2nd place",
+      "1st place",
+      "3rd place",
+      "5th place"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, AFI'nin 1998 listesinde 3., 2007 listesinde ise 2. sırada yer almıştır.",
+    "explanation_en": "The film was ranked 3rd in AFI's 1998 list and 2nd in its 2007 list.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q26",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film, Paramount Pictures stüdyosu tarafından Mario Puzo'nun romanının sinema hakları henüz kitap çok satanlar listesine girmeden önce ne kadara satın alınmıştır?",
+    "question_en": "For how much did Paramount Pictures obtain the film rights to the novel before it became a bestseller?",
+    "options_tr": [
+      "$50,000",
+      "$80,000",
+      "$120,000",
+      "$200,000"
+    ],
+    "options_en": [
+      "$50,000",
+      "$80,000",
+      "$120,000",
+      "$200,000"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Paramount Pictures, Mario Puzo'nun romanının sinema haklarını kitap henüz popülerleşmeden önce 80.000 dolara satın almıştır.",
+    "explanation_en": "Paramount Pictures obtained the rights to Mario Puzo's novel for $80,000 before it gained popularity.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q27",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde, Corleone ailesinin en büyük çocuğu olan ve Sonny olarak bilinen karakteri canlandıran oyuncu kimdir?",
+    "question_en": "Who is the actor that portrays the character known as Sonny, the eldest child of the Corleone family in the film?",
+    "options_tr": [
+      "Robert Duvall",
+      "John Cazale",
+      "James Caan",
+      "Marlon Brando"
+    ],
+    "options_en": [
+      "Robert Duvall",
+      "John Cazale",
+      "James Caan",
+      "Marlon Brando"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmde Don Vito Corleone'nin en büyük oğlu Sonny Corleone karakterini James Caan canlandırmıştır.",
+    "explanation_en": "In the film, the character of Sonny Corleone, the eldest son of Don Vito Corleone, is portrayed by James Caan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q28",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film, Francis Ford Coppola'nın yönettiği bu yapımda senaryoyu Mario Puzo ile birlikte uyarladığı romanın yazarı kimdir?",
+    "question_en": "Who is the author of the novel on which the screenplay was co-written by Francis Ford Coppola?",
+    "options_tr": [
+      "James Ellroy",
+      "Gay Talese",
+      "Truman Capote",
+      "Mario Puzo"
+    ],
+    "options_en": [
+      "James Ellroy",
+      "Gay Talese",
+      "Truman Capote",
+      "Mario Puzo"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Mario Puzo'nun çok satan aynı adlı romanından uyarlanmıştır ve senaryo Puzo ile Coppola tarafından yazılmıştır.",
+    "explanation_en": "The film is based on Mario Puzo's best-selling novel, and the screenplay was co-written by Puzo and Coppola.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q29",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Filmde Corleone ailesinin reisi Don Vito Corleone'nin çalışma odasındaki klasik koltuğunu ve otoritesini simgeleyen bu görsel öğe hangi döneme aittir?",
+    "question_en": "To which era does this visual element belonging to Don Vito Corleone's classic armchair and symbolizing his authority in his study room belong?",
+    "options_tr": [
+      "1940'lar dönemi gangster estetiği",
+      "1980'ler disko kültürü",
+      "2000'ler modern minimalist tasarım",
+      "1920'ler caz dönemi"
+    ],
+    "options_en": [
+      "1940s era gangster aesthetic",
+      "1980s disco culture",
+      "2000s modern minimalist design",
+      "1920s jazz age"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, II. Dünya Savaşı'nın bittiği 1945 yılında başlar ve Don Vito Corleone'nin çalışma odası dönemin mafya liderlerinin estetiğini yansıtır.",
+    "explanation_en": "The film begins in 1945 at the end of World War II, and Don Vito Corleone's study reflects the aesthetic of the era's mob bosses.",
+    "imageAsset": "assets/images/questions/movie_002_q29.png",
+    "visualPrompt_en": "clean studio illustration, no text, showing a classic vintage armchair in a dark study room with cinematic lighting",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q30",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Filmde, Don Vito Corleone'nin kızı Connie'nin düğününde kullanılan ve ailenin geleneksel gücünü simgeleyen özel ziyafet ortamını yansıtan görsel öge hangisidir?",
+    "question_en": "Which visual element reflects the special banquet setting used at Don Vito Corleone's daughter Connie's wedding, symbolizing the family's traditional power in the film?",
+    "options_tr": [
+      "Modern bir kurumsal ofis masası",
+      "Geleneksel açık hava uzun düğün masası ve ziyafet düzeni",
+      "Neon ışıklı bir gece kulübü barı",
+      "Orta çağ tarzı şöto yemek salonu"
+    ],
+    "options_en": [
+      "A modern corporate office desk",
+      "Traditional outdoor long wedding table and banquet setup",
+      "A neon-lit nightclub bar",
+      "A medieval-style castle dining hall"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, açılışındaki Connie Corleone'nin görkemli açık hava düğün ziyafeti ve İtalyan gelenekleriyle akıllarda yer edinmiştir.",
+    "explanation_en": "The film is memorable for its opening grandiose outdoor wedding banquet of Connie Corleone and Italian traditions.",
+    "imageAsset": "assets/images/questions/movie_002_q30.png",
+    "visualPrompt_en": "clean studio illustration, no text, festive outdoor long table setup with Italian wedding decoration and warm lighting",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q31",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucunda melodisi duyulan ve Nino Rota'nın imzasını taşıyan ana tema, hangi bestecinin ek katkılarıyla tamamlanmıştır?",
+    "question_en": "Whose additional musical contributions completed the main theme heard in this audio clue, originally composed by Nino Rota?",
+    "options_tr": [
+      "John Williams",
+      "Ennio Morricone",
+      "Carmine Coppola",
+      "Nino Rota dışındaki başka bir katkı olmamıştır"
+    ],
+    "options_en": [
+      "John Williams",
+      "Ennio Morricone",
+      "Carmine Coppola",
+      "There were no contributions other than Nino Rota"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film müziği esas olarak Nino Rota tarafından bestelenmiş, ek parçalarla katkıda bulunan diğer besteci ise Carmine Coppola olmuştur.",
+    "explanation_en": "The score was composed principally by Nino Rota, with additional pieces contributed by Carmine Coppola.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_002_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free cinematic orchestral piece featuring melancholic Italian-style accordion and trumpet melodies."
+  },
+  {
+    "id": "movie_002_q32",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Nino Rota'nın yanı sıra film müziğine ek parçalarla katkıda bulunan diğer besteci kimdir?",
+    "question_en": "Who is the other composer who contributed additional pieces to the film's score alongside Nino Rota?",
+    "options_tr": [
+      "Hermann Bernard",
+      "Ennio Morricone",
+      "John Williams",
+      "Carmine Coppola"
+    ],
+    "options_en": [
+      "Hermann Bernard",
+      "Ennio Morricone",
+      "John Williams",
+      "Carmine Coppola"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "The Godfather'ın müzikleri ağırlıklı olarak Nino Rota tarafından bestelenmiş, ek parçalar ise Carmine Coppola tarafından katkı olarak eklenmiştir.",
+    "explanation_en": "The score of The Godfather was composed principally by Nino Rota, with additional pieces by Carmine Coppola.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_002_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free dramatic orchestral cue with a slow dark tempo reminiscent of classic 1970s crime cinema."
+  },
+  {
+    "id": "movie_002_q33",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Film, Paramount Pictures stüdyosu tarafından roman henüz popülerleşmeden önce ne kadarlık bir bedelle satın alınmıştır?",
+    "question_en": "For how much did Paramount Pictures obtain the rights to the novel before it gained popularity?",
+    "options_tr": [
+      "$80,000",
+      "$50,000",
+      "$120,000",
+      "$200,000"
+    ],
+    "options_en": [
+      "$80,000",
+      "$50,000",
+      "$120,000",
+      "$200,000"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Paramount Pictures stüdyosu, romanın haklarını henüz popülerlik kazanmadan önce 80.000 dolara satın almıştır.",
+    "explanation_en": "Paramount Pictures obtained the rights to the novel for $80,000 before it gained popularity.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q34",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Amerikan Film Enstitüsü'nün (AFI) hazırladığı 'AFI's 100 Years... 100 Movies' listesinde film 1998 yılında hangi sırada yer almıştır?",
+    "question_en": "In the 1998 AFI's 100 Years... 100 Movies list, at what position did the film rank?",
+    "options_tr": [
+      "1.",
+      "3.",
+      "2.",
+      "5."
+    ],
+    "options_en": [
+      "1st",
+      "3rd",
+      "2nd",
+      "5th"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Amerikan Film Enstitüsü'nün 1998 listesinde 3. sırada yer almıştır.",
+    "explanation_en": "The film ranked 3rd in the American Film Institute's 1998 list.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q35",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Filmde, Corleone ailesine karşı düzenlenen suikast girişimi sonucunda ağır yaralanan ve Sicilya'ya gönderilmeden önce hastanede yatan Don Vito Corleone'nin hayatını korumaya çalışan oğlu kimdir?",
+    "question_en": "Which son of Don Vito Corleone tried to protect his father's life at the hospital after he was critically wounded in an assassination attempt, before being sent to Sicily?",
+    "options_tr": [
+      "Fredo Corleone",
+      "Sonny Corleone",
+      "Michael Corleone",
+      "Tom Hagen"
+    ],
+    "options_en": [
+      "Fredo Corleone",
+      "Sonny Corleone",
+      "Michael Corleone",
+      "Tom Hagen"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Don Vito Corleone hastanede suikast girişimine uğrayıp yaralandığında, hastaneye tek başına giden ve babasını koruyan oğlu Michael Corleone'dir.",
+    "explanation_en": "When Don Vito Corleone is wounded in an assassination attempt at the hospital, it is his son Michael Corleone who goes there alone and protects his father.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q36",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Film üçlemesinin ilk filmi, Corleone ailesi reisi Vito Corleone ile en küçük oğlu Michael Corleone'nin dönüşümünü konu alan serinin kaçıncı bölümüdür?",
+    "question_en": "The first installment of the film trilogy chronicles the Corleone family under patriarch Vito Corleone and the transformation of his youngest son, Michael Corleone. It is which installment in the trilogy?",
+    "options_tr": [
+      "Dördüncü bölüm",
+      "İkinci bölüm",
+      "Üçüncü bölüm",
+      "İlk bölüm"
+    ],
+    "options_en": [
+      "The fourth installment",
+      "The second installment",
+      "The third installment",
+      "The first installment"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Corleone ailesini ve Michael Corleone'nin mafya patronuna dönüşümünü anlatan üçlemenin ilk filmidir.",
+    "explanation_en": "The film is the first installment in The Godfather trilogy, chronicling the Corleone family and Michael's transformation.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q37",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Filmde Vito Corleone karakterini canlandıran ve En İyi Erkek Oyuncu Oscar'ını kazanan efsanevi oyuncu kimdir?",
+    "question_en": "Which legendary actor portrayed Vito Corleone and won the Academy Award for Best Actor?",
+    "options_tr": [
+      "Marlon Brando",
+      "Al Pacino",
+      "James Caan",
+      "Robert Duvall"
+    ],
+    "options_en": [
+      "Marlon Brando",
+      "Al Pacino",
+      "James Caan",
+      "Robert Duvall"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Vito Corleone karakterini canlandıran Marlon Brando, bu performansıyla En İyi Erkek Oyuncu Oscar ödülünü kazanmıştır.",
+    "explanation_en": "Marlon Brando portrayed Vito Corleone and won the Academy Award for Best Actor for his performance.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q38",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Mafya ailesi ve güç temalı bu sahnede, suç dünyasının liderini simgeleyen klasik ve resmi kıyafet detayı nedir?",
+    "question_en": "In this scene themed around mafia family and power, what classic formal attire detail symbolizes the leader of the underworld?",
+    "options_tr": [
+      "Geleneksel çizgili mafya takım elbisesi",
+      "Kırmızı gül detaylı siyah smokin",
+      "Günlük spor ceket ve kravat",
+      "Beyaz papyonlu modern takım"
+    ],
+    "options_en": [
+      "Traditional pinstripe mafia suit",
+      "Black tuxedo with a red rose detail",
+      "Casual sports jacket and tie",
+      "Modern suit with a white bowtie"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Liderin klasik duruşunu simgeleyen detay, yakasında kırmızı gül bulunan siyah smokindir.",
+    "explanation_en": "The detail symbolizing the leader's classic posture is the black tuxedo featuring a red rose on the lapel.",
+    "imageAsset": "assets/images/questions/movie_002_q38.png",
+    "visualPrompt_en": "A clean studio illustration, no text depicting a classic formal black tuxedo jacket with a red rose pinned to the lapel against a neutral dark background.",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_002_q39",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucunda yer alan ve filmin epik gangster atmosferini yansıtan ana tema müziğinin baş bestecisi kimdir?",
+    "question_en": "Who is the primary composer of the main theme music featured in this audio cue reflecting the film's epic gangster atmosphere?",
+    "options_tr": [
+      "Hans Zimmer",
+      "Ennio Morricone",
+      "Nino Rota",
+      "John Williams"
+    ],
+    "options_en": [
+      "Hans Zimmer",
+      "Ennio Morricone",
+      "Nino Rota",
+      "John Williams"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin ikonik müzikleri ağırlıklı olarak Nino Rota tarafından bestelenmiştir.",
+    "explanation_en": "The iconic score of the film was composed principally by Nino Rota.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_002_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free cinematic Italian mob theme snippet featuring trumpet and mandolin-like orchestra vibe."
+  },
+  {
+    "id": "movie_002_q40",
+    "showId": "movie_002",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses efektinde duyulan ve mafya dramalarının gerilim dolu sahnelerini simgeleyen silah sesi hangi türe aittir?",
+    "question_en": "What type of audio cue is represented by this gunshot sound symbolizing the tense scenes of mafia dramas?",
+    "options_tr": [
+      "Ambient doğa sesi",
+      "Karakter sesi",
+      "Bölüm müziği",
+      "Sfx ipucu"
+    ],
+    "options_en": [
+      "Ambient nature sound",
+      "Character voice",
+      "Episode score",
+      "SFX cue"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bu ses ipucu bir sfx (ses efekti) kategorisinde yer almaktadır.",
+    "explanation_en": "This audio cue falls under the SFX (sound effect) category.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_002_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free clean studio gunshot sound effect suitable for a crime thriller cinematic context."
+  }
+]

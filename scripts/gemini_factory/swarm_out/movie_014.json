@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_014_q01",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1999 yapımı Dövüş Kulübü filminin yönetmeni kimdir?",
+    "question_en": "Who directed the 1999 film Fight Club?",
+    "options_tr": [
+      "David Fincher",
+      "Christopher Nolan",
+      "Martin Scorsese",
+      "Quentin Tarantino"
+    ],
+    "options_en": [
+      "David Fincher",
+      "Christopher Nolan",
+      "Martin Scorsese",
+      "Quentin Tarantino"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dövüş Kulübü, David Fincher tarafından yönetilmiş ve 1999 yılında vizyona girmiştir.",
+    "explanation_en": "Fight Club was directed by David Fincher and released in 1999.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q02",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde karizmatik sabun satıcısı Tyler Durden karakterini kim canlandırmaktadır?",
+    "question_en": "Who portrays the charismatic soap salesman Tyler Durden in the film?",
+    "options_tr": [
+      "Edward Norton",
+      "Brad Pitt",
+      "Jared Leto",
+      "Meat Loaf"
+    ],
+    "options_en": [
+      "Edward Norton",
+      "Brad Pitt",
+      "Jared Leto",
+      "Meat Loaf"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Brad Pitt, filmin ikonik karakteri Tyler Durden'a hayat vermektedir.",
+    "explanation_en": "Brad Pitt portrays the iconic character Tyler Durden.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q03",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde uykusuzluk çeken isimsiz Anlatıcı'yı canlandıran oyuncu kimdir?",
+    "question_en": "Which actor plays the insomniac unnamed Narrator in the film?",
+    "options_tr": [
+      "Matt Damon",
+      "Christian Bale",
+      "Edward Norton",
+      "Jake Gyllenhaal"
+    ],
+    "options_en": [
+      "Matt Damon",
+      "Christian Bale",
+      "Edward Norton",
+      "Jake Gyllenhaal"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Edward Norton, film boyunca adı açıklanmayan Anlatıcı karakterini canlandırmaktadır.",
+    "explanation_en": "Edward Norton plays the unnamed Narrator throughout the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q04",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dövüş Kulübü'nün birinci ve ikinci kuralı nedir?",
+    "question_en": "What are the first and second rules of Fight Club?",
+    "options_tr": [
+      "Asla pes etmemek",
+      "Gömlek ve ayakkabı giymemek",
+      "Her seferinde sadece iki kişi dövüşür",
+      "Dövüş Kulübü hakkında konuşmamak"
+    ],
+    "options_en": [
+      "Never give up",
+      "No shirts and no shoes",
+      "Only two guys to a fight",
+      "You do not talk about Fight Club"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tyler Durden, kulübün hem birinci hem de ikinci kuralının Dövüş Kulübü hakkında konuşmamak olduğunu söyler.",
+    "explanation_en": "Tyler Durden states that both the first and second rules are that you do not talk about Fight Club.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q05",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Marla Singer karakterini kim canlandırmaktadır?",
+    "question_en": "Who plays the character Marla Singer in the film?",
+    "options_tr": [
+      "Helena Bonham Carter",
+      "Winona Ryder",
+      "Juliette Lewis",
+      "Christina Ricci"
+    ],
+    "options_en": [
+      "Helena Bonham Carter",
+      "Winona Ryder",
+      "Juliette Lewis",
+      "Christina Ricci"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Helena Bonham Carter, destek gruplarına katılan gizemli Marla Singer'ı canlandırır.",
+    "explanation_en": "Helena Bonham Carter plays the enigmatic support-group regular Marla Singer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q06",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tyler Durden'ın uçakta Anlatıcı'ya söylediği mesleği nedir?",
+    "question_en": "What occupation does Tyler Durden tell the Narrator he has on the airplane?",
+    "options_tr": [
+      "Sigorta uzmanı",
+      "Sabun üreticisi ve satıcısı",
+      "Barmen",
+      "Oto tamircisi"
+    ],
+    "options_en": [
+      "Insurance adjuster",
+      "Soap maker and salesman",
+      "Bartender",
+      "Auto mechanic"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tyler Durden, uçakta Anlatıcı'ya kartvizitini vererek sabun yapıp sattığını söyler.",
+    "explanation_en": "On the plane, Tyler Durden hands the Narrator his business card and says he makes and sells soap.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q07",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki pembe kalıp nesne, Tyler Durden'ın evinde gizlice üretip lüks mağazalara sattığı hangi ürünü temsil etmektedir?",
+    "question_en": "The pink bar object in the image represents which product that Tyler Durden secretly makes at home and sells to luxury department stores?",
+    "options_tr": [
+      "Banyo tuzu",
+      "Parfüm mumu",
+      "El yapımı sabun",
+      "Tıraş köpüğü"
+    ],
+    "options_en": [
+      "Bath salts",
+      "Scented candle",
+      "Handmade soap",
+      "Shaving foam"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tyler Durden, estetik kliniklerinden topladığı yağlarla lüks sabun üretip yüksek fiyata satar.",
+    "explanation_en": "Tyler Durden makes luxury soap from fat collected from liposuction clinics and sells it at high prices.",
+    "imageAsset": "assets/images/questions/movie_014_q07.png",
+    "visualPrompt_en": "A glossy pink rectangular bar of handmade soap resting on a dark concrete surface with dramatic side lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q08",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu hayvan, Anlatıcı'nın rehberli meditasyon sırasında 'güç hayvanı' olarak karşısına çıkan hangi canlıdır?",
+    "question_en": "Which creature shown in the image appears as the Narrator's 'power animal' during guided meditation?",
+    "options_tr": [
+      "Kutup ayısı",
+      "Kurt",
+      "Baykuş",
+      "Penguen"
+    ],
+    "options_en": [
+      "Polar bear",
+      "Wolf",
+      "Owl",
+      "Penguin"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Anlatıcı, destek grubundaki buz mağarası meditasyonunda güç hayvanı olarak kayarak gelen bir penguen görür.",
+    "explanation_en": "During the ice cave meditation at the support group, the Narrator sees a sliding penguin as his power animal.",
+    "imageAsset": "assets/images/questions/movie_014_q08.png",
+    "visualPrompt_en": "A lone emperor penguin sliding on its belly across a glowing blue ice cave floor with soft atmospheric mist, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q09",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucundaki bodrum katı yumruk ve tezahürat sesleri, üyelerin geceleri bir araya geldiği hangi gizli mekanı çağrıştırmaktadır?",
+    "question_en": "The basement punching and cheering sounds in this audio clue evoke which secret venue where members gather at night?",
+    "options_tr": [
+      "Lou'nun Barı'nın bodrumu",
+      "Bir boks salonu",
+      "Terk edilmiş bir metro istasyonu",
+      "Otomobil fabrikası deposu"
+    ],
+    "options_en": [
+      "The basement of Lou's Tavern",
+      "A boxing gym",
+      "An abandoned subway station",
+      "An auto factory warehouse"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dövüş Kulübü'nün ilk ve en bilinen toplantıları Lou'nun Barı'nın bodrum katında yapılır.",
+    "explanation_en": "Fight Club's earliest and most famous meetings take place in the basement of Lou's Tavern.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_014_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio foley: echoing underground basement ambiance with two dull punch impacts and muffled male crowd shouts."
+  },
+  {
+    "id": "movie_014_q10",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucundaki final sahnesini andıran atmosferik gitar akorları, filmin sonunda binalar yıkılırken çalan hangi Pixies şarkısını hatırlatmaktadır?",
+    "question_en": "The atmospheric guitar chords evoking the finale in this audio clue recall which Pixies song that plays as the buildings collapse at the end?",
+    "options_tr": [
+      "Debaser",
+      "Where Is My Mind?",
+      "Here Comes Your Man",
+      "Monkey Gone to Heaven"
+    ],
+    "options_en": [
+      "Debaser",
+      "Where Is My Mind?",
+      "Here Comes Your Man",
+      "Monkey Gone to Heaven"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin ikonik final sahnesinde Pixies'in 'Where Is My Mind?' şarkısı çalar.",
+    "explanation_en": "Pixies' song 'Where Is My Mind?' plays during the film's iconic final scene.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_014_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio recording: dreamy reverberant indie rock electric guitar arpeggio over a slow distant explosion rumble, original composition."
+  },
+  {
+    "id": "movie_014_q11",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dövüş Kulübü filmi hangi yazarın 1996 tarihli aynı adlı romanından uyarlanmıştır?",
+    "question_en": "Fight Club is adapted from the 1996 novel of the same name by which author?",
+    "options_tr": [
+      "Bret Easton Ellis",
+      "Irvine Welsh",
+      "Chuck Palahniuk",
+      "Don DeLillo"
+    ],
+    "options_en": [
+      "Bret Easton Ellis",
+      "Irvine Welsh",
+      "Chuck Palahniuk",
+      "Don DeLillo"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Chuck Palahniuk'un 1996 yılında yayımlanan ilk romanından uyarlanmıştır.",
+    "explanation_en": "The film is adapted from Chuck Palahniuk's 1996 debut novel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q12",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Anlatıcı'nın büyük bir otomobil şirketindeki asıl görevi nedir?",
+    "question_en": "What is the Narrator's actual job at a major automobile company?",
+    "options_tr": [
+      "Tasarım mühendisi",
+      "Test sürücüsü",
+      "Satış müdürü",
+      "Geri çağırma koordinatörü"
+    ],
+    "options_en": [
+      "Design engineer",
+      "Test driver",
+      "Sales manager",
+      "Recall coordinator"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Anlatıcı, kaza maliyetlerini geri çağırma maliyetleriyle karşılaştıran bir geri çağırma koordinatörüdür.",
+    "explanation_en": "The Narrator works as a recall coordinator, calculating whether accident settlements cost less than a recall.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q13",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Meat Loaf'un canlandırdığı ve destek grubunda Anlatıcı'nın sarıldığı eski vücut geliştirmeci karakterin adı nedir?",
+    "question_en": "What is the name of the former bodybuilder played by Meat Loaf whom the Narrator hugs at the support group?",
+    "options_tr": [
+      "Robert 'Bob' Paulson",
+      "Richard Chesler",
+      "Raymond K. Hessel",
+      "Ricky"
+    ],
+    "options_en": [
+      "Robert 'Bob' Paulson",
+      "Richard Chesler",
+      "Raymond K. Hessel",
+      "Ricky"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Meat Loaf, testis kanseri destek grubunda Anlatıcı ile tanışan Robert 'Bob' Paulson karakterini canlandırır.",
+    "explanation_en": "Meat Loaf plays Robert 'Bob' Paulson, whom the Narrator meets at the testicular cancer support group.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q14",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tyler Durden'ın Dövüş Kulübü'nü dönüştürdüğü anti-kapitalist yeraltı örgütünün adı nedir?",
+    "question_en": "What is the name of the anti-capitalist underground organization that Tyler Durden turns Fight Club into?",
+    "options_tr": [
+      "Kaos Birliği",
+      "Kıyamet Projesi (Project Mayhem)",
+      "Sıfır Noktası",
+      "Karanlık Ordu"
+    ],
+    "options_en": [
+      "Chaos Union",
+      "Project Mayhem",
+      "Ground Zero",
+      "Dark Army"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tyler Durden, kulüp üyelerini Kıyamet Projesi (Project Mayhem) adlı örgüt altında toplar.",
+    "explanation_en": "Tyler Durden organizes the club members into Project Mayhem.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q15",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tyler Durden ve Anlatıcı'nın birlikte yaşadığı harap ev hangi sokaktadır?",
+    "question_en": "On which street is the dilapidated house where Tyler Durden and the Narrator live together?",
+    "options_tr": [
+      "Elm Caddesi",
+      "Oak Bulvarı",
+      "Paper Caddesi",
+      "Main Caddesi"
+    ],
+    "options_en": [
+      "Elm Street",
+      "Oak Boulevard",
+      "Paper Street",
+      "Main Street"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tyler ve Anlatıcı, Paper Caddesi'ndeki (Paper Street) eski ve döküntü evde yaşarlar.",
+    "explanation_en": "Tyler and the Narrator live in the rundown house on Paper Street.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q16",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jared Leto'nun filmde canlandırdığı sarışın Dövüş Kulübü üyesinin lakabı nedir?",
+    "question_en": "What is the nickname of the blond Fight Club member played by Jared Leto?",
+    "options_tr": [
+      "Sarı Fırtına",
+      "Altın Çocuk",
+      "Kızıl Tilki",
+      "Melek Yüz (Angel Face)"
+    ],
+    "options_en": [
+      "Blond Storm",
+      "Golden Boy",
+      "Red Fox",
+      "Angel Face"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jared Leto, filmde 'Melek Yüz' (Angel Face) lakaplı üyeyi canlandırmaktadır.",
+    "explanation_en": "Jared Leto portrays the member nicknamed 'Angel Face' in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q17",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tyler Durden, Anlatıcı'nın elinin üstüne ne dökerek kimyasal yanık oluşturur?",
+    "question_en": "What substance does Tyler Durden pour onto the back of the Narrator's hand to cause a chemical burn?",
+    "options_tr": [
+      "Sodyum hidroksit (Kül suyu / Lye)",
+      "Sülfürik asit",
+      "Çamaşır suyu",
+      "Tiner"
+    ],
+    "options_en": [
+      "Lye",
+      "Sulfuric acid",
+      "Bleach",
+      "Paint thinner"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tyler, Anlatıcı'nın ıslak eline kül suyu (lye) dökerek öpücük şeklinde bir kimyasal yanık izi bırakır.",
+    "explanation_en": "Tyler pours lye onto the Narrator's wet hand, leaving a kiss-shaped chemical burn scar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q18",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu 35 mm film makarası, Tyler Durden'ın yarı zamanlı olarak çalıştığı ve filmlere gizli kareler eklediği hangi işi simgelemektedir?",
+    "question_en": "The 35mm film reel in the image symbolizes which part-time job of Tyler Durden where he splices hidden frames into movies?",
+    "options_tr": [
+      "Kameramanlık",
+      "Sinema makinistliği (Projeksiyonist)",
+      "Ses teknisyenliği",
+      "Bilet gişesi görevlisi"
+    ],
+    "options_en": [
+      "Camera operator",
+      "Cinema projectionist",
+      "Sound technician",
+      "Box office clerk"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tyler Durden, sinema makinisti olarak çalışırken aile filmlerinin arasına tek karelik uygunsuz görüntüler ekler.",
+    "explanation_en": "Working as a cinema projectionist, Tyler Durden splices single inappropriate frames into family films.",
+    "imageAsset": "assets/images/questions/movie_014_q18.png",
+    "visualPrompt_en": "A metallic 35mm cinema film reel with a loose strip of celluloid film and splicing tape on a dark wooden table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q19",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu yanmış apartman penceresi, Anlatıcı'nın Tyler'ı aramasına yol açan hangi olayı temsil etmektedir?",
+    "question_en": "The blown-out apartment window in the image represents which event that leads the Narrator to call Tyler?",
+    "options_tr": [
+      "Hırsızlık girişimi",
+      "Büyük bir deprem",
+      "Anlatıcı'nın dairesinin patlaması",
+      "Sel baskını"
+    ],
+    "options_en": [
+      "A burglary attempt",
+      "A major earthquake",
+      "The explosion of the Narrator's condo",
+      "A flood"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Anlatıcı'nın IKEA mobilyalarıyla dolu dairesi patlayınca kalacak yeri kalmaz ve Tyler Durden'ı arar.",
+    "explanation_en": "After the Narrator's IKEA-furnished condo explodes, he has nowhere to stay and calls Tyler Durden.",
+    "imageAsset": "assets/images/questions/movie_014_q19.png",
+    "visualPrompt_en": "A high-rise modern apartment window blown outward with smoke curling into a dark night sky and debris falling below, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q20",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu el izi yanığı, Kıyamet Projesi üyelerinin hangi ritüelini simgelemektedir?",
+    "question_en": "The burn scar on the back of the hand in the image symbolizes which ritual of Project Mayhem?",
+    "options_tr": [
+      "Buz testi",
+      "Dövüş sonrası ödül damgası",
+      "Yemek pişirme kazası",
+      "Kül suyuyla yapılan kabul/uyanış testi"
+    ],
+    "options_en": [
+      "An ice endurance test",
+      "A post-fight trophy stamp",
+      "A cooking accident",
+      "The lye chemical burn initiation"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tyler Durden, acıyla yüzleşmek ve uyanış ritüeli olarak elin üstünde kül suyuyla yanık izi bırakır.",
+    "explanation_en": "Tyler Durden uses a lye chemical burn on the back of the hand as an initiation ritual to confront pain.",
+    "imageAsset": "assets/images/questions/movie_014_q20.png",
+    "visualPrompt_en": "A stylized close-up of the back of a clenched hand with a faint lip-shaped red scar mark under moody warm lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q21",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucundaki 'Onun adı Robert Paulson' sloganını andıran koro tekrarı, hangi olaydan sonra Kıyamet Projesi üyeleri tarafından söylenir?",
+    "question_en": "The chanted chorus reminiscent of 'His name is Robert Paulson' in this audio clue is recited by Project Mayhem members after which event?",
+    "options_tr": [
+      "Bob'un bir görev sırasında polis tarafından vurulup ölmesi",
+      "Bob'un Dövüş Kulübü'nü kazanması",
+      "Bob'un kulüpten ayrılması",
+      "Bob'un hastaneden taburcu olması"
+    ],
+    "options_en": [
+      "Bob being shot and killed by police during a mission",
+      "Bob winning Fight Club",
+      "Bob leaving the club",
+      "Bob being discharged from the hospital"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kıyamet Projesi'nde üyelerin adı yoktur, ancak ölümde bir adları olur; Bob öldükten sonra üyeler adını tekrarlar.",
+    "explanation_en": "In Project Mayhem, members have no name, only in death do they have a name; members chant Bob's name after he is killed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_014_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voiceover: solemn rhythmic chant of several male voices in unison inside a dark house, somber tone."
+  },
+  {
+    "id": "movie_014_q22",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucundaki ofis fotokopi makinesi ve çalan telefon sesleri, Anlatıcı'nın hangi ruhsal durumunu ve başlangıçtaki yaşamını yansıtmaktadır?",
+    "question_en": "The office copier and ringing phone sounds in this audio clue reflect the Narrator's early life and which condition?",
+    "options_tr": [
+      "Hafıza kaybı",
+      "Kronik uykusuzluk (İnsomnia)",
+      "Klosterfobi",
+      "Yükseklik korkusu"
+    ],
+    "options_en": [
+      "Amnesia",
+      "Chronic insomnia",
+      "Claustrophobia",
+      "Acrophobia"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Anlatıcı, filmin başında altı aydır uyuyamadığını ve kronik uykusuzluk çektiğini anlatır.",
+    "explanation_en": "At the start of the film, the Narrator explains that he hasn't slept in six months and suffers from chronic insomnia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_014_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio foley: monotonous office photocopier hum, fluorescent light buzz, and distant muffled telephone ring."
+  },
+  {
+    "id": "movie_014_q23",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Anlatıcı'nın destek gruplarında kullandığı sahte isimlerden biri hangisidir?",
+    "question_en": "Which of the following is one of the fake names the Narrator uses at support groups?",
+    "options_tr": [
+      "Marcus",
+      "Sebastian",
+      "Cornelius",
+      "Vincent"
+    ],
+    "options_en": [
+      "Marcus",
+      "Sebastian",
+      "Cornelius",
+      "Vincent"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Anlatıcı, destek gruplarında Cornelius, Rupert ve Travis gibi sahte isimler kullanır.",
+    "explanation_en": "The Narrator uses aliases such as Cornelius, Rupert, and Travis at the support groups.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q24",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kıyamet Projesi'nin nihai hedefi olan büyük patlamalarla hangi kurumların binaları yıkılmak istenir?",
+    "question_en": "Which institutions' buildings are targeted for demolition in Project Mayhem's ultimate plan?",
+    "options_tr": [
+      "Otomobil fabrikaları",
+      "Hükümet bakanlıkları",
+      "Televizyon kanalları",
+      "Büyük kredi kartı şirketlerinin merkezleri"
+    ],
+    "options_en": [
+      "Automobile factories",
+      "Government ministries",
+      "Television networks",
+      "Headquarters of major credit card companies"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tyler Durden, kredi kartı şirketlerinin binalarını yıkarak tüm borç kayıtlarını sıfırlamayı amaçlar.",
+    "explanation_en": "Tyler Durden aims to destroy the credit card company headquarters to erase everyone's debt records.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q25",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tyler Durden'ın marketin arkasında silah doğrultup hayatını değiştirmesi için uyardığı tezgahtarın adı nedir?",
+    "question_en": "What is the name of the convenience store clerk whom Tyler Durden holds at gunpoint behind the store to push him to pursue his dream?",
+    "options_tr": [
+      "Raymond K. Hessel",
+      "Thomas Anderson",
+      "Walter Kovacs",
+      "Martin Brenner"
+    ],
+    "options_en": [
+      "Raymond K. Hessel",
+      "Thomas Anderson",
+      "Walter Kovacs",
+      "Martin Brenner"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tyler, Raymond K. Hessel'a boş silah doğrultarak veteriner olma hayalinin peşinden gitmesini sağlar.",
+    "explanation_en": "Tyler holds an unloaded gun on Raymond K. Hessel to scare him into pursuing his dream of becoming a veterinarian.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q26",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Anlatıcı, patronu Richard Chesler'ın odasında şirketten maaşını ve uçuş millerini almaya devam etmek için ne yapar?",
+    "question_en": "What does the Narrator do in his boss Richard Chesler's office to keep getting paid while not working?",
+    "options_tr": [
+      "Patronun gizli belgelerini çalar",
+      "Kendini döverek patronu tarafından saldırıya uğramış gibi gösterir",
+      "Ofisi ateşe verir",
+      "Şirket bilgisayarlarını hackler"
+    ],
+    "options_en": [
+      "Steals his boss's confidential files",
+      "Beats himself up to make it look like his boss assaulted him",
+      "Sets the office on fire",
+      "Hacks the company computers"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Anlatıcı kendini cam masaya ve duvara vurarak güvenlik geldiğinde patronunun kendisine saldırdığı izlenimini verir.",
+    "explanation_en": "The Narrator throws himself into furniture and punches himself so security thinks his boss assaulted him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q27",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Anlatıcı, Tyler Durden ile kendisinin aslında aynı kişi olduğunu hangi şehirdeki bir otel odasında fark eder?",
+    "question_en": "In a hotel room in which city does the Narrator realize that he and Tyler Durden are the same person?",
+    "options_tr": [
+      "New York",
+      "Seattle",
+      "Chicago",
+      "Miami"
+    ],
+    "options_en": [
+      "New York",
+      "Seattle",
+      "Chicago",
+      "Miami"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Anlatıcı, Tyler'ı aramak için yaptığı uçuşların ardından Marla'yı aradığı otel odasında (Chicago'da) gerçeği anlar.",
+    "explanation_en": "After flying across cities looking for Tyler, the Narrator calls Marla from a hotel room and realizes the truth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q28",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin özgün müziklerini besteleyen elektronik müzik ikilisi kimdir?",
+    "question_en": "Which electronic music duo composed the original score for Fight Club?",
+    "options_tr": [
+      "The Chemical Brothers",
+      "Massive Attack",
+      "Daft Punk",
+      "The Dust Brothers"
+    ],
+    "options_en": [
+      "The Chemical Brothers",
+      "Massive Attack",
+      "Daft Punk",
+      "The Dust Brothers"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "David Fincher, filmin özgün ve deneysel müzikleri için The Dust Brothers ikilisiyle çalışmıştır.",
+    "explanation_en": "David Fincher hired The Dust Brothers to compose the film's experimental electronic score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q29",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu kahve bardağı detayı, yönetmen David Fincher'ın filmdeki hemen her sahneye bilerek yerleştirdiği hangi meşhur gizli detayı temsil etmektedir?",
+    "question_en": "The coffee cup detail in the image represents which famous hidden Easter egg that director David Fincher intentionally placed in nearly every scene?",
+    "options_tr": [
+      "Starbucks kahve bardağı",
+      "Kırmızı bir elma",
+      "Siyah bir şapka",
+      "Eski bir gazete"
+    ],
+    "options_en": [
+      "A Starbucks coffee cup",
+      "A red apple",
+      "A black hat",
+      "An old newspaper"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "David Fincher, tüketim kültürünü hicvetmek amacıyla neredeyse her sahneye bir Starbucks bardağı yerleştirmiştir.",
+    "explanation_en": "To satirize consumer culture, David Fincher placed a Starbucks coffee cup in almost every scene of the film.",
+    "imageAsset": "assets/images/questions/movie_014_q29.png",
+    "visualPrompt_en": "A disposable white paper coffee cup with a green cardboard sleeve sitting on a cluttered corporate office desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q30",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu devasa metal küre, Kıyamet Projesi üyelerinin sabotaj eyleminde yuvarlayıp bir kahve dükkanına soktuğu hangi kurumsal sanat eserini temsil etmektedir?",
+    "question_en": "The giant metal sphere in the image represents which corporate art piece that Project Mayhem members roll into a coffee shop?",
+    "options_tr": [
+      "Bir planetaryum kubbesi",
+      "Kurumsal sanat heykeli",
+      "Eski bir top güllesi",
+      "Lunapark dönme dolabı"
+    ],
+    "options_en": [
+      "A planetarium dome",
+      "A corporate art sculpture",
+      "An antique cannonball",
+      "A Ferris wheel cabin"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kıyamet Projesi üyeleri, büyük bir metal sanat küresini kaidesinden koparıp yokuş aşağı yuvarlayarak bir kahve dükkanını yıkarlar.",
+    "explanation_en": "Project Mayhem members dislodge a giant metallic corporate art sphere and roll it downhill into a franchise coffee shop.",
+    "imageAsset": "assets/images/questions/movie_014_q30.png",
+    "visualPrompt_en": "A massive brushed-steel sphere sculpture rolling down a wet city street at night toward a brightly lit corner cafe window, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q31",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucundaki hızla giden araba ve kayan lastik sesleri, Tyler'ın direksiyonu bırakıp Anlatıcı'ya kontrolü bırakmasını söylediği hangi sahneyi çağrıştırmaktadır?",
+    "question_en": "The speeding car and screeching tires in this audio clue evoke which scene where Tyler lets go of the steering wheel and tells the Narrator to let go?",
+    "options_tr": [
+      "Polisten kaçtıkları kovalamaca",
+      "Havaalanına yetişmeye çalıştıkları sahne",
+      "Yağmurlu otoyolda kaza yaptıkları sahne",
+      "Marla'yı eve bıraktıkları sahne"
+    ],
+    "options_en": [
+      "A police chase scene",
+      "The scene where they rush to the airport",
+      "The scene where they crash on the rainy highway",
+      "The scene where they drop Marla off"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tyler, yağmurlu yolda direksiyonu bırakarak Anlatıcı'yı kontrol takıntısından vazgeçmeye zorlar ve araba kaza yapar.",
+    "explanation_en": "Tyler lets go of the steering wheel on a rainy road to force the Narrator to give up control, resulting in a crash.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_014_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio foley: revving car engine in heavy rain followed by loud tire screech on wet asphalt."
+  },
+  {
+    "id": "movie_014_q32",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucundaki tek bir silah patlaması, Anlatıcı'nın finalde Tyler Durden'dan kurtulmak için yaptığı hangi radikal eylemi simgelemektedir?",
+    "question_en": "The single gunshot in this audio clue symbolizes which drastic action the Narrator takes in the finale to get rid of Tyler Durden?",
+    "options_tr": [
+      "Havaya uyarı ateşi açması",
+      "Bomba düzeneğini vurması",
+      "Camı kırıp dışarı atlaması",
+      "Kendi ağzına/yanağına ateş etmesi"
+    ],
+    "options_en": [
+      "Firing a warning shot into the air",
+      "Shooting the bomb detonator",
+      "Shattering the window to jump out",
+      "Shooting himself through the cheek"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Anlatıcı, Tyler'ın kendi zihninde olduğunu kavradıktan sonra kendi yanağına ateş ederek Tyler kişiliğini yok eder.",
+    "explanation_en": "Realizing Tyler exists in his own mind, the Narrator shoots himself through the cheek to eliminate the Tyler persona.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_014_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio foley: single sharp indoor gunshot followed by a brief high-pitched ear-ringing tone."
+  },
+  {
+    "id": "movie_014_q33",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dövüş Kulübü filminin senaryosunu Chuck Palahniuk'un romanından kim uyarlamıştır?",
+    "question_en": "Who wrote the screenplay for Fight Club, adapting Chuck Palahniuk's novel?",
+    "options_tr": [
+      "Jim Uhls",
+      "Andrew Kevin Walker",
+      "Aaron Sorkin",
+      "Charlie Kaufman"
+    ],
+    "options_en": [
+      "Jim Uhls",
+      "Andrew Kevin Walker",
+      "Aaron Sorkin",
+      "Charlie Kaufman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin senaryosu Jim Uhls tarafından yazılmıştır.",
+    "explanation_en": "The screenplay for Fight Club was written by Jim Uhls.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q34",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Anlatıcı'nın 'Ben Jack'in kırık kalbiyim' gibi ifadelerle alıntı yaptığı eski dergilerdeki organ makaleleri, hangi kurgusal kişinin ağzından yazılmıştır?",
+    "question_en": "The organ articles in the old magazines that the Narrator quotes ('I am Jack's...') are written from the perspective of which fictional name?",
+    "options_tr": [
+      "Joe",
+      "Jack",
+      "John",
+      "Jim"
+    ],
+    "options_en": [
+      "Joe",
+      "Jack",
+      "John",
+      "Jim"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmde dergilerdeki makaleler 'Jack' (romanda 'Joe') adıyla yazılmıştır; Anlatıcı bu kalıbı sıkça kullanır.",
+    "explanation_en": "In the film, the magazine articles use the name 'Jack' (changed from 'Joe' in the novel), which the Narrator frequently quotes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q35",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dövüş Kulübü, 72. Akademi Ödülleri'nde (Oscar) yalnızca hangi kategoride aday gösterilmiştir?",
+    "question_en": "At the 72nd Academy Awards, Fight Club received its sole Oscar nomination in which category?",
+    "options_tr": [
+      "En İyi Kurgu",
+      "En İyi Görsel Efekt",
+      "En İyi Ses Kurgusu",
+      "En İyi Uyarlama Senaryo"
+    ],
+    "options_en": [
+      "Best Film Editing",
+      "Best Visual Effects",
+      "Best Sound Effects Editing",
+      "Best Adapted Screenplay"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, 2000 yılındaki Oscar töreninde yalnızca En İyi Ses Kurgusu (Best Sound Effects Editing) dalında aday gösterilmiştir.",
+    "explanation_en": "At the 72nd Academy Awards, Fight Club was nominated solely for Best Sound Effects Editing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q36",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Anlatıcı'nın Paper Caddesi'ndeki evde bulduğu ve Tyler'ın bir garson olarak çalıştığı lüks otelin adı nedir?",
+    "question_en": "What is the name of the upscale hotel where Tyler works as a banquet waiter?",
+    "options_tr": [
+      "Plaza Hotel",
+      "Overlook Hotel",
+      "Continental Hotel",
+      "Pressman Hotel"
+    ],
+    "options_en": [
+      "Plaza Hotel",
+      "Overlook Hotel",
+      "Continental Hotel",
+      "Pressman Hotel"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tyler Durden, Pressman Hotel'de ziyafet garsonu olarak çalışmaktadır.",
+    "explanation_en": "Tyler Durden works as a banquet waiter at the Pressman Hotel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q37",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Anlatıcı'nın testis kanseri destek grubunun adı nedir?",
+    "question_en": "What is the name of the testicular cancer support group the Narrator attends?",
+    "options_tr": [
+      "Erkek Kalmak (Remaining Men Together)",
+      "Yeni Başlangıçlar",
+      "Cesur Yürekler",
+      "İkinci Şans"
+    ],
+    "options_en": [
+      "Remaining Men Together",
+      "New Beginnings",
+      "Brave Hearts",
+      "Second Chance"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Anlatıcı'nın Bob ile tanıştığı testis kanseri destek grubunun adı 'Remaining Men Together'dır.",
+    "explanation_en": "The testicular cancer support group where the Narrator meets Bob is called 'Remaining Men Together'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q38",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu nöron ağı ve beyin içi yolculuğu, filmin açılış jeneriğinin kamerayı hangi noktadan çıkararak başlattığını göstermektedir?",
+    "question_en": "The neural network journey in the image represents the film's opening title sequence, which pulls the camera out from where?",
+    "options_tr": [
+      "Bir şehir haritasından bodruma doğru",
+      "Anlatıcı'nın beynindeki korku merkezinden namlunun ucuna doğru",
+      "Bir sabun köpüğünden uçağa doğru",
+      "Bir göz bebeğinden gökdelene doğru"
+    ],
+    "options_en": [
+      "From a city map down into a basement",
+      "From the fear center of the Narrator's brain out to the barrel of a gun",
+      "From a soap bubble into an airplane",
+      "From a human pupil out to a skyscraper"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Açılış jeneriği, Anlatıcı'nın beynindeki nöronlardan başlayıp cildinden dışarı çıkarak ağzındaki silahın namlusuna ulaşır.",
+    "explanation_en": "The opening credits travel from the neurons inside the Narrator's brain, out through his skin, to the gun barrel in his mouth.",
+    "imageAsset": "assets/images/questions/movie_014_q38.png",
+    "visualPrompt_en": "A dramatic microscopic view of glowing blue and amber human brain neurons firing electrical impulses in dark space, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_014_q39",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucundaki tek karelik kesinti ve projektör tıkırtısı, Tyler Durden'ın gerçek kimliği ortaya çıkmadan önce filmde kaç kez tek karelik (subliminal) olarak göründüğünü hatırlatmaktadır?",
+    "question_en": "The single-frame splice click in this audio clue recalls Tyler Durden's subliminal single-frame flashes before he is formally introduced; how many times does he flash on screen early in the film?",
+    "options_tr": [
+      "2 kez",
+      "7 kez",
+      "4 kez",
+      "10 kez"
+    ],
+    "options_en": [
+      "2 times",
+      "7 times",
+      "4 times",
+      "10 times"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tyler Durden, uçakta tanışılmadan önce filmde tam 4 kez tek karelik subliminal görüntüler halinde belirir.",
+    "explanation_en": "Tyler Durden appears in 4 brief single-frame subliminal flashes before the Narrator formally meets him on the plane.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_014_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free studio foley: rapid 35mm cinema projector mechanical clatter with a sharp single-frame splice glitch."
+  },
+  {
+    "id": "movie_014_q40",
+    "showId": "movie_014",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "crime_thriller"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucundaki 'Hayatının en garip döneminde benimle tanıştın' repliğini çağrıştıran son konuşma, Anlatıcı tarafından kime söylenmektedir?",
+    "question_en": "The final exchange evoked by this audio clue ('You met me at a very strange time in my life') is spoken by the Narrator to whom?",
+    "options_tr": [
+      "Dedektif Stern",
+      "Tyler Durden",
+      "Bob Paulson",
+      "Marla Singer"
+    ],
+    "options_en": [
+      "Detective Stern",
+      "Tyler Durden",
+      "Bob Paulson",
+      "Marla Singer"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Anlatıcı, binalar yıkılırken elini tuttuğu Marla Singer'a 'Hayatımın çok garip bir döneminde benimle tanıştın' der.",
+    "explanation_en": "Holding hands with Marla Singer as the buildings collapse, the Narrator tells her, 'You met me at a very strange time in my life.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_014_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio voiceover: calm, weary male voice delivering a quiet reflective line over distant rumbling ambiance."
+  }
+]

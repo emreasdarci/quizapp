@@ -1,0 +1,1874 @@
+[
+ {
+  "showId": "movie_049",
+  "difficulty": 2,
+  "tag": "nesne",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Akıl Defteri’nde Leonard bu kareleri neden yanında taşıyor?",
+  "en": "Why does Leonard carry these snapshots in Memento?",
+  "options": [
+   [
+    "Yeni bilgileri hatırlamak",
+    "To recall new information"
+   ],
+   [
+    "Kayıp birini aramak",
+    "To find a missing person"
+   ],
+   [
+    "Kanıtları satmak",
+    "To sell evidence"
+   ],
+   [
+    "Hasar kaydı tutmak",
+    "To document damage"
+   ]
+  ],
+  "why": [
+   "Leonard yeni anılar oluşturamadığı için fotoğrafları ve notları hafıza yerine kullanır.",
+   "Unable to form new memories, Leonard relies on photos and notes."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Memento_(film)",
+  "prop": "Three instant photographs with wide blank white margins, each showing a different anonymous motel exterior, scattered on a desk"
+ },
+ {
+  "showId": "movie_055",
+  "difficulty": 2,
+  "tag": "sonuç",
+  "scores": [
+   4,
+   5,
+   4
+  ],
+  "tr": "VOL-İ’de bu küçük buluntu Axiom’un rotasını nasıl değiştirir?",
+  "en": "In WALL-E, what course change does this tiny find make possible for the Axiom?",
+  "options": [
+   [
+    "Dünya’ya dönüş",
+    "A return to Earth"
+   ],
+   [
+    "Yeni bir gezegen arayışı",
+    "A search for another planet"
+   ],
+   [
+    "Ay’a iniş",
+    "A lunar landing"
+   ],
+   [
+    "Bir onarım istasyonuna dönüş",
+    "A return to a repair station"
+   ]
+  ],
+  "why": [
+   "Bitki, Dünya’da yeniden yaşamın mümkün olduğunun kanıtıdır.",
+   "The plant proves that Earth can support life again."
+  ],
+  "source": "https://en.wikipedia.org/wiki/WALL-E",
+  "prop": "A tiny bright green seedling growing inside a single battered brown lace-up work boot, dusty ground"
+ },
+ {
+  "showId": "movie_087",
+  "difficulty": 2,
+  "tag": "amaç",
+  "scores": [
+   5,
+   5,
+   4
+  ],
+  "tr": "Amélie bu bahçe süsünün gezi fotoğraflarıyla babasını neye ikna etmeye çalışır?",
+  "en": "What does Amélie hope her father will do after seeing travel photos of this garden ornament?",
+  "options": [
+   [
+    "Yola çıksın",
+    "Go on a trip"
+   ],
+   [
+    "Bahçesini yeniden düzenlesin",
+    "Redesign his garden"
+   ],
+   [
+    "Fotoğrafçılığa başlasın",
+    "Take up photography"
+   ],
+   [
+    "Paris’e taşınsın",
+    "Move to Paris"
+   ]
+  ],
+  "why": [
+   "Bahçe cücesi dünyayı dolaşırken Amélie babasının da yola çıkmasını umar.",
+   "Amélie hopes the travelling gnome will inspire her father to take a trip."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Am%C3%A9lie",
+  "prop": "A small ceramic garden gnome with a red cap beside a stack of photographs of faraway skylines"
+ },
+ {
+  "showId": "art_005",
+  "difficulty": 1,
+  "tag": "karşılaşma",
+  "scores": [
+   4,
+   5,
+   4
+  ],
+  "tr": "Yedinci Mühür’de sahilde bu tahtanın öbür ucuna kim oturur?",
+  "en": "Who sits opposite the knight at this board on the beach in The Seventh Seal?",
+  "options": [
+   [
+    "Ölüm",
+    "Death"
+   ],
+   [
+    "Yaver Jöns",
+    "Jöns the squire"
+   ],
+   [
+    "Oyuncu Jof",
+    "Jof the actor"
+   ],
+   [
+    "Demirci Plog",
+    "Plog the smith"
+   ]
+  ],
+  "why": [
+   "Antonius Block, Ölüm’le satranç oynayarak zaman kazanır.",
+   "Antonius Block buys time by playing chess with Death."
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
+  "prop": "A wooden chessboard with black and ivory chess pieces set on a rocky shore by a silver sea"
+ },
+ {
+  "showId": "art_010",
+  "difficulty": 4,
+  "tag": "eşik",
+  "scores": [
+   5,
+   4,
+   4
+  ],
+  "tr": "Chungking Express’te 223 numaralı polis, May dönmezse kaç kutuda aşkına son verecek?",
+  "en": "In Chungking Express, how many cans will Cop 223 buy before giving up on May?",
+  "options": [
+   [
+    "30",
+    "30"
+   ],
+   [
+    "14",
+    "14"
+   ],
+   [
+    "21",
+    "21"
+   ],
+   [
+    "31",
+    "31"
+   ]
+  ],
+  "why": [
+   "May dönmezse otuz kutu ananas, aşkın da son kullanma tarihi olacak.",
+   "If May fails to return, thirty cans of pineapple will mark the expiry of their romance."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Chungking_Express",
+  "prop": "An open cylindrical tin of golden pineapple rings with a few other plain unmarked cans in a night convenience store"
+ },
+ {
+  "showId": "kor_002",
+  "difficulty": 3,
+  "tag": "simge",
+  "scores": [
+   5,
+   4,
+   5
+  ],
+  "tr": "Parazit’te Min-hyuk bu hediyeyi getirirken Kim ailesine ne vaat ettiğini söyler?",
+  "en": "In Parasite, what does Min-hyuk say this gift is supposed to bring the Kims?",
+  "options": [
+   [
+    "Maddi bolluk",
+    "Material wealth"
+   ],
+   [
+    "Uzun ömür",
+    "Long life"
+   ],
+   [
+    "Aile huzuru",
+    "Family harmony"
+   ],
+   [
+    "Hastalıklardan korunma",
+    "Protection from illness"
+   ]
+  ],
+  "why": [
+   "Manzara taşının aileye para getireceğine inanılır.",
+   "The scholar’s rock is supposed to bring the family prosperity."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+  "prop": "A large dark ornamental Korean scholar stone with two mountain-like crags on a carved wooden display base"
+ },
+ {
+  "showId": "ind_003",
+  "difficulty": 3,
+  "tag": "afiş",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "PK’nin ilk afişinde bu tür bir cihazın arkasında kim poz verdi?",
+  "en": "Who posed behind a device like this on the first teaser poster for PK?",
+  "options": [
+   [
+    "Aamir Khan",
+    "Aamir Khan"
+   ],
+   [
+    "Sanjay Dutt",
+    "Sanjay Dutt"
+   ],
+   [
+    "Sushant Singh Rajput",
+    "Sushant Singh Rajput"
+   ],
+   [
+    "Boman Irani",
+    "Boman Irani"
+   ]
+  ],
+  "why": [
+   "Aamir Khan’ın kasetçalarlı pozu filmin ilk tanıtım görseliydi.",
+   "The first teaser showed Aamir Khan holding a cassette player."
+  ],
+  "source": "https://scroll.in/article/695376/",
+  "prop": "A vintage portable red transistor radio with a shoulder strap and telescopic antenna on pale sand"
+ },
+ {
+  "showId": "ani_018",
+  "difficulty": 3,
+  "tag": "takas",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Komşum Totoro’da Satsuki durakta bunu ödünç verir. Totoro neyle karşılık verir?",
+  "en": "In My Neighbor Totoro, what does Satsuki get in return for lending this at the bus stop?",
+  "options": [
+   [
+    "Bir paket tohum ve yemiş",
+    "A bundle of seeds and nuts"
+   ],
+   [
+    "Bir otobüs bileti",
+    "A bus ticket"
+   ],
+   [
+    "Bir demet kır çiçeği",
+    "A bunch of wildflowers"
+   ],
+   [
+    "Küçük bir flüt",
+    "A little flute"
+   ]
+  ],
+  "why": [
+   "Totoro, Satsuki’ye daha sonra kızların ekeceği tohumları verir.",
+   "Totoro gives Satsuki seeds that the sisters later plant."
+  ],
+  "source": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+  "prop": "A single open black umbrella at a rainy rural bus stop, fat drops falling from tree leaves, no people"
+ },
+ {
+  "showId": "trm_007",
+  "difficulty": 3,
+  "tag": "taraf",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Neşeli Günler’de “Sirkeyle olur!” diye ısrar eden kim?",
+  "en": "Who insists on vinegar in the famous Neşeli Günler argument?",
+  "options": [
+   [
+    "Saadet",
+    "Saadet"
+   ],
+   [
+    "Kazım",
+    "Kazım"
+   ],
+   [
+    "Ziya",
+    "Ziya"
+   ],
+   [
+    "Ferit",
+    "Ferit"
+   ]
+  ],
+  "why": [
+   "Saadet sirkeyi, Kazım limonu savunur. Turşu suyu aileyi ikiye böler.",
+   "Saadet backs vinegar and Kazım backs lemon. Pickle brine splits the family."
+  ],
+  "source": "https://dergipark.org.tr/en/download/article-file/973327#page=7",
+  "prop": "A big glass jar of pickled cucumbers between half a yellow lemon and a glass cruet of vinegar"
+ },
+ {
+  "showId": "crt_019",
+  "difficulty": 1,
+  "tag": "dönüşüm",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Temel Reis bu kutuyu bitirdiğinde kavganın dengesi nasıl değişir?",
+  "en": "What turns the tide of a fight when Popeye finishes this can?",
+  "options": [
+   [
+    "Kas gücü artar",
+    "His strength surges"
+   ],
+   [
+    "Zamanı yavaşlatır",
+    "He slows time"
+   ],
+   [
+    "Rakibini hipnotize eder",
+    "He hypnotises his rival"
+   ],
+   [
+    "Bir süre uçabilir",
+    "He can fly for a while"
+   ]
+  ],
+  "why": [
+   "Ispanak, Temel Reis’in son anda gücünü toplamasını sağlar.",
+   "Spinach gives Popeye his last-minute burst of strength."
+  ],
+  "source": "https://popeye.com/About/",
+  "prop": "A crimped metal can popped open, filled with green spinach leaves, no label"
+ },
+ {
+  "showId": "show_098",
+  "difficulty": 3,
+  "tag": "ilkler",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Doctor Who’da yenilendikten sonra bu ikiliyi beğenen kaçıncı Doktor’du?",
+  "en": "Which newly regenerated Doctor took a liking to this unlikely pairing in Doctor Who?",
+  "options": [
+   [
+    "On birinci",
+    "Eleventh"
+   ],
+   [
+    "Dokuzuncu",
+    "Ninth"
+   ],
+   [
+    "Onuncu",
+    "Tenth"
+   ],
+   [
+    "On ikinci",
+    "Twelfth"
+   ]
+  ],
+  "why": [
+   "Küçük Amelia’nın mutfağında On Birinci Doktor balık kroketi ve muhallebide karar kılar.",
+   "In young Amelia’s kitchen the Eleventh Doctor settles on fish fingers and custard."
+  ],
+  "source": "https://www.youtube.com/watch?v=Oo2RKAHu-kI",
+  "prop": "Several breaded fish fingers dipped in a clear bowl of thick yellow vanilla custard"
+ },
+ {
+  "showId": "ani_022",
+  "difficulty": 1,
+  "tag": "alışkanlık",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Spy x Family’de bu atıştırmalığı görünce en çok hangi Forger sevinir?",
+  "en": "Which Forger would be most excited to see this snack in Spy x Family?",
+  "options": [
+   [
+    "Anya",
+    "Anya"
+   ],
+   [
+    "Loid",
+    "Loid"
+   ],
+   [
+    "Yor",
+    "Yor"
+   ],
+   [
+    "Bond",
+    "Bond"
+   ]
+  ],
+  "why": [
+   "Yer fıstığı, Anya’nın en sevdiği atıştırmalıktır.",
+   "Peanuts are Anya’s favourite snack."
+  ],
+  "source": "https://anibase.net/en/character/1DrKR/Anya-Forger",
+  "prop": "A handful of peanuts in shells and a few peeled peanut kernels spilling from a small brown paper bag"
+ },
+ {
+  "showId": "movie_047",
+  "difficulty": 2,
+  "tag": "final",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Cennet Sineması’nda Alfredo’nun bıraktığı makara dönmeye başlayınca Salvatore ne izler?",
+  "en": "When Alfredo’s last reel starts rolling in Cinema Paradiso, what does Salvatore see?",
+  "options": [
+   [
+    "Kesilmiş öpüşme sahnelerini",
+    "Kisses cut from films"
+   ],
+   [
+    "Kendi çocukluk görüntülerini",
+    "Footage of his childhood"
+   ],
+   [
+    "Elena’nın veda kaydını",
+    "Elena’s farewell recording"
+   ],
+   [
+    "Sinemanın yıkılışını",
+    "The demolition of the cinema"
+   ]
+  ],
+  "why": [
+   "Alfredo, rahibin kestirdiği öpüşmeleri tek makarada birleştirmiştir.",
+   "Alfredo spliced together the kisses the priest had ordered him to remove."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Cinema_Paradiso",
+  "prop": null
+ },
+ {
+  "showId": "movie_054",
+  "difficulty": 3,
+  "tag": "ses",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Cinnet’te Danny koridorda ilerlerken tekerlek sesi neden ara ara kesilir?",
+  "en": "Why do the wheels repeatedly go quiet as Danny rides through the halls in The Shining?",
+  "options": [
+   [
+    "Halıların üzerinden geçer",
+    "He crosses stretches of carpet"
+   ],
+   [
+    "Her kapıda durur",
+    "He stops at every door"
+   ],
+   [
+    "Arka tekerlek havalanır",
+    "A rear wheel lifts off"
+   ],
+   [
+    "Asansöre girip çıkar",
+    "He rides in and out of a lift"
+   ]
+  ],
+  "why": [
+   "Üç tekerlekli bisiklet sert zeminde gürler, halıda sessizleşir.",
+   "The tricycle rattles on hard flooring and goes quiet on carpet."
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+  "prop": null
+ },
+ {
+  "showId": "art_020",
+  "difficulty": 4,
+  "tag": "boşluk",
+  "scores": [
+   5,
+   4,
+   5
+  ],
+  "tr": "Drive My Car’da arabadaki kaset çalarken sessiz aralarda kimin repliği gelir?",
+  "en": "In Drive My Car, who is meant to fill the pauses on the recording in the car?",
+  "options": [
+   [
+    "Kafuku",
+    "Kafuku"
+   ],
+   [
+    "Misaki",
+    "Misaki"
+   ],
+   [
+    "Takatsuki",
+    "Takatsuki"
+   ],
+   [
+    "Yoon-a",
+    "Yoon-a"
+   ]
+  ],
+  "why": [
+   "Oto diğer rolleri okur ve Kafuku’nun kendi repliklerini söylemesi için boşluk bırakır.",
+   "Oto reads the other parts, leaving gaps for Kafuku to rehearse his lines."
+  ],
+  "source": "https://www.latimes.com/entertainment-arts/awards/story/2022-03-01/ryusuke-hamaguchi-adapts-three-stories-for-drive-my-car",
+  "prop": null
+ },
+ {
+  "showId": "trm_023",
+  "difficulty": 3,
+  "tag": "beklenti",
+  "scores": [
+   5,
+   5,
+   4
+  ],
+  "tr": "Selamsız Bandosu’nda kasabalı istasyonda hazır beklerken bütün planı ne bozar?",
+  "en": "What ruins the town’s carefully staged welcome at the station in Selamsız Bandosu?",
+  "options": [
+   [
+    "Tren durmadan geçer",
+    "The train goes straight through"
+   ],
+   [
+    "Bando geç kalır",
+    "The band arrives late"
+   ],
+   [
+    "Tren başka hatta yönelir",
+    "The train is diverted"
+   ],
+   [
+    "Karşılama bir gün erken yapılır",
+    "The welcome is a day early"
+   ]
+  ],
+  "why": [
+   "Cumhurbaşkanının treni Selamsız’da durmaz.",
+   "The president’s train passes through Selamsız without stopping."
+  ],
+  "source": "https://tmmob.org.tr/sites/default/files/mmo_viii.pdf#page=44",
+  "prop": null
+ },
+ {
+  "showId": "trs_050",
+  "difficulty": 2,
+  "tag": "tehlike",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Sıcak Kafa’da sokakta konuşma sesleri duyunca kulakları kapatmak neden önemli?",
+  "en": "Why do people in Hot Skull cover their ears when they hear this street chatter?",
+  "options": [
+   [
+    "Konuşma hastalığı yayar",
+    "Speech spreads the disease"
+   ],
+   [
+    "Sesler hafızayı siler",
+    "Voices erase memories"
+   ],
+   [
+    "Gürültü karantinayı başlatır",
+    "Noise triggers a lockdown"
+   ],
+   [
+    "Konuşma yer tespitini sağlar",
+    "Speech reveals your location"
+   ]
+  ],
+  "why": [
+   "Salgın konuşma yoluyla yayıldığından başkasını dinlemek bile risklidir.",
+   "The disease spreads through speech, so even listening can be risky."
+  ],
+  "source": "https://www.netflix.com/tr/title/81127080",
+  "prop": null
+ },
+ {
+  "showId": "kor_014",
+  "difficulty": 2,
+  "tag": "bağlantı",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Signal’da parazit kesilince Park Hae-young’un duyduğu dedektifle arasındaki asıl engel nedir?",
+  "en": "When the static clears in Signal, what really separates Park Hae-young from the detective he hears?",
+  "options": [
+   [
+    "Farklı yıllarda yaşarlar",
+    "They live in different years"
+   ],
+   [
+    "Farklı ülkelerde çalışırlar",
+    "They work in different countries"
+   ],
+   [
+    "Ayrı diller konuşurlar",
+    "They speak different languages"
+   ],
+   [
+    "Biri gizli görevde",
+    "One is working undercover"
+   ]
+  ],
+  "why": [
+   "Telsiz Hae-young’u geçmişteki Lee Jae-han’a bağlar.",
+   "The radio connects Hae-young to Lee Jae-han in the past."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Signal_(South_Korean_TV_series)",
+  "prop": null
+ },
+ {
+  "showId": "kor_020",
+  "difficulty": 2,
+  "tag": "yolculuk",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Zombi Ekspresi’nde Su-an doğum gününde kimi görmek için trene biner?",
+  "en": "Who does Su-an want to visit on her birthday in Train to Busan?",
+  "options": [
+   [
+    "Annesi",
+    "Her mother"
+   ],
+   [
+    "Büyükannesi",
+    "Her grandmother"
+   ],
+   [
+    "Müzik öğretmeni",
+    "Her music teacher"
+   ],
+   [
+    "En yakın arkadaşı",
+    "Her best friend"
+   ]
+  ],
+  "why": [
+   "Su-an’ın Busan’a gitmek istemesinin nedeni annesini görmektir.",
+   "Su-an wants to go to Busan to see her mother."
+  ],
+  "source": "https://www.youtube.com/watch?v=kYzmx5EbRJ4",
+  "prop": null
+ },
+ {
+  "showId": "ind_005",
+  "difficulty": 3,
+  "tag": "bahis",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Lagaan’da köylüler bu maçı kazanırsa hangi yükten kurtulacaklar?",
+  "en": "In Lagaan, which burden will the villagers escape if they win the match?",
+  "options": [
+   [
+    "Toprak vergisi",
+    "Land tax"
+   ],
+   [
+    "Tohum borcu",
+    "Seed debt"
+   ],
+   [
+    "Zorunlu askerlik",
+    "Conscription"
+   ],
+   [
+    "Sulama ücreti",
+    "Irrigation fees"
+   ]
+  ],
+  "why": [
+   "Kriket maçının ödülü, köylülerin bir süre toprak vergisi ödememesidir.",
+   "Winning the cricket match earns the villagers a break from land tax."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Lagaan",
+  "prop": null
+ },
+ {
+  "showId": "ani_009",
+  "difficulty": 2,
+  "tag": "deney",
+  "scores": [
+   5,
+   5,
+   4
+  ],
+  "tr": "Steins;Gate’te telefonla kontrol edilen bu mutfak cihazı geçmişe ne gönderebiliyor?",
+  "en": "What can the phone-controlled kitchen appliance send into the past in Steins;Gate?",
+  "options": [
+   [
+    "Kısa mesajlar",
+    "Text messages"
+   ],
+   [
+    "Sesli aramalar",
+    "Voice calls"
+   ],
+   [
+    "Canlı kamera görüntüsü",
+    "Live video"
+   ],
+   [
+    "Kâğıt mektuplar",
+    "Paper letters"
+   ]
+  ],
+  "why": [
+   "Laboratuvardaki mikrodalga, geçmişe mesaj göndermenin yolunu açar.",
+   "The lab’s microwave lets the team send messages back in time."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Steins%3BGate_(TV_series)",
+  "prop": null
+ },
+ {
+  "showId": "crt_002",
+  "difficulty": 1,
+  "tag": "komedi",
+  "scores": [
+   4,
+   5,
+   4
+  ],
+  "tr": "Taş Devri’nde Fred’in arabası hızlanırken motor yerine ne çalışır?",
+  "en": "What does the work of an engine as Fred’s car speeds up in The Flintstones?",
+  "options": [
+   [
+    "Fred’in ayakları",
+    "Fred’s feet"
+   ],
+   [
+    "Pedalla dönen bir zincir",
+    "A pedal-driven chain"
+   ],
+   [
+    "Kurmalı bir yay",
+    "A wound spring"
+   ],
+   [
+    "Koşu çarkındaki bir hayvan",
+    "An animal in a wheel"
+   ]
+  ],
+  "why": [
+   "Fred, ayaklarını yere basıp koşarak arabayı hareket ettirir.",
+   "Fred runs with his feet on the ground to propel the car."
+  ],
+  "source": "https://www.martinautomuseum.org/collection/stone-age-flintmobile",
+  "prop": null
+ },
+ {
+  "showId": "show_060",
+  "difficulty": 4,
+  "tag": "mekân",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Lost’ta geri sayım alarmı çalıyor. Desmond hangi Dharma istasyonunda nöbette?",
+  "en": "The countdown alarm sounds in Lost. Which Dharma station is Desmond manning?",
+  "options": [
+   [
+    "Kuğu",
+    "The Swan"
+   ],
+   [
+    "İnci",
+    "The Pearl"
+   ],
+   [
+    "Orkide",
+    "The Orchid"
+   ],
+   [
+    "Alev",
+    "The Flame"
+   ]
+  ],
+  "why": [
+   "Alarm, Kuğu istasyonundaki bilgisayarın başına dönme vaktini bildirir.",
+   "The alarm calls Desmond back to the computer at the Swan."
+  ],
+  "source": "https://4815162342execute.wordpress.com/the-dharma-initiative/dharma-stations/the-swan/",
+  "prop": null
+ },
+ {
+  "showId": "show_100",
+  "difficulty": 2,
+  "tag": "jenerik",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Simpsonlar’ın klasik jeneriğinde Lisa bu soloyu uzatınca orkestra şefi ne yapar?",
+  "en": "In the classic Simpsons opening, how does the band director react to Lisa’s solo?",
+  "options": [
+   [
+    "Lisa’yı provadan çıkarır",
+    "He sends Lisa out of rehearsal"
+   ],
+   [
+    "Sınıfa eşlik ettirir",
+    "He has the class join in"
+   ],
+   [
+    "Lisa’yı alkışlar",
+    "He applauds Lisa"
+   ],
+   [
+    "Soloyu baştan aldırır",
+    "He asks her to start over"
+   ]
+  ],
+  "why": [
+   "Lisa, provadan çıkarılırken bile doğaçlamaya devam eder.",
+   "Lisa keeps improvising even as she leaves rehearsal."
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Simpsons_opening_sequence",
+  "prop": null
+ },
+ {
+  "showId": "movie_050",
+  "difficulty": 2,
+  "tag": "tanıma",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Şehir Işıkları’nın sonunda artık görebilen çiçekçi kız, Şarlo’yu nasıl tanır?",
+  "en": "At the end of City Lights, how does the flower seller recognise the Tramp now that she can see?",
+  "options": [
+   [
+    "Eline dokununca",
+    "By touching his hand"
+   ],
+   [
+    "Sesini duyunca",
+    "By hearing his voice"
+   ],
+   [
+    "Bastonunu görünce",
+    "By seeing his cane"
+   ],
+   [
+    "Yürüyüşünü izleyince",
+    "By watching his walk"
+   ]
+  ],
+  "why": [
+   "Çiçekçi, Şarlo’nun eline dokununca ona yardım eden adamı tanır.",
+   "The flower seller recognises her benefactor by the touch of his hand."
+  ],
+  "source": "https://www.charliechaplin.com/en/synopsis/articles/18-City-Lights-Synopsis",
+  "prop": null
+ },
+ {
+  "showId": "movie_079",
+  "difficulty": 2,
+  "tag": "karar",
+  "scores": [
+   5,
+   4,
+   5
+  ],
+  "tr": "Sil Baştan’da Joel, işlem sürerken Clementine’i neden çocukluk anılarına götürür?",
+  "en": "In Eternal Sunshine, why does Joel take Clementine into his childhood memories during the procedure?",
+  "options": [
+   [
+    "Onu silinmekten kurtarmak için",
+    "To keep her from being erased"
+   ],
+   [
+    "İlk buluşmayı bulmak için",
+    "To find their first date"
+   ],
+   [
+    "Ailesini tanıştırmak için",
+    "To introduce her to his family"
+   ],
+   [
+    "Kavgayı açıklamak için",
+    "To explain their fight"
+   ]
+  ],
+  "why": [
+   "Joel fikrini değiştirir ve Clementine’i ona ait olmayan anılarda saklamaya çalışır.",
+   "Joel changes his mind and tries to hide Clementine in memories she was never part of."
+  ],
+  "source": "https://archive.internationalpsychoanalysis.net/2010/09/14/memory-repression-and-transference-in-eternal-sunshine-of-the-spotless-mind/",
+  "prop": null
+ },
+ {
+  "showId": "movie_093",
+  "difficulty": 1,
+  "tag": "replik",
+  "scores": [
+   5,
+   5,
+   4
+  ],
+  "tr": "Taksi Şoförü’nde Travis “Bana mı diyorsun?” diye çıkışırken karşısında ne var?",
+  "en": "When Travis says “You talkin’ to me?” in Taxi Driver, what is he facing?",
+  "options": [
+   [
+    "Bir ayna",
+    "A mirror"
+   ],
+   [
+    "Bir müşteri",
+    "A passenger"
+   ],
+   [
+    "Bir televizyon",
+    "A TV set"
+   ],
+   [
+    "Bir güvenlik kamerası",
+    "A security camera"
+   ]
+  ],
+  "why": [
+   "Travis hayalî bir tartışmayı aynanın karşısında prova eder.",
+   "Travis rehearses an imaginary confrontation in front of a mirror."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Taxi_Driver",
+  "prop": null
+ },
+ {
+  "showId": "movie_048",
+  "difficulty": 3,
+  "tag": "kaçış",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Yaratık’ta Ripley, Jones’u da mekiğe alır. Bu son yolcu kim?",
+  "en": "In Alien, Ripley takes Jones aboard the escape shuttle. Who is Jones?",
+  "options": [
+   [
+    "Geminin kedisi",
+    "The ship’s cat"
+   ],
+   [
+    "Geminin pilotu",
+    "The pilot"
+   ],
+   [
+    "Yardımcı mühendis",
+    "The assistant engineer"
+   ],
+   [
+    "Bilim subayı",
+    "The science officer"
+   ]
+  ],
+  "why": [
+   "Nostromo’dan Ripley’yle birlikte kurtulan Jones bir kedidir.",
+   "Jones is the cat who escapes the Nostromo with Ripley."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Alien_(film)",
+  "prop": null
+ },
+ {
+  "showId": "movie_064",
+  "difficulty": 3,
+  "tag": "pot",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Soysuzlar Çetesi’nde Hicox’un mahzendeki üç içki siparişinde onu ele veren ayrıntı ne?",
+  "en": "What gives Hicox away when he orders three drinks in the cellar in Inglourious Basterds?",
+  "options": [
+   [
+    "Üçü gösterirken seçtiği parmaklar",
+    "His hand gesture for three"
+   ],
+   [
+    "Kadehi tutuşu",
+    "His grip on the glass"
+   ],
+   [
+    "Yanlış içkiyi seçmesi",
+    "His choice of drink"
+   ],
+   [
+    "Yanlış para birimiyle ödemesi",
+    "The currency he pays with"
+   ]
+  ],
+  "why": [
+   "Hellstrom, Hicox’un üç sayısını yerel alışkanlıktan farklı gösterdiğini fark eder.",
+   "Hellstrom notices that Hicox signals three differently from the local custom."
+  ],
+  "source": "https://knowyourmeme.com/editorials/guides/what-does-the-man-looking-at-three-fingers-meme-mean-the-inglourious-basterds-reaction-image-explained",
+  "prop": null
+ },
+ {
+  "showId": "movie_081",
+  "difficulty": 3,
+  "tag": "son_söz",
+  "scores": [
+   4,
+   5,
+   5
+  ],
+  "tr": "Yurttaş Kane’de “Rosebud” sözcüğünün sırrı hangi eşya yanarken çözülür?",
+  "en": "In Citizen Kane, which object burns as the meaning of “Rosebud” is revealed?",
+  "options": [
+   [
+    "Çocukluk kızağı",
+    "His childhood sled"
+   ],
+   [
+    "Bir günlük",
+    "A diary"
+   ],
+   [
+    "Ahşap bir sandık",
+    "A wooden trunk"
+   ],
+   [
+    "Bir portre",
+    "A portrait"
+   ]
+  ],
+  "why": [
+   "Kane’in son sözü, çocukken karda oynadığı kızağın üzerinde yazılıdır.",
+   "Kane’s last word is the name painted on his childhood sled."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Citizen_Kane",
+  "prop": null
+ },
+ {
+  "showId": "trm_002",
+  "difficulty": 1,
+  "tag": "rekabet",
+  "scores": [
+   5,
+   4,
+   4
+  ],
+  "tr": "Tosun Paşa’da Tellioğulları ile Seferoğulları aslında neyi paylaşamıyor?",
+  "en": "What are the two rival families fighting over in Tosun Paşa?",
+  "options": [
+   [
+    "Yeşil Vadi",
+    "Green Valley"
+   ],
+   [
+    "İskenderiye Limanı",
+    "Alexandria Harbour"
+   ],
+   [
+    "Daver Bey’in konağı",
+    "Daver Bey’s mansion"
+   ],
+   [
+    "Şehir hamamı",
+    "The town bathhouse"
+   ]
+  ],
+  "why": [
+   "Daver Bey’in kızıyla evlilik planlarının arkasında Yeşil Vadi vardır.",
+   "The marriage schemes revolve around control of Green Valley."
+  ],
+  "source": "https://www.youtube.com/watch?v=pQcz0allV4A",
+  "prop": null
+ },
+ {
+  "showId": "trm_003",
+  "difficulty": 4,
+  "tag": "yanlış_kimlik",
+  "scores": [
+   4,
+   5,
+   4
+  ],
+  "tr": "Süt Kardeşler’de Melek Hanım kapıyı açtığında Şaban sanıp kimi içeri alır?",
+  "en": "In Süt Kardeşler, whom does Melek let into the mansion thinking he is Şaban?",
+  "options": [
+   [
+    "Ramazan",
+    "Ramazan"
+   ],
+   [
+    "Bayram",
+    "Bayram"
+   ],
+   [
+    "Hüsamettin",
+    "Hüsamettin"
+   ],
+   [
+    "Kerami",
+    "Kerami"
+   ]
+  ],
+  "why": [
+   "Melek Hanım, süt oğlu Şaban’ı beklerken onun arkadaşı Ramazan’ı ağırlar.",
+   "Expecting her foster son Şaban, Melek welcomes his friend Ramazan instead."
+  ],
+  "source": "https://tr.wikipedia.org/wiki/S%C3%BCt_Karde%C5%9Fler",
+  "prop": null
+ },
+ {
+  "showId": "trm_006",
+  "difficulty": 2,
+  "tag": "final",
+  "scores": [
+   4,
+   5,
+   4
+  ],
+  "tr": "Selvi Boylum Al Yazmalım’ın finalinde Asya, Samet’le birlikte kimin yanında kalır?",
+  "en": "At the end of The Girl with the Red Scarf, who do Asya and Samet stay with?",
+  "options": [
+   [
+    "Cemşit",
+    "Cemşit"
+   ],
+   [
+    "İlyas",
+    "İlyas"
+   ],
+   [
+    "İlyas’ın dostu",
+    "A friend of İlyas"
+   ],
+   [
+    "Asya’nın ailesi",
+    "Asya’s family"
+   ]
+  ],
+  "why": [
+   "Asya, zor günlerinde Samet’le kendisine yuva olan Cemşit’i seçer.",
+   "Asya chooses Cemşit, who gave her and Samet a home when they needed it."
+  ],
+  "source": "https://www.startv.com.tr/film/selvi-boylum-al-yazmalim",
+  "prop": null
+ },
+ {
+  "showId": "trm_010",
+  "difficulty": 1,
+  "tag": "plan",
+  "scores": [
+   5,
+   5,
+   4
+  ],
+  "tr": "Mavi Boncuk’ta arkadaş grubu Emel Sayın’ı kaçırırken onu neyin içine sarar?",
+  "en": "What do the friends roll Emel Sayın up in during the abduction in Mavi Boncuk?",
+  "options": [
+   [
+    "Halı",
+    "A rug"
+   ],
+   [
+    "Sahne perdesi",
+    "A stage curtain"
+   ],
+   [
+    "Yorgan",
+    "A quilt"
+   ],
+   [
+    "Masa örtüsü",
+    "A tablecloth"
+   ]
+  ],
+  "why": [
+   "Gazino hesabına öfkelenen arkadaşların planındaki en tuhaf eşya bir halıdır.",
+   "A rug is the unlikely prop in the friends’ revenge over the nightclub bill."
+  ],
+  "source": "https://www.showtv.com.tr/film/fragmanlar/mavi-boncuk/87192",
+  "prop": null
+ },
+ {
+  "showId": "trm_011",
+  "difficulty": 3,
+  "tag": "sokak",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Züğürt Ağa, İstanbul sokaklarında kamyonetten ne satarken sesini bir türlü yükseltemez?",
+  "en": "What is the once-powerful landlord too shy to call out while selling from a truck in Züğürt Ağa?",
+  "options": [
+   [
+    "Domates",
+    "Tomatoes"
+   ],
+   [
+    "Karpuz",
+    "Watermelons"
+   ],
+   [
+    "Patates",
+    "Potatoes"
+   ],
+   [
+    "Soğan",
+    "Onions"
+   ]
+  ],
+  "why": [
+   "Köyde herkese söz geçiren Ağa, şehirde “Domates!” diye seslenmekte zorlanır.",
+   "The man who commanded a village struggles to shout “Tomatoes!” in the city."
+  ],
+  "source": "https://www.youtube.com/watch?v=DIO-nbAgnkE",
+  "prop": null
+ },
+ {
+  "showId": "trs_007",
+  "difficulty": 2,
+  "tag": "kimlik",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Ezel, yüzünü değiştirmeden önce arkadaşları onu hangi adla tanıyordu?",
+  "en": "When Ezel returns with a different face, what name did his old friends know him by?",
+  "options": [
+   [
+    "Ömer",
+    "Ömer"
+   ],
+   [
+    "Cengiz",
+    "Cengiz"
+   ],
+   [
+    "Kenan",
+    "Kenan"
+   ],
+   [
+    "Mert",
+    "Mert"
+   ]
+  ],
+  "why": [
+   "İhanete uğrayan Ömer Uçar, geçmişiyle hesaplaşmak için Ezel olarak döner.",
+   "Betrayed by his friends, Ömer Uçar returns as Ezel to settle old scores."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ezel_(TV_series)",
+  "prop": null
+ },
+ {
+  "showId": "trs_022",
+  "difficulty": 3,
+  "tag": "zaman",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Pera Palas’ta Gece Yarısı’nda Esra 1919’a geçince insanlar onu kiminle karıştırır?",
+  "en": "In Midnight at the Pera Palace, who is Esra mistaken for when she arrives in 1919?",
+  "options": [
+   [
+    "Peride",
+    "Peride"
+   ],
+   [
+    "Leyla",
+    "Leyla"
+   ],
+   [
+    "Seniha",
+    "Seniha"
+   ],
+   [
+    "Sonya",
+    "Sonya"
+   ]
+  ],
+  "why": [
+   "Esra, kendisine tıpatıp benzeyen Peride’nin hayatının ortasına düşer.",
+   "Esra steps into the life of her lookalike Peride."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Midnight_at_the_Pera_Palace",
+  "prop": null
+ },
+ {
+  "showId": "trs_025",
+  "difficulty": 2,
+  "tag": "keşif",
+  "scores": [
+   4,
+   4,
+   5
+  ],
+  "tr": "Atiye’nin çizdiği simgeyi Erhan hangi kazı alanında bulur?",
+  "en": "In The Gift, where does Erhan unearth the symbol Atiye draws?",
+  "options": [
+   [
+    "Göbekli Tepe",
+    "Göbekli Tepe"
+   ],
+   [
+    "Çatalhöyük",
+    "Çatalhöyük"
+   ],
+   [
+    "Hattuşa",
+    "Hattuşa"
+   ],
+   [
+    "Nemrut Dağı",
+    "Mount Nemrut"
+   ]
+  ],
+  "why": [
+   "Göbekli Tepe’deki keşif Atiye’yi kendi geçmişinin izini sürmeye iter.",
+   "The discovery at Göbekli Tepe sends Atiye looking into her past."
+  ],
+  "source": "https://media.netflix.com/en/only-on-netflix/81037848",
+  "prop": null
+ },
+ {
+  "showId": "trs_026",
+  "difficulty": 1,
+  "tag": "nesne",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Hakan: Muhafız’da Zeynep ve Kemal, Hakan’a hangi Osmanlı yadigârını giymesini söyler?",
+  "en": "In The Protector, which Ottoman relic do Zeynep and Kemal tell Hakan to put on?",
+  "options": [
+   [
+    "Tılsımlı gömlek",
+    "A talismanic shirt"
+   ],
+   [
+    "İşlemeli kaftan",
+    "An embroidered robe"
+   ],
+   [
+    "Mühür yüzüğü",
+    "A signet ring"
+   ],
+   [
+    "Gümüş kemer",
+    "A silver belt"
+   ]
+  ],
+  "why": [
+   "Gömlek Hakan’ın bedeniyle bütünleşince Muhafız kimliği ortaya çıkar.",
+   "The shirt bonds with Hakan’s body, revealing his role as the Protector."
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Protector_(Turkish_TV_series)",
+  "prop": null
+ },
+ {
+  "showId": "trs_023",
+  "difficulty": 2,
+  "tag": "aile",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Kulüp’te Matilda hapisten çıkınca kiminle yeniden bağ kurmaya çalışır?",
+  "en": "In The Club, which relative does Matilda try to reconnect with after leaving prison?",
+  "options": [
+   [
+    "Kızı",
+    "Her daughter"
+   ],
+   [
+    "Kız kardeşi",
+    "Her sister"
+   ],
+   [
+    "Annesi",
+    "Her mother"
+   ],
+   [
+    "Yeğeni",
+    "Her niece"
+   ]
+  ],
+  "why": [
+   "Matilda ile kızı Raşel’in birbirine yaklaşması hikâyenin kalbindedir.",
+   "Matilda’s attempt to reach her daughter Raşel is at the heart of the story."
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Club_(Turkish_TV_series)",
+  "prop": null
+ },
+ {
+  "showId": "kor_003",
+  "difficulty": 1,
+  "tag": "kaza",
+  "scores": [
+   5,
+   5,
+   4
+  ],
+  "tr": "Crash Landing on You’da Se-ri sınırı istemeden geçtiğinde hangi sporu yapıyordu?",
+  "en": "What sport is Se-ri practising when she accidentally crosses the border in Crash Landing on You?",
+  "options": [
+   [
+    "Yamaç paraşütü",
+    "Paragliding"
+   ],
+   [
+    "Planör uçuşu",
+    "Gliding"
+   ],
+   [
+    "Serbest paraşüt",
+    "Skydiving"
+   ],
+   [
+    "Yelkenkanat",
+    "Hang gliding"
+   ]
+  ],
+  "why": [
+   "Se-ri yamaç paraşütü yaparken fırtınaya yakalanır ve Kuzey Kore’ye sürüklenir.",
+   "A storm sweeps Se-ri into North Korea while she is paragliding."
+  ],
+  "source": "https://www.netflix.com/title/81159258",
+  "prop": null
+ },
+ {
+  "showId": "kor_001",
+  "difficulty": 2,
+  "tag": "ters_köşe",
+  "scores": [
+   5,
+   5,
+   4
+  ],
+  "tr": "Squid Game’de oyuncular bilye oyunu için eşleşince hangi acı sürprizle karşılaşır?",
+  "en": "What cruel surprise awaits the players after they pair up for marbles in Squid Game?",
+  "options": [
+   [
+    "Seçtikleri eş rakipleri olur",
+    "Partners become opponents"
+   ],
+   [
+    "Eşler kura ile değiştirilir",
+    "Partners are reassigned by lot"
+   ],
+   [
+    "İki çift birlikte elenir",
+    "Two pairs are eliminated together"
+   ],
+   [
+    "Çiftler bilyeleri paylaşır",
+    "Pairs share their marbles"
+   ]
+  ],
+  "why": [
+   "Güvendikleri kişiyi seçen yarışmacılar onun bilyelerini kazanmak zorunda kalır.",
+   "Players must win the marbles of the person they chose to trust."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Gganbu",
+  "prop": null
+ },
+ {
+  "showId": "kor_011",
+  "difficulty": 1,
+  "tag": "replik",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Woo Young-woo’nun kendini tanıtırken vurguladığı isim oyunu ne?",
+  "en": "What wordplay does Woo Young-woo use when introducing herself?",
+  "options": [
+   [
+    "Tersten de aynı okunur",
+    "It reads the same backwards"
+   ],
+   [
+    "Bir cümle oluşturur",
+    "It forms a sentence"
+   ],
+   [
+    "İki soyadı içerir",
+    "It contains two surnames"
+   ],
+   [
+    "Heceleri bir sayı verir",
+    "Its syllables spell a number"
+   ]
+  ],
+  "why": [
+   "Woo–Young–Woo, hece sırası ters çevrilince değişmez.",
+   "Woo–Young–Woo stays the same when the syllables are reversed."
+  ],
+  "source": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&langTy=KOR&mi=1544&nttSn=115202",
+  "prop": null
+ },
+ {
+  "showId": "ind_001",
+  "difficulty": 3,
+  "tag": "ödül",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "3 Aptal’da Virüs, sonunda Rancho’ya saygısını hangi kişisel eşyasını vererek gösterir?",
+  "en": "In 3 Idiots, which personal possession does Virus finally give Rancho as a sign of respect?",
+  "options": [
+   [
+    "Kalemini",
+    "His pen"
+   ],
+   [
+    "Kronometresini",
+    "His stopwatch"
+   ],
+   [
+    "Gözlüğünü",
+    "His glasses"
+   ],
+   [
+    "Kravatını",
+    "His tie"
+   ]
+  ],
+  "why": [
+   "Virüs, layık gördüğü öğrenci için sakladığı kalemi Rancho’ya verir.",
+   "Virus gives Rancho the pen he has been saving for a worthy student."
+  ],
+  "source": "https://images.assettype.com/filmcompanion/2022-10/6f236251-fb66-4788-83f3-071d80db443d/3_idiots_final_1.pdf#page=310",
+  "prop": null
+ },
+ {
+  "showId": "ind_002",
+  "difficulty": 1,
+  "tag": "dönüm",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Dangal’da iki oğlanı dövdükleri ortaya çıkınca baba, kızlarına ne öğretmeye karar verir?",
+  "en": "In Dangal, what does the father decide to teach his daughters after they beat up two boys?",
+  "options": [
+   [
+    "Güreş",
+    "Wrestling"
+   ],
+   [
+    "Boks",
+    "Boxing"
+   ],
+   [
+    "Judo",
+    "Judo"
+   ],
+   [
+    "Kabaddi",
+    "Kabaddi"
+   ]
+  ],
+  "why": [
+   "Geeta ve Babita’nın gücünü fark eden Mahavir onları güreşe hazırlar.",
+   "Seeing Geeta and Babita’s strength, Mahavir begins training them as wrestlers."
+  ],
+  "source": "https://www.imdb.com/title/tt5074352/plotsummary/",
+  "prop": null
+ },
+ {
+  "showId": "ind_015",
+  "difficulty": 4,
+  "tag": "belirsizlik",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Andhadhun’un son anında Akash’ın görüp görmediğini yeniden sorgulatan hareket ne?",
+  "en": "Which last gesture in Andhadhun makes us question Akash’s eyesight again?",
+  "options": [
+   [
+    "Bastonuyla kutuyu savurur",
+    "He flicks a can with his cane"
+   ],
+   [
+    "Bozuk parayı havada yakalar",
+    "He catches a coin midair"
+   ],
+   [
+    "Karşı kaldırımdan el sallar",
+    "He waves from across the street"
+   ],
+   [
+    "Yerdeki anahtarı alır",
+    "He picks up a fallen key"
+   ]
+  ],
+  "why": [
+   "Bastonun kutuya isabet etmesi Akash’ın hikâyesini yeniden tartışmaya açar.",
+   "The precise flick of the cane casts fresh doubt on Akash’s story."
+  ],
+  "source": "https://quackreview.com/andhadhun-ending-explained-can-akash-really-see/",
+  "prop": null
+ },
+ {
+  "showId": "art_001",
+  "difficulty": 3,
+  "tag": "ikilem",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "İz Sürücü’de Oda’ya girmek neden dilek tutmaktan daha ürkütücü?",
+  "en": "Why is entering the Room in Stalker scarier than simply making a wish?",
+  "options": [
+   [
+    "En derindeki arzuyu gerçekleştirir",
+    "It grants your deepest desire"
+   ],
+   [
+    "En kötü anını tekrar yaşatır",
+    "It replays your worst memory"
+   ],
+   [
+    "Bir başkasının dileğini seçer",
+    "It picks somebody else’s wish"
+   ],
+   [
+    "İlk isteğini yerine getirir",
+    "It grants your first request"
+   ]
+  ],
+  "why": [
+   "Oda’nın insanın söylediğini değil, içten içe istediğini verdiğine inanılır.",
+   "The Room is said to grant what you truly want, even if you ask for something else."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Stalker_(1979_film)",
+  "prop": null
+ },
+ {
+  "showId": "art_018",
+  "difficulty": 4,
+  "tag": "ayrıntı",
+  "scores": [
+   5,
+   4,
+   4
+  ],
+  "tr": "Alev Almış Bir Genç Kızın Portresi’nde Héloïse sonradan yapılan portresinde kitabın hangi sayfasını açık tutar?",
+  "en": "In Portrait of a Lady on Fire, which page does Héloïse hold open in her later portrait?",
+  "options": [
+   [
+    "28",
+    "28"
+   ],
+   [
+    "18",
+    "18"
+   ],
+   [
+    "38",
+    "38"
+   ],
+   [
+    "82",
+    "82"
+   ]
+  ],
+  "why": [
+   "28. sayfa, Marianne’ın kitaba çizdiği küçük otoportreye bir göndermedir.",
+   "Page 28 recalls the tiny self-portrait Marianne drew in the book."
+  ],
+  "source": "https://unspokencinema.com/portrait-of-a-lady-on-fire-is-not-about-the-painting/",
+  "prop": null
+ },
+ {
+  "showId": "ani_016",
+  "difficulty": 2,
+  "tag": "mesaj",
+  "scores": [
+   5,
+   5,
+   5
+  ],
+  "tr": "Senin Adın’da Mitsuha avucunda Taki’nin adı yerine ne yazdığını görür?",
+  "en": "In Your Name, what does Mitsuha find written on her palm instead of Taki’s name?",
+  "options": [
+   [
+    "Seni seviyorum",
+    "I love you"
+   ],
+   [
+    "Beni unutma",
+    "Don’t forget me"
+   ],
+   [
+    "Beni bekle",
+    "Wait for me"
+   ],
+   [
+    "Yine buluşacağız",
+    "We’ll meet again"
+   ]
+  ],
+  "why": [
+   "Taki, Mitsuha’nın avucuna adını değil, ona duyduğu sevgiyi yazar.",
+   "Taki leaves a declaration of love instead of signing his name."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Your_Name",
+  "prop": null
+ },
+ {
+  "showId": "ani_004",
+  "difficulty": 1,
+  "tag": "hedef",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Demon Slayer’da Tanjiro, Nezuko için nasıl bir son hayal eder?",
+  "en": "In Demon Slayer, what future does Tanjiro hope to secure for Nezuko?",
+  "options": [
+   [
+    "Yeniden insan olması",
+    "Becoming human again"
+   ],
+   [
+    "Birliğin başına geçmesi",
+    "Leading the Corps"
+   ],
+   [
+    "Geçmişini unutması",
+    "Forgetting her past"
+   ],
+   [
+    "Kılıç ustası olması",
+    "Becoming a master swordswoman"
+   ]
+  ],
+  "why": [
+   "Tanjiro’nun yolculuğunun merkezinde kız kardeşinin dönüşümünü tersine çevirmek vardır.",
+   "Reversing his sister’s transformation drives Tanjiro’s journey."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Demon_Slayer%3A_Kimetsu_no_Yaiba",
+  "prop": null
+ },
+ {
+  "showId": "crt_026",
+  "difficulty": 1,
+  "tag": "aile",
+  "scores": [
+   4,
+   4,
+   4
+  ],
+  "tr": "Dexter’ın deneylerini sık sık altüst eden Dee Dee onun nesi olur?",
+  "en": "How is the experiment-wrecking Dee Dee related to Dexter in Dexter’s Laboratory?",
+  "options": [
+   [
+    "Ablası",
+    "Older sister"
+   ],
+   [
+    "Küçük kız kardeşi",
+    "Younger sister"
+   ],
+   [
+    "Kuzeni",
+    "Cousin"
+   ],
+   [
+    "İkiz kardeşi",
+    "Twin sister"
+   ]
+  ],
+  "why": [
+   "Dexter’ın gizli laboratuvarına sürekli giren kişi ablası Dee Dee’dir.",
+   "Dee Dee is Dexter’s older sister and a frequent visitor to his secret lab."
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dexter's_Laboratory",
+  "prop": null
+ },
+ {
+  "showId": "show_030",
+  "difficulty": 4,
+  "tag": "şaşkınlık",
+  "scores": [
+   5,
+   5,
+   4
+  ],
+  "tr": "Severance’ta Mark ve Helly, Lumon’da bir çalışanın hangi yavruları beslediğini görür?",
+  "en": "In Severance, what baby animals do Mark and Helly find a worker feeding in Lumon’s maze of corridors?",
+  "options": [
+   [
+    "Oğlaklar",
+    "Baby goats"
+   ],
+   [
+    "Kuzular",
+    "Lambs"
+   ],
+   [
+    "Buzağılar",
+    "Calves"
+   ],
+   [
+    "Tavşanlar",
+    "Baby rabbits"
+   ]
+  ],
+  "why": [
+   "Ofis kapılarından birinin ardında bir çalışan oğlaklara bakıyordur.",
+   "Behind an office door, a Lumon employee is looking after baby goats."
+  ],
+  "source": "https://www.gamesradar.com/severance-ending-explained-season-1-cliffhanger/",
+  "prop": null
+ }
+]

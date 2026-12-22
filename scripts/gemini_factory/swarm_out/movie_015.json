@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_015_q01",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İsyancılar filmin başında hangi buz gezegeninde gizli üs kurmuştur?",
+    "question_en": "On which ice planet have the Rebels established a secret base at the start of the film?",
+    "options_tr": [
+      "Hoth",
+      "Tatooine",
+      "Endor",
+      "Mustafar"
+    ],
+    "options_en": [
+      "Hoth",
+      "Tatooine",
+      "Endor",
+      "Mustafar"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İsyancılar, Echo Üssü'nü donmuş gezegen Hoth'ta kurmuştur.",
+    "explanation_en": "The Rebels established Echo Base on the frozen planet Hoth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q02",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Luke Skywalker'a Jedi eğitimi veren bilge ve yaşlı usta kimdir?",
+    "question_en": "Who is the wise, ancient Jedi Master who trains Luke Skywalker?",
+    "options_tr": [
+      "Mace Windu",
+      "Yoda",
+      "Qui-Gon Jinn",
+      "Count Dooku"
+    ],
+    "options_en": [
+      "Mace Windu",
+      "Yoda",
+      "Qui-Gon Jinn",
+      "Count Dooku"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yoda, Dagobah sisteminde Luke Skywalker'a Güç'ün yollarını öğretir.",
+    "explanation_en": "Yoda teaches Luke Skywalker the ways of the Force in the Dagobah system.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q03",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Darth Vader, Bulut Şehri'ndeki düelloda Luke Skywalker'a hangi büyük sırrı açıklar?",
+    "question_en": "What major secret does Darth Vader reveal to Luke Skywalker during their duel on Cloud City?",
+    "options_tr": [
+      "Leia'nın bir Sith olduğunu",
+      "Han Solo'nun bir İmparatorluk ajanı olduğunu",
+      "Luke'un babası olduğunu",
+      "Obi-Wan'ın hala yaşadığını"
+    ],
+    "options_en": [
+      "That Leia is a Sith",
+      "That Han Solo is an Imperial spy",
+      "That he is Luke's father",
+      "That Obi-Wan is still alive"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Darth Vader, Luke'a 'Hayır, ben senin babanım' diyerek gerçeği açıklar.",
+    "explanation_en": "Darth Vader reveals the truth by telling Luke, 'No, I am your father.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q04",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Han Solo'nun Bulut Şehri'ni yöneten eski arkadaşı kimdir?",
+    "question_en": "Who is Han Solo's old friend who administers Cloud City?",
+    "options_tr": [
+      "Wedge Antilles",
+      "Biggs Darklighter",
+      "Greedo",
+      "Lando Calrissian"
+    ],
+    "options_en": [
+      "Wedge Antilles",
+      "Biggs Darklighter",
+      "Greedo",
+      "Lando Calrissian"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lando Calrissian, Bespin gezegenindeki Bulut Şehri'nin yöneticisidir.",
+    "explanation_en": "Lando Calrissian is the Baron Administrator of Cloud City on Bespin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q05",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Han Solo, Bulut Şehri'nde dondurulmadan hemen önce Prenses Leia'nın 'Seni seviyorum' sözüne nasıl yanıt verir?",
+    "question_en": "How does Han Solo reply to Princess Leia saying 'I love you' just before he is frozen on Cloud City?",
+    "options_tr": [
+      "Biliyorum",
+      "Ben de seni seviyorum",
+      "Geri döneceğim",
+      "Güç seninle olsun"
+    ],
+    "options_en": [
+      "I know",
+      "I love you too",
+      "I'll be back",
+      "May the Force be with you"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Han Solo, ikonik 'Biliyorum' ('I know') yanıtını verir.",
+    "explanation_en": "Han Solo responds with the iconic line, 'I know.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q06",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Han Solo, Bulut Şehri'nde hangi maddenin içinde dondurulur?",
+    "question_en": "In what substance is Han Solo frozen on Cloud City?",
+    "options_tr": [
+      "Sıvı nitrojen",
+      "Karbonit",
+      "Kyber kristali",
+      "Bacta sıvısı"
+    ],
+    "options_en": [
+      "Liquid nitrogen",
+      "Carbonite",
+      "Kyber crystal",
+      "Bacta fluid"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Darth Vader, Luke için kullanmadan önce karbonit dondurma odasını Han Solo üzerinde test eder.",
+    "explanation_en": "Darth Vader tests the carbon-freezing chamber on Han Solo before intending to use it on Luke.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q07",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dört bacaklı devasa İmparatorluk yürüyüşçüsü hangi savaşta kullanılır?",
+    "question_en": "In which battle is the massive four-legged Imperial walker shown in the image deployed?",
+    "options_tr": [
+      "Yavin Savaşı",
+      "Endor Savaşı",
+      "Hoth Savaşı",
+      "Naboo Savaşı"
+    ],
+    "options_en": [
+      "Battle of Yavin",
+      "Battle of Endor",
+      "Battle of Hoth",
+      "Battle of Naboo"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "AT-AT yürüyüşçüleri, Hoth Savaşı'nda İsyancıların kalkan jeneratörünü yok etmek için kullanılır.",
+    "explanation_en": "AT-AT walkers are deployed during the Battle of Hoth to destroy the Rebel shield generator.",
+    "imageAsset": "assets/images/questions/movie_015_q07.png",
+    "visualPrompt_en": "A giant armored four-legged sci-fi mechanical walker marching across a vast snowy ice plain with red laser bolts in the distance, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q08",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yeşil zırhlı ödül avcısı, dondurulmuş Han Solo'yu kime götürmek üzere teslim alır?",
+    "question_en": "To whom does the green-armored bounty hunter shown in the image deliver the frozen Han Solo?",
+    "options_tr": [
+      "İmparator Palpatine",
+      "Grand Moff Tarkin",
+      "Watto",
+      "Jabba the Hutt"
+    ],
+    "options_en": [
+      "Emperor Palpatine",
+      "Grand Moff Tarkin",
+      "Watto",
+      "Jabba the Hutt"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Boba Fett, karbonit içindeki Han Solo'yu ödülünü almak için Jabba the Hutt'a götürür.",
+    "explanation_en": "Boba Fett takes the carbonite-frozen Han Solo to Jabba the Hutt to collect his bounty.",
+    "imageAsset": "assets/images/questions/movie_015_q08.png",
+    "visualPrompt_en": "A weathered green armored sci-fi bounty hunter wearing a T-visor helmet and jetpack standing in a metallic corridor, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q09",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır ve mekanik nefes sesi hangi karanlık karakterle özdeşleşmiştir?",
+    "question_en": "Which dark character is famously associated with this heavy mechanical breathing sound?",
+    "options_tr": [
+      "Darth Vader",
+      "General Grievous",
+      "Boba Fett",
+      "C-3PO"
+    ],
+    "options_en": [
+      "Darth Vader",
+      "General Grievous",
+      "Boba Fett",
+      "C-3PO"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mekanik solunum sesi, Darth Vader'ın yaşam destek zırhının en bilinen özelliğidir.",
+    "explanation_en": "The mechanical breathing sound is the signature feature of Darth Vader's life-support armor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_015_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio sound effect of slow, deep, rhythmic mechanical respirator breathing in a resonant helmet, 3 seconds."
+  },
+  {
+    "id": "movie_015_q10",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu görkemli ve tehditkar askeri marş ilk kez bu filmde duyulmuştur. Kimi temsil eder?",
+    "question_en": "This grand, menacing military march debuted in this film. Who does it represent?",
+    "options_tr": [
+      "İsyancı Birliği",
+      "Galaktik İmparatorluk ve Darth Vader",
+      "Ewok kabilesi",
+      "Jedi Konseyi"
+    ],
+    "options_en": [
+      "The Rebel Alliance",
+      "The Galactic Empire and Darth Vader",
+      "The Ewok tribe",
+      "The Jedi Council"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "John Williams'ın bestelediği 'The Imperial March' (Darth Vader'ın Teması) ilk kez bu filmde yer almıştır.",
+    "explanation_en": "John Williams's 'The Imperial March' (Darth Vader's Theme) was introduced in this film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_015_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free original orchestral brass and snare drum military march motif evoking a menacing galactic empire, 4 seconds."
+  },
+  {
+    "id": "movie_015_q11",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Luke Skywalker, Hoth'ta kar fırtınasında hangi vahşi yaratığın saldırısına uğrar?",
+    "question_en": "Which fierce creature attacks Luke Skywalker in the snow on Hoth?",
+    "options_tr": [
+      "Rancor",
+      "Sarlacc",
+      "Wampa",
+      "Bantha"
+    ],
+    "options_en": [
+      "Rancor",
+      "Sarlacc",
+      "Wampa",
+      "Bantha"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Luke, beyaz kürklü bir kar canavarı olan Wampa tarafından yakalanıp mağarasına götürülür.",
+    "explanation_en": "Luke is captured by a white-furred snow creature called a Wampa and dragged to its ice cave.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q12",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Han Solo, Hoth'ta donmak üzere olan Luke Skywalker'ı sıcak tutmak için ne yapar?",
+    "question_en": "What does Han Solo do to keep a freezing Luke Skywalker warm on Hoth?",
+    "options_tr": [
+      "Bir mağarada ateş yakar",
+      "Onu Millennium Falcon'a taşır",
+      "Kendi ceketini ona sarar",
+      "Ölü bir Tauntaun'un karnını yarıp onu içine koyar"
+    ],
+    "options_en": [
+      "Builds a fire in a cave",
+      "Carries him to the Millennium Falcon",
+      "Wraps him in his own coat",
+      "Slices open a dead Tauntaun and puts him inside"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Han, Luke'un ışın kılıcıyla ölen Tauntaun'un karnını yararak sığınağı kurana kadar Luke'u sıcak tutar.",
+    "explanation_en": "Han uses Luke's lightsaber to slice open his dead Tauntaun to keep Luke warm while setting up a shelter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q13",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yoda'nın yaşadığı bataklıklarla kaplı gezegenin adı nedir?",
+    "question_en": "What is the name of the swamp-covered planet where Yoda lives?",
+    "options_tr": [
+      "Dagobah",
+      "Bespin",
+      "Kamino",
+      "Kashyyyk"
+    ],
+    "options_en": [
+      "Dagobah",
+      "Bespin",
+      "Kamino",
+      "Kashyyyk"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Obi-Wan'ın Güç hayaleti, Luke'a Jedi eğitimi için Dagobah sistemine gitmesini söyler.",
+    "explanation_en": "Obi-Wan's Force ghost instructs Luke to travel to the Dagobah system to be trained by Yoda.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q14",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Millennium Falcon, İmparatorluk'tan kaçarken dev bir asteroidin mağarasına saklanır; ancak bu mağara aslında nedir?",
+    "question_en": "While fleeing the Empire, the Millennium Falcon hides in an asteroid cave that turns out to be what?",
+    "options_tr": [
+      "Terk edilmiş bir maden",
+      "Dev bir uzay sümüklüböceğinin midesi",
+      "Gizli bir İsyancı üssü",
+      "Ödül avcılarının tuzağı"
+    ],
+    "options_en": [
+      "An abandoned mine",
+      "The stomach of a giant space slug",
+      "A secret Rebel outpost",
+      "A bounty hunter's trap"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mürettebat, mağaranın aslında dev bir uzay sümüklüböceğinin (Exogorth) ağzı olduğunu fark edip son anda kaçar.",
+    "explanation_en": "The crew realizes the cave is actually the mouth of a giant space slug and barely escapes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q15",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Darth Vader ile yaptığı ışın kılıcı düellosunda Luke Skywalker hangi uzvunu kaybeder?",
+    "question_en": "Which body part does Luke Skywalker lose during his lightsaber duel with Darth Vader?",
+    "options_tr": [
+      "Sol kolunu",
+      "Sağ bacağını",
+      "Sağ elini",
+      "Sol elini"
+    ],
+    "options_en": [
+      "His left arm",
+      "His right leg",
+      "His right hand",
+      "His left hand"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Darth Vader, düellonun sonunda Luke'un sağ elini keser; filmin sonunda Luke'a sibernetik bir el takılır.",
+    "explanation_en": "Darth Vader severs Luke's right hand at the end of the duel; Luke receives a cybernetic replacement at the film's end.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q16",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bulut Şehri'nde vurularak parçalara ayrılan C-3PO'yu sırtında taşıyıp tamir etmeye çalışan kimdir?",
+    "question_en": "Who carries the dismantled pieces of C-3PO on his back and tries to reassemble him on Cloud City?",
+    "options_tr": [
+      "R2-D2",
+      "Han Solo",
+      "Lando Calrissian",
+      "Chewbacca"
+    ],
+    "options_en": [
+      "R2-D2",
+      "Han Solo",
+      "Lando Calrissian",
+      "Chewbacca"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Chewbacca, C-3PO'nun parçalarını toplar, sırtında taşır ve onları ters taksa da birleştirir.",
+    "explanation_en": "Chewbacca rescues C-3PO's pieces, carries them in a net on his back, and reassembles him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q17",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Luke Skywalker, Dagobah'taki karanlık mağarada karşılaştığı Vader vizyonunun maskesi patladığında kimin yüzünü görür?",
+    "question_en": "Whose face does Luke Skywalker see inside the exploded helmet of the Vader vision in the Dagobah cave?",
+    "options_tr": [
+      "Kendi yüzünü",
+      "Obi-Wan Kenobi'nin yüzünü",
+      "Yoda'nın yüzünü",
+      "Han Solo'nun yüzünü"
+    ],
+    "options_en": [
+      "His own face",
+      "Obi-Wan Kenobi's face",
+      "Yoda's face",
+      "Han Solo's face"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Luke, Karanlık Taraf'a düşme tehlikesini simgeleyen bu vizyonda maskenin içinde kendi yüzünü görür.",
+    "explanation_en": "Luke sees his own face inside the mask, symbolizing the danger of falling to the Dark Side.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q18",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bulutların üzerinde süzülen şehir hangi gaz devi gezegende yer alır?",
+    "question_en": "On which gas giant planet is the floating city shown in the image located?",
+    "options_tr": [
+      "Coruscant",
+      "Bespin",
+      "Alderaan",
+      "Yavin"
+    ],
+    "options_en": [
+      "Coruscant",
+      "Bespin",
+      "Alderaan",
+      "Yavin"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bulut Şehri (Cloud City), gaz devi gezegen Bespin'in atmosferinde yer alan bir Tibanna gazı madenidir.",
+    "explanation_en": "Cloud City is a Tibanna gas mining colony floating in the atmosphere of the gas giant Bespin.",
+    "imageAsset": "assets/images/questions/movie_015_q18.png",
+    "visualPrompt_en": "A sleek white saucer-shaped futuristic city floating high among orange and pink sunset clouds in the sky of a gas giant, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q19",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bataklığa gömülen X-Wing savaş uçağını Güç kullanarak sudan kim çıkarır?",
+    "question_en": "Who uses the Force to lift the sunken X-Wing starfighter shown in the image out of the swamp?",
+    "options_tr": [
+      "Luke Skywalker",
+      "Obi-Wan Kenobi",
+      "Yoda",
+      "R2-D2"
+    ],
+    "options_en": [
+      "Luke Skywalker",
+      "Obi-Wan Kenobi",
+      "Yoda",
+      "R2-D2"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Luke bunu imkansız sanıp vazgeçtiğinde Yoda, Güç'ün büyüklüğünü göstermek için X-Wing'i bataklıktan çıkarır.",
+    "explanation_en": "When Luke gives up believing it is impossible, Yoda lifts the X-Wing from the swamp to demonstrate the power of the Force.",
+    "imageAsset": "assets/images/questions/movie_015_q19.png",
+    "visualPrompt_en": "A futuristic starfighter slowly levitating out of a misty green swamp surrounded by gnarled trees and glowing vines, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q20",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki İsyancı pilotları, Hoth Savaşı'nda AT-AT yürüyüşçülerini devirmek için hangi taktiği kullanır?",
+    "question_en": "What tactic do the Rebel pilots shown in the image use to bring down AT-AT walkers during the Battle of Hoth?",
+    "options_tr": [
+      "Proton torpidolarıyla kokpite ateş ederler",
+      "Gemi gövdeleriyle çarparlar",
+      "Buzul çığı oluştururlar",
+      "Zıpkın ve çekme halatıyla bacaklarını bağlarlar"
+    ],
+    "options_en": [
+      "Firing proton torpedoes at the cockpit",
+      "Ramming them with their ships",
+      "Triggering a glacial avalanche",
+      "Wrapping harpoons and tow cables around their legs"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Snowspeeder pilotları, AT-AT'lerin kalın zırhı lazerlere dayandığı için çekme halatlarıyla bacaklarını dolayarak onları devirir.",
+    "explanation_en": "Because AT-AT armor is too strong for blasters, Snowspeeder pilots wrap tow cables around their legs to trip them.",
+    "imageAsset": "assets/images/questions/movie_015_q20.png",
+    "visualPrompt_en": "A small white angular snowspeeder flying low over icy terrain, firing a tow cable to wrap around the legs of a towering mechanical walker, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q21",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ünlü bilgece söz ('Yap ya da yapma. Denemek yoktur.') hangi karakter tarafından söylenir?",
+    "question_en": "Which character delivers the famous wisdom ('Do. Or do not. There is no try.')?",
+    "options_tr": [
+      "Yoda",
+      "Obi-Wan Kenobi",
+      "Darth Vader",
+      "Lando Calrissian"
+    ],
+    "options_en": [
+      "Yoda",
+      "Obi-Wan Kenobi",
+      "Darth Vader",
+      "Lando Calrissian"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yoda, Luke'a X-Wing'i bataklıktan çıkarmaya çalışırken bu ikonik dersi verir.",
+    "explanation_en": "Yoda gives Luke this iconic lesson when Luke says he will try to lift his X-Wing from the swamp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_015_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio voiceover in a raspy, ancient, wise creature voice saying a short philosophical phrase about commitment rather than merely trying, 4 seconds."
+  },
+  {
+    "id": "movie_015_q22",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu elektronik sinyaller ve cızırtılı tarama sesleri, Hoth'ta İsyancı üssünü keşfeden hangi İmparatorluk aracına aittir?",
+    "question_en": "These electronic signals and static scanning noises belong to which Imperial device that discovers the Rebel base on Hoth?",
+    "options_tr": [
+      "TIE Fighter",
+      "İmparatorluk Keşif Droidi (Probe Droid)",
+      "AT-ST",
+      "Yıldız Destroyeri"
+    ],
+    "options_en": [
+      "TIE Fighter",
+      "Imperial Probe Droid",
+      "AT-ST",
+      "Star Destroyer"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İmparatorluk Keşif Droidi (Viper Probe Droid), Hoth'taki kalkan jeneratörünü tespit edip sinyal gönderir.",
+    "explanation_en": "An Imperial Probe Droid locates the Rebel shield generator on Hoth and transmits the signal to the fleet.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_015_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio sci-fi sound effect of eerie robotic radio transmission beeps, static bursts, and mechanical scanning whirs, 3 seconds."
+  },
+  {
+    "id": "movie_015_q23",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin yönetmenliğini George Lucas yerine kim üstlenmiştir?",
+    "question_en": "Who directed the film instead of George Lucas?",
+    "options_tr": [
+      "Richard Marquand",
+      "Steven Spielberg",
+      "Irvin Kershner",
+      "Ron Howard"
+    ],
+    "options_en": [
+      "Richard Marquand",
+      "Steven Spielberg",
+      "Irvin Kershner",
+      "Ron Howard"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Irvin Kershner, George Lucas'ın eski üniversite hocası olarak filmin yönetmenliğini yapmıştır.",
+    "explanation_en": "Irvin Kershner, George Lucas's former film school professor, directed the movie.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q24",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Darth Vader'ın devasa Süper Yıldız Destroyeri amiral gemisinin adı nedir?",
+    "question_en": "What is the name of Darth Vader's massive Super Star Destroyer flagship?",
+    "options_tr": [
+      "Devastator",
+      "Avenger",
+      "Tantive IV",
+      "Executor"
+    ],
+    "options_en": [
+      "Devastator",
+      "Avenger",
+      "Tantive IV",
+      "Executor"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Darth Vader'ın komuta ettiği Süper Yıldız Destroyeri'nin adı Executor'dur.",
+    "explanation_en": "Darth Vader's Super Star Destroyer flagship is named the Executor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q25",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Boba Fett'in uzay gemisinin adı nedir?",
+    "question_en": "What is the name of Boba Fett's starship?",
+    "options_tr": [
+      "Slave I",
+      "Razor Crest",
+      "Outrider",
+      "Ghost"
+    ],
+    "options_en": [
+      "Slave I",
+      "Razor Crest",
+      "Outrider",
+      "Ghost"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Boba Fett, Millennium Falcon'ı takip etmek ve Han Solo'yu taşımak için Slave I adlı gemisini kullanır.",
+    "explanation_en": "Boba Fett flies Slave I to track the Millennium Falcon and transport Han Solo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q26",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Hoth'taki İsyancı üssüne yapılan saldırıda İmparatorluk kara kuvvetlerini hangi general komuta eder?",
+    "question_en": "Which Imperial general commands the ground assault on the Rebel base on Hoth?",
+    "options_tr": [
+      "General Tagge",
+      "General Veers",
+      "General Madine",
+      "General Dodonna"
+    ],
+    "options_en": [
+      "General Tagge",
+      "General Veers",
+      "General Madine",
+      "General Dodonna"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "General Maximilian Veers, AT-AT yürüyüşçülerine liderlik ederek İsyancı kalkan jeneratörünü yok eder.",
+    "explanation_en": "General Maximilian Veers leads the AT-AT assault that destroys the Rebel shield generator.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q27",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Darth Vader, Hoth'a fazla yaklaştığı için Amiral Ozzel'i infaz ettikten sonra yerine kimi amiral yapar?",
+    "question_en": "After executing Admiral Ozzel for coming out of lightspeed too close to Hoth, whom does Darth Vader promote to Admiral?",
+    "options_tr": [
+      "Kaptan Needa",
+      "Amiral Motti",
+      "Kaptan Piett",
+      "Amiral Ackbar"
+    ],
+    "options_en": [
+      "Captain Needa",
+      "Admiral Motti",
+      "Captain Piett",
+      "Admiral Ackbar"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vader, Kaptan Firmus Piett'i doğrudan Amiral rütbesine terfi ettirir.",
+    "explanation_en": "Vader immediately promotes Captain Firmus Piett to the rank of Admiral.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q28",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yoda'nın kuklasını hem canlandıran hem de karakteri seslendiren sanatçı kimdir?",
+    "question_en": "Who both performed the puppetry for Yoda and provided his voice?",
+    "options_tr": [
+      "Jim Henson",
+      "Anthony Daniels",
+      "Kenny Baker",
+      "Frank Oz"
+    ],
+    "options_en": [
+      "Jim Henson",
+      "Anthony Daniels",
+      "Kenny Baker",
+      "Frank Oz"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ünlü kuklacı ve yönetmen Frank Oz, Yoda'ya hem sesiyle hem de kukla performansıyla hayat vermiştir.",
+    "explanation_en": "Renowned puppeteer and filmmaker Frank Oz brought Yoda to life with both his voice and puppetry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q29",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki Hoth buz gezegeni sahneleri gerçekte hangi ülkede çekilmiştir?",
+    "question_en": "In which country were the Hoth ice planet exterior scenes shown in the image actually filmed?",
+    "options_tr": [
+      "Norveç",
+      "İzlanda",
+      "Kanada",
+      "İsviçre"
+    ],
+    "options_en": [
+      "Norway",
+      "Iceland",
+      "Canada",
+      "Switzerland"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hoth dış çekimleri, Norveç'in Finse kasabasındaki Hardangerjøkulen buzulunda zorlu kış koşullarında yapılmıştır.",
+    "explanation_en": "The Hoth exterior scenes were filmed on the Hardangerjøkulen glacier near Finse, Norway.",
+    "imageAsset": "assets/images/questions/movie_015_q29.png",
+    "visualPrompt_en": "A vast frozen glacial valley with snow trenches and a lone Rebel scout looking through macrobinoculars during a blizzard, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q30",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sibernetik başlık takan sessiz yardımcı, Bulut Şehri'nde Lando Calrissian'ın sağ koludur. Adı nedir?",
+    "question_en": "The silent cyborg aide wearing the headgear shown in the image is Lando Calrissian's right-hand man on Cloud City. What is his name?",
+    "options_tr": [
+      "Dengar",
+      "Lobot",
+      "Bossk",
+      "Zuckuss"
+    ],
+    "options_en": [
+      "Dengar",
+      "Lobot",
+      "Bossk",
+      "Zuckuss"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lobot, kafasındaki sibernetik implant sayesinde Bulut Şehri'nin ana bilgisayarıyla doğrudan iletişim kurar.",
+    "explanation_en": "Lobot communicates directly with Cloud City's central computer via his cybernetic implant.",
+    "imageAsset": "assets/images/questions/movie_015_q30.png",
+    "visualPrompt_en": "A bald calm sci-fi administrator aide wearing a sleek silver wrap-around cybernetic headset in a bright white futuristic hallway, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q31",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "C-3PO, asteroit alanına girerken başarı ihtimalini söylediğinde Han Solo ona ne der?",
+    "question_en": "When C-3PO calculates the odds of surviving the asteroid field, what does Han Solo tell him?",
+    "options_tr": [
+      "Bana güven altın teneke",
+      "Kemerini bağla",
+      "Bana asla ihtimalleri söyleme",
+      "Motorları hemen kapat"
+    ],
+    "options_en": [
+      "Trust me, goldenrod",
+      "Buckle up",
+      "Never tell me the odds",
+      "Shut down the engines now"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "C-3PO ihtimalin 3.720'ye 1 olduğunu söylediğinde Han Solo, 'Bana asla ihtimalleri söyleme!' diye karşılık verir.",
+    "explanation_en": "When C-3PO states the odds are 3,720 to 1, Han Solo replies, 'Never tell me the odds!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_015_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voiceover of a confident, roguish pilot dismissing statistical probabilities over cockpit engine hum, 3 seconds."
+  },
+  {
+    "id": "movie_015_q32",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu romantik ve duygusal orkestra teması filmdeki hangi iki karakterin ilişkisini simgeler?",
+    "question_en": "This romantic, sweeping orchestral theme represents the relationship between which two characters in the film?",
+    "options_tr": [
+      "Luke ve Leia",
+      "Anakin ve Padme",
+      "Lando ve Leia",
+      "Han Solo ve Prenses Leia"
+    ],
+    "options_en": [
+      "Luke and Leia",
+      "Anakin and Padme",
+      "Lando and Leia",
+      "Han Solo and Princess Leia"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John Williams'ın 'Han Solo and the Princess' teması, ikilinin film boyunca gelişen aşkını temsil eder.",
+    "explanation_en": "John Williams's 'Han Solo and the Princess' theme represents the blossoming romance between Han and Leia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_015_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free original sweeping romantic orchestral strings and French horn love theme with classic space-opera warmth, 4 seconds."
+  },
+  {
+    "id": "movie_015_q33",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Filmin senaryosunu Leigh Brackett ile birlikte yazan ünlü senarist kimdir?",
+    "question_en": "Who co-wrote the screenplay for the film alongside Leigh Brackett?",
+    "options_tr": [
+      "Lawrence Kasdan",
+      "William Goldman",
+      "Robert Towne",
+      "Mario Puzo"
+    ],
+    "options_en": [
+      "Lawrence Kasdan",
+      "William Goldman",
+      "Robert Towne",
+      "Mario Puzo"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Leigh Brackett ilk taslağı yazdıktan kısa süre sonra vefat edince, Lawrence Kasdan senaryoyu tamamlamıştır.",
+    "explanation_en": "After Leigh Brackett passed away shortly after completing the first draft, Lawrence Kasdan wrote the final screenplay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q34",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Hoth Savaşı'nda Luke Skywalker'ın Snowspeeder'ındaki nişancısı olan ve savaşta hayatını kaybeden pilotun adı nedir?",
+    "question_en": "What is the name of Luke Skywalker's gunner in his Snowspeeder who is killed during the Battle of Hoth?",
+    "options_tr": [
+      "Wes Janson",
+      "Dak Ralter",
+      "Hobbie Klivian",
+      "Zev Senesca"
+    ],
+    "options_en": [
+      "Wes Janson",
+      "Dak Ralter",
+      "Hobbie Klivian",
+      "Zev Senesca"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dak Ralter, Luke'un Snowspeeder'ında arka nişancı olarak görev yaparken AT-AT ateşi sonucu hayatını kaybeder.",
+    "explanation_en": "Dak Ralter serves as Luke's tail gunner in his Snowspeeder and is killed by AT-AT fire.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q35",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "C-3PO'nun hesaplamasına göre bir asteroit alanından başarıyla geçme olasılığı kaçta kaçtır?",
+    "question_en": "According to C-3PO's calculation, what are the exact odds of successfully navigating an asteroid field?",
+    "options_tr": [
+      "1.000'de 1",
+      "2.540'ta 1",
+      "3.720'de 1",
+      "7.250'de 1"
+    ],
+    "options_en": [
+      "1,000 to 1",
+      "2,540 to 1",
+      "3,720 to 1",
+      "7,250 to 1"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "C-3PO, bir asteroit alanından başarıyla geçme ihtimalinin yaklaşık 3.720'ye 1 olduğunu söyler.",
+    "explanation_en": "C-3PO states that the possibility of successfully navigating an asteroid field is approximately 3,720 to 1.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q36",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Millennium Falcon'ı gözden kaybettiği için Darth Vader'dan bizzat özür dileyen ve boğularak öldürülen Yıldız Destroyeri kaptanı kimdir?",
+    "question_en": "Which Star Destroyer captain personally apologizes to Darth Vader for losing the Millennium Falcon and is Force-choked to death?",
+    "options_tr": [
+      "Kaptan Lennox",
+      "Kaptan Piett",
+      "Amiral Ozzel",
+      "Kaptan Needa"
+    ],
+    "options_en": [
+      "Captain Lennox",
+      "Captain Piett",
+      "Admiral Ozzel",
+      "Captain Needa"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Avenger gemisinin komutanı Kaptan Lorth Needa, Vader'ın 'Özür kabul edildi, Kaptan Needa' sözüyle öldürülür.",
+    "explanation_en": "Captain Lorth Needa of the Avenger is killed by Vader, who dryly remarks, 'Apology accepted, Captain Needa.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q37",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Çekimler sırasında 'Ben senin babanım' sırrını korumak için David Prowse'a sette hangi sahte replik okutulmuştur?",
+    "question_en": "To keep the 'I am your father' twist secret during filming, what fake line was David Prowse given to speak on set?",
+    "options_tr": [
+      "Obi-Wan babanı öldürdü",
+      "İmparator senin baban",
+      "Ben senin kardeşinim",
+      "Anneni ben kurtardım"
+    ],
+    "options_en": [
+      "Obi-Wan killed your father",
+      "The Emperor is your father",
+      "I am your brother",
+      "I saved your mother"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sırrın sızmasını önlemek için senaryoda 'Obi-Wan babanı öldürdü' yazıyordu; gerçek replik sonradan James Earl Jones tarafından seslendirildi.",
+    "explanation_en": "To prevent leaks, the set script read 'Obi-Wan killed your father,' and James Earl Jones later dubbed the real line.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q38",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki turuncu buharla kaplı odada çalışan domuz yüzlü küçük işçilerin türü nedir?",
+    "question_en": "What is the species of the small, porcine-faced workers operating the orange-lit chamber shown in the image?",
+    "options_tr": [
+      "Jawa",
+      "Ugnaught",
+      "Gamorrean",
+      "Sullustan"
+    ],
+    "options_en": [
+      "Jawa",
+      "Ugnaught",
+      "Gamorrean",
+      "Sullustan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ugnaught'lar, Bulut Şehri'ndeki karbonit dondurma odasında ve eritme tesislerinde çalışan teknisyenlerdir.",
+    "explanation_en": "Ugnaughts are the technicians who operate Cloud City's carbon-freezing chamber and smelting facilities.",
+    "imageAsset": "assets/images/questions/movie_015_q38.png",
+    "visualPrompt_en": "Small stocky sci-fi technicians with pig-like faces and white hair working at glowing orange steam-filled industrial controls inside a circular chamber, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_015_q39",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu tanıdık tiz sesli mekanik cıvıltılar ve öksürük benzeri gıcırtılar, Millennium Falcon'ın film boyunca sürekli arızalanan hangi parçasına aittir?",
+    "question_en": "These sputtering, whining mechanical sounds belong to which constantly malfunctioning component of the Millennium Falcon throughout the film?",
+    "options_tr": [
+      "Lazer taretleri",
+      "İniş takımları",
+      "Hiper sürücü (Hyperdrive)",
+      "Kalkan jeneratörü"
+    ],
+    "options_en": [
+      "Laser turrets",
+      "Landing gear",
+      "Hyperdrive",
+      "Shield generator"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Millennium Falcon'ın hiper sürücüsü film boyunca defalarca arızalanır ve ancak filmin sonunda R2-D2 tarafından yeniden devreye alınır.",
+    "explanation_en": "The Millennium Falcon's hyperdrive repeatedly fails throughout the film until R2-D2 finally reactivates it at the end.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_015_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio sci-fi sound effect of a spaceship engine trying to ignite, sputtering, and powering down with a descending whine, 3 seconds."
+  },
+  {
+    "id": "movie_015_q40",
+    "showId": "movie_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Yoda'nın Luke ayrılırken Obi-Wan'a söylediği 'Hayır, bir tane daha var' repliği, sonraki filmde kimin kastedildiği ortaya çıkacaktır?",
+    "question_en": "When Yoda tells Obi-Wan 'No, there is another' as Luke departs, who is later revealed to be the 'other' hope?",
+    "options_tr": [
+      "Han Solo",
+      "Lando Calrissian",
+      "Wedge Antilles",
+      "Prenses Leia"
+    ],
+    "options_en": [
+      "Han Solo",
+      "Lando Calrissian",
+      "Wedge Antilles",
+      "Princess Leia"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yoda'nın bahsettiği diğer umut, Luke'un ikiz kardeşi olan ve Güç'e duyarlı Prenses Leia'dır.",
+    "explanation_en": "The other hope Yoda refers to is Princess Leia, Luke's Force-sensitive twin sister.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_015_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voiceover in a quiet, solemn, ancient creature voice whispering that there is another hope, 3 seconds."
+  }
+]

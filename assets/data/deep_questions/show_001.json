@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_001_q01",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Walter White, hikâyenin başında hangi lise dersini vermektedir?",
+    "question_en": "Which high school subject does Walter White teach at the start of the series?",
+    "options_tr": [
+      "Kimya",
+      "Fizik",
+      "Biyoloji",
+      "Tarih"
+    ],
+    "options_en": [
+      "Chemistry",
+      "Physics",
+      "Biology",
+      "History"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Walter White, Albuquerque'deki J.P. Wynne Lisesi'nde kimya öğretmenidir.",
+    "explanation_en": "Walter White teaches high school chemistry at J.P. Wynne High School in Albuquerque.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q02",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Walter White'ın yeraltı dünyasında kullandığı takma ad nedir?",
+    "question_en": "What alias does Walter White adopt in the criminal underworld?",
+    "options_tr": [
+      "Einstein",
+      "Heisenberg",
+      "Bohr",
+      "Schrödinger"
+    ],
+    "options_en": [
+      "Einstein",
+      "Heisenberg",
+      "Bohr",
+      "Schrödinger"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Walter, belirsizlik ilkesiyle tanınan fizikçi Werner Heisenberg'in soyadını seçer.",
+    "explanation_en": "Walter chooses the surname of physicist Werner Heisenberg.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q03",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Walter White'ın eski öğrencisi ve ortağı olan karakterin adı nedir?",
+    "question_en": "Who is Walter White's former student and partner in crime?",
+    "options_tr": [
+      "Badger",
+      "Todd Alquist",
+      "Jesse Pinkman",
+      "Skinny Pete"
+    ],
+    "options_en": [
+      "Badger",
+      "Todd Alquist",
+      "Jesse Pinkman",
+      "Skinny Pete"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jesse Pinkman, Walter'ın lisedeki eski öğrencisi ve ilk ortağıdır.",
+    "explanation_en": "Jesse Pinkman is Walter's former high school student and primary partner.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q04",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Walter'ın bacanağı Hank Schrader hangi kurumda çalışmaktadır?",
+    "question_en": "Which agency does Walter's brother-in-law Hank Schrader work for?",
+    "options_tr": [
+      "IRS",
+      "FBI",
+      "CIA",
+      "DEA"
+    ],
+    "options_en": [
+      "IRS",
+      "FBI",
+      "CIA",
+      "DEA"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hank Schrader, Narkotikle Mücadele Dairesi'nde (DEA) görevli bir ajandır.",
+    "explanation_en": "Hank Schrader is an agent with the Drug Enforcement Administration (DEA).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q05",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Gustavo Fring'in paravan olarak işlettiği ünlü fast-food zincirinin adı nedir?",
+    "question_en": "What is the name of Gustavo Fring's famous fast-food chicken chain?",
+    "options_tr": [
+      "Los Pollos Hermanos",
+      "El Camino Grill",
+      "Albuquerque Fried",
+      "Casa Pollo"
+    ],
+    "options_en": [
+      "Los Pollos Hermanos",
+      "El Camino Grill",
+      "Albuquerque Fried",
+      "Casa Pollo"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Los Pollos Hermanos ('Tavuk Kardeşler'), Gus Fring'in kusursuz görünen işletmesidir.",
+    "explanation_en": "Los Pollos Hermanos ('The Chicken Brothers') is Gus Fring's immaculate restaurant front.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q06",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Walter ve Jesse'nin renkli ve kurnaz avukatının adı nedir?",
+    "question_en": "What is the name of Walter and Jesse's flamboyant criminal lawyer?",
+    "options_tr": [
+      "Howard Hamlin",
+      "Saul Goodman",
+      "Chuck McGill",
+      "Bill Oakley"
+    ],
+    "options_en": [
+      "Howard Hamlin",
+      "Saul Goodman",
+      "Chuck McGill",
+      "Bill Oakley"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Saul Goodman ('It's all good, man!'), ikilinin hukuki işlerini ve kara para aklamasını yönetir.",
+    "explanation_en": "Saul Goodman handles the duo's legal troubles and money laundering.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q07",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah fötr şapka ve koyu güneş gözlüğü hangi karakterin karanlık kimliğini simgeler?",
+    "question_en": "Which character's alter ego is symbolized by this black porkpie hat and dark sunglasses?",
+    "options_tr": [
+      "Hank Schrader",
+      "Saul Goodman",
+      "Heisenberg (Walter White)",
+      "Mike Ehrmantraut"
+    ],
+    "options_en": [
+      "Hank Schrader",
+      "Saul Goodman",
+      "Heisenberg (Walter White)",
+      "Mike Ehrmantraut"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Siyah porkpie şapka ve gözlük, Walter'ın Heisenberg kimliğine büründüğü anların simgesidir.",
+    "explanation_en": "The black porkpie hat and sunglasses mark Walter's transformation into Heisenberg.",
+    "imageAsset": "assets/images/questions/show_001_q07.png",
+    "visualPrompt_en": "Black porkpie felt hat and dark rectangular sunglasses resting on desert sand, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q08",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sarı koruyucu tulum ve gaz maskesi hangi iki ortağın çalışma ekipmanıdır?",
+    "question_en": "Which duo uses this yellow hazmat suit and respirator mask during their operations?",
+    "options_tr": [
+      "Gus ve Mike",
+      "Hank ve Gomez",
+      "Saul ve Huell",
+      "Walter ve Jesse"
+    ],
+    "options_en": [
+      "Gus and Mike",
+      "Hank and Gomez",
+      "Saul and Huell",
+      "Walter and Jesse"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sarı kimyasal tulum ve gaz maskesi Walter ile Jesse'nin laboratuvar güvenlik kıyafetidir.",
+    "explanation_en": "Yellow hazmat suits and respirators are Walter and Jesse's iconic lab gear.",
+    "imageAsset": "assets/images/questions/show_001_q08.png",
+    "visualPrompt_en": "Bright yellow chemical hazmat suit folded beside a dual-filter respirator mask, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q09",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu tekrarlanan metalik masa zili 'ding-ding-ding' sesi hangi karaktere aittir?",
+    "question_en": "Which character communicates using this repetitive metallic desk bell 'ding-ding-ding'?",
+    "options_tr": [
+      "Hector Salamanca",
+      "Tuco Salamanca",
+      "Gustavo Fring",
+      "Mike Ehrmantraut"
+    ],
+    "options_en": [
+      "Hector Salamanca",
+      "Tuco Salamanca",
+      "Gustavo Fring",
+      "Mike Ehrmantraut"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Konuşamayan Hector Salamanca, tekerlekli sandalyesindeki pirinç zille iletişim kurar.",
+    "explanation_en": "Unable to speak, Hector Salamanca communicates via the brass bell on his wheelchair.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_001_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s sharp metallic hotel service bell ringing three times."
+  },
+  {
+    "id": "show_001_q10",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu çöl rüzgârı eşliğindeki slide-gitar akoru hangi şehrin atmosferini yansıtır?",
+    "question_en": "This desert-wind slide-guitar chord evokes the atmosphere of which city?",
+    "options_tr": [
+      "Los Angeles",
+      "Albuquerque",
+      "Miami",
+      "Chicago"
+    ],
+    "options_en": [
+      "Los Angeles",
+      "Albuquerque",
+      "Miami",
+      "Chicago"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizi boyunca New Mexico'daki Albuquerque çölü, slide-gitar tınılarıyla özdeşleşmiştir.",
+    "explanation_en": "Albuquerque's New Mexico desert is sonically defined by dusty slide-guitar chords.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_001_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s dusty acoustic slide-guitar chord with subtle desert wind."
+  },
+  {
+    "id": "show_001_q11",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Walter White'ın eşi Skyler White'ın hamile olduğu kız bebeklerine verdikleri ad nedir?",
+    "question_en": "What name do Walter and Skyler White give to their baby daughter?",
+    "options_tr": [
+      "Jane",
+      "Marie",
+      "Holly",
+      "Andrea"
+    ],
+    "options_en": [
+      "Jane",
+      "Marie",
+      "Holly",
+      "Andrea"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Walter ve Skyler'ın kızlarının adı Holly White'tır.",
+    "explanation_en": "Walter and Skyler name their daughter Holly White.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q12",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Walter'ın oğlu Walter Jr., okulda ve arkadaşları arasında hangi takma adı kullanmayı tercih eder?",
+    "question_en": "What nickname does Walter Jr. prefer to go by among friends and at school?",
+    "options_tr": [
+      "Drew",
+      "Walt",
+      "Junior",
+      "Flynn"
+    ],
+    "options_en": [
+      "Drew",
+      "Walt",
+      "Junior",
+      "Flynn"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Walter Jr., babasına tepki ve bağımsızlık arayışıyla kendisine 'Flynn' denmesini ister.",
+    "explanation_en": "Walter Jr. adopts the name 'Flynn' as he distances himself from his father.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q13",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Walter ve Jesse'nin ilk sezonda çöl ortasında mobil laboratuvar olarak kullandığı araç nedir?",
+    "question_en": "What vehicle do Walter and Jesse use as a mobile lab in the desert in Season 1?",
+    "options_tr": [
+      "Eski bir karavan (RV)",
+      "Kırmızı bir kamyonet",
+      "Okul otobüsü",
+      "Beyaz bir minibüs"
+    ],
+    "options_en": [
+      "An old Fleetwood Bounder RV",
+      "A red pickup truck",
+      "A school bus",
+      "A white cargo van"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jesse'nin aldığı 1986 model Fleetwood Bounder karavan ilk sezonların ana mekânıdır.",
+    "explanation_en": "Jesse's 1986 Fleetwood Bounder RV serves as their mobile desert lab.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q14",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Skyler'ın kız kardeşi Marie Schrader'in neredeyse tüm ev eşyalarında ve kıyafetlerinde takıntılı olduğu renk hangisidir?",
+    "question_en": "Which color is Marie Schrader famously obsessed with in her clothes and home decor?",
+    "options_tr": [
+      "Sarı",
+      "Mor",
+      "Yeşil",
+      "Kırmızı"
+    ],
+    "options_en": [
+      "Yellow",
+      "Purple",
+      "Green",
+      "Red"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Marie Schrader'in gardırobu ve ev dekorasyonu neredeyse tamamen mor tonlarındadır.",
+    "explanation_en": "Marie Schrader's wardrobe and home decor are famously dominated by shades of purple.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q15",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hank Schrader, iyileşme sürecinde evde hangi koleksiyon hobisine takıntılı şekilde sarılır?",
+    "question_en": "Which collecting hobby does Hank Schrader obsessively take up during his recovery?",
+    "options_tr": [
+      "Antika saatler",
+      "Pul koleksiyonu",
+      "Mineral (taş) koleksiyonu",
+      "Model uçaklar"
+    ],
+    "options_en": [
+      "Antique watches",
+      "Stamp collecting",
+      "Mineral collecting",
+      "Model airplanes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hank, Marie'nin 'taş' demesine her seferinde 'Onlar mineral, Marie!' diye karşılık verir.",
+    "explanation_en": "Hank insists to Marie: 'Jesus Christ, Marie, they're minerals!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q16",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Walter ve Skyler, para aklamak için sonunda hangi işletmeyi satın alır?",
+    "question_en": "Which local business do Walter and Skyler eventually buy to launder their money?",
+    "options_tr": [
+      "Bowling Salonu",
+      "Lazer Tag Salonu",
+      "Güzellik Merkezi",
+      "A1A Oto Yıkama"
+    ],
+    "options_en": [
+      "Bowling Alley",
+      "Laser Tag Arena",
+      "Nail Salon",
+      "A1A Car Wash"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Skyler'ın ısrarıyla Walter'ın daha önce çalıştığı A1A Oto Yıkama satın alınır.",
+    "explanation_en": "At Skyler's insistence, they purchase the A1A Car Wash where Walt once worked.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q17",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gustavo Fring'in gizli süper laboratuvarı hangi tesisin altında inşa edilmiştir?",
+    "question_en": "Underneath which facility is Gustavo Fring's secret superlab built?",
+    "options_tr": [
+      "Endüstriyel bir çamaşırhane",
+      "Bir tavuk çiftliği",
+      "Bir depo garajı",
+      "Bir otopark"
+    ],
+    "options_en": [
+      "An industrial laundromat",
+      "A chicken farm",
+      "A storage warehouse",
+      "A parking garage"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lavanderia Brillante adlı endüstriyel çamaşırhanenin altında dev yeraltı laboratuvarı vardır.",
+    "explanation_en": "The superlab is hidden beneath the Lavanderia Brillante industrial laundry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q18",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki pembe pelüş oyuncak ayı hangi büyük kazanın ardından Walter'ın havuzuna düşmüştür?",
+    "question_en": "After which major disaster does this charred pink teddy bear land in Walter's pool?",
+    "options_tr": [
+      "Oto yıkama yangını",
+      "Wayfarer 515 uçak kazası",
+      "Çöl patlaması",
+      "Tren kazası"
+    ],
+    "options_en": [
+      "Car wash fire",
+      "The Wayfarer 515 plane crash",
+      "Desert explosion",
+      "Train derailment"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "2. sezon finalindeki Wayfarer 515 uçak çarpışmasından düşen pembe ayı sezon boyu ipucu olarak gösterilir.",
+    "explanation_en": "The charred pink bear falls into Walt's pool after the Wayfarer 515 mid-air collision.",
+    "imageAsset": "assets/images/questions/show_001_q18.png",
+    "visualPrompt_en": "Slightly scorched pink plush teddy bear with one missing eye floating in bright blue pool water, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q19",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki çatıya fırlatılmış dilimsiz bütün pizza sahnesinde pizzayı çatıya atan karakter kimdir?",
+    "question_en": "Who throws this unsliced whole pizza onto the garage roof in frustration?",
+    "options_tr": [
+      "Hank Schrader",
+      "Jesse Pinkman",
+      "Walter White",
+      "Saul Goodman"
+    ],
+    "options_en": [
+      "Hank Schrader",
+      "Jesse Pinkman",
+      "Walter White",
+      "Saul Goodman"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Skyler eve almayınca öfkelenen Walter, elindeki bütün pizzayı tek hamlede garaj çatısına fırlatır.",
+    "explanation_en": "Furious after Skyler turns him away, Walter hurls the whole pizza onto the roof in one take.",
+    "imageAsset": "assets/images/questions/show_001_q19.png",
+    "visualPrompt_en": "Whole unsliced pepperoni pizza resting on terracotta roof shingles under sunny sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q20",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki mavi kristal numunesiyle özdeşleşen kimyasal saflık oranı yaklaşık yüzde kaçtır?",
+    "question_en": "What approximate purity percentage is associated with Walter's signature blue product?",
+    "options_tr": [
+      "%65,0",
+      "%74,0",
+      "%82,5",
+      "%99,1"
+    ],
+    "options_en": [
+      "65.0%",
+      "74.0%",
+      "82.5%",
+      "99.1%"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gale Boetticher'in laboratuvar analizinde Walter'ın ürünü %99,1 saflıkla rakipsiz çıkar.",
+    "explanation_en": "Gale Boetticher's lab test confirms Walter's product hits an unmatched 99.1% purity.",
+    "imageAsset": "assets/images/questions/show_001_q20.png",
+    "visualPrompt_en": "Translucent pale blue geometric mineral crystals in a glass laboratory petri dish, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q21",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Kapıyı çalan benim!' tonundaki kararlı kapı vurma sesi hangi karakterin ünlü tiradına aittir?",
+    "question_en": "This assertive knocking sound echoes which character's famous 'I am the one who knocks' speech?",
+    "options_tr": [
+      "Walter White",
+      "Hank Schrader",
+      "Mike Ehrmantraut",
+      "Tuco Salamanca"
+    ],
+    "options_en": [
+      "Walter White",
+      "Hank Schrader",
+      "Mike Ehrmantraut",
+      "Tuco Salamanca"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Walter, Skyler'a tehlikede olmadığını, tehlikenin bizzat kendisi olduğunu bu replikle söyler.",
+    "explanation_en": "Walter delivers his chilling 'I am the one who knocks' speech to Skyler in Season 4.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_001_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s heavy deliberate wooden door knocks in a quiet room."
+  },
+  {
+    "id": "show_001_q22",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu yüksek sesli 'Yo!' ve kaykay/sokak ritmi hangi karakterin çevresini ve konuşma tarzını yansıtır?",
+    "question_en": "This energetic street-slang 'Yo!' vibe reflects which character's speech style?",
+    "options_tr": [
+      "Gustavo Fring",
+      "Jesse Pinkman",
+      "Gale Boetticher",
+      "Walter White"
+    ],
+    "options_en": [
+      "Gustavo Fring",
+      "Jesse Pinkman",
+      "Gale Boetticher",
+      "Walter White"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jesse Pinkman, arkadaşları Badger ve Skinny Pete ile sık sık 'Yo!' vurgulu sokak dili kullanır.",
+    "explanation_en": "Jesse Pinkman and his friends Badger and Skinny Pete frequently speak with energetic 'Yo!' slang.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_001_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s upbeat young male studio voice saying 'Yo, science!'."
+  },
+  {
+    "id": "show_001_q23",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Walter'ın üniversite yıllarında birlikte kurup sonradan düşük bir bedelle hisselerini sattığı şirketin adı nedir?",
+    "question_en": "What is the name of the company Walter co-founded and later sold his share of for a small sum?",
+    "options_tr": [
+      "Beneke Fabricators",
+      "Madrigal Electromotive",
+      "Gray Matter Technologies",
+      "Mesa Verde"
+    ],
+    "options_en": [
+      "Beneke Fabricators",
+      "Madrigal Electromotive",
+      "Gray Matter Technologies",
+      "Mesa Verde"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Walter, Elliott ve Gretchen Schwartz ile kurduğu Gray Matter'daki payını 5.000 dolara satmıştır.",
+    "explanation_en": "Walter sold his share in Gray Matter Technologies to Elliott and Gretchen for $5,000.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q24",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Hank Schrader'in Walter White'ın Heisenberg olduğunu anladığı kitap kimin eseridir?",
+    "question_en": "Whose poetry book leads Hank Schrader to realize Walter White is Heisenberg?",
+    "options_tr": [
+      "Emily Dickinson",
+      "Robert Frost",
+      "Edgar Allan Poe",
+      "Walt Whitman"
+    ],
+    "options_en": [
+      "Emily Dickinson",
+      "Robert Frost",
+      "Edgar Allan Poe",
+      "Walt Whitman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gale'in hediye ettiği Walt Whitman'ın 'Leaves of Grass' kitabındaki 'W.W.' notu Hank'in gerçeği çözmesini sağlar.",
+    "explanation_en": "Gale's inscription in Walt Whitman's 'Leaves of Grass' tips Hank off to the 'W.W.' initials.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q25",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gus Fring'in güvendiği eski polis ve güvenlik şefi Mike Ehrmantraut'un tüm parasını biriktirdiği kişi kimdir?",
+    "question_en": "For whom is former cop Mike Ehrmantraut secretly saving all of his money?",
+    "options_tr": [
+      "Torunu Kaylee",
+      "Kardeşi",
+      "Eski ortağı",
+      "Komşusu"
+    ],
+    "options_en": [
+      "His granddaughter Kaylee",
+      "His brother",
+      "His former partner",
+      "His neighbor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mike, tüm riskli işleri torunu Kaylee'nin geleceğini güvence altına almak için yapar.",
+    "explanation_en": "Mike takes on dangerous work solely to secure his granddaughter Kaylee's future.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q26",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tamamı neredeyse tek mekânda geçen ve Walter'ın laboratuvardaki bir böceğin peşine düştüğü ünlü 3. sezon bölümünün adı nedir?",
+    "question_en": "What is the title of the famous Season 3 bottle episode where Walter obsesses over a single insect in the lab?",
+    "options_tr": [
+      "Ozymandias",
+      "Fly",
+      "Peekaboo",
+      "Crawl Space"
+    ],
+    "options_en": [
+      "Ozymandias",
+      "Fly",
+      "Peekaboo",
+      "Crawl Space"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Fly' bölümü, Walter'ın suçluluk ve kontrol takıntısını bir sinek üzerinden işler.",
+    "explanation_en": "'Fly' uses Walter's obsession with a single lab fly to explore his guilt and need for control.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q27",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Jesse'nin 2. sezonda tanıştığı ve komşusu olan dövme sanatçısı kız arkadaşının adı nedir?",
+    "question_en": "What is the name of Jesse's tattoo-artist girlfriend and neighbor in Season 2?",
+    "options_tr": [
+      "Lydia Rodarte-Quayle",
+      "Andrea Cantillo",
+      "Jane Margolis",
+      "Wendy"
+    ],
+    "options_en": [
+      "Lydia Rodarte-Quayle",
+      "Andrea Cantillo",
+      "Jane Margolis",
+      "Wendy"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jane Margolis, Jesse'nin dubleks evinin yöneticisi ve 2. sezondaki büyük aşkıdır.",
+    "explanation_en": "Jane Margolis is Jesse's landlord, neighbor, and girlfriend in Season 2.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q28",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. sezonda Walter'ın ekibinin yük treninden çaldığı kritik kimyasal madde hangisidir?",
+    "question_en": "Which critical chemical does Walter's crew steal from a moving freight train in Season 5?",
+    "options_tr": [
+      "Amonyak",
+      "Sülfürik asit",
+      "Aseton",
+      "Metilamin"
+    ],
+    "options_en": [
+      "Ammonia",
+      "Sulfuric acid",
+      "Acetone",
+      "Methylamine"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Dead Freight' bölümünde tren durdurularak 1.000 galon metilamin çalınır ve yerine su basılır.",
+    "explanation_en": "In 'Dead Freight', the crew siphons 1,000 gallons of methylamine and replaces it with water.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q29",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'LWYRUP' plakalı beyaz sedan otomobil hangi karaktere aittir?",
+    "question_en": "Which character drives this white sedan with the vanity license plate 'LWYRUP'?",
+    "options_tr": [
+      "Saul Goodman",
+      "Gustavo Fring",
+      "Walter White",
+      "Hank Schrader"
+    ],
+    "options_en": [
+      "Saul Goodman",
+      "Gustavo Fring",
+      "Walter White",
+      "Hank Schrader"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Saul Goodman'ın beyaz Cadillac DeVille aracının plakası 'LWYRUP'tır.",
+    "explanation_en": "Saul Goodman drives a white Cadillac DeVille with the 'LWYRUP' plate.",
+    "imageAsset": "assets/images/questions/show_001_q29.png",
+    "visualPrompt_en": "Classic white American luxury sedan parked in front of a strip mall under bright sun, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q30",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki mavi-beyaz porselen çay fincanı ve yapay tatlandırıcı paketi hangi karakterin ritüelidir?",
+    "question_en": "This porcelain teacup and sweetener packet ritual belongs to which character?",
+    "options_tr": [
+      "Skyler White",
+      "Lydia Rodarte-Quayle",
+      "Marie Schrader",
+      "Gretchen Schwartz"
+    ],
+    "options_en": [
+      "Skyler White",
+      "Lydia Rodarte-Quayle",
+      "Marie Schrader",
+      "Gretchen Schwartz"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lydia, her kafede papatya çayına soya sütü ve Stevia tatlandırıcı eklemesiyle bilinir.",
+    "explanation_en": "Lydia is known for always ordering chamomile tea with soy milk and Stevia.",
+    "imageAsset": "assets/images/questions/show_001_q30.png",
+    "visualPrompt_en": "White porcelain teacup with chamomile tea beside a small green sweetener packet on a cafe table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q31",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kafa karıştırıcı laboratuvar sineği vızıltısı hangi ikonik bölümü doğrudan hatırlatır?",
+    "question_en": "This persistent buzzing fly sound directly recalls which iconic episode?",
+    "options_tr": [
+      "Box Cutter",
+      "Granite State",
+      "Fly",
+      "Half Measures"
+    ],
+    "options_en": [
+      "Box Cutter",
+      "Granite State",
+      "Fly",
+      "Half Measures"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Walter, kontaminasyon korkusuyla bütün bir bölümü tek bir sineği yakalamaya ayırır.",
+    "explanation_en": "Walter spends an entire episode trying to catch one contaminant fly in the superlab.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_001_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s close-up housefly buzzing in a quiet echoey room."
+  },
+  {
+    "id": "show_001_q32",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu yük treni kornası ve ray tıkırtısı 5. sezondaki hangi büyük soygun bölümünün işaretidir?",
+    "question_en": "This freight train horn and rail clatter signals which Season 5 heist episode?",
+    "options_tr": [
+      "Hazard Pay",
+      "Felina",
+      "Gliding Over All",
+      "Dead Freight"
+    ],
+    "options_en": [
+      "Hazard Pay",
+      "Felina",
+      "Gliding Over All",
+      "Dead Freight"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Dead Freight' bölümünde ekip çöl ortasında bir yük trenini saniyelerle yarışarak soyar.",
+    "explanation_en": "In 'Dead Freight', the crew executes a split-second train heist in the desert.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_001_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s freight train horn and rhythmic steel tracks SFX."
+  },
+  {
+    "id": "show_001_q33",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin final bölümü 'Felina'nın adı, üç kimyasal elementin sembollerinin birleşimi olarak yorumlanır; bu elementler hangileridir?",
+    "question_en": "The series finale title 'Felina' is famously read as three chemical symbols; which elements are they?",
+    "options_tr": [
+      "Demir (Fe), Lityum (Li), Sodyum (Na)",
+      "Flor (F), Lityum (Li), Azot (N)",
+      "Demir (Fe), Kurşun (Pb), Sodyum (Na)",
+      "Fosfor (P), Lityum (Li), Neon (Ne)"
+    ],
+    "options_en": [
+      "Iron (Fe), Lithium (Li), Sodium (Na)",
+      "Fluorine (F), Lithium (Li), Nitrogen (N)",
+      "Iron (Fe), Lead (Pb), Sodium (Na)",
+      "Phosphorus (P), Lithium (Li), Neon (Ne)"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Fe (Kan), Li (Meth) ve Na (Gözyaşı) üçlemesi, aynı zamanda Marty Robbins'in 'El Paso' şarkısındaki Feleena'ya gönderme yapar.",
+    "explanation_en": "Fe (Blood), Li (Meth), and Na (Tears) also form an anagram of Finale and nod to Feleena from 'El Paso'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q34",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "5. sezonun efsane bölümü 'Ozymandias' adını hangi İngiliz şairin sonesinden alır?",
+    "question_en": "The acclaimed Season 5 episode 'Ozymandias' takes its title from a sonnet by which English poet?",
+    "options_tr": [
+      "William Wordsworth",
+      "Percy Bysshe Shelley",
+      "Lord Byron",
+      "John Keats"
+    ],
+    "options_en": [
+      "William Wordsworth",
+      "Percy Bysshe Shelley",
+      "Lord Byron",
+      "John Keats"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Percy Bysshe Shelley'nin imparatorlukların çöküşünü anlatan 'Ozymandias' şiiri Walter'ın düşüşünü simgeler.",
+    "explanation_en": "Percy Bysshe Shelley's sonnet about the collapse of empires mirrors Walter's downfall.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q35",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Walter'ın 4. sezonda Brock'u zehirlemek için kullandığı zehirli bitki hangisidir?",
+    "question_en": "Which poisonous plant does Walter use to poison Brock in Season 4?",
+    "options_tr": [
+      "Baldız otu",
+      "Risin fasulyesi",
+      "İnci Çiçeği (Lily of the Valley)",
+      "Zakkum"
+    ],
+    "options_en": [
+      "Hemlock",
+      "Castor bean (Ricin)",
+      "Lily of the Valley",
+      "Oleander"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "4. sezon finalinde Walter'ın arka bahçesindeki 'Lily of the Valley' saksısı gerçeği ortaya çıkarır.",
+    "explanation_en": "The final shot of Season 4 reveals a potted Lily of the Valley in Walter's backyard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q36",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Walter'ı yeni bir kimlikle New Hampshire'daki kulübeye saklayan 'elektrik süpürgesi tamircisi' karakterin adı nedir?",
+    "question_en": "What is the name of the 'vacuum repairman' who relocates Walter to New Hampshire?",
+    "options_tr": [
+      "Bogdan Wolynetz",
+      "Gale Boetticher",
+      "Ted Beneke",
+      "Ed Galbraith"
+    ],
+    "options_en": [
+      "Bogdan Wolynetz",
+      "Gale Boetticher",
+      "Ted Beneke",
+      "Ed Galbraith"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Robert Forster'ın canlandırdığı Ed Galbraith, 'Hoover Max Extract Pressure Pro Model 60' parolasıyla insanları yok eder.",
+    "explanation_en": "Played by Robert Forster, Ed Galbraith runs the disappearance service behind a vacuum shop.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q37",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin yaratıcısı ve baş yapımcısı kimdir?",
+    "question_en": "Who is the creator and showrunner of the series?",
+    "options_tr": [
+      "Vince Gilligan",
+      "David Chase",
+      "Matthew Weiner",
+      "Damon Lindelof"
+    ],
+    "options_en": [
+      "Vince Gilligan",
+      "David Chase",
+      "Matthew Weiner",
+      "Damon Lindelof"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Vince Gilligan, 'Mr. Chips'ten Scarface'e dönüşüm' fikriyle diziyi yaratmıştır.",
+    "explanation_en": "Vince Gilligan created the series around transforming 'Mr. Chips into Scarface.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q38",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük beyaz çan çiçekli saksı bitkisi 4. sezon finalinde hangi büyük sırrı açığa çıkarır?",
+    "question_en": "This small white bell-shaped potted flower reveals which shocking twist at the end of Season 4?",
+    "options_tr": [
+      "Gus'ın yaşadığını",
+      "Brock'u Walter'ın zehirlediğini",
+      "Jesse'nin kaçtığını",
+      "Hank'in istifa ettiğini"
+    ],
+    "options_en": [
+      "That Gus survived",
+      "That Walter poisoned Brock",
+      "That Jesse fled",
+      "That Hank resigned"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Walter'ın bahçesindeki Lily of the Valley bitkisi, Brock'u risinle değil bu bitkiyle bizzat zehirlediğini kanıtlar.",
+    "explanation_en": "The Lily of the Valley in Walt's yard proves he orchestrated Brock's poisoning himself.",
+    "imageAsset": "assets/images/questions/show_001_q38.png",
+    "visualPrompt_en": "Small potted green plant with delicate drooping white bell-shaped flowers on a sunny patio, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_001_q39",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu mekanik bagaj açılma ve dönen düzenek sesi, final bölümü 'Felina'daki hangi planı başlatır?",
+    "question_en": "This mechanical trunk-pop and oscillating mechanism sound triggers which plan in the finale 'Felina'?",
+    "options_tr": [
+      "Karavanın çalıştırılmasını",
+      "Laboratuvar havalandırmasını",
+      "Walter'ın araba bagajındaki uzaktan kumandalı düzeneği",
+      "Oto yıkama makinesini"
+    ],
+    "options_en": [
+      "Starting the RV",
+      "The superlab ventilation",
+      "Walter's remote-controlled trunk rig",
+      "The car wash rollers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Walter, anahtarlığa bastığında araba bagajındaki otomatik düzenek Jack'in çetesini etkisiz hâle getirir.",
+    "explanation_en": "With a press of his key fob, Walter activates the oscillating trunk rig against Jack's gang.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_001_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s car key-fob beep followed by a mechanical trunk latch opening."
+  },
+  {
+    "id": "show_001_q40",
+    "showId": "show_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1970'ler esintili duygusal rock gitar kapanış tınısı, final sahnesinde Walter'ın hangi mekânda vedasını simgeler?",
+    "question_en": "This bittersweet 1970s-style rock guitar outro symbolizes Walter's final farewell in which location?",
+    "options_tr": [
+      "Los Pollos Hermanos'ta",
+      "Kendi evinin bahçesinde",
+      "A1A Oto Yıkama'da",
+      "Bir kimya laboratuvarında"
+    ],
+    "options_en": [
+      "At Los Pollos Hermanos",
+      "In his backyard",
+      "At A1A Car Wash",
+      "Inside a chemistry lab"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Walter, en çok sevdiği yer olan kimya ekipmanlarının arasında huzurla veda eder.",
+    "explanation_en": "Walter bids farewell surrounded by the shiny stainless-steel lab equipment he loved most.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_001_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s bittersweet classic-rock electric guitar outro chord progression."
+  }
+]

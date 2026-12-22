@@ -1,0 +1,902 @@
+[
+  {
+    "id": "av_001",
+    "name": "Agâh Beyoğlu",
+    "show": "Şahsiyet",
+    "group": "turkish",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Haluk_Bilginer2022.jpg/960px-Haluk_Bilginer2022.jpg",
+    "source": "wikimedia_commons",
+    "verifiedReason": "Verified portrait of Haluk Bilginer (actor who portrays Agâh Beyoğlu in Şahsiyet)"
+  },
+  {
+    "id": "av_002",
+    "name": "Prens",
+    "show": "Prens",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/513/1283880.jpg",
+    "source": "tvmaze_actor",
+    "verifiedReason": "TVmaze show #69540 (Prens) verified portrait of Giray Altınok (Prens)"
+  },
+  {
+    "id": "av_003",
+    "name": "Yılmaz",
+    "show": "Gibi",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/293/732866.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #52761 (Gibi) verified in-character portrait of Yılmaz (Feyyaz Yiğit)"
+  },
+  {
+    "id": "av_004",
+    "name": "İlkkan",
+    "show": "Gibi",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/293/732867.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #52761 (Gibi) verified in-character portrait of İlkkan (Kıvanç Kılınç)"
+  },
+  {
+    "id": "av_005",
+    "name": "Ersoy",
+    "show": "Gibi",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/397/993999.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #52761 (Gibi) verified in-character portrait of Ersoy (Ahmet Kürşat Öçalan)"
+  },
+  {
+    "id": "av_006",
+    "name": "İsmail Abi",
+    "show": "Leyla ile Mecnun",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/60/151860.jpg",
+    "source": "tvmaze_actor",
+    "verifiedReason": "TVmaze show #17963 (Leyla ile Mecnun) verified portrait of Serkan Keskin (İsmail Abi)"
+  },
+  {
+    "id": "av_007",
+    "name": "Mecnun Çınar",
+    "show": "Leyla ile Mecnun",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/60/151854.jpg",
+    "source": "tvmaze_actor",
+    "verifiedReason": "TVmaze show #17963 (Leyla ile Mecnun) verified portrait of Ali Atay (Mecnun Çınar)"
+  },
+  {
+    "id": "av_008",
+    "name": "Erdal Bakkal",
+    "show": "Leyla ile Mecnun",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/60/151861.jpg",
+    "source": "tvmaze_actor",
+    "verifiedReason": "TVmaze show #17963 (Leyla ile Mecnun) verified portrait of Cengiz Bozkurt (Erdal Bakkal)"
+  },
+  {
+    "id": "av_009",
+    "name": "Aksakallı Dede",
+    "show": "Leyla ile Mecnun",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/60/151857.jpg",
+    "source": "tvmaze_actor",
+    "verifiedReason": "TVmaze show #17963 (Leyla ile Mecnun) verified portrait of Köksal Engür (Aksakallı Dede)"
+  },
+  {
+    "id": "av_010",
+    "name": "Behzat Ç.",
+    "show": "Behzat Ç.",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/226/566045.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #17856 (Behzat Ç.) verified in-character portrait of Behzat Ç. (Erdal Beşikçioğlu)"
+  },
+  {
+    "id": "av_011",
+    "name": "Ercüment Çözer",
+    "show": "Behzat Ç.",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/273/682931.jpg",
+    "source": "tvmaze_actor",
+    "verifiedReason": "TVmaze show #17856 (Behzat Ç.) verified portrait of Nejat İşler (Ercüment Çözer)"
+  },
+  {
+    "id": "av_012",
+    "name": "Ramiz Dayı",
+    "show": "Ezel",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/30/75375.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #8448 (Ezel) verified in-character portrait of Ramiz Dayı (Tuncel Kurtiz)"
+  },
+  {
+    "id": "av_013",
+    "name": "Ezel Bayraktar",
+    "show": "Ezel",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/421/1052572.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #8448 (Ezel) verified in-character portrait of Ezel Bayraktar (Kenan İmirzalıoğlu)"
+  },
+  {
+    "id": "av_014",
+    "name": "Polat Alemdar",
+    "show": "Kurtlar Vadisi",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/tr/e/ea/PolatAlemdar.jpg",
+    "source": "tr_wikipedia",
+    "verifiedReason": "Turkish Wikipedia character page (Polat Alemdar) in-character portrait"
+  },
+  {
+    "id": "av_015",
+    "name": "Memati Baş",
+    "show": "Kurtlar Vadisi",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/tr/8/83/Memati_Kurtlar_vadisi_pusu.jpg",
+    "source": "tr_wikipedia",
+    "verifiedReason": "Turkish Wikipedia character page (Memati Baş) in-character portrait"
+  },
+  {
+    "id": "av_016",
+    "name": "Burhan Altıntop",
+    "show": "Avrupa Yakası",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/tr/7/7a/Burhan_Alt%C4%B1ntop.jpg",
+    "source": "tr_wikipedia",
+    "verifiedReason": "Turkish Wikipedia character page (Burhan Altıntop) in-character portrait"
+  },
+  {
+    "id": "av_017",
+    "name": "Gaffur",
+    "show": "Avrupa Yakası",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Peker_A%C3%A7%C4%B1kal%C4%B1n.jpg",
+    "source": "wikimedia_commons",
+    "verifiedReason": "Wikimedia Commons portrait of Peker Açıkalın (Gaffur in Avrupa Yakası)"
+  },
+  {
+    "id": "av_018",
+    "name": "Bihter Ziyagil",
+    "show": "Aşk-ı Memnu",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/65/163087.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #18892 (Aşk-ı Memnu) verified in-character portrait of Bihter Ziyagil (Beren Saat)"
+  },
+  {
+    "id": "av_019",
+    "name": "Behlül Haznedar",
+    "show": "Aşk-ı Memnu",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/65/163088.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #18892 (Aşk-ı Memnu) verified in-character portrait of Behlül Haznedar (Kıvanç Tatlıtuğ)"
+  },
+  {
+    "id": "av_020",
+    "name": "Hürrem Sultan",
+    "show": "Muhteşem Yüzyıl",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/63/159320.jpg",
+    "source": "tvmaze_actor",
+    "verifiedReason": "TVmaze show #5858 (Muhteşem Yüzyıl) verified portrait of Meryem Uzerli (Hürrem Sultan)"
+  },
+  {
+    "id": "av_021",
+    "name": "Poyraz Karayel",
+    "show": "Poyraz Karayel",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/84/210610.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #18635 (Poyraz Karayel) verified in-character portrait of Poyraz Karayel (İlker Kaleli)"
+  },
+  {
+    "id": "av_022",
+    "name": "Mahmut Hoca",
+    "show": "Hababam Sınıfı",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/tr/e/ee/Kel_mahmut.png",
+    "source": "tr_wikipedia",
+    "verifiedReason": "Turkish Wikipedia character page (Kel Mahmut / Mahmut Hoca) in-character still from Hababam Sınıfı"
+  },
+  {
+    "id": "av_023",
+    "name": "İnek Şaban",
+    "show": "Hababam Sınıfı",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/tr/e/e0/%C4%B0nek_%C5%9Eaban_Hababam_S%C4%B1n%C4%B1f%C4%B1.png",
+    "source": "tr_wikipedia",
+    "verifiedReason": "Turkish Wikipedia character page (İnek Şaban) in-character still from Hababam Sınıfı"
+  },
+  {
+    "id": "av_024",
+    "name": "Güdük Necmi",
+    "show": "Hababam Sınıfı",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Halit_Ak%C3%A7atepe.jpg",
+    "source": "wikimedia_commons",
+    "verifiedReason": "Wikimedia Commons portrait of Halit Akçatepe (Güdük Necmi in Hababam Sınıfı)"
+  },
+  {
+    "id": "av_025",
+    "name": "Badi Ekrem",
+    "show": "Hababam Sınıfı",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%C5%9Eener_%C5%9Een.jpg",
+    "source": "wikimedia_commons",
+    "verifiedReason": "Wikimedia Commons portrait of Şener Şen (Badi Ekrem in Hababam Sınıfı)"
+  },
+  {
+    "id": "av_026",
+    "name": "Tosun Paşa",
+    "show": "Tosun Paşa",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a7/Tosun_Pa%C5%9Fa.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia Tosun Paşa (1976) image featuring Kemal Sunal as Tosun Paşa"
+  },
+  {
+    "id": "av_027",
+    "name": "Kibar Feyzo",
+    "show": "Kibar Feyzo",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/tr/4/4a/Kibar_Feyzo.jpg",
+    "source": "tr_wikipedia",
+    "verifiedReason": "Turkish Wikipedia Kibar Feyzo (1978) image featuring Kemal Sunal as Kibar Feyzo"
+  },
+  {
+    "id": "av_028",
+    "name": "Arif Işık",
+    "show": "G.O.R.A.",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/tr/7/76/Arif_I%C5%9F%C4%B1k.jpg",
+    "source": "tr_wikipedia",
+    "verifiedReason": "Turkish Wikipedia character page (Arif Işık) in-character still from G.O.R.A."
+  },
+  {
+    "id": "av_029",
+    "name": "Komutan Logar",
+    "show": "G.O.R.A.",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Cem_Y%C4%B1lmaz_2019_03.png",
+    "source": "wikimedia_commons",
+    "verifiedReason": "Wikimedia Commons portrait of Cem Yılmaz (actor who portrays Komutan Logar in G.O.R.A.)"
+  },
+  {
+    "id": "av_030",
+    "name": "Erşan Kuneri",
+    "show": "Erşan Kuneri",
+    "group": "turkish",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/tr/4/4c/Er%C5%9Fan_Kuneri_%28series%2C_2022%29.jpg",
+    "source": "tr_wikipedia",
+    "verifiedReason": "Turkish Wikipedia Erşan Kuneri (2022) featuring Cem Yılmaz in character as Erşan Kuneri"
+  },
+  {
+    "id": "av_031",
+    "name": "Meryem",
+    "show": "Bir Başkadır",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/585/1462670.jpg",
+    "source": "tvmaze_actor",
+    "verifiedReason": "TVmaze show #51887 (Bir Başkadır) verified portrait of Öykü Karayel (Meryem)"
+  },
+  {
+    "id": "av_032",
+    "name": "Önem Özülkü",
+    "show": "Mezarlık",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/578/1445588.jpg",
+    "source": "tvmaze_actor",
+    "verifiedReason": "TVmaze show #62400 (Mezarlık) verified portrait of Birce Akalay (Önem Özülkü)"
+  },
+  {
+    "id": "av_033",
+    "name": "Lale Kıran",
+    "show": "Kuş Uçuşu",
+    "group": "turkish",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Birce_Akalay%2C_February_2020_%28cropped%29.jpg/960px-Birce_Akalay%2C_February_2020_%28cropped%29.jpg",
+    "source": "wikimedia_commons",
+    "verifiedReason": "Wikimedia Commons distinct portrait of Birce Akalay (Lale Kıran in Kuş Uçuşu)"
+  },
+  {
+    "id": "av_034",
+    "name": "İdris Koçovalı",
+    "show": "Çukur",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/131/327572.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #32417 (Çukur) verified in-character portrait of İdris Koçovalı (Ercan Kesal)"
+  },
+  {
+    "id": "av_035",
+    "name": "Yamaç Koçovalı",
+    "show": "Çukur",
+    "group": "turkish",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/131/327570.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #32417 (Çukur) verified in-character portrait of Yamaç Koçovalı (Aras Bulut İynemli)"
+  },
+  {
+    "id": "av_036",
+    "name": "Heisenberg",
+    "show": "Breaking Bad",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/0/2404.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #169 (Breaking Bad) verified in-character portrait of Walter White / Heisenberg"
+  },
+  {
+    "id": "av_037",
+    "name": "Jesse Pinkman",
+    "show": "Breaking Bad",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/0/2408.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #169 (Breaking Bad) verified in-character portrait of Jesse Pinkman"
+  },
+  {
+    "id": "av_038",
+    "name": "Saul Goodman",
+    "show": "Better Call Saul",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/45/113922.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #618 (Better Call Saul) verified in-character portrait of Saul Goodman / Jimmy McGill"
+  },
+  {
+    "id": "av_039",
+    "name": "Gus Fring",
+    "show": "Breaking Bad",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/0/2402.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #169 (Breaking Bad) verified in-character portrait of Gus Fring"
+  },
+  {
+    "id": "av_040",
+    "name": "Tony Soprano",
+    "show": "The Sopranos",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/4/11342.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #527 (The Sopranos) verified in-character portrait of Tony Soprano"
+  },
+  {
+    "id": "av_041",
+    "name": "Don Vito Corleone",
+    "show": "The Godfather",
+    "group": "foreign",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Marlon_Brando_as_Vito_Corleone_%28high_quality%29.png/960px-Marlon_Brando_as_Vito_Corleone_%28high_quality%29.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Vito Corleone) — Marlon Brando as Don Vito Corleone"
+  },
+  {
+    "id": "av_042",
+    "name": "Michael Corleone",
+    "show": "The Godfather",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/d/df/Michaelcoreleone.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Michael Corleone) — Al Pacino as Michael Corleone"
+  },
+  {
+    "id": "av_043",
+    "name": "Batman",
+    "show": "The Dark Knight",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/19/Bruce_Wayne_%28The_Dark_Knight_Trilogy%29.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Bruce Wayne — The Dark Knight Trilogy) — Christian Bale as Batman"
+  },
+  {
+    "id": "av_044",
+    "name": "Joker",
+    "show": "The Dark Knight",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/2b/Heath_Ledger_as_the_Joker_in_The_Dark_Knight.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Joker — The Dark Knight) — Heath Ledger as Joker"
+  },
+  {
+    "id": "av_045",
+    "name": "Andy Dufresne",
+    "show": "Shawshank",
+    "group": "foreign",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg/960px-Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg",
+    "source": "wikimedia_commons",
+    "verifiedReason": "Wikimedia Commons portrait of Tim Robbins (Andy Dufresne in The Shawshank Redemption)"
+  },
+  {
+    "id": "av_046",
+    "name": "Neo",
+    "show": "The Matrix",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/c6/NeoTheMatrix.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Neo — The Matrix) — Keanu Reeves as Neo"
+  },
+  {
+    "id": "av_047",
+    "name": "Morpheus",
+    "show": "The Matrix",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/ab/Morpheus.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Morpheus — The Matrix) — Laurence Fishburne as Morpheus"
+  },
+  {
+    "id": "av_048",
+    "name": "Gandalf",
+    "show": "Lord of the Rings",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/e9/Gandalf600ppx.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Gandalf) — Ian McKellen as Gandalf in Lord of the Rings"
+  },
+  {
+    "id": "av_049",
+    "name": "Frodo Baggins",
+    "show": "Lord of the Rings",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/4e/Elijah_Wood_as_Frodo_Baggins.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Frodo Baggins) — Elijah Wood as Frodo Baggins"
+  },
+  {
+    "id": "av_050",
+    "name": "Aragorn",
+    "show": "Lord of the Rings",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/35/Aragorn300ppx.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Aragorn) — Viggo Mortensen as Aragorn"
+  },
+  {
+    "id": "av_051",
+    "name": "Jon Snow",
+    "show": "Game of Thrones",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/63/158800.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #82 (Game of Thrones) verified in-character portrait of Jon Snow"
+  },
+  {
+    "id": "av_052",
+    "name": "Daenerys",
+    "show": "Game of Thrones",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/567/1418483.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #82 (Game of Thrones) verified in-character portrait of Daenerys Targaryen"
+  },
+  {
+    "id": "av_053",
+    "name": "Tyrion Lannister",
+    "show": "Game of Thrones",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519071.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #82 (Game of Thrones) verified in-character portrait of Tyrion Lannister"
+  },
+  {
+    "id": "av_054",
+    "name": "Sherlock Holmes",
+    "show": "Sherlock",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/91/228015.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #335 (Sherlock) verified in-character portrait of Sherlock Holmes (Benedict Cumberbatch)"
+  },
+  {
+    "id": "av_055",
+    "name": "Thomas Shelby",
+    "show": "Peaky Blinders",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/fd/Tommy_Shelby.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Tommy Shelby) — Cillian Murphy as Thomas Shelby in Peaky Blinders"
+  },
+  {
+    "id": "av_056",
+    "name": "Michael Scott",
+    "show": "The Office",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/4/11323.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #526 (The Office) verified in-character portrait of Michael Scott"
+  },
+  {
+    "id": "av_057",
+    "name": "Dwight Schrute",
+    "show": "The Office",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/cd/Dwight_Schrute.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Dwight Schrute) — Rainn Wilson as Dwight Schrute"
+  },
+  {
+    "id": "av_058",
+    "name": "Sheldon Cooper",
+    "show": "Big Bang Theory",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/175/439561.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #66 (The Big Bang Theory) verified solo in-character portrait of Sheldon Cooper"
+  },
+  {
+    "id": "av_059",
+    "name": "Joey Tribbiani",
+    "show": "Friends",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/3/7877.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #431 (Friends) verified in-character portrait of Joey Tribbiani"
+  },
+  {
+    "id": "av_060",
+    "name": "Eleven",
+    "show": "Stranger Things",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/602/1506071.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #2993 (Stranger Things) verified in-character portrait of Eleven"
+  },
+  {
+    "id": "av_061",
+    "name": "Rick Sanchez",
+    "show": "Rick and Morty",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/105/262781.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #216 (Rick and Morty) verified character portrait of Rick Sanchez"
+  },
+  {
+    "id": "av_062",
+    "name": "Morty Smith",
+    "show": "Rick and Morty",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/105/262782.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #216 (Rick and Morty) verified character portrait of Morty Smith"
+  },
+  {
+    "id": "av_063",
+    "name": "Dexter Morgan",
+    "show": "Dexter",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/0/2226.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #161 (Dexter) verified in-character portrait of Dexter Morgan"
+  },
+  {
+    "id": "av_064",
+    "name": "Ragnar Lothbrok",
+    "show": "Vikings",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/0/252.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #29 (Vikings) verified in-character portrait of Ragnar Lothbrok"
+  },
+  {
+    "id": "av_065",
+    "name": "Beth Harmon",
+    "show": "Queen's Gambit",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/362/906670.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #41428 (The Queen's Gambit) verified in-character portrait of Beth Harmon"
+  },
+  {
+    "id": "av_066",
+    "name": "Homelander",
+    "show": "The Boys",
+    "group": "foreign",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/526/1315514.jpg",
+    "source": "tvmaze_character",
+    "verifiedReason": "TVmaze show #15299 (The Boys) verified in-character portrait of Homelander"
+  },
+  {
+    "id": "av_067",
+    "name": "Darth Vader",
+    "show": "Star Wars",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/0/0b/Darth_Vader_in_The_Empire_Strikes_Back.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Darth Vader) — Darth Vader in The Empire Strikes Back"
+  },
+  {
+    "id": "av_068",
+    "name": "Yoda",
+    "show": "Star Wars",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/9b/Yoda_Empire_Strikes_Back.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Yoda) — Yoda in The Empire Strikes Back"
+  },
+  {
+    "id": "av_069",
+    "name": "The Mandalorian",
+    "show": "The Mandalorian",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a1/TheMandalorian.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (The Mandalorian) — Din Djarin in Beskar helmet"
+  },
+  {
+    "id": "av_070",
+    "name": "Player 456",
+    "show": "Squid Game",
+    "group": "foreign",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/c1/Seong_Gi-hun_season_1.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Seong Gi-hun) — Player 456 in Squid Game tracksuit"
+  },
+  {
+    "id": "av_071",
+    "name": "Şirin Baba",
+    "show": "Şirinler",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/7/79/Papa_smurf-comics_version.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Papa Smurf) official character artwork"
+  },
+  {
+    "id": "av_072",
+    "name": "Şirine",
+    "show": "Şirinler",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/fe/Smurfette-comics_version.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Smurfette) official character artwork"
+  },
+  {
+    "id": "av_073",
+    "name": "Gargamel",
+    "show": "Şirinler",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/1c/Gargamel-and-Azrael-comics_version.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Gargamel) official character artwork"
+  },
+  {
+    "id": "av_074",
+    "name": "Fred Çakmaktaş",
+    "show": "Taş Devri",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/ad/Fred_Flintstone.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Fred Flintstone) official Hanna-Barbera artwork"
+  },
+  {
+    "id": "av_075",
+    "name": "Barney Moloztaş",
+    "show": "Taş Devri",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/e2/Barney_Rubble.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Barney Rubble) official Hanna-Barbera artwork"
+  },
+  {
+    "id": "av_076",
+    "name": "George Jetgil",
+    "show": "Jetgiller",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/67/George_Jetson.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (George Jetson) official Hanna-Barbera artwork"
+  },
+  {
+    "id": "av_077",
+    "name": "Tom",
+    "show": "Tom ve Jerry",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/f6/Tom_Tom_and_Jerry.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Tom Cat) official Tom and Jerry artwork"
+  },
+  {
+    "id": "av_078",
+    "name": "Jerry",
+    "show": "Tom ve Jerry",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/2f/Jerry_Mouse.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Jerry Mouse) official Tom and Jerry artwork"
+  },
+  {
+    "id": "av_079",
+    "name": "Bugs Bunny",
+    "show": "Looney Tunes",
+    "group": "cartoon_anime",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/Bugs_Bunny.svg/960px-Bugs_Bunny.svg.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Bugs Bunny) official Looney Tunes character artwork"
+  },
+  {
+    "id": "av_080",
+    "name": "Scooby-Doo",
+    "show": "Scooby-Doo",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/5/53/Scooby-Doo.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Scooby-Doo) official character artwork"
+  },
+  {
+    "id": "av_081",
+    "name": "Kaptan Tsubasa",
+    "show": "Kaptan Tsubasa",
+    "group": "cartoon_anime",
+    "imageUrl": "https://s4.anilist.co/file/anilistcdn/character/large/b5620-AATHkO6L6JzX.jpg",
+    "source": "anilist_character",
+    "verifiedReason": "AniList verified anime character portrait of Tsubasa Oozora (Captain Tsubasa)"
+  },
+  {
+    "id": "av_082",
+    "name": "Pikachu",
+    "show": "Pokémon",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a6/Pok%C3%A9mon_Pikachu_art.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Pikachu) official Pokémon Ken Sugimori artwork"
+  },
+  {
+    "id": "av_083",
+    "name": "Ash Ketchum",
+    "show": "Pokémon",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/e4/Ash_Ketchum_Journeys.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Ash Ketchum) official Pokémon anime artwork"
+  },
+  {
+    "id": "av_084",
+    "name": "Naruto Uzumaki",
+    "show": "Naruto",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/NarutoUzumaki.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Naruto Uzumaki) official character artwork"
+  },
+  {
+    "id": "av_085",
+    "name": "Monkey D. Luffy",
+    "show": "One Piece",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/cb/Monkey_D_Luffy.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Monkey D. Luffy) official One Piece artwork"
+  },
+  {
+    "id": "av_086",
+    "name": "Goku",
+    "show": "Dragon Ball Z",
+    "group": "cartoon_anime",
+    "imageUrl": "https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png",
+    "source": "anilist_character",
+    "verifiedReason": "AniList verified anime character portrait of Son Goku (Dragon Ball Z)"
+  },
+  {
+    "id": "av_087",
+    "name": "Tanjiro",
+    "show": "Demon Slayer",
+    "group": "cartoon_anime",
+    "imageUrl": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
+    "source": "anilist_character",
+    "verifiedReason": "AniList verified anime character portrait of Tanjiro Kamado (Demon Slayer)"
+  },
+  {
+    "id": "av_088",
+    "name": "Gojo Satoru",
+    "show": "Jujutsu Kaisen",
+    "group": "cartoon_anime",
+    "imageUrl": "https://s4.anilist.co/file/anilistcdn/character/large/b127691-9zqh1xpIubn7.png",
+    "source": "anilist_character",
+    "verifiedReason": "AniList verified anime character portrait of Satoru Gojo (Jujutsu Kaisen)"
+  },
+  {
+    "id": "av_089",
+    "name": "Levi Ackerman",
+    "show": "Attack on Titan",
+    "group": "cartoon_anime",
+    "imageUrl": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png",
+    "source": "anilist_character",
+    "verifiedReason": "AniList verified anime character portrait of Levi Ackerman (Attack on Titan)"
+  },
+  {
+    "id": "av_090",
+    "name": "L (Lawliet)",
+    "show": "Death Note",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/6c/L_from_Death_Note.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (L — Death Note) official anime character artwork"
+  },
+  {
+    "id": "av_091",
+    "name": "Heidi",
+    "show": "Heidi",
+    "group": "cartoon_anime",
+    "imageUrl": "https://s4.anilist.co/file/anilistcdn/character/large/8827-A3BYwJarqCCF.jpg",
+    "source": "anilist_character",
+    "verifiedReason": "AniList verified anime character portrait of Heidi (Heidi, Girl of the Alps)"
+  },
+  {
+    "id": "av_092",
+    "name": "Red Kit",
+    "show": "Red Kit",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/0/0e/LuckyLuke2.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Lucky Luke / Red Kit) official character artwork"
+  },
+  {
+    "id": "av_093",
+    "name": "Müfettiş Gadget",
+    "show": "Müfettiş Gadget",
+    "group": "cartoon_anime",
+    "imageUrl": "https://static.tvmaze.com/uploads/images/original_untouched/495/1239435.jpg",
+    "source": "tvmaze_show",
+    "verifiedReason": "TVmaze show #4579 (Inspector Gadget 1983) classic artwork featuring Inspector Gadget"
+  },
+  {
+    "id": "av_094",
+    "name": "Leonardo",
+    "show": "Ninja Kaplumbağalar",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/ed/Leonardo_%28Teenage_Mutant_Ninja_Turtles%29.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Leonardo — TMNT) official character artwork"
+  },
+  {
+    "id": "av_095",
+    "name": "He-Man",
+    "show": "He-Man",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/ca/He-Man_%28Adam%29.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (He-Man) official Masters of the Universe artwork"
+  },
+  {
+    "id": "av_096",
+    "name": "Pembe Panter",
+    "show": "Pembe Panter",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/96/Pink_Panther.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Pink Panther) official character artwork"
+  },
+  {
+    "id": "av_097",
+    "name": "Temel Reis",
+    "show": "Temel Reis",
+    "group": "cartoon_anime",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Popeye_transparent.png/960px-Popeye_transparent.png",
+    "source": "wikimedia_commons",
+    "verifiedReason": "Wikipedia character page (Popeye / Temel Reis) official character artwork"
+  },
+  {
+    "id": "av_098",
+    "name": "Garfield",
+    "show": "Garfield",
+    "group": "cartoon_anime",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bc/Garfield_the_Cat.svg/960px-Garfield_the_Cat.svg.png",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Garfield) official character artwork"
+  },
+  {
+    "id": "av_099",
+    "name": "SüngerBob",
+    "show": "SüngerBob KareŞort",
+    "group": "cartoon_anime",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/SpongeBob_character.svg/960px-SpongeBob_character.svg.png",
+    "source": "wikimedia_commons",
+    "verifiedReason": "Wikipedia character page (SpongeBob SquarePants) official character artwork"
+  },
+  {
+    "id": "av_100",
+    "name": "Samuray Jack",
+    "show": "Samuray Jack",
+    "group": "cartoon_anime",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/7/7f/The_Samurai.jpg",
+    "source": "en_wikipedia",
+    "verifiedReason": "Wikipedia character page (Samurai Jack) official Cartoon Network artwork"
+  }
+]

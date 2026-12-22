@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_016_q01",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Matrix (1999) filminin yönetmenleri ve senaristleri kimlerdir?",
+    "question_en": "Who wrote and directed The Matrix (1999)?",
+    "options_tr": [
+      "Russo Kardeşler",
+      "Wachowski Kardeşler (The Wachowskis)",
+      "Coen Kardeşler",
+      "Christopher ve Jonathan Nolan"
+    ],
+    "options_en": [
+      "The Russo Brothers",
+      "The Wachowskis",
+      "The Coen Brothers",
+      "Christopher and Jonathan Nolan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "The Matrix, Wachowski'ler tarafından yazılmış ve yönetilmiştir.",
+    "explanation_en": "The Matrix was written and directed by the Wachowskis.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q02",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Thomas A. Anderson / Neo karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor played Thomas A. Anderson / Neo in The Matrix?",
+    "options_tr": [
+      "Joe Pantoliano",
+      "Hugo Weaving",
+      "Keanu Reeves",
+      "Laurence Fishburne"
+    ],
+    "options_en": [
+      "Joe Pantoliano",
+      "Hugo Weaving",
+      "Keanu Reeves",
+      "Laurence Fishburne"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Neo rolünü Keanu Reeves canlandırmıştır.",
+    "explanation_en": "Keanu Reeves played Neo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q03",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Morpheus karakterini kim canlandırmıştır?",
+    "question_en": "Who portrayed Morpheus in The Matrix?",
+    "options_tr": [
+      "Samuel L. Jackson",
+      "Morgan Freeman",
+      "Laurence Fishburne",
+      "Denzel Washington"
+    ],
+    "options_en": [
+      "Samuel L. Jackson",
+      "Morgan Freeman",
+      "Laurence Fishburne",
+      "Denzel Washington"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Morpheus rolünü Laurence Fishburne üstlenmiştir.",
+    "explanation_en": "Laurence Fishburne portrayed Morpheus.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q04",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Trinity karakterine hangi oyuncu hayat vermiştir?",
+    "question_en": "Which actress played Trinity in The Matrix?",
+    "options_tr": [
+      "Sigourney Weaver",
+      "Carrie-Anne Moss",
+      "Uma Thurman",
+      "Natalie Portman"
+    ],
+    "options_en": [
+      "Sigourney Weaver",
+      "Carrie-Anne Moss",
+      "Uma Thurman",
+      "Natalie Portman"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Trinity rolünü Carrie-Anne Moss oynamıştır.",
+    "explanation_en": "Carrie-Anne Moss played Trinity.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q05",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Baş düşman Ajan Smith (Agent Smith) rolünü hangi oyuncu canlandırmıştır?",
+    "question_en": "Who played the main antagonist Agent Smith?",
+    "options_tr": [
+      "Julian Arahanga",
+      "Hugo Weaving",
+      "Marcus Chong",
+      "Joe Pantoliano"
+    ],
+    "options_en": [
+      "Julian Arahanga",
+      "Hugo Weaving",
+      "Marcus Chong",
+      "Joe Pantoliano"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ajan Smith'i Hugo Weaving canlandırmıştır.",
+    "explanation_en": "Hugo Weaving played Agent Smith.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q06",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Morpheus'un Neo'ya gerçeği görmek için sunduğu iki hapın renkleri nelerdir?",
+    "question_en": "What are the two pill colors Morpheus offers Neo?",
+    "options_tr": [
+      "Turuncu ve Mor",
+      "Kırmızı ve Mavi",
+      "Yeşil ve Sarı",
+      "Siyah ve Beyaz"
+    ],
+    "options_en": [
+      "Orange and Purple",
+      "Red and Blue",
+      "Green and Yellow",
+      "Black and White"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mavi hap hikayeyi bitirir, kırmızı hap ise Harikalar Diyarı'nın ne kadar derin olduğunu gösterir.",
+    "explanation_en": "Morpheus offers the red pill to learn the truth and the blue pill to stay in the illusion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q07",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Neo'nun çatı sahnesinde mermilerden geriye doğru eğilerek kaçtığı görsel teknik sinemada ne adla anılır?",
+    "question_en": "What visual effect technique is famously used when Neo dodges bullets on the rooftop?",
+    "options_tr": [
+      "Dolly zoom",
+      "Motion capture",
+      "Match cut",
+      "Bullet time"
+    ],
+    "options_en": [
+      "Dolly zoom",
+      "Motion capture",
+      "Match cut",
+      "Bullet time"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Zamanın yavaşlatılıp kameranın döndüğü bu teknik 'bullet time' olarak bilinir.",
+    "explanation_en": "The slowed-down, rotating-camera shot is famous as 'bullet time'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q08",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Onedio'nun Matrix replikleri listesinde #1 sırada yer alan 'Neden burada olduğunu biliyorum...' sözünü Neo'ya kim söyler?",
+    "question_en": "Who tells Neo, 'I know why you're here... Why you hardly sleep, why you live alone'?",
+    "options_tr": [
+      "Kahin (The Oracle)",
+      "Trinity",
+      "Cypher",
+      "Morpheus"
+    ],
+    "options_en": [
+      "The Oracle",
+      "Trinity",
+      "Cypher",
+      "Morpheus"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bu ikonik replik gece kulübünde Trinity tarafından Neo'ya söylenir.",
+    "explanation_en": "Trinity says these lines to Neo in the nightclub.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q09",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kahin'in (The Oracle) evinde kaşık büken çocuğun Neo'ya söylediği efsanevi replik nedir?",
+    "question_en": "What legendary line does the spoon-bending child at the Oracle's apartment tell Neo?",
+    "options_tr": [
+      "Sen Seçilmiş Kişi'sin",
+      "Zihin gerçektir",
+      "Kaşık aslında yok (There is no spoon)",
+      "Her şey bir rüya"
+    ],
+    "options_en": [
+      "You are The One",
+      "The mind is real",
+      "There is no spoon",
+      "Everything is a dream"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Çocuk, kaşığın değil zihnin büküldüğünü vurgulayarak 'There is no spoon' der.",
+    "explanation_en": "The child tells Neo, 'There is no spoon'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q10",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Matrix 72. Akademi Ödülleri'nde (2000) aday olduğu dört kategorinin dördünü de kazanmıştır; bunlardan biri hangisidir?",
+    "question_en": "The Matrix won all four Oscars it was nominated for in 2000; which of these was one of them?",
+    "options_tr": [
+      "En İyi Film",
+      "En İyi Erkek Oyuncu",
+      "En İyi Özgün Senaryo",
+      "En İyi Görsel Efekt"
+    ],
+    "options_en": [
+      "Best Picture",
+      "Best Actor",
+      "Best Original Screenplay",
+      "Best Visual Effects"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film; En İyi Görsel Efekt (John Gaeta vd.), En İyi Kurgu, En İyi Ses ve En İyi Ses Kurgusu Oscarlarını kazanmıştır.",
+    "explanation_en": "It won Best Visual Effects, Film Editing, Sound, and Sound Effects Editing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q11",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Onedio'ya göre Keanu Reeves'in gökdelen camı sahnesinde (34. kat) yaptığı dikkat çekici fedakarlık nedir?",
+    "question_en": "According to Onedio, what notable stunt risk did Keanu Reeves take for the skyscraper window scene?",
+    "options_tr": [
+      "34. katta dublör kullanmadan kendisi oynadı",
+      "Sadece yeşil perdede çekildi",
+      "Gözleri bağlı oynadı",
+      "Gerçek camı kırdı"
+    ],
+    "options_en": [
+      "He performed on the 34th floor without a stunt double",
+      "It was purely green screen",
+      "He acted blindfolded",
+      "He shattered real glass"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Keanu Reeves 34. katta gerçekleşen bu sahnede dublör kullanmamıştır.",
+    "explanation_en": "Keanu Reeves performed the 34th-floor skyscraper ledge scene without a stunt double.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q12",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Morpheus'un ekibinin kullandığı hovercraft gemisinin adı nedir?",
+    "question_en": "What is the name of Morpheus's hovercraft ship?",
+    "options_tr": [
+      "Osiris",
+      "Nautilus",
+      "Logos",
+      "Nebuchadnezzar"
+    ],
+    "options_en": [
+      "Osiris",
+      "Nautilus",
+      "Logos",
+      "Nebuchadnezzar"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Morpheus ve ekibi 'Nebuchadnezzar' adlı gemide yaşar ve Matrix'e bağlanır.",
+    "explanation_en": "Morpheus's ship is the Nebuchadnezzar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q13",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İnsanlığın gerçek dünyada makinelerden saklandığı yeraltı şehrinin adı nedir?",
+    "question_en": "What is the name of the last human underground city in the real world?",
+    "options_tr": [
+      "Metropolis",
+      "Eden",
+      "Babylon",
+      "Zion"
+    ],
+    "options_en": [
+      "Metropolis",
+      "Eden",
+      "Babylon",
+      "Zion"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Özgür insanların yaşadığı yeraltı şehrinin adı Zion'dur.",
+    "explanation_en": "The underground human city is called Zion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q14",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ekibine ihanet edip ajanlarla anlaşan ve 'Cehalet mutluluktur' (Ignorance is bliss) diyen karakter kimdir?",
+    "question_en": "Which crew member betrays the team to the Agents and famously declares 'Ignorance is bliss'?",
+    "options_tr": [
+      "Cypher",
+      "Switch",
+      "Mouse",
+      "Tank"
+    ],
+    "options_en": [
+      "Cypher",
+      "Switch",
+      "Mouse",
+      "Tank"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Cypher (Joe Pantoliano) biftek yerken gerçek olmayan Matrix'e dönmek için ihanet eder.",
+    "explanation_en": "Cypher betrays the crew to be reinserted into the Matrix.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q15",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ajan Smith'in Neo ile her karşılaşmasında onu hangi soyadıyla çağırması ikonikleşmiştir?",
+    "question_en": "By what name does Agent Smith famously address Neo?",
+    "options_tr": [
+      "Bay Neo",
+      "Seçilmiş Kişi",
+      "Bay Anderson (Mr. Anderson)",
+      "Bay Thomas"
+    ],
+    "options_en": [
+      "Mr. Neo",
+      "The One",
+      "Mr. Anderson",
+      "Mr. Thomas"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ajan Smith, Neo'nun eski kimliğini vurgulayarak ona sürekli 'Mr. Anderson' diye hitap eder.",
+    "explanation_en": "Agent Smith relentlessly calls him 'Mr. Anderson.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q16",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Matrix'in dövüş koreografisinde özellikle hangi sinema geleneğinden ve hangi koreograftan etkilenilmiştir?",
+    "question_en": "The Matrix's action choreography was heavily influenced by which cinema tradition?",
+    "options_tr": [
+      "Bollywood müzikalleri",
+      "Alman dışavurumculuğu",
+      "Hong Kong 'wire-fu' (tel destekli kung-fu) sineması",
+      "İtalyan neorealizmi"
+    ],
+    "options_en": [
+      "Bollywood musicals",
+      "German Expressionism",
+      "Hong Kong wire-fu cinema",
+      "Italian Neorealism"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film Hong Kong dövüş sineması ve wire-fu koreografilerinden doğrudan etkilenmiştir.",
+    "explanation_en": "The film drew heavily on Hong Kong wire-fu martial arts choreography.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q17",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Trinity'nin Neo'ya kulüpte söylediği 'Bizi harekete geçiren soru bu Neo... Soruyu biliyorsun' sözündeki o soru nedir?",
+    "question_en": "What is 'the question' that Trinity says drives Neo?",
+    "options_tr": [
+      "Matrix nedir? (What is the Matrix?)",
+      "Neden buradayız?",
+      "Ben kimim?",
+      "Seçilmiş Kişi kim?"
+    ],
+    "options_en": [
+      "What is the Matrix?",
+      "Why are we here?",
+      "Who am I?",
+      "Who is The One?"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Neo'yu aramaya iten temel soru 'What is the Matrix?'tir.",
+    "explanation_en": "The driving question is 'What is the Matrix?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q18",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Matrix simülasyonu içinde insanlar öldüğünde gerçek dünyadaki bedenlerine ne olur?",
+    "question_en": "What happens to a person's real-world body if they die inside the Matrix?",
+    "options_tr": [
+      "Hafızaları silinir",
+      "Sadece bayılırlar",
+      "Zion'da uyanırlar",
+      "Gerçek dünyada da ölürler ('Zihin beden olmadan yaşayamaz')"
+    ],
+    "options_en": [
+      "Their memories reset",
+      "They just faint",
+      "They wake up in Zion",
+      "They die in the real world ('The body cannot live without the mind')"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Morpheus bunu 'Zihin, beden olmadan yaşayamaz' sözüyle açıklar.",
+    "explanation_en": "Morpheus explains, 'The body cannot live without the mind.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q19",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Neo'nun ilk dövüş eğitimi simülasyonunda Morpheus'u yenip 'Sen Seçilmiş Kişi'sin' tartışmasını başlatan ünlü sözü nedir?",
+    "question_en": "During the sparring program, what does Neo realize before moving faster than Morpheus?",
+    "options_tr": [
+      "Kung-fu biliyorum",
+      "Beni yenemezsin",
+      "Kurallar kırılmak içindir",
+      "Soluduğun şeyin hava olduğunu mu sanıyorsun? (Do you think that's air you're breathing now?)"
+    ],
+    "options_en": [
+      "I know kung fu",
+      "You can't beat me",
+      "Rules are meant to be broken",
+      "You think that's air you're breathing now?"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Morpheus, Neo'ya simülasyonda fizik kurallarının zihinle aşılabileceğini 'Soluduğun şeyin hava olduğunu mu sanıyorsun?' diyerek hatırlatır.",
+    "explanation_en": "Morpheus asks Neo, 'You think that's air you're breathing now?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q20",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Cypher'ın ajanlarla yaptığı anlaşmada karşılığında istediği şey nedir?",
+    "question_en": "What does Cypher demand from Agent Smith in exchange for Morpheus?",
+    "options_tr": [
+      "Yeni bir gemi",
+      "Kendi simülasyonunu kurmak",
+      "Zion'ın komutanı olmak",
+      "Hiçbir şey hatırlamamak, zengin ve ünlü biri (ör. bir aktör) olarak Matrix'e geri döndürülmek"
+    ],
+    "options_en": [
+      "A new hovercraft",
+      "To build his own simulation",
+      "To command Zion",
+      "To remember nothing and be reinserted as someone rich and important, like an actor"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cypher geçmişi unutarak zengin ve önemli biri olarak Matrix'te yaşamayı ister.",
+    "explanation_en": "Cypher asks to remember nothing and be reinserted as someone rich and important, like an actor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q21",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ajan Smith'in Morpheus'u sorgularken insanlığı bir memeli türüne değil neye benzettiği tiradı ünlüdür?",
+    "question_en": "In his famous interrogation monologue, what does Agent Smith compare humanity to instead of mammals?",
+    "options_tr": [
+      "Bir makine",
+      "Bir parazit mantar",
+      "Bir karınca kolonisi",
+      "Bir virüs (a virus)"
+    ],
+    "options_en": [
+      "A machine",
+      "A parasitic fungus",
+      "An ant colony",
+      "A virus"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Smith, insanların bir bölgeye yerleşip kaynakları tüketip yayıldığını söyleyerek insanlığı 'bir virüs' olarak tanımlar.",
+    "explanation_en": "Agent Smith classifies human beings as 'a virus.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q22",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Neo'nun kırmızılı kadına baktığı eğitim simülasyonunu yazan genç karakter kimdir?",
+    "question_en": "Which young crew member created the training program featuring the Woman in the Red Dress?",
+    "options_tr": [
+      "Mouse",
+      "Apoc",
+      "Tank",
+      "Dozer"
+    ],
+    "options_en": [
+      "Mouse",
+      "Apoc",
+      "Tank",
+      "Dozer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kırmızılı kadın programını genç yazılımcı Mouse tasarlamıştır.",
+    "explanation_en": "Mouse designed the Woman in the Red Dress program.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q23",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Neo'nun bilgisayarında 'The Matrix has you' yazısından sonra ekranında beliren yönlendirme nedir?",
+    "question_en": "After 'The Matrix has you' appears on Neo's computer screen, what instruction follows?",
+    "options_tr": [
+      "Take the red pill",
+      "Wake up, Neo",
+      "Knock, knock",
+      "Follow the white rabbit (Beyaz tavşanı takip et)"
+    ],
+    "options_en": [
+      "Take the red pill",
+      "Wake up, Neo",
+      "Knock, knock",
+      "Follow the white rabbit"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ekranda 'Follow the white rabbit' yazar ve kapıda omzunda beyaz tavşan dövmesi olan bir ziyaretçi belirir.",
+    "explanation_en": "'Follow the white rabbit' appears, leading Neo to a woman with a white rabbit tattoo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q24",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kahin'in mutfağındaki kapının üzerinde Latince hangi ünlü söz yazılıdır?",
+    "question_en": "What Latin phrase is written on the plaque above the Oracle's kitchen door?",
+    "options_tr": [
+      "Temet Nosce (Kendini Bil)",
+      "Veni Vidi Vici",
+      "Carpe Diem",
+      "Memento Mori"
+    ],
+    "options_en": [
+      "Temet Nosce (Know Thyself)",
+      "Veni Vidi Vici",
+      "Carpe Diem",
+      "Memento Mori"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kapıda Yunanca 'Kendini Bil' anlamındaki sözün Latince karşılığı 'Temet Nosce' yazar.",
+    "explanation_en": "The plaque reads 'Temet Nosce,' meaning 'Know Thyself.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q25",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ajanların sistemdeki bir değişikliği veya yeniden yazımı gösterdiği 'deja vu' anında Neo hangi hayvanı iki kez görür?",
+    "question_en": "During the famous 'déjà vu' glitch in the Matrix, what animal does Neo see pass twice?",
+    "options_tr": [
+      "Beyaz bir tavşan",
+      "Bir güvercin",
+      "Kara bir kedi",
+      "Siyah bir köpek"
+    ],
+    "options_en": [
+      "A white rabbit",
+      "A pigeon",
+      "A black cat",
+      "A black dog"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Aynı kara kedinin iki kez geçmesi Matrix'te bir şeylerin değiştirildiğinin işaretidir.",
+    "explanation_en": "Seeing the exact same black cat twice signals a glitch where the Matrix was altered.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q26",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Matrix'te gerçek dünyanın doğa koşulları için kullanılan ve gökyüzünün makinelerle savaştan karartıldığını ifade eden replik nedir?",
+    "question_en": "How does Morpheus describe the real world after humanity scorched the sky?",
+    "options_tr": [
+      "Karanlık çağa hoş geldin",
+      "Gerçeğin çölüne hoş geldin (Welcome to the desert of the real)",
+      "Makineler çağına hoş geldin",
+      "Yıkımın kalbine hoş geldin"
+    ],
+    "options_en": [
+      "Welcome to the dark age",
+      "Welcome to the desert of the real",
+      "Welcome to the machine age",
+      "Welcome to the heart of ruin"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Morpheus harap dünyayı göstererek 'Welcome to the desert of the real' der.",
+    "explanation_en": "Morpheus tells Neo, 'Welcome to the desert of the real.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q27",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Wikipedia'ya göre The Matrix'in felsefi alt metninde Hinduizm'deki hangi yanılsama kavramıyla paralellikler kurulmuştur?",
+    "question_en": "According to Wikipedia's cultural analysis, the illusory overlay of The Matrix parallels which concept in Hindu philosophy?",
+    "options_tr": [
+      "Karma",
+      "Dharma",
+      "Maya (yanılsama gücü)",
+      "Moksha"
+    ],
+    "options_en": [
+      "Karma",
+      "Dharma",
+      "Maya (illusory power)",
+      "Moksha"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kaynaklarda Matrix'in yarattığı yanılsama dünyasının Hinduizm'deki 'Maya' kavramıyla örtüştüğü belirtilir.",
+    "explanation_en": "Wikipedia notes parallels between the Matrix's illusory overlay and the Hindu concept of 'Maya.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q28",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Matrix Görsel Efekt Oscar'ını kazanırken John Gaeta ve ekibi hangi filmlerle yarışıp ödülü almıştır?",
+    "question_en": "When John Gaeta and his team won the 1999 Best Visual Effects Oscar for The Matrix, what year's awards ceremony was it?",
+    "options_tr": [
+      "72. Akademi Ödülleri (2000)",
+      "73. Akademi Ödülleri (2001)",
+      "71. Akademi Ödülleri (1999)",
+      "70. Akademi Ödülleri (1998)"
+    ],
+    "options_en": [
+      "72nd Academy Awards (2000)",
+      "73rd Academy Awards (2001)",
+      "71st Academy Awards (1999)",
+      "70th Academy Awards (1998)"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1999 filmi olan The Matrix, 2000 yılında düzenlenen 72. Akademi Ödülleri'nde ödül almıştır.",
+    "explanation_en": "The Matrix won at the 72nd Academy Awards held in 2000.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q29",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Metro istasyonundaki dövüşten sonra Neo'nun Ajan Smith'in kurşunlarını havada durdurduğu final sahnesinden hemen önce Trinity ölen Neo'yu nasıl hayata döndürür?",
+    "question_en": "In the climax, what happens right before Neo rises and stops the bullets in mid-air?",
+    "options_tr": [
+      "Trinity Neo'yu öper ve Kahin'in kendisine 'Seçilmiş Kişi'ye aşık olacağını' söylediğini itiraf eder",
+      "Ajan Smith elektriği keser",
+      "Tank makineyi yeniden başlatır",
+      "Morpheus ona kırmızı hap verir"
+    ],
+    "options_en": [
+      "Trinity kisses Neo and reveals the Oracle told her she would fall in love with The One",
+      "Agent Smith cuts the power",
+      "Tank reboots the system",
+      "Morpheus gives him a red pill"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Trinity, Neo'ya aşık olduğunu söyleyerek onu öper ve Neo Seçilmiş Kişi olarak uyanır.",
+    "explanation_en": "Trinity confesses her love and kisses Neo, awakening him as The One.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q30",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Matrix'in açılışında Trinity'nin polislerden kaçarken havada donarak kameranın etrafında döndüğü sahne hangi mekanikle çekilmiştir?",
+    "question_en": "How was the opening rooftop jump and bullet-time sequence visually achieved?",
+    "options_tr": [
+      "Daire şeklinde dizilmiş çok sayıda fotoğraf makinesinin senkronize çekimiyle",
+      "Tek bir vinç kamerayla",
+      "Sadece 2D çizimle",
+      "Sualtı çekimiyle"
+    ],
+    "options_en": [
+      "An array of synchronized still cameras arranged around the subject",
+      "A single crane camera",
+      "Pure 2D hand-drawn animation",
+      "Underwater filming"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bullet time, öznenin etrafına dizilen onlarca fotoğraf makinesinin milisaniyelik aralıklarla çekim yapmasıyla oluşturulmuştur.",
+    "explanation_en": "Bullet time used a rig of synchronized still cameras arranged around the subject.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q31",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Neo dövüş programlarını yükledikten sonra gözlerini açıp Morpheus'a söylediği meşhur kısa cümle nedir?",
+    "question_en": "What iconic three-word line does Neo say right after his combat upload finishes?",
+    "options_tr": [
+      "Başlayalım (Let's begin)",
+      "Ben Seçilmiş'im",
+      "Kung fu biliyorum (I know kung fu)",
+      "Hazırım (I'm ready)"
+    ],
+    "options_en": [
+      "Let's begin",
+      "I am The One",
+      "I know kung fu",
+      "I'm ready"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Neo gözlerini açar ve şaşkınlıkla 'I know kung fu' der; Morpheus da 'Show me' diye yanıtlar.",
+    "explanation_en": "Neo opens his eyes and says, 'I know kung fu.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q32",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kahin'in (The Oracle) Neo'ya ilk görüşmelerinde yaptığı uyarı neydi?",
+    "question_en": "What did the Oracle tell Neo about his status as The One during their first meeting?",
+    "options_tr": [
+      "Maalesef Seçilmiş Kişi değilsin (belki bir sonraki hayatında); ayrıca Morpheus ile kendi hayatı arasında seçim yapmak zorunda kalacak",
+      "Trinity sana ihanet edecek",
+      "Zion bir hafta içinde düşecek",
+      "Kesinlikle Seçilmiş Kişi sensin"
+    ],
+    "options_en": [
+      "That he was not The One, and would have to choose between his own life and Morpheus's",
+      "That Trinity would betray him",
+      "That Zion would fall in a week",
+      "That he was definitely The One"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kahin Neo'ya Seçilmiş Kişi olmadığını söyler ve Morpheus'u kurtarmak için bir seçim yapacağını bildirir.",
+    "explanation_en": "The Oracle tells Neo he isn't The One and warns of a choice between his life and Morpheus's.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q33",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Neo'nun çalıştığı yazılım şirketindeki üstü ona ne konusunda ültimatom verir?",
+    "question_en": "At the start of the film, what does Thomas Anderson's boss warn him about?",
+    "options_tr": [
+      "Ofiste uyuması",
+      "Şirket bilgilerini satması",
+      "Müşterilere kaba davranması",
+      "Sürekli işe geç kalması ve kendini başkalarından üstün görmesi"
+    ],
+    "options_en": [
+      "Sleeping at his desk",
+      "Selling company secrets",
+      "Being rude to clients",
+      "His constant tardiness and belief that rules don't apply to him"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Müdür, Anderson'ın sürekli geç kalmasından şikayet eder ve kurallara uymasını ister.",
+    "explanation_en": "His boss reprimands him for his chronic lateness and attitude toward company rules.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q34",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Bilim kurgu yazarı William Gibson 2003 yılında The Matrix hakkında yazdığı değerlendirmede filmin estetiğini hangi başlıkla övmüştür?",
+    "question_en": "What was the title of sci-fi author William Gibson's 2003 piece discussing The Matrix?",
+    "options_tr": [
+      "Cyberpunk 2000",
+      "The Digital Mirror",
+      "Neuromancer Reborn",
+      "The Matrix: Fair Cop"
+    ],
+    "options_en": [
+      "Cyberpunk 2000",
+      "The Digital Mirror",
+      "Neuromancer Reborn",
+      "The Matrix: Fair Cop"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Neuromancer yazarı William Gibson, 'The Matrix: Fair Cop' başlıklı yazısında filme değinmiştir.",
+    "explanation_en": "William Gibson wrote 'The Matrix: Fair Cop' in 2003.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q35",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Wikipedia'daki akademik analizde, The Matrix'teki simülakra ve anti-teknoloji temaları hangi 2006 tarihli kitapta incelenmiştir?",
+    "question_en": "Which 2006 book by Steven Edward Jones includes the chapter 'Simulacra in the Matrix'?",
+    "options_tr": [
+      "Against Technology: From the Luddites to Neo-Luddism",
+      "The Philosophy of Cyberpunk",
+      "Virtual Worlds",
+      "Baudrillard and Cinema"
+    ],
+    "options_en": [
+      "Against Technology: From the Luddites to Neo-Luddism",
+      "The Philosophy of Cyberpunk",
+      "Virtual Worlds",
+      "Baudrillard and Cinema"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Steven Edward Jones'un 2006 tarihli kitabında bu tema ele alınmaktadır.",
+    "explanation_en": "Steven Edward Jones examined it in 'Against Technology: From the Luddites to Neo-Luddism' (2006).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q36",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Neo'nun gerçek dünyada uyanmadan önceki dairesinin kapı numarası kaçtır?",
+    "question_en": "What is Thomas Anderson's apartment number in The Matrix?",
+    "options_tr": [
+      "666",
+      "404",
+      "303",
+      "101"
+    ],
+    "options_en": [
+      "666",
+      "404",
+      "303",
+      "101"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Neo'nun dairesi 101 numaradır (George Orwell'ın 1984'ündeki Oda 101 göndermesi; Morpheus ve Trinity'nin buluştuğu otel odası ise 303'tür).",
+    "explanation_en": "Thomas Anderson lives in Apartment 101 (while Room 303 is the Heart O' The City Hotel room).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q37",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Matrix'in son sahnesinde Neo telefon kulübesinden sistemle konuşurken ne mesaj verir?",
+    "question_en": "At the very end of The Matrix, what does Neo promise the machines over the payphone?",
+    "options_tr": [
+      "Makinelerle barış yapacağını",
+      "Tüm ajanları sileceğini",
+      "Zion'ı kapatacağını",
+      "İnsanlara her şeyin mümkün olduğu bir dünya göstereceğini"
+    ],
+    "options_en": [
+      "To make peace with the machines",
+      "To delete all Agents",
+      "To shut down Zion",
+      "To show people a world where anything is possible"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Neo, 'Kuralların ve sınırların olmadığı bir dünya, her şeyin mümkün olduğu bir dünya göstereceğim' der ve gökyüzüne uçar.",
+    "explanation_en": "Neo promises to show people 'a world where anything is possible' before flying into the sky.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q38",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Geminin mürettebatından olup Matrix'e hiç bağlanmamış (Zion doğumlu) kardeşler kimlerdir?",
+    "question_en": "Which two Nebuchadnezzar crew members were born in Zion without implants?",
+    "options_tr": [
+      "Tank ve Dozer",
+      "Morpheus ve Trinity",
+      "Cypher ve Mouse",
+      "Apoc ve Switch"
+    ],
+    "options_en": [
+      "Tank and Dozer",
+      "Morpheus and Trinity",
+      "Cypher and Mouse",
+      "Apoc and Switch"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tank ve Dozer tamamen doğal doğmuş insanlar olup Matrix'e fişle bağlanmazlar.",
+    "explanation_en": "Tank and Dozer are natural-born humans from Zion without Matrix jacks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q39",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ajan Smith'in kulaklığını çıkarıp Morpheus'a söylediği ve Matrix'ten nefret ettiğini belirttiği cümlede onu en çok neyin tiksindirdiğini söyler?",
+    "question_en": "When Agent Smith removes his earpiece while interrogating Morpheus, what does he say repulses him about the Matrix?",
+    "options_tr": [
+      "Yeşil renk",
+      "İnsanların kokusu (ter ve koku)",
+      "Yağmur sesi",
+      "Güneş ışığı"
+    ],
+    "options_en": [
+      "The color green",
+      "The smell of humanity",
+      "The sound of rain",
+      "Sunlight"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Smith, 'Kokusu! Eğer varsa... Terinizin kokusu beni iğrendiriyor' diyerek fiziksel dünyadan kaçma arzusunu anlatır.",
+    "explanation_en": "Smith complains about 'the smell' of humans, saying he wants to get out of the zoo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q40",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Thomas Anderson'ın yasa dışı yazılımlarını sakladığı içi oyulmuş kitabın adı nedir?",
+    "question_en": "What is the title of the hollowed-out book in which Thomas Anderson hides his illegal software?",
+    "options_tr": [
+      "Simulacra and Simulation (Jean Baudrillard)",
+      "Alice Harikalar Diyarında",
+      "1984 (George Orwell)",
+      "Cesur Yeni Dünya"
+    ],
+    "options_en": [
+      "Simulacra and Simulation by Jean Baudrillard",
+      "Alice's Adventures in Wonderland",
+      "1984 by George Orwell",
+      "Brave New World"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kitap Jean Baudrillard'ın 'Simulacra and Simulation' eseridir ve 'On Nihilism' bölümünden açılır.",
+    "explanation_en": "He hides his disks inside Jean Baudrillard's 'Simulacra and Simulation.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q41",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yunan mitolojisinde Morpheus hangi kavramın tanrısıdır?",
+    "question_en": "In Greek mythology, Morpheus is the god of what?",
+    "options_tr": [
+      "Savaş",
+      "Zaman",
+      "Rüyalar (Dreams)",
+      "Bilgelik"
+    ],
+    "options_en": [
+      "War",
+      "Time",
+      "Dreams",
+      "Wisdom"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Morpheus Yunan mitolojisinde rüya tanrısıdır; filmde insanları rüyadan uyandıran liderdir.",
+    "explanation_en": "Morpheus is the Greek god of dreams.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q42",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Neo'nun Kahin'in dairesine giderken asansörde veya merdivende gördüğü beyaz tavşanlı kadının adı nedir?",
+    "question_en": "What is the name of the woman with the white rabbit tattoo who invites Neo to the club?",
+    "options_tr": [
+      "Switch",
+      "Dujour",
+      "Persephone",
+      "Trinity"
+    ],
+    "options_en": [
+      "Switch",
+      "Dujour",
+      "Persephone",
+      "Trinity"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Choi'nin yanındaki beyaz tavşan dövmeli kadının adı Dujour'dur.",
+    "explanation_en": "Her name is Dujour.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q43",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Neo'nun şirketindeki masasında unutulan ve Morpheus'un aradığı paketten çıkan cihaz nedir?",
+    "question_en": "What device arrives in the FedEx package delivered to Thomas Anderson's office?",
+    "options_tr": [
+      "Kırmızı bir hap",
+      "Bir pasaport",
+      "Bir tabanca",
+      "Bir Nokia cep telefonu"
+    ],
+    "options_en": [
+      "A red pill",
+      "A passport",
+      "A handgun",
+      "A Nokia cell phone"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Paketten çıkan Nokia 8110 telefon çalar ve hattın ucunda Morpheus vardır.",
+    "explanation_en": "A Nokia cell phone rings inside the package with Morpheus on the line.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q44",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Matrix filminde Ajan Smith dışındaki diğer iki ajanın adları nelerdir?",
+    "question_en": "Besides Agent Smith, what are the names of the other two Agents in the first Matrix film?",
+    "options_tr": [
+      "Agent Brown ve Agent Jones",
+      "Agent White ve Agent Black",
+      "Agent Johnson ve Agent Thompson",
+      "Agent Miller ve Agent Davis"
+    ],
+    "options_en": [
+      "Agent Brown and Agent Jones",
+      "Agent White and Agent Black",
+      "Agent Johnson and Agent Thompson",
+      "Agent Miller and Agent Davis"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İlk filmdeki diğer iki ajan Brown ve Jones'tur.",
+    "explanation_en": "The other two Agents in the 1999 film are Agent Brown and Agent Jones.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q45",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Matrix'in ünlü lobi çatışması sahnesinde Neo ve Trinity yanlarına çuvallarla ne getirir?",
+    "question_en": "In the famous lobby shootout scene, what do Neo and Trinity bring in duffel bags?",
+    "options_tr": [
+      "Tıbbi malzeme",
+      "Çok sayıda ateşli silah ('Lots of guns')",
+      "Bilgisayar sunucuları",
+      "Patlayıcı varilleri"
+    ],
+    "options_en": [
+      "Medical supplies",
+      "Lots of guns",
+      "Computer servers",
+      "Explosive barrels"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tank 'Neye ihtiyacınız var?' diye sorduğunda Neo 'Silahlara. Çok sayıda silaha' yanıtını verir.",
+    "explanation_en": "Neo famously requests 'Guns. Lots of guns.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q46",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Neo'nun lobideki metal dedektörden geçerken cebinden çıkardığı ya da dedektörün ötmesine sebep olan nesne nedir?",
+    "question_en": "At the metal detector in the lobby, what happens right before the shootout begins?",
+    "options_tr": [
+      "Neo anahtarlarını bırakır",
+      "Dedektör öter ve Neo montunu açarak silahlarını gösterir",
+      "Trinity bomba bırakır",
+      "Güvenlik görevlisi kahve döker"
+    ],
+    "options_en": [
+      "Neo hands over his keys",
+      "The detector goes off and Neo opens his coat revealing his weapons",
+      "Trinity drops a bomb",
+      "The guard spills coffee"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Metal dedektör çalınca görevli ceplerini boşaltmasını ister; Neo montunu açar ve 'Holy shit!' tepkisiyle çatışma başlar.",
+    "explanation_en": "When the detector buzzes, Neo opens his coat to reveal his arsenal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q47",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Matrix'in kapanış jeneriğinde hangi Rage Against the Machine şarkısı çalar?",
+    "question_en": "Which Rage Against the Machine song plays over the closing credits of The Matrix?",
+    "options_tr": [
+      "Guerrilla Radio",
+      "Bulls on Parade",
+      "Killing in the Name",
+      "Wake Up"
+    ],
+    "options_en": [
+      "Guerrilla Radio",
+      "Bulls on Parade",
+      "Killing in the Name",
+      "Wake Up"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Neo'nun gökyüzüne uçmasının ardından 'Wake Up' şarkısı başlar.",
+    "explanation_en": "Rage Against the Machine's 'Wake Up' plays over the end credits.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q48",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde makinelerin insanları enerji kaynağı olarak kullanmasının temel sebebi olarak Morpheus neyi gösterir?",
+    "question_en": "Why did the machines start harvesting humans for bioelectric energy according to Morpheus?",
+    "options_tr": [
+      "İnsanların güneş ışığını engellemek için gökyüzünü karartması",
+      "Makinelerin insanları sevmesi",
+      "Dünyanın çekirdeğinin soğuması",
+      "Nükleer santrallerin patlaması"
+    ],
+    "options_en": [
+      "Humans scorched the sky to cut off the machines' solar power",
+      "Machines wanted companionship",
+      "Earth's core cooled",
+      "Nuclear plants exploded"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İnsanlık makinelerin güneş enerjisini kesmek için gökyüzünü karartınca makineler insan vücudunun biyoelektriğine yönelmiştir.",
+    "explanation_en": "Humans scorched the sky to block solar energy, forcing machines to harvest human bioelectricity.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q49",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Cypher, Tank tarafından öldürülmeden önce gemideki hangi iki mürettebat üyesini elektrikli silahla öldürmüştür?",
+    "question_en": "Before Tank stops him, which two crew members does Cypher kill aboard the Nebuchadnezzar?",
+    "options_tr": [
+      "Mouse ve Dozer",
+      "Dozer ve Tank",
+      "Trinity ve Morpheus",
+      "Apoc ve Switch"
+    ],
+    "options_en": [
+      "Mouse and Dozer",
+      "Dozer and Tank",
+      "Trinity and Morpheus",
+      "Apoc and Switch"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cypher, fişlerini çekerek Apoc ve Switch'i öldürür (Dozer'ı da daha önce ağır yaralayıp öldürmüştür).",
+    "explanation_en": "Cypher unplugs and kills Apoc and Switch (after shooting Dozer).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_016_q50",
+    "showId": "movie_016",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Matrix 1999 Empire En İyi Film veya Sci-Fi listelerinin yanı sıra, 2000 yılında hangi İngiliz dergisinin 'En İyi Film' ödülünü kazanmıştır?",
+    "question_en": "Which British magazine's Best Film award did The Matrix win in 2000 (as listed on Wikipedia templates)?",
+    "options_tr": [
+      "Sight & Sound",
+      "Total Film",
+      "Uncut",
+      "Empire Ödülleri (Empire Award for Best Film)"
+    ],
+    "options_en": [
+      "Sight & Sound",
+      "Total Film",
+      "Uncut",
+      "Empire Award for Best Film"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Wikipedia şablonlarına göre The Matrix 2000 yılında Empire En İyi Film Ödülü'nü kazanmıştır.",
+    "explanation_en": "The Matrix won the Empire Award for Best Film in 2000.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

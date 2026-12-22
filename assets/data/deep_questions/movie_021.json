@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_021_q01",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Şahane Hayat (It's a Wonderful Life, 1946) filminin yönetmeni kimdir?",
+    "question_en": "Who directed It's a Wonderful Life (1946)?",
+    "options_tr": [
+      "Frank Capra",
+      "Alfred Hitchcock",
+      "John Ford",
+      "Billy Wilder"
+    ],
+    "options_en": [
+      "Frank Capra",
+      "Alfred Hitchcock",
+      "John Ford",
+      "Billy Wilder"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Frank Capra tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Frank Capra.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q02",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Başkahraman George Bailey'yi hangi ünlü aktör canlandırmıştır?",
+    "question_en": "Which iconic actor starred as George Bailey?",
+    "options_tr": [
+      "James Stewart",
+      "Humphrey Bogart",
+      "Henry Fonda",
+      "Cary Grant"
+    ],
+    "options_en": [
+      "James Stewart",
+      "Humphrey Bogart",
+      "Henry Fonda",
+      "Cary Grant"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "George Bailey rolünü James Stewart canlandırmıştır.",
+    "explanation_en": "James Stewart starred as George Bailey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q03",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin eşi Mary Hatch Bailey'yi kim oynamıştır?",
+    "question_en": "Who played George Bailey's wife, Mary Hatch?",
+    "options_tr": [
+      "Grace Kelly",
+      "Donna Reed",
+      "Katharine Hepburn",
+      "Ingrid Bergman"
+    ],
+    "options_en": [
+      "Grace Kelly",
+      "Donna Reed",
+      "Katharine Hepburn",
+      "Ingrid Bergman"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mary Hatch rolünü Donna Reed oynamıştır.",
+    "explanation_en": "Donna Reed played Mary Hatch.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q04",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmdeki olayların geçtiği kurgusal kasabanın adı nedir?",
+    "question_en": "What is the name of the fictional town where It's a Wonderful Life takes place?",
+    "options_tr": [
+      "Bedford Falls",
+      "Mayberry",
+      "Pottersville",
+      "Smallville"
+    ],
+    "options_en": [
+      "Bedford Falls",
+      "Mayberry",
+      "Pottersville",
+      "Smallville"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film Bedford Falls kasabasında geçmektedir (George doğmamış olsaydı kasabanın adı Pottersville olurdu).",
+    "explanation_en": "The town is named Bedford Falls.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q05",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George Bailey'ye yardım etmek ve kendi kanatlarını kazanmak için Dünya'ya gönderilen ikinci sınıf koruyucu meleğin adı nedir?",
+    "question_en": "What is the name of George Bailey's guardian angel trying to earn his wings?",
+    "options_tr": [
+      "Michael",
+      "Gabriel",
+      "Clarence Odbody",
+      "Joseph"
+    ],
+    "options_en": [
+      "Michael",
+      "Gabriel",
+      "Clarence Odbody",
+      "Joseph"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İkinci sınıf melek Clarence Odbody (AS2) George'a yardım etmek için gönderilir.",
+    "explanation_en": "Guardian angel Clarence Odbody is sent to save George.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q06",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin küçük kızı Zuzu'nun film sonunda babasına söylediği ve popüler kültüre yerleşmiş ünlü replik nedir?",
+    "question_en": "What famous line does little Zuzu say near the end of the film?",
+    "options_tr": [
+      "Melekler gerçekmiş",
+      "Dünya çok güzel",
+      "Mutlu Noeller Baba",
+      "Ne zaman bir zil çalsa, bir melek kanatlarını kazanır (Every time a bell rings, an angel gets his wings)"
+    ],
+    "options_en": [
+      "Angels are real",
+      "The world is wonderful",
+      "Merry Christmas, Daddy",
+      "Every time a bell rings, an angel gets his wings"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Noel ağacındaki zil çaldığında Zuzu 'Öğretmenim der ki her zil çaldığında bir melek kanatlarını kazanırmış' der.",
+    "explanation_en": "Zuzu says, 'Teacher says, every time a bell rings an angel gets his wings.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q07",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin finalinde George'un kardeşi Harry Bailey kadeh kaldırırken George'u nasıl tanımlar?",
+    "question_en": "In the film's finale, how does Harry Bailey toast his brother George?",
+    "options_tr": [
+      "En şanslı adama",
+      "En iyi bankacıya",
+      "Kasabanın belediye başkanına",
+      "Kasabadaki en zengin adam olan ağabeyim George'a! (To my big brother George, the richest man in town!)"
+    ],
+    "options_en": [
+      "To the luckiest man",
+      "To the best banker",
+      "To the town mayor",
+      "To my big brother George, the richest man in town!"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Harry Bailey 'Kasabanın en zengin adamı ağabeyim George'un şerefine!' diyerek dostlukların değerini vurgular.",
+    "explanation_en": "Harry toasts: 'To my big brother George, the richest man in town!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q08",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin ana kötü karakteri olan acımasız ve açgözlü bankacı kimdir?",
+    "question_en": "Who is the greedy, ruthless banker and antagonist of Bedford Falls?",
+    "options_tr": [
+      "Uncle Billy",
+      "Mr. Gower",
+      "Sam Wainwright",
+      "Henry F. Potter (Mr. Potter)"
+    ],
+    "options_en": [
+      "Uncle Billy",
+      "Mr. Gower",
+      "Sam Wainwright",
+      "Henry F. Potter (Mr. Potter)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kasabayı ele geçirmeye çalışan yaşlı bankacı Henry F. Potter'dır (Lionel Barrymore).",
+    "explanation_en": "The antagonist is Henry F. Potter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q09",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film hangi yazarın kısa öyküsünden (Noel kartı olarak gönderilen öykü) uyarlanmıştır?",
+    "question_en": "From whose short story (originally sent as a Christmas card) was It's a Wonderful Life adapted?",
+    "options_tr": [
+      "Mark Twain",
+      "Philip Van Doren Stern ('The Greatest Gift')",
+      "O. Henry",
+      "Charles Dickens"
+    ],
+    "options_en": [
+      "Mark Twain",
+      "Philip Van Doren Stern ('The Greatest Gift')",
+      "O. Henry",
+      "Charles Dickens"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film Philip Van Doren Stern'in 'The Greatest Gift' adlı öyküsünden uyarlanmıştır.",
+    "explanation_en": "It is based on Philip Van Doren Stern's short story 'The Greatest Gift.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q10",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin kendi hayatının değerini anlamak için melek Clarence'tan dilediği şey nedir?",
+    "question_en": "What wish does George make to Clarence that leads to the alternate reality sequence?",
+    "options_tr": [
+      "Keşke milyonlarca dolarım olsaydı",
+      "Keşke kasabadan kaçsaydım",
+      "Keşke gençliğime dönseydim",
+      "Keşke hiç doğmamış olsaydım"
+    ],
+    "options_en": [
+      "I wish I had a million dollars",
+      "I wish I could leave town",
+      "I wish I were young again",
+      "I wish I had never been born"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "George 'Keşke hiç doğmamış olsaydım' der ve Clarence ona kendisinin olmadığı bir dünyayı gösterir.",
+    "explanation_en": "George says he wishes he'd never been born, and Clarence shows him that world.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q11",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin hiç doğmamış olduğu alternatif evrende Bedford Falls'un adı neye dönüşmüştür?",
+    "question_en": "In the alternate timeline where George was never born, what has Bedford Falls been renamed?",
+    "options_tr": [
+      "Pottersville",
+      "Bailey Town",
+      "New Bedford",
+      "Dark Falls"
+    ],
+    "options_en": [
+      "Pottersville",
+      "Bailey Town",
+      "New Bedford",
+      "Dark Falls"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Potter'ın tamamen ele geçirdiği kasaba barlar ve kumarhanelerle dolu Pottersville'e dönüşmüştür.",
+    "explanation_en": "Bedford Falls has become the sleazy, neon-lit Pottersville.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q12",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin kendi yaşamına geri döndüğünü anladığı an cebinde bulduğu ve en çok sevindiği küçük eşya nedir?",
+    "question_en": "When George returns to his real life, what small item in his pocket proves he's really back?",
+    "options_tr": [
+      "Bir altın saat",
+      "Kızı Zuzu'nun gül yaprakları (Zuzu's petals)",
+      "Bir tren bileti",
+      "Kardeşinin madalyası"
+    ],
+    "options_en": [
+      "A gold watch",
+      "Zuzu's petals",
+      "A train ticket",
+      "His brother's medal"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Alternatif dünyada cebinde olmayan Zuzu'nun gül yapraklarını tekrar bulunca sevinçten havalara uçar.",
+    "explanation_en": "Finding Zuzu's petals back in his pocket proves he has returned to his real life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q13",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin babasının kurduğu ve kendisinin yönettiği finans kurumunun adı nedir?",
+    "question_en": "What is the name of the Bailey family's modest lending institution?",
+    "options_tr": [
+      "Bedford Trust",
+      "Liberty Savings",
+      "Potter National Bank",
+      "Bailey Bros. Building and Loan"
+    ],
+    "options_en": [
+      "Bedford Trust",
+      "Liberty Savings",
+      "Potter National Bank",
+      "Bailey Bros. Building and Loan"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Aile şirketi 'Bailey Bros. Building and Loan' kasaba halkına ev sahibi olmaları için düşük faizli kredi verir.",
+    "explanation_en": "It is called Bailey Bros. Building and Loan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q14",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George'un unutkan amcası Uncle Billy'nin gazeteye sarılı 8.000 doları yanlışlıkla kime kaptırması krizi başlatır?",
+    "question_en": "What financial disaster triggers George's despair on Christmas Eve?",
+    "options_tr": [
+      "Bankanın soyulması",
+      "Evlerinin yanması",
+      "Borsanın çökmesi",
+      "Uncle Billy'nin 8.000 dolarlık şirket parasını yanlışlıkla Mr. Potter'ın gazetesinin içine katlayıp kaybetmesi"
+    ],
+    "options_en": [
+      "A bank robbery",
+      "Their house burns down",
+      "Stock market crash",
+      "Uncle Billy accidentally wraps $8,000 in Mr. Potter's newspaper and loses it"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Uncle Billy 8.000 doları Potter'ın gazetesinin arasında unutunca şirket iflas ve hapis tehlikesiyle yüzleşir.",
+    "explanation_en": "Uncle Billy accidentally leaves $8,000 folded inside Mr. Potter's newspaper.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q15",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "George Bailey ile Mary'nin düğünlerinden hemen sonra balayına gitmek yerine biriktirdikleri 2.000 doları neden kullanırlar?",
+    "question_en": "Why do George and Mary cancel their honeymoon right after their wedding?",
+    "options_tr": [
+      "Yeni bir araba almak için",
+      "Büyük Buhran paniği sırasında bankadan parasını çekmek isteyen müşterilere ödeme yapıp Building and Loan'ı kurtarmak için",
+      "Tatile yağmur yağdığı için",
+      "Harry'nin okul borcunu ödemek için"
+    ],
+    "options_en": [
+      "To buy a new car",
+      "To pay off panicked depositors during a bank run and save the Building and Loan",
+      "Bad weather",
+      "To pay Harry's tuition"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Banka hücumu sırasında kendi balayı paraları olan 2.000 doları müşterilere dağıtarak kurumu ayakta tutarlar.",
+    "explanation_en": "They use their $2,000 honeymoon fund to satisfy panicked depositors during the bank run.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q16",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şahane Hayat'ın 1946'da ilk vizyona girdiğinde gişedeki durumu neydi ve sonradan nasıl bir Noel klasiğine dönüştü?",
+    "question_en": "How did It's a Wonderful Life perform at the 1946 box office, and how did it become a Christmas classic?",
+    "options_tr": [
+      "İlk günden tüm rekorları kırdı",
+      "Sadece sinemalarda 10 yıl oynadı",
+      "Başlangıçta gişede zarar etti/beklentiyi karşılamadı; 1974'te telif hakkı yenilenmeyince TV kanalları ücretsiz yayınlayıp klasiğe dönüştürdü",
+      "Yasaklandı"
+    ],
+    "options_en": [
+      "It broke every record on day one",
+      "It played in theaters for 10 years",
+      "It underperformed at the box office initially; when its copyright lapsed in 1974, TV stations aired it endlessly",
+      "It was banned"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Telif haklarının 1974'te kamuya düşmesiyle TV kanallarının her Noel yayınlaması filmi kült klasiğe dönüştürmüştür.",
+    "explanation_en": "It initially struggled at the box office, then became a TV staple after its copyright lapsed in 1974.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q17",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "George Bailey çocukken kardeşi Harry'yi buzlu gölden kurtarırken hangi kalıcı fiziksel hasarı almıştır?",
+    "question_en": "What permanent physical impairment did George suffer as a boy while saving his brother Harry from an icy pond?",
+    "options_tr": [
+      "Sol kulağında sağırlık (işitme kaybı)",
+      "Elinde yanık izi",
+      "Topallık",
+      "Tek gözde görme kaybı"
+    ],
+    "options_en": [
+      "Deafness in his left ear",
+      "A burn scar",
+      "A limp",
+      "Blindness in one eye"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Soğuk su yüzünden sol kulağı sağır kaldığı için İkinci Dünya Savaşı'na askere alınmamıştır (4-F).",
+    "explanation_en": "He lost hearing in his left ear, which later kept him out of WWII military service.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q18",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Eczacı Mr. Gower'ın küçük George sayesinde önlediği büyük felaket nedir?",
+    "question_en": "What tragedy does young George prevent while working for grieving pharmacist Mr. Gower?",
+    "options_tr": [
+      "Hırsızı yakalar",
+      "Eczane yangınını söndürür",
+      "Doktor çağırır",
+      "Oğlunun ölüm haberini alan Mr. Gower'ın yanlışlıkla bir çocuğun ilacına zehir koymasını engeller"
+    ],
+    "options_en": [
+      "He catches a thief",
+      "He puts out a pharmacy fire",
+      "He calls a doctor",
+      "He stops a distraught Mr. Gower from accidentally filling a prescription with poison"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "George ilaç şişesinin zehir olduğunu fark edip teslim etmez; George olmasaydı Mr. Gower hapse düşecekti.",
+    "explanation_en": "George notices the capsules contain poison and refuses to deliver them.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q19",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Clarence Odbody'nin George'a bıraktığı kitap nedir ve içine ne not yazmıştır?",
+    "question_en": "What book does Clarence leave behind for George, and what note is inscribed inside?",
+    "options_tr": [
+      "Tom Sawyer'ın Maceraları; 'Unutma George: Dostları olan hiçbir adam başarısız değildir'",
+      "Moby Dick; 'Yolun açık olsun'",
+      "İncil; 'Tanrı seni korusun'",
+      "Hamlet; 'Olmak ya da olmamak'"
+    ],
+    "options_en": [
+      "The Adventures of Tom Sawyer; 'Remember no man is a failure who has friends'",
+      "Moby Dick; 'Fair winds'",
+      "The Bible; 'God bless you'",
+      "Hamlet; 'To be or not to be'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Clarence 'Tom Sawyer' kitabının içine 'Dostları olan hiçbir adam başarısız değildir' notunu bırakır.",
+    "explanation_en": "Clarence leaves 'The Adventures of Tom Sawyer' inscribed: 'Remember no man is a failure who has friends.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q20",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin gençlik yıllarındaki en büyük hayali neydi?",
+    "question_en": "What was George Bailey's lifelong dream that he repeatedly sacrificed for Bedford Falls?",
+    "options_tr": [
+      "Çiftçi olmak",
+      "Dünyayı gezmek, kolejde okuyup büyük köprüler ve gökdelenler inşa eden bir mimar/mühendis olmak",
+      "Belediye başkanı olmak",
+      "Ünlü bir aktör olmak"
+    ],
+    "options_en": [
+      "To become a farmer",
+      "To travel the world, attend college, and build bridges and skyscrapers",
+      "To become mayor",
+      "To become an actor"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "George dünyayı gezip dev yapılar tasarlamak ister ama her seferinde kasabası ve ailesi için kalır.",
+    "explanation_en": "George dreamed of traveling the world and designing modern buildings and bridges.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q21",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "George ve Mary'nin taşındığı ve yeni evleri yaptıkları metruk eski malikanenin bulunduğu adres nedir?",
+    "question_en": "What dilapidated old house do George and Mary move into and renovate?",
+    "options_tr": [
+      "320 Sycamore (eski Granville evi)",
+      "101 Main Street",
+      "221B Baker Street",
+      "742 Evergreen Terrace"
+    ],
+    "options_en": [
+      "320 Sycamore (the old Granville house)",
+      "101 Main Street",
+      "221B Baker Street",
+      "742 Evergreen Terrace"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Küçükken taş atıp dilek tuttukları eski Granville evini (320 Sycamore) satın alıp yuva kurarlar.",
+    "explanation_en": "They move into the old Granville house at 320 Sycamore.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q22",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Taksi şoförü Ernie ve polis memuru Bert karakterlerinin isimleri hangi ünlü çocuk programına ilham verdiği söylenir?",
+    "question_en": "Which famous children's television duo is famously associated with the names of cabbie Ernie and cop Bert?",
+    "options_tr": [
+      "Susam Sokağı (Sesame Street - Bert & Ernie)",
+      "Tom ve Jerry",
+      "Muppets",
+      "Looney Tunes"
+    ],
+    "options_en": [
+      "Sesame Street (Bert and Ernie)",
+      "Tom and Jerry",
+      "The Muppets",
+      "Looney Tunes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmdeki polis Bert ve taksici Ernie'nin isimleri Susam Sokağı karakterleriyle özdeşleşmiştir (yaratıcıları tesadüf dese de sıkça anılır).",
+    "explanation_en": "The names Bert and Ernie are famously shared with the 'Sesame Street' duo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q23",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "George ve Mary lise dansında dans ederken zemin aniden neye dönüşür?",
+    "question_en": "During the high school dance scene, what happens to the gymnasium floor beneath George and Mary?",
+    "options_tr": [
+      "Işıklar söner",
+      "Zemin çöker",
+      "Zemin ikiye ayrılır ve altında yüzme havuzu çıkar, ikisi suya düşer",
+      "Buz pistine döner"
+    ],
+    "options_en": [
+      "The lights go out",
+      "The floor collapses",
+      "It retracts to reveal a swimming pool, and they fall into the water",
+      "It turns into an ice rink"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Okulun açılır kapanır zeminli havuzuna tüm dansçılarla birlikte düşerler; sahne gerçek Beverly Hills Lisesi havuzunda çekilmiştir.",
+    "explanation_en": "The gym floor parts to reveal a swimming pool, into which they fall.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q24",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin lise arkadaşı olan ve sonradan plastik işinden zengin olup George'a Londra'dan telgraf çeken iş insanı kimdir?",
+    "question_en": "Which wealthy friend of George's strikes it rich in plastics and cables $25,000 from London at the end?",
+    "options_tr": [
+      "Sam Wainwright ('Hee-haw!')",
+      "Bert",
+      "Ernie",
+      "Martini"
+    ],
+    "options_en": [
+      "Sam Wainwright ('Hee-haw!')",
+      "Bert",
+      "Ernie",
+      "Martini"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sam Wainwright film sonunda telgrafla 25.000 dolar kredi açtığını bildirir.",
+    "explanation_en": "Sam Wainwright wires up to $25,000 in credit from London.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q25",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde İtalyan göçmen lokantası sahibi Martini'nin ailesine George hangi yeni konut projesinde ev sahibi olma imkanı sağlar?",
+    "question_en": "What housing development does George Bailey build to free working families from Mr. Potter's high-rent slums?",
+    "options_tr": [
+      "Potter Fields",
+      "Oak Hill",
+      "Bailey Park",
+      "Maple Valley"
+    ],
+    "options_en": [
+      "Potter Fields",
+      "Oak Hill",
+      "Bailey Park",
+      "Maple Valley"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "George, Martini ailesi ve diğer işçiler için uygun fiyatlı 'Bailey Park' mahallesini kurar.",
+    "explanation_en": "George builds 'Bailey Park' for working-class families.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q26",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Clarence'ın George'a verdiği bilgiye göre George hiç doğmamış olsaydı kardeşi Harry Bailey'ye ne olmuş olurdu?",
+    "question_en": "In the alternate timeline where George was never born, what happened to his younger brother Harry?",
+    "options_tr": [
+      "Zengin bir bankacı olurdu",
+      "Başkan olurdu",
+      "Avrupa'ya taşınırdı",
+      "9 yaşındayken buzlu gölde boğularak ölmüş olurdu (ve kurtaracağı askerler de ölürdü)"
+    ],
+    "options_en": [
+      "He became a rich banker",
+      "He became President",
+      "He moved to Europe",
+      "He drowned in the icy pond at age nine (meaning the soldiers he saved in WWII also died)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "George onu kurtaramayacağı için Harry boğulmuş, Harry'nin savaşta kurtardığı nakliye gemisindeki tüm askerler de ölmüş olurdu.",
+    "explanation_en": "Harry drowned at age nine, and every soldier on the transport he saved in WWII died.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q27",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Alternatif evrende George'un eşi Mary Hatch'in durumu nedir?",
+    "question_en": "In the world without George, what has happened to Mary Hatch?",
+    "options_tr": [
+      "New York'a taşınmıştır",
+      "Hiç evlenmemiş ve kasaba kütüphanesinde çalışan korku dolu, yalnız bir kadın olmuştur",
+      "Hollywood'da yıldız olmuştur",
+      "Sam Wainwright ile evlenmiştir"
+    ],
+    "options_en": [
+      "She moved to New York",
+      "She never married and works as a shy, lonely librarian",
+      "She became a Hollywood star",
+      "She married Sam Wainwright"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Clarence, Mary'nin evlenmeyip kütüphanede çalıştığını gösterir.",
+    "explanation_en": "Mary is an unmarried, fearful librarian closing the library.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q28",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Şahane Hayat filmi hangi yılın Akademi Ödülleri'nde 5 dalda aday gösterilmiştir?",
+    "question_en": "How many Academy Award nominations did It's a Wonderful Life receive?",
+    "options_tr": [
+      "Hiç aday olmadı",
+      "10 dalda",
+      "5 dalda (En İyi Film, Yönetmen, Erkek Oyuncu, Kurgu, Ses)",
+      "1 dalda"
+    ],
+    "options_en": [
+      "None",
+      "10 nominations",
+      "5 nominations (Picture, Director, Actor, Editing, Sound)",
+      "1 nomination"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film 5 dalda Oscar'a aday gösterilmiştir (ancak o yıl The Best Years of Our Lives ödülleri toplamıştır).",
+    "explanation_en": "It received 5 Academy Award nominations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q29",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "James Stewart'ın bu filmi çekmeden hemen önce yaşadığı ve oyunculuğuna büyük derinlik katan gerçek hayat deneyimi neydi?",
+    "question_en": "What real-life experience had James Stewart just returned from before filming It's a Wonderful Life?",
+    "options_tr": [
+      "Üniversite profesörlüğü",
+      "Uzun bir hastalık",
+      "Broadway'de 10 yıl",
+      "II. Dünya Savaşı'nda ABD Hava Kuvvetleri'nde bombardıman pilotu olarak görev yapması"
+    ],
+    "options_en": [
+      "University teaching",
+      "A long illness",
+      "10 years on Broadway",
+      "Serving as a combat bomber pilot in the U.S. Army Air Forces during WWII"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "James Stewart savaştan yeni dönmüş ve travmatik anıların etkisiyle George'un çaresizliğini çok gerçekçi oynamıştır.",
+    "explanation_en": "Stewart had just returned from serving as a combat pilot in WWII.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q30",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde George Bailey'nin yaşadığı çaresizlik anında Martini'nin barında dua ettiği sahnede James Stewart nasıl bir tepki vermiştir?",
+    "question_en": "During the intense scene where George prays in despair at Martini's bar, what notable acting moment happened?",
+    "options_tr": [
+      "Şarkı söyledi",
+      "Stewart senaryoda olmamasına rağmen gözyaşlarına boğularak sahneyi son derece gerçekçi oynadı",
+      "Bardağı kırdı",
+      "Setten çıktı"
+    ],
+    "options_en": [
+      "He sang a song",
+      "Stewart unexpectedly broke down in real tears, moving the crew",
+      "He broke a glass",
+      "He walked off set"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Stewart duayı okurken gerçekten ağlamaya başlamış, Capra yakın planı sonradan optik büyütmeyle eklemiştir.",
+    "explanation_en": "Stewart genuinely broke down weeping while praying.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q31",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "James Stewart, Mary ile aynı telefonda Sam Wainwright'la konuşurken (ve yakınlaştıkları sahnede) Frank Capra sahneyi nasıl çekmiştir?",
+    "question_en": "In the famous 'buffalo gals' / shared telephone scene with Sam Wainwright, what happened behind the scenes?",
+    "options_tr": [
+      "Stewart sahnedeki kimyadan o kadar etkilendi ki tek çekimde (one take) tamamlandı",
+      "Donna Reed yoktu",
+      "Sahne 50 kez çekildi",
+      "Telefon bozuldu"
+    ],
+    "options_en": [
+      "The scene was so electric that Capra shot it in a single take",
+      "Donna Reed wasn't there",
+      "It took 50 takes",
+      "The phone broke"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sinema tarihinin en romantik anlarından biri olan telefon sahnesi büyük bir doğallıkla çekilmiştir.",
+    "explanation_en": "The telephone scene was famously captured with intense, natural chemistry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q32",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmdeki sahte kar efekti için set ekibi o döneme kadar kullanılan mısır gevreği yerine hangi yeni karışımı icat ederek teknik Oscar (Scientific/Technical Award) almıştır?",
+    "question_en": "What new fake-snow innovation developed for It's a Wonderful Life won a Technical Academy Award?",
+    "options_tr": [
+      "Su, köpük söndürücü (foamite), sabun ve şeker karışımı (gürültüsüz kar)",
+      "Gerçek buz kırma",
+      "Tuz ve pamuk",
+      "Talaş ve boya"
+    ],
+    "options_en": [
+      "A quiet mixture of foamite, soap, sugar, and water (replacing noisy painted cornflakes)",
+      "Crushed real ice",
+      "Salt and cotton",
+      "Sawdust and paint"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Önceden kullanılan boyalı mısır gevrekleri çok ses çıkardığı için diyaloglar dublajlanırdı; bu yeni sessiz kar teknik ödül almıştır.",
+    "explanation_en": "The silent foamite-and-soap snow mixture replaced noisy cornflakes and won a Technical Oscar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q33",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Mr. Potter rolünü canlandıran ve tekerlekli sandalyedeki ikonik kötü adamı oynayan efsanevi aktör kimdir?",
+    "question_en": "Who portrayed the wheelchair-using antagonist Henry F. Potter?",
+    "options_tr": [
+      "Claude Rains",
+      "Walter Huston",
+      "Edward G. Robinson",
+      "Lionel Barrymore"
+    ],
+    "options_en": [
+      "Claude Rains",
+      "Walter Huston",
+      "Edward G. Robinson",
+      "Lionel Barrymore"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lionel Barrymore (gerçek hayatta da artrit nedeniyle tekerlekli sandalye kullanıyordu) Mr. Potter'ı oynamıştır.",
+    "explanation_en": "Lionel Barrymore played Mr. Potter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q34",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "George Bailey ile Mary'nin düğün gecesinde kaldıkları metruk evde elektrik ve su yokken arkadaşları Ernie ve Bert dışarıda ne yaparlar?",
+    "question_en": "On George and Mary's improvised honeymoon inside the leaky old house, what do Ernie and Bert do outside in the rain?",
+    "options_tr": [
+      "Pencere önünde aşk şarkısı çalıp söylerler ve evi dekore ederler",
+      "Nöbet tutarlar",
+      "Çatıyı onarırlar",
+      "Araba yıkarlar"
+    ],
+    "options_en": [
+      "They serenade the couple with music outside in the rain",
+      "They stand guard",
+      "They fix the roof",
+      "They wash the car"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ernie ve Bert yağmur altında pencereden müzikle serenat yaparlar.",
+    "explanation_en": "Bert and Ernie serenade them from outside in the rain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q35",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "George'un kızı Zuzu'nun okuldan dönerken hasta olmasına ne sebep olmuştur?",
+    "question_en": "Why does little Zuzu catch a cold on Christmas Eve?",
+    "options_tr": [
+      "Çiçek yarışmasında ödül kazandığı gülünü donmasın diye ceketinin içine koyup önünü açık bıraktığı için",
+      "Pencereyi açık unuttuğu için",
+      "Buzlu suya düştüğü için",
+      "Karda kardan adam yaptığı için"
+    ],
+    "options_en": [
+      "She unbuttoned her coat to keep her prize rose from freezing",
+      "Leaving the window open",
+      "Falling in icy water",
+      "Making a snowman"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Zuzu gülünü korumak için paltosunun düğmelerini çözmüştür; George gülün dökülen yapraklarını cebine koyar.",
+    "explanation_en": "She unbuttoned her coat to protect her flower, leading to the 'Zuzu's petals' motif.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q36",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "AFI'nın '100 Years...100 Cheers' (En İlham Verici Filmler) listesinde Şahane Hayat kaçıncı sırada yer almıştır?",
+    "question_en": "What rank did It's a Wonderful Life achieve on AFI's list of the 100 Most Inspiring Movies (100 Cheers)?",
+    "options_tr": [
+      "50. sıra",
+      "10. sıra",
+      "25. sıra",
+      "1. sıra"
+    ],
+    "options_en": [
+      "50th",
+      "10th",
+      "25th",
+      "1st"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film Amerikan Film Enstitüsü tarafından tüm zamanların en ilham verici 1 numaralı filmi seçilmiştir.",
+    "explanation_en": "It was ranked #1 on AFI's list of most inspiring American films.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q37",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "George Bailey Noel arifesinde intihar etmek üzere köprüden atlamak isterken Clarence nasıl bir planla onu durdurur?",
+    "question_en": "How does Clarence stop George from jumping off the bridge?",
+    "options_tr": [
+      "Kendisi nehre atlayıp boğuluyormuş gibi yaparak George'un onu kurtarmasını sağlar",
+      "Onu havada yakalar",
+      "Köprüyü kapatır",
+      "Polisi çağırır"
+    ],
+    "options_en": [
+      "He jumps into the icy river himself so George jumps in to save him",
+      "He catches him mid-air",
+      "He blocks the bridge",
+      "He calls the police"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Clarence, George'un başkalarına yardım etme içgüdüsünü bildiği için önce kendisi suya atlar.",
+    "explanation_en": "Knowing George would save someone in danger, Clarence jumps in first.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q38",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Alternatif evrende (Pottersville'de) eczacı Mr. Gower'ın başına ne gelmiştir?",
+    "question_en": "What has happened to pharmacist Mr. Gower in the Pottersville alternate reality?",
+    "options_tr": [
+      "Belediye başkanı olmuştur",
+      "George zehirli reçeteyi durduramadığı için 20 yıl hapis yatmış ve alkolik bir dilenciye dönüşmüştür",
+      "Zengin olmuştur",
+      "Kasabadan taşınmıştır"
+    ],
+    "options_en": [
+      "He became mayor",
+      "He went to prison for 20 years for accidentally poisoning a child and became a homeless alcoholic",
+      "He became rich",
+      "He moved away"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "George olmadığı için yanlış reçete çocuğun ölümüne yol açmış ve Mr. Gower'ın hayatı mahvolmuştur.",
+    "explanation_en": "Without George, Gower accidentally poisoned the boy, served 20 years, and is mocked as a drunk.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q39",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda kasaba halkının George'a getirdiği paraları koydukları büyük eşya nedir?",
+    "question_en": "In the emotional finale, what does the townspeople's money pour into on the table?",
+    "options_tr": [
+      "Bir piyano kutusu",
+      "Büyük bir çamaşır sepeti (wicker laundry basket)",
+      "Bir altın kasa",
+      "Bir deri bavul"
+    ],
+    "options_en": [
+      "A piano box",
+      "A large wicker laundry basket",
+      "A gold safe",
+      "A leather suitcase"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kasaba halkı masadaki çamaşır sepetini banknotlar ve madeni paralarla doldurur.",
+    "explanation_en": "Townspeople dump cash and coins into a large laundry basket.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q40",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Bedford Falls'taki sevimli karakterlerden bankanın denetçisi Mr. Welch veya banka müfettişinin (bank examiner) Noel gecesi yaptığı şey nedir?",
+    "question_en": "What does the bank examiner Mr. Carter do at the end of the film when he sees the townspeople helping George?",
+    "options_tr": [
+      "Evi mühürler",
+      "O da kendi cebinden para çıkarıp sepete atar ve tutuklama emrini yırtar",
+      "Potter'a telefon açar",
+      "George'u yine de tutuklar"
+    ],
+    "options_en": [
+      "He seals the house",
+      "He drops his own money into the basket (and joins the celebration)",
+      "He calls Potter",
+      "He arrests George anyway"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Müfettiş ve şerif bile George'un iyiliğini görünce sepete para bırakıp kutlamaya katılır.",
+    "explanation_en": "Even the bank examiner contributes money to the basket.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q41",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmdeki George Bailey karakterinin annesi Ma Bailey'yi hangi aktris canlandırmıştır?",
+    "question_en": "Which actress played George's mother, Ma Bailey?",
+    "options_tr": [
+      "Jane Darwell",
+      "Spring Byington",
+      "Ethel Barrymore",
+      "Beulah Bondi"
+    ],
+    "options_en": [
+      "Jane Darwell",
+      "Spring Byington",
+      "Ethel Barrymore",
+      "Beulah Bondi"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "James Stewart'ın başka filmlerinde de annesini oynayan Beulah Bondi, Ma Bailey rolündedir.",
+    "explanation_en": "Beulah Bondi played Ma Bailey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q42",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Uncle Billy'nin George'un hayatındaki ve şirketindeki sevimli ama dağınık özelliğini simgeleyen beslediği hayvanlar nelerdir?",
+    "question_en": "What pets does scatterbrained Uncle Billy famously keep at home and around the office?",
+    "options_tr": [
+      "Siyah bir kedi",
+      "Bir papağan",
+      "Sadece iki bulldog",
+      "Bir kuzgun (Jimmy the Raven), bir sincap ve kuşlar"
+    ],
+    "options_en": [
+      "A black cat",
+      "A parrot",
+      "Two bulldogs",
+      "A raven (Jimmy the Raven), a squirrel, and birds"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Uncle Billy omzunda bir kuzgunla (Jimmy the Raven) dolaşır ve parmağına hatırlatıcı ipler bağlar.",
+    "explanation_en": "Uncle Billy keeps a pet raven (Jimmy), a squirrel, and birds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q43",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "George'un kızı Zuzu ve diğer çocuklarının sayısı kaçtır?",
+    "question_en": "How many children do George and Mary Bailey have?",
+    "options_tr": [
+      "6 çocuk",
+      "2 çocuk",
+      "1 çocuk",
+      "4 çocuk (Pete, Janie, Zuzu ve Tommy)"
+    ],
+    "options_en": [
+      "Six",
+      "Two",
+      "One",
+      "Four children (Pete, Janie, Zuzu, and Tommy)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bailey çiftinin dört çocuğu vardır: Pete, Janie, Zuzu ve Tommy.",
+    "explanation_en": "They have four children: Pete, Janie, Zuzu, and Tommy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q44",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Film 1946'da çekilirken senaryonun yazımına Frank Capra'nın yanı sıra hangi ikili imza atmıştır?",
+    "question_en": "Who co-wrote the screenplay for It's a Wonderful Life with Frank Capra?",
+    "options_tr": [
+      "Ben Hecht ve Charles MacArthur",
+      "Dalton Trumbo",
+      "Billy Wilder ve Charles Brackett",
+      "Frances Goodrich ve Albert Hackett"
+    ],
+    "options_en": [
+      "Ben Hecht and Charles MacArthur",
+      "Dalton Trumbo",
+      "Billy Wilder and Charles Brackett",
+      "Frances Goodrich and Albert Hackett"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Senaryoyu Frances Goodrich, Albert Hackett ve Frank Capra yazmıştır.",
+    "explanation_en": "Frances Goodrich and Albert Hackett co-wrote the screenplay with Capra.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q45",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin 'Mary, sana ayı kementle yakalayıp vereyim mi?' dediği sahnede hangi nesne etrafında yürürler?",
+    "question_en": "In the famous 'lasso the moon' dialogue, what are George and Mary standing near while walking home from the dance?",
+    "options_tr": [
+      "Kilise bahçesinde",
+      "Eski Granville evi (320 Sycamore) önündeki sokakta",
+      "Tren garında",
+      "Köprünün üzerinde"
+    ],
+    "options_en": [
+      "In a churchyard",
+      "Along the street toward the old Granville house",
+      "At the train station",
+      "On the bridge"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İkili bornoz ve eski kıyafetlerle yürürken George isterse ona ayı kementle yakalayıp verebileceğini söyler.",
+    "explanation_en": "They walk in borrowed clothes toward the old Granville house.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q46",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Clarence'ın George'un yanına gönderilmeden önce cennette yıldızlar arasında konuşan iki baş meleğin adları nedir?",
+    "question_en": "At the start of the film, what are the names of the two celestial beings discussing George Bailey before summoning Clarence?",
+    "options_tr": [
+      "Franklin ve Joseph",
+      "Gabriel ve Raphael",
+      "Peter ve Paul",
+      "Adam ve Noah"
+    ],
+    "options_en": [
+      "Franklin and Joseph",
+      "Gabriel and Raphael",
+      "Peter and Paul",
+      "Adam and Noah"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin açılışında kasabadan gelen duaları dinleyen yıldızlar Franklin ve Joseph'tir.",
+    "explanation_en": "Franklin and Joseph discuss George before assigning Clarence.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q47",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Clarence'ın 200 yıldır kanatlarını kazanamamasının sebebi olarak cennette hangi özelliği söylenir?",
+    "question_en": "Why has Clarence waited over 200 years to earn his wings?",
+    "options_tr": [
+      "'Bir tavşanın zekasına ama bir çocuğun inancına sahip olması' (IQ'su düşük ama kalbi temiz)",
+      "İnsanlardan korkması",
+      "Sürekli kuralları çiğnemesi",
+      "Çok tembel olması"
+    ],
+    "options_en": [
+      "He has 'the IQ of a rabbit' but 'the faith of a child'",
+      "He fears humans",
+      "He breaks rules",
+      "He is too lazy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Joseph, Clarence için 'tavşan kadar zekası var ama çocuk kadar saf inancı var' der.",
+    "explanation_en": "He is described as having 'the IQ of a rabbit, but the faith of a child.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q48",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "George Bailey'nin Potter'ın kendisine teklif ettiği yıllık 20.000 dolarlık yüksek maaşlı işi reddetmesinin sebebi nedir?",
+    "question_en": "Why does George reject Mr. Potter's lucrative $20,000-a-year job offer?",
+    "options_tr": [
+      "New York'a gitmek istediği için",
+      "Mary izin vermediği için",
+      "Maaşı az bulduğu için",
+      "Potter'ın Building and Loan'ı kapatıp kasaba halkını sömürmesine göz yummak istemediği için"
+    ],
+    "options_en": [
+      "He wanted to move to NYC",
+      "Mary forbade it",
+      "Salary was too low",
+      "Because accepting it would mean shutting down the Building and Loan and leaving the town at Potter's mercy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "George önce cazip gelse de Potter'ın elini sıkınca bunun babasının mirasına ihanet olacağını anlayıp reddeder.",
+    "explanation_en": "George realizes it would betray his father's legacy and leave townspeople at Potter's mercy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q49",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Şahane Hayat filmi hangi yıl ABD Kongre Kütüphanesi Ulusal Film Arşivi'ne seçilmiştir?",
+    "question_en": "In what year was It's a Wonderful Life selected for the U.S. National Film Registry?",
+    "options_tr": [
+      "2010",
+      "1980",
+      "2000",
+      "1990"
+    ],
+    "options_en": [
+      "2010",
+      "1980",
+      "2000",
+      "1990"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 1990 yılında Kongre Kütüphanesi tarafından Ulusal Film Arşivi'ne alınmıştır.",
+    "explanation_en": "It was inducted into the National Film Registry in 1990.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_021_q50",
+    "showId": "movie_021",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Supernatural dizisinin 4. sezon 17. bölümü olan 'It's a Terrible Life' (Ekşi Şeyler'e göre) hangi yönüyle Şahane Hayat filmine gönderme yapar?",
+    "question_en": "According to Ekşi Şeyler, how does Supernatural's episode 'It's a Terrible Life' reference It's a Wonderful Life?",
+    "options_tr": [
+      "Noel gecesi geçmesiyle",
+      "Dean'in avcı geçmişini unutup alternatif bir gerçeklikte sıradan bir ofis çalışanı olarak uyanmasıyla",
+      "Bir bankanın soyulmasıyla",
+      "Bir meleğin kanat kazanmasıyla"
+    ],
+    "options_en": [
+      "Being set on Christmas Eve",
+      "Dean wakes up in an alternate reality as an ordinary office worker with no memory of hunting",
+      "A bank robbery",
+      "An angel earning wings"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ekşi Şeyler, bölümün Dean'in alternatif gerçeklikte yaşamın değerini sorgulamasıyla Frank Capra klasiğine gönderme yaptığını belirtir.",
+    "explanation_en": "Ekşi Şeyler notes the episode parodies Capra's classic by placing Dean in an alternate reality.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

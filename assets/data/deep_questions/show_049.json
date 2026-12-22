@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_049_q01",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Curb Your Enthusiasm dizisinin yaratıcısı ve dizide kendisinin kurgusal versiyonunu canlandıran ünlü komedyen kimdir?",
+    "question_en": "Who created Curb Your Enthusiasm and stars as a semi-fictionalized version of himself?",
+    "options_tr": [
+      "Larry David",
+      "Jerry Seinfeld",
+      "Jeff Garlin",
+      "Richard Lewis"
+    ],
+    "options_en": [
+      "Larry David",
+      "Jerry Seinfeld",
+      "Jeff Garlin",
+      "Richard Lewis"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Seinfeld dizisinin ortak yaratıcısı Larry David, Curb Your Enthusiasm'da kendisini canlandırır.",
+    "explanation_en": "Seinfeld co-creator Larry David stars as a semi-fictionalized version of himself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q02",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Larry David'in dizide bir şeyden memnun kaldığında veya bir durumu onayladığında ellerini ovuşturarak söylediği meşhur üç kelimeli repliği nedir?",
+    "question_en": "What famous line does Larry David say when he approves of something or feels pleased?",
+    "options_tr": [
+      "Not bad at all",
+      "Pretty, pretty, pretty good",
+      "That's fantastic",
+      "Very, very nice"
+    ],
+    "options_en": [
+      "Not bad at all",
+      "Pretty, pretty, pretty good",
+      "That's fantastic",
+      "Very, very nice"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Pretty, pretty, pretty good' (genelde 'prettay, prettay, prettay good' diye telaffuz edilir) dizinin en ikonik sloganıdır.",
+    "explanation_en": "'Pretty, pretty, pretty good' is Larry David's signature catchphrase across the entire series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q03",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Larry'nin menajeri ve en yakın arkadaşı Jeff Greene'in evli olduğu, Larry'ye sık sık bağırarak evinden kovan keskin dilli karakter kimdir?",
+    "question_en": "Who is Jeff Greene's sharp-tongued wife who frequently screams at Larry and kicks him out of her house?",
+    "options_tr": [
+      "Cheryl David",
+      "Wanda Sykes",
+      "Susie Greene",
+      "Mocha Joe"
+    ],
+    "options_en": [
+      "Cheryl David",
+      "Wanda Sykes",
+      "Susie Greene",
+      "Mocha Joe"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Susie Essman tarafından canlandırılan Susie Greene, 'Get the fuck out of my house, Larry!' çıkışlarıyla meşhurdur.",
+    "explanation_en": "Played by Susie Essman, Susie Greene is famous for screaming at Larry and kicking him out of her house.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q04",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "6. sezondan itibaren Larry David'in ev arkadaşı olan, ona absürt ama kendine has hayat tavsiyeleri veren karakter kimdir?",
+    "question_en": "Who moves into Larry David's house starting in Season 6 and becomes his loyal, eccentric roommate?",
+    "options_tr": [
+      "Richard Lewis",
+      "Funkhouser",
+      "Ted Danson",
+      "Leon Black"
+    ],
+    "options_en": [
+      "Richard Lewis",
+      "Funkhouser",
+      "Ted Danson",
+      "Leon Black"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "J.B. Smoove'un canlandırdığı Leon Black, 'Get in that ass, Larry' gibi tavsiyeleriyle dizinin vazgeçilmezlerinden biridir.",
+    "explanation_en": "Played by J.B. Smoove, Leon Black becomes Larry's outspoken housemate from Season 6 onward.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q05",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Larry'nin otoparkta iki park yerinin ortasına araba bırakan sürücülere taktığı meşhur lakap nedir?",
+    "question_en": "What term does Larry coin for drivers who park across two parking spaces?",
+    "options_tr": [
+      "Pig parker",
+      "Space hog",
+      "Double dipper",
+      "Line crosser"
+    ],
+    "options_en": [
+      "Pig parker",
+      "Space hog",
+      "Double dipper",
+      "Line crosser"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Larry'nin 'Pig parker' terimi hayranlar arasında günlük hayata yerleşmiş en popüler Curb ifadelerindendir.",
+    "explanation_en": "Larry's term 'Pig parker' for bad parkers became one of the most widely adopted phrases from the show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q06",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Curb Your Enthusiasm dizisi kaç sezon sürmüş ve hangi yıl final yapmıştır?",
+    "question_en": "How many seasons did Curb Your Enthusiasm run, and in what year did its series finale air?",
+    "options_tr": [
+      "10 sezon (2020)",
+      "12 sezon (2024)",
+      "9 sezon (2017)",
+      "11 sezon (2021)"
+    ],
+    "options_en": [
+      "10 seasons (2020)",
+      "12 seasons (2024)",
+      "9 seasons (2017)",
+      "11 seasons (2021)"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizi 2000–2024 arasında 12 sezon (120 bölüm + 1999 özel bölümü) yayınlanmıştır.",
+    "explanation_en": "The series ran for 12 seasons (120 episodes plus the 1999 special), concluding in April 2024.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q07",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki nefis tavuk tabağı ve lokanta tabelası, Reddit ve hayran anketlerinde sıkça tüm zamanların en iyi bölümü seçilen hangi 8. sezon bölümünü simgeler?",
+    "question_en": "The delicious roast chicken platter shown here symbolizes which Season 8 episode frequently voted the best Curb episode by fans?",
+    "options_tr": [
+      "The Chicken Wing",
+      "Kosher Kitchen",
+      "Palestinian Chicken",
+      "The Deli Dispute"
+    ],
+    "options_en": [
+      "The Chicken Wing",
+      "Kosher Kitchen",
+      "Palestinian Chicken",
+      "The Deli Dispute"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "8. sezonun 3. bölümü 'Palestinian Chicken', Larry'nin o meşhur kararsız bakışıyla biten kült bir bölümdür.",
+    "explanation_en": "Season 8 Episode 3 'Palestinian Chicken' is a fan-favorite classic ending with Larry's conflicted stare.",
+    "imageAsset": "assets/images/questions/show_049_q07.png",
+    "visualPrompt_en": "A golden roasted spiced chicken platter with warm flatbread and garlic sauce on a modest restaurant table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q08",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki soğuk kahve fincanı ve sallanan masa, 10. sezonda Larry'nin sırf Mocha Joe'dan intikam almak için yan dükkana açtığı hangi kavramı ('spite store') simgeler?",
+    "question_en": "The lukewarm coffee cup and wobbly table shown here represent Larry's revenge business in Season 10—what does he open next to Mocha Joe's?",
+    "options_tr": [
+      "Larry's Beans",
+      "David's Diner",
+      "Pretty Good Coffee",
+      "Latte Larry's (Bir 'spite store' / inat dükkanı)"
+    ],
+    "options_en": [
+      "Larry's Beans",
+      "David's Diner",
+      "Pretty Good Coffee",
+      "Latte Larry's (a 'spite store')"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mocha Joe'nun masalarının sallanmasına ve kahvesinin ılık olmasına kızan Larry, yanına 'Latte Larry's' adında bir inat dükkanı ('spite store') açar.",
+    "explanation_en": "Annoyed by Mocha Joe's wobbly tables and lukewarm coffee, Larry opens a 'spite store' right next door called Latte Larry's.",
+    "imageAsset": "assets/images/questions/show_049_q08.png",
+    "visualPrompt_en": "A steaming coffee mug on a slightly tilted wobbly small cafe table beside a tray of dry scones, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q09",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli, sirk/tuba benzeri İtalyan melodisi, Larry David'in başına her türlü sosyal felaket geldiğinde jenerikte çalan hangi tema müziğidir?",
+    "question_en": "This jaunty tuba-and-strings Italian piece plays whenever Larry lands in social disaster—what is the name of the show's theme?",
+    "options_tr": [
+      "Frolic (Luciano Michelini)",
+      "Seinfeld Theme",
+      "The Entertainer",
+      "Funiculì, Funiculà"
+    ],
+    "options_en": [
+      "Frolic (Luciano Michelini)",
+      "Seinfeld Theme",
+      "The Entertainer",
+      "Funiculì, Funiculà"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Luciano Michelini'nin 1974 tarihli 'Frolic' parçası, Curb Your Enthusiasm sayesinde internetin evrensel 'işler sarpa sardı' müziği haline gelmiştir.",
+    "explanation_en": "Luciano Michelini's 1974 piece 'Frolic' became the universal meme soundtrack for awkward disasters thanks to Curb.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_049_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated jaunty Italian tuba, pizzicato strings, and mandolin comedy theme."
+  },
+  {
+    "id": "show_049_q10",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu uzun ve kuşkulu 'Okay...' tepkisi, Larry'nin birinin yalan söylediğini düşündüğünde yaptığı hangi meşhur görsel/işitsel rutinin parçasıdır?",
+    "question_en": "This drawn-out, skeptical 'Okay...' belongs to which signature Larry David confrontation habit?",
+    "options_tr": [
+      "Kahkaha krizi",
+      "Şüpheli göz kısma ve karşılıklı bakışma düellosu (Stare-down)",
+      "Kapıyı çarpıp gitme",
+      "Alkışlama"
+    ],
+    "options_en": [
+      "Laughing fit",
+      "The skeptical squinting stare-down",
+      "Slamming the door",
+      "Slow clapping"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Larry birinin yalanından şüphelendiğinde gözlerini kısıp karşısındakine dik dik bakar, ardından 'Okay...' der.",
+    "explanation_en": "Whenever Larry suspects someone is lying, he initiates an intense squinting stare-down followed by a deadpan 'Okay...'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_049_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated dry, skeptical older male voice saying a drawn-out '...Okay.'"
+  },
+  {
+    "id": "show_049_q11",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Curb Your Enthusiasm'da Larry'nin bir arkadaşının masasına bardağını bardak altlığı olmadan koyması üzerine çıkardığı ve bölüm boyu savunduğu ilke nedir?",
+    "question_en": "What principle does Larry vehemently defend after being accused of leaving a water ring on Julia Louis-Dreyfus's antique table?",
+    "options_tr": [
+      "Use a coaster",
+      "Clean as you go",
+      "Do you respect wood? (Ahşaba saygı duyar mısın?)",
+      "Glass over plastic"
+    ],
+    "options_en": [
+      "Use a coaster",
+      "Clean as you go",
+      "Do you respect wood?",
+      "Glass over plastic"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Larry'nin herkese 'Do you respect wood?' diye sorması dizinin en klasik sahnelerinden biridir.",
+    "explanation_en": "Larry relentlessly interrogates people with 'Do you respect wood?' throughout the episode.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q12",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dizinin 1. sezonunda Larry'nin teyzesi için gazeteye verdiği ölüm ilanındaki tek harflik yazım hatası, 'Beloved Aunt' yerine ne basılmasına yol açar?",
+    "question_en": "In Season 1, a one-letter typo in an obituary Larry wrote turns 'Beloved Aunt' into what disastrous phrase?",
+    "options_tr": [
+      "Beloved Ant",
+      "Beloved Hunt",
+      "Beloved Uncle",
+      "Beloved Cunt"
+    ],
+    "options_en": [
+      "Beloved Ant",
+      "Beloved Hunt",
+      "Beloved Uncle",
+      "Beloved Cunt"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gazete dizgisindeki tek harflik hata yüzünden tüm aile Larry'ye öfkelenir; Chris Martin bile röportajlarında bu sahneyi anmıştır.",
+    "explanation_en": "A one-letter newspaper typo turns 'Beloved Aunt' into 'Beloved Cunt', causing massive family outrage.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q13",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dizinin senaryo yazım ve oyunculuk süreci geleneksel sitcom'lardan nasıl ayrılır?",
+    "question_en": "How does the writing and filming process of Curb Your Enthusiasm differ from traditional scripted sitcoms?",
+    "options_tr": [
+      "Sadece 7–10 sayfalık bir olay örgüsü taslağı vardır; diyalogların tamamı oyuncular tarafından doğaçlama (improv) oynanır",
+      "Tamamen seyircili canlı çekilir",
+      "Her sahne tek çekimde biter",
+      "Senaryoları yapay zeka yazar"
+    ],
+    "options_en": [
+      "Actors work from a brief story outline and improvise all the dialogue",
+      "Filmed live in front of an audience",
+      "Every scene is shot in one single take",
+      "Scripts are written by fans"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Larry David sahnelerin akışını içeren kısa bir taslak yazar; oyuncular kamera önünde diyalogları doğaçlama üretir.",
+    "explanation_en": "David writes a brief story outline, and the cast improvises the actual dialogue on set.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q14",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "4. sezonda Larry'nin Mel Brooks tarafından Broadway'deki hangi müzikalde başrolü oynamak üzere seçilmesi tüm sezonun ana hikayesini oluşturur?",
+    "question_en": "In Season 4, Mel Brooks casts Larry David in the lead role of which Broadway musical?",
+    "options_tr": [
+      "The Lion King",
+      "The Producers",
+      "Hamilton",
+      "Spamalot"
+    ],
+    "options_en": [
+      "The Lion King",
+      "The Producers",
+      "Hamilton",
+      "Spamalot"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mel Brooks, David Schwimmer ile birlikte Larry'yi 'The Producers' müzikalinde Max Bialystock rolüne seçer (Mel Brooks onu aslında başarısız olup oyunu kapatsın diye seçmiştir).",
+    "explanation_en": "Mel Brooks casts Larry alongside David Schwimmer in 'The Producers'—hoping Larry will bomb and close the show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q15",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "7. sezonda Larry'nin eski eşi Cheryl'i geri kazanmak için kullandığı büyük televizyon projesi nedir?",
+    "question_en": "In Season 7, what major television event does Larry organize largely as a scheme to win back his ex-wife Cheryl?",
+    "options_tr": [
+      "Yeni bir yarışma programı",
+      "Curb Belgeseli",
+      "Seinfeld kadrosunu yeniden bir araya getiren bir 'Seinfeld' reunion bölümü",
+      "Bir gece talk şovu"
+    ],
+    "options_en": [
+      "A new game show",
+      "A Curb documentary",
+      "A Seinfeld reunion special with the original cast",
+      "A late-night talk show"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Seinfeld'in Jerry, George, Elaine ve Kramer oyuncuları 7. sezonda kendilerinin kurgusal halleriyle geri döner.",
+    "explanation_en": "Jerry Seinfeld, Jason Alexander, Julia Louis-Dreyfus, and Michael Richards all return for the Season 7 Seinfeld reunion arc.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q16",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "6. sezonda Larry ve Cheryl'in evlerine aldıkları Blacks ailesinin soyadının yarattığı ironik durum nedir?",
+    "question_en": "What is the ironic joke behind the surname of the Black family whom Larry and Cheryl take in during Season 6?",
+    "options_tr": [
+      "Hepsi doktordur",
+      "Hepsinin aynı ada sahip olması",
+      "Ünlü şarkıcı olmaları",
+      "Siyahi bir ailenin soyadının gerçekten 'Black' olması ve Larry'nin bunu söylerken sürekli garip durumlara düşmesi"
+    ],
+    "options_en": [
+      "They are all doctors",
+      "They all share the same first name",
+      "They are famous singers",
+      "The African-American family's actual surname is 'Black', causing endless awkwardness for Larry"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Loretta ve Leon Black'in soyadı yüzünden Larry her konuşmada yanlış anlaşılmaktan kurtulamaz.",
+    "explanation_en": "Having an African-American family whose actual last name is 'Black' leads to constant awkward misunderstandings for Larry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q17",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Larry'nin 8. sezonda New York'a gittiğinde komşusu olan ve tekerlekli sandalyesi, Parkinson belirtileri veya gürültüsü yüzünden kendisini bilerek rahatsız ettiğine inandığı ünlü aktör kimdir?",
+    "question_en": "In Season 8's New York arc, which famous actor (playing himself) does Larry suspect is intentionally harassing him from the apartment upstairs?",
+    "options_tr": [
+      "Michael J. Fox",
+      "Al Pacino",
+      "Robert De Niro",
+      "Bill Murray"
+    ],
+    "options_en": [
+      "Michael J. Fox",
+      "Al Pacino",
+      "Robert De Niro",
+      "Bill Murray"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Larry vs. Michael J. Fox' bölümünde Larry, Fox'un salladığı gazozu bilerek üstüne sıçrattığından şüphelenir.",
+    "explanation_en": "In 'Larry vs. Michael J. Fox', Larry becomes convinced Fox is using his Parkinson's symptoms to mess with him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q18",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki koparılmış bez bebek kafası, 2. sezonda Susie Greene'in Larry ve Jeff'e öfkeden küplere binip 'Nerde benim çocuğumun kafası?!' diye bağırdığı hangi efsanevi bölümü simgeler?",
+    "question_en": "The decapitated doll head shown here symbolizes which classic Season 2 episode where Susie Greene loses her mind at Larry and Jeff?",
+    "options_tr": [
+      "The Car Salesman",
+      "The Doll",
+      "Trick or Treat",
+      "The Baptism"
+    ],
+    "options_en": [
+      "The Car Salesman",
+      "The Doll",
+      "Trick or Treat",
+      "The Baptism"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Larry, Jeff'in kızının 'Judy' adlı oyuncak bebeğinin saçını kesince Susie 'Bring me the fucking head!' diye ortalığı yıkar.",
+    "explanation_en": "After Larry cuts the hair off Jeff's daughter's doll Judy, Susie screams for them to bring back the head.",
+    "imageAsset": "assets/images/questions/show_049_q18.png",
+    "visualPrompt_en": "A vintage porcelain-style plastic doll head with neatly chopped blonde hair resting on a manicured suburban lawn, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q19",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı golf şapkası, Larry'nin insanları kendisinden uzak tutmak ve boş masa kapmak için taktığı hangi güncel şakayı simgeler?",
+    "question_en": "The red baseball cap shown here is used by Larry in Season 10 as a 'people repellent'—what does he discover it allows him to do?",
+    "options_tr": [
+      "Ücretsiz yemek yemek",
+      "Golf kulübüne bedava girmek",
+      "İnsanların yanına oturmasını engelleyip her yerde yalnız kalmak",
+      "Trafik cezasından kurtulmak"
+    ],
+    "options_en": [
+      "Get free meals",
+      "Enter a golf club for free",
+      "Repel people so nobody sits next to him or talks to him",
+      "Avoid traffic tickets"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Larry kırmızı MAGA şapkası taktığında insanların ondan uzak durduğunu fark edince bunu sosyal kalkan olarak kullanır.",
+    "explanation_en": "Larry realizes wearing a red MAGA hat keeps people away from him, using it as a social-distancing tool.",
+    "imageAsset": "assets/images/questions/show_049_q19.png",
+    "visualPrompt_en": "A plain bright red cotton baseball cap sitting on an empty restaurant booth seat next to a menu, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q20",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki çizilmiş pantolon önü ve tuhaf bakış, dizinin ilk özel bölümünde sinema salonunda Larry'nin başına dert açan hangi 'pantolon çadırı' (pants tent) olayını simgeler?",
+    "question_en": "The bunched-up trousers shown here symbolize which iconic Season 1 premiere awkwardness ('The Pants Tent')?",
+    "options_tr": [
+      "Pantolonunun yırtılması",
+      "Ayakkabısının çıkması",
+      "Yanlış beden pantolon giymesi",
+      "Otururken fermuar bölgesinin kabarık durması yüzünden yanlış anlaşılması"
+    ],
+    "options_en": [
+      "His pants ripping",
+      "Losing his shoe",
+      "Wearing the wrong size",
+      "An optical illusion of bunched-up trouser fabric making people think he's aroused"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'The Pants Tent' bölümünde Larry pantolonunun önünün otururken katlanıp yanlış anlaşılmasından dert yanar.",
+    "explanation_en": "In 'The Pants Tent', Larry deals with the embarrassment of bunched-up trouser fabric creating an unfortunate illusion.",
+    "imageAsset": "assets/images/questions/show_049_q20.png",
+    "visualPrompt_en": "A pair of khaki chino trousers folded on a cinema seat with a small awkward fabric crease, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q21",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sinirli kadın sesi, Susie Greene'in her tartışmada Larry'yi evden kovarken kullandığı hangi klasik üsluptur?",
+    "question_en": "This furious, high-volume scolding voice represents Susie Greene's signature reaction whenever she catches Larry and Jeff in a lie—what is it?",
+    "options_tr": [
+      "Dört harfli küfürlerle dolu yüksek sesli 'Get the fuck out of my house!' çıkışı",
+      "Fısıltıyla tehdit",
+      "Ağlayarak sitem",
+      "Polis çağırma"
+    ],
+    "options_en": [
+      "Explosive profanity-laced tirade ending with 'Get the fuck out of my house!'",
+      "Whispered threat",
+      "Crying quietly",
+      "Calling the police"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Susie'nin kapıyı işaret ederek savurduğu küfürlü tiratlar Curb'ün en beklenen anlarındandır.",
+    "explanation_en": "Susie's explosive, profanity-laced tirades kicking Larry out of her house are a staple of every season.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_049_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated furious New York female voice yelling 'You four-eyed fuck, get out of my house!'"
+  },
+  {
+    "id": "show_049_q22",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu dramatik mırıldanma, Larry'nin sokakta hangi bestecinin müziğini ıslıkla/mırıldanarak çaldığı için bir Yahudi tarafından 'kendi halkına ihanetle' suçlandığı bölümde duyulur?",
+    "question_en": "In 'The Car Pool Lane' or 'The Ski Lift' era, which composer's music does Larry hum outside a movie theater, sparking outrage?",
+    "options_tr": [
+      "Mozart",
+      "Richard Wagner",
+      "Beethoven",
+      "Chopin"
+    ],
+    "options_en": [
+      "Mozart",
+      "Richard Wagner",
+      "Beethoven",
+      "Chopin"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Larry'nin sokakta Wagner mırıldanması üzerine bir yabancıyla tartışıp ona orkestrayla Wagner konseri vermeye kalkması çok ünlüdür.",
+    "explanation_en": "Larry sparks outrage by humming Richard Wagner on the street, eventually hiring an orchestra to play Wagner outside the man's house.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_049_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated dramatic orchestral brass leitmotif reminiscent of 19th-century German opera."
+  },
+  {
+    "id": "show_049_q23",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Larry'nin bir eskort tutmasının tek amacı nedir (ki bu durum onu 'The Car Pool Lane' bölümünde bambaşka bir belaya sokar)?",
+    "question_en": "In the classic Season 4 episode 'The Car Pool Lane', why does Larry hire a sex worker named Monena?",
+    "options_tr": [
+      "Eşini kıskandırmak için",
+      "Film araştırması için",
+      "Beyzbol maçına yetişmek için otoyoldaki 2+ kişilik hızlı şeridi (carpool lane) kullanabilmek için",
+      "Jeff'e şaka yapmak için"
+    ],
+    "options_en": [
+      "To make his wife jealous",
+      "For script research",
+      "So he can legally drive in the carpool lane to make it to a Dodgers game",
+      "To prank Jeff"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Aynı bölümde Larry'nin aldığı kenevirin tesadüfen gerçek bir cinayet davasındaki bir adamı aklaması da efsanedir (Netflix'teki 'Long Shot' belgeseline konu olmuştur).",
+    "explanation_en": "Remarkably, raw footage from that exact Dodgers Stadium episode later helped exonerate an innocent man in a real murder trial.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q24",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. sezonda Larry, bir restoran sahibinin kızıyla konuşurken neden gizlice kendi böbreğini Richard Lewis'e vermemek için bahaneler arar?",
+    "question_en": "In Season 5, why does Larry try to avoid donating his kidney to his best friend Richard Lewis?",
+    "options_tr": [
+      "Kan grubu uymadığı için",
+      "Cheryl izin vermediği için",
+      "Doktordan korktuğu için",
+      "Larry kendi böbreğine ihtiyacı olabileceğini düşünüp kuzeni Andy veya başkalarının vermesini ister"
+    ],
+    "options_en": [
+      "Incompatible blood type",
+      "Cheryl forbids him",
+      "Fear of hospitals",
+      "Larry fears he might need it himself and tries to pass the buck to Cousin Andy and others"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Larry ve Jeff'in böbrek vermemek için oynadığı 'taş-kağıt-makas' ve entrikalar 5. sezonun ana konusudur.",
+    "explanation_en": "Larry's reluctance to give up a kidney drives the entire Season 5 story arc.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q25",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "9. sezonda Larry'nin yazdığı müzikal 'Fatwa!' yüzünden kim tarafından ölüm fetvası çıkarılır ve Larry saklanmak zorunda kalır?",
+    "question_en": "In Season 9, who issues a fatwa against Larry David after he writes and promotes a musical called 'Fatwa!'?",
+    "options_tr": [
+      "İran'ın dini lideri Ayetullah (Salman Rushdie'ye danışarak)",
+      "Bir mafya babası",
+      "Mocha Joe",
+      "Kuzey Kore lideri"
+    ],
+    "options_en": [
+      "The Ayatollah of Iran (leading Larry to consult Salman Rushdie)",
+      "A mob boss",
+      "Mocha Joe",
+      "A Hollywood studio head"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "9. sezonda Salman Rushdie bizzat konuk olarak Larry'ye fetva altında yaşamanın kurallarını ('fatwa sex' dahil) anlatır.",
+    "explanation_en": "Salman Rushdie guest-stars in Season 9 to give Larry advice on living under a fatwa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q26",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "12. ve final sezonunun final bölümünde ('No Lessons Learned'), Larry'nin Atlanta'da seçim sırasındaki kişilere su verdiği için yargılandığı dava hangi başka meşhur dizi finalinin doğrudan parodisi ve 'düzeltmesi'dir?",
+    "question_en": "The Curb Your Enthusiasm series finale ('No Lessons Learned'), where Larry goes on trial for giving water to a voter in Atlanta, directly parodies and redeems which famous finale?",
+    "options_tr": [
+      "The Sopranos finali",
+      "Larry David'in kendi yazdığı Seinfeld finali",
+      "Friends finali",
+      "Lost finali"
+    ],
+    "options_en": [
+      "The Sopranos finale",
+      "The Seinfeld series finale (which Larry David also wrote)",
+      "The Friends finale",
+      "The Lost finale"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1998 Seinfeld finalinde dörtlü hapse girmişti; 2024 Curb finalinde ise Jerry Seinfeld jüri üyesinin dışarı çıkmasıyla davayı bozup Larry'yi kurtarır ve 'Kimse hapse girmek istemez' der.",
+    "explanation_en": "Echoing the 1998 Seinfeld finale trial, Jerry Seinfeld gets Larry's conviction overturned on a technicality, joking 'You don't want to end up like that.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q27",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Larry'nin evinde yemek yiyen Martı Funkhouser'ın annesi veya kendisinin cenazesinde, Larry neden çiçekçiden veya mezardan çiçek çalarken yakalanır?",
+    "question_en": "In the classic Season 4 episode 'The 5 Wood', why does Larry get caught stealing flowers from a roadside memorial?",
+    "options_tr": [
+      "Cheryl'ın doğum günü için",
+      "Golf sahasını süslemek için",
+      "Arkadaşı Funkhouser'ın annesinin mezarına koyduğu beyaz zambağı (veya roadside çiçeği) tekrar kullanmak için",
+      "Susie'den özür dilemek için"
+    ],
+    "options_en": [
+      "For Cheryl's birthday",
+      "To decorate a golf course",
+      "To replace the flowers he gave or to apologize to Marty Funkhouser after ruining his mother's memorial",
+      "To apologize to Susie"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Marty Funkhouser'ın 'Little orphan Funkhouser' sahnesi ve Larry'nin '5-wood' golf sopasıyla kuğu öldürmesi dizinin efsanelerindendir.",
+    "explanation_en": "Bob Einstein's Marty Funkhouser and Larry's roadside flower theft are iconic moments in Curb history.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q28",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Larry'nin 1. sezonda 'Beloved Aunt' olayından sonra veya herhangi bir anlaşmazlıkta 'soğuk mektup' yazarken kullandığı cümle nasıldır?",
+    "question_en": "In the 1999 HBO special that launched the series, how does Larry suggest phrasing an apology letter to a studio executive he called a 'prick'?",
+    "options_tr": [
+      "Saygılarımla, Larry",
+      "Bir daha olmayacak",
+      "Beni affet lütfen",
+      "'Dear prick, I'm sorry you're a prick. I didn't know you were such a prick...'"
+    ],
+    "options_en": [
+      "Sincerely, Larry",
+      "It won't happen again",
+      "Please forgive me",
+      "'Dear prick, I'm sorry you're a prick. I didn't know you were such a prick...'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "1999 özel bölümündeki 'Dear prick, I'm sorry you're a prick' diyaloğu dizinin mizah tonunu en başından belirlemiştir.",
+    "explanation_en": "The 'Dear prick, I'm sorry you're a prick' exchange in the 1999 special set the tone for the entire series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q29",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el işi saat/güneş gözlüğü değil; bir şefin gömleği ve kaşmir kazak detayı, 3. sezonda Larry'nin sadece 'kel ve küfürbaz' olmayan bir şefle açtığı hangi restoran projesini simgeler?",
+    "question_en": "The chef's jacket and bistro sign shown here symbolize which Season 3 restaurant opening where Larry hires a chef with Tourette's?",
+    "options_tr": [
+      "Bobo's (The Grand Opening)",
+      "Mocha Joe's",
+      "Latte Larry's",
+      "Chez Larry"
+    ],
+    "options_en": [
+      "Bobo's (The Grand Opening)",
+      "Mocha Joe's",
+      "Latte Larry's",
+      "Chez Larry"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "3. sezon finali 'The Grand Opening'de şef küfretmeye başlayınca Larry ve diğerleri de ona destek olmak için restoranda hep bir ağızdan küfreder.",
+    "explanation_en": "In Season 3's 'The Grand Opening', when the chef with Tourette's starts swearing, Larry and the guests join in to support him.",
+    "imageAsset": "assets/images/questions/show_049_q29.png",
+    "visualPrompt_en": "A crisp white chef's jacket beside a sparkling wine glass on a white tablecloth in an upscale Los Angeles bistro, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q30",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah kuğu ve golf sopası, 7. sezonda Larry'nin kulüpten atılmasına yol açan hangi talihsiz olayı simgeler?",
+    "question_en": "The black swan and golf club shown here symbolize which infamous Season 7 incident that gets Larry banned from his country club?",
+    "options_tr": [
+      "Kuğuyu beslemesi",
+      "Saldıran siyah kuğu Kyoko'yu golf sopasıyla (5-wood) vurup öldürmesi",
+      "Golf arabasını göle düşürmesi",
+      "Başkanın şapkasını çalması"
+    ],
+    "options_en": [
+      "Feeding the swan",
+      "Accidentally killing the country club's beloved black swan, Kyoko, with a 5-wood",
+      "Driving a golf cart into the lake",
+      "Stealing the club president's hat"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mr. Takahashi'nin çok sevdiği siyah kuğu Kyoko'yu öldüren Larry ve Jeff, gerçeği saklamaya çalışır.",
+    "explanation_en": "Larry kills Mr. Takahashi's prized black swan Kyoko with a 5-wood in self-defense and tries to cover it up.",
+    "imageAsset": "assets/images/questions/show_049_q30.png",
+    "visualPrompt_en": "A sleek black swan near a pond edge beside a shiny metallic golf iron lying on green turf, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q31",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli, hızlı caz klarnet melodisi, Larry'nin 'The Black Swan' veya 'The Ski Lift' gibi bölümlerde birinin üzerine yürürken kullandığı hangi klasik müzikal arka planıdır?",
+    "question_en": "This breezy, upbeat jazz clarinet and pizzicato background track is characteristic of which part of Curb Your Enthusiasm's score?",
+    "options_tr": [
+      "Açılış jeneriği",
+      "Susie'nin çığlık efekti",
+      "Larry'nin günlük yürüyüş ve tartışma sahnelerindeki İtalyan/caz fon müzikleri",
+      "Kapanış jeneriği"
+    ],
+    "options_en": [
+      "Opening credits",
+      "Susie's scream cue",
+      "Background incidental music during Larry's daily errands and petty arguments",
+      "Closing credits"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Curb Your Enthusiasm müziklerinde klasik İtalyan komedi film müzikleri ve neşeli caz parçaları sahne aralarında sıkça kullanılır.",
+    "explanation_en": "Curb's incidental score relies heavily on bouncy Italian comedy tracks and light jazz during Larry's petty disputes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_049_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated jaunty 1970s Italian comedy soundtrack with clarinet and upright bass."
+  },
+  {
+    "id": "show_049_q32",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu şaşkın 'Ehhh...' tereddüt sesi ve ardından gelen itiraz, Larry'nin kendisine sunulan küçük bir ricayı ('bir bardak su getirir misin?') reddederken sergilediği hangi tavırdır?",
+    "question_en": "This hesitant, grating 'Ehhh...' groan recalls Larry David's signature reaction when asked to do even the smallest social favor—what does he usually say next?",
+    "options_tr": [
+      "Memnuniyetle!",
+      "Sessizce kabul eder",
+      "Hemen koşar",
+      "Sosyal nezaket kurallarının saçmalığını uzun uzun sorgular"
+    ],
+    "options_en": [
+      "Gladly!",
+      "He silently agrees",
+      "He runs to help",
+      "He launches into a pedantic debate questioning the absurdity of the social convention"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Larry 'chat and cut' (sohbet edip sıraya kaynak yapma) veya 'stop and chat' gibi günlük nezaket kurallarına savaş açmasıyla tanınır.",
+    "explanation_en": "Larry is famous for challenging everyday social conventions like the 'stop and chat' or 'chat and cut'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_049_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated hesitant, pedantic older male voice groaning 'Ehhh... I don't think so.'"
+  },
+  {
+    "id": "show_049_q33",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Curb Your Enthusiasm'ın 1. sezonundan itibaren her bölümde kullanılan ünlü açılış teması 'Frolic' hangi İtalyan besteciye aittir?",
+    "question_en": "Which Italian composer wrote 'Frolic', the iconic opening and closing theme of Curb Your Enthusiasm?",
+    "options_tr": [
+      "Luciano Michelini",
+      "Ennio Morricone",
+      "Nino Rota",
+      "Piero Umiliani"
+    ],
+    "options_en": [
+      "Luciano Michelini",
+      "Ennio Morricone",
+      "Nino Rota",
+      "Piero Umiliani"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Luciano Michelini'nin 1974 yapımı 'La bellissima estate' filmi için bestelediği 'Frolic', Larry David'in bir banka reklamında duyup seçmesiyle diziye girmiştir.",
+    "explanation_en": "Luciano Michelini composed 'Frolic' for a 1974 film; Larry David heard it in a bank commercial and chose it for Curb.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q34",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "4. sezondaki 'The Car Pool Lane' bölümünün ham çekimleri, gerçek hayatta Juan Catalan adlı bir adamı hangi suçlamadan kurtarmıştır?",
+    "question_en": "How did raw, unaired footage from the Season 4 episode 'The Car Pool Lane' help exonerate a real-life man named Juan Catalan?",
+    "options_tr": [
+      "Vergi kaçakçılığı",
+      "Dodgers Stadyumu'nda o gün çekilen görüntülerde Catalan'ın kızıyla birlikte maçta olduğunun görülmesiyle cinayet suçlamasından aklanması",
+      "Trafik kazası",
+      "Soygun suçlaması"
+    ],
+    "options_en": [
+      "Tax evasion",
+      "Raw footage filmed at Dodger Stadium proved he was at the game with his daughter, clearing him of a murder charge",
+      "Traffic collision",
+      "Robbery charge"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bu gerçek olay 2017 yılında Netflix'te yayınlanan 'Long Shot' belgeseline konu olmuştur.",
+    "explanation_en": "The incredible true story was chronicled in the 2017 Netflix documentary 'Long Shot'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q35",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "10. sezondaki 'The Spite Store' temasında Larry, Latte Larry's dükkanında tuvaletleri nasıl tasarlatarak rakiplerini ve müşterileri şaşırtmıştır?",
+    "question_en": "In Season 10, what absurd design feature does Larry install in the restrooms of his spite store, Latte Larry's?",
+    "options_tr": [
+      "Altın kaplama musluklar",
+      "Tuvaletlerin ücretli olması",
+      "İnsanların sadece işemesi için 'defecation-free' (büyük tuvalet yapılamayan) dar kabinler ve sadece soğuk su",
+      "Müzik çalması"
+    ],
+    "options_en": [
+      "Gold-plated faucets",
+      "Pay-per-use toilets",
+      "No-defecation restrooms and 'urinal-only' setups so people don't linger",
+      "Loud opera music"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Larry dükkanında kimsenin tuvalette uzun süre kalmamasını ve sadece kahve içip gitmesini ister; üstelik kahveleri Mocha Joe'dan ucuz satar.",
+    "explanation_en": "Larry insists Latte Larry's has 'no defecation' restrooms and sells coffee cheaper than Mocha Joe solely out of spite.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q36",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2. sezondaki 'The Shrimp Incident' bölümünde Larry ve Julia Louis-Dreyfus, kimin yemeğinden karides eksildiği tartışmasında hangi ünlü HBO yöneticisinin (gerçek bir kişi) karidesini yemiş gibi görünürler?",
+    "question_en": "In 'The Shrimp Incident', who is the real-life HBO executive whose Chinese takeout shrimp goes missing, sparking a huge blame game with Larry?",
+    "options_tr": [
+      "Richard Plepler",
+      "Jeff Bewkes",
+      "Casey Bloys",
+      "Allan Wasserman (HBO yöneticisi)"
+    ],
+    "options_en": [
+      "Richard Plepler",
+      "Jeff Bewkes",
+      "Casey Bloys",
+      "Allan Wasserman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Larry, HBO'daki toplantıda Allan Wasserman'ın karidesli yemeğiyle kendi yemeğinin karıştığını iddia eder.",
+    "explanation_en": "Larry gets into a bitter dispute over missing shrimp from HBO executive Allan Wasserman's takeout order.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q37",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin 12. sezonunda Larry'nin Georgia'daki bir seçim kuyruğunda su verdiği için tutuklandığı bölümde, hapishane koğuşunda ona destek olan eski Seinfeld karakteri veya konuğu kimdir?",
+    "question_en": "In the Curb Your Enthusiasm series finale 'No Lessons Learned', which Seinfeld cast member shows up in Atlanta and ultimately gets Larry off on a mistrial?",
+    "options_tr": [
+      "Jerry Seinfeld",
+      "Jason Alexander",
+      "Julia Louis-Dreyfus",
+      "Wayne Knight"
+    ],
+    "options_en": [
+      "Jerry Seinfeld",
+      "Jason Alexander",
+      "Julia Louis-Dreyfus",
+      "Wayne Knight"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jerry Seinfeld jüri üyelerinden birinin yasağa rağmen dışarıda yemek yediğini görerek davanın düşmesini sağlar.",
+    "explanation_en": "Jerry Seinfeld spots a sequestered juror out in public, causing a mistrial that frees Larry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q38",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırık gözlük ve beyzbol sopası değil; bir şal/etek ve 'kız arkadaşı' detayı, 5. sezonda Larry'nin bir restoranda yanlışlıkla Yahudi bir hahamın/gözetmenin yerine geçip neyi 'onayladığı' bölümü simgeler?",
+    "question_en": "The pair of broken glasses and ski-lift pole shown here evoke which famous Season 5 episode where Larry fakes being Orthodox Jewish to skip a line?",
+    "options_tr": [
+      "The Christ Nail",
+      "The Ski Lift",
+      "The Seder",
+      "The Kamikaze Bingo"
+    ],
+    "options_en": [
+      "The Christ Nail",
+      "The Ski Lift",
+      "The Seder",
+      "The Kamikaze Bingo"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'The Ski Lift' bölümünde Larry, böbrek nakli kurulunun başındaki Ortodoks Yahudi'yi etkilemek için Yidişçe uydurup telesiyejde mahsur kalır.",
+    "explanation_en": "In 'The Ski Lift', Larry pretends to be Orthodox Jewish to impress a kidney consortium head and gets trapped on a ski lift.",
+    "imageAsset": "assets/images/questions/show_049_q38.png",
+    "visualPrompt_en": "A snowy mountain ski lift chair suspended high above pine trees with a pair of dropped ski poles below, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_049_q39",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli ve hafif hüzünlü 'Bitiş' trompet/tuba akoru, her bölümün sonunda 'Directed by Robert B. Weide' yazısı ekrana geldiğinde neden tüm dünyada bir internet meme'ine dönüşmüştür?",
+    "question_en": "Why did the 'Frolic' music paired with the 'Directed by Robert B. Weide' end-credit card become one of the internet's most famous memes?",
+    "options_tr": [
+      "Çok uzun olduğu için",
+      "Sadece 1. sezonda çaldığı için",
+      "İronik bir başarısızlık veya utanılacak bir anın hemen ardından çalarak durumu komikleştirdiği için",
+      "Sözlü bir şarkı olduğu için"
+    ],
+    "options_en": [
+      "Because it is very long",
+      "Because it only aired once",
+      "Because it punctuates ironic failures and embarrassing moments with cheerful comedic timing",
+      "Because of its lyrics"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Robert B. Weide ilk 5 sezonun baş yönetmeniydi ve kapanış yazısıyla 'Frolic' müziğinin birleşimi küresel bir meme'e dönüştü.",
+    "explanation_en": "Robert B. Weide's director credit paired with 'Frolic' became the definitive internet meme for instant karma and awkward failures.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_049_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated jaunty brass-and-string sitcom end-credit sting."
+  },
+  {
+    "id": "show_049_q40",
+    "showId": "show_049",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu şaşkınlık ve kınama dolu 'Bunu gerçekten söyledin mi?' sessizliği, Larry'nin 1999 özel bölümünden beri hangi 'sosyal tabuları yıkma' alışkanlığını yansıtır?",
+    "question_en": "This deadpan awkward pause after an unfiltered remark reflects Larry David's core comedic rule on Curb—what does he refuse to do?",
+    "options_tr": [
+      "Senaryo ezberlemek",
+      "Müzik dinlemek",
+      "Los Angeles'ta yaşamak",
+      "Toplumsal nezaket uğruna küçük beyaz yalanlar söylemek ve saçma kurallara uymak"
+    ],
+    "options_en": [
+      "Memorize scripts",
+      "Listen to music",
+      "Live in Los Angeles",
+      "Tell polite white lies or follow absurd unspoken social rules"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Curb Your Enthusiasm'ın tüm mizahı, Larry'nin insanların içinden geçirdiği ama nezaketten söyleyemediği şeyleri yüksek sesle dile getirmesine dayanır.",
+    "explanation_en": "The entire comedy of Curb revolves around Larry saying out loud what others keep quiet out of polite convention.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_049_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated dry, matter-of-fact older male voice asking 'Wait—you're not supposed to say that?'"
+  }
+]

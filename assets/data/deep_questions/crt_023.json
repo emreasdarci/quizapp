@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "crt_023_q01",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "SüngerBob KareŞort su altındaki hangi kasabada yaşamaktadır?",
+    "question_en": "In which underwater town does SpongeBob SquarePants live?",
+    "options_tr": [
+      "Bikini Kasabası (Bikini Bottom)",
+      "Atlantis",
+      "Mercan Körfezi",
+      "Yengeç Limanı"
+    ],
+    "options_en": [
+      "Bikini Bottom",
+      "Atlantis",
+      "Coral Bay",
+      "Crab Harbor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "SüngerBob ve tüm arkadaşları Pasifik Okyanusu'nun dibindeki Bikini Kasabası'nda yaşar.",
+    "explanation_en": "SpongeBob and his friends live in the underwater city of Bikini Bottom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q02",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un yaşadığı evin şekli nedir?",
+    "question_en": "What shape is SpongeBob's house?",
+    "options_tr": [
+      "Kaya",
+      "Ananas",
+      "İstiridye",
+      "Deniz kabuğu"
+    ],
+    "options_en": [
+      "A rock",
+      "A pineapple",
+      "An oyster",
+      "A seashell"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "SüngerBob'un ünlü evi dev bir turuncu ananastır.",
+    "explanation_en": "SpongeBob famously lives in a giant pineapple under the sea.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q03",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un aşçı olarak çalıştığı restoranın adı nedir?",
+    "question_en": "What is the name of the restaurant where SpongeBob works as a fry cook?",
+    "options_tr": [
+      "Deniz Yıldızı Kafe",
+      "Yem Kovası",
+      "Yengeç Restoran (Krusty Krab)",
+      "Mercan Lokantası"
+    ],
+    "options_en": [
+      "Starfish Cafe",
+      "The Chum Bucket",
+      "The Krusty Krab",
+      "Coral Diner"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "SüngerBob, Bay Yengeç'in sahibi olduğu Yengeç Restoran'da (Krusty Krab) Yengeç Burger pişirir.",
+    "explanation_en": "SpongeBob flips Krabby Patties at Mr. Krabs' restaurant, The Krusty Krab.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q04",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un en yakın arkadaşı olan pembe denizyıldızının adı nedir?",
+    "question_en": "What is the name of SpongeBob's best friend, the pink starfish?",
+    "options_tr": [
+      "Plankton",
+      "Squidward",
+      "Larry",
+      "Patrick Yıldız"
+    ],
+    "options_en": [
+      "Plankton",
+      "Squidward",
+      "Larry",
+      "Patrick Star"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Patrick Yıldız, SüngerBob'un komşusu ve en sadık oyun arkadaşıdır.",
+    "explanation_en": "Patrick Star is SpongeBob's neighbor and loyal best friend.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q05",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un evcil salyangozunun adı nedir?",
+    "question_en": "What is the name of SpongeBob's pet snail?",
+    "options_tr": [
+      "Gary",
+      "Rex",
+      "Bubble",
+      "Shelly"
+    ],
+    "options_en": [
+      "Gary",
+      "Rex",
+      "Bubble",
+      "Shelly"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gary, kedi gibi 'miyav' sesi çıkaran akıllı evcil salyangozdur.",
+    "explanation_en": "Gary is SpongeBob's clever pet sea snail who meows like a cat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q06",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yengeç Burger'in gizli tarifini çalmaya çalışan tek gözlü minik düşman kimdir?",
+    "question_en": "Who is the tiny one-eyed rival constantly trying to steal the Krabby Patty secret formula?",
+    "options_tr": [
+      "Uçan Hollandalı",
+      "Plankton",
+      "Kral Neptün",
+      "Man Ray"
+    ],
+    "options_en": [
+      "The Flying Dutchman",
+      "Plankton",
+      "King Neptune",
+      "Man Ray"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sheldon J. Plankton, karşıdaki Yem Kovası'nın (Chum Bucket) sahibidir.",
+    "explanation_en": "Sheldon J. Plankton owns the rival Chum Bucket restaurant across the street.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q07",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki ahşap saplı paslanmaz spatula hangi karakterin en sevdiği iş aletidir?",
+    "question_en": "Which character treasures this stainless-steel spatula as his favorite tool?",
+    "options_tr": [
+      "Patrick",
+      "Squidward",
+      "SüngerBob",
+      "Plankton"
+    ],
+    "options_en": [
+      "Patrick",
+      "Squidward",
+      "SpongeBob",
+      "Plankton"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "SüngerBob, Yengeç Burger pişirirken elinden düşürmediği spatulasına çok değer verir.",
+    "explanation_en": "SpongeBob's trusty spatula is his prized possession at the Krusty Krab grill.",
+    "imageAsset": "assets/images/questions/crt_023_q07.png",
+    "visualPrompt_en": "Shiny stainless steel slotted burger spatula with a wooden handle floating on light blue water background, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q08",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki cam astronot kaskı ve beyaz dalış kıyafeti hangi karaktere aittir?",
+    "question_en": "Which character wears this glass air-suit helmet and white diving suit?",
+    "options_tr": [
+      "Karen",
+      "Bayan Puff",
+      "Pearl",
+      "Sandy Cheeks"
+    ],
+    "options_en": [
+      "Karen",
+      "Mrs. Puff",
+      "Pearl",
+      "Sandy Cheeks"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Teksaslı sincap Sandy Cheeks, su altında nefes alabilmek için hava dolu kıyafetiyle dolaşır.",
+    "explanation_en": "Texas squirrel Sandy Cheeks wears an air-filled diving suit to breathe underwater.",
+    "imageAsset": "assets/images/questions/crt_023_q08.png",
+    "visualPrompt_en": "White underwater astronaut suit with a clear round glass dome helmet and pink flower accent, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q09",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Miyav!' sesi su altındaki hangi evcil hayvana aittir?",
+    "question_en": "This 'Meow!' sound belongs to which underwater pet?",
+    "options_tr": [
+      "Salyangoz Gary",
+      "Denizanası",
+      "Solucan Rex",
+      "Denizatı Mystery"
+    ],
+    "options_en": [
+      "Gary the Snail",
+      "A Jellyfish",
+      "Rex the Worm",
+      "Mystery the Seahorse"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "SüngerBob evreninde salyangozlar kedi gibi miyavlayarak iletişim kurar.",
+    "explanation_en": "In Bikini Bottom, pet snails like Gary meow just like house cats.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/crt_023_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s playful cartoon-style cat meow sound effect."
+  },
+  {
+    "id": "crt_023_q10",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli Hawaii ukulele melodisi hangi su altı kasabasının günlük yaşamına eşlik eder?",
+    "question_en": "This cheerful Hawaiian ukulele melody underscores daily life in which underwater town?",
+    "options_tr": [
+      "Kaya Dibi",
+      "Bikini Kasabası",
+      "Atlantis",
+      "Yosun Vadisi"
+    ],
+    "options_en": [
+      "Rock Bottom",
+      "Bikini Bottom",
+      "Atlantis",
+      "Kelp Valley"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ukulele ve çelik gitar ezgileri Bikini Kasabası'nın neşeli sahnelerinin müzik imzasıdır.",
+    "explanation_en": "Ukulele and steel-guitar tunes are the cheerful musical signature of Bikini Bottom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/crt_023_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s upbeat Hawaiian ukulele and steel guitar tropical riff."
+  },
+  {
+    "id": "crt_023_q11",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un huysuz komşusu Squidward hangi müzik aletini çalmaya bayılır?",
+    "question_en": "Which musical instrument does SpongeBob's grumpy neighbor Squidward love to play?",
+    "options_tr": [
+      "Keman",
+      "Trompet",
+      "Klarnet",
+      "Piyano"
+    ],
+    "options_en": [
+      "Violin",
+      "Trumpet",
+      "Clarinet",
+      "Piano"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Squidward Tentacles, her ne kadar pek yetenekli olmasa da klarnet çalmaya tutkundur.",
+    "explanation_en": "Squidward Tentacles passionately plays the clarinet, despite his neighbors' protests.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q12",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un bir türlü geçemediği tekne ehliyeti okulunun öğretmeni kimdir?",
+    "question_en": "Who is the boating school teacher whose driving test SpongeBob keeps failing?",
+    "options_tr": [
+      "Pearl",
+      "Sandy Cheeks",
+      "Karen",
+      "Bayan Puff"
+    ],
+    "options_en": [
+      "Pearl",
+      "Sandy Cheeks",
+      "Karen",
+      "Mrs. Puff"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Balon balığı Bayan Puff, SüngerBob her kaza yaptığında şişip panikler.",
+    "explanation_en": "Mrs. Puff the pufferfish inflates in panic every time SpongeBob crashes a boat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q13",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Plankton'un bilgisayar eşi ve en büyük yardımcısının adı nedir?",
+    "question_en": "What is the name of Plankton's computer wife and sharpest assistant?",
+    "options_tr": [
+      "Karen",
+      "Pearl",
+      "Sandy",
+      "Mindy"
+    ],
+    "options_en": [
+      "Karen",
+      "Pearl",
+      "Sandy",
+      "Mindy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Karen Plankton, Plankton'un planlarındaki mantık hatalarını sürekli yüzüne vuran bilgisayardır.",
+    "explanation_en": "Karen is Plankton's sarcastic W.I.F.E. computer who constantly critiques his schemes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q14",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bay Yengeç'in balina olan ergen kızının adı nedir?",
+    "question_en": "What is the name of Mr. Krabs' teenage whale daughter?",
+    "options_tr": [
+      "Mindy",
+      "Pearl",
+      "Bayan Puff",
+      "Margaret"
+    ],
+    "options_en": [
+      "Mindy",
+      "Pearl",
+      "Mrs. Puff",
+      "Margaret"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İspermeçet balinası Pearl, Bay Yengeç'in tek kızıdır ve alışverişe bayılır.",
+    "explanation_en": "Pearl is Mr. Krabs' sperm-whale daughter who loves shopping at the mall.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q15",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "SüngerBob ve Patrick'in boş zamanlarında kepçeyle avlamayı en çok sevdiği canlı nedir?",
+    "question_en": "Which sea creatures do SpongeBob and Patrick love catching with nets in their free time?",
+    "options_tr": [
+      "İstiridye",
+      "Denizatı",
+      "Denizanası",
+      "Ahtapot"
+    ],
+    "options_en": [
+      "Clams",
+      "Seahorses",
+      "Jellyfish",
+      "Octopuses"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İkili, Denizanası Tarlaları'nda pembe denizanalarını yakalayıp geri bırakmaya bayılır.",
+    "explanation_en": "The pair spend their days catching and releasing pink jellyfish in Jellyfish Fields.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q16",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Squidward'ın evi neye benzemektedir?",
+    "question_en": "What does Squidward's house resemble?",
+    "options_tr": [
+      "Bir fıçıya",
+      "Bir çapaya",
+      "Bir ananasa",
+      "Paskalya Adası heykeline (Moai)"
+    ],
+    "options_en": [
+      "A barrel",
+      "An anchor",
+      "A pineapple",
+      "An Easter Island head (Moai)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Squidward, SüngerBob'un ananası ile Patrick'in kayası arasındaki Moai heykelinde yaşar.",
+    "explanation_en": "Squidward lives in an Easter Island Moai head right between SpongeBob and Patrick.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q17",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un hayran olduğu yaşlı süper kahraman ikilisi kimlerdir?",
+    "question_en": "Who are the retired superhero duo that SpongeBob and Patrick idolize?",
+    "options_tr": [
+      "Deniz Kızı Adam ve Midye Çocuk",
+      "Kaptan Yengeç ve Yosun Çocuk",
+      "Neptün ve Triton",
+      "Süper Sünger ve Yıldız"
+    ],
+    "options_en": [
+      "Mermaid Man and Barnacle Boy",
+      "Captain Krab and Kelp Kid",
+      "Neptune and Triton",
+      "Super Sponge and Star"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Deniz Kızı Adam ve Midye Çocuk, huzurevinde yaşasalar da Bikini Kasabası'nın efsane kahramanlarıdır.",
+    "explanation_en": "Mermaid Man and Barnacle Boy are the beloved retired superheroes of Bikini Bottom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q18",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki cam şişe ve içindeki rulo kâğıt hangi restoranın en büyük sırrını saklar?",
+    "question_en": "This glass bottle with a rolled parchment holds the greatest secret of which restaurant?",
+    "options_tr": [
+      "Yem Kovası",
+      "Yengeç Restoran (Krusty Krab)",
+      "Goo Lagoon Büfe",
+      "Salty Spitoon"
+    ],
+    "options_en": [
+      "The Chum Bucket",
+      "The Krusty Krab",
+      "Goo Lagoon Stand",
+      "The Salty Spitoon"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bay Yengeç, Yengeç Burger'in gizli tarifini cam bir şişe içinde kasasında kilitli tutar.",
+    "explanation_en": "Mr. Krabs guards the Krabby Patty secret formula inside a corked glass bottle.",
+    "imageAsset": "assets/images/questions/crt_023_q18.png",
+    "visualPrompt_en": "Corked clear glass bottle containing a rolled yellow parchment scroll on a wooden desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q19",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki pembe kelebek ağı hangi ikilinin favori hafta sonu aktivitesini simgeler?",
+    "question_en": "This pink catching net represents the favorite weekend hobby of which duo?",
+    "options_tr": [
+      "Squidward ve Larry",
+      "Bay Yengeç ve Plankton",
+      "SüngerBob ve Patrick",
+      "Sandy ve Bayan Puff"
+    ],
+    "options_en": [
+      "Squidward and Larry",
+      "Mr. Krabs and Plankton",
+      "SpongeBob and Patrick",
+      "Sandy and Mrs. Puff"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "SüngerBob ve Patrick, 'Ol' Reliable' adlı ağlarıyla denizanası avına çıkarlar.",
+    "explanation_en": "SpongeBob and Patrick go jellyfishing with their trusty nets like 'Ol' Reliable'.",
+    "imageAsset": "assets/images/questions/crt_023_q19.png",
+    "visualPrompt_en": "Long wooden-handled pink mesh jellyfish catching net with floating translucent bubbles, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q20",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki büyük siyah dambıl ve kırmızı kıskaçlar hangi kaslı karakteri temsil eder?",
+    "question_en": "This heavy black barbell and red claws represent which muscular beach character?",
+    "options_tr": [
+      "Kral Neptün",
+      "Bay Yengeç",
+      "Patrick Yıldız",
+      "Istakoz Larry"
+    ],
+    "options_en": [
+      "King Neptune",
+      "Mr. Krabs",
+      "Patrick Star",
+      "Larry the Lobster"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Istakoz Larry, Goo Lagoon plajının cankurtaranı ve vücut geliştirme tutkunudur.",
+    "explanation_en": "Larry the Lobster is Goo Lagoon's muscular lifeguard and fitness enthusiast.",
+    "imageAsset": "assets/images/questions/crt_023_q20.png",
+    "visualPrompt_en": "Heavy black vintage barbell resting on bright beach sand beside a red lifeguard whistle, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q21",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu akortsuz ve gıcırtılı klarnet sesi hangi karakterin provasına işaret eder?",
+    "question_en": "This off-key squeaky clarinet sound signals which character's practice session?",
+    "options_tr": [
+      "Squidward",
+      "SüngerBob",
+      "Bay Yengeç",
+      "Sandy"
+    ],
+    "options_en": [
+      "Squidward",
+      "SpongeBob",
+      "Mr. Krabs",
+      "Sandy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Squidward'ın akortsuz klarnet provaları tüm sokağı çileden çıkarır.",
+    "explanation_en": "Squidward's squeaky clarinet rehearsals drive the whole neighborhood wild.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/crt_023_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s comedic off-key squeaky woodwind clarinet note."
+  },
+  {
+    "id": "crt_023_q22",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu metalik kasa 'ça-çing!' sesi hangi karakterin gözlerinde dolar işareti çıkmasına sebep olur?",
+    "question_en": "This cash register 'ka-ching!' sound puts dollar signs in which character's eyes?",
+    "options_tr": [
+      "Patrick Yıldız",
+      "Bay Yengeç (Mr. Krabs)",
+      "Gary",
+      "Bayan Puff"
+    ],
+    "options_en": [
+      "Patrick Star",
+      "Mr. Krabs",
+      "Gary",
+      "Mrs. Puff"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Eugene H. Krabs, paraya olan aşırı tutkusuyla her kasa sesinde mest olur.",
+    "explanation_en": "Eugene H. Krabs is famously obsessed with money and the sound of his cash register.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/crt_023_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s vintage mechanical cash register bell ka-ching SFX."
+  },
+  {
+    "id": "crt_023_q23",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "SüngerBob ve Squidward'ın şarkı söyleyip dans ettiği 'Band Geeks' bölümünde sahneye çıktıkları dev etkinliğin adı nedir?",
+    "question_en": "What is the name of the big event where Squidward's band performs in 'Band Geeks'?",
+    "options_tr": [
+      "Kelp Fest",
+      "Coral Cup",
+      "Bubble Bowl",
+      "Bikini Bowl"
+    ],
+    "options_en": [
+      "Kelp Fest",
+      "The Coral Cup",
+      "The Bubble Bowl",
+      "The Bikini Bowl"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Squidward, rakibi Squilliam Fancyson'a hava atmak için kurduğu grupla Bubble Bowl'da 'Sweet Victory' çalar.",
+    "explanation_en": "Squidward's band triumphs at the Bubble Bowl performing 'Sweet Victory' to outshine Squilliam.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q24",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Squidward'ın zengin ve kibirli lise rakibinin adı nedir?",
+    "question_en": "What is the name of Squidward's wealthy and arrogant high school rival?",
+    "options_tr": [
+      "Dennis",
+      "Bubble Bass",
+      "Kevin",
+      "Squilliam Fancyson"
+    ],
+    "options_en": [
+      "Dennis",
+      "Bubble Bass",
+      "Kevin",
+      "Squilliam Fancyson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tek kaşlı Squilliam Fancyson, Squidward'ın hayal ettiği her başarıya sahip olan rakibidir.",
+    "explanation_en": "Unibrowed Squilliam Fancyson has achieved every artistic dream Squidward longs for.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q25",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yengeç Burger'de turşu olmadığını iddia edip turşuları dilinin altına saklayan iri karakter kimdir?",
+    "question_en": "Who falsely claims his Krabby Patty has no pickles while hiding them under his tongue?",
+    "options_tr": [
+      "Bubble Bass",
+      "Larry",
+      "Man Ray",
+      "Flats"
+    ],
+    "options_en": [
+      "Bubble Bass",
+      "Larry",
+      "Man Ray",
+      "Flats"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bubble Bass, SüngerBob'un özgüvenini sarsar ama sonunda turşuları dilinin altında sakladığı ortaya çıkar.",
+    "explanation_en": "Bubble Bass rattles SpongeBob's confidence until SpongeBob discovers the pickles hidden under his tongue.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q26",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Bikini Kasabası'nın ünlü plajının adı nedir?",
+    "question_en": "What is the name of Bikini Bottom's famous underwater beach?",
+    "options_tr": [
+      "Coral Beach",
+      "Goo Lagoon",
+      "Bubble Bay",
+      "Shell Shore"
+    ],
+    "options_en": [
+      "Coral Beach",
+      "Goo Lagoon",
+      "Bubble Bay",
+      "Shell Shore"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Goo Lagoon, su altında olmasına rağmen kumsalı ve dalgalarıyla kasabalıların yazlık mekânıdır.",
+    "explanation_en": "Goo Lagoon is Bikini Bottom's popular beach, humorously complete with underwater waves.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q27",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "SüngerBob ve Patrick'in yanlış otobüse binip mahsur kaldıkları karanlık ve tuhaf kasabanın adı nedir?",
+    "question_en": "What is the name of the dark, eerie town where SpongeBob gets stranded after taking the wrong bus?",
+    "options_tr": [
+      "Karanlık Çukur",
+      "Yosun Şehri",
+      "Kaya Dibi (Rock Bottom)",
+      "Derin Liman"
+    ],
+    "options_en": [
+      "Dark Trench",
+      "Kelp City",
+      "Rock Bottom",
+      "Deep Harbor"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "'Rock Bottom' bölümünde SüngerBob otobüsü her seferinde saniyelerle kaçırır.",
+    "explanation_en": "In 'Rock Bottom', SpongeBob keeps missing the bus back home by mere seconds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q28",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un yaratıcısı olan deniz biyoloğu ve animatör kimdir?",
+    "question_en": "Who is the marine biologist and animator who created SpongeBob SquarePants?",
+    "options_tr": [
+      "Craig McCracken",
+      "Matt Groening",
+      "Genndy Tartakovsky",
+      "Stephen Hillenburg"
+    ],
+    "options_en": [
+      "Craig McCracken",
+      "Matt Groening",
+      "Genndy Tartakovsky",
+      "Stephen Hillenburg"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Deniz biyolojisi eğitimi alan Stephen Hillenburg, diziyi 1999 yılında Nickelodeon için yaratmıştır.",
+    "explanation_en": "Marine science educator Stephen Hillenburg created the show for Nickelodeon in 1999.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q29",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı boks eldiveni şeklindeki eldiven şapkası hangi eğlence parkının hatırasıdır?",
+    "question_en": "This oversized red glove-shaped hat is a souvenir from which amusement park?",
+    "options_tr": [
+      "Eldiven Dünyası (Glove World)",
+      "Mercan Park",
+      "Denizanası Parkı",
+      "Bikini Lunaparkı"
+    ],
+    "options_en": [
+      "Glove World",
+      "Coral Park",
+      "Jellyfish Park",
+      "Bikini Fair"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "SüngerBob ve Patrick, 'Glove World' (Eldiven Dünyası) eğlence parkına gitmeye bayılır.",
+    "explanation_en": "SpongeBob and Patrick adore visiting the Glove World amusement park.",
+    "imageAsset": "assets/images/questions/crt_023_q29.png",
+    "visualPrompt_en": "Oversized glossy red cartoon glove souvenir hat with tiny white polka dots, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q30",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki cam kubbe içindeki büyük yeşil meşe ağacı hangi karakterin evidir?",
+    "question_en": "This large green oak tree inside a glass dome is the home of which character?",
+    "options_tr": [
+      "Bayan Puff",
+      "Sandy Cheeks",
+      "Kral Neptün",
+      "Plankton"
+    ],
+    "options_en": [
+      "Mrs. Puff",
+      "Sandy Cheeks",
+      "King Neptune",
+      "Plankton"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sandy, su altındaki hava dolu cam ağaç kubbesinde (Treedome) yaşar.",
+    "explanation_en": "Sandy lives inside an air-filled glass Treedome housing a Texas oak tree.",
+    "imageAsset": "assets/images/questions/crt_023_q30.png",
+    "visualPrompt_en": "Clear glass underwater dome containing a lush green oak tree and tiny grass lawn, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q31",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Kaptan!' diye karşılık verilen neşeli denizci akordeonu hangi açılış atmosferini kurar?",
+    "question_en": "This jaunty sailor accordion riff sets up which iconic opening mood?",
+    "options_tr": [
+      "Kaya Dibi otobüs anonsu",
+      "Yem Kovası alarmı",
+      "Korsan Kaptan'ın çocuklara seslendiği açılış",
+      "Huzurevi zili"
+    ],
+    "options_en": [
+      "Rock Bottom bus announcement",
+      "Chum Bucket alarm",
+      "The Pirate Captain's call-and-response opening",
+      "Shady Shoals bell"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Denizci akordeonu ve korsan çağrısı dizinin dünya çapında bilinen açılış ritmidir.",
+    "explanation_en": "The sea-shanty accordion sets up the iconic pirate call-and-response intro.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/crt_023_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s upbeat nautical sea-shanty accordion riff."
+  },
+  {
+    "id": "crt_023_q32",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu su altı baloncuk geçiş sesi ('blub-blub-blub') dizide ne zaman duyulur?",
+    "question_en": "When is this bubbly underwater transition sound ('blub-blub-blub') heard in the show?",
+    "options_tr": [
+      "Sadece rüya sahnelerinde",
+      "Sadece final jeneriğinde",
+      "Yalnızca kavga anlarında",
+      "Sahneler arası geçişlerde"
+    ],
+    "options_en": [
+      "Only in dream sequences",
+      "Only in the end credits",
+      "Only during fights",
+      "During scene transitions"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ekranı kaplayan su baloncukları ve baloncuk sesi dizinin klasik sahne geçiş efektidir.",
+    "explanation_en": "A wave of rising bubbles and bubbling SFX serves as the show's signature scene transition.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/crt_023_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s fast rising underwater bubble transition SFX."
+  },
+  {
+    "id": "crt_023_q33",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Bay Yengeç'in tam adı nedir?",
+    "question_en": "What is Mr. Krabs' full name?",
+    "options_tr": [
+      "Eugene Harold Krabs",
+      "Arthur Victor Krabs",
+      "Sheldon Eugene Krabs",
+      "Edward Samuel Krabs"
+    ],
+    "options_en": [
+      "Eugene Harold Krabs",
+      "Arthur Victor Krabs",
+      "Sheldon Eugene Krabs",
+      "Edward Samuel Krabs"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bay Yengeç'in tam adı Eugene Harold Krabs'tır.",
+    "explanation_en": "Mr. Krabs' full name is Eugene Harold Krabs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q34",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un yaşadığı sokağın adı nedir?",
+    "question_en": "What is the name of the street where SpongeBob, Squidward, and Patrick live?",
+    "options_tr": [
+      "Coral Avenue",
+      "Conch Street (124 Conch Street)",
+      "Kelp Boulevard",
+      "Barnacle Lane"
+    ],
+    "options_en": [
+      "Coral Avenue",
+      "Conch Street (124 Conch Street)",
+      "Kelp Boulevard",
+      "Barnacle Lane"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "SüngerBob'un adresi 124 Conch Street, Squidward'ın 122, Patrick'in ise 120 Conch Street'tir.",
+    "explanation_en": "SpongeBob lives at 124 Conch Street, next to Squidward (122) and Patrick (120).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q35",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un hayran olduğu süper kahramanların düşmanı olan, kafası yerine kask bulunan kötü karakter kimdir?",
+    "question_en": "Who is the helmeted arch-nemesis of Mermaid Man and Barnacle Boy?",
+    "options_tr": [
+      "Bubble Bass",
+      "Uçan Hollandalı",
+      "Man Ray",
+      "DoodleBob"
+    ],
+    "options_en": [
+      "Bubble Bass",
+      "The Flying Dutchman",
+      "Man Ray",
+      "DoodleBob"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Man Ray ve Dirty Bubble, Deniz Kızı Adam ile Midye Çocuk'un en ünlü düşmanlarıdır.",
+    "explanation_en": "Man Ray and the Dirty Bubble are Mermaid Man and Barnacle Boy's classic foes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q36",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un büyülü bir kurşun kalemle çizip canlandırdığı kaotik çöp adam ikizinin adı nedir?",
+    "question_en": "What is the name of the chaotic stick-figure double SpongeBob draws with a magic pencil?",
+    "options_tr": [
+      "InkBob",
+      "SketchBob",
+      "PaperBob",
+      "DoodleBob"
+    ],
+    "options_en": [
+      "InkBob",
+      "SketchBob",
+      "PaperBob",
+      "DoodleBob"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Frankendoodle' bölümünde SüngerBob'un çizdiği DoodleBob, 'Me hoy minoy!' diye bağırarak kasabayı karıştırır.",
+    "explanation_en": "In 'Frankendoodle', SpongeBob draws DoodleBob, who wreaks havoc shouting 'Me hoy minoy!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q37",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "SüngerBob'un tekne ehliyeti sınavında defalarca başarısız olduktan sonra Bayan Puff'ın onu kovalamak zorunda kaldığı ünlü pizza teslimatı bölümünde ikili hangi ikonik repliği söyler?",
+    "question_en": "In 'Pizza Delivery', what absurd thing does SpongeBob drive to deliver the Krusty Krab Pizza?",
+    "options_tr": [
+      "Büyük bir kaya (boulder)",
+      "Bir denizatı",
+      "Bir denizaltı",
+      "Bir çöp kamyonu"
+    ],
+    "options_en": [
+      "A giant boulder",
+      "A seahorse",
+      "A submarine",
+      "A garbage truck"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "SüngerBob, 'Öncüler bunlara kilometrelerce binerdi!' diyerek dev bir kayayı sürüp pizzayı ulaştırır.",
+    "explanation_en": "SpongeBob drives a giant boulder, proudly declaring 'The pioneers used to ride these babies for miles!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q38",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dev sarı kurşun kalem ve silgi ucu hangi efsane bölümün merkezindedir?",
+    "question_en": "This giant yellow pencil with a pink eraser is central to which iconic episode?",
+    "options_tr": [
+      "Band Geeks",
+      "Frankendoodle",
+      "Chocolate with Nuts",
+      "Sailor Mouth"
+    ],
+    "options_en": [
+      "Band Geeks",
+      "Frankendoodle",
+      "Chocolate with Nuts",
+      "Sailor Mouth"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yukarıdaki bir sanatçıdan denize düşen büyülü kalem, DoodleBob'un doğmasına yol açar.",
+    "explanation_en": "A giant pencil dropped from the surface brings the chaotic DoodleBob to life.",
+    "imageAsset": "assets/images/questions/crt_023_q38.png",
+    "visualPrompt_en": "Oversized classic yellow wooden pencil with pink eraser resting on sandy seabed, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "crt_023_q39",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Korsan hayalet' kahkahası ve zincir şıngırtısı hangi yeşil hayalet karakteri haber verir?",
+    "question_en": "This ghostly pirate laugh and rattling chain announces which glowing green phantom?",
+    "options_tr": [
+      "Kral Neptün",
+      "Man Ray",
+      "Uçan Hollandalı (Flying Dutchman)",
+      "Plankton"
+    ],
+    "options_en": [
+      "King Neptune",
+      "Man Ray",
+      "The Flying Dutchman",
+      "Plankton"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yeşil hayalet korsan Uçan Hollandalı, Bikini Kasabası sakinlerini korkutmayı sever.",
+    "explanation_en": "The glowing green ghost pirate, The Flying Dutchman, loves haunting Bikini Bottom.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/crt_023_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s spooky rattling anchor chains and playful echoey pirate laugh."
+  },
+  {
+    "id": "crt_023_q40",
+    "showId": "crt_023",
+    "scope": "single_show",
+    "collections": [
+      "nostalgic_cartoons"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu komik yunus cıvıltısı sesi ('Sailor Mouth' bölümünde) hangi amaçla kullanılmıştır?",
+    "question_en": "In the episode 'Sailor Mouth', what is this comical dolphin chirp sound used for?",
+    "options_tr": [
+      "Denizanası toplamak için",
+      "Bay Yengeç'i çağırmak için",
+      "Otobüs durağını bildirmek için",
+      "Kötü kelimeleri sansürlemek için"
+    ],
+    "options_en": [
+      "To attract jellyfish",
+      "To summon Mr. Krabs",
+      "To announce bus stops",
+      "To bleep out bad words"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Sailor Mouth' bölümünde karakterlerin söylediği '11 numaralı kötü söz' yunus sesiyle sansürlenir.",
+    "explanation_en": "In 'Sailor Mouth', the characters' forbidden 'sentence enhancers' are hilariously censored with dolphin chirps.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/crt_023_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s comical high-pitched dolphin chirp censor bleep SFX."
+  }
+]

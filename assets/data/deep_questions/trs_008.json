@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "trs_008_q01",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ali Candan, yüz ameliyatı ve yeni kimlik operasyonu sonrasında hangi adla yeraltı dünyasına girer?",
+    "question_en": "Under what new identity does Ali Candan infiltrate the underworld after his facial reconstruction?",
+    "options_tr": [
+      "Polat Alemdar",
+      "Süleyman Çakır",
+      "Memati Baş",
+      "Abdülhey Çoban"
+    ],
+    "options_en": [
+      "Polat Alemdar",
+      "Süleyman Çakır",
+      "Memati Baş",
+      "Abdülhey Çoban"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "KGT ajanı Ali Candan, estetik operasyonun ardından Polat Alemdar kimliğiyle mafyaya sızar.",
+    "explanation_en": "Intelligence operative Ali Candan assumes the identity of Polat Alemdar after surgery.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q02",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Polat Alemdar'ın en yakın dostu ve 'İstanbul'un sefiri' olmayı hedefleyen efsane karakter kimdir?",
+    "question_en": "Who is Polat Alemdar's closest friend who rises to become Istanbul's underworld ambassador?",
+    "options_tr": [
+      "Laz Ziya",
+      "Süleyman Çakır",
+      "Testere Necmi",
+      "Hüsrev Ağa"
+    ],
+    "options_en": [
+      "Laz Ziya",
+      "Süleyman Çakır",
+      "Testere Necmi",
+      "Hüsrev Ağa"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Oktay Kaynarca'nın canlandırdığı Süleyman Çakır, Türk televizyon tarihinin en kült karakterlerindendir.",
+    "explanation_en": "Played by Oktay Kaynarca, Süleyman Çakır is one of Turkish television's most iconic characters.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q03",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Süleyman Çakır'ın ve ardından Polat Alemdar'ın sağ kolu olan sert mizaçlı karakter kimdir?",
+    "question_en": "Who is the fierce right-hand man of Süleyman Çakır and later Polat Alemdar?",
+    "options_tr": [
+      "Seyfo Dayı",
+      "Erhan Ufuk",
+      "Memati Baş",
+      "Duran Emmi"
+    ],
+    "options_en": [
+      "Seyfo Dayı",
+      "Erhan Ufuk",
+      "Memati Baş",
+      "Duran Emmi"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Gürkan Uygun'un canlandırdığı Memati Baş, sadakati ve gözü pekliğiyle tanınır.",
+    "explanation_en": "Played by Gürkan Uygun, Memati Baş is renowned for his loyalty and fearlessness.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q04",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kurtlar Konseyi'nin lideri ve 'Baron' unvanını taşıyan karakter kimdir?",
+    "question_en": "Who holds the title of 'Baron' as leader of the Council of the Wolves (Kurtlar Konseyi)?",
+    "options_tr": [
+      "Samuel Vanunu",
+      "Kılıç",
+      "Laz Ziya",
+      "Mehmet Karahanlı"
+    ],
+    "options_en": [
+      "Samuel Vanunu",
+      "Kılıç",
+      "Laz Ziya",
+      "Mehmet Karahanlı"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mehmet Karahanlı, Kurtlar Konseyi'nin kurucusu ve başındaki Barondur.",
+    "explanation_en": "Mehmet Karahanlı leads the Council of the Wolves as its Baron.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q05",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ali Candan'ı (Polat Alemdar'ı) yetiştiren ve KGT'nin başında bulunan devlet görevlisi kimdir?",
+    "question_en": "Who is the intelligence mentor who trains Ali Candan (Polat Alemdar) for the operation?",
+    "options_tr": [
+      "Aslan Akbey",
+      "Doğu Eşrefoğlu",
+      "Pala",
+      "İskender Büyük"
+    ],
+    "options_en": [
+      "Aslan Akbey",
+      "Doğu Eşrefoğlu",
+      "Pala",
+      "İskender Büyük"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aslan Akbey, 'Kurtlar Vadisi Operasyonu'nu bizzat planlayıp yöneten istihbaratçıdır.",
+    "explanation_en": "Aslan Akbey is the mastermind behind Operation Valley of the Wolves.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q06",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Ali Candan'ın büyük aşkı olan ve hukuk eğitimi almış karakter kimdir?",
+    "question_en": "Who is Ali Candan's great love, a dedicated lawyer?",
+    "options_tr": [
+      "Nesrin Çakır",
+      "Elif Eylül",
+      "Meral Yılmaz",
+      "Canan Çavan"
+    ],
+    "options_en": [
+      "Nesrin Çakır",
+      "Elif Eylül",
+      "Meral Yılmaz",
+      "Canan Çavan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Avukat Elif Eylül, Ali Candan'ın ölümüne inandığı yıllar boyunca onun yasını tutar.",
+    "explanation_en": "Lawyer Elif Eylül mourns Ali Candan while unknowingly crossing paths with Polat Alemdar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q07",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kehribar tespih ve siyah takım elbise ikilisi dizide en çok hangi atmosferi temsil eder?",
+    "question_en": "This amber prayer beads and tailored black suit symbolize which iconic aesthetic of the series?",
+    "options_tr": [
+      "Sahil kasabası",
+      "Üniversite kampüsü",
+      "Kurtlar Konseyi ve ağır abi kültürü",
+      "Spor kulübü"
+    ],
+    "options_en": [
+      "Seaside resort",
+      "University campus",
+      "The Council of the Wolves & underworld codes",
+      "Sports club"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Siyah takım elbise ve tespih, Süleyman Çakır ile Polat Alemdar'ın klasik duruşunun simgesidir.",
+    "explanation_en": "Black suits and amber prayer beads define the signature look of Polat and Çakır.",
+    "imageAsset": "assets/images/questions/trs_008_q07.png",
+    "visualPrompt_en": "Polished amber prayer beads resting neatly on a folded dark charcoal suit lapel, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q08",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki uzun yuvarlak ahşap toplantı masası etrafında toplanan gizli yapı nedir?",
+    "question_en": "Which secret governing body gathers around this grand wooden conference table?",
+    "options_tr": [
+      "Ticaret Odası",
+      "İstanbul Barosu",
+      "Belediye Meclisi",
+      "Kurtlar Konseyi"
+    ],
+    "options_en": [
+      "Chamber of Commerce",
+      "Istanbul Bar Association",
+      "City Council",
+      "The Council of the Wolves (Kurtlar Konseyi)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mehmet Karahanlı başkanlığındaki Kurtlar Konseyi kritik kararları bu masada alır.",
+    "explanation_en": "Led by Baron Mehmet Karahanlı, the Council of the Wolves makes its decisions around this table.",
+    "imageAsset": "assets/images/questions/trs_008_q08.png",
+    "visualPrompt_en": "Grand dark mahogany oval boardroom table with empty high-backed leather chairs in moody light, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q09",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ney ve bağlama eşliğindeki epik jenerik melodisinin bestecisi kimdir?",
+    "question_en": "Who composed this iconic epic theme blending ney flute and bağlama?",
+    "options_tr": [
+      "Gökhan Kırdar",
+      "Fahir Atakoğlu",
+      "Cahit Berkay",
+      "Toygar Işıklı"
+    ],
+    "options_en": [
+      "Gökhan Kırdar",
+      "Fahir Atakoğlu",
+      "Cahit Berkay",
+      "Toygar Işıklı"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gökhan Kırdar'ın bestelediği 'Cendere' ve ana tema Türk dizi müziği tarihine geçmiştir.",
+    "explanation_en": "Gökhan Kırdar composed the unforgettable main theme and 'Cendere' motif.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trs_008_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s dramatic Anatolian ney flute and deep percussion suspense cue."
+  },
+  {
+    "id": "trs_008_q10",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır ve ritmik 'Cendere' tarzı yaylı-davul gerilimi dizide genellikle hangi anlarda duyulur?",
+    "question_en": "This heavy, rhythmic strings-and-drums tension cue typically plays during which moments?",
+    "options_tr": [
+      "Kahvaltı sofralarında",
+      "Büyük yüzleşme ve çatışma sahnelerinde",
+      "Düğün danslarında",
+      "Komedi diyaloglarında"
+    ],
+    "options_en": [
+      "Breakfast scenes",
+      "Major standoffs and confrontations",
+      "Wedding dances",
+      "Lighthearted comedy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Gökhan Kırdar'ın efsane 'Cendere' müziği, operasyon ve hesaplaşma sahnelerinin simgesidir.",
+    "explanation_en": "The 'Cendere' tension motif underscores high-stakes confrontations and operations.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trs_008_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s pulsing minor-key cello and frame-drum tension ostinato."
+  },
+  {
+    "id": "trs_008_q11",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Süleyman Çakır'ın kayınpederi ve Kurtlar Konseyi'nin silah kaçakçılığı sorumlusu olan sert karakter kimdir?",
+    "question_en": "Who is Süleyman Çakır's father-in-law and the Council's arms-dealing boss?",
+    "options_tr": [
+      "Tombalacı Mehmet",
+      "Hüsrev Ağa",
+      "Laz Ziya",
+      "Nizamettin Güvenç"
+    ],
+    "options_en": [
+      "Tombalacı Mehmet",
+      "Hüsrev Ağa",
+      "Laz Ziya",
+      "Nizamettin Güvenç"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İstemi Betil'in canlandırdığı Laz Ziya, kızları Nesrin ve Meral'e düşkün, sert mizaçlı konsey üyesidir.",
+    "explanation_en": "Played by İstemi Betil, Laz Ziya is Çakır's formidable father-in-law and Council member.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q12",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Polat Alemdar'ın ekibinde sakinliği, sessizliği ve gizli devlet geçmişiyle öne çıkan karakter kimdir?",
+    "question_en": "Which member of Polat's crew stands out for his calm demeanor and hidden intelligence background?",
+    "options_tr": [
+      "Eren Eylül",
+      "Güllü Erhan",
+      "Deli Hikmet",
+      "Abdülhey Çoban"
+    ],
+    "options_en": [
+      "Eren Eylül",
+      "Güllü Erhan",
+      "Deli Hikmet",
+      "Abdülhey Çoban"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kenan Çoban'ın canlandırdığı Abdülhey, başlangıçta çöpçü kılığında Polat'ı koruyan bir devlet görevlisidir.",
+    "explanation_en": "Played by Kenan Çoban, Abdülhey is initially assigned undercover to protect Polat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q13",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Polat'ın yetiştirildiği ailede babası Ömer Baba'nın işlettiği meslek ve uğraştığı sanat nedir?",
+    "question_en": "What craft and musical instrument is Polat's adoptive father Ömer Baba known for?",
+    "options_tr": [
+      "Antikacı ve neyzen",
+      "Doktor ve piyanist",
+      "Avukat ve ressam",
+      "Kuyumcu ve kemancı"
+    ],
+    "options_en": [
+      "Antique dealer & ney flute player",
+      "Doctor & pianist",
+      "Lawyer & painter",
+      "Jeweler & violinist"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ömer Candan (Ömer Baba), ney üfleyen, hikmetli hikâyeler anlatan bilge bir antikacıdır.",
+    "explanation_en": "Ömer Baba is a gentle antique shop owner who plays the ney flute and shares parables.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q14",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Süleyman Çakır'ın 43. bölümde vurulup 45. bölümde hayatını kaybetmesine sebep olan suikastı kim düzenlemiştir?",
+    "question_en": "Who carried out the ambush in Episode 43 that led to Süleyman Çakır's death in Episode 45?",
+    "options_tr": [
+      "Testere Necmi",
+      "Cerrahpaşalı Halit",
+      "Pala",
+      "Kirve"
+    ],
+    "options_en": [
+      "Testere Necmi",
+      "Cerrahpaşalı Halit",
+      "Pala",
+      "Kirve"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cerrahpaşalı Halit'in kurduğu pusu sonucu vurulan Çakır'ın ölümü üzerine Türkiye'de gıyabi cenaze namazları kılınmıştır.",
+    "explanation_en": "Ambushed by Cerrahpaşalı Halit, Çakır's death became a nationwide cultural phenomenon in Turkey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q15",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kurtlar Konseyi'nde Mehmet Karahanlı'nın sağ kolu ve soğukkanlı infazcısı olan karakterin lakabı nedir?",
+    "question_en": "What is the nickname of Mehmet Karahanlı's calm, fiercely loyal right-hand man on the Council?",
+    "options_tr": [
+      "Tuncay",
+      "Testere",
+      "Kılıç",
+      "Halo"
+    ],
+    "options_en": [
+      "Tuncay",
+      "Testere",
+      "Kılıç (The Sword)",
+      "Halo"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Attila Olgaç'ın canlandırdığı Kılıç, Karahanlı'ya sonsuz sadakatiyle bilinir.",
+    "explanation_en": "Played by Attila Olgaç, Kılıç is Baron Karahanlı's fiercely loyal right-hand man.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q16",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Polat Alemdar'ın ekibindeki neşeli, esprili ve Seyfo Dayı'nın yeğeni olan karakter kimdir?",
+    "question_en": "Who is the upbeat, humorous member of Polat's team and nephew of Seyfo Dayı?",
+    "options_tr": [
+      "Deli Hikmet",
+      "Memati Baş",
+      "Abdülhey",
+      "Güllü Erhan (Erhan Ufuk)"
+    ],
+    "options_en": [
+      "Deli Hikmet",
+      "Memati Baş",
+      "Abdülhey",
+      "Güllü Erhan (Erhan Ufuk)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Güllü Erhan, ekibin en neşeli üyesi ve Seyfo Dayı'nın yeğenidir.",
+    "explanation_en": "Güllü Erhan brings warmth and humor to Polat's team as Seyfo Dayı's nephew.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q17",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Süleyman Çakır'ın kumarhanesine baskın yapıp çatışma çıkaran ve konseye meydan okuyan kumar baronu kimdir?",
+    "question_en": "Which rival gambling boss clashes violently with Süleyman Çakır over his casino?",
+    "options_tr": [
+      "Tombalacı Mehmet",
+      "İplikçi Nedim",
+      "Samuel Vanunu",
+      "Nizamettin Güvenç"
+    ],
+    "options_en": [
+      "Tombalacı Mehmet",
+      "İplikçi Nedim",
+      "Samuel Vanunu",
+      "Nizamettin Güvenç"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tombalacı Mehmet, Çakır'ın kumarhanesini basarak büyük bir savaş başlatır.",
+    "explanation_en": "Tombalacı Mehmet raids Çakır's casino, sparking a brutal turf war.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q18",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki geleneksel kamış ney çalgısı hangi karakterin huzur ve bilgelik sahnelerini simgeler?",
+    "question_en": "This traditional reed ney flute symbolizes the peaceful, wise moments of which character?",
+    "options_tr": [
+      "Laz Ziya",
+      "Ömer Baba",
+      "Testere Necmi",
+      "Pala"
+    ],
+    "options_en": [
+      "Laz Ziya",
+      "Ömer Baba",
+      "Testere Necmi",
+      "Pala"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ömer Baba, en fırtınalı günlerde bile ney üfleyerek ailesine sabır ve maneviyat aşılar.",
+    "explanation_en": "Ömer Baba plays the ney flute to bring calm and wisdom even in the darkest times.",
+    "imageAsset": "assets/images/questions/trs_008_q18.png",
+    "visualPrompt_en": "Traditional Anatolian reed ney flute resting on a warm woven cloth beside a small brass lamp, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q19",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş zarf ve kırmızı mühür, dizide kimin ölüm fermanını veya gizli çağrısını simgeler?",
+    "question_en": "This sealed dark envelope symbolizes a secret summons or verdict from which authority?",
+    "options_tr": [
+      "Üniversite dekanlığı",
+      "Mahalle muhtarı",
+      "Kurtlar Konseyi / Baron",
+      "Banka şubesi"
+    ],
+    "options_en": [
+      "University dean",
+      "Neighborhood headman",
+      "The Council of the Wolves / Baron",
+      "Local bank"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Konsey ve KGT arasındaki gizli mesajlaşmalar mühürlü zarflarla iletilir.",
+    "explanation_en": "High-level verdicts and intelligence directives are delivered via wax-sealed envelopes.",
+    "imageAsset": "assets/images/questions/trs_008_q19.png",
+    "visualPrompt_en": "Heavy cream parchment envelope sealed with a deep crimson wax stamp on a dark oak desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q20",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki koyu güneş gözlüğü ve deri yelek kombinasyonu hangi tehlikeli istihbarat dışı karakterin imzasıdır?",
+    "question_en": "This dark sunglasses and leather vest look is the signature of which notorious rogue character?",
+    "options_tr": [
+      "Samuel Vanunu",
+      "Ömer Baba",
+      "İplikçi Nedim",
+      "Pala"
+    ],
+    "options_en": [
+      "Samuel Vanunu",
+      "Ömer Baba",
+      "İplikçi Nedim",
+      "Pala"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Sadece ölüler görür' repliğiyle hafızalara kazınan Pala, güneş gözlüğünü neredeyse hiç çıkarmaz.",
+    "explanation_en": "Famous for the line 'Only the dead see', Pala rarely takes off his dark sunglasses.",
+    "imageAsset": "assets/images/questions/trs_008_q20.png",
+    "visualPrompt_en": "Dark aviator sunglasses resting on a rugged brown leather vest against neutral backdrop, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q21",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'İki kişinin bildiği sır, sır değildir' vurgulu ağır diyalog tonu hangi bilge veya sert karaktere aittir?",
+    "question_en": "The iconic proverb 'A secret known by two is no longer a secret' is most famously spoken by which mentor?",
+    "options_tr": [
+      "Aslan Akbey",
+      "Güllü Erhan",
+      "Deli Hikmet",
+      "Eren Eylül"
+    ],
+    "options_en": [
+      "Aslan Akbey",
+      "Güllü Erhan",
+      "Deli Hikmet",
+      "Eren Eylül"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aslan Akbey, istihbarat disiplinini Polat'a bu ünlü sözle öğretir.",
+    "explanation_en": "Aslan Akbey instills espionage discipline into Polat with this unforgettable maxim.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trs_008_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s calm, gravelly baritone studio voice delivering a serious maxim."
+  },
+  {
+    "id": "trs_008_q22",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hüzünlü solo keman ve ney tınısı, dizinin 45. bölümündeki hangi büyük veda sahnesiyle özdeşleşmiştir?",
+    "question_en": "This mournful solo violin and ney cue is forever tied to which farewell in Episode 45?",
+    "options_tr": [
+      "Mehmet Karahanlı'nın düğünü",
+      "Süleyman Çakır'ın vedası",
+      "Erhan'ın mezuniyeti",
+      "Kumarhane açılışı"
+    ],
+    "options_en": [
+      "Mehmet Karahanlı's wedding",
+      "Süleyman Çakır's farewell",
+      "Erhan's graduation",
+      "Casino grand opening"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Süleyman Çakır'ın ölümü ve Polat'ın intikam yemini dizinin en duygusal dönüm noktasıdır.",
+    "explanation_en": "Süleyman Çakır's passing and Polat's vow of vengeance mark the show's most emotional turning point.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trs_008_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s mournful solo Anatolian violin and soft ney lament."
+  },
+  {
+    "id": "trs_008_q23",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kurtlar Konseyi'nin mali işlerini ve tefecilik ağını yöneten cimri üyesi kimdir?",
+    "question_en": "Who is the miserly Council member in charge of finance and money lending?",
+    "options_tr": [
+      "Testere Necmi",
+      "Hüsrev Ağa",
+      "İplikçi Nedim",
+      "Tuncay Kantarcı"
+    ],
+    "options_en": [
+      "Testere Necmi",
+      "Hüsrev Ağa",
+      "İplikçi Nedim",
+      "Tuncay Kantarcı"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İsmail İncekara'nın canlandırdığı İplikçi Nedim, parasına aşırı düşkünlüğüyle tanınır.",
+    "explanation_en": "Played by İsmail İncekara, İplikçi Nedim manages the Council's finances with extreme stinginess.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q24",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Süleyman Çakır'ın intikamını almak için Polat Alemdar bir gecede kaç mafya babasını ortadan kaldırır?",
+    "question_en": "How many rival mob bosses does Polat Alemdar eliminate in a single night to avenge Süleyman Çakır?",
+    "options_tr": [
+      "1",
+      "2",
+      "12",
+      "6"
+    ],
+    "options_en": [
+      "1",
+      "2",
+      "12",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Polat, Çakır'ın ölümünün ardından tek gecede 6 babayı indirerek İstanbul'da yeni bir dönem başlatır.",
+    "explanation_en": "In one legendary night, Polat takes down six rival bosses to avenge Çakır.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q25",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Polat Alemdar'ın aslında Baron Mehmet Karahanlı'nın öz oğlu olduğunun ortaya çıktığı gizli gerçekte, Polat'ın çocukluk adı nedir?",
+    "question_en": "When it is revealed that Polat is actually Baron Mehmet Karahanlı's biological son, what was his birth name?",
+    "options_tr": [
+      "Efe Yakup Karahanlı",
+      "Ali Karahanlı",
+      "Yusuf Karahanlı",
+      "Murat Karahanlı"
+    ],
+    "options_en": [
+      "Efe Yakup Karahanlı",
+      "Ali Karahanlı",
+      "Yusuf Karahanlı",
+      "Murat Karahanlı"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aslan Akbey'in çocukken kaçırıp Candan ailesine verdiği Efe Yakup Karahanlı, aslında Polat Alemdar'dır.",
+    "explanation_en": "Abducted as a child by Aslan Akbey and raised by the Candan family, Efe Yakup Karahanlı is Polat.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q26",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Aslan Akbey'in suikastla öldürülmesinden sonra devlet kanadında Polat'a yol gösteren bilge isim kimdir?",
+    "question_en": "Who is the senior state mentor who guides Polat after Aslan Akbey's assassination?",
+    "options_tr": [
+      "Nizamettin Güvenç",
+      "Doğu Eşrefoğlu (Doğu Bey)",
+      "Samuel Vanunu",
+      "Kılıç"
+    ],
+    "options_en": [
+      "Nizamettin Güvenç",
+      "Doğu Eşrefoğlu (Doğu Bey)",
+      "Samuel Vanunu",
+      "Kılıç"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Altan Akışık'ın canlandırdığı Doğu Eşrefoğlu, derin devletin bilge ve vakur temsilcisidir.",
+    "explanation_en": "Played by Altan Akışık, Doğu Bey serves as Polat's dignified senior mentor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q27",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Kurtlar Konseyi'nin hukuk danışmanı olan ve perde arkasında büyük oyunlar çeviren avukat üyesi kimdir?",
+    "question_en": "Which Council member serves as its legal counsel while scheming behind the scenes?",
+    "options_tr": [
+      "Hüsrev Ağa",
+      "Tuncay Kantarcı",
+      "Nizamettin Güvenç",
+      "Halil İbrahim Kapar"
+    ],
+    "options_en": [
+      "Hüsrev Ağa",
+      "Tuncay Kantarcı",
+      "Nizamettin Güvenç",
+      "Halil İbrahim Kapar"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nizamettin Güvenç, konseyin tüm hukuki açıklarını yöneten ve Tapınakçılarla bağı olan avukattır.",
+    "explanation_en": "Nizamettin Güvenç is the Council's cunning legal mastermind.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q28",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dizinin ilk 97 bölümünün (orijinal seri) finalinde Polat Alemdar hangi ülkede uluslararası bir mahkemede ifade verir?",
+    "question_en": "In the original 97-episode series finale, in which country does Polat face a major confrontation/trial?",
+    "options_tr": [
+      "İsviçre",
+      "Almanya",
+      "İngiltere",
+      "ABD (Los Angeles)"
+    ],
+    "options_en": [
+      "Switzerland",
+      "Germany",
+      "United Kingdom",
+      "USA (Los Angeles)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Orijinal serinin final bölümleri Los Angeles'ta (Andy Garcia ve Sharon Stone'un konuk olduğu sahnelerle) çekilmiştir.",
+    "explanation_en": "The original series finale takes place in Los Angeles, featuring guest stars Andy Garcia and Sharon Stone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q29",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki satranç tahtası ve devrilmiş siyah şah taşı dizide hangi stratejik mücadeleyi simgeler?",
+    "question_en": "This chessboard with a toppled black king symbolizes which strategic clash in the series?",
+    "options_tr": [
+      "Baron Karahanlı ile Aslan Akbey'in akıl savaşı",
+      "Erhan'ın kahvehane oyunu",
+      "Elif'in duruşması",
+      "Çakır'ın düğünü"
+    ],
+    "options_en": [
+      "The battle of wits between Baron Karahanlı and Aslan Akbey",
+      "Erhan's cafe game",
+      "Elif's courtroom trial",
+      "Çakır's wedding"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Karahanlı ile Aslan Akbey arasındaki yıllara yayılan mücadele, satranç metaforuyla işlenir.",
+    "explanation_en": "The decades-long war between Karahanlı and Aslan Akbey plays out like a grand chess match.",
+    "imageAsset": "assets/images/questions/trs_008_q29.png",
+    "visualPrompt_en": "Polished wooden chessboard with a fallen black king piece under dramatic spotlight, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q30",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eski tip siyah çevirmeli telefon ve kripteks dosyası hangi gizli belgeye gönderme yapar?",
+    "question_en": "This vintage phone and secret dossier allude to which pivotal hidden document in the series?",
+    "options_tr": [
+      "Tapu senedi",
+      "Kripteks (Karahanlı'nın sırları)",
+      "Pasaport defteri",
+      "Kira kontratı"
+    ],
+    "options_en": [
+      "A land deed",
+      "The Cryptex (Karahanlı's secrets)",
+      "A passport ledger",
+      "A rental contract"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mehmet Karahanlı'nın Kripteks'i, dizinin son sezonundaki büyük sırların kilidini taşır.",
+    "explanation_en": "Mehmet Karahanlı's Cryptex holds the ultimate secrets driving the final arc.",
+    "imageAsset": "assets/images/questions/trs_008_q30.png",
+    "visualPrompt_en": "Ornate brass cylindrical cryptex puzzle tube beside a classic black rotary telephone, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q31",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu yağmur sesi eşliğindeki ağır yürüyüş adımları ve sessizlik hangi ikonik sahnelerin atmosferidir?",
+    "question_en": "This steady rain and solitary footsteps ambiance defines which iconic recurring scenes?",
+    "options_tr": [
+      "Okul bahçesi teneffüsü",
+      "Gündüz pazar alışverişi",
+      "İstanbul gecelerindeki pusu ve yüzleşmeler",
+      "Yazlık plaj sahneleri"
+    ],
+    "options_en": [
+      "Schoolyard recess",
+      "Daytime market shopping",
+      "Rainy Istanbul midnight ambushes and standoffs",
+      "Summer beach scenes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yağmurlu İstanbul geceleri, Kurtlar Vadisi'nin kara film (noir) atmosferinin vazgeçilmezidir.",
+    "explanation_en": "Rain-soaked Istanbul nights give the show its unmistakable noir tension.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trs_008_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s night rainfall on cobblestone with slow measured footsteps."
+  },
+  {
+    "id": "trs_008_q32",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Sonunu düşünen kahraman olamaz' vurgusundaki vakur müzik geçişi hangi karakterin felsefesini yansıtır?",
+    "question_en": "The famous line 'He who thinks of the end cannot be a hero' reflects the philosophy of which character?",
+    "options_tr": [
+      "Tombalacı Mehmet",
+      "İplikçi Nedim",
+      "Samuel Vanunu",
+      "Polat Alemdar"
+    ],
+    "options_en": [
+      "Tombalacı Mehmet",
+      "İplikçi Nedim",
+      "Samuel Vanunu",
+      "Polat Alemdar"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'Sonunu düşünen kahraman olamaz' sözü Polat Alemdar'ın en çok alıntılanan repliğidir.",
+    "explanation_en": "'He who worries about the end can never be a hero' is Polat Alemdar's signature motto.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trs_008_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s solemn Turkish string swell with subtle deep drum hit."
+  },
+  {
+    "id": "trs_008_q33",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin ilk bölümünün yönetmeni ve serinin görsel dilini kuran ünlü yönetmen kimdir?",
+    "question_en": "Who directed the early seasons and established the visual language of the original series?",
+    "options_tr": [
+      "Osman Sınav",
+      "Nuri Bilge Ceylan",
+      "Ferzan Özpetek",
+      "Zeki Demirkubuz"
+    ],
+    "options_en": [
+      "Osman Sınav",
+      "Nuri Bilge Ceylan",
+      "Ferzan Özpetek",
+      "Zeki Demirkubuz"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Osman Sınav, Kurtlar Vadisi'nin ilk 55 bölümünde yapımcı ve yönetmen olarak damgasını vurmuştur.",
+    "explanation_en": "Osman Sınav directed and produced the first 55 episodes, shaping its iconic style.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q34",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin 96. ve 97. bölümlerinde (finalde) konuk oyuncu olarak yer alan dünyaca ünlü iki Hollywood yıldızı kimlerdir?",
+    "question_en": "Which two Hollywood stars made famous guest appearances in the original series finale (Episodes 96-97)?",
+    "options_tr": [
+      "Al Pacino ve Robert De Niro",
+      "Andy Garcia ve Sharon Stone",
+      "Brad Pitt ve Angelina Jolie",
+      "Johnny Depp ve Monica Bellucci"
+    ],
+    "options_en": [
+      "Al Pacino and Robert De Niro",
+      "Andy Garcia and Sharon Stone",
+      "Brad Pitt and Angelina Jolie",
+      "Johnny Depp and Monica Bellucci"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Andy Garcia (Amon) ve Sharon Stone (Lisa) rollerinde final bölümlerinde konuk olmuştur.",
+    "explanation_en": "Andy Garcia (as Amon) and Sharon Stone (as Lisa) guest-starred in the Los Angeles finale.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q35",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Kurtlar Konseyi'nin uyuşturucu trafiğini yöneten yaşlı ve otoriter üyesi kimdir?",
+    "question_en": "Who is the elderly, authoritative Council member who controls the narcotics trade?",
+    "options_tr": [
+      "Tuncay Kantarcı",
+      "Samuel Vanunu",
+      "Hüsrev Ağa",
+      "Nizamettin Güvenç"
+    ],
+    "options_en": [
+      "Tuncay Kantarcı",
+      "Samuel Vanunu",
+      "Hüsrev Ağa",
+      "Nizamettin Güvenç"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Baykal Saran'ın canlandırdığı Hüsrev Ağa, konseyin en köklü ve gelenekçi isimlerinden biridir.",
+    "explanation_en": "Played by Baykal Saran, Hüsrev Ağa is one of the Council's most traditional elders.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q36",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizide 'Duran Emmi' karakterini canlandıran ve Çakır'a yol gösteren ustayı hangi usta oyuncu oynamıştır?",
+    "question_en": "Which veteran actor portrayed the wise mentor 'Duran Emmi' in the first season?",
+    "options_tr": [
+      "Tarık Ünlüoğlu",
+      "Baykal Saran",
+      "İstemi Betil",
+      "Kurtuluş Şakirağaoğlu"
+    ],
+    "options_en": [
+      "Tarık Ünlüoğlu",
+      "Baykal Saran",
+      "İstemi Betil",
+      "Kurtuluş Şakirağaoğlu"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Duran Emmi, Süleyman Çakır'ın ve Polat'ın saygı duyduğu mahalle büyüğüdür.",
+    "explanation_en": "Duran Emmi is the respected elder mentor who guides both Çakır and Polat early on.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q37",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Kurtlar Vadisi'nin ilk yayınlandığı yıl hangisidir?",
+    "question_en": "In what year did the original Kurtlar Vadisi series premiere?",
+    "options_tr": [
+      "2003",
+      "1999",
+      "2006",
+      "2009"
+    ],
+    "options_en": [
+      "2003",
+      "1999",
+      "2006",
+      "2009"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi 15 Ocak 2003 tarihinde Show TV ekranlarında yayın hayatına başlamıştır.",
+    "explanation_en": "The original series premiered on January 15, 2003.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q38",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki Boğaz'a bakan taş duvarlı tarihi yalı iskelesi dizide hangi tür buluşmaların simgesidir?",
+    "question_en": "This historic Bosphorus stone pier symbolizes which hallmark scenes of the series?",
+    "options_tr": [
+      "Balıkçılık yarışması",
+      "Gizli devlet-konsey pazarlıkları",
+      "Yaz konseri",
+      "Turistik tekne turu"
+    ],
+    "options_en": [
+      "A fishing contest",
+      "Secret state-and-Council negotiations",
+      "A summer concert",
+      "A tourist boat tour"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İstanbul Boğazı'ndaki gizli yalı ve iskele buluşmaları, dizinin ikonik siyasi-gerilim sahneleridir.",
+    "explanation_en": "Clandestine meetings along the Bosphorus waterfront define the show's political-thriller mood.",
+    "imageAsset": "assets/images/questions/trs_008_q38.png",
+    "visualPrompt_en": "Moody twilight stone pier overlooking the calm Bosphorus strait with a distant illuminated bridge silhouette, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trs_008_q39",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Elif Dedim Be Dedim' türküsünün hüzünlü bağlama tınısı hangi çiftin yarım kalan aşkını simgeler?",
+    "question_en": "This mournful bağlama rendition of a classic folk melody symbolizes which couple's tragic love?",
+    "options_tr": [
+      "Süleyman ve Nesrin",
+      "Memati ve Gamze",
+      "Ali Candan (Polat) ve Elif Eylül",
+      "Erhan ve Canan"
+    ],
+    "options_en": [
+      "Süleyman and Nesrin",
+      "Memati and Gamze",
+      "Ali Candan (Polat) and Elif Eylül",
+      "Erhan and Canan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Polat ile Elif'in kavuşamayan aşkı, dizinin en hüzünlü türküleriyle hafızalara kazınmıştır.",
+    "explanation_en": "Polat and Elif's star-crossed love is underscored by haunting Turkish folk melodies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trs_008_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s slow melancholic solo Anatolian bağlama folk phrase."
+  },
+  {
+    "id": "trs_008_q40",
+    "showId": "trs_008",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu tespih tanelerinin ağır ağır çekilme sesi hangi tür gergin bekleme sahnelerinin habercisidir?",
+    "question_en": "This slow rhythmic clicking of prayer beads signals which tense moments in the series?",
+    "options_tr": [
+      "Maç başlangıcı",
+      "Kütüphane ders çalışması",
+      "Hastane bekleme odası",
+      "Süleyman Çakır veya Laz Ziya'nın karar anları"
+    ],
+    "options_en": [
+      "Match kickoff",
+      "Library study session",
+      "Hospital waiting room",
+      "Fateful decision moments by Süleyman Çakır or Laz Ziya"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tespih sesi, dizideki ağır karakterlerin büyük bir karar vermeden önceki sessiz gerilimini vurgular.",
+    "explanation_en": "The steady click of prayer beads builds silent tension right before a fateful underworld decision.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trs_008_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s crisp close-mic amber prayer beads clicking rhythmically."
+  }
+]

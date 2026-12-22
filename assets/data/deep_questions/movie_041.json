@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_041_q01",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Intouchables (Can Dostum, 2011) filminin yönetmenleri ve senaristleri kimlerdir?",
+    "question_en": "Who wrote and directed the 2011 French film The Intouchables?",
+    "options_tr": [
+      "Éric Toledano ve Olivier Nakache",
+      "Luc Besson ve Jean-Pierre Jeunet",
+      "Jacques Audiard ve Céline Sciamma",
+      "François Ozon ve Michel Hazanavicius"
+    ],
+    "options_en": [
+      "Éric Toledano and Olivier Nakache",
+      "Luc Besson and Jean-Pierre Jeunet",
+      "Jacques Audiard and Céline Sciamma",
+      "François Ozon and Michel Hazanavicius"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Éric Toledano ve Olivier Nakache tarafından yazılıp yönetilmiştir.",
+    "explanation_en": "The Intouchables was written and directed by Éric Toledano and Olivier Nakache.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q02",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde felçli zengin aristokrat Philippe ve bakıcısı Driss'i kimler canlandırmaktadır?",
+    "question_en": "Who starred as Philippe and his caregiver Driss in The Intouchables?",
+    "options_tr": [
+      "Jean Dujardin ve Vincent Cassel",
+      "François Cluzet ve Omar Sy",
+      "Marion Cotillard ve Guillaume Canet",
+      "Gérard Depardieu ve Jean Reno"
+    ],
+    "options_en": [
+      "Jean Dujardin and Vincent Cassel",
+      "François Cluzet and Omar Sy",
+      "Marion Cotillard and Guillaume Canet",
+      "Gérard Depardieu and Jean Reno"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Philippe'i François Cluzet, Driss'i ise Omar Sy canlandırmıştır.",
+    "explanation_en": "The film stars François Cluzet as Philippe and Omar Sy as Bakary 'Driss' Bassari.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q03",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Intouchables gerçek hayatta kimlerin hikayesinden esinlenilmiştir?",
+    "question_en": "Whose true story inspired the plot of The Intouchables?",
+    "options_tr": [
+      "Éric Toledano ve Olivier Nakache",
+      "François Cluzet ve Omar Sy",
+      "Philippe Pozzo di Borgo ve Cezayir asıllı bakıcısı Abdel Sellou",
+      "Ludovico Einaudi ve arkadaşı"
+    ],
+    "options_en": [
+      "Éric Toledano and Olivier Nakache",
+      "François Cluzet and Omar Sy",
+      "Philippe Pozzo di Borgo and his French-Algerian carer Abdel Sellou",
+      "Ludovico Einaudi and his friend"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Philippe Pozzo di Borgo ve bakıcısı Abdel Sellou'nun gerçek dostluğundan esinlenilmiştir.",
+    "explanation_en": "The plot is inspired by the true story of Philippe Pozzo di Borgo and his French-Algerian carer Abdel Sellou.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q04",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin duygusal piyano müziklerini besteleyen ünlü İtalyan besteci kimdir?",
+    "question_en": "Who composed the famous piano music for The Intouchables?",
+    "options_tr": [
+      "Nicola Piovani",
+      "Yann Tiersen",
+      "Ennio Morricone",
+      "Ludovico Einaudi"
+    ],
+    "options_en": [
+      "Nicola Piovani",
+      "Yann Tiersen",
+      "Ennio Morricone",
+      "Ludovico Einaudi"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin 'Una mattina' ve 'Fly' gibi unutulmaz parçalarını Ludovico Einaudi bestelemiştir.",
+    "explanation_en": "The film's music features compositions by Ludovico Einaudi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q05",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Driss, Philippe'in doğum günü için verilen klasik müzik konserini sıkıcı bulunca hangi grubun şarkısını açıp partiyi canlandırır?",
+    "question_en": "Feeling the classical concert for Philippe's birthday is too boring, which band's song does Driss play to liven up the party?",
+    "options_tr": [
+      "Earth, Wind & Fire - 'Boogie Wonderland'",
+      "Bee Gees - Stayin' Alive",
+      "Daft Punk - Get Lucky",
+      "Stevie Wonder - Superstition"
+    ],
+    "options_en": [
+      "Earth, Wind & Fire - 'Boogie Wonderland'",
+      "Bee Gees - Stayin' Alive",
+      "Daft Punk - Get Lucky",
+      "Stevie Wonder - Superstition"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Driss, klasik müzik konserinin ardından Earth, Wind & Fire'ın 'Boogie Wonderland' şarkısını açarak dans eder.",
+    "explanation_en": "Driss plays Earth, Wind & Fire's 'Boogie Wonderland,' livening up the party.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q06",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin açılış sahnesinde Driss, Paris sokaklarında Philippe'in hangi lüks otomobiliyle polisten kaçar?",
+    "question_en": "In the opening scene, what luxury car belonging to Philippe does Driss drive at high speed through Paris?",
+    "options_tr": [
+      "Ferrari",
+      "Maserati Quattroporte",
+      "Porsche 911",
+      "Aston Martin"
+    ],
+    "options_en": [
+      "Ferrari",
+      "Maserati Quattroporte",
+      "Porsche 911",
+      "Aston Martin"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Driss, Philippe'in Maserati Quattroporte'sini yüksek hızla sürer ve polisleri Philippe'in nöbet geçirdiğine inandırarak hastaneye eskort ettirir.",
+    "explanation_en": "Driss drives Philippe's Maserati Quattroporte at high speed through Paris.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q07",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Driss başlangıçta Philippe'in iş görüşmesine neden katılmıştır?",
+    "question_en": "Why does Driss initially attend the caregiver job interview with Philippe?",
+    "options_tr": [
+      "Yüksek maaş için",
+      "Zengin evini soymak için",
+      "İşsizlik yardımı almaya devam edebilmek için reddedildiğini gösteren belgeye imza attırmak için",
+      "Maserati sürmek için"
+    ],
+    "options_en": [
+      "For the high salary",
+      "To rob the mansion",
+      "Only to get a signature proving his interview was rejected so he could keep receiving benefits",
+      "To drive the Maserati"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Driss'in işe girme niyeti yoktur; sadece sosyal yardım alabilmek için reddedildiğine dair imza almaya gelmiştir.",
+    "explanation_en": "Driss has no ambitions to get hired; he is only waiting for a signature proving he was rejected to keep receiving benefits.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q08",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Philippe neden dört uzvu felçli (quadriplegic) kalmıştır?",
+    "question_en": "How did Philippe become a quadriplegic?",
+    "options_tr": [
+      "Trafik kazası",
+      "Dalış kazası",
+      "At binme kazası",
+      "Yamaç paraşütü (paragliding) kazası"
+    ],
+    "options_en": [
+      "Car crash",
+      "Diving accident",
+      "Horseback riding accident",
+      "A paragliding incident"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Philippe, bir yamaç paraşütü kazası sonucu boynundan aşağısı felç kalmıştır.",
+    "explanation_en": "Philippe explains his disability resulted from a paragliding incident.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q09",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Philippe neden herkes yerine Driss'i yanında tutmak ister?",
+    "question_en": "Why does Philippe refuse to fire Driss despite warnings about Driss's criminal record?",
+    "options_tr": [
+      "Philippe'e acıyarak bakmayan tek kişi olduğu için",
+      "Ucuz çalıştığı için",
+      "Ailesi istediği için",
+      "Çok iyi yemek yaptığı için"
+    ],
+    "options_en": [
+      "Because Driss is the only one who does not treat him with pity",
+      "He works cheaply",
+      "His family insisted",
+      "He cooks well"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Philippe, kendisine acıyarak muamele etmeyen tek kişinin Driss olması nedeniyle onu yanında tutar.",
+    "explanation_en": "As Driss is the only one who does not treat Philippe with pity, Philippe refuses to fire him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q10",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Intouchables'ın süresi kaç dakikadır?",
+    "question_en": "What is the running time of The Intouchables (2011)?",
+    "options_tr": [
+      "95 dakika",
+      "112 dakika",
+      "130 dakika",
+      "145 dakika"
+    ],
+    "options_en": [
+      "95 minutes",
+      "112 minutes",
+      "130 minutes",
+      "145 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin süresi 112 dakikadır.",
+    "explanation_en": "The running time of The Intouchables is 112 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q11",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe'in sadece mektuplaşarak (epistolary) ilişki kurduğu, Dunkirk'te yaşayan kadının adı nedir?",
+    "question_en": "What is the name of the woman in Dunkirk with whom Philippe has a purely epistolary relationship?",
+    "options_tr": [
+      "Magalie",
+      "Yvonne",
+      "Eléonore",
+      "Marcelle"
+    ],
+    "options_en": [
+      "Magalie",
+      "Yvonne",
+      "Eléonore",
+      "Marcelle"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Philippe, Dunkirk'te yaşayan Eléonore ile sadece mektuplaşarak bir ilişki yürütmektedir.",
+    "explanation_en": "Philippe has a purely epistolary relationship with a woman called Eléonore who lives in Dunkirk.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q12",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Driss, Philippe'i tıraş edip şık giydirdikten sonra sahil kenarındaki hangi kasabadaki restorana götürüp Eléonore ile buluşturur?",
+    "question_en": "In which seaside town's restaurant does Driss set up Philippe's lunch date with Eléonore at the end?",
+    "options_tr": [
+      "Nice",
+      "Saint-Tropez",
+      "Cannes",
+      "Cabourg"
+    ],
+    "options_en": [
+      "Nice",
+      "Saint-Tropez",
+      "Cannes",
+      "Cabourg"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Driss, Philippe'i Cabourg'daki deniz kenarı restoranına götürür ve Eléonore gelmeden önce şans dileyip masadan ayrılır.",
+    "explanation_en": "They arrive at a Cabourg restaurant on the sea front, where Driss leaves just before Eléonore arrives.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q13",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe'in asistanı Magalie ve yardımcısı Yvonne'u kimler canlandırmıştır?",
+    "question_en": "Who played Philippe's assistant Magalie and aide Yvonne?",
+    "options_tr": [
+      "Audrey Fleurot ve Anne Le Ny",
+      "Marion Cotillard ve Léa Seydoux",
+      "Clotilde Mollet ve Alba Gaïa Bellugi",
+      "Émilie Caen ve Joséphine de Meaux"
+    ],
+    "options_en": [
+      "Audrey Fleurot and Anne Le Ny",
+      "Marion Cotillard and Léa Seydoux",
+      "Clotilde Mollet and Alba Gaïa Bellugi",
+      "Émilie Caen and Joséphine de Meaux"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Magalie'yi Audrey Fleurot, Yvonne'u ise Anne Le Ny canlandırmıştır.",
+    "explanation_en": "Audrey Fleurot played Magalie and Anne Le Ny played Yvonne.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q14",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Driss, Philippe ile yaşarken hangi iki sanat dalını keşfeder ve resim yapmaya başlar?",
+    "question_en": "Which art forms does Driss discover while working for Philippe, even starting to paint?",
+    "options_tr": [
+      "Heykel ve bale",
+      "Modern sanat ve opera (modern art and opera)",
+      "Tiyatro ve edebiyat",
+      "Fotoğrafçılık ve sinema"
+    ],
+    "options_en": [
+      "Sculpture and ballet",
+      "Modern art and opera",
+      "Theater and literature",
+      "Photography and cinema"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Driss, Philippe sayesinde modern sanatı ve operayı keşfeder, hatta kendisi de resim yapmaya başlar.",
+    "explanation_en": "Driss discovers modern art, opera, and starts painting.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q15",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Intouchables'ın bütçesi ve dünya genelindeki gişe hasılatı ne kadardır?",
+    "question_en": "What were the budget and worldwide box office gross of The Intouchables?",
+    "options_tr": [
+      "2 milyon euro bütçe, 80 milyon dolar hasılat",
+      "30 milyon euro bütçe, 150 milyon dolar hasılat",
+      "9.5 milyon euro bütçe, 426.6 milyon dolar hasılat",
+      "50 milyon euro bütçe, 600 milyon dolar hasılat"
+    ],
+    "options_en": [
+      "€2 million budget, $80 million gross",
+      "€30 million budget, $150 million gross",
+      "€9.5 million budget, $426.6 million gross",
+      "€50 million budget, $600 million gross"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "9.5 milyon euro bütçeyle çekilen film dünya çapında 426.6 milyon dolar gişe hasılatı elde ederek büyük bir başarı yakalamıştır.",
+    "explanation_en": "Made on a €9.5 million budget, the film grossed $426.6 million worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q16",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe, Driss'i kendi özel jeti (Dassault Falcon 900) ile hafta sonu nereye yamaç paraşütü yapmaya davet eder?",
+    "question_en": "Where does Philippe invite Driss to fly in his private jet for a paragliding weekend?",
+    "options_tr": [
+      "Pireneler'e",
+      "İtalya'ya",
+      "İspanya'ya",
+      "Alpler'e (the Alps)"
+    ],
+    "options_en": [
+      "The Pyrenees",
+      "Italy",
+      "Spain",
+      "The Alps"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Philippe, Driss'i Alpler'e yamaç paraşütü hafta sonuna uçmaya davet eder.",
+    "explanation_en": "Philippe invites Driss to fly with him in his Dassault Falcon 900 private jet for a paragliding weekend in the Alps.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q17",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Doğu Avrupa'da The Intouchables filmi hangi isimle vizyona girmiştir?",
+    "question_en": "Under what title is The Intouchables known in Eastern Europe?",
+    "options_tr": [
+      "1+1",
+      "Untouchable",
+      "Philippe & Driss",
+      "Les Amis"
+    ],
+    "options_en": [
+      "1+1",
+      "Untouchable",
+      "Philippe & Driss",
+      "Les Amis"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film Birleşik Krallık'ta 'Untouchable', Doğu Avrupa'da ise '1+1' adıyla bilinmektedir.",
+    "explanation_en": "It is also known as 'Untouchable' in the UK and '1+1' in Eastern Europe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q18",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Driss, Philippe'in geçmişte neden hapis yattığını soran arkadaşına rağmen hangi suçtan 6 ay hapis yatmıştır?",
+    "question_en": "For what offense was Driss previously imprisoned for six months?",
+    "options_tr": [
+      "Dolandırıcılık",
+      "Soygun (robbery)",
+      "Araba hırsızlığı",
+      "Kavga"
+    ],
+    "options_en": [
+      "Fraud",
+      "Robbery",
+      "Car theft",
+      "Assault"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Philippe'in bir arkadaşı Driss'in soygun nedeniyle altı ay hapis yattığını söylese de Philippe bunu umursamaz.",
+    "explanation_en": "A friend of Philippe's reveals that Driss was imprisoned for six months for robbery, which Philippe disregards.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q19",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin açılışındaki Maserati kovalamacasında Driss polisleri nasıl kandırır?",
+    "question_en": "How do Driss and Philippe fool the police officers who corner them in the opening Maserati chase?",
+    "options_tr": [
+      "Diplomatik pasaport göstererek",
+      "Rüşvet vererek",
+      "Driss'in Philippe'i acilen hastaneye yetiştirmesi gerektiğini söylemesi ve Philippe'in nöbet geçiriyor taklidi yapmasıyla",
+      "Yan yola kaçarak"
+    ],
+    "options_en": [
+      "Showing a diplomatic passport",
+      "Bribing them",
+      "Driss claims Philippe must get to a hospital urgently while Philippe pretends to have a seizure",
+      "Speeding down a side street"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Driss acil durum numarası yapar, Philippe de nöbet taklidi yapınca polisler onlara hastaneye kadar eskortluk eder.",
+    "explanation_en": "Driss claims quadriplegic Philippe must get to a hospital urgently; Philippe pretends to have a seizure and the police escort them.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q20",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Intouchables, Fransa'da genel gösterime hangi tarihte girmiştir?",
+    "question_en": "When was The Intouchables released in France?",
+    "options_tr": [
+      "10 Mayıs 2010",
+      "14 Şubat 2012",
+      "23 Eylül 2011",
+      "2 Kasım 2011"
+    ],
+    "options_en": [
+      "10 May 2010",
+      "14 February 2012",
+      "23 September 2011",
+      "2 November 2011"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "23 Eylül 2011'de San Sebastian'da gösterilen film, 2 Kasım 2011'de Fransa'da vizyona girmiştir.",
+    "explanation_en": "After premiering in San Sebastian on 23 September 2011, it was released in France on 2 November 2011.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q21",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe'in vefat etmiş olan eşiyle ilgili paylaştığı üzücü gerçek nedir?",
+    "question_en": "What does Philippe reveal about his late wife?",
+    "options_tr": [
+      "Çocuk sahibi olamadan vefat ettiğini",
+      "Onu terk ettiğini",
+      "Kazada birlikte olduklarını",
+      "Avrupa'ya taşındığını"
+    ],
+    "options_en": [
+      "That she died without bearing children",
+      "She left him",
+      "They were in the accident together",
+      "She moved to Europe"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Philippe, eşinin çocuk sahibi olamadan hayatını kaybettiğini anlatır (Elisa evlatlık kızıdır).",
+    "explanation_en": "Philippe explains that his wife died without bearing children.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q22",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe'in genç kızı Elisa'yı kim canlandırmıştır?",
+    "question_en": "Who played Philippe's daughter Elisa?",
+    "options_tr": [
+      "Audrey Fleurot",
+      "Alba Gaïa Bellugi",
+      "Joséphine de Meaux",
+      "Dorothée Brière-Meritte"
+    ],
+    "options_en": [
+      "Audrey Fleurot",
+      "Alba Gaïa Bellugi",
+      "Joséphine de Meaux",
+      "Dorothée Brière-Meritte"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Elisa karakterini Alba Gaïa Bellugi canlandırmıştır.",
+    "explanation_en": "Alba Gaïa Bellugi played Elisa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q23",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe'in uzun süredir mektuplaştığı Eléonore'u kim canlandırmıştır?",
+    "question_en": "Who played Éléonore in The Intouchables?",
+    "options_tr": [
+      "Anne Le Ny",
+      "Audrey Fleurot",
+      "Dorothée Brière-Meritte",
+      "Clotilde Mollet"
+    ],
+    "options_en": [
+      "Anne Le Ny",
+      "Audrey Fleurot",
+      "Dorothée Brière-Meritte",
+      "Clotilde Mollet"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Éléonore rolünü Dorothée Brière-Meritte oynamıştır.",
+    "explanation_en": "Dorothée Brière-Meritte played Éléonore.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q24",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe, Driss'in ısrarı üzerine Eléonore'a fotoğrafını göndermeyi kabul eder ancak son anda çekinip yardımcısı Yvonne'dan ne ister?",
+    "question_en": "When Philippe agrees to send a photo to Eléonore, what does he hesitate and ask Yvonne to do?",
+    "options_tr": [
+      "Hiç fotoğraf göndermemesini",
+      "Sadece el yazısı mektup göndermesini",
+      "Driss'in fotoğrafını göndermesini",
+      "Kazadan önceki haline ait bir fotoğrafını göndermesini"
+    ],
+    "options_en": [
+      "Send no photo",
+      "Send only a handwritten letter",
+      "Send Driss's photo",
+      "Send a picture of himself as he was before his accident"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Philippe tekerlekli sandalyedeki fotoğrafını göndermekten çekinir ve Yvonne'dan kazadan önceki bir fotoğrafını yollamasını ister.",
+    "explanation_en": "Philippe hesitates to send a wheelchair photo and asks Yvonne to send a picture as he was before his accident.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q25",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Driss, Philippe'i Cabourg'daki buluşmaya götürmeden önce Philippe son anda neden buluşmadan vazgeçip Driss'i arar?",
+    "question_en": "Why does Philippe call Driss to fly with him to the Alps before the Cabourg date?",
+    "options_tr": [
+      "Son dakikada Eléonore ile buluşmaktan çok korktuğu için",
+      "Eléonore gelmek istemediği için",
+      "Hastalandığı için",
+      "İş toplantısı çıktığı için"
+    ],
+    "options_en": [
+      "He is too scared to meet Eléonore at the last minute",
+      "Eléonore canceled",
+      "He fell ill",
+      "He had a business meeting"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Buluşma günü korkuya kapılan Philippe buluşmadan kaçar ve Driss'i arayarak birlikte Alpler'e yamaç paraşütüne gitmeyi teklif eder.",
+    "explanation_en": "Too scared to meet Eléonore at the last minute, Philippe calls Driss for a paragliding weekend in the Alps.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q26",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Intouchables'ta Philippe'in evinin (Paris'teki malikanesinin) Fransızca mimari tanımı nedir?",
+    "question_en": "What type of luxurious residence does Philippe own in Paris?",
+    "options_tr": [
+      "Şato",
+      "Hôtel particulier (özel konak)",
+      "Çatı katı dairesi",
+      "Çiftlik evi"
+    ],
+    "options_en": [
+      "Château",
+      "Hôtel particulier",
+      "Penthouse",
+      "Farmhouse"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Philippe, Paris'te lüks bir 'hôtel particulier' (özel şehir konağı) sahibidir.",
+    "explanation_en": "Philippe is a wealthy quadriplegic owner of a luxurious hôtel particulier in Paris.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q27",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Intouchables'ın film müzikleri listesinde Nina Simone'un hangi ünlü şarkısı yer almaktadır?",
+    "question_en": "Which famous Nina Simone song is featured on The Intouchables soundtrack?",
+    "options_tr": [
+      "Sinnerman",
+      "My Baby Just Cares for Me",
+      "Feeling Good",
+      "I Put a Spell on You"
+    ],
+    "options_en": [
+      "Sinnerman",
+      "My Baby Just Cares for Me",
+      "Feeling Good",
+      "I Put a Spell on You"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Soundtrack listesinde Nina Simone'un 'Feeling Good' şarkısı yer almaktadır.",
+    "explanation_en": "Nina Simone's 'Feeling Good' is featured on the soundtrack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q28",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Earth, Wind & Fire grubunun 'Boogie Wonderland' dışında hangi şarkısı da soundtrack albümünde yer alır?",
+    "question_en": "Besides 'Boogie Wonderland,' which other Earth, Wind & Fire song is on the soundtrack?",
+    "options_tr": [
+      "Fantasy",
+      "Shining Star",
+      "Let's Groove",
+      "September"
+    ],
+    "options_en": [
+      "Fantasy",
+      "Shining Star",
+      "Let's Groove",
+      "September"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Soundtrack'te Earth, Wind & Fire'ın 'September' parçası da bulunmaktadır.",
+    "explanation_en": "Earth, Wind & Fire's 'September' is also on the soundtrack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q29",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Onedio ve Ekşi Şeyler'de çok paylaşılan, Driss'in müzik üzerine söylediği ünlü replik nedir?",
+    "question_en": "What famous line about music from The Intouchables is widely shared in Turkish media?",
+    "options_tr": [
+      "'Eğer dans edemiyorsan o müzik değildir'",
+      "'Müzik ruhun gıdasıdır'",
+      "'Klasik müzik uyutur'",
+      "'Sesini aç!'"
+    ],
+    "options_en": [
+      "'If you can't dance to it, it's not music'",
+      "'Music is food for the soul'",
+      "'Classical music puts you to sleep'",
+      "'Turn it up!'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Driss'in klasik müzik konserindeki 'Eğer dans edemiyorsan o müzik değildir' yorumu filmin en popüler alıntılarındandır.",
+    "explanation_en": "Driss's line translating to 'If you can't dance to it, it's not music' is one of the film's most quoted remarks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q30",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin kapanışında gerçek hayattaki Philippe Pozzo di Borgo ve Abdel Sellou nerede gösterilir ve kapanış yazısında ne yazar?",
+    "question_en": "How does The Intouchables end with the real-life Philippe Pozzo di Borgo and Abdel Sellou?",
+    "options_tr": [
+      "Bir kafede otururken; bir daha görüşmedikleri yazar",
+      "Bir yamaçta birlikte gösterilir ve kapanış yazısında hâlâ yakın arkadaş oldukları belirtilir",
+      "Sadece fotoğrafları gösterilir",
+      "Havaalanında veda ederken"
+    ],
+    "options_en": [
+      "At a café; they never met again",
+      "Together on a hillside, with a caption stating they remain close friends to this day",
+      "Only still photos are shown",
+      "Saying goodbye at an airport"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin sonunda gerçek Philippe ve Abdel yamaçta birlikte görülür ve kapanış yazısında dostluklarının hâlâ sürdüğü belirtilir.",
+    "explanation_en": "The film ends with shots of the real Philippe Pozzo di Borgo and Abdel Sellou together, stating they remain close friends.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q31",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Driss'in tam adı (cast listesinde geçtiği şekliyle) nedir?",
+    "question_en": "What is Driss's full name as listed in the cast?",
+    "options_tr": [
+      "Omar 'Driss' Sy",
+      "Abdel 'Driss' Sellou",
+      "Bakary 'Driss' Bassari",
+      "Karim 'Driss' Diallo"
+    ],
+    "options_en": [
+      "Omar 'Driss' Sy",
+      "Abdel 'Driss' Sellou",
+      "Bakary 'Driss' Bassari",
+      "Karim 'Driss' Diallo"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Omar Sy'ın canlandırdığı karakterin tam adı Bakary 'Driss' Bassari'dir.",
+    "explanation_en": "Omar Sy's character is listed as Bakary 'Driss' Bassari.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q32",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Driss'in bir gün sonra geri döndüğünde Yvonne'un ona verdiği haber nedir?",
+    "question_en": "What does Yvonne tell Driss when he returns the next day after the interview?",
+    "options_tr": [
+      "Polisin onu aradığını",
+      "Belgenin kaybolduğunu",
+      "Philippe'in taşındığını",
+      "İşe deneme süreli olarak (on a trial basis) alındığını"
+    ],
+    "options_en": [
+      "Police are looking for him",
+      "The document was lost",
+      "Philippe moved away",
+      "That he has the job on a trial basis"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yvonne, Driss'e işi deneme süreli olarak aldığını söyler.",
+    "explanation_en": "Philippe's aide Yvonne greets him, telling him he has the job on a trial basis.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q33",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Soundtrack'te yer alan Ludovico Einaudi'nin parçalarından üçü hangileridir?",
+    "question_en": "Which Ludovico Einaudi tracks appear on The Intouchables soundtrack?",
+    "options_tr": [
+      "Fly, Writing Poems ve Una mattina",
+      "Nuvole Bianche, Divenire ve Experience",
+      "Primavera, I Giorni ve Passaggio",
+      "Le Onde, Night ve Walk"
+    ],
+    "options_en": [
+      "Fly, Writing Poems, and Una mattina",
+      "Nuvole Bianche, Divenire, and Experience",
+      "Primavera, I Giorni, and Passaggio",
+      "Le Onde, Night, and Walk"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Albümde Ludovico Einaudi'nin 'Fly', 'Writing Poems', 'L'origine nascosta', 'Cache-cache' ve 'Una mattina' parçaları yer alır.",
+    "explanation_en": "Ludovico Einaudi's 'Fly', 'Writing Poems', 'L'origine nascosta', 'Cache-cache', and 'Una mattina' are on the soundtrack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q34",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Driss ve Philippe'in opera sahnesindeki kahkaha anı neye dayanmaktadır?",
+    "question_en": "What famous scene from The Intouchables involves Driss laughing uncontrollably at a cultural event?",
+    "options_tr": [
+      "Sinema salonu",
+      "Opera (ağaç kostümlü şarkıcıyı görünce kahkahalara boğulması)",
+      "Bale gösterisi",
+      "Tiyatro"
+    ],
+    "options_en": [
+      "Cinema",
+      "Opera (laughing at the singing tree scene)",
+      "Ballet",
+      "Theater"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Driss'in Philippe ile gittiği operada sahnedeki şarkıcıya güldüğü sahne filmin en viral komedi anlarındandır.",
+    "explanation_en": "Driss's uncontrollable laughter at the opera is one of the film's most beloved viral scenes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q35",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Birleşik Krallık, İrlanda ve İskandinavya'da The Intouchables hangi isimle yayınlanmıştır?",
+    "question_en": "Under what title was The Intouchables released in the UK, Ireland, and Scandinavia?",
+    "options_tr": [
+      "1+1",
+      "The Caregiver",
+      "Untouchable",
+      "Paris Friends"
+    ],
+    "options_en": [
+      "1+1",
+      "The Caregiver",
+      "Untouchable",
+      "Paris Friends"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Birleşik Krallık, İrlanda ve İskandinavya'da 'Untouchable' adıyla vizyona girmiştir.",
+    "explanation_en": "It was released as 'Untouchable' in the UK, Ireland, and Scandinavia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q36",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Intouchables filminin orijinal Fransızca adı nedir?",
+    "question_en": "What is the original French title of The Intouchables?",
+    "options_tr": [
+      "Les Intouchables",
+      "Amis pour la vie",
+      "L'Intouchable",
+      "Intouchables"
+    ],
+    "options_en": [
+      "Les Intouchables",
+      "Amis pour la vie",
+      "L'Intouchable",
+      "Intouchables"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin orijinal Fransızca adı 'Intouchables'dır.",
+    "explanation_en": "The original French title is 'Intouchables.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q37",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde George Benson'ın soundtrack'te yer alan parçası hangisidir?",
+    "question_en": "Which George Benson song is featured on The Intouchables soundtrack?",
+    "options_tr": [
+      "The Ghetto",
+      "Give Me the Night",
+      "Breezin'",
+      "On Broadway"
+    ],
+    "options_en": [
+      "The Ghetto",
+      "Give Me the Night",
+      "Breezin'",
+      "On Broadway"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "George Benson'ın 'The Ghetto' parçası soundtrack albümünde yer alır.",
+    "explanation_en": "George Benson's 'The Ghetto' is included on the soundtrack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q38",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Soundtrack albümünde Antonio Vivaldi'nin hangi eseri Angelicum De Milan tarafından seslendirilmiştir?",
+    "question_en": "Which Vivaldi piece is performed by Angelicum De Milan on the soundtrack?",
+    "options_tr": [
+      "Dört Mevsim - Bahar",
+      "Concerto pour 2 violons & Orchestra",
+      "Gloria",
+      "Kış"
+    ],
+    "options_en": [
+      "The Four Seasons - Spring",
+      "Concerto pour 2 violons & Orchestra",
+      "Gloria",
+      "Winter"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Albümde Vivaldi'nin 'Concerto pour 2 violons & Orchestra' eseri yer almaktadır.",
+    "explanation_en": "Angelicum De Milan performs Vivaldi's 'Concerto pour 2 violons & Orchestra.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q39",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Driss'in kuzeni Adama'yı ve galeri sahibini (Gallerist) kimler canlandırmıştır?",
+    "question_en": "Who played Driss's cousin Adama and the Gallerist?",
+    "options_tr": [
+      "Christian Ameri ve Caroline Bourg",
+      "Thomas Soliveres ve Clotilde Mollet",
+      "Cyril Mendy ve Émilie Caen",
+      "Grégoire Oestermann ve Salimata Kamate"
+    ],
+    "options_en": [
+      "Christian Ameri and Caroline Bourg",
+      "Thomas Soliveres and Clotilde Mollet",
+      "Cyril Mendy and Émilie Caen",
+      "Grégoire Oestermann and Salimata Kamate"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Adama'yı Cyril Mendy, galeri sahibini ise Émilie Caen canlandırmıştır.",
+    "explanation_en": "Cyril Mendy played Adama and Émilie Caen played the Gallerist.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q40",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe'in evindeki yardımcılar Marcelle ve Albert'ı kimler canlandırmıştır?",
+    "question_en": "Who played Marcelle and Albert in The Intouchables?",
+    "options_tr": [
+      "Alba Gaïa Bellugi ve Cyril Mendy",
+      "Anne Le Ny ve Grégoire Oestermann",
+      "Audrey Fleurot ve Thomas Soliveres",
+      "Clotilde Mollet ve Christian Ameri"
+    ],
+    "options_en": [
+      "Alba Gaïa Bellugi and Cyril Mendy",
+      "Anne Le Ny and Grégoire Oestermann",
+      "Audrey Fleurot and Thomas Soliveres",
+      "Clotilde Mollet and Christian Ameri"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Marcelle'i Clotilde Mollet, Albert'ı ise Christian Ameri oynamıştır.",
+    "explanation_en": "Clotilde Mollet played Marcelle and Christian Ameri played Albert.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q41",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Intouchables hangi ülkede ve hangi dilde çekilmiştir?",
+    "question_en": "What is the country of origin and language of The Intouchables?",
+    "options_tr": [
+      "Fransa / Fransızca",
+      "Belçika / Fransızca",
+      "İsviçre / Fransızca",
+      "Kanada / Fransızca"
+    ],
+    "options_en": [
+      "France / French",
+      "Belgium / French",
+      "Switzerland / French",
+      "Canada / French"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film, Fransa yapımı olup dili Fransızcadır.",
+    "explanation_en": "The Intouchables is a French film in the French language.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q42",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Onedio ve Ekşi Şeyler'de yer alan, Driss'in Philippe'in durumu hakkında yaptığı kara mizah repliği nedir?",
+    "question_en": "Which dark-humor question by Driss is cited in Turkish viral quote collections?",
+    "options_tr": [
+      "'Tekerleği kim icat etti?'",
+      "'Dört yanı felçli birini nerede bulabilirsin?'",
+      "'Para mutluluk getirir mi?'",
+      "'Neden uçamıyoruz?'"
+    ],
+    "options_en": [
+      "'Who invented the wheel?'",
+      "'Where do you find a quadriplegic?' (Dört yanı felçli birini nerede bulabilirsin?)",
+      "'Does money buy happiness?'",
+      "'Why can't we fly?'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Driss'in 'Dört yanı felçli birini nerede bulabilirsin?' ('Bıraktığın yerde') şakası filmin en bilinen repliklerindendir.",
+    "explanation_en": "Driss's joke 'Where do you find a quadriplegic?' is widely shared in Turkish quote collections.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q43",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe'in diğer bakıcı adaylarından Driss'i ayıran temel özelliği nedir?",
+    "question_en": "What distinguishes Driss from all the other live-in caregiver applicants?",
+    "options_tr": [
+      "Tıp diploması olması",
+      "Çok sessiz olması",
+      "Philippe'e acımadan, onunla normal ve doğrudan bir insan gibi konuşması",
+      "Fransız asilzadesi olması"
+    ],
+    "options_en": [
+      "A medical degree",
+      "Being very quiet",
+      "Treating Philippe normally without pity",
+      "Being a French aristocrat"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Driss ona acımadan, doğrudan ve bazen sert mizahla yaklaştığı için Philippe onunla kendini canlı hisseder.",
+    "explanation_en": "Driss does not treat Philippe with pity, which is why Philippe keeps him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q44",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe'in Driss'i deneme süreli işe aldığı sahnede Driss'in asıl istediği belge neydi?",
+    "question_en": "What document was Driss waiting to get signed during his interview?",
+    "options_tr": [
+      "Pasaport",
+      "Kira sözleşmesi",
+      "Ehliyet",
+      "İş görüşmesinden reddedildiğini kanıtlayan işsizlik yardımı belgesi"
+    ],
+    "options_en": [
+      "Passport",
+      "Lease agreement",
+      "Driver's license",
+      "A document proving his interview was rejected so he could receive unemployment benefits"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Driss sadece sosyal yardım (işsizlik) alabilmek için reddedildiğine dair imza istiyordu.",
+    "explanation_en": "He only wanted a signature on a document proving his interview was rejected to continue receiving benefits.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q45",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Driss, Philippe'in evinde yaşarken hangi lüks araba yerine başka bir şeyle değil, doğrudan hangi araçla ilk sahnede polisi atlatır?",
+    "question_en": "In the opening chase, what do the police end up doing after Driss and Philippe trick them?",
+    "options_tr": [
+      "Hastaneye kadar eskortluk ederler (escort them)",
+      "Onları tutuklarlar",
+      "Para cezası keserler",
+      "Lastiklerini patlatırlar"
+    ],
+    "options_en": [
+      "Escort them to the hospital",
+      "Arrest them",
+      "Fine them",
+      "Shoot their tires"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Philippe nöbet taklidi yapınca kanan polisler onlara hastaneye kadar eskortluk ederler.",
+    "explanation_en": "Fooled by Philippe pretending to have a seizure, the police officers escort them.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q46",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Intouchables'ın dünya prömiyeri Eylül 2011'de hangi festivalde yapılmıştır?",
+    "question_en": "At which film festival did The Intouchables premiere on 23 September 2011?",
+    "options_tr": [
+      "Cannes",
+      "San Sebastian",
+      "Venedik",
+      "Berlin"
+    ],
+    "options_en": [
+      "Cannes",
+      "San Sebastian",
+      "Venice",
+      "Berlin"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film ilk olarak 23 Eylül 2011'de San Sebastian Film Festivali'nde gösterilmiştir.",
+    "explanation_en": "The Intouchables premiered at San Sebastian on 23 September 2011.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q47",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Intouchables soundtrack albümünde Terry Callier'ın hangi şarkısı yer alır?",
+    "question_en": "Which Terry Callier song appears on The Intouchables soundtrack?",
+    "options_tr": [
+      "Ordinary Joe",
+      "Dancing Girl",
+      "You're Goin' Miss Your Candyman",
+      "Lazarus Man"
+    ],
+    "options_en": [
+      "Ordinary Joe",
+      "Dancing Girl",
+      "You're Goin' Miss Your Candyman",
+      "Lazarus Man"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Albümde Terry Callier'ın 'You're Goin' Miss Your Candyman' parçası yer almaktadır.",
+    "explanation_en": "Terry Callier's 'You're Goin' Miss Your Candyman' appears on the soundtrack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q48",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe'in kızı Elisa'ya sert çıkan erkek arkadaşını hizaya getirmek ve Philippe'in hayatını canlandırmak dışında Driss kendi ailesiyle ilgili hangi sorunları yaşar?",
+    "question_en": "Who is Driss's cousin played by Cyril Mendy in the film?",
+    "options_tr": [
+      "Bastien",
+      "Freddy",
+      "Antoine",
+      "Adama"
+    ],
+    "options_en": [
+      "Bastien",
+      "Freddy",
+      "Antoine",
+      "Adama"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cyril Mendy, Driss'in genç kuzeni Adama'yı canlandırır.",
+    "explanation_en": "Cyril Mendy plays Adama, Driss's cousin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q49",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Philippe, Driss'i Alpler'e götürürken hangi marka özel jetle uçarlar?",
+    "question_en": "What model of private jet does Philippe use to fly Driss to the Alps?",
+    "options_tr": [
+      "Dassault Falcon 900",
+      "Gulfstream G550",
+      "Learjet 45",
+      "Cessna Citation"
+    ],
+    "options_en": [
+      "Dassault Falcon 900",
+      "Gulfstream G550",
+      "Learjet 45",
+      "Cessna Citation"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Philippe, kendi özel jeti olan Dassault Falcon 900 ile Driss'i Alpler'e uçurur.",
+    "explanation_en": "Philippe invites Driss to fly with him in his Dassault Falcon 900 private jet.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_041_q50",
+    "showId": "movie_041",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Intouchables'ta Philippe'in bakıcısı Driss'i canlandıran Omar Sy ve yönetmenler 2012'de hangi Fransız ödül töreninde birlikte görüntülenmiştir?",
+    "question_en": "At which 2012 French awards ceremony were directors Toledano & Nakache and star Omar Sy photographed together?",
+    "options_tr": [
+      "Cannes",
+      "Lumière Ödülleri (Lumière Awards)",
+      "Molière",
+      "Avignon"
+    ],
+    "options_en": [
+      "Cannes",
+      "Lumière Awards",
+      "Molière",
+      "Avignon"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yönetmenler ve Omar Sy, 2012 Lumière Ödülleri töreninde birlikte yer almışlardır.",
+    "explanation_en": "Directors Toledano and Nakache and star Omar Sy attended the 2012 Lumière Awards ceremony.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

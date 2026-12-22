@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_031_q01",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Usual Suspects (Olağan Şüpheliler, 1995) filminin yönetmeni kimdir?",
+    "question_en": "Who directed The Usual Suspects (1995)?",
+    "options_tr": [
+      "Bryan Singer",
+      "Christopher McQuarrie",
+      "David Fincher",
+      "Quentin Tarantino"
+    ],
+    "options_en": [
+      "Bryan Singer",
+      "Christopher McQuarrie",
+      "David Fincher",
+      "Quentin Tarantino"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Film Bryan Singer tarafından yönetilmiştir.",
+    "explanation_en": "The Usual Suspects was directed by Bryan Singer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q02",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin Oscar ödüllü özgün senaryosunu kim yazmıştır?",
+    "question_en": "Who wrote the Oscar-winning original screenplay for The Usual Suspects?",
+    "options_tr": [
+      "Bryan Singer",
+      "Christopher McQuarrie",
+      "Andrew Kevin Walker",
+      "Roger Avary"
+    ],
+    "options_en": [
+      "Bryan Singer",
+      "Christopher McQuarrie",
+      "Andrew Kevin Walker",
+      "Roger Avary"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Senaryo Christopher McQuarrie tarafından yazılmış ve En İyi Özgün Senaryo Oscar'ını kazanmıştır.",
+    "explanation_en": "The screenplay was written by Christopher McQuarrie, winning the Academy Award for Best Original Screenplay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q03",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Roger 'Verbal' Kint karakterini kim canlandırmış ve bu rolle En İyi Yardımcı Erkek Oyuncu Oscar'ını kazanmıştır?",
+    "question_en": "Who played Roger 'Verbal' Kint and won the Oscar for Best Supporting Actor?",
+    "options_tr": [
+      "Gabriel Byrne",
+      "Benicio del Toro",
+      "Kevin Spacey",
+      "Chazz Palminteri"
+    ],
+    "options_en": [
+      "Gabriel Byrne",
+      "Benicio del Toro",
+      "Kevin Spacey",
+      "Chazz Palminteri"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kevin Spacey, Verbal Kint rolüyle En İyi Yardımcı Erkek Oyuncu Oscar'ını kazanmıştır.",
+    "explanation_en": "Kevin Spacey played Roger 'Verbal' Kint and won the Academy Award for Best Supporting Actor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q04",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film boyunca adı korkuyla anılan gizemli suç baronu kimdir?",
+    "question_en": "Who is the mysterious, legendary crime lord at the center of the film?",
+    "options_tr": [
+      "Dean Keaton",
+      "Redfoot",
+      "Kobayashi",
+      "Keyser Söze"
+    ],
+    "options_en": [
+      "Dean Keaton",
+      "Redfoot",
+      "Kobayashi",
+      "Keyser Söze"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yeraltı dünyasında efsaneleşen gizemli suç baronunun adı Keyser Söze'dir.",
+    "explanation_en": "The mysterious crime lord is known as Keyser Söze.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q05",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Verbal Kint'in filmde söylediği en ünlü replik nedir?",
+    "question_en": "What is Verbal Kint's most famous quote in The Usual Suspects?",
+    "options_tr": [
+      "'The greatest trick the Devil ever pulled was convincing the world he didn't exist'",
+      "'You talking to me?'",
+      "'I'll be back'",
+      "'Say hello to my little friend'"
+    ],
+    "options_en": [
+      "'The greatest trick the Devil ever pulled was convincing the world he didn't exist'",
+      "'You talking to me?'",
+      "'I'll be back'",
+      "'Say hello to my little friend'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Verbal Kint, 'Şeytanın yaptığı en büyük hile, dünyayı var olmadığına inandırmaktır' sözüyle hafızalara kazınmıştır.",
+    "explanation_en": "Verbal Kint famously says, 'The greatest trick the Devil ever pulled was convincing the world he didn't exist.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q06",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin ünlü final sahnesinde Verbal Kint karakoldan çıkarken ne olur?",
+    "question_en": "What happens in the famous final scene as Verbal Kint walks out of the police station?",
+    "options_tr": [
+      "Polis tarafından vurulur",
+      "Topallaması düzelir ve felçli sandığı elini normal şekilde açar",
+      "Bir taksiye binip ağlar",
+      "Geri dönüp itiraf eder"
+    ],
+    "options_en": [
+      "He is shot by police",
+      "He loses his limp and flexes his supposedly disabled hand",
+      "He gets in a cab and cries",
+      "He turns back to confess"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Verbal dışarı çıkarken topallaması tamamen düzelir, elini normalleştirir ve aslında Keyser Söze olduğu ortaya çıkar.",
+    "explanation_en": "As Verbal walks outside, he loses his limp and flexes his supposedly disabled hand, revealing he is Keyser Söze.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q07",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Verbal Kint'i sorgulayan ABD Gümrük ajanı Dave Kujan'ı kim canlandırmaktadır?",
+    "question_en": "Who plays U.S. Customs Agent Dave Kujan, who interrogates Verbal Kint?",
+    "options_tr": [
+      "Gabriel Byrne",
+      "Kevin Pollak",
+      "Chazz Palminteri",
+      "Stephen Baldwin"
+    ],
+    "options_en": [
+      "Gabriel Byrne",
+      "Kevin Pollak",
+      "Chazz Palminteri",
+      "Stephen Baldwin"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ajan Dave Kujan karakterini Chazz Palminteri canlandırmıştır.",
+    "explanation_en": "Agent Dave Kujan is played by Chazz Palminteri.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q08",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Keyser Söze'nin avukatı ve temsilcisi olduğunu söyleyen 'Kobayashi' karakterini kim oynamıştır?",
+    "question_en": "Who portrayed 'Kobayashi,' Keyser Söze's supposed lawyer and representative?",
+    "options_tr": [
+      "Giancarlo Esposito",
+      "Peter Greene",
+      "Dan Hedaya",
+      "Pete Postlethwaite"
+    ],
+    "options_en": [
+      "Giancarlo Esposito",
+      "Peter Greene",
+      "Dan Hedaya",
+      "Pete Postlethwaite"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kobayashi karakterini Pete Postlethwaite canlandırmıştır.",
+    "explanation_en": "Kobayashi was portrayed by Pete Postlethwaite.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q09",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Eski polis ve kariyer suçlusu Dean Keaton rolünü kim oynamaktadır?",
+    "question_en": "Who plays career criminal Dean Keaton?",
+    "options_tr": [
+      "Gabriel Byrne",
+      "Kevin Pollak",
+      "Stephen Baldwin",
+      "Kevin Spacey"
+    ],
+    "options_en": [
+      "Gabriel Byrne",
+      "Kevin Pollak",
+      "Stephen Baldwin",
+      "Kevin Spacey"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dean Keaton rolünü Gabriel Byrne canlandırmıştır.",
+    "explanation_en": "Dean Keaton is played by Gabriel Byrne.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q10",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin adı olan 'The Usual Suspects' ifadesi hangi klasik filmin ünlü bir repliğinden esinlenilmiştir?",
+    "question_en": "The film's title 'The Usual Suspects' was inspired by a memorable line from which classic film?",
+    "options_tr": [
+      "The Godfather",
+      "Casablanca",
+      "Citizen Kane",
+      "Chinatown"
+    ],
+    "options_en": [
+      "The Godfather",
+      "Casablanca",
+      "Citizen Kane",
+      "Chinatown"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bryan Singer, Casablanca'daki Claude Rains'in 'Round up the usual suspects' repliğinden adını alan Spy dergisi köşesinden esinlenmiştir.",
+    "explanation_en": "Singer took the title from a Spy magazine column named after Claude Rains' famous line in Casablanca.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q11",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sorgu sırasında Dave Kujan, Verbal'in tüm hikayeyi nasıl uydurduğunu fark eder?",
+    "question_en": "How does Dave Kujan realize Verbal fabricated his entire story?",
+    "options_tr": [
+      "Bir ses kaydı dinleyerek",
+      "FBI'dan gelen bir telefonla",
+      "Verbal'in hikayesindeki detayları Çavuş Rabin'in ofisindeki panoda ve nesnelerde görerek",
+      "Verbal'in pasaportunu bularak"
+    ],
+    "options_en": [
+      "By listening to a tape",
+      "From an FBI phone call",
+      "By noticing the details in Verbal's story came from random items on the bulletin board and in Rabin's office",
+      "By finding Verbal's passport"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kujan, duvardaki panoda ve kahve fincanının altında (Kobayashi) yazan kelimelere bakarak Verbal'in hikayeyi doğaçlama uydurduğunu anlar.",
+    "explanation_en": "Kujan realizes Verbal improvised the story on the spot by piecing together details from random items in Rabin's cluttered office.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q12",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Beş suçlu ilk olarak nerede bir araya gelir?",
+    "question_en": "Where do the five criminals first meet?",
+    "options_tr": [
+      "Bir kumarhanede",
+      "Bir hapishane avlusunda",
+      "Los Angeles limanında",
+      "New York'taki bir polis teşhis sırasında (police lineup)"
+    ],
+    "options_en": [
+      "At a casino",
+      "In a prison yard",
+      "At the Port of Los Angeles",
+      "In a New York police lineup"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Altı hafta önce New York'ta bir kamyon soygunu şüphesiyle aynı polis teşhis sırasına (lineup) dizilirler.",
+    "explanation_en": "Six weeks earlier in New York, the five criminals are placed together in a police lineup.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q13",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Teşhis sırasındaki beş suçlu kimlerdir?",
+    "question_en": "Who are the five criminals in the police lineup?",
+    "options_tr": [
+      "Keaton, Verbal, McManus, Fenster ve Hockney",
+      "Keaton, Verbal, Kobayashi, Redfoot ve Marquez",
+      "Kujan, Baer, Rabin, Keaton ve Verbal",
+      "Söze, Kobayashi, McManus, Fenster ve Baer"
+    ],
+    "options_en": [
+      "Keaton, Verbal, McManus, Fenster, and Hockney",
+      "Keaton, Verbal, Kobayashi, Redfoot, and Marquez",
+      "Kujan, Baer, Rabin, Keaton, and Verbal",
+      "Söze, Kobayashi, McManus, Fenster, and Baer"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Beşli; Dean Keaton, Verbal Kint, Michael McManus, Fred Fenster ve Todd Hockney'dir.",
+    "explanation_en": "The five are Dean Keaton, Verbal Kint, Michael McManus, Fred Fenster, and Todd Hockney.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q14",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Anlaşılmaz, yuvarlanan konuşma tarzıyla dikkat çeken Fred Fenster karakterini kim canlandırmıştır?",
+    "question_en": "Who played Fred Fenster and developed his unique, garbled speech pattern?",
+    "options_tr": [
+      "Stephen Baldwin",
+      "Benicio del Toro",
+      "Kevin Pollak",
+      "Gabriel Byrne"
+    ],
+    "options_en": [
+      "Stephen Baldwin",
+      "Benicio del Toro",
+      "Kevin Pollak",
+      "Gabriel Byrne"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Benicio del Toro, karakterini unutulmaz kılmak için kendine özgü anlaşılmaz konuşma tarzını geliştirmiştir.",
+    "explanation_en": "Benicio del Toro played Fenster and developed his unique, garbled speech pattern to make the character memorable.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q15",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Senarist Christopher McQuarrie, 'Keyser Söze' soyadını hangi dildeki bir sözlükten bulmuştur?",
+    "question_en": "From which language's dictionary did screenwriter Christopher McQuarrie find the word 'söze'?",
+    "options_tr": [
+      "Macarca",
+      "Almanca",
+      "Türkçe (İngilizce-Türkçe sözlükten)",
+      "Arapça"
+    ],
+    "options_en": [
+      "Hungarian",
+      "German",
+      "Turkish (an English-to-Turkish dictionary)",
+      "Arabic"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "McQuarrie, eski patronu Kayser Sume'un soyadını değiştirerek oda arkadaşının İngilizce-Türkçe sözlüğünden 'söze' kelimesini bulmuştur.",
+    "explanation_en": "McQuarrie found the word 'söze' in his roommate's English-to-Turkish dictionary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q16",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Efsaneye göre Keyser Söze, Macar rakipleri ailesini rehin aldığında ne yapmıştır?",
+    "question_en": "According to legend, what did Keyser Söze do when his Hungarian rivals held his family hostage?",
+    "options_tr": [
+      "Fidye ödedi",
+      "Ülkeyi terk etti",
+      "Polise teslim oldu",
+      "Kendi ailesini öldürüp ardından rakiplerini katletti"
+    ],
+    "options_en": [
+      "Paid the ransom",
+      "Fled the country",
+      "Surrendered to police",
+      "Killed his own family and then massacred his enemies"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Efsaneye göre Söze, rakiplerine iradesini göstermek için kendi ailesini öldürüp ardından düşmanlarını yok etmiştir.",
+    "explanation_en": "According to legend, Söze killed his own family while they were held hostage, then massacred his enemies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q17",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Katliamın gerçekleştiği gemi nereye demirlemişti?",
+    "question_en": "Where was the ship docked where the massacre took place?",
+    "options_tr": [
+      "San Pedro Körfezi / Los Angeles Limanı",
+      "Miami Limanı",
+      "New York Limanı",
+      "San Francisco Körfezi"
+    ],
+    "options_en": [
+      "San Pedro Bay / Port of Los Angeles",
+      "Port of Miami",
+      "Port of New York",
+      "San Francisco Bay"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gemi, Los Angeles Limanı'ndaki San Pedro Körfezi'ne demirlemiştir.",
+    "explanation_en": "The ship was docked in San Pedro Bay at the Port of Los Angeles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q18",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gemideki katliamdan Verbal Kint dışında sağ kurtulan diğer kişi kimdir?",
+    "question_en": "Who is the only other survivor from the ship besides Verbal Kint?",
+    "options_tr": [
+      "Dean Keaton",
+      "Macar mafya üyesi Ákos Kovács (Arkosh Kovash)",
+      "Todd Hockney",
+      "Kobayashi"
+    ],
+    "options_en": [
+      "Dean Keaton",
+      "Hungarian mobster Ákos Kovács (Arkosh Kovash)",
+      "Todd Hockney",
+      "Kobayashi"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ağır yanıklarla hastaneye kaldırılan Macar mafya üyesi Ákos Kovács diğer tek sağ kurtulandır.",
+    "explanation_en": "The other survivor is Arkosh Kovash (Ákos Kovács), a Hungarian mobster hospitalized with severe burns.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q19",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hastanedeki Ákos Kovács'ı sorgulayan FBI ajanı Jack Baer'i kim canlandırmıştır?",
+    "question_en": "Who played FBI Agent Jack Baer, who visits Kovács in the hospital?",
+    "options_tr": [
+      "Dan Hedaya",
+      "Chazz Palminteri",
+      "Giancarlo Esposito",
+      "Peter Greene"
+    ],
+    "options_en": [
+      "Dan Hedaya",
+      "Chazz Palminteri",
+      "Giancarlo Esposito",
+      "Peter Greene"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "FBI ajanı Jack Baer'i Giancarlo Esposito canlandırmıştır.",
+    "explanation_en": "Giancarlo Esposito played FBI Agent Jack Baer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q20",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dave Kujan sorgu boyunca gemideki olayların arkasında kimin olduğuna inanır?",
+    "question_en": "Throughout the interrogation, whom does Agent Dave Kujan believe to be Keyser Söze?",
+    "options_tr": [
+      "McManus",
+      "Fred Fenster",
+      "Kobayashi",
+      "Dean Keaton"
+    ],
+    "options_en": [
+      "McManus",
+      "Fred Fenster",
+      "Kobayashi",
+      "Dean Keaton"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kujan, Dean Keaton'ın aslında Keyser Söze olduğuna ve kendi ölümünü sahte olarak düzenlediğine inanır.",
+    "explanation_en": "Kujan deduces that Dean Keaton was actually Keyser Söze and faked his own death.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q21",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gemide aslında kokain yerine ne satılıyordu?",
+    "question_en": "What was actually being sold on the ship instead of cocaine?",
+    "options_tr": [
+      "Keyser Söze'yi teşhis edebileceğini söyleyen bir kaçakçı (Arturo Marquez)",
+      "Elmaslar",
+      "Nükleer silahlar",
+      "Sahte dolarlar"
+    ],
+    "options_en": [
+      "A smuggler (Arturo Marquez) who claimed he could identify Söze",
+      "Diamonds",
+      "Nuclear weapons",
+      "Counterfeit dollars"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Arjantinliler kokain yerine Söze'yi teşhis edebileceğini iddia eden kaçakçı Arturo Marquez'i Söze'nin rakiplerine satacaktı.",
+    "explanation_en": "Instead of cocaine, the Argentinians were planning to sell a smuggler who claimed he could identify Söze to his rivals.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q22",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin müziklerini ve kurgusunu aynı anda üstlenen isim kimdir?",
+    "question_en": "Who both edited and composed the music for The Usual Suspects?",
+    "options_tr": [
+      "Bryan Singer",
+      "John Ottman",
+      "Christopher McQuarrie",
+      "Newton Thomas Sigel"
+    ],
+    "options_en": [
+      "Bryan Singer",
+      "John Ottman",
+      "Christopher McQuarrie",
+      "Newton Thomas Sigel"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin hem kurgusunu hem de müziklerini John Ottman yapmıştır.",
+    "explanation_en": "John Ottman served as both the editor and composer for The Usual Suspects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q23",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Usual Suspects filminin bütçesi ne kadardı?",
+    "question_en": "What was the budget of The Usual Suspects?",
+    "options_tr": [
+      "45 milyon dolar",
+      "20 milyon dolar",
+      "6 milyon dolar",
+      "1.5 milyon dolar"
+    ],
+    "options_en": [
+      "$45 million",
+      "$20 million",
+      "$6 million",
+      "$1.5 million"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film sadece 6 milyon dolarlık bir bütçeyle çekilmiştir.",
+    "explanation_en": "The film was shot on a $6 million budget.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q24",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Verbal Kint karakoldan çıkıp Kujan peşinden koşarken polis merkezine gelen faks neyi gösterir?",
+    "question_en": "What does the fax arriving at the police station reveal just as Verbal leaves?",
+    "options_tr": [
+      "Verbal'in kefaletinin sahte olduğunu",
+      "Geminin patladığını",
+      "Keaton'ın yaşadığını",
+      "Hastanedeki tanığın çizdirdiği Keyser Söze robot resminin Verbal Kint'e ait olduğunu"
+    ],
+    "options_en": [
+      "That Verbal's bail is fake",
+      "That the ship exploded",
+      "That Keaton is alive",
+      "The sketch artist's facial composite of Keyser Söze, revealing Verbal Kint is Söze"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Faksta yer alan Keyser Söze robot resmi, Verbal Kint'in aslında Keyser Söze olduğunu ortaya koyar.",
+    "explanation_en": "The fax contains the sketch artist's facial composite of Söze, revealing that Verbal Kint is Keyser Söze.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q25",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dave Kujan rolünü oynamayı reddeden ve daha sonra 'en çok pişman olduğum reddettiğim film' diyen ünlü oyuncu kimdir?",
+    "question_en": "Which actor read for the role of Agent Dave Kujan, turned it down, and later said it was the one film he most regretted turning down?",
+    "options_tr": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Christopher Walken",
+      "Harvey Keitel"
+    ],
+    "options_en": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Christopher Walken",
+      "Harvey Keitel"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Al Pacino, Heat filminde henüz bir polis oynadığı için rolü reddetmiş ve sonradan bunun en büyük pişmanlığı olduğunu söylemiştir.",
+    "explanation_en": "Al Pacino turned down the part because he had just played a cop in Heat, later calling it his biggest regret.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q26",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Keyser Söze karakterinin gerçek hayattaki ilham kaynağı olan ve 1971'de ailesini öldürüp yıllarca kaybolan muhasebeci kimdir?",
+    "question_en": "Which real-life accountant who murdered his family in 1971 and vanished for nearly two decades inspired Keyser Söze?",
+    "options_tr": [
+      "Ted Bundy",
+      "John List",
+      "D. B. Cooper",
+      "Frank Abagnale"
+    ],
+    "options_en": [
+      "Ted Bundy",
+      "John List",
+      "D. B. Cooper",
+      "Frank Abagnale"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Söze karakteri, 1971'de ailesini öldürüp yaklaşık yirmi yıl yeni bir kimlikle ortadan kaybolan John List'ten esinlenilmiştir.",
+    "explanation_en": "Söze's character was based on John List, a New Jersey accountant who murdered his family in 1971 and disappeared for almost two decades.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q27",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Benicio del Toro'nun sette rol arkadaşlarına söylemediği anlaşılmaz konuşma tarzı yüzünden Kevin Pollak'ın doğaçlama olarak söylediği hangi replik filmde bırakılmıştır?",
+    "question_en": "Which improvised line by Kevin Pollak was kept in the lockup scene because the cast genuinely couldn't understand Benicio del Toro?",
+    "options_tr": [
+      "'Shut up!'",
+      "'Speak English!'",
+      "'What did you say?'",
+      "'Are you crazy?'"
+    ],
+    "options_en": [
+      "'Shut up!'",
+      "'Speak English!'",
+      "'What did you say?'",
+      "'Are you crazy?'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Oyuncular Del Toro'nun ne dediğini gerçekten anlamayınca Kevin Pollak'ın doğaçlama 'What did you say?' repliği filme dahil edilmiştir.",
+    "explanation_en": "None of the cast understood Del Toro, leading to Kevin Pollak's improvised line, 'What did you say?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q28",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmdeki çalıntı zümrütler gerçekte nasıldı?",
+    "question_en": "What was notable about the stolen emeralds used in the film?",
+    "options_tr": [
+      "Şeker camından yapılmıştı",
+      "CGI ile eklendi",
+      "Plastikten boyanmıştı",
+      "Ödünç alınmış gerçek değerli taşlardı"
+    ],
+    "options_en": [
+      "Made of sugar glass",
+      "Added with CGI",
+      "Painted plastic",
+      "They were real gemstones on loan for the film"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmde kullanılan çalıntı zümrütler yapım için ödünç alınmış gerçek değerli taşlardı.",
+    "explanation_en": "The stolen emeralds were real gemstones on loan for the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q29",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin vizyona girmesinden önce otobüs duraklarına asılan gizemli reklam sloganı neydi?",
+    "question_en": "What mysterious question was plastered on bus stops and billboards to market the film before release?",
+    "options_tr": [
+      "'Who is Keyser Söze?'",
+      "'Where is Dean Keaton?'",
+      "'Are you a suspect?'",
+      "'Trust no one'"
+    ],
+    "options_en": [
+      "'Who is Keyser Söze?'",
+      "'Where is Dean Keaton?'",
+      "'Are you a suspect?'",
+      "'Trust no one'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Stüdyo, otobüs duraklarına ve panolara 'Who is Keyser Söze?' (Keyser Söze kimdir?) afişleri asmıştır.",
+    "explanation_en": "Buses and billboards were plastered with the question, 'Who is Keyser Söze?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q30",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Amerikan Film Enstitüsü (AFI) 2008'de The Usual Suspects'i en iyi gizem filmleri listesinde kaçıncı sıraya koymuştur?",
+    "question_en": "Where did AFI rank The Usual Suspects on its 2008 Top 10 Mystery films list?",
+    "options_tr": [
+      "1. sıra",
+      "10. sıra",
+      "5. sıra",
+      "3. sıra"
+    ],
+    "options_en": [
+      "1st",
+      "10th",
+      "5th",
+      "3rd"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "AFI, 2008 yılında filmi tüm zamanların en iyi 10. gizem filmi seçmiştir.",
+    "explanation_en": "AFI acknowledged The Usual Suspects as the tenth-best mystery film in 2008.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q31",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Keaton'ın avukatı ve kız arkadaşı Edie Finneran'ı kim canlandırmıştır?",
+    "question_en": "Who played Edie Finneran, Keaton's attorney and girlfriend?",
+    "options_tr": [
+      "Julianne Moore",
+      "Linda Fiorentino",
+      "Suzy Amis",
+      "Patricia Arquette"
+    ],
+    "options_en": [
+      "Julianne Moore",
+      "Linda Fiorentino",
+      "Suzy Amis",
+      "Patricia Arquette"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Edie Finneran rolünü Suzy Amis canlandırmıştır.",
+    "explanation_en": "Suzy Amis portrayed Edie Finneran.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q32",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Verbal Kint'in sorgulandığı ofisin sahibi olan LAPD çavuşu Jeff Rabin'i kim oynamıştır?",
+    "question_en": "Who played LAPD Sergeant Jeff Rabin, whose office is borrowed for Verbal's interrogation?",
+    "options_tr": [
+      "Paul Sorvino",
+      "Dennis Farina",
+      "Joe Mantegna",
+      "Dan Hedaya"
+    ],
+    "options_en": [
+      "Paul Sorvino",
+      "Dennis Farina",
+      "Joe Mantegna",
+      "Dan Hedaya"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Çavuş Jeff Rabin karakterini Dan Hedaya oynamıştır.",
+    "explanation_en": "Sergeant Jeff Rabin was played by Dan Hedaya.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q33",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kaliforniya'da çalıntı mücevherleri elden çıkaran (fence) Redfoot'u (uncredited) kim oynamıştır?",
+    "question_en": "Who made an uncredited appearance as Redfoot, the California fence?",
+    "options_tr": [
+      "Peter Greene",
+      "Steve Buscemi",
+      "Michael Madsen",
+      "Tim Roth"
+    ],
+    "options_en": [
+      "Peter Greene",
+      "Steve Buscemi",
+      "Michael Madsen",
+      "Tim Roth"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Redfoot rolünü Peter Greene canlandırmıştır.",
+    "explanation_en": "Peter Greene appeared (uncredited) as Redfoot.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q34",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Beş suçlunun polisten intikam almak için ilk olarak soyduğu hedef kimdir?",
+    "question_en": "Whom do the five criminals rob first to get revenge on the NYPD?",
+    "options_tr": [
+      "Bir banka müdürünü",
+      "Yozlaşmış polislerin koruduğu bir mücevher kaçakçısını",
+      "Bir kumarhaneyi",
+      "Bir zırhlı aracı"
+    ],
+    "options_en": [
+      "A bank manager",
+      "A jewel smuggler being escorted by corrupt cops",
+      "A casino",
+      "An armored truck"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yozlaşmış NYPD polislerinin eşlik ettiği bir mücevher kaçakçısını soyarak milyonlarca dolarlık zümrüt ele geçirirler.",
+    "explanation_en": "They rob a jewel smuggler being escorted by corrupt cops, netting millions in emeralds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q35",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Usual Suspects'in süresi kaç dakikadır?",
+    "question_en": "What is the running time of The Usual Suspects?",
+    "options_tr": [
+      "92 dakika",
+      "128 dakika",
+      "106 dakika",
+      "141 dakika"
+    ],
+    "options_en": [
+      "92 minutes",
+      "128 minutes",
+      "106 minutes",
+      "141 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin süresi 106 dakikadır.",
+    "explanation_en": "The Usual Suspects has a running time of 106 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q36",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Todd Hockney karakterini kim canlandırmıştır?",
+    "question_en": "Who played Todd Hockney?",
+    "options_tr": [
+      "Stephen Baldwin",
+      "Benicio del Toro",
+      "Gabriel Byrne",
+      "Kevin Pollak"
+    ],
+    "options_en": [
+      "Stephen Baldwin",
+      "Benicio del Toro",
+      "Gabriel Byrne",
+      "Kevin Pollak"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Todd Hockney rolünü Kevin Pollak canlandırmıştır.",
+    "explanation_en": "Kevin Pollak played Todd Hockney.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q37",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Michael McManus karakterini kim canlandırmıştır?",
+    "question_en": "Who played Michael McManus?",
+    "options_tr": [
+      "Stephen Baldwin",
+      "Kevin Pollak",
+      "Alec Baldwin",
+      "William Baldwin"
+    ],
+    "options_en": [
+      "Stephen Baldwin",
+      "Kevin Pollak",
+      "Alec Baldwin",
+      "William Baldwin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Michael McManus rolünü Stephen Baldwin oynamıştır.",
+    "explanation_en": "Stephen Baldwin played Michael McManus.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q38",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "AFI'nın 2003 '100 Heroes & Villains' listesinde Verbal Kint en iyi kötüler arasında kaçıncı sırada yer almıştır?",
+    "question_en": "Where did Verbal Kint rank on AFI's 2003 '100 Years...100 Heroes & Villains' list?",
+    "options_tr": [
+      "#12",
+      "#48",
+      "#85",
+      "#5"
+    ],
+    "options_en": [
+      "#12",
+      "#48",
+      "#85",
+      "#5"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Verbal Kint, AFI'nın 2003 listesinde 48. en iyi kötü karakter seçilmiştir.",
+    "explanation_en": "Verbal Kint was voted the #48 villain on AFI's 2003 list.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q39",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yazarlar Birliği (WGA) 2016 yılında The Usual Suspects'i tüm zamanların en iyi senaryoları listesinde kaçıncı sıraya koymuştur?",
+    "question_en": "In 2016, where did the Writers Guild of America rank The Usual Suspects among the greatest screenplays of all time?",
+    "options_tr": [
+      "10. sıra",
+      "60. sıra",
+      "35. sıra",
+      "88. sıra"
+    ],
+    "options_en": [
+      "10th",
+      "60th",
+      "35th",
+      "88th"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "WGA, filmi tüm zamanların en iyi 35. senaryosu olarak sıralamıştır.",
+    "explanation_en": "In 2016, the Writers Guild of America ranked it the 35th-greatest screenplay of all time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q40",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Verbal Kint karakoldan ayrıldıktan sonra kimin kullandığı arabaya binip uzaklaşır?",
+    "question_en": "Whose car does Verbal get into after leaving the police station?",
+    "options_tr": [
+      "Keaton'ın",
+      "Ajan Baer'in",
+      "Redfoot'un",
+      "'Kobayashi'nin"
+    ],
+    "options_en": [
+      "Keaton's",
+      "Agent Baer's",
+      "Redfoot's",
+      "'Kobayashi's'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Verbal, Kujan'dan saniyeler önce 'Kobayashi' tarafından kullanılan arabaya binip uzaklaşır.",
+    "explanation_en": "Seconds ahead of Kujan, Verbal gets into a car driven by 'Kobayashi' and departs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q41",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "New York'taki polis teşhis sırasının ardından beş suçluya ilk soygun fikrini kim önerir?",
+    "question_en": "Who proposes the initial heist in New York to get revenge on the NYPD?",
+    "options_tr": [
+      "Michael McManus",
+      "Verbal Kint",
+      "Dean Keaton",
+      "Fred Fenster"
+    ],
+    "options_en": [
+      "Michael McManus",
+      "Verbal Kint",
+      "Dean Keaton",
+      "Fred Fenster"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hücredeyken Michael McManus, NYPD'den intikam almak için bir soygun önerir.",
+    "explanation_en": "In the holding cell, McManus proposes a heist to get revenge on the NYPD.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q42",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "İlk soygunun ardından basına sızan bilgiler sonucunda kaç polis tutuklanır?",
+    "question_en": "How many policemen are arrested after leaks to the press following their NYPD-escorted jewel heist?",
+    "options_tr": [
+      "5'ten fazla",
+      "50'den fazla",
+      "10",
+      "200"
+    ],
+    "options_en": [
+      "More than 5",
+      "More than 50",
+      "10",
+      "200"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Basına sızan bilgiler sonucunda 50'den fazla yozlaşmış polis tutuklanır.",
+    "explanation_en": "Leaks to the press result in more than fifty policemen being arrested.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q43",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fred Fenster neden diğerlerinden önce öldürülür?",
+    "question_en": "Why is Fred Fenster killed before the others?",
+    "options_tr": [
+      "Polise muhbirlik yaptığı için",
+      "Kobayashi'ye saldırdığı için",
+      "Kaçmaya çalıştığı için",
+      "Zümrütleri çaldığı için"
+    ],
+    "options_en": [
+      "He was an informant",
+      "Attacking Kobayashi",
+      "Attempting to flee after Kobayashi's ultimatum",
+      "Stealing the emeralds"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kobayashi'nin tehdidinin ardından Fenster kaçmaya çalışırken öldürülür.",
+    "explanation_en": "Fenster is killed attempting to flee after Kobayashi threatens the group.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q44",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Usual Suspects hangi yılda ve hangi festivalde yarışma dışı (out of competition) gösterilmiştir?",
+    "question_en": "At which film festival was The Usual Suspects shown out of competition in 1995?",
+    "options_tr": [
+      "Venedik Film Festivali",
+      "Toronto Film Festivali",
+      "Berlin Film Festivali",
+      "Cannes Film Festivali"
+    ],
+    "options_en": [
+      "Venice Film Festival",
+      "Toronto Film Festival",
+      "Berlin Film Festival",
+      "Cannes Film Festival"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 1995 Cannes Film Festivali'nde yarışma dışı gösterilmiş ve Ocak 1995'te Sundance'te de yer almıştır.",
+    "explanation_en": "The film was shown out of competition at the 1995 Cannes Film Festival.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q45",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Usual Suspects dünya genelinde gişede toplam ne kadar hasılat elde etmiştir?",
+    "question_en": "What was the worldwide box office gross of The Usual Suspects?",
+    "options_tr": [
+      "67 milyon dolar (66.9 milyon dolar)",
+      "15 milyon dolar",
+      "120 milyon dolar",
+      "200 milyon dolar"
+    ],
+    "options_en": [
+      "$67 million ($66.9 million)",
+      "$15 million",
+      "$120 million",
+      "$200 million"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "6 milyon dolar bütçeli film dünya genelinde yaklaşık 67 milyon dolar hasılat yapmıştır.",
+    "explanation_en": "The film grossed $67 million worldwide on a $6 million budget.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q46",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin görüntü yönetmeni kimdir?",
+    "question_en": "Who was the cinematographer of The Usual Suspects?",
+    "options_tr": [
+      "Roger Deakins",
+      "Newton Thomas Sigel",
+      "Darius Khondji",
+      "Janusz Kamiński"
+    ],
+    "options_en": [
+      "Roger Deakins",
+      "Newton Thomas Sigel",
+      "Darius Khondji",
+      "Janusz Kamiński"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin görüntü yönetmenliğini Newton Thomas Sigel üstlenmiştir.",
+    "explanation_en": "The cinematography was by Newton Thomas Sigel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q47",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gabriel Byrne başlangıçta senaryoyu neden reddetmiş, ancak sonradan hangi iki şartla kabul etmiştir?",
+    "question_en": "Under what two conditions did Gabriel Byrne agree to star after initially backing out?",
+    "options_tr": [
+      "İki kat ücret ve ortak yönetmenlik",
+      "Senaryonun tamamen değişmesi",
+      "Filmin yaşadığı Los Angeles'ta çekilmesi ve 5 haftada tamamlanması",
+      "Kevin Spacey'nin oynamaması"
+    ],
+    "options_en": [
+      "Double pay and co-directing",
+      "Rewriting the ending",
+      "Shooting in Los Angeles where he lived, and completing it in five weeks",
+      "Replacing Kevin Spacey"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Byrne, filmin yaşadığı Los Angeles'ta ve 5 haftada çekilmesi şartıyla kabul etmiştir.",
+    "explanation_en": "Byrne agreed after the filmmakers agreed to shoot in Los Angeles, where he lived, and make it in five weeks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q48",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gramercy Pictures vizyon öncesi izleyicilerin 'Keyser Söze' ismini doğru telaffuz edememesinden endişelenince ne yapmıştır?",
+    "question_en": "Why did Gramercy Pictures run TV spots about the name 'Keyser Söze' before release?",
+    "options_tr": [
+      "İsmi değiştirmek için",
+      "Yarışma düzenlemek için",
+      "Yaş sınırını duyurmak için",
+      "İnsanlara karakterin adının nasıl telaffuz edileceğini öğretmek için"
+    ],
+    "options_en": [
+      "To change the name",
+      "To hold a contest",
+      "To announce the rating",
+      "To tell people how to pronounce the character's name"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Stüdyo yöneticileri telaffuzda zorlanınca TV reklamlarıyla halka 'Keyser Söze'nin nasıl okunduğu anlatılmıştır.",
+    "explanation_en": "Executives worried audiences would struggle to pronounce Keyser Söze, so TV spots told people how to say the name.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q49",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Christopher McQuarrie, tüm karakter isimlerini nereden almıştır?",
+    "question_en": "Where did Christopher McQuarrie take all the characters' names from?",
+    "options_tr": [
+      "Bir zamanlar çalıştığı Los Angeles hukuk bürosunun çalışanlarından",
+      "Bir telefon rehberinden",
+      "Üniversite sınıf arkadaşlarından",
+      "Tarih kitaplarından"
+    ],
+    "options_en": [
+      "Staff members of the Los Angeles law firm where he had worked",
+      "A phone book",
+      "College classmates",
+      "History books"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "McQuarrie, karakter isimlerini çalıştığı Los Angeles'taki hukuk bürosunun personelinden almıştır.",
+    "explanation_en": "All the characters' names were taken from staff members of the Los Angeles law firm where McQuarrie worked.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_031_q50",
+    "showId": "movie_031",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "mystery"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gemideki saldırıda toplam kaç ceset bulunmuştur?",
+    "question_en": "How many bodies do the police recover from the ship in San Pedro Bay?",
+    "options_tr": [
+      "12",
+      "27",
+      "40",
+      "7"
+    ],
+    "options_en": [
+      "12",
+      "27",
+      "40",
+      "7"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Polis, yanmış gemiden 27 ceset ve iki sağ kurtulan (Verbal Kint ve Ákos Kovács) çıkarır.",
+    "explanation_en": "The police recover 27 bodies and two survivors from the ship.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

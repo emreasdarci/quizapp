@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_050_q01",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Boardwalk Empire dizisi 1920'lerin İçki Yasağı (Prohibition) döneminde ağırlıklı olarak hangi şehirde geçmektedir?",
+    "question_en": "In which New Jersey city is Boardwalk Empire primarily set during the 1920s Prohibition era?",
+    "options_tr": [
+      "Atlantic City",
+      "Newark",
+      "Jersey City",
+      "Trenton"
+    ],
+    "options_en": [
+      "Atlantic City",
+      "Newark",
+      "Jersey City",
+      "Trenton"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi, Atlantic City'nin hem siyasi hem de yeraltı patronu Enoch 'Nucky' Thompson'ın etrafında döner.",
+    "explanation_en": "The series centers on Atlantic City political boss and bootlegger Enoch 'Nucky' Thompson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q02",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin başrolü Enoch 'Nucky' Thompson karakterini hangi ünlü aktör canlandırmaktadır?",
+    "question_en": "Which actor stars as Enoch 'Nucky' Thompson in Boardwalk Empire?",
+    "options_tr": [
+      "James Gandolfini",
+      "Steve Buscemi",
+      "Michael Shannon",
+      "Bobby Cannavale"
+    ],
+    "options_en": [
+      "James Gandolfini",
+      "Steve Buscemi",
+      "Michael Shannon",
+      "Bobby Cannavale"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Steve Buscemi, Nucky Thompson rolüyle Altın Küre ve iki SAG Ödülü kazanmıştır.",
+    "explanation_en": "Steve Buscemi won a Golden Globe and two SAG Awards for his portrayal of Nucky Thompson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q03",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin ilk bölümünde Jimmy Darmody'nin Nucky Thompson'a söylediği, dizinin tüm ruhunu özetleyen meşhur replik nedir?",
+    "question_en": "In the pilot episode, what famous line does Jimmy Darmody say to Nucky Thompson that defines Nucky's moral crossroads?",
+    "options_tr": [
+      "Burası artık senin şehrin değil",
+      "Kanunlar değişti",
+      "Artık yarı gangster olamazsın, Nucky (You can't be half a gangster anymore)",
+      "Savaşı biz kazandık"
+    ],
+    "options_en": [
+      "This isn't your city anymore",
+      "The laws have changed",
+      "You can't be half a gangster, Nucky. Not anymore.",
+      "We won the war"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jimmy'nin 'You can't be half a gangster, Nucky' sözü, Nucky'nin siyasetçi ile suç baronu arasındaki çizgiyi geçmesini simgeler.",
+    "explanation_en": "Jimmy's warning 'You can't be half a gangster, Nucky' captures Nucky's shift from corrupt politician to full crime boss.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q04",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Nucky Thompson'ın ilk bölümde Jimmy Darmody'ye verdiği ve siyasetin bir numaralı kuralı olarak tanımladığı tavsiye nedir?",
+    "question_en": "In the pilot episode, what does Nucky Thompson tell Jimmy is the 'first rule of politics'?",
+    "options_tr": [
+      "Asla oy satın alma",
+      "Her zaman Cumhuriyetçi oy ver",
+      "Düşmanlarını yakın tut",
+      "İyi bir hikayenin önüne gerçeğin geçmesine asla izin verme (Never let the truth get in the way of a good story)"
+    ],
+    "options_en": [
+      "Never buy votes",
+      "Always vote Republican",
+      "Keep your enemies close",
+      "Never let the truth get in the way of a good story"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Nucky ilk bölümde Jimmy'ye 'First rule of politics, kiddo: Never let the truth get in the way of a good story' der.",
+    "explanation_en": "Nucky advises Jimmy: 'First rule of politics, kiddo: Never let the truth get in the way of a good story.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q05",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dizinin 18 milyon dolar bütçeli pilot bölümünü yöneten ve yapımcıları arasında yer alan efsanevi sinema yönetmeni kimdir?",
+    "question_en": "Which legendary film director helmed the $18 million pilot episode of Boardwalk Empire and served as an executive producer?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma",
+      "Steven Spielberg"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma",
+      "Steven Spielberg"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Martin Scorsese, pilot bölümü yöneterek dizinin görsel dilini belirlemiş ve Emmy Ödülü kazanmıştır.",
+    "explanation_en": "Martin Scorsese directed the pilot episode, establishing the show's visual style and winning a Primetime Emmy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q06",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "I. Dünya Savaşı'nda yüzünün sol yarısını kaybeden ve teneke bir maske takarak Jimmy'nin en sadık keskin nişancısına dönüşen karakter kimdir?",
+    "question_en": "Which World War I veteran wears a tin mask over half of his disfigured face and becomes Jimmy Darmody's loyal marksman?",
+    "options_tr": [
+      "Owen Sleater",
+      "Richard Harrow",
+      "Mickey Doyle",
+      "Nelson Van Alden"
+    ],
+    "options_en": [
+      "Owen Sleater",
+      "Richard Harrow",
+      "Mickey Doyle",
+      "Nelson Van Alden"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jack Huston tarafından canlandırılan Richard Harrow, hayranların en sevdiği ve en trajik karakterlerden biridir.",
+    "explanation_en": "Played by Jack Huston, Richard Harrow is one of the series' most beloved and tragic characters.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q07",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yakasına takılı kırmızı karanfil çiçeği ve çizgili takım elbise, hangi karakterin imzasıdır?",
+    "question_en": "The red carnation boutonnière and pinstripe suit lapel shown here are the signature look of which character?",
+    "options_tr": [
+      "Arnold Rothstein",
+      "Al Capone",
+      "Enoch 'Nucky' Thompson",
+      "Lucky Luciano"
+    ],
+    "options_en": [
+      "Arnold Rothstein",
+      "Al Capone",
+      "Enoch 'Nucky' Thompson",
+      "Lucky Luciano"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Nucky Thompson, gerçek hayattaki Enoch L. Johnson gibi her zaman yakasında kırmızı bir karanfille dolaşır.",
+    "explanation_en": "Just like historical boss Enoch L. Johnson, Nucky Thompson always wears a red carnation on his lapel.",
+    "imageAsset": "assets/images/questions/show_050_q07.png",
+    "visualPrompt_en": "A tailored 1920s pinstripe suit lapel featuring a fresh red carnation flower boutonnière and a gold collar pin, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q08",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yarım yüz teneke maske ve yuvarlak gözlük, Boardwalk Empire'ın hangi keskin nişancısını simgeler?",
+    "question_en": "The half-face tin prosthetic mask and round eyeglasses shown here belong to which Boardwalk Empire sharpshooter?",
+    "options_tr": [
+      "Jimmy Darmody",
+      "Eddie Kessler",
+      "Eli Thompson",
+      "Richard Harrow"
+    ],
+    "options_en": [
+      "Jimmy Darmody",
+      "Eddie Kessler",
+      "Eli Thompson",
+      "Richard Harrow"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Richard Harrow savaşta aldığı yara nedeniyle sol yüzünü örten boyalı bir teneke maske takar.",
+    "explanation_en": "Richard Harrow wears a painted tin prosthetic mask attached to his glasses to cover his war injuries.",
+    "imageAsset": "assets/images/questions/show_050_q08.png",
+    "visualPrompt_en": "A vintage 1920s painted tin half-face prosthetic mask attached to thin wire-rimmed eyeglasses resting on a wooden table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q09",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu tuhaf, tiz ve sinir bozucu kıkırdama sesi, içki kaçakçısı Mickey Doyle'un her tehlikeli durumda çıkardığı hangi meşhur tikidir?",
+    "question_en": "This bizarre, high-pitched giggling tic belongs to which slippery Atlantic City bootlegger?",
+    "options_tr": [
+      "Mickey Doyle",
+      "Al Capone",
+      "Lucky Luciano",
+      "Meyer Lansky"
+    ],
+    "options_en": [
+      "Mickey Doyle",
+      "Al Capone",
+      "Lucky Luciano",
+      "Meyer Lansky"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Paul Sparks'ın oynadığı Mickey Doyle (Mieczyslaw Kuzik) sinir bozucu kıkırdamasıyla tanınır.",
+    "explanation_en": "Played by Paul Sparks, Mickey Doyle is famous for his irritating, nervous giggle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_050_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated high-pitched, nasal nervous male giggle."
+  },
+  {
+    "id": "show_050_q10",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "1920'ler dönem dizisi olmasına rağmen açılış jeneriğinde çalan bu modern, psikedelik rock gitar rifini ('Straight Up and Down') hangi grup seslendirmektedir?",
+    "question_en": "Despite being a 1920s period drama, Boardwalk Empire uses a modern rock song ('Straight Up and Down') for its opening theme—by which band?",
+    "options_tr": [
+      "The White Stripes",
+      "The Brian Jonestown Massacre",
+      "Arctic Monkeys",
+      "The Black Keys"
+    ],
+    "options_en": [
+      "The White Stripes",
+      "The Brian Jonestown Massacre",
+      "Arctic Monkeys",
+      "The Black Keys"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yaratıcı Terence Winter, 'beklenmedik' bir his yaratmak için The Brian Jonestown Massacre'ın parçasını seçmiştir.",
+    "explanation_en": "Creator Terence Winter chose The Brian Jonestown Massacre's 'Straight Up and Down' to give the opening an unexpected edge.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_050_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated swaggering 1990s psychedelic rock electric guitar riff with driving drums."
+  },
+  {
+    "id": "show_050_q11",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Margaret Schroeder, Nucky Thompson'a içindeki iyiliğe rağmen nasıl böyle işler yapabildiğini sorduğunda Nucky hangi ünlü cümleyle yanıt verir?",
+    "question_en": "When Margaret asks Nucky how he can do the terrible things he does despite his kindness, what famous line does he reply?",
+    "options_tr": [
+      "Bu sadece iş dünyası",
+      "Tanrı bizi affeder",
+      "Hepimiz ne kadar günahla yaşayabileceğimize kendimiz karar vermeliyiz (We all have to decide for ourselves how much sin we can live with)",
+      "Başka şansım yok"
+    ],
+    "options_en": [
+      "It's just business",
+      "God will forgive us",
+      "We all have to decide for ourselves how much sin we can live with",
+      "I have no other choice"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1. sezon finalindeki 'We all have to decide for ourselves how much sin we can live with' repliği dizinin en çok alıntılanan sözüdür.",
+    "explanation_en": "Nucky's Season 1 finale line 'We all have to decide for ourselves how much sin we can live with' is one of the show's defining quotes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q12",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezon finali 'To the Lost'ta Nucky, kendisine ihanet eden Jimmy Darmody'yi yağmur altında vurmadan hemen önce hangi sözleri söyler?",
+    "question_en": "In the Season 2 finale 'To the Lost', what does Nucky tell Jimmy Darmody right before shooting him?",
+    "options_tr": [
+      "Seni affediyorum, James",
+      "Atlantic City benim",
+      "Bunu babana borçlusun",
+      "Beni tanımıyorsun James, hiç tanımadın. Ben af dilemiyorum (I am not seeking forgiveness)"
+    ],
+    "options_en": [
+      "I forgive you, James",
+      "Atlantic City is mine",
+      "You owe this to your father",
+      "You don't know me, James. You never did. I am not seeking forgiveness."
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jimmy öleceğini kabullenip 'Nucky, ben af dilemiyorum' der gibi konuşurken Nucky 'I am not seeking forgiveness' diyerek tetiği çeker.",
+    "explanation_en": "Nucky coldly replies 'I am not seeking forgiveness' before executing Jimmy in the rain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q13",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonun acımasız ve öfke nöbetli İtalyan-Amerikalı gangsteri Gyp Rosetti, Nucky'nin 'Bon fortuna' (İyi şanslar) dileğini nasıl yanlış anlar?",
+    "question_en": "How does volatile Season 3 antagonist Gyp Rosetti react when Nucky wishes him 'Bon fortuna' (good luck)?",
+    "options_tr": [
+      "Bunu kendisine küçümseyici bir hakaret sayar ve 'Bone for Tuna' diye alaycı bir savaş başlatır",
+      "Çok sevinir",
+      "Çiçek gönderir",
+      "İtalya'ya döner"
+    ],
+    "options_en": [
+      "He takes it as a personal insult and mocking threat, launching a brutal war",
+      "He is grateful",
+      "He sends Nucky a gift",
+      "He returns to Italy"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bobby Cannavale'in Emmy kazandığı Gyp Rosetti, her şeyi kişisel algılayıp 'What the fuck is life if it's not personal?' diye öfkelenir.",
+    "explanation_en": "Emmy-winner Bobby Cannavale's Gyp Rosetti takes 'Bon fortuna' as a personal mockery and goes to war with Nucky.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q14",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Eski İçki Yasağı ajanı Nelson Van Alden, ortağını vaftiz bahanesiyle nehirde boğup kaçtıktan sonra Chicago'da hangi sahte isimle yaşamaya başlar?",
+    "question_en": "After drowning his partner in the river and fleeing to Chicago, what alias does former Prohibition agent Nelson Van Alden use?",
+    "options_tr": [
+      "George Remus",
+      "George Mueller",
+      "John Smith",
+      "Frank Capone"
+    ],
+    "options_en": [
+      "George Remus",
+      "George Mueller",
+      "John Smith",
+      "Frank Capone"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Van Alden, 'George Mueller' adıyla önce ütü satıcısı olur, ardından Dean O'Banion ve Al Capone için çalışır.",
+    "explanation_en": "Under the alias 'George Mueller', Van Alden sells irons before working as muscle for Dean O'Banion and Al Capone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q15",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "New Yorklu soğukkanlı kumarbaz ve suç patronu Arnold Rothstein, 1. sezonda bilardo toplarını yutabilen bir adama bilerek hangi topu yutturup öldürdüğü hikayesini anlatır?",
+    "question_en": "In Season 1, what story does Arnold Rothstein tell Frankie Yale about a man who could swallow billiard balls for bets?",
+    "options_tr": [
+      "8 numaralı siyah topu",
+      "İki topu aynı anda yutturduğunu",
+      "Diğer toplardan inçin 1/16'sı kadar daha büyük olan beyaz isteka topunu (cue ball) verip adamı boğduğunu",
+      "Topun zehirli olduğunu"
+    ],
+    "options_en": [
+      "The 8-ball",
+      "He made him swallow two at once",
+      "He handed him the cue ball, which is 1/16th of an inch larger than the others, choking him to death",
+      "The ball was poisoned"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rothstein, 'Eğer kendi eğlencem için bir yabancıyı boğduruyorsam, bana ihanet edersen sana ne yaparım?' diyerek gözdağı verir.",
+    "explanation_en": "Rothstein explains the cue ball is slightly larger, using the story to intimidate Frankie Yale.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q16",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Atlantic City'nin güçlü siyahi lideri Chalky White, 1. sezonda Ku Klux Klan liderini yakaladıktan sonra çantasından hangi aletleri çıkarır?",
+    "question_en": "In Season 1, after capturing a local KKK Grand Cyclops, what tools does Chalky White pull out of his bag while telling the story of his father?",
+    "options_tr": [
+      "Kasap bıçakları",
+      "Keman teli",
+      "Dişçi aletleri",
+      "Babasının marangozluk aletleri ('Ben kitaplık yapmıyorum...')"
+    ],
+    "options_en": [
+      "Butcher knives",
+      "Violin strings",
+      "Dentist tools",
+      "His father's carpentry tools ('Well... I ain't buildin' no bookcase...')"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Chalky, marangoz babasının KKK tarafından linç edilişini anlattıktan sonra 'Well... I ain't buildin' no bookcase...' der.",
+    "explanation_en": "After recounting how his carpenter father was lynched, Chalky pulls out his father's carpentry tools and says, 'Well... I ain't buildin' no bookcase.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q17",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Nucky Thompson'ın kardeşi Eli, 2. sezon finalinde Nucky'nin kendisine 'Et tu, Eli?' demesi üzerine nasıl bir komik cehalet sergiler?",
+    "question_en": "In the Season 2 finale, how does Eli Thompson respond when Nucky asks him 'Et tu, Eli?'",
+    "options_tr": [
+      "'Eli diye bir karakter mi var?' (Shakespeare'in Julius Caesar'ını bilmeyerek)",
+      "Ben de seni seviyorum",
+      "İtalyanca konuşma",
+      "Beni vurma"
+    ],
+    "options_en": [
+      "'There's a character named Eli?' (unfamiliar with Shakespeare's Julius Caesar)",
+      "I love you too",
+      "Don't speak Italian",
+      "Don't shoot me"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Nucky 'Shakespeare, Julius Caesar' diye açıklayınca Eli şaşkınlıkla 'There's a character named Eli?' diye sorar.",
+    "explanation_en": "When Nucky cites Shakespeare's Julius Caesar, Eli earnestly asks, 'There's a character named Eli?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q18",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki ahşap yürüyüş yolu ve otel tabelası, Nucky'nin Atlantic City'de ikamet ettiği ve merkez olarak kullandığı hangi lüks oteli simgeler?",
+    "question_en": "The boardwalk promenade and luxury hotel entrance shown here represent which real-life Atlantic City hotel where Nucky lives and holds court?",
+    "options_tr": [
+      "The Waldorf",
+      "The Ritz-Carlton",
+      "The Plaza",
+      "The Ritz-Paris"
+    ],
+    "options_en": [
+      "The Waldorf",
+      "The Ritz-Carlton",
+      "The Plaza",
+      "The Ritz-Paris"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nucky Thompson, Atlantic City'deki The Ritz-Carlton otelinin dokuzuncu katındaki süitinde yaşar ve işlerini buradan yönetir.",
+    "explanation_en": "Nucky Thompson resides in a lavish ninth-floor suite at the Ritz-Carlton Hotel on the Atlantic City boardwalk.",
+    "imageAsset": "assets/images/questions/show_050_q18.png",
+    "visualPrompt_en": "A grand 1920s brick seaside luxury hotel entrance overlooking a wooden boardwalk promenade with vintage streetlamps, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q19",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki buharlı ütü, Nelson Van Alden'ın Chicago'da kapı kapı dolaşıp satarken öfke patlaması yaşayıp iş arkadaşının yüzüne bastırdığı hangi aletidir?",
+    "question_en": "The vintage heavy electric iron shown here was used by Nelson Van Alden in a fit of rage against a coworker while selling appliances—what was he selling?",
+    "options_tr": [
+      "Tost makinesi",
+      "Kahve değirmeni",
+      "Elektrikli ütü",
+      "Radyo"
+    ],
+    "options_en": [
+      "Toasters",
+      "Coffee grinders",
+      "Electric irons",
+      "Radios"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "4. sezonda Van Alden'a saldıran eski meslektaşının yüzünde hala o sıcak ütünün yanık izi vardır.",
+    "explanation_en": "In Season 4, Van Alden's former coworker still bears the facial burn scar from the electric iron.",
+    "imageAsset": "assets/images/questions/show_050_q19.png",
+    "visualPrompt_en": "A heavy vintage 1920s cast-iron electric clothes iron with a braided cloth cord on a wooden desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q20",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki deniz kabuğu ve kum tepesi, Gyp Rosetti'nin adamlarından birini boynuna kadar kuma gömüp kürekle öldürdüğü hangi Atlantic City sahil kasabasını simgeler?",
+    "question_en": "The sandy beach and shovel shown here symbolize which New Jersey coastal town outside Atlantic City that Gyp Rosetti takes over in Season 3?",
+    "options_tr": [
+      "Cape May",
+      "Ocean City",
+      "Margate",
+      "Tabor Heights"
+    ],
+    "options_en": [
+      "Cape May",
+      "Ocean City",
+      "Margate",
+      "Tabor Heights"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gyp Rosetti, Nucky'nin New York'a giden içki konvoylarının yakıt ikmal noktası olan Tabor Heights'ı ele geçirir.",
+    "explanation_en": "Gyp Rosetti seizes control of Tabor Heights, the crucial refueling stop for Nucky's liquor convoys to New York.",
+    "imageAsset": "assets/images/questions/show_050_q20.png",
+    "visualPrompt_en": "A wooden-handled metal shovel stuck into a quiet sandy New Jersey beach dune near ocean waves at dusk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q21",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır ve gergin Alman aksanlı ses, Nucky'nin sadık uşağı Eddie Kessler'in kapıyı 'erkek gibi' çalması istendiğinde kapıyı menteşelerinden sökmeden hemen önce söylediği hangi repliktir?",
+    "question_en": "This stiff German-accented butler voice belongs to Eddie Kessler—what happens right after Nucky tells him to 'knock like a man'?",
+    "options_tr": [
+      "Kapıyı kırıp menteşelerinden söker",
+      "Sessizce kaçar",
+      "Şarkı söyler",
+      "Silah çeker"
+    ],
+    "options_en": [
+      "He smashes the door right off its hinges",
+      "He runs away quietly",
+      "He starts singing",
+      "He draws a pistol"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1. sezonun 'Family Limitation' bölümünde Nucky 'Leave the door on the hinges!' diye bağırır.",
+    "explanation_en": "In Season 1's 'Family Limitation', Eddie knocks so hard he breaks the door, prompting Nucky to yell 'Leave the door on the hinges!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_050_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated loud wooden door slam followed by an earnest German-accented voice saying 'You told me to knock in a manly fashion.'"
+  },
+  {
+    "id": "show_050_q22",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 1920'ler caz kulübü trompet ve piyano ezgisi, Chalky White'ın 4. sezonda açtığı ve Daughter Maitland'ın sahne aldığı hangi mekanı simgeler?",
+    "question_en": "This 1920s Harlem-style jazz club trumpet and piano groove represents which Boardwalk nightclub opened by Chalky White in Season 4?",
+    "options_tr": [
+      "Babette's",
+      "The Onyx Club",
+      "The Green Mill",
+      "Artemis Club"
+    ],
+    "options_en": [
+      "Babette's",
+      "The Onyx Club",
+      "The Green Mill",
+      "Artemis Club"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Chalky White, 4. sezonda lüks The Onyx Club'ı işletir ve burada Dr. Valentin Narcisse ile çatışır.",
+    "explanation_en": "Chalky White runs the Onyx Club in Season 4, where Daughter Maitland performs and Dr. Narcisse challenges him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_050_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated smoky 1920s jazz nightclub trumpet and stride piano riff."
+  },
+  {
+    "id": "show_050_q23",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Al Capone'un en büyük destekçisi ve ağabeyi Frank Capone'un Cicero'daki bir seçim baskınında polis tarafından öldürülmesinin ardından Al Capone hangi acımasız yemini eder?",
+    "question_en": "In Season 4, after his brother Frank Capone is gunned down by police in Cicero, what chilling vow does Al Capone make while weeping over his body?",
+    "options_tr": [
+      "Chicago'yu yakacağım",
+      "Siyaseti bırakıyorum",
+      "Sürünen her şey bedelini ödeyecek (Everything that crawls is gonna pay!)",
+      "Nucky'yi öldüreceğim"
+    ],
+    "options_en": [
+      "I will burn Chicago down",
+      "I'm quitting politics",
+      "Everything that crawls is gonna pay!",
+      "I will kill Nucky"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Stephen Graham'ın canlandırdığı Al Capone, 'Everything that crawls is gonna pay!' diyerek tam bir terör estirir.",
+    "explanation_en": "Stephen Graham's Al Capone weeps over Frank's body and vows, 'Everything that crawls is gonna pay!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q24",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Harlem'den gelen entelektüel suç lideri Dr. Valentin Narcisse, Marcus Garvey'nin hangi hareketine bağlılığını savunurken eroin ticareti yapar?",
+    "question_en": "Dr. Valentin Narcisse, played by Jeffrey Wright in Seasons 4–5, was inspired by which real-life Harlem numbers racketeer and philanthropist?",
+    "options_tr": [
+      "Arnold Rothstein",
+      "Dutch Schultz",
+      "Bumpy Johnson",
+      "Casper Holstein"
+    ],
+    "options_en": [
+      "Arnold Rothstein",
+      "Dutch Schultz",
+      "Bumpy Johnson",
+      "Casper Holstein"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Narcisse karakteri, 1920'lerin Harlem'indeki ünlü raketçi ve hayırsever Casper Holstein'dan esinlenmiştir.",
+    "explanation_en": "Dr. Valentin Narcisse was inspired by real-life 1920s Harlem racketeer and philanthropist Casper Holstein.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q25",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Richard Harrow'un 3. sezonda Philadelphia'lı gangster Manny Horvitz'i evinin önünde av tüfeğiyle öldürmesinin gerçek sebebi nedir?",
+    "question_en": "Why does Richard Harrow execute Philadelphia gangster Manny Horvitz outside his home with a shotgun in Season 3?",
+    "options_tr": [
+      "Jimmy'nin karısı Angela Darmody'yi öldürdüğü için",
+      "Nucky emrettiği için",
+      "Al Capone para verdiği için",
+      "Kendi maskesini çaldığı için"
+    ],
+    "options_en": [
+      "In revenge for murdering Jimmy's wife, Angela Darmody",
+      "Nucky ordered it",
+      "Al Capone paid him",
+      "He stole his mask"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Nucky 'Kocası Jimmy için değil mi?' diye sorduğunda Harrow 'Jimmy bir askerdi; savaştı ve kaybetti. Angela içindi' yanıtını verir.",
+    "explanation_en": "When Nucky asks if it was for Jimmy, Harrow replies: 'Jimmy was a soldier. He fought, he lost.' He killed Horvitz for Angela.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q26",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Al Capone'un çetesinin, Van Alden'ın artık sahte kimliğini bırakıp gerçek geçmişini itiraf ettiği sahnede Van Alden kime silah doğrultur?",
+    "question_en": "In Season 4, when Dean O'Banion threatens to shoot him if he doesn't tell the truth, what shocking confession does Nelson Van Alden make?",
+    "options_tr": [
+      "Eski bir FBI ajanı olduğunu",
+      "Eski bir İçki Yasağı ajanı olduğunu, ortağını çıplak elleriyle boğduğunu ve artık hiçbir şeye inanmadığını",
+      "Nucky'nin kardeşi olduğunu",
+      "Al Capone'un gizli ortağı olduğunu"
+    ],
+    "options_en": [
+      "That he is a former FBI agent",
+      "That he was a Prohibition agent who drowned his partner with his bare hands and now believes in nothing",
+      "That he is Nucky's brother",
+      "That he is Al Capone's secret partner"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Van Alden'ın 'I used to believe in God, but now I don't believe in anything at all' tiradı O'Banion'ı bile geri adım attırır.",
+    "explanation_en": "Van Alden's chilling confession—ending with 'I used to believe in God, but now I don't believe in anything at all'—forces O'Banion to back down.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q27",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. ve final sezonunda hikaye kaç yıllık bir zaman atlamasıyla hangi yıla taşınır?",
+    "question_en": "In the fifth and final season, Boardwalk Empire jumps ahead seven years to which year as Prohibition nears its end?",
+    "options_tr": [
+      "1928",
+      "1933",
+      "1931",
+      "1929"
+    ],
+    "options_en": [
+      "1928",
+      "1933",
+      "1931",
+      "1929"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "4. sezon 1924'te biterken 5. sezon yedi yıl atlayarak 1931 yılına (ve 1897'deki genç Nucky flashback'lerine) odaklanır.",
+    "explanation_en": "Season 5 jumps seven years forward to 1931, intercutting with flashbacks to Nucky's youth in 1884–1897.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q28",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezon sonunda Owen Sleater'ın cesedi Margaret ve Nucky'ye nasıl korkunç bir şekilde gönderilir?",
+    "question_en": "At the end of Season 3, how is Owen Sleater's body delivered to Nucky and Margaret?",
+    "options_tr": [
+      "Bir tabut içinde otele bırakılır",
+      "Trende unutulur",
+      "Sahile vurmuş halde bulunur",
+      "Büyük bir ahşap kasa (sandık) içinde Nucky'nin süitine getirilir"
+    ],
+    "options_en": [
+      "Left in a coffin at the hotel",
+      "Left on a train",
+      "Washed up on the beach",
+      "Delivered in a large wooden shipping crate straight to Nucky's suite"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joe Masseria'nın adamları tarafından öldürülen Owen Sleater, büyük bir kasa içinde gönderilir.",
+    "explanation_en": "Killed by Joe Masseria's men in New York, Owen Sleater is shipped back to Nucky's suite in a wooden crate.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q29",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gençlik hatırası deniz kabuğu ve el ilanı, 5. sezon finalinde ('Eldorado') Nucky'yi Boardwalk'ta vurarak intikam alan Joe Harper'ın gerçekte kim olduğunu simgeler?",
+    "question_en": "The vintage boardwalk arcade setting shown here leads to the Season 5 finale twist—who does young Joe Harper turn out to be when he shoots Nucky?",
+    "options_tr": [
+      "Jimmy ve Angela Darmody'nin oğlu Tommy Darmody",
+      "Eli'nin oğlu",
+      "Chalky White'ın oğlu",
+      "Al Capone'un yeğeni"
+    ],
+    "options_en": [
+      "Tommy Darmody, the son of Jimmy and Angela Darmody",
+      "Eli's son",
+      "Chalky White's son",
+      "Al Capone's nephew"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Nucky'nin yıllar önce hayatını mahvettiği Gillian Darmody'nin torunu ve Jimmy'nin oğlu Tommy Darmody, 'Joe Harper' adıyla Nucky'nin yanına sızıp onu vurur.",
+    "explanation_en": "Jimmy and Angela's son, Tommy Darmody, infiltrates Nucky's circle under the alias Joe Harper and fatally shoots him in the series finale.",
+    "imageAsset": "assets/images/questions/show_050_q29.png",
+    "visualPrompt_en": "A quiet moonlit 1930s wooden boardwalk in Atlantic City with an empty vintage fortune-teller arcade booth in the background, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q30",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki üç parçalı kurşun ve ahşap kutu, 3. sezonun sonunda Richard Harrow'un Jimmy'nin oğlu Tommy'yi Gillian Darmody'nin elinden kurtarmak için bastığı hangi mekanı simgeler?",
+    "question_en": "The ornate Victorian parlor and shotgun shown here symbolize which Season 3 finale shootout where Richard Harrow rescues Tommy Darmody?",
+    "options_tr": [
+      "The Ritz-Carlton",
+      "Artemis Club (Gillian'ın işlettiği genelev)",
+      "Babette's",
+      "Commodore'un malikanesi"
+    ],
+    "options_en": [
+      "The Ritz-Carlton",
+      "The Artemis Club (Gillian Darmody's brothel)",
+      "Babette's",
+      "The Commodore's mansion"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Richard Harrow, Gyp Rosetti'nin adamlarıyla dolu Artemis Club'ı tek başına basarak Tommy'yi kurtarır ve Julia'ya teslim eder.",
+    "explanation_en": "Richard Harrow single-handedly storms the Artemis Club filled with Gyp Rosetti's gunmen to rescue young Tommy.",
+    "imageAsset": "assets/images/questions/show_050_q30.png",
+    "visualPrompt_en": "An ornate 1920s Victorian mansion staircase with red velvet curtains and a double-barreled shotgun resting beside a tin mask, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q31",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli 1920'ler ragtime piyano ve şarkı melodisi, 3. sezonda Nucky'nin yasak aşkı Billie Kent'in sahne aldığı ve Eddie Cantor'un oynadığı hangi müzikal prodüksiyonu simgeler?",
+    "question_en": "This upbeat 1920s Broadway vaudeville tune evokes the show starring Nucky's mistress Billie Kent and Eddie Cantor in Season 3—what is its comedic title?",
+    "options_tr": [
+      "Show Boat",
+      "Boardwalk Follies",
+      "The Naughty Virgin",
+      "Atlantic Nights"
+    ],
+    "options_en": [
+      "Show Boat",
+      "Boardwalk Follies",
+      "The Naughty Virgin",
+      "Atlantic Nights"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Eddie Cantor'un 'The Naughty Virgin' provalarındaki sahneleri 1920'lerin vodvil atmosferini yansıtır.",
+    "explanation_en": "Eddie Cantor and Billie Kent's rehearsals for 'The Naughty Virgin' capture the 1920s Broadway vaudeville scene.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_050_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated upbeat 1920s Broadway vaudeville pit orchestra with banjo and brass."
+  },
+  {
+    "id": "show_050_q32",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu sert ve soğuk 'Bang! Bang!' iki el silah sesi, 4. sezon finalinde veya 1. sezonda Nucky'nin hangi karakteri sözünü bitirmesine izin vermeden vurduğunu hatırlatır?",
+    "question_en": "Two quick pistol shots cutting off a dying character mid-sentence—in Season 1, Nucky shoots someone before they can finish talking, just as he later does to Jimmy. Who does he shoot in Season 2?",
+    "options_tr": [
+      "Arnold Rothstein",
+      "Meyer Lansky",
+      "Al Capone",
+      "Jimmy Darmody"
+    ],
+    "options_en": [
+      "Arnold Rothstein",
+      "Meyer Lansky",
+      "Al Capone",
+      "Jimmy Darmody"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jimmy 'All you got to worry about is when you run out of booze...' diye konuşurken Nucky iki el ateş ederek cümlesini keser.",
+    "explanation_en": "As Jimmy speaks, Nucky shoots him twice in the head, cutting off his final words.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_050_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated two sharp vintage revolver shots echoing on a rainy wooden dock."
+  },
+  {
+    "id": "show_050_q33",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Boardwalk Empire'ın yaratıcısı Terence Winter, gerçek hayattaki Enoch L. Johnson'a fiziksel olarak en çok benzeyen aktörün kim olduğunu söylemiş, ancak Martin Scorsese'nin isteğiyle Steve Buscemi'yi seçmiştir?",
+    "question_en": "Terence Winter noted that if they had cast someone physically resembling the real-life Enoch L. Johnson, they would have had to cast which actor from The Sopranos?",
+    "options_tr": [
+      "James Gandolfini",
+      "Tony Sirico",
+      "Michael Imperioli",
+      "Steven Van Zandt"
+    ],
+    "options_en": [
+      "James Gandolfini",
+      "Tony Sirico",
+      "Michael Imperioli",
+      "Steven Van Zandt"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Terence Winter, The Sopranos'ta birlikte çalıştığı James Gandolfini'nin gerçek Enoch Johnson'a benzediğini, ancak Buscemi'yi seçtiklerini belirtmiştir.",
+    "explanation_en": "Terence Winter joked that if they cast for physical accuracy to the real Enoch Johnson, they would have cast James Gandolfini.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q34",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin ikonik 300 fit (91 metre) uzunluğundaki Atlantic City Boardwalk seti, gerçekte New York'un hangi bölgesinde 5 milyon dolara inşa edilmiştir?",
+    "question_en": "Where in New York City was the 300-foot-long replica of the Atlantic City Boardwalk constructed at a cost of $5 million?",
+    "options_tr": [
+      "Staten Island",
+      "Greenpoint, Brooklyn",
+      "Queens",
+      "The Bronx"
+    ],
+    "options_en": [
+      "Staten Island",
+      "Greenpoint, Brooklyn",
+      "Queens",
+      "The Bronx"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Greenpoint, Brooklyn'deki boş bir arsada inşa edilen 300 fitlik ahşap gezinti yolu tüm dizi boyunca kullanılmıştır.",
+    "explanation_en": "A 300-foot-long, 45-foot-wide replica of the Boardwalk was built on an empty lot in Greenpoint, Brooklyn.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q35",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin 1. sezon müzik albümü ('Boardwalk Empire Volume 1: Music from the HBO Original Series') 54. Grammy Ödülleri'nde hangi ödülü kazanmıştır?",
+    "question_en": "What award did 'Boardwalk Empire Volume 1: Music from the HBO Original Series' win at the 54th Grammy Awards?",
+    "options_tr": [
+      "En İyi Rock Albümü",
+      "En İyi Caz Performansı",
+      "Görsel Medya İçin En İyi Derleme Film Müziği (Best Compilation Soundtrack for Visual Media)",
+      "Yılın Şarkısı"
+    ],
+    "options_en": [
+      "Best Rock Album",
+      "Best Jazz Performance",
+      "Best Compilation Soundtrack for Visual Media",
+      "Song of the Year"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vince Giordano and the Nighthawks Orchestra gibi isimlerin yer aldığı albüm Grammy kazanmıştır.",
+    "explanation_en": "The Volume 1 soundtrack, featuring period recordings by Vince Giordano and modern artists, won the Grammy for Best Compilation Soundtrack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q36",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "5. sezonda Lucky Luciano ve Meyer Lansky'nin Atlantic City'deki olayların ardından diğer suç patronlarıyla birlikte kurduğu büyük suç koalisyonunun tarihteki adı nedir?",
+    "question_en": "In Season 5, after eliminating rivals like Joe Masseria and Salvatore Maranzano, what historic crime syndicate do Lucky Luciano and Meyer Lansky establish?",
+    "options_tr": [
+      "The Outfit",
+      "The Syndicate West",
+      "The Black Hand",
+      "The Commission (Komisyon)"
+    ],
+    "options_en": [
+      "The Outfit",
+      "The Syndicate West",
+      "The Black Hand",
+      "The Commission"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "1931 yılında Luciano ve Lansky, Amerikan Mafyası'nı yönetecek olan 'The Commission' yapısını kurar.",
+    "explanation_en": "In 1931, Luciano and Lansky establish 'The Commission' to govern the American Mafia families.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q37",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2. sezonu tanıtmak için HBO, Eylül 2011'de New York MTA ile anlaşarak hangi nostaljik ulaşım kampanyasını düzenlemiştir?",
+    "question_en": "To promote Season 2 in September 2011, what nostalgia campaign did HBO pay the New York MTA $150,000 to run?",
+    "options_tr": [
+      "1917 ve 1924 yapımı dört adet antika Lo-V metro vagonunu süsleyip hafta sonları çalıştırmak",
+      "Ücretsiz feribot seferleri",
+      "Atlı tramvaylar",
+      "Siyah taksiler"
+    ],
+    "options_en": [
+      "Decorating and operating four retired 1917/1924 Lo-V subway cars on weekends",
+      "Free ferry rides",
+      "Horse-drawn streetcars",
+      "Vintage black cabs"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "96. Cadde ile Times Square arasında çalışan 1917 ve 1924 model antika vagonlar büyük ilgi görmüştür.",
+    "explanation_en": "Four retired 1917 and 1924 Lo-V subway cars operated as an express nostalgia train between 96th St and Times Square.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q38",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 1920'ler tarzı alkol kaçakçılığı şişesi ve kasa üzerindeki 'Canadian Club' etiketi, 2. sezonda Mickey Doyle'un Sahil Güvenlik'ten kurtardığı hangi üç gemilik alkol sevkiyatı şakasını hatırlatır?",
+    "question_en": "The wooden liquor crate shown here recalls Mickey Doyle's Season 2 joke thanking the Coast Guard for three ships' worth of booze—what does he call the three ships?",
+    "options_tr": [
+      "Titanic, Lusitania ve Carpathia",
+      "The Nina, the Pinta ve the Canadian Club",
+      "Atlantic, Pacific ve Bourbon",
+      "Mayflower, Bounty ve Rye"
+    ],
+    "options_en": [
+      "Titanic, Lusitania, and Carpathia",
+      "The Nina, the Pinta, and the Canadian Club",
+      "Atlantic, Pacific, and Bourbon",
+      "Mayflower, Bounty, and Rye"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mickey Doyle, 'The Nina, the Pinta, and the Canadian Club' diyerek Kristof Kolomb'un gemileriyle viski markasını birleştirir.",
+    "explanation_en": "Mickey Doyle jokes about 'three ships' worth of booze: the Nina, the Pinta, and the Canadian Club.'",
+    "imageAsset": "assets/images/questions/show_050_q38.png",
+    "visualPrompt_en": "Three weathered wooden Prohibition-era smuggling crates stacked on a foggy Atlantic pier beside glass whiskey bottles, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_050_q39",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hüzünlü yaylı ve akordeon/piyano kapanış ezgisi, 5. sezonun finalinde yaşlı Nucky'nin gençliğindeki hangi dönüm noktası pişmanlığıyla yüzleşirken duyulan atmosferi yansıtır?",
+    "question_en": "This mournful chamber score reflects the bittersweet ending of Season 5's finale ('Eldorado')—what early betrayal from Nucky's past comes back to haunt him?",
+    "options_tr": [
+      "Kardeşini satması",
+      "Babasını evden kovması",
+      "Gençliğinde Commodore'un gözüne girmek için küçük Gillian'ı Commodore'a teslim etmesi",
+      "Margaret'tan boşanması"
+    ],
+    "options_en": [
+      "Betraying Eli",
+      "Kicking his father out",
+      "Handing young Gillian over to the Commodore to gain power in 1897",
+      "Divorcing Margaret"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "5. sezon flashback'leri, Nucky'nin gençken yükselmek uğruna çocuk yaştaki Gillian Darmody'yi Commodore'a teslim ederek tüm trajediyi başlattığını gösterir.",
+    "explanation_en": "The Season 5 flashbacks reveal Nucky handed young Gillian over to the Commodore in 1897 to rise in Atlantic City—setting off the entire tragedy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_050_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated melancholic solo cello and soft 1930s piano elegy."
+  },
+  {
+    "id": "show_050_q40",
+    "showId": "show_050",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Duyulan bu hızlı ve kibirli New York aksanlı 'I'm Barney Google...' haykırışı, 3. sezon finalinde Gyp Rosetti'nin Nucky'yi taklit ederken söylediği hangi absürt sözdür?",
+    "question_en": "This unhinged, shouting New York voice belongs to Gyp Rosetti mocking Nucky in Season 3's finale—who does Rosetti declare himself to be?",
+    "options_tr": [
+      "Ben Al Capone'um!",
+      "Ben New York'un sahibiyim!",
+      "Ben Atlantic City Kralıyım!",
+      "I'm Barney Google, with the goo-goo-googly eyes! AND I NEVER TAKE ANYTHING PERSONAL!"
+    ],
+    "options_en": [
+      "I'm Al Capone!",
+      "I own New York!",
+      "I'm the King of Atlantic City!",
+      "I'm Barney Google, with the goo-goo-googly eyes! AND I NEVER TAKE ANYTHING PERSONAL!"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gyp Rosetti gözlerinin önüne elleriyle gözlük şekli yapıp 'I'm Barney Google, with the goo-goo-googly eyes!' diye bağırır.",
+    "explanation_en": "Miming glasses over his eyes, Gyp Rosetti screams 'I'm Barney Google, with the goo-goo-googly eyes! AND I NEVER, EVER TAKE ANYTHING PERSONAL!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_050_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated manic, gravelly New York gangster voice shouting 'I never, ever take anything personal!'"
+  }
+]

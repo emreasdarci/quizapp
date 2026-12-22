@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_010_q01",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule (2002) filminin yönetmeni kimdir?",
+    "question_en": "Who directed The Lord of the Rings: The Two Towers (2002)?",
+    "options_tr": [
+      "Peter Jackson",
+      "Ridley Scott",
+      "Guillermo del Toro",
+      "Christopher Nolan"
+    ],
+    "options_en": [
+      "Peter Jackson",
+      "Ridley Scott",
+      "Guillermo del Toro",
+      "Christopher Nolan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Peter Jackson, Yüzüklerin Efendisi üçlemesinin üç filmini de yönetmiştir.",
+    "explanation_en": "Peter Jackson directed all three films in The Lord of the Rings trilogy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q02",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Frodo ve Sam'e Mordor'a giden yolda rehberlik etmek zorunda kalan yaratık kimdir?",
+    "question_en": "Which creature is forced to guide Frodo and Sam on their way to Mordor?",
+    "options_tr": [
+      "Saruman",
+      "Gollum",
+      "Gríma Solucandil",
+      "Ağaçsakal"
+    ],
+    "options_en": [
+      "Saruman",
+      "Gollum",
+      "Gríma Wormtongue",
+      "Treebeard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Frodo ve Sam, kendilerini takip eden Gollum'u (Sméagol) yakalar ve ondan Mordor'un Kara Kapısı'na kadar rehberlik etmesini ister.",
+    "explanation_en": "Frodo and Sam capture Gollum (Sméagol) after he stalks them and make him guide them toward the Black Gate of Mordor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q03",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Balrog ile savaştıktan sonra geri dönen Gandalf artık hangi unvanla anılır?",
+    "question_en": "After returning from his battle with the Balrog, what title does Gandalf now bear?",
+    "options_tr": [
+      "Gri Gandalf",
+      "Kahverengi Gandalf",
+      "Ak Gandalf",
+      "Mavi Gandalf"
+    ],
+    "options_en": [
+      "Gandalf the Grey",
+      "Gandalf the Brown",
+      "Gandalf the White",
+      "Gandalf the Blue"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Gandalf, Fangorn Ormanı'nda Aragorn, Legolas ve Gimli'nin karşısına Ak Gandalf olarak çıkar.",
+    "explanation_en": "Gandalf reveals himself to Aragorn, Legolas, and Gimli in Fangorn Forest as Gandalf the White.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q04",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rohan halkının Saruman'ın ordusuna karşı sığındığı ve büyük savaşın yaşandığı kale hangisidir?",
+    "question_en": "Which fortress do the people of Rohan shelter in and defend in the film's climactic battle against Saruman's army?",
+    "options_tr": [
+      "Minas Tirith",
+      "Ayrıkvadi",
+      "Osgiliath",
+      "Miğfer Dibi"
+    ],
+    "options_en": [
+      "Minas Tirith",
+      "Rivendell",
+      "Osgiliath",
+      "Helm's Deep"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kral Théoden, Rohan halkını Miğfer Dibi'ndeki (Helm's Deep) Boynuzburg kalesine götürür ve Uruk-hai ordusuna karşı savaşır.",
+    "explanation_en": "King Théoden leads the people of Rohan to the fortress of Hornburg at Helm's Deep to face the Uruk-hai army.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q05",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Merry ve Pippin'in Fangorn Ormanı'nda karşılaştığı yürüyen ağaç çobanlarına ne ad verilir?",
+    "question_en": "What are the walking tree-herders that Merry and Pippin encounter in Fangorn Forest called?",
+    "options_tr": [
+      "Entler",
+      "Orklar",
+      "Troller",
+      "Nazgûl"
+    ],
+    "options_en": [
+      "Ents",
+      "Orcs",
+      "Trolls",
+      "Nazgûl"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Entler, Fangorn Ormanı'nın kadim koruyucularıdır ve en yaşlıları Ağaçsakal'dır.",
+    "explanation_en": "The Ents are the ancient tree-herders of Fangorn Forest, led by the eldest among them, Treebeard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q06",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rohan Kralı Théoden'i zehirli sözleriyle kontrol altında tutan hain danışman kimdir?",
+    "question_en": "Who is the treacherous advisor keeping King Théoden of Rohan under a spell with poisoned counsel?",
+    "options_tr": [
+      "Éomer",
+      "Gríma Solucandil",
+      "Faramir",
+      "Haldir"
+    ],
+    "options_en": [
+      "Éomer",
+      "Gríma Wormtongue",
+      "Faramir",
+      "Haldir"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Saruman'ın hizmetindeki Gríma Solucandil, Kral Théoden'i zayıf düşürerek Rohan'ı savunmasız bırakmaya çalışır.",
+    "explanation_en": "Gríma Wormtongue, secretly serving Saruman, weakens King Théoden to leave Rohan defenseless.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q07",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki altın renkli at sancağı hangi Orta Dünya krallığının sembolüdür?",
+    "question_en": "Which Middle-earth kingdom is represented by the horse banner shown in the image?",
+    "options_tr": [
+      "Gondor",
+      "Mordor",
+      "Rohan",
+      "Shire"
+    ],
+    "options_en": [
+      "Gondor",
+      "Mordor",
+      "Rohan",
+      "The Shire"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yeşil zemin üzerine beyaz ve altın detaylı koşan at sancağı, at efendilerinin ülkesi Rohan'ı temsil eder.",
+    "explanation_en": "The banner depicting a leaping white horse on a green field with gold trim represents Rohan, the land of the Horse-lords.",
+    "imageAsset": "assets/images/questions/movie_010_q07.png",
+    "visualPrompt_en": "A medieval dark green fabric war banner with gold trim embroidered with a leaping white horse emblem, fluttering in a gentle breeze, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q08",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki devasa karanlık taş kule, Saruman'ın hüküm sürdüğü hangi mekândır?",
+    "question_en": "Which dark stone tower ruled by Saruman is depicted in the image?",
+    "options_tr": [
+      "Barad-dûr",
+      "Minas Morgul",
+      "Amon Sûl",
+      "Orthanc"
+    ],
+    "options_en": [
+      "Barad-dûr",
+      "Minas Morgul",
+      "Amon Sûl",
+      "Orthanc"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Isengard'ın merkezinde yükselen siyah obsidian görünümlü kule Orthanc, Saruman'ın kalesidir.",
+    "explanation_en": "Orthanc is the towering black obsidian-like spire at the center of Isengard, serving as Saruman's stronghold.",
+    "imageAsset": "assets/images/questions/movie_010_q08.png",
+    "visualPrompt_en": "A tall jagged black stone spire tower with four pointed peaks at the top surrounded by a circular stone ring wall, dramatic stormy sky, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q09",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hırıltılı fısıltı sesiyle Tek Yüzük'e 'Kıymetlimss' diye hitap eden karakter kimdir?",
+    "question_en": "Which character addresses the One Ring as 'My precious' with this raspy, hissing voice?",
+    "options_tr": [
+      "Gollum",
+      "Saruman",
+      "Gimli",
+      "Théoden"
+    ],
+    "options_en": [
+      "Gollum",
+      "Saruman",
+      "Gimli",
+      "Théoden"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Andy Serkis'in seslendirdiği ve hareket yakalama tekniğiyle canlandırdığı Gollum, Tek Yüzük'e bu karakteristik sesle hitap eder.",
+    "explanation_en": "Gollum, voiced and performed via motion capture by Andy Serkis, refers to the One Ring with this signature raspy whisper.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voice acting clip: eerie, raspy, crouched-creature whisper with subtle cave reverb, no copyrighted dialogue."
+  },
+  {
+    "id": "movie_010_q10",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu derin ve yankılanan savaş borusu sesi, Miğfer Dibi'ndeki hangi büyük boruyu simgeler?",
+    "question_en": "This deep, echoing war horn sound represents which mighty horn sounded at Helm's Deep?",
+    "options_tr": [
+      "Gondor Borusu",
+      "Miğfer Çekiçel'in Borusu",
+      "Isengard Borusu",
+      "Lothlórien Borusu"
+    ],
+    "options_en": [
+      "The Horn of Gondor",
+      "The Horn of Helm Hammerhand",
+      "The Horn of Isengard",
+      "The Horn of Lothlórien"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kral Théoden son hücuma kalkmadan önce Gimli'nin çaldığı Miğfer Çekiçel'in Borusu vadide yankılanır.",
+    "explanation_en": "Before King Théoden's final cavalry charge, Gimli blows the Horn of Helm Hammerhand, echoing across the deep.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio SFX: massive brass medieval war horn blast with deep canyon echo and stone reverb."
+  },
+  {
+    "id": "movie_010_q11",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rohan'ın başkenti ve Kral Théoden'in Altın Sarayı Meduseld'in bulunduğu şehir hangisidir?",
+    "question_en": "What is the capital city of Rohan, home to King Théoden's Golden Hall of Meduseld?",
+    "options_tr": [
+      "Bree",
+      "Osgiliath",
+      "Edoras",
+      "Dale"
+    ],
+    "options_en": [
+      "Bree",
+      "Osgiliath",
+      "Edoras",
+      "Dale"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Edoras, Rohan'ın tepeler üzerine kurulu başkentidir ve Meduseld Sarayı burada yer alır.",
+    "explanation_en": "Edoras is the hilltop capital of Rohan where the Golden Hall of Meduseld stands.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q12",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Boromir'in küçük kardeşi olan ve Frodo ile Sam'i Ithilien'de yakalayan Gondor yüzbaşısı kimdir?",
+    "question_en": "Who is Boromir's younger brother, the Captain of Gondor who captures Frodo and Sam in Ithilien?",
+    "options_tr": [
+      "Éomer",
+      "Denethor",
+      "Haldir",
+      "Faramir"
+    ],
+    "options_en": [
+      "Éomer",
+      "Denethor",
+      "Haldir",
+      "Faramir"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "David Wenham'ın canlandırdığı Faramir, Ithilien korucularının komutanıdır ve Frodo ile Sam'i önce Osgiliath'a götürür, sonra serbest bırakır.",
+    "explanation_en": "Faramir, portrayed by David Wenham, commands the Rangers of Ithilien; he takes Frodo and Sam to Osgiliath before releasing them.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q13",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gandalf'ın çağırdığında hemen gelen, tüm atların efendisi olan beyaz atın adı nedir?",
+    "question_en": "What is the name of the white horse, Lord of all Horses, who comes when Gandalf whistles?",
+    "options_tr": [
+      "Gölgeyele",
+      "Brego",
+      "Bill",
+      "Arod"
+    ],
+    "options_en": [
+      "Shadowfax",
+      "Brego",
+      "Bill",
+      "Arod"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gölgeyele (Shadowfax), Mearas soyunun en hızlı atıdır ve Gandalf'a hızın anlamını gösterir.",
+    "explanation_en": "Shadowfax is the swift white steed of the Mearas who serves Gandalf.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q14",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Miğfer Dibi'ne destek için gelen Lothlórien Elf okçularına kim liderlik eder?",
+    "question_en": "Who leads the company of Lothlórien Elf archers who arrive to reinforce Helm's Deep?",
+    "options_tr": [
+      "Elrond",
+      "Haldir",
+      "Celeborn",
+      "Glorfindel"
+    ],
+    "options_en": [
+      "Elrond",
+      "Haldir",
+      "Celeborn",
+      "Glorfindel"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lothlórien'den Haldir, Elrond ve Galadriel'in emriyle Elf okçularını Miğfer Dibi'ne getirir ve savaşta hayatını kaybeder.",
+    "explanation_en": "Haldir of Lothlórien leads the Elven archers to Helm's Deep and falls defending the fortress.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q15",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Frodo, Sam ve Gollum'un Kara Kapı'ya ulaşmadan önce geçmek zorunda kaldığı, sularında ölü bedenlerin göründüğü bataklığın adı nedir?",
+    "question_en": "What is the name of the swamp filled with sunken corpses that Frodo, Sam, and Gollum must cross on their way to the Black Gate?",
+    "options_tr": [
+      "Midgewater Bataklığı",
+      "Fangorn Sazlığı",
+      "Ölü Bataklıklar",
+      "Anduin Sazlığı"
+    ],
+    "options_en": [
+      "The Midgewater Marshes",
+      "The Fangorn Fens",
+      "The Dead Marshes",
+      "The Anduin Marshes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ölü Bataklıklar (Dead Marshes), eski bir savaşın kurbanlarının su altında göründüğü tehlikeli bir geçittir.",
+    "explanation_en": "The Dead Marshes are haunted wetlands where the faces of fallen warriors from an ancient battle lie beneath the water.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q16",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Gandalf, Aragorn'a Rohan'a yardımla ne zaman döneceğini söyler?",
+    "question_en": "When does Gandalf tell Aragorn to look to the east for his return with aid?",
+    "options_tr": [
+      "Üçüncü günün şafağında",
+      "Yedinci günün akşamında",
+      "İkinci günün öğleninde",
+      "Beşinci günün ilk ışığında"
+    ],
+    "options_en": [
+      "At dawn on the third day",
+      "At dusk on the seventh day",
+      "At noon on the second day",
+      "At first light on the fifth day"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gandalf, 'Beşinci günün ilk ışığında gelişimi bekle; şafakta doğuya bak' diyerek Éomer ve Rohirrim ile zamanında yetişir.",
+    "explanation_en": "Gandalf tells Aragorn, 'Look to my coming at first light on the fifth day. At dawn, look to the east.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q17",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kral Théoden'in yeğeni olan ve savaşmak isteyen cesur Rohan kadını kimdir?",
+    "question_en": "Who is King Théoden's brave niece who longs to fight in battle for Rohan?",
+    "options_tr": [
+      "Éowyn",
+      "Arwen",
+      "Galadriel",
+      "Rosie"
+    ],
+    "options_en": [
+      "Éowyn",
+      "Arwen",
+      "Galadriel",
+      "Rosie"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Miranda Otto'nun canlandırdığı Éowyn, Éomer'in kız kardeşi ve Kral Théoden'in yeğenidir.",
+    "explanation_en": "Éowyn, played by Miranda Otto, is Éomer's sister and King Théoden's niece.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q18",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki beyaz el işareti hangi karanlık liderin ordusunun sembolüdür?",
+    "question_en": "The white hand emblem shown in the image is the mark of which dark leader's army?",
+    "options_tr": [
+      "Sauron",
+      "Saruman",
+      "Angmar'ın Cadı Kralı",
+      "Gothmog"
+    ],
+    "options_en": [
+      "Sauron",
+      "Saruman",
+      "The Witch-king of Angmar",
+      "Gothmog"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ak El (White Hand of Saruman), Isengard'ın Uruk-hai savaşçılarının kalkanlarında ve yüzlerinde taşıdığı işarettir.",
+    "explanation_en": "The White Hand of Saruman is painted on the shields, armor, and faces of Isengard's Uruk-hai warriors.",
+    "imageAsset": "assets/images/questions/movie_010_q18.png",
+    "visualPrompt_en": "A weathered dark iron medieval shield with a stark chalk-white handprint painted across the center, dramatic side lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q19",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yaprak biçimli Elf broşu, Aragorn'un Pippin'in izini sürmesini sağlayan hangi halkın hediyesidir?",
+    "question_en": "The leaf-shaped brooch shown in the image, which helps Aragorn track Pippin, is a gift from which people?",
+    "options_tr": [
+      "Rohan süvarileri",
+      "Cüceler",
+      "Lothlórien Elfleri",
+      "Gondor korucuları"
+    ],
+    "options_en": [
+      "Riders of Rohan",
+      "Dwarves",
+      "Elves of Lothlórien",
+      "Rangers of Gondor"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Pippin, Uruk-hai tarafından kaçırılırken Lothlórien yaprak broşunu yere bırakır ve Aragorn bu izi bulur.",
+    "explanation_en": "Pippin deliberately drops his Lothlórien leaf brooch while captive so Aragorn can find proof that the hobbits are alive.",
+    "imageAsset": "assets/images/questions/movie_010_q19.png",
+    "visualPrompt_en": "An ornate silver and emerald-green enameled leaf-shaped cloak clasp resting on dark mossy ground, fantasy craftsmanship, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q20",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki devasa fil benzeri yaratıklar, filmde Sam'in hayranlıkla izlediği hangi savaş hayvanlarıdır?",
+    "question_en": "What are these colossal elephant-like war beasts that Sam watches in awe in Ithilien?",
+    "options_tr": [
+      "Warglar",
+      "Fellbeastler",
+      "Balroglar",
+      "Oliphauntlar (Mûmakil)"
+    ],
+    "options_en": [
+      "Wargs",
+      "Fellbeasts",
+      "Balrogs",
+      "Oliphaunts (Mûmakil)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Haradrim ordusunun kullandığı dev Mûmakil (Hobbitlerin deyimiyle Oliphaunt), Ithilien'de Sam'i çok etkiler.",
+    "explanation_en": "The towering Mûmakil—called Oliphaunts by Hobbits—march with the Haradrim through Ithilien.",
+    "imageAsset": "assets/images/questions/movie_010_q20.png",
+    "visualPrompt_en": "A gigantic fantasy war elephant with four curved tusks and a wooden battle tower strapped to its back walking through a misty forest clearing, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q21",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hüzünlü Hardanger kemanı (Hardingfele) ezgisi, filmin müziklerinde hangi krallığın temasını temsil eder?",
+    "question_en": "This mournful Hardanger fiddle melody represents the musical theme of which kingdom in the score?",
+    "options_tr": [
+      "Rohan",
+      "Isengard",
+      "Mordor",
+      "Gondor"
+    ],
+    "options_en": [
+      "Rohan",
+      "Isengard",
+      "Mordor",
+      "Gondor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Besteci Howard Shore, Rohan teması için Norveç'e özgü Hardanger kemanını kullanmıştır.",
+    "explanation_en": "Composer Howard Shore featured the Norwegian Hardanger fiddle as the signature instrument for the Rohan theme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio folk strings clip: noble, melancholic solo fiddle melody in a Nordic folk style with gentle orchestral drone."
+  },
+  {
+    "id": "movie_010_q22",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır, ritmik demirci çekici ve metal vuruşu sesi hangi mekândaki savaş hazırlığını çağrıştırır?",
+    "question_en": "This heavy, rhythmic anvil and metallic percussion sound evokes the war preparations of which stronghold?",
+    "options_tr": [
+      "Ayrıkvadi",
+      "Isengard",
+      "Lothlórien",
+      "Shire"
+    ],
+    "options_en": [
+      "Rivendell",
+      "Isengard",
+      "Lothlórien",
+      "The Shire"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Saruman'ın Isengard'daki yeraltı ocaklarında Uruk-hai ordusu için silah dövülürken endüstriyel metalik ritimler duyulur.",
+    "explanation_en": "The industrial metallic clangs represent the underground forges of Isengard crafting weapons for Saruman's Uruk-hai army.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio SFX: relentless rhythmic hammering on iron anvils with deep industrial cavern reverberation."
+  },
+  {
+    "id": "movie_010_q23",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gollum'un Frodo ve Sam'i Kara Kapı yerine Mordor'a sokmak için önerdiği gizli geçit hangisidir?",
+    "question_en": "What secret pass does Gollum suggest to lead Frodo and Sam into Mordor instead of the Black Gate?",
+    "options_tr": [
+      "Caradhras Geçidi",
+      "Moria Kapıları",
+      "Cirith Ungol merdivenleri",
+      "Rohan Boğazı"
+    ],
+    "options_en": [
+      "The Pass of Caradhras",
+      "The Doors of Moria",
+      "The stairs of Cirith Ungol",
+      "The Gap of Rohan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Gollum, Minas Morgul'un yanından yükselen Cirith Ungol merdivenlerinden geçmeyi önerir (gizlice Shelob'a götürmeyi planlayarak).",
+    "explanation_en": "Gollum proposes taking the secret stairs of Cirith Ungol near Minas Morgul, secretly intending to lead them to Shelob.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q24",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Aragorn'un uçurumdan düştükten sonra onu bulup Miğfer Dibi'ne taşıyan, daha önce Théodred'e ait olan atın adı nedir?",
+    "question_en": "What is the name of the horse—formerly belonging to Théodred—that finds Aragorn after his cliff fall and carries him to Helm's Deep?",
+    "options_tr": [
+      "Hasufel",
+      "Gölgeyele",
+      "Snowmane",
+      "Brego"
+    ],
+    "options_en": [
+      "Hasufel",
+      "Shadowfax",
+      "Snowmane",
+      "Brego"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Aragorn'un Edoras ahırlarında sakinleştirip serbest bıraktığı Brego, nehir kıyısında baygın yatan Aragorn'u bulur.",
+    "explanation_en": "Brego, whom Aragorn calmed and set free in Edoras, finds the injured Aragorn by the river and brings him to Helm's Deep.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q25",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Entler Isengard'a saldırdığında Saruman'ın yeraltı ocaklarını yok etmek için ne yaparlar?",
+    "question_en": "When the Ents attack Isengard, how do they destroy Saruman's underground war forges?",
+    "options_tr": [
+      "Barajı yıkıp Isen Nehri'ni serbest bırakırlar",
+      "Orthanc kulesini devirirler",
+      "Barut depolarını ateşe verirler",
+      "Büyük bir deprem büyüsü yaparlar"
+    ],
+    "options_en": [
+      "They break the dam and release the River Isen",
+      "They topple the tower of Orthanc",
+      "They ignite the gunpowder stores",
+      "They cast an earthquake spell"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ağaçsakal'ın 'Nehri serbest bırakın!' emriyle Entler barajı yıkar ve Isengard'ı sular altında bırakır.",
+    "explanation_en": "At Treebeard's command ('Release the river!'), the Ents tear down the dam, flooding Isengard and drowning the forges.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q26",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Faramir'in Frodo ve Sam'i götürdüğü, Anduin Nehri üzerindeki harabe Gondor şehri hangisidir?",
+    "question_en": "What is the name of the ruined Gondorian city on the River Anduin where Faramir takes Frodo and Sam?",
+    "options_tr": [
+      "Pelargir",
+      "Osgiliath",
+      "Dol Amroth",
+      "Cair Andros"
+    ],
+    "options_en": [
+      "Pelargir",
+      "Osgiliath",
+      "Dol Amroth",
+      "Cair Andros"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Osgiliath, Gondor'un eski başkentidir ve filmde Nazgûl saldırısı burada gerçekleşir.",
+    "explanation_en": "Osgiliath is the ruined former capital of Gondor, where Frodo nearly succumbs to a Nazgûl on a fellbeast.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q27",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Gimli ve Legolas'ın Miğfer Dibi Savaşı boyunca yaptıkları öldürülen düşman yarışmasını hangisi kazanır?",
+    "question_en": "Who wins the friendly kill-count contest between Gimli and Legolas during the Battle of Helm's Deep?",
+    "options_tr": [
+      "Legolas",
+      "Berabere biter",
+      "Gimli",
+      "Aragorn"
+    ],
+    "options_en": [
+      "Legolas",
+      "It ends in a tie",
+      "Gimli",
+      "Aragorn"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Savaş sonunda Gimli 43 (veya sinema versiyonunda 42'ye karşı 43) ile Legolas'ı bir farkla geçer.",
+    "explanation_en": "By the end of the battle, Gimli narrowly edges out Legolas in their friendly tally.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q28",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "İki Kule filminin adındaki 'İki Kule', Saruman'ın filmdeki konuşmasına göre hangi iki kuleyi ifade eder?",
+    "question_en": "According to Saruman's speech in the film, which two towers are referred to by the title 'The Two Towers'?",
+    "options_tr": [
+      "Minas Tirith ve Minas Morgul",
+      "Orthanc ve Minas Tirith",
+      "Barad-dûr ve Cirith Ungol",
+      "Orthanc ve Barad-dûr"
+    ],
+    "options_en": [
+      "Minas Tirith and Minas Morgul",
+      "Orthanc and Minas Tirith",
+      "Barad-dûr and Cirith Ungol",
+      "Orthanc and Barad-dûr"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Saruman, 'Isengard'daki Orthanc ile Mordor'daki Barad-dûr'un birleşimine kim karşı koyabilir?' diyerek iki kuleyi tanımlar.",
+    "explanation_en": "Saruman explicitly names them in his speech: 'The union of the Two Towers: Orthanc in Isengard and Barad-dûr in Mordor.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q29",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırık kılıç kabzası değil, yeşil taşlı bu yüzük Aragorn'un taşıdığı hangi kadim yadigârdır?",
+    "question_en": "Which ancient heirloom ring worn by Aragorn, featuring two serpents and a green stone, is shown in the image?",
+    "options_tr": [
+      "Barahir'in Yüzüğü",
+      "Narya",
+      "Nenya",
+      "Vilya"
+    ],
+    "options_en": [
+      "The Ring of Barahir",
+      "Narya",
+      "Nenya",
+      "Vilya"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Gríma Solucandil, Saruman'a Aragorn'un parmağındaki zümrüt gözlü iki yılanlı Barahir'in Yüzüğü'nü tarif eder.",
+    "explanation_en": "Gríma Wormtongue describes the Ring of Barahir—with its twin serpents and emerald eyes—to Saruman, revealing Aragorn's lineage.",
+    "imageAsset": "assets/images/questions/movie_010_q29.png",
+    "visualPrompt_en": "An ancient silver ring shaped like two intertwined serpents with tiny emerald eyes holding a green gemstone in a crown of golden flowers, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q30",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki alevli meşale ve siyah barut küresi, Miğfer Dibi'nin hangi zayıf noktasını patlatmak için kullanılır?",
+    "question_en": "The blazing torch and black powder sphere shown in the image are used to breach which weak point of Helm's Deep?",
+    "options_tr": [
+      "Ana ahşap kapı",
+      "Derin Duvar'daki su tahliye kanalı (menfez)",
+      "Gözetleme kulesi",
+      "İç kale köprüsü"
+    ],
+    "options_en": [
+      "The main wooden gate",
+      "The culvert (drainage grate) in the Deeping Wall",
+      "The watchtower",
+      "The inner keep bridge"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bir Uruk-hai savaşçısı, meşaleyle koşarak Derin Duvar'ın altındaki su tahliye kanalına yerleştirilen Saruman'ın ateşini patlatır.",
+    "explanation_en": "An Uruk-hai berserker sprints with a torch to detonate Saruman's blasting fire placed inside the Deeping Wall's culvert.",
+    "imageAsset": "assets/images/questions/movie_010_q30.png",
+    "visualPrompt_en": "A sparking medieval iron torch beside a heavy black metal sphere of gunpowder resting in a wet stone wall drainage tunnel, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q31",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır, derin ve yankılı ağaç gıcırtısıyla konuşan karakter kimdir?",
+    "question_en": "Which character speaks with this slow, deep, resonant voice accompanied by creaking wood?",
+    "options_tr": [
+      "Gimli",
+      "Saruman",
+      "Ağaçsakal (Treebeard)",
+      "Théoden"
+    ],
+    "options_en": [
+      "Gimli",
+      "Saruman",
+      "Treebeard",
+      "Théoden"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ağaçsakal'ı (Treebeard), filmde Gimli'yi de canlandıran John Rhys-Davies seslendirmiştir.",
+    "explanation_en": "Treebeard is voiced by John Rhys-Davies, who also plays Gimli in the trilogy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio voice & SFX clip: ultra-deep, slow baritone rumble layered with subtle creaking old-growth timber sounds."
+  },
+  {
+    "id": "movie_010_q32",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu tiz ve ürpertici kanatlı çığlık sesi, Osgiliath üzerinde uçan hangi düşmanlara aittir?",
+    "question_en": "This piercing, terrifying shriek belongs to which airborne enemies flying over Osgiliath?",
+    "options_tr": [
+      "Büyük Kartallar",
+      "Warg binicileri",
+      "Crebain kargaları",
+      "Nazgûl ve kanatlı binekleri (Fellbeast)"
+    ],
+    "options_en": [
+      "Great Eagles",
+      "Warg riders",
+      "Crebain crows",
+      "Nazgûl and their Fellbeasts"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzük Tayfları (Nazgûl), İki Kule'de artık atlar yerine kanatlı Fellbeast'lere binerek gökyüzünden saldırır.",
+    "explanation_en": "In The Two Towers, the Nazgûl ride winged Fellbeasts, terrifying defenders with their piercing shrieks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio SFX: high-pitched, metallic supernatural screech with heavy leathery wing flaps."
+  },
+  {
+    "id": "movie_010_q33",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Viggo Mortensen, filmdeki hangi sahnede bir ork miğferine tekme atarken gerçekten iki ayak parmağını kırmıştır?",
+    "question_en": "In which scene did Viggo Mortensen genuinely break two toes while kicking an Orc helmet?",
+    "options_tr": [
+      "Merry ve Pippin'in öldüğünü sanıp çığlık attığı sahnede",
+      "Miğfer Dibi kapısını tuttuğu sahnede",
+      "Edoras'ta Gríma ile tartıştığı sahnede",
+      "Warg saldırısında uçurumdan düşerken"
+    ],
+    "options_en": [
+      "When he believes Merry and Pippin are dead and screams in grief",
+      "While holding the gate at Helm's Deep",
+      "When confronting Gríma in Edoras",
+      "While falling off the cliff during the Warg attack"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Viggo Mortensen'ın acıyla diz çöküp attığı çığlık gerçekti; Peter Jackson bu çekimi filmin final kurgusuna dahil etti.",
+    "explanation_en": "Viggo Mortensen's agonized scream upon falling to his knees was real pain from breaking two toes, and Peter Jackson kept the take in the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q34",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yüzüklerin Efendisi: İki Kule, 75. Akademi Ödülleri'nde (Oscar) hangi iki kategoride ödül kazanmıştır?",
+    "question_en": "Which two Academy Awards did The Lord of the Rings: The Two Towers win at the 75th Oscars?",
+    "options_tr": [
+      "En İyi Film ve En İyi Yönetmen",
+      "En İyi Ses Kurgusu ve En İyi Görsel Efekt",
+      "En İyi Özgün Müzik ve En İyi Kostüm Tasarımı",
+      "En İyi Kurgu ve En İyi Sinematografi"
+    ],
+    "options_en": [
+      "Best Picture and Best Director",
+      "Best Sound Editing and Best Visual Effects",
+      "Best Original Score and Best Costume Design",
+      "Best Film Editing and Best Cinematography"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film 6 dalda Oscar'a aday olmuş; En İyi Ses Kurgusu ve En İyi Görsel Efekt dallarında ödül kazanmıştır.",
+    "explanation_en": "Nominated for six Oscars, the film won Best Sound Editing and Best Visual Effects.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q35",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yönetmen Peter Jackson, Miğfer Dibi Savaşı sırasında kısa bir cameo (konuk) rolde ne yaparken görünür?",
+    "question_en": "What is director Peter Jackson seen doing in his brief cameo during the Battle of Helm's Deep?",
+    "options_tr": [
+      "Savaş borusunu çalarken",
+      "Kral Théoden'e kılıcını verirken",
+      "Surlardan Uruk-hai'lere mızrak fırlatırken",
+      "Okçulara ateş emri verirken"
+    ],
+    "options_en": [
+      "Blowing the war horn",
+      "Handing King Théoden his sword",
+      "Throwing a spear at Uruk-hai from the battlements",
+      "Ordering the archers to fire"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Peter Jackson, Rohan savunmacılarından biri olarak surların üzerinden Uruk-hai'lere mızrak fırlatırken kısa bir an görünür.",
+    "explanation_en": "Peter Jackson makes a brief cameo as a Rohirrim defender hurling a spear down from the battlements of Helm's Deep.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q36",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Kral Théoden'in Edoras'ta iyileştikten sonra eline aldığı kendi kılıcının adı nedir?",
+    "question_en": "What is the name of King Théoden's own sword, which he reclaims after being healed in Edoras?",
+    "options_tr": [
+      "Glamdring",
+      "Andúril",
+      "Orcrist",
+      "Herugrim"
+    ],
+    "options_en": [
+      "Glamdring",
+      "Andúril",
+      "Orcrist",
+      "Herugrim"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kral Théoden'in kılıcı Herugrim, Gríma Solucandil tarafından bir sandığa kilitlenmişti ve iyileşince tekrar krala verildi.",
+    "explanation_en": "Herugrim, King Théoden's sword, had been locked away by Gríma Wormtongue until Gandalf freed the king.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q37",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Filmin kapanış jeneriğinde çalan 'Gollum's Song' parçasını hangi İzlandalı şarkıcı seslendirmiştir?",
+    "question_en": "Which Icelandic singer performed 'Gollum's Song' for the film's end credits?",
+    "options_tr": [
+      "Emilíana Torrini",
+      "Björk",
+      "Enya",
+      "Annie Lennox"
+    ],
+    "options_en": [
+      "Emilíana Torrini",
+      "Björk",
+      "Enya",
+      "Annie Lennox"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Howard Shore'un bestelediği ve Fran Walsh'un sözlerini yazdığı 'Gollum's Song', Emilíana Torrini tarafından seslendirilmiştir.",
+    "explanation_en": "'Gollum's Song', composed by Howard Shore with lyrics by Fran Walsh, was performed by Icelandic singer Emilíana Torrini.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q38",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu küçük çiçek, Kral Théoden'in oğlu Théodred'in mezarında açan ve Rohan dilinde 'Ebedi Hatıra' anlamına gelen hangi çiçektir?",
+    "question_en": "What is the name of this small white flower shown growing on Théodred's burial mound, meaning 'Evermind' in Rohan?",
+    "options_tr": [
+      "Athelas",
+      "Simbelmynë",
+      "Elanor",
+      "Niphredil"
+    ],
+    "options_en": [
+      "Athelas",
+      "Simbelmynë",
+      "Elanor",
+      "Niphredil"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kral Théoden, oğlu Théodred'in mezarında açan beyaz Simbelmynë çiçeklerine bakarak 'Hiçbir baba çocuğunu gömmemeli' der.",
+    "explanation_en": "King Théoden gazes at the white Simbelmynë flowers on his son Théodred's barrow, remarking that no parent should have to bury their child.",
+    "imageAsset": "assets/images/questions/movie_010_q38.png",
+    "visualPrompt_en": "Delicate small white star-shaped flowers with golden centers growing on a grassy green hillside burial mound in soft morning mist, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_010_q39",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Miğfer Dibi'ndeki 10.000 Uruk-hai'nin koro halindeki bu savaş narası gerçekte nasıl kaydedilmiştir?",
+    "question_en": "How was the thunderous battle chant of the 10,000 Uruk-hai at Helm's Deep actually recorded?",
+    "options_tr": [
+      "Yeni Zelanda ordusu askerleriyle",
+      "Sadece sentezleyici ile",
+      "Bir kriket maçındaki 25.000 seyirciyle",
+      "Opera korosuyla"
+    ],
+    "options_en": [
+      "With New Zealand army soldiers",
+      "Purely with synthesizers",
+      "With 25,000 spectators at a cricket match",
+      "With an opera choir"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Peter Jackson, Wellington'daki Westpac Stadyumu'nda oynanan bir kriket maçının devre arasında 25.000 taraftara Kara Lisan'da tezahürat yaptırarak sesi kaydetmiştir.",
+    "explanation_en": "Peter Jackson recorded 25,000 fans chanting in Black Speech during the innings break of a cricket match at Westpac Stadium in Wellington.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free studio SFX: massive stadium crowd stomping and chanting rhythmically in unison, pitched down for monstrous war-army effect."
+  },
+  {
+    "id": "movie_010_q40",
+    "showId": "movie_010",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "fantasy_scifi",
+      "action_adventure"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu coşkulu ve yükselen orkestral tema, filmde hangi büyük kurtuluş anına eşlik eder?",
+    "question_en": "This soaring, triumphant orchestral theme accompanies which pivotal moment of rescue in the film?",
+    "options_tr": [
+      "Frodo'nun Kara Kapı'dan kaçışına",
+      "Merry ve Pippin'in Uruk-hai'lerden kaçışına",
+      "Aragorn'un Edoras'a varışına",
+      "Gandalf ve Rohirrim'in şafakta Miğfer Dibi'ne hücumuna"
+    ],
+    "options_en": [
+      "Frodo's escape from the Black Gate",
+      "Merry and Pippin's escape from the Uruk-hai",
+      "Aragorn's arrival in Edoras",
+      "Gandalf and the Rohirrim charging down the slope at Helm's Deep at dawn"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Beşinci günün şafağında Gandalf, Éomer ve Rohirrim'in güneş ışığı eşliğinde yamaçtan aşağı hücumu, filmin en unutulmaz müzik anlarından biridir.",
+    "explanation_en": "At dawn on the fifth day, Gandalf, Éomer, and the Rohirrim charge down the steep slope into the Uruk-hai ranks to a soaring orchestral climax.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_010_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free studio orchestral clip: triumphant brass fanfare with soaring strings and angelic choir swell evoking a dawn cavalry charge."
+  }
+]

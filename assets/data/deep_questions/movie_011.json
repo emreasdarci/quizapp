@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "movie_011_q01",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İyi, Kötü ve Çirkin (1966) filminin yönetmeni kimdir?",
+    "question_en": "Who directed The Good, the Bad and the Ugly (1966)?",
+    "options_tr": [
+      "Clint Eastwood",
+      "Sam Peckinpah",
+      "John Ford",
+      "Sergio Leone"
+    ],
+    "options_en": [
+      "Clint Eastwood",
+      "Sam Peckinpah",
+      "John Ford",
+      "Sergio Leone"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, Sergio Leone tarafından yönetilmiştir.",
+    "explanation_en": "The film was directed by Sergio Leone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q02",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde 'İyi' (Blondie) karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actor played 'The Good' (Blondie)?",
+    "options_tr": [
+      "Charles Bronson",
+      "Eli Wallach",
+      "Lee Van Cleef",
+      "Clint Eastwood"
+    ],
+    "options_en": [
+      "Charles Bronson",
+      "Eli Wallach",
+      "Lee Van Cleef",
+      "Clint Eastwood"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "'İyi' (Blondie) rolünü Clint Eastwood oynamıştır.",
+    "explanation_en": "Clint Eastwood played Blondie ('The Good').",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q03",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde 'Kötü' (Angel Eyes / Melek Göz) karakterine kim hayat vermiştir?",
+    "question_en": "Who portrayed 'The Bad' (Angel Eyes)?",
+    "options_tr": [
+      "Jack Palance",
+      "Henry Fonda",
+      "Jason Robards",
+      "Lee Van Cleef"
+    ],
+    "options_en": [
+      "Jack Palance",
+      "Henry Fonda",
+      "Jason Robards",
+      "Lee Van Cleef"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Angel Eyes rolünü Lee Van Cleef canlandırmıştır.",
+    "explanation_en": "Lee Van Cleef portrayed Angel Eyes ('The Bad').",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q04",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde 'Çirkin' (Tuco) karakterini canlandıran oyuncu kimdir?",
+    "question_en": "Which actor played 'The Ugly' (Tuco)?",
+    "options_tr": [
+      "Franco Nero",
+      "Tomas Milian",
+      "Eli Wallach",
+      "Gian Maria Volonté"
+    ],
+    "options_en": [
+      "Franco Nero",
+      "Tomas Milian",
+      "Eli Wallach",
+      "Gian Maria Volonté"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tuco karakterini Eli Wallach oynamıştır.",
+    "explanation_en": "Eli Wallach played Tuco ('The Ugly').",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q05",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin dünyaca ünlü müziklerini hangi besteci hazırlamıştır?",
+    "question_en": "Who composed the iconic score for The Good, the Bad and the Ugly?",
+    "options_tr": [
+      "Nino Rota",
+      "Ennio Morricone",
+      "Hans Zimmer",
+      "John Williams"
+    ],
+    "options_en": [
+      "Nino Rota",
+      "Ennio Morricone",
+      "Hans Zimmer",
+      "John Williams"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin efsanevi müzikleri Ennio Morricone'ye aittir.",
+    "explanation_en": "The iconic score was composed by Ennio Morricone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q06",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Üç ana karakterin filmdeki altınları aradığı yıl ve tarihsel arka plan hangisidir?",
+    "question_en": "In what year and historical conflict is the film set?",
+    "options_tr": [
+      "1910, Meksika Devrimi",
+      "1849, Kaliforniya Altına Hücum",
+      "1881, O.K. Corral Çatışması",
+      "1862, Amerikan İç Savaşı"
+    ],
+    "options_en": [
+      "1910, Mexican Revolution",
+      "1849, California Gold Rush",
+      "1881, Gunfight at the O.K. Corral",
+      "1862, American Civil War"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 1862 yılında, Amerikan İç Savaşı atmosferinde geçer.",
+    "explanation_en": "The film is set in 1862 during the American Civil War.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q07",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tuco'nun mezar taşları arasında koştuğu sahnede çalan unutulmaz Ennio Morricone eseri hangisidir?",
+    "question_en": "Which Ennio Morricone piece plays during Tuco's famous run through the cemetery?",
+    "options_tr": [
+      "Once Upon a Time in the West",
+      "Chi Mai",
+      "Gabriel's Oboe",
+      "The Ecstasy of Gold"
+    ],
+    "options_en": [
+      "Once Upon a Time in the West",
+      "Chi Mai",
+      "Gabriel's Oboe",
+      "The Ecstasy of Gold"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Mezarlık koşusu sahnesinde 'The Ecstasy of Gold' eseri çalar.",
+    "explanation_en": "'The Ecstasy of Gold' plays as Tuco runs frantically through the cemetery.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q08",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin büyük kısmı hangi ülkedeki çöllerde çekilmiştir?",
+    "question_en": "In which country's desert regions was most of the film shot?",
+    "options_tr": [
+      "İspanya (Tabernas Çölü ve Burgos)",
+      "ABD (Arizona)",
+      "Fas",
+      "Meksika"
+    ],
+    "options_en": [
+      "Spain (Tabernas Desert and Burgos)",
+      "United States (Arizona)",
+      "Morocco",
+      "Mexico"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Çekimler İspanya'daki Tabernas Çölü ve Burgos'ta gerçekleştirilmiştir.",
+    "explanation_en": "Filming took place in Spain's Tabernas Desert and Burgos.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q09",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mezarlık düellosu sahnesinin çekildiği mezarlığın adı nedir?",
+    "question_en": "What is the name of the cemetery built for the film's climactic three-way standoff?",
+    "options_tr": [
+      "Red Rock Mezarlığı",
+      "Sad Hill Mezarlığı",
+      "Silver Creek Mezarlığı",
+      "Boot Hill Mezarlığı"
+    ],
+    "options_en": [
+      "Red Rock Cemetery",
+      "Sad Hill Cemetery",
+      "Silver Creek Cemetery",
+      "Boot Hill Cemetery"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Üçlü düello İspanya'nın Burgos bölgesindeki Sad Hill Mezarlığı'nda çekilmiştir.",
+    "explanation_en": "The three-way duel was filmed at Sad Hill Cemetery in Burgos, Spain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q10",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tuco'nun küvette karşısına çıkan silahlı rakibini vurduktan sonra söylediği meşhur replik nedir?",
+    "question_en": "What famous line does Tuco say after shooting a rival while taking a bath?",
+    "options_tr": [
+      "İyi, kötü ve çirkin",
+      "Altınlar benimdir",
+      "Ateş etmen gerektiğinde ateş et, konuşma (When you have to shoot, shoot, don't talk)",
+      "Bu kasaba ikimize dar"
+    ],
+    "options_en": [
+      "Good, bad, and ugly",
+      "The gold is mine",
+      "When you have to shoot, shoot, don't talk",
+      "This town ain't big enough"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Tuco, düşmanı uzun konuşurken onu vurur ve 'When you have to shoot, shoot, don't talk' der.",
+    "explanation_en": "Tuco shoots him mid-monologue and says, 'When you have to shoot, shoot, don't talk.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q11",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İyi, Kötü ve Çirkin, sinema tarihinde hangi alt türün zirve örneklerinden biri kabul edilir?",
+    "question_en": "The Good, the Bad and the Ugly is considered a pinnacle of which cinema subgenre?",
+    "options_tr": [
+      "Film Noir",
+      "Jidaigeki",
+      "Yeni Dalga",
+      "Spagetti Western"
+    ],
+    "options_en": [
+      "Film Noir",
+      "Jidaigeki",
+      "French New Wave",
+      "Spaghetti Western"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, İtalyan yapımı 'Spagetti Western' türünün başyapıtı sayılır.",
+    "explanation_en": "The film is a landmark masterpiece of the Spaghetti Western subgenre.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q12",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Üç karakterin finalde mezarlıkta birbirine silah doğrulttuğu sahne ne tür bir açmazdır?",
+    "question_en": "What type of standoff occurs between the three characters in the cemetery finale?",
+    "options_tr": [
+      "Gölge düellosu",
+      "Pusu",
+      "Rus ruleti",
+      "Meksika açmazı (Mexican standoff)"
+    ],
+    "options_en": [
+      "A shadow duel",
+      "An ambush",
+      "Russian roulette",
+      "A Mexican standoff"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Üç tarafın da birbirine nişan aldığı bu sahne sinema tarihinin en ünlü Meksika açmazıdır.",
+    "explanation_en": "The three-way duel is cinema's most famous Mexican standoff.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q13",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Tuco'nun bir silah dükkanına girip farklı tabancaların parçalarını birleştirerek kendi silahını yaptığı sahnenin özelliği nedir?",
+    "question_en": "What is notable about the scene where Tuco enters a gun shop and assembles a revolver from parts?",
+    "options_tr": [
+      "Yönetmen tarafından kesilmiştir",
+      "Tamamen Eli Wallach tarafından doğaçlama oynanmıştır",
+      "Sessiz çekilip sonradan dublaj yapılmıştır",
+      "Tek bir gerçek çekimde 10 dakikalık plandır"
+    ],
+    "options_en": [
+      "It was cut from the theatrical release",
+      "It was completely improvised by Eli Wallach",
+      "It was shot silent and dubbed",
+      "It is a 10-minute single take"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ekşi Şeyler'e göre silahlarla arası çok iyi olan Eli Wallach bu sahnede senaryoya bağlı kalmadan tamamen doğaçlama oynamıştır.",
+    "explanation_en": "Eli Wallach, knowledgeable about firearms, completely improvised the gun shop scene.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q14",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin ilk kaç dakikasında hiç diyalog yoktur?",
+    "question_en": "Roughly how long is the opening of the film completely without dialogue?",
+    "options_tr": [
+      "Hiç diyalogsuz sahne yoktur",
+      "İlk 25 dakika",
+      "İlk 2 dakika",
+      "İlk 10 dakika 30 saniye"
+    ],
+    "options_en": [
+      "There is no dialogue-free opening",
+      "The first 25 minutes",
+      "The first 2 minutes",
+      "The first 10 minutes and 30 seconds"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin ilk 10 dakika 30 saniyesi diyalogsuz olarak ilerler.",
+    "explanation_en": "The first 10 minutes and 30 seconds of the film contain no dialogue.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q15",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Clint Eastwood'un Blondie rolünde giydiği ünlü panço (poncho) hakkında bilinen ilginç detay nedir?",
+    "question_en": "What is a famous production trivia fact about the poncho Clint Eastwood wore as Blondie?",
+    "options_tr": [
+      "Eli Wallach'a hediye edilmiştir",
+      "Oynadığı tüm üçleme filmlerinde hiç yıkanmamış ve temizlenmemiştir",
+      "Aslında kırmızı renkteydi",
+      "Her sahneden sonra yenisi dikilmiştir"
+    ],
+    "options_en": [
+      "It was gifted to Eli Wallach",
+      "He never washed or cleaned it across the films",
+      "It was originally bright red",
+      "A new one was sewn after every scene"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Eastwood karakteri oynadığı filmler boyunca bu pançoyu hiç yıkamamış ve temizletmemiştir.",
+    "explanation_en": "Eastwood never washed or cleaned the poncho throughout the trilogy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q16",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sergio Leone ile Eli Wallach sette hangi ortak dili konuşarak anlaşabilmiştir?",
+    "question_en": "What common language did Sergio Leone and Eli Wallach speak to communicate on set?",
+    "options_tr": [
+      "Fransızca",
+      "Almanca",
+      "Portekizce",
+      "İspanyolca"
+    ],
+    "options_en": [
+      "French",
+      "German",
+      "Portuguese",
+      "Spanish"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İtalyanca bilmeyen Wallach ve İngilizcesi sınırlı Leone Fransızca anlaşmıştır.",
+    "explanation_en": "Leone and Wallach communicated in French on set.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q17",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sergio Leone 'Çirkin' (Tuco) rolü için en başta hangi İtalyan oyuncuyu düşünmüştü?",
+    "question_en": "Which Italian actor did Sergio Leone initially consider for 'The Ugly' (Tuco)?",
+    "options_tr": [
+      "Franco Nero",
+      "Gian Maria Volonté",
+      "Marcello Mastroianni",
+      "Giuliano Gemma"
+    ],
+    "options_en": [
+      "Franco Nero",
+      "Gian Maria Volonté",
+      "Marcello Mastroianni",
+      "Giuliano Gemma"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Leone ilk başta önceki filmlerinde de oynayan Gian Maria Volonté'yi düşünmüştü.",
+    "explanation_en": "Leone initially considered Gian Maria Volonté for the role.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q18",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mezarlıktaki The Ecstasy of Gold sahnesinde Eli Wallach'ın yanından koşan köpekle ilgili gerçek nedir?",
+    "question_en": "What happened with the dog seen running during Tuco's Ecstasy of Gold cemetery scene?",
+    "options_tr": [
+      "Wallach'ın kendi köpeğiydi",
+      "Sahnede hiç köpek yoktur",
+      "Eli Wallach'tan habersiz sahneye salınmıştır",
+      "Sahneye sonradan montajlanmıştır"
+    ],
+    "options_en": [
+      "It was Wallach's own dog",
+      "There is no dog in the scene",
+      "It was released onto the set without Eli Wallach's knowledge",
+      "It was edited in later"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Köpek Eli Wallach'tan habersiz salınmış, oyuncunun şaşkın tepkisi çekimde kalmıştır.",
+    "explanation_en": "The dog was released without Wallach's knowledge, making his reaction genuine.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q19",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Köprüyü havaya uçurma sahnesinde yaşanan büyük aksilik neydi?",
+    "question_en": "What major mishap occurred during the filming of the bridge explosion scene?",
+    "options_tr": [
+      "Patlayıcılar hiç ateşlenmedi",
+      "Oyuncular yanlış köprüye gitti",
+      "Köprü yarı yarıya yıkıldı",
+      "Yanlış telsiz sinyaliyle köprü kameralar kayıtta değilken patlatıldı"
+    ],
+    "options_en": [
+      "The explosives failed to detonate",
+      "The actors went to the wrong bridge",
+      "Only half the bridge collapsed",
+      "A miscommunicated radio signal blew up the bridge before cameras were rolling"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Telsiz kanalındaki karışıklık nedeniyle yüzbaşı kameralar kapalıyken köprüyü patlatmış, ardından askerler köprüyü tekrar inşa etmiştir.",
+    "explanation_en": "A radio mix-up caused the bridge to be blown up without cameras rolling, so soldiers had to rebuild it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q20",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Köprü patlatma kazasından sonra Sergio Leone'nin kovduğu ekip amiri nasıl işe geri dönmüştür?",
+    "question_en": "How did the crew chief fired by Leone after the premature bridge explosion get his job back?",
+    "options_tr": [
+      "Eli Wallach kefil oldu",
+      "Kendi imkanlarıyla yeni köprü kurdu",
+      "Askeri yüzbaşı köprüyü yeniden yapma şartı olarak onun geri alınmasını istedi",
+      "Ennio Morricone araya girdi"
+    ],
+    "options_en": [
+      "Eli Wallach vouched for him",
+      "He built a new bridge himself",
+      "The army captain agreed to rebuild the bridge on the condition that the man be rehired",
+      "Ennio Morricone intervened"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yüzbaşı köprüyü tekrar inşa etmeyi kabul etmiş ancak kovulan adamın geri alınmasını şart koşmuştur.",
+    "explanation_en": "The captain offered to rebuild the bridge on the condition that Leone rehire the fired crew chief.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q21",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Eli Wallach sette altın çantalarını kolay açmak için kullanılan bir şişedeki hangi maddeyi yanlışlıkla içip zehirlenmiştir?",
+    "question_en": "What dangerous substance did Eli Wallach accidentally drink on set?",
+    "options_tr": [
+      "Boya tineri",
+      "Kloroform",
+      "Asit (altın çantalarını açmak için kullanılan)",
+      "Gazyağı"
+    ],
+    "options_en": [
+      "Paint thinner",
+      "Chloroform",
+      "Acid (used to corrode the gold bags)",
+      "Kerosene"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Wallach farkında olmadan çantaları zayıflatmak için kullanılan asit şişesinden içip zehirlenmiştir.",
+    "explanation_en": "Wallach accidentally drank from a bottle of acid used to open the gold bags.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q22",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mezarlıkta Tuco'nun yanlış mezardan çıkardığı gerçek iskelet kime aitti?",
+    "question_en": "To whom did the real skeleton belong that Tuco uncovers from the wrong grave?",
+    "options_tr": [
+      "Sergio Leone'nin bir akrabasına",
+      "Öldükten sonra bir filmde rol almak isteyen İspanyol bir aktrise",
+      "Bölgedeki eski bir askere",
+      "Plastik bir makete"
+    ],
+    "options_en": [
+      "A relative of Sergio Leone",
+      "A Spanish actress who willed to appear in a film after her death",
+      "An old local soldier",
+      "It was a plastic prop"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ekşi Şeyler'e göre iskelet, vasiyetinde öldükten sonra bir filmde oynamak isteyen İspanyol bir aktrise aitti.",
+    "explanation_en": "The skeleton belonged to a Spanish actress who willed to appear in a movie after her death.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q23",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tuco'nun rahip kardeşine söylediği ironik söz nedir?",
+    "question_en": "What ironic remark does Tuco make to his priest brother?",
+    "options_tr": [
+      "Ailemiz bizi hiç anlamadı",
+      "Silahlar duadan hızlıdır",
+      "Altınlar her günahı örter",
+      "Geldiğimiz yerde fakirlikten ölmek istemeyen ya rahip olur ya da haydut"
+    ],
+    "options_en": [
+      "Our family never understood us",
+      "Guns are faster than prayers",
+      "Gold covers every sin",
+      "Where we come from, if one didn't want to die of poverty, one became a priest or a bandit"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Eli Wallach'ın başka bir Leone filminde haydut oynadığı düşünüldüğünde bu replik ekstra ironi taşır.",
+    "explanation_en": "He says, 'Where we come from, if one did not want to die of poverty, one became a priest or a bandit!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q24",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Blondie karakterinin filmde kullandığı temel tabanca modeli hangisidir?",
+    "question_en": "Which revolver model does Blondie primarily use in the film?",
+    "options_tr": [
+      "Mauser C96",
+      "Colt 1851 Navy",
+      "Walther PPK",
+      "Smith & Wesson Model 29"
+    ],
+    "options_en": [
+      "Mauser C96",
+      "Colt 1851 Navy",
+      "Walther PPK",
+      "Smith & Wesson Model 29"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Blondie filmde Colt 1851 Navy tabanca ve tüfek kullanır.",
+    "explanation_en": "Blondie uses a Colt 1851 Navy revolver.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q25",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Clint Eastwood ve Eli Wallach'ı aynı kareye sığdırmakta yönetmenin zorlanmasının nedeni neydi?",
+    "question_en": "Why did the director struggle to frame Clint Eastwood and Eli Wallach in the same shot?",
+    "options_tr": [
+      "İki oyuncu arasındaki belirgin boy farkı",
+      "Lenslerin bozuk olması",
+      "Wallach'ın kameradan korkması",
+      "Eastwood'un atından inmemesi"
+    ],
+    "options_en": [
+      "The significant height difference between the two actors",
+      "Broken lenses",
+      "Wallach's fear of cameras",
+      "Eastwood refusing to dismount"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Eastwood ve Wallach arasındaki büyük boy farkı aynı karede kadrajlamayı zorlaştırmıştır.",
+    "explanation_en": "The stark height difference between Eastwood and Wallach made framing them together difficult.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q26",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Üç karakterin peşinde olduğu 200.000 dolarlık altın hazinesi 1862 yılında kime aitti?",
+    "question_en": "To whom did the $200,000 in gold belong in the story?",
+    "options_tr": [
+      "Konfederasyon Ordusu'na (Bill Carson'ın sakladığı)",
+      "New York Merkez Bankası'na",
+      "Meksika İmparatorluğu'na",
+      "İngiliz Kraliyet Hazinesi'ne"
+    ],
+    "options_en": [
+      "The Confederate Army (hidden by Bill Carson)",
+      "The New York Central Bank",
+      "The Mexican Empire",
+      "The British Crown"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Altınlar Konfederasyon Ordusu'na aittir ve Bill Carson tarafından bir mezara gömülmüştür.",
+    "explanation_en": "The gold belongs to the Confederate Army, buried by Bill Carson.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q27",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tuco ve Blondie'nin aradığı mezardaki sahte/bilinmeyen isim hangisidir (altınların gömülü olduğu mezarın yanındaki)?",
+    "question_en": "What name is on the grave next to 'Unknown' where the gold is buried?",
+    "options_tr": [
+      "Wyatt Earp",
+      "Jesse James",
+      "Bill Carson",
+      "Arch Stanton"
+    ],
+    "options_en": [
+      "Wyatt Earp",
+      "Jesse James",
+      "Bill Carson",
+      "Arch Stanton"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tuco 'Arch Stanton' mezarını bilirken, Blondie paranın 'Unknown' (Bilinmeyen) yazılı yan mezarda olduğunu bilmektedir.",
+    "explanation_en": "Tuco knows the name 'Arch Stanton,' while the gold is actually in the grave marked 'Unknown' beside it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q28",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "İyi, Kötü ve Çirkin, Sergio Leone'nin hangi ünlü üçlemesinin üçüncü ve son filmidir?",
+    "question_en": "The Good, the Bad and the Ugly is the third and final film in which Sergio Leone trilogy?",
+    "options_tr": [
+      "Özgürlük Üçlemesi",
+      "Dolar Üçlemesi (Dollars Trilogy / Man with No Name)",
+      "Kıyamet Üçlemesi",
+      "Amerika Üçlemesi"
+    ],
+    "options_en": [
+      "The Freedom Trilogy",
+      "The Dollars Trilogy (Man with No Name)",
+      "The Apocalypse Trilogy",
+      "The America Trilogy"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bir Avuç Dolar ve Birkaç Dolar İçin filmlerinin ardından Dolar Üçlemesi'nin son filmidir.",
+    "explanation_en": "It is the third installment in the Dollars Trilogy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q29",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Blondie'nin Tuco'yu asılmaktan kurtarıp ödül parasını bölüştükleri dolandırıcılık yöntemi nasıldır?",
+    "question_en": "How do Blondie and Tuco run their bounty scam early in the film?",
+    "options_tr": [
+      "Tuco kendi kendini ihbar eder",
+      "Şerife rüşvet verirler",
+      "Blondie Tuco'yu teslim edip ödülü alır, asılırken ipi tüfekle vurup onu kurtarır",
+      "Sahte altın basarlar"
+    ],
+    "options_en": [
+      "Tuco turns himself in",
+      "They bribe the sheriff",
+      "Blondie turns Tuco in for the reward, then shoots the noose to rescue him",
+      "They print counterfeit gold"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Blondie ödülü aldıktan sonra uzaktan tüfekle ipi vurarak Tuco'yu kurtarır.",
+    "explanation_en": "Blondie collects the bounty and shoots the hangman's rope from afar to free Tuco.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q30",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ekşi Şeyler'e göre filmdeki silahların bazılarında görülen tarihsel anakronizm (hata) nedir?",
+    "question_en": "What historical anachronism regarding firearms is noted in Ekşi Şeyler?",
+    "options_tr": [
+      "Barutsuz mermi atılması",
+      "Lazer nişangahların görünmesi",
+      "Otomatik tüfek kullanılması",
+      "1862'de geçmesine rağmen İç Savaş sonrasına ait kartuşlu tabancaların kullanılması"
+    ],
+    "options_en": [
+      "Smokeless powder used",
+      "Visible laser sights",
+      "Automatic rifles used",
+      "Using post-Civil War cartridge revolvers despite being set in 1862"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 1862'de geçse de karakterlerin kullandığı bazı kartuşlu tabancalar İç Savaş'tan sonra üretilmiştir.",
+    "explanation_en": "Though set in 1862, some cartridge conversions used in the film were developed after the Civil War.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q31",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tuco ve Angel Eyes arasındaki acımasız sorgu sahnesinde Angel Eyes mahkumları konuşturmak için hangi yöntemi kullanır?",
+    "question_en": "During the POW camp scene, how does Angel Eyes cover up the torture of Tuco?",
+    "options_tr": [
+      "Fırtınalı bir geceyi bekleyerek",
+      "Tuco'yu uzak bir kulübeye götürerek",
+      "Kamptaki esir müzisyenlere yüksek sesle şarkı çaldırarak",
+      "Top atışları sırasında sorgulayarak"
+    ],
+    "options_en": [
+      "Waiting for a thunderstorm",
+      "Taking Tuco to a remote cabin",
+      "Ordering the camp's prisoner orchestra to play loudly",
+      "Interrogating during cannon fire"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Angel Eyes, esir müzisyenlere çığlıkları bastırmak için müzik çaldırır.",
+    "explanation_en": "Angel Eyes has the prisoner band play loudly to drown out Tuco's screams.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q32",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ekşi Şeyler'e göre Mart 2010 altın fiyatlarıyla hesaplandığında filmdeki 200 bin dolarlık altının değeri yaklaşık ne kadardır?",
+    "question_en": "According to Ekşi Şeyler's 2010 calculation, roughly how much would the film's $200,000 in gold be worth?",
+    "options_tr": [
+      "Yaklaşık 1 milyon dolar",
+      "Yaklaşık 11 milyon dolar ($10.975.715)",
+      "Yaklaşık 100 milyon dolar",
+      "Yaklaşık 500 bin dolar"
+    ],
+    "options_en": [
+      "About $1 million",
+      "Nearly $11 million ($10,975,715)",
+      "About $100 million",
+      "About $500,000"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1862 yılındaki ons altın kuru üzerinden hesaplandığında yaklaşık 10,97 milyon dolara denk gelmektedir.",
+    "explanation_en": "Calculated from 1862 gold prices, it was estimated at nearly $10.98 million in 2010.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q33",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Blondie'nin finalde Tuco'yu bir mezar taşının üzerinde boynunda iple bırakıp uzaklaşmasının ardından yaptığı son jest nedir?",
+    "question_en": "At the very end after leaving Tuco balanced on a grave cross, what final act does Blondie do?",
+    "options_tr": [
+      "Tuco'nun payını bırakıp uzaktan ipi vurarak onu kurtarır",
+      "Atını Tuco'ya bırakır",
+      "Mezarlığa geri dönüp onu kucaklar",
+      "Tuco'nun şapkasını geri verir"
+    ],
+    "options_en": [
+      "He leaves Tuco's half of the gold and shoots the rope from afar to free him",
+      "He leaves his horse for Tuco",
+      "He rides back to untie him by hand",
+      "He returns Tuco's hat"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Blondie altının yarısını bırakır ve uzaklaştıktan sonra ipi vurarak Tuco'yu serbest bırakır.",
+    "explanation_en": "Blondie leaves half the gold and shoots the rope from a distance to free Tuco.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q34",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Lee Van Cleef'in Angel Eyes karakteri önceki Dolar Üçlemesi filmi 'For a Few Dollars More'da canlandırdığı karakterle nasıl bir tezat oluşturur?",
+    "question_en": "How does Lee Van Cleef's Angel Eyes contrast with his role in For a Few Dollars More?",
+    "options_tr": [
+      "Önceki filmde onurlu bir ödül avcısıyken burada soğukkanlı bir kötü adamı oynar",
+      "Burada şerif yardımcısıdır",
+      "Burada hiç konuşmaz",
+      "İki filmde de aynı karakterdir"
+    ],
+    "options_en": [
+      "He played an honorable bounty hunter in the prior film, whereas here he is a ruthless villain",
+      "Here he is a deputy sheriff",
+      "Here he has no lines",
+      "He plays the exact same character"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Van Cleef önceki filmde Albay Mortimer iken burada acımasız Angel Eyes'ı canlandırır.",
+    "explanation_en": "While he was the honorable Col. Mortimer in the previous film, here he plays the ruthless Angel Eyes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q35",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Sad Hill Mezarlığı 2010'larda hangi belgesele konu olacak şekilde hayranlar tarafından restore edilmiştir?",
+    "question_en": "What happened to the Sad Hill Cemetery filming site decades later?",
+    "options_tr": [
+      "Gönüllü hayranlar tarafından restore edildi (Sad Hill Unearthed belgeseli)",
+      "Yeni bir stüdyo kompleksi oldu",
+      "Tamamen otoparka dönüştürüldü",
+      "Baraj suları altında kaldı"
+    ],
+    "options_en": [
+      "It was restored by volunteers and fans",
+      "It became a studio backlot",
+      "It was turned into a parking lot",
+      "It was flooded by a dam"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İspanya Burgos'taki Sad Hill Mezarlığı yıllar sonra gönüllüler tarafından yeniden gün yüzüne çıkarılmıştır.",
+    "explanation_en": "Sad Hill Cemetery in Burgos was lovingly restored by fans and volunteers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q36",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Blondie ve Tuco'nun yaralı olarak sığındığı manastırın başrahibi kimdir?",
+    "question_en": "Who is the friar in charge of the mission where Blondie recovers?",
+    "options_tr": [
+      "Angel Eyes'ın amcası",
+      "Bill Carson'ın babası",
+      "Tuco'nun kardeşi Peder Pablo Ramirez",
+      "Eski bir Konfederasyon generali"
+    ],
+    "options_en": [
+      "Angel Eyes' uncle",
+      "Bill Carson's father",
+      "Tuco's brother, Father Pablo Ramirez",
+      "A former Confederate general"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Manastırdaki rahip, Tuco'nun uzun süredir görmediği kardeşi Pablo Ramirez'dir.",
+    "explanation_en": "The friar is Tuco's estranged brother, Father Pablo Ramirez.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q37",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Blondie mezarlık düellosundan önce taşın altına altınların yerini yazdığını söylese de aslında taşın altı nasıldır?",
+    "question_en": "Before the final three-way duel, Blondie claims he wrote the grave's name under a stone, which turns out to be:",
+    "options_tr": [
+      "Boş (üzerinde hiçbir şey yazmıyordur)",
+      "Harita çizilidir",
+      "Yanlış bir isimle doludur",
+      "Kanla lekelenmiştir"
+    ],
+    "options_en": [
+      "Blank (nothing is written under it)",
+      "Drawn with a map",
+      "Full of a decoy name",
+      "Stained with blood"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Blondie taşının altında aslında hiçbir şey yazmamıştır; bu sadece Angel Eyes'ın dikkatini dağıtma ve kendi planıdır.",
+    "explanation_en": "The stone actually has nothing written underneath it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q38",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tuco'nun final düellosunda silahının ateş almamasının sebebi nedir?",
+    "question_en": "Why does Tuco's gun fail to fire during the final cemetery standoff?",
+    "options_tr": [
+      "Tuco mermi koymayı unutmuştur",
+      "Blondie önceki gece Tuco'nun mermilerini gizlice boşaltmıştır",
+      "Silahı çamura düşmüştür",
+      "Barutu ıslanmıştır"
+    ],
+    "options_en": [
+      "Tuco forgot to load it",
+      "Blondie secretly unloaded Tuco's gun the night before",
+      "The gun fell in the mud",
+      "The gunpowder got wet"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Blondie bir gece önce Tuco uyurken onun tabancasındaki mermileri çıkarmıştır.",
+    "explanation_en": "Blondie secretly unloaded Tuco's revolver the night before.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q39",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Konfederasyon ve Birlik askerlerinin anlamsızca çarpıştığı köprü hangi nehrin üzerindedir (filmde)?",
+    "question_en": "Over which river is the contested bridge located in the film's plot?",
+    "options_tr": [
+      "Mississippi",
+      "Langstone Köprüsü (Branston Nehri)",
+      "Rio Grande",
+      "Potomac"
+    ],
+    "options_en": [
+      "Mississippi",
+      "Langstone Bridge",
+      "Rio Grande",
+      "Potomac"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Askerlerin uğruna öldüğü stratejik köprü Langstone Köprüsü'dür.",
+    "explanation_en": "The bitterly contested bridge is Langstone Bridge.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q40",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Blondie, Tuco'yu çölde susuz bırakarak yürütmeden önce neden ona şemsiye verir?",
+    "question_en": "Why does Blondie give Tuco water only sparingly or march him through the desert?",
+    "options_tr": [
+      "Altınları tek başına aramak için",
+      "İntikam almak için: Tuco onu daha önce çölde susuz yürütmüştür",
+      "Onu ordudan kaçırmak için",
+      "Bir bahsi kazandığı için"
+    ],
+    "options_en": [
+      "To search for gold alone",
+      "For revenge, as Tuco had previously marched Blondie through the desert without water",
+      "To help him desert the army",
+      "Because he won a bet"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Tuco, Blondie'yi çölde neredeyse öldürene kadar yürütüp Bill Carson'ı bulunca işler tersine döner.",
+    "explanation_en": "It echoes Tuco's earlier cruel desert march of Blondie.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q41",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ennio Morricone'nin filmin ana temasında kullandığı ve doğadaki hayvan sesini taklit eden enstrümantal motif neyi simgeler?",
+    "question_en": "What animal's howl is imitated by the iconic vocal/instrumental motif in Morricone's main theme?",
+    "options_tr": [
+      "Çakal (coyote) uluması",
+      "Kurt uluması",
+      "Çıngıraklı yılan sesi",
+      "Kartal çığlığı"
+    ],
+    "options_en": [
+      "A coyote's howl",
+      "A wolf's howl",
+      "A rattlesnake's rattle",
+      "An eagle's cry"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ana temadaki ünlü iki notalı motif çakal ulumasını andırır.",
+    "explanation_en": "The famous two-note motif in the main theme imitates a coyote's howl.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q42",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "İyi, Kötü ve Çirkin'in 2003 yılında eklenen yeni sahnelerle uzatılmış versiyonunda Clint Eastwood ve Eli Wallach'a seslendirmede kim destek vermiştir?",
+    "question_en": "For the 2003 extended restoration of deleted scenes, who dubbed the aging Lee Van Cleef's lines since he had passed away?",
+    "options_tr": [
+      "Simon Prescott",
+      "Morgan Freeman",
+      "Al Pacino",
+      "Robert De Niro"
+    ],
+    "options_en": [
+      "Simon Prescott",
+      "Morgan Freeman",
+      "Al Pacino",
+      "Robert De Niro"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lee Van Cleef 1989'da vefat ettiği için eklenen sahnelerde seslendirmeyi Simon Prescott yapmıştır.",
+    "explanation_en": "Because Lee Van Cleef had died, Simon Prescott dubbed his lines for the 2003 extended version.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q43",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Angel Eyes'ın filmdeki resmi rütbesi (Birlik esir kampında kendine verdiği unvan) nedir?",
+    "question_en": "What rank does Angel Eyes hold as a corrupt Union officer at the Betterville POW camp?",
+    "options_tr": [
+      "Çavuş (Sergeant)",
+      "General",
+      "Yarbay",
+      "Binbaşı"
+    ],
+    "options_en": [
+      "Sergeant",
+      "General",
+      "Lieutenant Colonel",
+      "Major"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Angel Eyes kampta Onbaşı/Çavuş (Sergeant) rütbesiyle esirleri soymaktadır.",
+    "explanation_en": "Angel Eyes operates as a corrupt Union Sergeant at the camp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q44",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tuco'nun üç kardeşi arasında kimler vardır? (Kendisi hariç bir kardeşi daha rahip olmadan önce...)",
+    "question_en": "When Tuco confronts his priest brother, why does he accuse him?",
+    "options_tr": [
+      "Ailelerine bakmak için haydut olduğunu, kardeşinin ise kolay yolu seçip rahip olduğunu söyler",
+      "Kardeşini askere yazdırdığı için suçlar",
+      "Mirastan pay vermediği için kızar",
+      "Kardeşinin altınları çaldığını iddia eder"
+    ],
+    "options_en": [
+      "He claims he became a bandit to feed their family while his brother took the easy way as a priest",
+      "He blames him for enlisting him",
+      "He is angry over an inheritance",
+      "He accuses his brother of stealing gold"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tuco ebeveynleri öldüğünde kardeşinin yanında olmadığını söyleyerek sitem eder.",
+    "explanation_en": "Tuco bitterly accuses his brother of abandoning their parents while Tuco became a bandit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q45",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin İtalyanca özgün adı nedir?",
+    "question_en": "What is the original Italian title of The Good, the Bad and the Ugly?",
+    "options_tr": [
+      "C'era una volta il West",
+      "Il buono, il brutto, il cattivo",
+      "La vita è bella",
+      "Per un pugno di dollari"
+    ],
+    "options_en": [
+      "C'era una volta il West",
+      "Il buono, il brutto, il cattivo",
+      "La vita è bella",
+      "Per un pugno di dollari"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin İtalyanca özgün adı 'Il buono, il brutto, il cattivo'dur.",
+    "explanation_en": "Its original Italian title is 'Il buono, il brutto, il cattivo'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q46",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tuco 'İyi, Kötü, Çirkin' sıralamasının İtalyanca aslında 'Çirkin' ile 'Kötü'nün yerinin farklı olmasının sebebi nedir?",
+    "question_en": "How does the order of adjectives in the original Italian title differ from the English title?",
+    "options_tr": [
+      "İtalyancada 'Kötü, İyi, Çirkin' şeklindedir",
+      "Hiçbir fark yoktur",
+      "İtalyancada sadece 'Üç Silahşör' yazar",
+      "İtalyancada 'İyi, Çirkin, Kötü' (Il buono, il brutto, il cattivo) şeklindedir"
+    ],
+    "options_en": [
+      "In Italian it is 'The Bad, the Good, the Ugly'",
+      "There is no difference",
+      "In Italian it just says 'Three Outlaws'",
+      "In Italian it translates to 'The Good, the Ugly, the Bad'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İtalyancadaki 'brutto' (çirkin) ortada, 'cattivo' (kötü) sondadır.",
+    "explanation_en": "In Italian, 'il brutto' (the ugly) comes second and 'il cattivo' (the bad) comes third.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q47",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Blondie'nin Angel Eyes'ın adamı Wallace'ı otelde vurduğu sahnede kapıyı çaldıran sesin ardından Blondie ne der?",
+    "question_en": "What dry remark does Blondie make after shooting one of Angel Eyes' men in the hotel?",
+    "options_tr": [
+      "Üzgünüm Shorty (veya 'Her kapıdan giren senin gibi değil')",
+      "Altınlar masada",
+      "İki kişilik oda ayırtmıştım",
+      "Sessiz ol"
+    ],
+    "options_en": [
+      "Sorry, Shorty (or remarking on the ambush)",
+      "Gold is on the table",
+      "I booked a double room",
+      "Be quiet"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tuco'yu öldürmeye gelen adamları tek tek temizleyen Blondie sakin tavrıyla dikkat çeker.",
+    "explanation_en": "Blondie calmly dispatches Angel Eyes' henchmen at the hotel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q48",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmdeki 'Cimitero di Sad Hill' (Sad Hill Mezarlığı) kaç binden fazla sahte mezar taşından oluşuyordu?",
+    "question_en": "Roughly how many mock graves were built at Sad Hill Cemetery for the film?",
+    "options_tr": [
+      "Yaklaşık 50",
+      "100.000",
+      "5.000'den fazla",
+      "Yaklaşık 200"
+    ],
+    "options_en": [
+      "About 50",
+      "100,000",
+      "More than 5,000",
+      "About 200"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İspanyol askerlerin yardımıyla 5.000'den fazla mezarlık alanı inşa edilmiştir.",
+    "explanation_en": "Over 5,000 mock graves were constructed for the scene.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q49",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tuco'nun banyoda vurduğu tek kollu adamın adı nedir?",
+    "question_en": "What is the name of the one-armed bounty hunter Tuco shoots in the bathtub?",
+    "options_tr": [
+      "Wallace (veya Elam)",
+      "Jackson",
+      "Bill Carson",
+      "Stevens"
+    ],
+    "options_en": [
+      "Wallace",
+      "Jackson",
+      "Bill Carson",
+      "Stevens"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Banyo sahnesinde Tuco'yu öldürmeye gelen ve intikam yemini eden tek kollu adam Wallace'tır.",
+    "explanation_en": "The one-armed man who corners Tuco in the bath is Wallace.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_011_q50",
+    "showId": "movie_011",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Blondie ölüm döşeğindeki asker Bill Carson'a ne vererek onun son sözünü (mezarın adını) öğrenir?",
+    "question_en": "What does Blondie give to dying soldier Bill Carson just before learning the name on the grave?",
+    "options_tr": [
+      "Bir puro (sigara) ve su",
+      "Bir İncil",
+      "Bir şişe viski",
+      "Bir altın sikke"
+    ],
+    "options_en": [
+      "A cigar (and water)",
+      "A Bible",
+      "A bottle of whiskey",
+      "A gold coin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Blondie son nefesinde Bill Carson'a puro verir ve 'Unknown' bilgisini alır.",
+    "explanation_en": "Blondie gives the dying Bill Carson his cigar and learns the name 'Unknown'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

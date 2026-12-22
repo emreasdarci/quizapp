@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "movie_001_q01",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Esaretin Bedeli'nde haksız yere ömür boyu hapse mahkûm edilen bankacı karakterin adı nedir?",
+    "question_en": "What is the name of the wrongly convicted banker in The Shawshank Redemption?",
+    "options_tr": [
+      "Andy Dufresne",
+      "Ellis Boyd Redding",
+      "Tommy Williams",
+      "Brooks Hatlen"
+    ],
+    "options_en": [
+      "Andy Dufresne",
+      "Ellis Boyd Redding",
+      "Tommy Williams",
+      "Brooks Hatlen"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tim Robbins'in canlandırdığı Andy Dufresne, eşini ve sevgilisini öldürmekle suçlanarak Shawshank'e gönderilir.",
+    "explanation_en": "Played by Tim Robbins, banker Andy Dufresne is wrongly sentenced to life at Shawshank State Penitentiary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q02",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film boyunca hikâyeyi anlatan ve hapishanede 'her şeyi bulabilen adam' olarak tanınan karakter kimdir?",
+    "question_en": "Who narrates the film and is known inside Shawshank as 'the guy who can get things'?",
+    "options_tr": [
+      "Heywood",
+      "Red (Ellis Boyd Redding)",
+      "Floyd",
+      "Skeet"
+    ],
+    "options_en": [
+      "Heywood",
+      "Red (Ellis Boyd Redding)",
+      "Floyd",
+      "Skeet"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Morgan Freeman'ın canlandırdığı Red, Andy'nin en yakın dostu ve filmin anlatıcısıdır.",
+    "explanation_en": "Played by Morgan Freeman, Red is Andy's closest friend and the film's narrator.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q03",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Film, hangi ünlü yazarın novellasından sinemaya uyarlanmıştır?",
+    "question_en": "The film is adapted from a novella by which famous author?",
+    "options_tr": [
+      "Dennis Lehane",
+      "John Grisham",
+      "Stephen King",
+      "Cormac McCarthy"
+    ],
+    "options_en": [
+      "Dennis Lehane",
+      "John Grisham",
+      "Stephen King",
+      "Cormac McCarthy"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film, Stephen King'in 1982 tarihli 'Rita Hayworth and Shawshank Redemption' novellasından uyarlanmıştır.",
+    "explanation_en": "The movie adapts Stephen King's 1982 novella 'Rita Hayworth and Shawshank Redemption.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q04",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Andy Dufresne, kaçış tünelini kazmak için Red'den ilk olarak hangi küçük aleti ister?",
+    "question_en": "What small tool does Andy Dufresne first ask Red to smuggle in, which he uses to dig his tunnel?",
+    "options_tr": [
+      "Bir kürek",
+      "Bir tornavida",
+      "Bir demir testeresi",
+      "Küçük bir kaya çekici (rock hammer)"
+    ],
+    "options_en": [
+      "A shovel",
+      "A screwdriver",
+      "A hacksaw",
+      "A small rock hammer"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Red çekici gördüğünde bununla duvar kazmanın 600 yıl süreceğini düşünür, ama Andy 19 yılda başarır.",
+    "explanation_en": "Red jokes it would take 600 years to tunnel with the tiny rock hammer — Andy does it in under 20.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q05",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Andy, hücresinin duvarındaki kaçış deliğini yıllarca neyin arkasına gizlemiştir?",
+    "question_en": "Behind what does Andy conceal the escape tunnel hole in his cell wall for years?",
+    "options_tr": [
+      "Ünlü aktris posterlerinin",
+      "Bir kitaplığın",
+      "Bir yatak başlığının",
+      "Bir tablonun"
+    ],
+    "options_en": [
+      "Movie actress posters",
+      "A bookshelf",
+      "A headboard",
+      "A painting"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sırasıyla Rita Hayworth, Marilyn Monroe ve Raquel Welch posterleri tünelin girişini gizler.",
+    "explanation_en": "Posters of Rita Hayworth, Marilyn Monroe, and Raquel Welch successively hide the tunnel opening.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q06",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Andy Dufresne'nin özgürlüğüne kavuştuktan sonra yerleşmeyi hayal ettiği Meksika sahil kasabasının adı nedir?",
+    "question_en": "What is the name of the Mexican Pacific coast town where Andy dreams of starting a new life?",
+    "options_tr": [
+      "Cancún",
+      "Zihuatanejo",
+      "Acapulco",
+      "Tijuana"
+    ],
+    "options_en": [
+      "Cancún",
+      "Zihuatanejo",
+      "Acapulco",
+      "Tijuana"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Andy, Zihuatanejo'yu 'hafızası olmayan sıcak bir yer' olarak tarif eder ve orada küçük bir otel açar.",
+    "explanation_en": "Andy describes Zihuatanejo as 'a warm place that has no memory' and plans to open a small hotel there.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q07",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki içi oyulmuş kalın kitap, Andy'nin kaçış aracını gardiyanlardan nasıl sakladığını gösterir?",
+    "question_en": "This hollowed-out thick book shows how Andy hid his escape tool from guards; which book was it?",
+    "options_tr": [
+      "Vergi Kanunu",
+      "Monte Kristo Kontu",
+      "İncil (Bible)",
+      "Sözlük"
+    ],
+    "options_en": [
+      "The Tax Code",
+      "The Count of Monte Cristo",
+      "The Bible",
+      "A Dictionary"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Andy, kaya çekicini 'Kurtuluş içeride yatar' notuyla İncil'in oyulmuş sayfalarında saklar.",
+    "explanation_en": "Andy conceals his rock hammer inside a hollowed-out Bible, leaving the note 'Salvation lies within.'",
+    "imageAsset": "assets/images/questions/movie_001_q07.png",
+    "visualPrompt_en": "Thick leather-bound book opened to reveal a neat hammer-shaped cutout hollow in the pages, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q08",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük satranç taşlarını Andy hücresinde hangi malzemeden yontarak yapar?",
+    "question_en": "From what material does Andy patiently carve these miniature chess pieces in his cell?",
+    "options_tr": [
+      "Metal tel",
+      "Ekmek içi",
+      "Plastik kaşık",
+      "Taş ve sabuntaşı (kireçtaşı)"
+    ],
+    "options_en": [
+      "Metal wire",
+      "Bread dough",
+      "Plastic spoons",
+      "Stone and soapstone"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Andy, taş oyma hobisi sayesinde hem çekici meşrulaştırır hem de Red'e güzel bir satranç takımı hazırlar.",
+    "explanation_en": "Andy's rock-carving hobby both justifies his rock hammer and produces a handcrafted chess set.",
+    "imageAsset": "assets/images/questions/movie_001_q08.png",
+    "visualPrompt_en": "Hand-carved smooth pale limestone chess knight and king pieces resting on a simple stone slab, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q09",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu şiddetli yağmur ve gök gürültüsü sesi, Andy'nin hangi unutulmaz özgürlük sahnesine eşlik eder?",
+    "question_en": "This pouring rain and thunderclap accompanies which unforgettable scene of Andy's freedom?",
+    "options_tr": [
+      "Tünelden çıkıp yağmur altında kollarını açtığı an",
+      "Hapishaneye ilk girdiği gece",
+      "Kütüphane açılışı",
+      "Çatı onarımı"
+    ],
+    "options_en": [
+      "Emerging from the pipe and raising his arms in the rain",
+      "His first night in prison",
+      "Opening the library",
+      "Tarring the roof"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Andy, 500 yardalık kanalizasyon borusundan geçtikten sonra sağanak yağmurda kollarını göğe açar.",
+    "explanation_en": "After crawling through 500 yards of pipe, Andy stands triumphant with his arms raised in the pouring rain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_001_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s heavy triumphant rainstorm with a distant rolling thunderclap."
+  },
+  {
+    "id": "movie_001_q10",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu hoparlörden tüm hapishane avlusuna yayılan İtalyan opera düeti hangi bestecinin eseridir?",
+    "question_en": "This soaring Italian opera duet broadcast over the prison yard speakers is by which composer?",
+    "options_tr": [
+      "Giuseppe Verdi",
+      "Wolfgang Amadeus Mozart",
+      "Giacomo Puccini",
+      "Ludwig van Beethoven"
+    ],
+    "options_en": [
+      "Giuseppe Verdi",
+      "Wolfgang Amadeus Mozart",
+      "Giacomo Puccini",
+      "Ludwig van Beethoven"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Andy, kendini odaya kilitleyip Mozart'ın 'Figaro'nun Düğünü' operasından 'Sull'aria'yı tüm avluya dinletir.",
+    "explanation_en": "Andy locks himself in the guard's office to broadcast Mozart's 'The Marriage of Figaro' over the yard.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_001_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s classical soprano duet phrase in 18th-century operatic style."
+  },
+  {
+    "id": "movie_001_q11",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Shawshank Hapishanesi'nin yozlaşmış ve ikiyüzlü müdürünün adı nedir?",
+    "question_en": "What is the name of Shawshank Prison's corrupt and hypocritical warden?",
+    "options_tr": [
+      "Bogs Diamond",
+      "Byron Hadley",
+      "Samuel Norton",
+      "Peter Stevens"
+    ],
+    "options_en": [
+      "Bogs Diamond",
+      "Byron Hadley",
+      "Samuel Norton",
+      "Peter Stevens"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bob Gunton'ın canlandırdığı Müdür Samuel Norton, Andy'nin bankacılık zekâsını kara para aklamak için kullanır.",
+    "explanation_en": "Played by Bob Gunton, Warden Samuel Norton exploits Andy's banking skills to launder kickbacks.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q12",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Hapishanenin acımasız baş gardiyanı Byron Hadley'ye Andy çatıda hangi konuda yardım teklif eder?",
+    "question_en": "On the prison roof, what financial matter does Andy offer to help brutal guard Byron Hadley with?",
+    "options_tr": [
+      "Emeklilik fonu",
+      "Borsa yatırımı",
+      "Ev kredisi",
+      "Miras kalan paranın vergiden yasal olarak muaf tutulması"
+    ],
+    "options_en": [
+      "A pension fund",
+      "Stock market trading",
+      "A home mortgage",
+      "Legally shielding his inheritance from taxes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Andy, Hadley'ye 35.000 dolarlık mirası eşine hediye ederek vergiden kurtulmanın yolunu gösterir; karşılığında arkadaşlarına soğuk içecek ister.",
+    "explanation_en": "Andy advises Hadley to gift his $35,000 inheritance to his wife tax-free in exchange for cold beers for his crew.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q13",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "50 yıl hapiste kaldıktan sonra şartlı tahliyeyle dışarı çıkıp yeni dünyaya uyum sağlamakta zorlanan yaşlı kütüphaneci kimdir?",
+    "question_en": "Who is the elderly prison librarian who struggles to adjust to the outside world after 50 years in Shawshank?",
+    "options_tr": [
+      "Brooks Hatlen",
+      "Heywood",
+      "Elmo Blatch",
+      "Tommy Williams"
+    ],
+    "options_en": [
+      "Brooks Hatlen",
+      "Heywood",
+      "Elmo Blatch",
+      "Tommy Williams"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Brooks Hatlen, 'kurumsallaşma' kavramını en dokunaklı şekilde temsil eden karakterdir.",
+    "explanation_en": "Brooks Hatlen's poignant story illustrates Red's concept of becoming 'institutionalized.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q14",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Brooks Hatlen'ın hapishanede büyütüp özgür bıraktığı evcil kargasının adı nedir?",
+    "question_en": "What is the name of the pet crow Brooks Hatlen raises in prison?",
+    "options_tr": [
+      "Sam",
+      "Jake",
+      "Charlie",
+      "Buster"
+    ],
+    "options_en": [
+      "Sam",
+      "Jake",
+      "Charlie",
+      "Buster"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Brooks, şartlı tahliye olmadan önce kargası Jake'i özgürlüğüne kavuşturur.",
+    "explanation_en": "Before leaving Shawshank on parole, Brooks sets his beloved crow Jake free.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q15",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andy, eyalet senatosundan hapishane kütüphanesi için kitap ve fon almak amacıyla ne yapar?",
+    "question_en": "How does Andy persuade the state senate to fund the prison library?",
+    "options_tr": [
+      "Gazeteye ilan verir",
+      "Müdür Norton'a baskı yapar",
+      "Her hafta (sonra haftada iki) bıkmadan mektup yazar",
+      "Açlık grevi yapar"
+    ],
+    "options_en": [
+      "Places a newspaper ad",
+      "Pressures Warden Norton",
+      "Writes a letter every week (later twice a week)",
+      "Goes on a hunger strike"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Andy 6 yıl boyunca her hafta mektup yazar; 200 dolar gelince haftada iki mektup yazmaya başlar.",
+    "explanation_en": "Andy writes one letter a week for six years, then doubles it to two a week until funding arrives.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q16",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andy, şartlı tahliye edilirse Red'in Buxton'daki hangi ağacın dibindeki kara taşı bulmasını ister?",
+    "question_en": "Under which type of tree in a Buxton hayfield does Andy tell Red to look for a black volcanic rock?",
+    "options_tr": [
+      "Çınar ağacı",
+      "Çam ağacı",
+      "Söğüt ağacı",
+      "Meşe ağacı (Oak tree)"
+    ],
+    "options_en": [
+      "A sycamore tree",
+      "A pine tree",
+      "A willow tree",
+      "An oak tree"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Andy, 'Robert Frost şiirinden fırlamış gibi duran büyük bir meşe ağacının' dibindeki taş duvarı tarif eder.",
+    "explanation_en": "Andy describes a long rock wall with a big oak tree at the north end, 'like something out of a Robert Frost poem.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q17",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andy, Müdür Norton'ın kara paralarını hangi hayali (uydurma) kişinin adına açtığı banka hesaplarında toplar?",
+    "question_en": "Under what fictional alias does Andy set up bank accounts for Warden Norton's laundered money?",
+    "options_tr": [
+      "Randall Stephens",
+      "Peter Dufresne",
+      "Thomas Norton",
+      "Arthur Hadley"
+    ],
+    "options_en": [
+      "Randall Stephens",
+      "Peter Dufresne",
+      "Thomas Norton",
+      "Arthur Hadley"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Andy, sahte kimlik belgeleriyle 'Randall Stephens' adında kâğıt üzerinde bir hayalet yaratır ve kaçtıktan sonra tüm parayı çeker.",
+    "explanation_en": "Andy creates the phantom identity Randall Stephens — then walks into banks as Stephens after escaping.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q18",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki taş duvarın dibindeki siyah volkanik cam parçası Red'i hangi gizli kutuya ulaştırır?",
+    "question_en": "This piece of black volcanic glass beside a stone wall leads Red to what hidden item?",
+    "options_tr": [
+      "Müdür Norton'ın defteri",
+      "Andy'nin Zihuatanejo mektubu ve parası",
+      "Brooks'un günlüğü",
+      "Bir hapishane haritası"
+    ],
+    "options_en": [
+      "Warden Norton's ledger",
+      "Andy's letter and cash for Zihuatanejo",
+      "Brooks's diary",
+      "A prison blueprint"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Red, Buxton'daki taş duvarın dibinde kara volkanik taşın altında Andy'nin mektubunu ve yol parasını bulur.",
+    "explanation_en": "Beneath the black volcanic rock in Buxton, Red discovers a tin box with Andy's letter and travel money.",
+    "imageAsset": "assets/images/questions/movie_001_q18.png",
+    "visualPrompt_en": "Smooth glossy black volcanic obsidian rock resting beside a mossy New England stone field wall under an oak tree, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q19",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük metal mızıka (armonika), Andy'nin Red'e hangi hediyesidir?",
+    "question_en": "This small silver harmonica is Andy's thoughtful gift to Red to remind him of what?",
+    "options_tr": [
+      "Kütüphane anahtarını",
+      "Kaçış saatini",
+      "Umudun ve müziğin asla hapsedilemeyeceğini",
+      "Satranç sırasını"
+    ],
+    "options_en": [
+      "The library key",
+      "The escape schedule",
+      "That hope and music can never be locked away",
+      "His turn in chess"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Andy, 10. yıl dönümlerinde Red'e yeni bir mızıka hediye eder; Red başta çalmasa da sonra umudunu hatırlar.",
+    "explanation_en": "Andy gifts Red a new harmonica to keep his spirit alive after Red's parole rejection.",
+    "imageAsset": "assets/images/questions/movie_001_q19.png",
+    "visualPrompt_en": "Classic polished silver blues harmonica resting inside a small open cardboard box, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q20",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah bağcıklı parlak Müdür ayakkabıları Andy'nin kaçış gecesinde nasıl bir rol oynar?",
+    "question_en": "What clever role do Warden Norton's polished black dress shoes play on the night of Andy's escape?",
+    "options_tr": [
+      "Kütüphaneye saklar",
+      "Tüneli tıkamak için kullanır",
+      "Gardiyanlara hediye eder",
+      "Andy onları giyip çıkar; kimse bir mahkûmun ayakkabısına bakmaz"
+    ],
+    "options_en": [
+      "He hides them in the library",
+      "He uses them to plug the tunnel",
+      "He trades them to guards",
+      "Andy wears them right out of the office unnoticed"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Red'in dediği gibi: 'Bir adamın ayakkabılarına gerçekten ne sıklıkla bakarsınız?' Andy takım elbiseyle birlikte ayakkabıları da alır.",
+    "explanation_en": "As Red observes: 'Seriously, how often do you really look at a man's shoes?'",
+    "imageAsset": "assets/images/questions/movie_001_q20.png",
+    "visualPrompt_en": "Pair of immaculately shined black leather Oxford dress shoes on a wooden floor, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q21",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ağır metal hapishane parmaklık kapısının sürgülenme sesi hangi kurumsal atmosferi simgeler?",
+    "question_en": "This heavy sliding steel cell-block gate sound symbolizes the daily reality of which setting?",
+    "options_tr": [
+      "Shawshank Eyalet Hapishanesi",
+      "Alcatraz Adası",
+      "Yeşil Yol Koğuşu",
+      "Sing Sing"
+    ],
+    "options_en": [
+      "Shawshank State Penitentiary",
+      "Alcatraz Island",
+      "Cold Mountain Penitentiary",
+      "Sing Sing"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hücre kapılarının senkronize metalik kapanışı, 19 yıllık sabrın arka plan sesidir.",
+    "explanation_en": "The synchronized clang of cell-block bars echoes throughout Andy's 19 years inside.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_001_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s heavy echoing iron prison cell door sliding shut."
+  },
+  {
+    "id": "movie_001_q22",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu dingin, umut dolu yaylılar ve piyano melodisi filmin en çok hangi temasıyla özdeşleşmiştir?",
+    "question_en": "This warm, soaring strings-and-piano theme embodies which central message of the film?",
+    "options_tr": [
+      "İntikam soğuk yenir",
+      "Umut iyi bir şeydir, belki de en iyisi",
+      "Güç her şeyi yener",
+      "Kader değişmez"
+    ],
+    "options_en": [
+      "Revenge is a dish best served cold",
+      "Hope is a good thing, maybe the best of things",
+      "Power conquers all",
+      "Fate cannot be changed"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Thomas Newman'ın unutulmaz piyano ve yaylı teması, Andy'nin 'Umut iyi bir şeydir' mektubuyla bütünleşir.",
+    "explanation_en": "Thomas Newman's poignant score underscores Andy's iconic letter: 'Hope is a good thing.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_001_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s hopeful warm cinema piano and soaring strings chord resolution."
+  },
+  {
+    "id": "movie_001_q23",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Andy'nin masum olduğunu bilen ve gerçek katil Elmo Blatch'in itirafını duyan genç mahkûm kimdir?",
+    "question_en": "Who is the young inmate who reveals he heard the real killer Elmo Blatch confess to the murders?",
+    "options_tr": [
+      "Skeet",
+      "Heywood",
+      "Tommy Williams",
+      "Jigger"
+    ],
+    "options_en": [
+      "Skeet",
+      "Heywood",
+      "Tommy Williams",
+      "Jigger"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Andy'nin okuma-yazma ve lise sınavına hazırladığı Tommy Williams, gerçek katilin Elmo Blatch olduğunu söyler.",
+    "explanation_en": "Tommy Williams, whom Andy tutors for his GED, reveals that cellmate Elmo Blatch committed the murders.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q24",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Andy'nin hapishanede kurduğu yeni kütüphaneye kimin adı verilir?",
+    "question_en": "After whom is the expanded Shawshank prison library named?",
+    "options_tr": [
+      "Samuel Norton",
+      "Redding",
+      "Tommy Williams",
+      "Brooks Hatlen (Brooks Hatlen Memorial Library)"
+    ],
+    "options_en": [
+      "Samuel Norton",
+      "Redding",
+      "Tommy Williams",
+      "Brooks Hatlen (Brooks Hatlen Memorial Library)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Brooks'un vedasının ardından Andy, yeni kütüphaneye 'Brooks Hatlen Anı Kütüphanesi' adını verir.",
+    "explanation_en": "Following Brooks's tragic passing, Andy dedicates the library in Brooks Hatlen's memory.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q25",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Andy'nin kaçtığı gece duvarındaki son poster hangi ünlü aktrise aittir?",
+    "question_en": "Which actress is featured on the final poster covering Andy's tunnel on the night he escapes?",
+    "options_tr": [
+      "Raquel Welch",
+      "Rita Hayworth",
+      "Marilyn Monroe",
+      "Audrey Hepburn"
+    ],
+    "options_en": [
+      "Raquel Welch",
+      "Rita Hayworth",
+      "Marilyn Monroe",
+      "Audrey Hepburn"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Müdür Norton öfkeyle taş fırlattığında Raquel Welch'in 'One Million Years B.C.' posterini delip tüneli keşfeder.",
+    "explanation_en": "Warden Norton throws a chess stone straight through Raquel Welch's 'One Million Years B.C.' poster.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q26",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Andy, kaçışından sonra Müdür Norton'ın tüm kirli defterlerini hangi gazeteye postalar?",
+    "question_en": "To which newspaper does Andy mail Warden Norton's incriminating financial ledger?",
+    "options_tr": [
+      "New York Times",
+      "Portland Daily Bugle",
+      "Boston Globe",
+      "Maine Chronicle"
+    ],
+    "options_en": [
+      "The New York Times",
+      "The Portland Daily Bugle",
+      "The Boston Globe",
+      "The Maine Chronicle"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Andy, bankadan parayı çektikten sonra Norton'ın gerçek defterini Portland Daily Bugle'a gönderir.",
+    "explanation_en": "After emptying the accounts as Randall Stephens, Andy mails Norton's ledger to the Portland Daily Bugle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q27",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Red, ilk iki şartlı tahliye kurulunda reddedildikten sonra üçüncü kurulda neden sonunda onay alır?",
+    "question_en": "Why does Red finally get approved by the parole board on his third hearing?",
+    "options_tr": [
+      "Yaş haddinden otomatik çıktığı için",
+      "Müdür Norton kefil olduğu için",
+      "'Rehabilite oldum' klişesini bırakıp dürüstçe artık umursamadığını söylediği için",
+      "Avukat tuttuğu için"
+    ],
+    "options_en": [
+      "Automatic age release",
+      "Warden Norton vouches for him",
+      "He drops the rehearsed speech and speaks brutally honestly",
+      "He hires a lawyer"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Red, 'Rehabilite olmak sadece uydurma bir kelime' diyerek samimi bir konuşma yapar ve 'APPROVED' damgasını alır.",
+    "explanation_en": "Red abandons his rehearsed 'rehabilitated' speech and speaks with raw honesty, earning the 'APPROVED' stamp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q28",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Brooks Hatlen ve ardından Red, şartlı tahliyeden sonra kaldıkları pansiyon odasının tavan kirişine ne kazır?",
+    "question_en": "What do Brooks Hatlen and later Red carve into the ceiling beam of the halfway house room?",
+    "options_tr": [
+      "'Shawshank 1947'",
+      "'Free at last'",
+      "'Remember Hope'",
+      "'Brooks was here' ve 'So was Red'"
+    ],
+    "options_en": [
+      "'Shawshank 1947'",
+      "'Free at last'",
+      "'Remember Hope'",
+      "'Brooks was here' and 'So was Red'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Red, Brooks'un 'Brooks was here' yazısının hemen yanına 'So was Red' kazır ama Brooks'un aksine umudu seçer.",
+    "explanation_en": "Red carves 'So was Red' beneath 'Brooks was here', then chooses hope and boards the bus to Mexico.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q29",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yeşil mürekkepli 'APPROVED' (Onaylandı) damgası Red'in kaçıncı yıl şartlı tahliye görüşmesinde basılır?",
+    "question_en": "After how many years in Shawshank does Red finally receive this red 'APPROVED' parole stamp?",
+    "options_tr": [
+      "40. yılında",
+      "10. yılında",
+      "20. yılında",
+      "30. yılında"
+    ],
+    "options_en": [
+      "After 40 years",
+      "After 10 years",
+      "After 20 years",
+      "After 30 years"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Red, 20. ve 30. yıllarında reddedildikten sonra 40. yılında şartlı tahliye onayını alır.",
+    "explanation_en": "Rejected at 20 and 30 years, Red finally receives parole approval after 40 years inside.",
+    "imageAsset": "assets/images/questions/movie_001_q29.png",
+    "visualPrompt_en": "Vintage wooden rubber stamp pressing a bold crimson approval mark onto a manila parole folder, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q30",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki çerçeveli nakış ('His Judgment Cometh and That Right Soon') duvarın arkasında neyi gizlemektedir?",
+    "question_en": "What does Warden Norton's framed needlepoint sampler conceal on his office wall?",
+    "options_tr": [
+      "Gizli bir kapıyı",
+      "Müdür Norton'ın duvar kasasını",
+      "Havalandırma boşluğunu",
+      "Bir elektrik panosunu"
+    ],
+    "options_en": [
+      "A secret doorway",
+      "Warden Norton's wall safe",
+      "An air vent",
+      "An electrical panel"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Müdürün eşi tarafından işlenen tablo, kirli muhasebe defterinin durduğu duvar kasasını gizler.",
+    "explanation_en": "The framed Bible-verse sampler conceals the hidden wall safe holding Norton's illicit ledger.",
+    "imageAsset": "assets/images/questions/movie_001_q30.png",
+    "visualPrompt_en": "Ornate antique wooden picture frame hinged slightly open on an office wall revealing a steel combination safe behind it, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q31",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Ya yaşamaya bak, ya ölmeye' ('Get busy living, or get busy dying') repliğini hem Andy hem Red hangi anlarda söyler?",
+    "question_en": "Both Andy and Red repeat the line 'Get busy living, or get busy dying' at which pivotal moments?",
+    "options_tr": [
+      "Kütüphane açılışında",
+      "Yemekhane kavgasında",
+      "Özgürlük ve umut kararını verirken",
+      "Çatı işinde"
+    ],
+    "options_en": [
+      "At the library opening",
+      "During a cafeteria fight",
+      "When choosing hope and freedom over despair",
+      "While tarring the roof"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bu unutulmaz söz, filmin tüm felsefesini ve Red'in Meksika otobüsüne binme kararını özetler.",
+    "explanation_en": "This unforgettable line encapsulates the film's philosophy as Red decides to travel to Mexico.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_001_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s warm, reflective deep baritone narration tone."
+  },
+  {
+    "id": "movie_001_q32",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu gök gürültüsüyle senkronize taş kırma çekiç darbeleri Andy'nin hangi gece operasyonuna aittir?",
+    "question_en": "These rock-breaking blows timed to thunderclaps belong to Andy's escape night — what is he breaking open?",
+    "options_tr": [
+      "Avlu duvarını",
+      "Hücre kapısının kilidini",
+      "Müdürün kasasını",
+      "Hapishanenin kanalizasyon borusunu"
+    ],
+    "options_en": [
+      "The courtyard wall",
+      "His cell door lock",
+      "The warden's safe",
+      "The prison sewage pipe"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Andy, her gök gürültüsünde taşla boruya vurarak sesi gizler ve kanalizasyon hattını kırar.",
+    "explanation_en": "Andy times each strike of his rock to thunderclaps so the guards cannot hear him crack the sewage pipe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_001_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s heavy stone striking iron pipe masked by a thunderclap."
+  },
+  {
+    "id": "movie_001_q33",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Esaretin Bedeli'nin yönetmeni ve senaristi kimdir?",
+    "question_en": "Who wrote and directed The Shawshank Redemption?",
+    "options_tr": [
+      "Frank Darabont",
+      "Steven Spielberg",
+      "Martin Scorsese",
+      "Rob Reiner"
+    ],
+    "options_en": [
+      "Frank Darabont",
+      "Steven Spielberg",
+      "Martin Scorsese",
+      "Rob Reiner"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Frank Darabont, aynı zamanda Stephen King'in 'Yeşil Yol' (The Green Mile) uyarlamasını da yönetmiştir.",
+    "explanation_en": "Frank Darabont wrote and directed the film before later adapting King's 'The Green Mile.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q34",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "1994 yapımı Esaretin Bedeli kaç dalda Oscar'a aday gösterilmiştir?",
+    "question_en": "How many Academy Awards (Oscars) was The Shawshank Redemption nominated for?",
+    "options_tr": [
+      "3",
+      "7",
+      "11",
+      "1"
+    ],
+    "options_en": [
+      "3",
+      "7",
+      "11",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film En İyi Film ve En İyi Erkek Oyuncu (Morgan Freeman) dâhil 7 Oscar adaylığı almıştır.",
+    "explanation_en": "The film earned 7 Oscar nominations, including Best Picture and Best Actor for Morgan Freeman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q35",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Andy Dufresne'nin hapishaneye giriş yılı ve kaçış yılı hangi aralıktadır?",
+    "question_en": "In what year does Andy Dufresne arrive at Shawshank, and in what year does he escape?",
+    "options_tr": [
+      "1955 giriş — 1974 kaçış",
+      "1939 giriş — 1958 kaçış",
+      "1947 giriş — 1966 kaçış",
+      "1960 giriş — 1979 kaçış"
+    ],
+    "options_en": [
+      "Arrives 1955 — Escapes 1974",
+      "Arrives 1939 — Escapes 1958",
+      "Arrives 1947 — Escapes 1966",
+      "Arrives 1960 — Escapes 1979"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Andy 1947'de Shawshank'e girer ve 19 yıl sonra, 1966 yılında kaçar.",
+    "explanation_en": "Andy enters Shawshank in 1947 and escapes 19 years later in 1966.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q36",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Kütüphaneye gelen klasik romanlar arasında Heywood'un yazarını yanlış telaffuz ettiği ünlü kitap hangisidir?",
+    "question_en": "Which classic escape novel does Heywood mispronounce the author of while sorting library books?",
+    "options_tr": [
+      "Savaş ve Barış (Tolstoy)",
+      "Sefiller (Victor Hugo)",
+      "Suç ve Ceza (Dostoyevski)",
+      "Monte Kristo Kontu (Alexandre Dumas)"
+    ],
+    "options_en": [
+      "War and Peace",
+      "Les Misérables (Victor Hugo)",
+      "Crime and Punishment",
+      "The Count of Monte Cristo (Alexandre Dumas)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Heywood 'Dumas'ı 'Dumbass' diye okuyunca Floyd 'Eğitim bölümüne koymalıyız, hapisten kaçışla ilgili' der.",
+    "explanation_en": "Heywood misreads 'Dumas', prompting Red to remark that it's a book about a prison break.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q37",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Andy'nin kaçışında sürünerek geçtiği kanalizasyon borusunun Red tarafından söylenen uzunluğu nedir?",
+    "question_en": "According to Red's narration, how long is the sewage pipe Andy crawls through to freedom?",
+    "options_tr": [
+      "500 yarda (yaklaşık yarım kilometre)",
+      "100 yarda",
+      "1 mil",
+      "50 metre"
+    ],
+    "options_en": [
+      "500 yards (half a football field times five)",
+      "100 yards",
+      "1 mile",
+      "50 meters"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Red, 'Andy beş futbol sahası uzunluğunda, 500 yardalık pislikten geçip temiz çıktı' diye anlatır.",
+    "explanation_en": "Red narrates: 'Andy crawled to freedom through five hundred yards of foulness I can't even imagine.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q38",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki Pasifik kıyısındaki ahşap tekne onarımı sahnesi filmin hangi anında gerçekleşir?",
+    "question_en": "This wooden boat restoration on a bright Pacific beach takes place in which moment of the film?",
+    "options_tr": [
+      "Açılış sahnesinde",
+      "Final sahnesinde Andy ile Red'in kavuştuğu an",
+      "Andy'nin duruşmadan önceki tatilinde",
+      "Brooks'un hayalinde"
+    ],
+    "options_en": [
+      "The opening scene",
+      "The final scene where Andy and Red reunite",
+      "Andy's vacation before the trial",
+      "Brooks's daydream"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin unutulmaz kapanışında Red kumsalda yürür ve teknesini zımparalayan Andy ile kucaklaşır.",
+    "explanation_en": "In the iconic ending, Red walks down the Zihuatanejo beach and embraces Andy beside his boat.",
+    "imageAsset": "assets/images/questions/movie_001_q38.png",
+    "visualPrompt_en": "Restored vintage wooden sailboat resting on golden sandy Pacific beach beside turquoise ocean waves, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_001_q39",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu uzun yol otobüsü motoru ve Pasifik dalga sesleri Red'in hangi final cümlesine eşlik eder?",
+    "question_en": "This highway bus hum fading into Pacific ocean waves accompanies Red's closing words about what?",
+    "options_tr": [
+      "Kütüphaneyi özlemesi",
+      "Şehre geri dönmek istemesi",
+      "Pasifik'in hayallerindeki kadar mavi olmasını umması",
+      "Eski dostlarını araması"
+    ],
+    "options_en": [
+      "Missing the library",
+      "Wanting to return to the city",
+      "Hoping the Pacific is as blue as it has been in his dreams",
+      "Calling his old friends"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Red sınırı geçerken 'Umarım Pasifik rüyalarımdaki kadar mavidir. Umarım...' der.",
+    "explanation_en": "Crossing the border, Red says: 'I hope the Pacific is as blue as it has been in my dreams. I hope.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_001_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s warm Pacific ocean surf gently fading in over open air."
+  },
+  {
+    "id": "movie_001_q40",
+    "showId": "movie_001",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ahşap kapıya çakı ile harf kazıma sesi, dışarıdaki hayata tutunmaya çalışan hangi karakterin vedasını simgeler?",
+    "question_en": "This sound of a pocketknife carving letters into a wooden beam symbolizes whose bittersweet message?",
+    "options_tr": [
+      "Bogs Diamond",
+      "Tommy Williams",
+      "Byron Hadley",
+      "Brooks Hatlen"
+    ],
+    "options_en": [
+      "Bogs Diamond",
+      "Tommy Williams",
+      "Byron Hadley",
+      "Brooks Hatlen"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Brooks, odasındaki tavan kirişine 'Brooks was here' yazarak geride unutulmaz bir iz bırakır.",
+    "explanation_en": "Brooks carves 'Brooks was here' into the wooden beam before leaving his poignant letter behind.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_001_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s crisp pocketknife carving wood grain in a quiet room."
+  }
+]

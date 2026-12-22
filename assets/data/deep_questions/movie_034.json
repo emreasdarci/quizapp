@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_034_q01",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Psycho (Sapık, 1960) filminin yapımcısı ve yönetmeni kimdir?",
+    "question_en": "Who produced and directed Psycho (1960)?",
+    "options_tr": [
+      "Billy Wilder",
+      "Stanley Kubrick",
+      "Alfred Hitchcock",
+      "Orson Welles"
+    ],
+    "options_en": [
+      "Billy Wilder",
+      "Stanley Kubrick",
+      "Alfred Hitchcock",
+      "Orson Welles"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Psycho, Alfred Hitchcock tarafından yapılıp yönetilmiştir.",
+    "explanation_en": "Psycho was produced and directed by Alfred Hitchcock.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q02",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Bates Motel'in sahibi Norman Bates'i kim canlandırmaktadır?",
+    "question_en": "Who plays Bates Motel proprietor Norman Bates in Psycho?",
+    "options_tr": [
+      "James Stewart",
+      "Martin Balsam",
+      "John Gavin",
+      "Anthony Perkins"
+    ],
+    "options_en": [
+      "James Stewart",
+      "Martin Balsam",
+      "John Gavin",
+      "Anthony Perkins"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Norman Bates rolünü Anthony Perkins canlandırmıştır.",
+    "explanation_en": "Norman Bates is played by Anthony Perkins.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q03",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "40.000 doları çalıp Bates Motel'de konaklayan sekreter Marion Crane'i kim oynamıştır?",
+    "question_en": "Who portrayed Marion Crane, the secretary who embezzles $40,000 and stops at Bates Motel?",
+    "options_tr": [
+      "Janet Leigh",
+      "Grace Kelly",
+      "Vera Miles",
+      "Kim Novak"
+    ],
+    "options_en": [
+      "Janet Leigh",
+      "Grace Kelly",
+      "Vera Miles",
+      "Kim Novak"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Marion Crane karakterini Janet Leigh canlandırmıştır.",
+    "explanation_en": "Marion Crane was portrayed by Janet Leigh.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q04",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Psycho filminin gerilimi zirveye taşıyan kemanlı unutulmaz müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the iconic violin-driven score for Psycho?",
+    "options_tr": [
+      "Max Steiner",
+      "Bernard Herrmann",
+      "Franz Waxman",
+      "Miklós Rózsa"
+    ],
+    "options_en": [
+      "Max Steiner",
+      "Bernard Herrmann",
+      "Franz Waxman",
+      "Miklós Rózsa"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin ünlü müzikleri Bernard Herrmann tarafından bestelenmiştir.",
+    "explanation_en": "The score was composed by Bernard Herrmann.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q05",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Norman Bates'in filmde söylediği en ünlü repliklerden biri nedir?",
+    "question_en": "What is one of Norman Bates' most famous lines in Psycho?",
+    "options_tr": [
+      "'Here's Johnny!'",
+      "'We're all mad here'",
+      "'A boy's best friend is his mother'",
+      "'Look at me!'"
+    ],
+    "options_en": [
+      "'Here's Johnny!'",
+      "'We're all mad here'",
+      "'A boy's best friend is his mother'",
+      "'Look at me!'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Norman Bates'in 'Bir erkeğin en iyi dostu annesidir' ('A boy's best friend is his mother') repliği klasikleşmiştir.",
+    "explanation_en": "Norman Bates' line 'A boy's best friend is his mother' is iconic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q06",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Psycho senaryosu kimin 1959 tarihli romanından uyarlanmıştır?",
+    "question_en": "Based on whose 1959 novel was the screenplay of Psycho written?",
+    "options_tr": [
+      "Stephen King",
+      "Patricia Highsmith",
+      "Cornell Woolrich",
+      "Robert Bloch"
+    ],
+    "options_en": [
+      "Stephen King",
+      "Patricia Highsmith",
+      "Cornell Woolrich",
+      "Robert Bloch"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joseph Stefano tarafından yazılan senaryo, Robert Bloch'un 1959 tarihli aynı adlı romanından uyarlanmıştır.",
+    "explanation_en": "The screenplay by Joseph Stefano is based on the 1959 novel by Robert Bloch.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q07",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Marion Crane'in moteldeki meşhur ölüm sahnesi nerede gerçekleşir?",
+    "question_en": "Where does Marion Crane's famous murder take place at the Bates Motel?",
+    "options_tr": [
+      "Duşta (shower scene)",
+      "Otoparkta",
+      "Resepsiyonda",
+      "Bodrumda"
+    ],
+    "options_en": [
+      "In the shower",
+      "In the parking lot",
+      "At the reception",
+      "In the basement"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sinema tarihinin en ünlü sahnelerinden biri olan Marion Crane cinayeti duşta gerçekleşir.",
+    "explanation_en": "The murder of Marion Crane in the shower is one of the best-known scenes in all of cinema.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q08",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda Norman Bates'in annesinin aslında ne durumda olduğu ortaya çıkar?",
+    "question_en": "What is revealed about Norman Bates' mother at the end of the film?",
+    "options_tr": [
+      "Avrupa'ya taşındığı",
+      "10 yıl önce öldüğü ve Norman'ın onun mumyalanmış cesedini saklayıp kişiliğini üstlendiği",
+      "Hastanede yattığı",
+      "Lila'nın annesi olduğu"
+    ],
+    "options_en": [
+      "She moved to Europe",
+      "She died 10 years earlier, and Norman kept her mummified corpse and assumed her personality",
+      "She is in a hospital",
+      "She is Lila's mother"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Norman'ın annesini 10 yıl önce öldürdüğü, cesedini mumyalayıp sakladığı ve annesinin kişiliğini kendi içinde yeniden yarattığı anlaşılır.",
+    "explanation_en": "Norman had murdered his mother 10 years earlier, preserved her corpse, and re-created her as an alternate personality.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q09",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion Crane, Phoenix'teki emlak ofisinden patronunun ne kadar parasını çalıp kaçar?",
+    "question_en": "How much cash does Marion Crane embezzle from her employer in Phoenix?",
+    "options_tr": [
+      "10.000 dolar",
+      "100.000 dolar",
+      "40.000 dolar",
+      "5.000 dolar"
+    ],
+    "options_en": [
+      "$10,000",
+      "$100,000",
+      "$40,000",
+      "$5,000"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Marion, emlak ofisinden 40.000 dolar nakit parayı çalıp sevgilisi Sam Loomis'e doğru yola çıkar.",
+    "explanation_en": "Marion embezzles $40,000 in cash from her employer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q10",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion'ın kız kardeşi Lila Crane'i hangi oyuncu canlandırmıştır?",
+    "question_en": "Who portrayed Marion's sister, Lila Crane?",
+    "options_tr": [
+      "Eva Marie Saint",
+      "Janet Leigh",
+      "Tippi Hedren",
+      "Vera Miles"
+    ],
+    "options_en": [
+      "Eva Marie Saint",
+      "Janet Leigh",
+      "Tippi Hedren",
+      "Vera Miles"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lila Crane rolünü Vera Miles canlandırmıştır.",
+    "explanation_en": "Lila Crane was played by Vera Miles.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q11",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion'ın sevgilisi Sam Loomis'i kim canlandırmıştır?",
+    "question_en": "Who played Marion's boyfriend, Sam Loomis?",
+    "options_tr": [
+      "John Gavin",
+      "Martin Balsam",
+      "Anthony Perkins",
+      "John Forsythe"
+    ],
+    "options_en": [
+      "John Gavin",
+      "Martin Balsam",
+      "Anthony Perkins",
+      "John Forsythe"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sam Loomis rolünü John Gavin oynamıştır.",
+    "explanation_en": "Sam Loomis was played by John Gavin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q12",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Çalınan parayı bulmak için tutulan ve Bates evinin merdivenlerinin başında öldürülen özel dedektif kimdir?",
+    "question_en": "Who is the private investigator hired to retrieve the stolen money, who is stabbed at the top of the stairs?",
+    "options_tr": [
+      "Al Chambers",
+      "Arbogast (Milton Arbogast)",
+      "Sam Loomis",
+      "Tom Doyle"
+    ],
+    "options_en": [
+      "Al Chambers",
+      "Arbogast",
+      "Sam Loomis",
+      "Tom Doyle"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Martin Balsam'ın canlandırdığı özel dedektif Arbogast, merdivenlerin başında bıçaklanarak öldürülür.",
+    "explanation_en": "Private investigator Arbogast (Martin Balsam) is stabbed to death at the top of the stairs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q13",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Norman Bates, Marion'ın cesedini, eşyalarını ve bilmeden parayı arabasına koyup nereye batırır?",
+    "question_en": "Where does Norman sink Marion's car containing her body and the hidden cash?",
+    "options_tr": [
+      "Nehre",
+      "Okyanusa",
+      "Bataklığa (swamp)",
+      "Uçurumdan aşağı"
+    ],
+    "options_en": [
+      "Into a river",
+      "Into the ocean",
+      "Into a swamp",
+      "Off a cliff"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Norman, arabayı motelin yakınındaki bataklığa batırır.",
+    "explanation_en": "Norman sinks the vehicle in a swamp.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q14",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Norman Bates, ofisinde Marion ile konuşurken hangi hobisinden bahseder?",
+    "question_en": "What hobby does Norman Bates discuss with Marion in his office?",
+    "options_tr": [
+      "Fotoğrafçılık",
+      "Resim yapmak",
+      "Pul koleksiyonculuğu",
+      "Taksidermi (hayvan doldurma sanatı)"
+    ],
+    "options_en": [
+      "Photography",
+      "Painting",
+      "Stamp collecting",
+      "Taxidermy"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Norman, doldurulmuş kuşlarla dolu odasında taksidermi hobisinden bahseder.",
+    "explanation_en": "Norman discusses his hobby as a taxidermist.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q15",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion, parayı çaldıktan sonra şüpheli bir polisle karşılaşınca Bakersfield'da ne yapar?",
+    "question_en": "What does Marion do in Bakersfield after an encounter with a suspicious policeman?",
+    "options_tr": [
+      "Arabasını değiştirir (switches cars)",
+      "Polise teslim olur",
+      "Parayı yakar",
+      "Uçağa biner"
+    ],
+    "options_en": [
+      "Switches cars",
+      "Turns herself in",
+      "Burns the money",
+      "Boards a plane"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Marion, dikkat çekmemek için Bakersfield'da arabasını değiştirir.",
+    "explanation_en": "Marion switches cars in Bakersfield after an encounter with a suspicious policeman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q16",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Psycho filminin bütçesi ne kadardı?",
+    "question_en": "What was the budget of Psycho (1960)?",
+    "options_tr": [
+      "3 milyon dolar",
+      "806.947 dolar",
+      "5 milyon dolar",
+      "250.000 dolar"
+    ],
+    "options_en": [
+      "$3 million",
+      "$806,947",
+      "$5 million",
+      "$250,000"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Psycho sadece 806.947 dolarlık düşük bir bütçeyle çekilmiş, gişede 50 milyon dolar kazanmıştır.",
+    "explanation_en": "Psycho was made on a budget of $806,947 and grossed $50 million.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q17",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Alfred Hitchcock'un geleneksel cameo (kısa görünüm) sahnesi Psycho'da nerededir?",
+    "question_en": "Where does Alfred Hitchcock make his cameo appearance in Psycho?",
+    "options_tr": [
+      "Bates Motel resepsiyonunda",
+      "Polis karakolunda",
+      "Marion'ın işyerinin dışında pencereden görünen kovboy şapkalı adam olarak",
+      "Bataklık kenarında"
+    ],
+    "options_en": [
+      "At Bates Motel reception",
+      "At the police station",
+      "Outside Marion's workplace, wearing a Stetson hat seen through a window",
+      "By the swamp"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hitchcock, filmin başında Marion'ın çalıştığı emlak ofisinin dışındaki kaldırımda Stetson şapkasıyla görülür.",
+    "explanation_en": "Hitchcock is seen through a window—wearing a Stetson hat—standing outside Marion's workplace.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q18",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ekşi Şeyler'deki yapım notuna göre duş sahnesinde ve Dedektif Arbogast sahnesinde Anthony Perkins'in yerine kimler kullanılmıştır?",
+    "question_en": "According to production notes, who stood in for Anthony Perkins in the shower scene and the Arbogast staircase scene?",
+    "options_tr": [
+      "Sadece maketler",
+      "Janet Leigh'nin eşi",
+      "Hitchcock'un kendisi",
+      "Duş sahnesinde yüzleri siyaha boyanmış iki kadın oyuncu, Arbogast sahnesinde ise üstten çekimle cüce bir oyuncu"
+    ],
+    "options_en": [
+      "Only mannequins",
+      "Janet Leigh's husband",
+      "Hitchcock himself",
+      "Two female actors with darkened faces in the shower scene, and a dwarf actor in the Arbogast scene"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Anthony Perkins kadın kılığına yalnızca filmin sonundaki mahzen sahnesinde girmiştir; duşta iki kadın oyuncu, Arbogast sahnesinde ise cüce bir oyuncu kullanılmıştır.",
+    "explanation_en": "Perkins only dressed in drag for the final cellar sequence; two female actors were used in the shower scene and a dwarf actor for Arbogast's murder.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q19",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Norman Bates'in Marion'ı gözetlediği deliği saklayan tablo hangi ünlü ressamın 'Susanna and the Elders' eserinden esinlenilmiştir?",
+    "question_en": "The painting hiding Norman Bates' peephole was inspired by 'Susanna and the Elders' by which Italian Baroque painter?",
+    "options_tr": [
+      "Artemisia Gentileschi",
+      "Caravaggio",
+      "Titian",
+      "Tintoretto"
+    ],
+    "options_en": [
+      "Artemisia Gentileschi",
+      "Caravaggio",
+      "Titian",
+      "Tintoretto"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tablo, İtalyan barok ressamı Artemisia Gentileschi'nin 'Susanna and the Elders' tablolarından esinlenilmiştir.",
+    "explanation_en": "The painting was inspired by 'Susanna and the Elders' by Italian Baroque painter Artemisia Gentileschi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q20",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Psycho, ABD ana akım sinema ve televizyon tarihinde ilk kez hangi gündelik görüntüyü göstererek sansürcüleri endişelendirmiştir?",
+    "question_en": "What everyday sight appeared in mainstream U.S. film for the first time in Psycho, concerning censors?",
+    "options_tr": [
+      "Bir çiftin aynı yatakta yatması",
+      "Sifonu çekilen bir tuvalet (flushing toilet)",
+      "Sigara içen bir kadın",
+      "Bıçak bileylenmesi"
+    ],
+    "options_en": [
+      "A couple in the same bed",
+      "A flushing toilet (with torn-up note paper visible)",
+      "A woman smoking",
+      "Sharpening a knife"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Marion'ın yırtılmış not kağıtlarını tuvalete atıp sifonu çekmesi, ABD ana akım sinemasında gösterilen ilk sifon çekme sahnesiydi.",
+    "explanation_en": "Marion was shown flushing a toilet; no flushing toilet had appeared in mainstream U.S. film or TV at that time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q21",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bates Motel'in bulunduğu kasaba olan Fairvale hangi ABD eyaletindedir?",
+    "question_en": "In which U.S. state is Fairvale (near the Bates Motel) located?",
+    "options_tr": [
+      "Arizona",
+      "Nevada",
+      "Kaliforniya",
+      "Oregon"
+    ],
+    "options_en": [
+      "Arizona",
+      "Nevada",
+      "California",
+      "Oregon"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Marion, Phoenix (Arizona)'dan yola çıkar ve Fairvale (Kaliforniya) yakınlarındaki Bates Motel'e sığınır.",
+    "explanation_en": "Marion drives from Phoenix, Arizona, toward Fairvale, California.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q22",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yerel şerif Al Chambers, Lila ve Sam'e Norman'ın annesinin 10 yıl önce nasıl öldüğünü anlatır?",
+    "question_en": "How does local sheriff Al Chambers say Norman's mother died 10 years earlier?",
+    "options_tr": [
+      "Trafik kazasında",
+      "Kalp krizinden",
+      "Yangında",
+      "Sevgilisiyle birlikte striknin (strychnine) zehirlenmesiyle intihar ederek"
+    ],
+    "options_en": [
+      "In a car crash",
+      "From a heart attack",
+      "In a fire",
+      "Suicide with her lover by strychnine poisoning"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Şerif, Norman'ın annesinin 10 yıl önce sevgilisiyle birlikte striknin zehirlenmesiyle intihar ettiğini söyler.",
+    "explanation_en": "Sheriff Al Chambers tells them Norman's mother killed herself and her lover with strychnine poisoning 10 years earlier.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q23",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lila Crane, Bates evinde Norman'ın annesinin mumyalanmış cesedini nerede bulur?",
+    "question_en": "Where does Lila discover the mummified body of Norman's mother?",
+    "options_tr": [
+      "Meyve mahzeninde (fruit cellar)",
+      "Çatı katında",
+      "Mutfakta",
+      "Yatak odasında"
+    ],
+    "options_en": [
+      "In the fruit cellar",
+      "In the attic",
+      "In the kitchen",
+      "In the bedroom"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lila, meyve mahzeninde (fruit cellar) saklanırken Norman'ın annesinin mumyalanmış cesedini bulur.",
+    "explanation_en": "Lila hides in the fruit cellar and discovers the mummified body of Norman's mother.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q24",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Psycho filminin senaristi kimdir?",
+    "question_en": "Who wrote the screenplay for Psycho (1960)?",
+    "options_tr": [
+      "John Michael Hayes",
+      "Joseph Stefano",
+      "Ernest Lehman",
+      "Ben Hecht"
+    ],
+    "options_en": [
+      "John Michael Hayes",
+      "Joseph Stefano",
+      "Ernest Lehman",
+      "Ben Hecht"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Senaryo Joseph Stefano tarafından yazılmıştır.",
+    "explanation_en": "The screenplay was written by Joseph Stefano.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q25",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Psycho filminin süresi kaç dakikadır?",
+    "question_en": "What is the running time of Psycho (1960)?",
+    "options_tr": [
+      "95 dakika",
+      "128 dakika",
+      "109 dakika",
+      "140 dakika"
+    ],
+    "options_en": [
+      "95 minutes",
+      "128 minutes",
+      "109 minutes",
+      "140 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin süresi 109 dakikadır.",
+    "explanation_en": "The running time of Psycho is 109 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q26",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin dağıtımını hangi stüdyo yapmıştır?",
+    "question_en": "Which studio distributed Psycho (1960)?",
+    "options_tr": [
+      "Universal Pictures",
+      "MGM",
+      "Warner Bros.",
+      "Paramount Pictures"
+    ],
+    "options_en": [
+      "Universal Pictures",
+      "MGM",
+      "Warner Bros.",
+      "Paramount Pictures"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Psycho, Paramount Pictures tarafından dağıtılmıştır.",
+    "explanation_en": "Psycho was distributed by Paramount Pictures.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q27",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Duş sahnesi filmde yaklaşık ne kadar sürer (ekran süresi olarak)?",
+    "question_en": "Approximately how long does the finished shower sequence run in Psycho?",
+    "options_tr": [
+      "45 saniye – 3 dakika (Wikipedia'ya göre bitmiş sahne yaklaşık 3 dakika, Ekşi Şeyler'e göre bıçaklama anı 45 saniye)",
+      "10 dakika",
+      "15 saniye",
+      "7 dakika"
+    ],
+    "options_en": [
+      "Around 3 minutes (with the attack itself ~45 seconds)",
+      "10 minutes",
+      "15 seconds",
+      "7 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bitmiş duş sekansı yaklaşık 3 dakika sürer (bıçaklama bölümü 45 saniyedir).",
+    "explanation_en": "The finished shower scene runs some three minutes (with the stabbing itself lasting 45 seconds).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q28",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion Crane'in Bates Motel'e sığınmasına hangi doğa olayı sebep olur?",
+    "question_en": "What forces Marion to stop at the secluded Bates Motel?",
+    "options_tr": [
+      "Yoğun sis",
+      "Şiddetli yağmur fırtınası (rainstorm)",
+      "Kar fırtınası",
+      "Deprem"
+    ],
+    "options_en": [
+      "Dense fog",
+      "A rainstorm",
+      "A snowstorm",
+      "An earthquake"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Şiddetli bir yağmur fırtınası Marion'ı ana yoldan saptırıp Bates Motel'e sığınmaya zorlar.",
+    "explanation_en": "A rainstorm forces Marion to stop at the secluded Bates Motel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q29",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Norman Bates, Marion'ı otele kaydederken hangi detayı fark eder?",
+    "question_en": "How does Marion register at the Bates Motel?",
+    "options_tr": [
+      "Kendi gerçek adıyla",
+      "Adını yazmadan",
+      "Sahte bir isimle (alias)",
+      "Sam Loomis adıyla"
+    ],
+    "options_en": [
+      "Under her real name",
+      "Without signing",
+      "Using an alias",
+      "As Sam Loomis"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Marion, otele sahte bir isim (alias) kullanarak kayıt yaptırır.",
+    "explanation_en": "Marion registers at the motel using an alias.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q30",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda polis karakolunda Norman'ın zihinsel durumunu açıklayan kimdir?",
+    "question_en": "Who explains Norman's split personality at the police station at the end of the film?",
+    "options_tr": [
+      "Şerif Chambers",
+      "Sam Loomis",
+      "Dedektif Arbogast",
+      "Bir psikiyatrist (psychiatrist)"
+    ],
+    "options_en": [
+      "Sheriff Chambers",
+      "Sam Loomis",
+      "Detective Arbogast",
+      "A psychiatrist"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bir psikiyatrist, Lila, Sam ve Şerif Chambers'a 'Anne' kişiliğinin artık Norman'ın kişiliğini tamamen ele geçirdiğini açıklar.",
+    "explanation_en": "A psychiatrist explains to Lila, Sam, and Chambers that 'Mother' has now completely submerged Norman's personality.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q31",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion Crane'in erkek arkadaşı Sam Loomis ile evlenmesini engelleyen sebep nedir?",
+    "question_en": "Why is Sam Loomis delaying his marriage to Marion Crane?",
+    "options_tr": [
+      "Borçları nedeniyle (his debts)",
+      "Ailesi izin vermediği için",
+      "Başka bir şehirde yaşadığı için",
+      "İşsiz olduğu için"
+    ],
+    "options_en": [
+      "Because of his debts",
+      "His family disapproves",
+      "He lives in another city",
+      "He is unemployed"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sam Loomis'in borçlarının evlenmelerini geciktirdiğinden şikayet etmesi üzerine Marion 40.000 doları çalar.",
+    "explanation_en": "Marion embezzles the money after hearing Sam complain that his debts are delaying their marriage.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q32",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion Crane'in hikayesinin başlangıcında parayı çaldığı şehir hangisidir?",
+    "question_en": "In which city does Marion Crane embezzle the $40,000 at the start of Psycho?",
+    "options_tr": [
+      "Los Angeles",
+      "Phoenix, Arizona",
+      "San Francisco",
+      "Dallas"
+    ],
+    "options_en": [
+      "Los Angeles",
+      "Phoenix, Arizona",
+      "San Francisco",
+      "Dallas"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film Arizona'nın Phoenix şehrinde başlar.",
+    "explanation_en": "The film begins in Phoenix, Arizona.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q33",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bates Motel'in yapısı ve Norman'ın evi nasıl konumlanmıştır?",
+    "question_en": "How is the Bates house positioned relative to the Bates Motel?",
+    "options_tr": [
+      "Deniz kenarında",
+      "Ormanın içinde kilometrelerce uzakta",
+      "Motelin tepesinde, otele yukarıdan bakan bir konumda (whose house overlooks the motel)",
+      "Motelin altında"
+    ],
+    "options_en": [
+      "By the sea",
+      "Miles away in the woods",
+      "Overlooking the motel",
+      "Underneath the motel"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bates ailesinin gotik görünümlü evi tepeden Bates Motel'e bakmaktadır.",
+    "explanation_en": "The Bates house overlooks the motel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q34",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Norman, Marion'ı öldürüldükten sonra bulduğunda ne zanneder?",
+    "question_en": "When Norman runs to the motel and finds Marion dead, what does he assume?",
+    "options_tr": [
+      "Hırsız girdiğini",
+      "Polisin geldiğini",
+      "Marion'ın intihar ettiğini",
+      "Annesinin cinayeti işlediğini"
+    ],
+    "options_en": [
+      "A burglar broke in",
+      "Police arrived",
+      "Marion committed suicide",
+      "That his mother committed the murder"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Norman, cinayeti annesinin işlediğini sanarak telaşla odayı temizler.",
+    "explanation_en": "Norman hurriedly cleans up the murder scene, believing his mother killed her.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q35",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Norman, ofisinde Marion ile konuşurken insanların içinde bulunduğu durum için hangi metaforu kullanır?",
+    "question_en": "What phrase does Norman use in his office to describe how everyone is stuck in life?",
+    "options_tr": [
+      "'Kaçamadıkları özel bir tuzak' ('private trap')",
+      "'Büyük bir labirent'",
+      "'Karanlık bir orman'",
+      "'Sonsuz bir rüya'"
+    ],
+    "options_en": [
+      "'A private trap' they cannot escape",
+      "'A grand maze'",
+      "'A dark forest'",
+      "'An endless dream'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Norman herkesin kaçamadığı 'özel bir tuzak' (private trap) içinde olduğunu söyler.",
+    "explanation_en": "He discusses how everyone is in a 'private trap' they cannot escape.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q36",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion, Bates Motel'de geçirdiği gecenin ardından sabah için nasıl bir karar almıştı?",
+    "question_en": "What decision does Marion make right before taking her fateful shower?",
+    "options_tr": [
+      "Meksika'ya kaçmaya",
+      "Sabah Phoenix'e dönüp çaldığı parayı geri vermeye",
+      "Norman ile evlenmeye",
+      "Polise gitmeye"
+    ],
+    "options_en": [
+      "Flee to Mexico",
+      "Drive back to Phoenix in the morning to return the stolen money",
+      "Marry Norman",
+      "Go to the police"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Marion ertesi sabah Phoenix'e dönüp parayı iade etmeye karar vermiştir.",
+    "explanation_en": "Marion decides to drive back to Phoenix in the morning to return the stolen money.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q37",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lila ve Sam, Arbogast'tan haber alamayınca Bates Motel'e nasıl giderler?",
+    "question_en": "What do Lila and Sam do at the Bates Motel when convinced something happened to Arbogast?",
+    "options_tr": [
+      "Polisi arayıp beklerler",
+      "Uzaktan dürbünle izlerler",
+      "Müşteri gibi otele giriş yaparlar (check in)",
+      "Gece camı kırarlar"
+    ],
+    "options_en": [
+      "Call police and wait",
+      "Watch with binoculars",
+      "Drive to the motel and check in",
+      "Break a window at night"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lila ve Sam otele müşteri gibi kayıt yaptırırlar; Sam ofiste Norman'ı oyalarken Lila eve gizlice girer.",
+    "explanation_en": "Lila and Sam drive to the motel and check in; Sam distracts Norman while Lila sneaks into the house.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q38",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Norman, meyve mahzeninde Lila'ya bıçakla saldırdığında kimin kılığındadır?",
+    "question_en": "What is Norman wearing when he enters the cellar and attacks Lila with a knife?",
+    "options_tr": [
+      "Takım elbise",
+      "Yağmurluk",
+      "Polis üniforması",
+      "Elbise ve peruk (a dress and a wig)"
+    ],
+    "options_en": [
+      "A suit",
+      "A raincoat",
+      "A police uniform",
+      "A dress and a wig"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Norman, annesi gibi giyinmiş olarak (elbise ve peruk takarak) mahzene iner ve Lila'ya saldırır.",
+    "explanation_en": "Norman, wearing a dress and a wig, enters the cellar and attacks Lila with a knife.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q39",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Norman'ın Lila'ya saldırdığı anda onu kim etkisiz hale getirir?",
+    "question_en": "Who subdues Norman when he attacks Lila in the cellar?",
+    "options_tr": [
+      "Sam Loomis",
+      "Şerif Chambers",
+      "Arbogast",
+      "Marion"
+    ],
+    "options_en": [
+      "Sam Loomis",
+      "Sheriff Chambers",
+      "Arbogast",
+      "Marion"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kendine gelen Sam Loomis mahzene yetişip Norman'ı etkisiz hale getirir.",
+    "explanation_en": "Norman is subdued by a recovered Sam Loomis.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q40",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Psikiyatristin açıklamasına göre Norman, annesini ve sevgilisini neden öldürmüştür?",
+    "question_en": "According to the psychiatrist, why did Norman murder his mother and her lover?",
+    "options_tr": [
+      "Miras için",
+      "Kıskançlık nedeniyle (out of jealousy)",
+      "Kaza sonucu",
+      "Parayı çaldıkları için"
+    ],
+    "options_en": [
+      "For inheritance",
+      "Out of jealousy",
+      "By accident",
+      "They stole money"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Norman, otoriter annesini ve sevgilisini kıskançlık yüzünden öldürmüş, ardından suçlulukla baş edemeyip cesedini çalmıştır.",
+    "explanation_en": "Norman murdered his domineering mother and her lover out of jealousy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q41",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Psycho filminin ABD'de New York prömiyer tarihi nedir?",
+    "question_en": "When did Psycho premiere in New York City?",
+    "options_tr": [
+      "1 Ocak 1961",
+      "8 Eylül 1960",
+      "16 Haziran 1960",
+      "15 Mayıs 1959"
+    ],
+    "options_en": [
+      "January 1, 1961",
+      "September 8, 1960",
+      "June 16, 1960",
+      "May 15, 1959"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film ilk olarak 16 Haziran 1960'ta New York'ta gösterilmiş, 8 Eylül 1960'ta ABD genelinde vizyona girmiştir.",
+    "explanation_en": "Psycho was released on June 16, 1960 (New York City) and September 8, 1960 (United States).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q42",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Psycho'nun yapım şirketi hangisidir?",
+    "question_en": "Which production company made Psycho (1960)?",
+    "options_tr": [
+      "Amblin",
+      "RKO",
+      "Universal Studios",
+      "Shamley Productions"
+    ],
+    "options_en": [
+      "Amblin",
+      "RKO",
+      "Universal Studios",
+      "Shamley Productions"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Psycho, Hitchcock'un televizyon şirketi Shamley Productions tarafından üretilmiştir.",
+    "explanation_en": "The production company was Shamley Productions.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q43",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ekşi Şeyler'deki bilgiye göre Norman Bates'in Marion'ı gözetlediği deliği gizleyen tablo kimin eserinden uyarlanmıştır?",
+    "question_en": "In the Ekşi Şeyler notes, the painting covering Norman's peephole is modeled after which work?",
+    "options_tr": [
+      "Susanna and the Elders",
+      "Mona Lisa",
+      "İnci Küpeli Kız",
+      "Venüs'ün Doğuşu"
+    ],
+    "options_en": [
+      "Susanna and the Elders",
+      "Mona Lisa",
+      "Girl with a Pearl Earring",
+      "The Birth of Venus"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tablo, Artemisia Gentileschi'nin 'Susanna and the Elders' tablosundan esinlenilerek çizilmiştir.",
+    "explanation_en": "The painting was inspired by Artemisia Gentileschi's 'Susanna and the Elders.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q44",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion Crane arabasını Bakersfield'da değiştirmeden önce şüpheli polis memuru ile nerede karşılaşır?",
+    "question_en": "Where does Marion's encounter with the suspicious policeman happen before she switches cars?",
+    "options_tr": [
+      "Bates Motel'de",
+      "Yol kenarında uyuyakaldığı arabasında",
+      "Bir restoranda",
+      "Bankada"
+    ],
+    "options_en": [
+      "At Bates Motel",
+      "Along the highway before reaching Bakersfield",
+      "At a restaurant",
+      "At the bank"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yolda şüpheli bir polisle karşılaştıktan sonra izini kaybettirmek için Bakersfield'da arabasını değiştirir.",
+    "explanation_en": "She switches cars in Bakersfield after an encounter with a suspicious policeman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q45",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Marion'ın patronunun ofisinden aldığı para hangi biçimdedir?",
+    "question_en": "In what form is the $40,000 Marion embezzles?",
+    "options_tr": [
+      "Çek",
+      "Altın külçe",
+      "Nakit (cash)",
+      "Hisse senedi"
+    ],
+    "options_en": [
+      "A check",
+      "Gold bullion",
+      "Cash",
+      "Stocks"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Marion 40.000 doları nakit olarak alır ve bir zarf içinde taşır.",
+    "explanation_en": "Marion Crane embezzles $40,000 in cash.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q46",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bates Motel'e gelen Dedektif Arbogast'ı tutan kişi kimdir?",
+    "question_en": "Why is private investigator Arbogast hired in Psycho?",
+    "options_tr": [
+      "Cinayetleri çözmek için",
+      "Oteli satın almak için",
+      "Norman'ı tutuklamak için",
+      "Çalınan 40.000 doları geri almak için"
+    ],
+    "options_en": [
+      "To solve murders",
+      "To buy the motel",
+      "To arrest Norman",
+      "To retrieve the stolen $40,000"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Arbogast, Marion'ın patronu tarafından çalınan parayı geri almak için tutulmuştur.",
+    "explanation_en": "Arbogast states that he has been hired to retrieve the stolen money.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q47",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lila, Norman'ın evine gizlice girdiğinde kimin odasında ipuçları görür?",
+    "question_en": "What happens while Sam distracts Norman in the motel office?",
+    "options_tr": [
+      "Lila Bateslerin evine gizlice girer",
+      "Sam polisi çağırır",
+      "Lila bataklığa gider",
+      "Sam parayı bulur"
+    ],
+    "options_en": [
+      "Lila sneaks into the Bateses' house",
+      "Sam calls police",
+      "Lila goes to the swamp",
+      "Sam finds the cash"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sam ofiste Norman'ı oyalarken Lila tepedeki Bates evine gizlice girer.",
+    "explanation_en": "Sam distracts Norman in the office while Lila sneaks into the Bateses' house.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q48",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Psikiyatrist, Norman'ın annesinin cesedini neden çalıp sakladığını söyler?",
+    "question_en": "Why did Norman steal his mother's corpse after killing her?",
+    "options_tr": [
+      "Polisten gizlemek için",
+      "Suçluluk duygusuna dayanamadığı için ve sanki hâlâ hayattaymış gibi davranmak amacıyla",
+      "Deney yapmak için",
+      "Satmak için"
+    ],
+    "options_en": [
+      "To hide from police",
+      "Unable to bear the guilt, treating her as if she were still alive",
+      "To experiment",
+      "To sell it"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Suçluluk duygusuna katlanamayan Norman, annesinin cesedini çalıp onu hayattaymış gibi yaşatmıştır.",
+    "explanation_en": "Unable to bear the guilt, he stole his mother's corpse and treated it as if she were still alive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q49",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Psycho filmi ağırlıklı olarak hangi türlerin birleşimidir?",
+    "question_en": "What genres is Psycho (1960) classified under?",
+    "options_tr": [
+      "Bilim Kurgu ve Aksiyon",
+      "Müzikal ve Komedi",
+      "Korku ve Gerilim (horror and thriller)",
+      "Western"
+    ],
+    "options_en": [
+      "Sci-Fi and Action",
+      "Musical and Comedy",
+      "Horror and thriller",
+      "Western"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Psycho, korku ve psikolojik gerilim türünün başyapıtlarından biridir.",
+    "explanation_en": "Psycho is a 1960 American horror and thriller film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_034_q50",
+    "showId": "movie_034",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Psycho dünya genelinde gişede ne kadar hasılat elde etmiştir?",
+    "question_en": "How much did Psycho (1960) gross at the box office?",
+    "options_tr": [
+      "5 milyon dolar",
+      "15 milyon dolar",
+      "100 milyon dolar",
+      "50 milyon dolar"
+    ],
+    "options_en": [
+      "$5 million",
+      "$15 million",
+      "$100 million",
+      "$50 million"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "806 bin dolarlık bütçesine karşın Psycho 50 milyon dolar gişe hasılatı elde etmiştir.",
+    "explanation_en": "Psycho grossed $50 million against a $806,947 budget.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

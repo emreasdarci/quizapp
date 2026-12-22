@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "movie_006_q01",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Baba 2'de genç Vito Corleone karakterini canlandırarak En İyi Yardımcı Erkek Oyuncu Oscar'ını kazanan aktör kimdir?",
+    "question_en": "Which actor won the Academy Award for Best Supporting Actor for playing the young Vito Corleone in The Godfather Part II?",
+    "options_tr": [
+      "Robert De Niro",
+      "Al Pacino",
+      "Robert Duvall",
+      "John Cazale"
+    ],
+    "options_en": [
+      "Robert De Niro",
+      "Al Pacino",
+      "Robert Duvall",
+      "John Cazale"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Robert De Niro, genç Vito Corleone performansıyla 47. Akademi Ödülleri'nde En İyi Yardımcı Erkek Oyuncu Oscar'ını kazandı.",
+    "explanation_en": "Robert De Niro won the Oscar for Best Supporting Actor at the 47th Academy Awards for his portrayal of young Vito Corleone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q02",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Michael Corleone'nin ailesiyle birlikte yaşadığı ve oğlunun İlk Komünyon kutlamasının yapıldığı yeni malikâne hangi gölün kıyısındadır?",
+    "question_en": "On the shore of which lake is Michael Corleone's new family compound located, where his son's First Communion party takes place?",
+    "options_tr": [
+      "Michigan Gölü",
+      "Tahoe Gölü",
+      "Erie Gölü",
+      "Mead Gölü"
+    ],
+    "options_en": [
+      "Lake Michigan",
+      "Lake Tahoe",
+      "Lake Erie",
+      "Lake Mead"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Corleone ailesi 1958 yılında Nevada'daki Tahoe Gölü kıyısında yer alan geniş malikânede yaşamaktadır.",
+    "explanation_en": "In 1958, the Corleone family resides at their sprawling estate on the Nevada shore of Lake Tahoe.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q03",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Michael Corleone, Havana'daki yılbaşı gecesi partisinde ailesine ihanet ettiğini anladığı ağabeyi Fredo'yu nasıl yüzleştirir?",
+    "question_en": "At the New Year's Eve party in Havana, how does Michael Corleone confront his brother Fredo after realizing his betrayal?",
+    "options_tr": [
+      "Onu balkondan iter",
+      "Silahını çıkarıp masaya koyar",
+      "Yüzünü kavrayıp dudaklarından öper",
+      "Onu Küba polisine ihbar eder"
+    ],
+    "options_en": [
+      "He pushes him off a balcony",
+      "He draws his gun and puts it on the table",
+      "He grabs his face and kisses him on the lips",
+      "He reports him to the Cuban police"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Michael, Fredo'yu dudaklarından öperek 'ölüm öpücüğünü' verir ve 'Bunun sen olduğunu biliyorum Fredo, kalbimi kırdın' der.",
+    "explanation_en": "Michael gives Fredo the 'kiss of death' on the lips and tells him, 'I know it was you, Fredo. You broke my heart.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q04",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Baba 2'nin yönetmeni ve Mario Puzo ile birlikte senaristi kimdir?",
+    "question_en": "Who directed The Godfather Part II and co-wrote its screenplay with Mario Puzo?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Brian De Palma",
+      "Sidney Lumet",
+      "Francis Ford Coppola"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Brian De Palma",
+      "Sidney Lumet",
+      "Francis Ford Coppola"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Francis Ford Coppola filmi yönetmiş, Mario Puzo ile senaryoyu yazmış ve her iki dalda da Oscar kazanmıştır.",
+    "explanation_en": "Francis Ford Coppola directed the film, co-wrote the screenplay with Mario Puzo, and won Oscars in both categories.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q05",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Michael Corleone'nin Küba'daki kumarhane yatırımları için iş birliği yaptığı, ancak aynı zamanda kendisine suikast düzenleten yaşlı suç patronu kimdir?",
+    "question_en": "Who is the aging crime boss with whom Michael Corleone partners for Cuban casino investments, while secretly orchestrating an assassination attempt on Michael?",
+    "options_tr": [
+      "Hyman Roth",
+      "Emilio Barzini",
+      "Virgil Sollozzo",
+      "Moe Greene"
+    ],
+    "options_en": [
+      "Hyman Roth",
+      "Emilio Barzini",
+      "Virgil Sollozzo",
+      "Moe Greene"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lee Strasberg'in canlandırdığı Hyman Roth, Michael'ın iş ortağı gibi görünse de Tahoe'daki suikastın arkasındaki isimdir.",
+    "explanation_en": "Portrayed by Lee Strasberg, Hyman Roth poses as Michael's business partner while secretly masterminding the Lake Tahoe assassination attempt.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q06",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1901 yılında dokuz yaşındaki Vito Andolini'nin ailesi öldürüldükten sonra kaçıp göçmen olarak ayak bastığı New York'taki giriş kapısı neresidir?",
+    "question_en": "After his family is murdered in 1901, through which New York immigration station does nine-year-old Vito Andolini enter the United States?",
+    "options_tr": [
+      "Coney Adası",
+      "Ellis Adası",
+      "Staten Adası",
+      "Roosevelt Adası"
+    ],
+    "options_en": [
+      "Coney Island",
+      "Ellis Island",
+      "Staten Island",
+      "Roosevelt Island"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Genç Vito, Sicilya'dan gemiyle gelerek Ellis Adası'ndan ABD'ye giriş yapar ve burada memurun hatasıyla 'Corleone' soyadını alır.",
+    "explanation_en": "Young Vito arrives by ship from Sicily at Ellis Island, where an immigration officer mistakenly gives him the surname 'Corleone.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q07",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki Sicilya'dan getirilen bu ürün kutusu, genç Vito Corleone ile ortaklarının New York'ta kurduğu meşhur şirketin hangi ticaretini temsil eder?",
+    "question_en": "This illustrated crate from Sicily represents the trade of the famous company founded in New York by young Vito Corleone and his partners. What product did they import?",
+    "options_tr": [
+      "Şarap fıçısı",
+      "Kahve çekirdeği",
+      "Zeytinyağı",
+      "Makarna"
+    ],
+    "options_en": [
+      "Wine barrels",
+      "Coffee beans",
+      "Olive oil",
+      "Pasta"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vito Corleone, en yakın arkadaşı Genco Abbandando'nun adını taşıyan Genco Pura Zeytinyağı Şirketi'ni kurar.",
+    "explanation_en": "Vito Corleone founds the Genco Pura Olive Oil Company, named after his closest friend Genco Abbandando.",
+    "imageAsset": "assets/images/questions/movie_006_q07.png",
+    "visualPrompt_en": "Vintage early 1900s Italian metal olive oil tin and wooden shipping crate with olive branch emblem on a New York warehouse table, warm sepia lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q08",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki Havana otel terasında ada haritası şeklinde kesilen bu pasta, kimin doğum günü kutlaması için hazırlanmıştır?",
+    "question_en": "This illustrated cake shaped like an island, cut on a Havana hotel terrace, was prepared for whose birthday celebration?",
+    "options_tr": [
+      "Michael Corleone",
+      "Fredo Corleone",
+      "Fulgencio Batista",
+      "Hyman Roth"
+    ],
+    "options_en": [
+      "Michael Corleone",
+      "Fredo Corleone",
+      "Fulgencio Batista",
+      "Hyman Roth"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Havana'daki toplantıda Amerikalı iş insanları ve mafya patronları, Hyman Roth'un doğum gününü Küba haritası şeklindeki pastayla kutlar.",
+    "explanation_en": "At the Havana summit, American businessmen and mobsters celebrate Hyman Roth's birthday with a cake shaped like Cuba.",
+    "imageAsset": "assets/images/questions/movie_006_q08.png",
+    "visualPrompt_en": "A grand white frosted celebration cake shaped like the island of Cuba resting on a silver tray on a sunlit 1950s Havana rooftop terrace, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q09",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Sakin göl suları, dua mırıltısı ve ardından gelen tek bir silah sesi, Tahoe Gölü'ndeki sandala binen hangi karakterin son anlarını hatırlatır?",
+    "question_en": "Gentle lake water, a whispered prayer, and a single gunshot evoke the final moments of which character aboard a boat on Lake Tahoe?",
+    "options_tr": [
+      "Fredo Corleone",
+      "Tom Hagen",
+      "Al Neri",
+      "Frank Pentangeli"
+    ],
+    "options_en": [
+      "Fredo Corleone",
+      "Tom Hagen",
+      "Al Neri",
+      "Frank Pentangeli"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Fredo, balık tutmak için Al Neri ile göle açılır; 'Hail Mary' duasını okurken Neri tarafından başından vurulur.",
+    "explanation_en": "Fredo goes fishing on the lake with Al Neri; while reciting the 'Hail Mary' prayer, Neri shoots him in the head.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_006_q09.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio sound design: calm water lapping against a wooden boat hull, a hushed prayer murmur, followed by a single distant muffled gunshot."
+  },
+  {
+    "id": "movie_006_q10",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu melankolik mandolin ve yaylı ezgisinin bestecisi olup Baba 2 ile En İyi Özgün Müzik Oscar'ını Carmine Coppola ile paylaşan İtalyan usta kimdir?",
+    "question_en": "Who is the Italian composer behind the film's melancholic mandolin and string themes who shared the Best Original Dramatic Score Oscar with Carmine Coppola?",
+    "options_tr": [
+      "Ennio Morricone",
+      "Nino Rota",
+      "Piero Piccioni",
+      "Riz Ortolani"
+    ],
+    "options_en": [
+      "Ennio Morricone",
+      "Nino Rota",
+      "Piero Piccioni",
+      "Riz Ortolani"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Nino Rota, Carmine Coppola ile birlikte Baba 2'nin unutulmaz müziklerini bestelemiş ve Oscar ödülünü kazanmıştır.",
+    "explanation_en": "Nino Rota composed the iconic score alongside Carmine Coppola, winning the Academy Award for Best Original Dramatic Score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_006_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s original studio recording in the style of a nostalgic Sicilian waltz using solo mandolin and warm strings, no copyrighted melody."
+  },
+  {
+    "id": "movie_006_q11",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Nevada Senatörü Pat Geary, kumarhane lisansları için Michael Corleone'den ne kadar nakit ödeme ve kâr payı talep eder?",
+    "question_en": "How much cash and percentage of gross profits does Nevada Senator Pat Geary demand from Michael Corleone for the gaming licenses?",
+    "options_tr": [
+      "100.000 dolar ve %10",
+      "500.000 dolar ve %2",
+      "250.000 dolar ve %5",
+      "1 milyon dolar ve %15"
+    ],
+    "options_en": [
+      "$100,000 and 10%",
+      "$500,000 and 2%",
+      "$250,000 and 5%",
+      "$1 million and 15%"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Senatör Geary, lisans bedeli olarak 250.000 dolar ve otellerin brüt gelirinin %5'ini ister; Michael ise teklifinin 'hiçbir şey' olduğunu söyler.",
+    "explanation_en": "Senator Geary demands $250,000 plus 5% of the gross from all four hotels; Michael famously replies that his offer is 'nothing.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q12",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Michael, Tahoe Gölü'ndeki suikast girişiminden sonra ailesinin geçici liderliğini (vekaleten Don) kime devreder?",
+    "question_en": "After the assassination attempt at Lake Tahoe, whom does Michael leave in charge as acting head of the Corleone family?",
+    "options_tr": [
+      "Fredo Corleone",
+      "Al Neri",
+      "Rocco Lampone",
+      "Tom Hagen"
+    ],
+    "options_en": [
+      "Fredo Corleone",
+      "Al Neri",
+      "Rocco Lampone",
+      "Tom Hagen"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Michael, güvenebileceği tek kişi olan üvey kardeşi ve aile avukatı Tom Hagen'ı vekaleten Don ilan ederek yola çıkar.",
+    "explanation_en": "Michael names his adopted brother and family lawyer Tom Hagen as acting Don, calling him the only person he completely trusts.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q13",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "New York'ta Clemenza'nın eski bölgesini yöneten ve Rosato kardeşlerle çatışan sadık Corleone kaptanı kimdir?",
+    "question_en": "Who is the loyal Corleone capo who took over Clemenza's old New York territory and clashes with the Rosato brothers?",
+    "options_tr": [
+      "Frank Pentangeli",
+      "Willi Cicci",
+      "Johnny Ola",
+      "Salvatore Tessio"
+    ],
+    "options_en": [
+      "Frank Pentangeli",
+      "Willi Cicci",
+      "Johnny Ola",
+      "Salvatore Tessio"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Frankie Five Angels' lakaplı Frank Pentangeli, New York operasyonlarını yürütür ancak Hyman Roth'un desteklediği Rosato kardeşlerle ters düşer.",
+    "explanation_en": "Frank Pentangeli, nicknamed 'Frankie Five Angels,' runs the New York operations but feuds with the Hyman Roth-backed Rosato brothers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q14",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Genç Vito Corleone, Little Italy mahallesinde haraç toplayan 'Kara El' lideri Don Fanucci'yi hangi etkinlik sırasında öldürür?",
+    "question_en": "During which Little Italy neighborhood event does young Vito Corleone assassinate the Black Hand extortionist Don Fanucci?",
+    "options_tr": [
+      "Noel ayini sırasında",
+      "San Gennaro Festivali sırasında",
+      "Bir boks maçı sırasında",
+      "Genco'nun düğünü sırasında"
+    ],
+    "options_en": [
+      "During Christmas Mass",
+      "During the Festa di San Gennaro",
+      "During a boxing match",
+      "During Genco's wedding"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Vito, San Gennaro şenliklerinin gürültüsünden faydalanarak çatılardan Fanucci'yi takip eder ve apartman girişinde onu vurur.",
+    "explanation_en": "Using the noise of the Festa di San Gennaro street festival as cover, Vito tracks Fanucci across the rooftops and shoots him in his apartment hallway.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q15",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fredo, Havana'daki bir gece kulübünde kimi daha önce hiç tanımadığını iddia ettikten sonra onunla o kulübe gittiğini ağzından kaçırarak kendini ele verir?",
+    "question_en": "At a Havana nightclub, Fredo accidentally gives himself away by admitting he had been there before with whom, after previously claiming they had never met?",
+    "options_tr": [
+      "Tony Rosato",
+      "Pat Geary",
+      "Johnny Ola",
+      "Don Ciccio"
+    ],
+    "options_en": [
+      "Tony Rosato",
+      "Pat Geary",
+      "Johnny Ola",
+      "Don Ciccio"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fredo, Hyman Roth'un sağ kolu Johnny Ola'yı tanımadığını söylemişti; ancak gece kulübünde 'Johnny Ola beni buraya getirmişti' diyerek ihanetini açığa vurur.",
+    "explanation_en": "Fredo had denied knowing Hyman Roth's right-hand man Johnny Ola, but lets slip at the nightclub that Johnny Ola had taken him there before.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q16",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Michael, Senato komitesinde kendisine karşı tanıklık yapmaya hazırlanan Frank Pentangeli'yi susturmak için duruşma salonuna Sicilya'dan kimi getirir?",
+    "question_en": "To silence Frank Pentangeli before he testifies against Michael at the Senate hearing, whom does Michael bring from Sicily into the hearing room?",
+    "options_tr": [
+      "Pentangeli'nin eski karısını",
+      "Don Tommasino'yu",
+      "Rosato kardeşlerin babasını",
+      "Pentangeli'nin ağabeyi Vincenzo'yu"
+    ],
+    "options_en": [
+      "Pentangeli's ex-wife",
+      "Don Tommasino",
+      "The Rosato brothers' father",
+      "Pentangeli's older brother Vincenzo"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ağabeyi Vincenzo Pentangeli'nin sessizce duruşma salonunda oturduğunu gören Frank, ailesini korumak için FBI'a yalan söylediğini iddia ederek ifadesini geri çeker.",
+    "explanation_en": "Seeing his older brother Vincenzo sitting silently in the hearing room, Frank recants his testimony and claims he lied to the FBI.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q17",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kay Adams, Michael ile yüzleştiği büyük tartışmada düşük yaptığını sandığı hamilelikle ilgili hangi sarsıcı gerçeği açıklar?",
+    "question_en": "During her explosive confrontation with Michael, what shocking truth does Kay Adams reveal about what he believed was a miscarriage?",
+    "options_tr": [
+      "Bebeği bilerek kürtajla aldırdığını",
+      "Çocuğun başka bir adamdan olduğunu",
+      "Bebeği gizlice evlatlık verdiğini",
+      "Hiç hamile kalmadığını"
+    ],
+    "options_en": [
+      "That it was actually an abortion",
+      "That the child belonged to another man",
+      "That she secretly gave the baby up for adoption",
+      "That she was never pregnant"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kay, Michael'ın suç imparatorluğuna bir erkek çocuk daha getirmek istemediği için kürtaj yaptırdığını itiraf eder ve Michael ona tokat atar.",
+    "explanation_en": "Kay confesses she had an abortion because she refused to bring another son into Michael's criminal world, prompting Michael to strike her.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q18",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu rulo halindeki eşya, genç Peter Clemenza'nın Vito Corleone'yi ilk kez dahil ettiği ev hırsızlığında çaldıkları hangi nesnedir?",
+    "question_en": "This illustrated rolled item is stolen in the first burglary young Peter Clemenza brings Vito Corleone along on. What are they stealing?",
+    "options_tr": [
+      "Antika bir tablo",
+      "Değerli bir halı",
+      "Gümüş şamdan seti",
+      "Kürk manto"
+    ],
+    "options_en": [
+      "An antique painting",
+      "An expensive rug",
+      "A silver candelabra set",
+      "A fur coat"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Genç Clemenza, Vito'yu lüks bir daireye götürerek pahalı bir halıyı çalmasına yardım etmesini ister; polis kapıyı çalınca gerilimli bir an yaşanır.",
+    "explanation_en": "Young Clemenza recruits Vito to help steal an expensive rug from a wealthy apartment, nearly getting caught when a policeman knocks on the door.",
+    "imageAsset": "assets/images/questions/movie_006_q18.png",
+    "visualPrompt_en": "A rolled ornate Persian rug resting on a polished hardwood floor inside a dimly lit 1910s New York parlor with vintage furniture, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q19",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki beyaz havluya sarılı tabanca, genç Vito'nun Don Fanucci'yi öldürürken sesi bastırmak için kullandığı yöntemi gösterir. Vito bu sahnede koridoru karartmak için ne yapar?",
+    "question_en": "This illustrated revolver wrapped in a white towel shows how young Vito muffled his shots when killing Don Fanucci. What else does Vito do to darken the hallway beforehand?",
+    "options_tr": [
+      "Sigorta kutusunu kırar",
+      "Perdeleri kapatır",
+      "Tavan ampulünü gevşetir",
+      "Gaz lambasını söndürür"
+    ],
+    "options_en": [
+      "He smashes the fuse box",
+      "He closes the curtains",
+      "He unscrews the hallway lightbulb",
+      "He blows out a gas lamp"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vito, apartman koridorundaki ampulü gevşeterek ortamı karartır ve tabancasını beyaz bir havluya sararak Fanucci'ye ateş eder.",
+    "explanation_en": "Vito unscrews the lightbulb in the tenement hallway to plunge it into darkness before wrapping his revolver in a white towel to shoot Fanucci.",
+    "imageAsset": "assets/images/questions/movie_006_q19.png",
+    "visualPrompt_en": "A vintage 1910s revolver carefully wrapped in a folded white cloth towel beside a dimly glowing bare tungsten lightbulb in a shadowed corridor, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q20",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki altın telefon, Havana'daki toplantıda ABD'li bir şirketin temsilcisi tarafından kime hediye edilir?",
+    "question_en": "In the Havana meeting scene, to whom is this illustrated solid gold telephone presented as a gift by an American corporate representative?",
+    "options_tr": [
+      "Hyman Roth'a",
+      "Michael Corleone'ye",
+      "Senatör Pat Geary'ye",
+      "Başkan Fulgencio Batista'ya"
+    ],
+    "options_en": [
+      "To Hyman Roth",
+      "To Michael Corleone",
+      "To Senator Pat Geary",
+      "To President Fulgencio Batista"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Amerikalı telefon şirketi temsilcisi, Küba diktatörü Fulgencio Batista'ya som altından yapılmış bir telefon hediye eder.",
+    "explanation_en": "An American telephone company executive presents Cuban dictator Fulgencio Batista with a solid gold telephone during the summit.",
+    "imageAsset": "assets/images/questions/movie_006_q20.png",
+    "visualPrompt_en": "A gleaming solid gold 1950s rotary telephone displayed inside an open velvet-lined presentation box on a mahogany conference table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q21",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bir barda boğuşma sesi ve 'Michael Corleone selamlarını iletti!' repliği eşliğinde Tony Rosato kime suikast girişiminde bulunur?",
+    "question_en": "Accompanied by a struggle in a bar and the line 'Michael Corleone says hello!', whom does Tony Rosato attempt to garrote?",
+    "options_tr": [
+      "Frank Pentangeli",
+      "Johnny Ola",
+      "Rocco Lampone",
+      "Al Neri"
+    ],
+    "options_en": [
+      "Frank Pentangeli",
+      "Johnny Ola",
+      "Rocco Lampone",
+      "Al Neri"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tony Rosato, Frank Pentangeli'yi boğmaya çalışırken 'Michael Corleone selamlarını iletti!' diyerek suçu Michael'ın üzerine yıkar; ancak bir polisin içeri girmesiyle Frank kurtulur.",
+    "explanation_en": "While garroting Frank Pentangeli, Tony Rosato says 'Michael Corleone says hello!' to frame Michael, though a policeman walking in saves Frank's life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_006_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s dramatic voice actor recording in a gravelly New York accent delivering a cold mob greeting over faint barroom glass clinks."
+  },
+  {
+    "id": "movie_006_q22",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Gece yarısı cam kırılmaları ve otomatik tüfek taramaları, Tahoe Gölü'ndeki malikânede hangi odanın kurşun yağmuruna tutulduğu sahneyi çağrıştırır?",
+    "question_en": "Shattering glass and rapid submachine-gun fire in the dead of night recall the attack on which room at the Lake Tahoe estate?",
+    "options_tr": [
+      "Çalışma ofisi",
+      "Michael ve Kay'in yatak odası",
+      "Kayıkhane",
+      "Yemek salonu"
+    ],
+    "options_en": [
+      "The study",
+      "Michael and Kay's bedroom",
+      "The boathouse",
+      "The dining room"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Suikastçılar gece vakti Michael ve Kay'in yatak odası pencerelerinden içeri makineli tüfeklerle ateş açar; Michael yere atlayarak Kay ile birlikte kurtulur.",
+    "explanation_en": "Assassins open fire with submachine guns through the bedroom windows of Michael and Kay; Michael tackles Kay to the floor and both survive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_006_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s studio sound effects: rapid burst of vintage submachine gun fire accompanied by shattering window glass and billowing drapes."
+  },
+  {
+    "id": "movie_006_q23",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1901 yılında Sicilya'nın Corleone kasabasında dokuz yaşındaki Vito'nun babası Antonio, ağabeyi Paolo ve annesini öldürten yerel mafya lideri kimdir?",
+    "question_en": "Who is the local Mafia chieftain in Corleone, Sicily, responsible for the 1901 murders of nine-year-old Vito's father Antonio, brother Paolo, and mother?",
+    "options_tr": [
+      "Don Tommasino",
+      "Don Fanucci",
+      "Don Francesco Ciccio",
+      "Don Zaluchi"
+    ],
+    "options_en": [
+      "Don Tommasino",
+      "Don Fanucci",
+      "Don Francesco Ciccio",
+      "Don Zaluchi"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Don Francesco Ciccio, Vito'nun babasını, ağabeyini ve ona yalvarmaya gelen annesini öldürtür; yıllar sonra yetişkin Vito Sicilya'ya dönüp intikamını alır.",
+    "explanation_en": "Don Francesco Ciccio has Vito's father, brother, and mother killed; years later, an adult Vito returns to Sicily to exact his revenge.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q24",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ellis Adası'na varan dokuz yaşındaki Vito, hangi bulaşıcı hastalık nedeniyle üç ay boyunca karantinada tutulur?",
+    "question_en": "Upon arriving at Ellis Island, for which infectious disease is nine-year-old Vito quarantined for three months?",
+    "options_tr": [
+      "Tüberküloz",
+      "Kolera",
+      "Tifüs",
+      "Çiçek hastalığı"
+    ],
+    "options_en": [
+      "Tuberculosis",
+      "Cholera",
+      "Typhus",
+      "Smallpox"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Muayenede çiçek hastalığı tespit edilen genç Vito üç ay karantinada kalır ve odasının penceresinden Özgürlük Heykeli'ne bakarak Sicilya türküsü söyler.",
+    "explanation_en": "Diagnosed with smallpox during inspection, young Vito is quarantined for three months, singing a Sicilian folk song while gazing at the Statue of Liberty.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q25",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Tom Hagen, Senatör Pat Geary'yi Corleone ailesinin kontrolü altına almak için onu Carson City'de nasıl bir tuzağa düşürür?",
+    "question_en": "How does Tom Hagen trap Senator Pat Geary in Carson City to bring him under the Corleone family's control?",
+    "options_tr": [
+      "Bir genelev odasında ölü bir kadınla uyanmasını sağlar",
+      "Rüşvet alırken gizli kameraya çeker",
+      "Seçim sandıklarına hile karıştırmakla tehdit eder",
+      "Kumar borçlarını satın alarak şantaj yapar"
+    ],
+    "options_en": [
+      "He frames him waking up with a dead prostitute in a brothel",
+      "He secretly films him accepting a bribe",
+      "He threatens to expose election fraud",
+      "He buys up his gambling debts to blackmail him"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Senatör Geary, Fredo'nun işlettiği genelevde baygın haldeyken odasına ölü bir kadın yerleştirilir; Tom Hagen olayı örtbas ederek Senatör'ün sadakatini kazanır.",
+    "explanation_en": "Senator Geary is framed with a dead prostitute in a brothel run by Fredo; Tom Hagen steps in to make the problem disappear, securing Geary's loyalty.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q26",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Genç Vito, Little Italy'deki Abbandando bakkalındaki işini neden kaybeder?",
+    "question_en": "Why does young Vito lose his job at the Abbandando grocery store in Little Italy?",
+    "options_tr": [
+      "Kasadan para çalmakla suçlandığı için",
+      "Don Fanucci, dükkan sahibini kendi yeğenini işe almaya zorladığı için",
+      "Bakkal yangında kül olduğu için",
+      "Genco ile kavga ettiği için"
+    ],
+    "options_en": [
+      "He is accused of stealing from the register",
+      "Don Fanucci forces the owner to hire Fanucci's nephew instead",
+      "The grocery store burns down",
+      "He has a falling out with Genco"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Don Fanucci, Signor Abbandando'yu tehdit ederek kendi yeğenine iş vermesini ister; Abbandando üzülerek Vito'yu işten çıkarmak zorunda kalır.",
+    "explanation_en": "Don Fanucci intimidates Signor Abbandando into giving Vito's job to Fanucci's nephew, forcing the heartbroken grocer to let Vito go.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q27",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin sonundaki infaz montajında, Hyman Roth'u Miami Uluslararası Havalimanı'nda gazeteci kılığında vurarak öldüren Corleone adamı kimdir?",
+    "question_en": "During the climax montage of executions, which Corleone operative disguises himself as a reporter to assassinate Hyman Roth at Miami International Airport?",
+    "options_tr": [
+      "Al Neri",
+      "Willi Cicci",
+      "Rocco Lampone",
+      "Luca Brasi"
+    ],
+    "options_en": [
+      "Al Neri",
+      "Willi Cicci",
+      "Rocco Lampone",
+      "Luca Brasi"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rocco Lampone, gazeteci kılığında kalabalığın arasına sızarak Hyman Roth'u vurur ve hemen ardından federal ajanlar tarafından öldürülür.",
+    "explanation_en": "Rocco Lampone slips through the crowd disguised as a journalist, fatally shoots Hyman Roth, and is immediately gunned down by federal agents.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q28",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmin sonundaki 7 Aralık 1941 tarihli geri dönüş (flashback) sahnesinde, Vito'nun doğum günü yemeğinde Michael ailesine hangi sürpriz kararı duyurur?",
+    "question_en": "In the final flashback set on December 7, 1941, at Vito's birthday dinner, what surprising decision does Michael announce to his family?",
+    "options_tr": [
+      "Kay ile evleneceğini",
+      "Sicilya'ya taşınacağını",
+      "Hukuk fakültesini bıraktığını",
+      "ABD Deniz Piyadelerine gönüllü yazıldığını"
+    ],
+    "options_en": [
+      "That he is marrying Kay",
+      "That he is moving to Sicily",
+      "That he dropped out of law school",
+      "That he has enlisted in the U.S. Marines"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Pearl Harbor saldırısının yaşandığı gün Michael, ABD Deniz Piyadelerine yazıldığını açıklar; Sonny öfkelenirken onu tebrik eden tek kişi Fredo olur.",
+    "explanation_en": "On the day of the Pearl Harbor attack, Michael announces he has enlisted in the U.S. Marines; Sonny is furious, and Fredo is the only one who congratulates him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q29",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu nesne, Tom Hagen ile Roma İmparatorluğu'ndaki komplocular üzerine sohbet eden Frank Pentangeli'nin FBI tesisindeki sonunu simgeler. Pentangeli hayatını nasıl sonlandırır?",
+    "question_en": "This illustrated bathroom scene symbolizes Frank Pentangeli's fate at the FBI compound after discussing Roman conspirators with Tom Hagen. How does Pentangeli end his life?",
+    "options_tr": [
+      "Küvette bileklerini keserek",
+      "Zehirli şarap içerek",
+      "Kendini asarak",
+      "Gardiyanın silahıyla"
+    ],
+    "options_en": [
+      "By slitting his wrists in a bathtub",
+      "By drinking poisoned wine",
+      "By hanging himself",
+      "With a guard's pistol"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tom Hagen, Roma'da başarısız komplocuların ailelerini kurtarmak için intihar ettiklerini hatırlatır; bunun üzerine Frank Pentangeli küvette bileklerini keser.",
+    "explanation_en": "Tom Hagen reminds him how failed Roman conspirators killed themselves to protect their families; Pentangeli then slits his wrists in a bathtub.",
+    "imageAsset": "assets/images/questions/movie_006_q29.png",
+    "visualPrompt_en": "A quiet 1950s white porcelain clawfoot bathtub with a small safety razor resting on the edge in a pale tiled room, somber moody lighting, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q30",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu Sicilya villasında, yetişkin Vito Corleone yaşlı Don Ciccio'nun kulağına kimin adını fısıldadıktan sonra onu bıçaklar?",
+    "question_en": "At this illustrated Sicilian villa, whose name does adult Vito Corleone whisper into the elderly Don Ciccio's ear right before stabbing him?",
+    "options_tr": [
+      "Genco Abbandando",
+      "Babası Antonio Andolini",
+      "Ağabeyi Paolo Andolini",
+      "Don Tommasino"
+    ],
+    "options_en": [
+      "Genco Abbandando",
+      "His father Antonio Andolini",
+      "His brother Paolo Andolini",
+      "Don Tommasino"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Vito, ağır işiten Don Ciccio'nun iyice yaklaşmasını sağlar, babasının adı olan 'Antonio Andolini'yi söyler ve intikam bıçağını saplar.",
+    "explanation_en": "Vito leans in close to the hard-of-hearing Don Ciccio, whispers his father's name 'Antonio Andolini,' and stabs him to avenge his family.",
+    "imageAsset": "assets/images/questions/movie_006_q30.png",
+    "visualPrompt_en": "A sun-drenched rustic Sicilian stone villa courtyard with wooden tables, olive trees, and a traditional folding pocketknife resting on a linen cloth, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q31",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Havana'da yılbaşı havai fişekleri ve kalabalık tezahüratları arasında Başkan Fulgencio Batista istifasını açıklarken şehre kimin devrimci güçleri girer?",
+    "question_en": "Amid New Year's Eve celebrations and sudden commotion in Havana as President Fulgencio Batista announces his resignation, whose rebel forces enter the city?",
+    "options_tr": [
+      "Emiliano Zapata'nın güçleri",
+      "Augusto Pinochet'nin güçleri",
+      "Fidel Castro'nun devrimcileri",
+      "Juan Perón'un destekçileri"
+    ],
+    "options_en": [
+      "Emiliano Zapata's forces",
+      "Augusto Pinochet's forces",
+      "Fidel Castro's rebels",
+      "Juan Perón's supporters"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1959 yılbaşı gecesinde Batista istifa edip ülkeden kaçar; Fidel Castro'nun devrimcileri Havana'ya girerken Michael da Küba'dan kaçmak zorunda kalır.",
+    "explanation_en": "On New Year's Eve 1958–1959, Batista resigns and flees as Fidel Castro's rebels take Havana, forcing Michael to escape Cuba.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_006_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s crowd ambiance: festive 1950s brass party music abruptly interrupted by distant sirens, shouting crowds, and street commotion."
+  },
+  {
+    "id": "movie_006_q32",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Senato oturumunda tokmak sesiyle başlayan duruşmada, Corleone ailesindeki 'tampon' (buffer) sistemini senatörlere anlatan eski tetikçi kimdir?",
+    "question_en": "In the Senate hearing opened by a gavel strike, which former Corleone enforcer testifies about the family's system of 'buffers'?",
+    "options_tr": [
+      "Rocco Lampone",
+      "Tony Rosato",
+      "Johnny Ola",
+      "Willi Cicci"
+    ],
+    "options_en": [
+      "Rocco Lampone",
+      "Tony Rosato",
+      "Johnny Ola",
+      "Willi Cicci"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Joe Spinell'in canlandırdığı Willi Cicci, Senato komitesinde emirlerin doğrudan patrondan gelmediğini, arada 'tamponlar' bulunduğunu anlatır.",
+    "explanation_en": "Played by Joe Spinell, Willi Cicci testifies before the Senate committee that orders never came directly from the boss because the family had 'a lot of buffers.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_006_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s courtroom/committee sound cue: crisp wooden gavel tapping twice followed by hushed murmur and camera shutter clicks."
+  },
+  {
+    "id": "movie_006_q33",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Hyman Roth, Miami'deki evinde Michael ile üniversite futbolu maçı izlerken, 1919 Beyzbol Dünya Serisi'ne şike karıştırarak kendisine ilham veren hangi gerçek kumarbazı anar?",
+    "question_en": "While watching college football with Michael at his Miami home, which real-life gambler who fixed the 1919 World Series does Hyman Roth recall as his mentor?",
+    "options_tr": [
+      "Arnold Rothstein",
+      "Meyer Lansky",
+      "Bugsy Siegel",
+      "Lucky Luciano"
+    ],
+    "options_en": [
+      "Arnold Rothstein",
+      "Meyer Lansky",
+      "Bugsy Siegel",
+      "Lucky Luciano"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hyman Roth, '1919 Dünya Serisi'ni ayarlayan' Arnold Rothstein'ı anarak profesyonel futboldan bu yüzden keyif aldığını anlatır.",
+    "explanation_en": "Hyman Roth speaks admiringly of Arnold Rothstein, 'the man who fixed the World Series in 1919,' as the inspiration behind his love of watching sports.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q34",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Genç Vito, Signora Colombo'yu köpeği yüzünden evden çıkarmak isteyen ev sahibi Signor Roberto ile konuştuğunda, Signor Roberto korkudan ne yapmayı kabul eder?",
+    "question_en": "When young Vito intervenes on behalf of Signora Colombo—whose landlord Signor Roberto wants to evict her over her dog—what does Signor Roberto terrifiedly agree to do?",
+    "options_tr": [
+      "Apartmanı Vito'ya devretmeyi",
+      "Köpeğin kalmasına izin verip kirayı düşürmeyi",
+      "Signora Colombo'ya yeni bir ev almayı",
+      "Bölgeyi tamamen terk etmeyi"
+    ],
+    "options_en": [
+      "Deed the building over to Vito",
+      "Let the dog stay and lower her rent",
+      "Buy Signora Colombo a new house",
+      "Leave the neighborhood permanently"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Vito'nun Don Fanucci'yi öldüren kişi olduğunu anlayan Signor Roberto, köpeğin kalmasına izin vermenin yanı sıra kirayı da düşürür ve peşinatı iade eder.",
+    "explanation_en": "Realizing Vito is the man who killed Don Fanucci, Signor Roberto not only lets the dog stay but even lowers Signora Colombo's rent and refunds Vito's deposit.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q35",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Don Fanucci, Vito, Clemenza ve Tessio'nun kamyon soygunu işinden adam başı 200 dolar haraç istediğinde, Vito ona ne kadar ödeyip meseleyi çözeceğini söyler?",
+    "question_en": "When Don Fanucci demands $200 each from Vito, Clemenza, and Tessio for their hijacking operation, how much does Vito tell them to give him so he can 'reason' with Fanucci?",
+    "options_tr": [
+      "Adam başı 100 dolar",
+      "Toplam 300 dolar",
+      "Adam başı 50 dolar",
+      "Hiçbir şey"
+    ],
+    "options_en": [
+      "$100 each",
+      "$300 total",
+      "$50 each",
+      "Nothing at all"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Vito, Clemenza ve Tessio'dan yalnızca 50'şer dolar ister, Fanucci'ye toplam 100 dolar verip onu ikna etmiş gibi görünür ve hemen ardından Fanucci'yi öldürür.",
+    "explanation_en": "Vito tells Clemenza and Tessio to give him just $50 each, hands Fanucci $100 to lull him into complacency, and then kills Fanucci that same evening.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q36",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Baba 2, 47. Akademi Ödülleri'nde toplam kaç Oscar ödülü kazanarak En İyi Film Oscar'ını alan ilk devam filmi olmuştur?",
+    "question_en": "Becoming the first sequel ever to win Best Picture, how many Academy Awards in total did The Godfather Part II win at the 47th Oscars?",
+    "options_tr": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "options_en": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film 11 dalda aday gösterilmiş ve En İyi Film, Yönetmen, Yardımcı Erkek Oyuncu, Uyarlama Senaryo, Sanat Yönetimi ve Özgün Müzik olmak üzere 6 Oscar kazanmıştır.",
+    "explanation_en": "Nominated in 11 categories, the film won 6 Oscars: Best Picture, Director, Supporting Actor, Adapted Screenplay, Art Direction, and Original Dramatic Score.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q37",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yetişkin Vito Corleone, Sicilya'da Don Ciccio'yu öldürdükten sonraki kaçış sırasında bacağından vurularak sakat kalan müttefiki kimdir?",
+    "question_en": "During the escape after adult Vito Corleone kills Don Ciccio in Sicily, which ally is shot in the leg, leaving him permanently disabled?",
+    "options_tr": [
+      "Don Tommasino",
+      "Genco Abbandando",
+      "Peter Clemenza",
+      "Fabrizio"
+    ],
+    "options_en": [
+      "Don Tommasino",
+      "Genco Abbandando",
+      "Peter Clemenza",
+      "Fabrizio"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Genç Don Tommasino, Don Ciccio'nun korumasının açtığı ateşle bacağından vurulur; bu olay ilk filmde neden tekerlekli sandalyede olduğunu açıklar.",
+    "explanation_en": "Young Don Tommasino is shot in the leg by Don Ciccio's bodyguard during their getaway, explaining why he uses a wheelchair in the first film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q38",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu basit nesne, Havana'daki yılbaşı gecesinde Michael'ın korumasının Johnny Ola'yı öldürmek için kullandığı silahtır. Bu sahnede ne kullanılmıştır?",
+    "question_en": "This illustrated everyday object is used by Michael's bodyguard to kill Johnny Ola on a Havana balcony on New Year's Eve. What is it?",
+    "options_tr": [
+      "İpek kravat",
+      "Tel elbise askısı",
+      "Deri kemer",
+      "Piyano teli"
+    ],
+    "options_en": [
+      "A silk necktie",
+      "A wire coat hanger",
+      "A leather belt",
+      "A piano wire"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Michael'ın koruması Bussetta, Havana'daki balkonda Johnny Ola'yı bir tel elbise askısıyla boğarak öldürür.",
+    "explanation_en": "Michael's bodyguard Bussetta strangles Johnny Ola on a Havana terrace using a wire coat hanger.",
+    "imageAsset": "assets/images/questions/movie_006_q38.png",
+    "visualPrompt_en": "A simple twisted metal wire coat hanger resting on a sunlit stone balcony ledge overlooking 1950s Havana palms, dramatic shadow, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_006_q39",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Tahoe Gölü'ndeki boathouse (kayıkhane) içinde ağlayarak 'Ben akıllıyım! Herkesin dediği gibi aptal değilim!' diye haykıran karakter kimdir?",
+    "question_en": "Inside the Lake Tahoe boathouse, which character breaks down shouting, 'I'm smart! Not like everybody says... like dumb... I'm smart and I want respect!'?",
+    "options_tr": [
+      "Connie Corleone",
+      "Tom Hagen",
+      "Fredo Corleone",
+      "Frank Pentangeli"
+    ],
+    "options_en": [
+      "Connie Corleone",
+      "Tom Hagen",
+      "Fredo Corleone",
+      "Frank Pentangeli"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "John Cazale'nin unutulmaz performansıyla Fredo, sürekli ikinci plana atılmanın acısıyla Michael'a 'Ben akıllıyım ve saygı istiyorum!' diye patlar.",
+    "explanation_en": "In John Cazale's iconic scene, Fredo erupts at Michael over being constantly passed over, insisting he is smart and deserves respect.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_006_q39.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s emotional dramatic voice acting: a desperate, trembling male voice insisting he is smart and demanding respect inside a resonant wooden boathouse."
+  },
+  {
+    "id": "movie_006_q40",
+    "showId": "movie_006",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Filmin açılışında ve Mama Corleone'nin cenazesi sonrası yalnız kalan Michael'ın sahnesinde duyulan hüzünlü solo trompet teması, Baba 2'nin hangi temel temasını vurgular?",
+    "question_en": "Heard in the score as Michael sits completely alone at the end of the film after his mother's funeral and Fredo's death, what central theme does the somber solo trumpet underscore?",
+    "options_tr": [
+      "Sicilya'ya dönüş sevinci",
+      "Havana'daki devrim coşkusu",
+      "Yeni iş ortaklığının zaferi",
+      "Michael'ın ruhsal çöküşü ve mutlak yalnızlığı"
+    ],
+    "options_en": [
+      "The joy of returning to Sicily",
+      "The excitement of the Havana revolution",
+      "The triumph of a new business deal",
+      "Michael's moral decay and absolute isolation"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Tüm düşmanlarını yok eden ancak ailesini ve ruhunu kaybeden Michael, filmin finalinde göl kıyısında tamamen yalnız otururken hüzünlü tema bu trajediyi vurgular.",
+    "explanation_en": "Having eliminated all his enemies at the cost of his family and soul, Michael sits completely alone by the lake as the mournful theme underscores his tragedy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/movie_006_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s original studio recording: slow, mournful solo muted trumpet over sustained low minor strings evoking deep tragic solitude."
+  }
+]

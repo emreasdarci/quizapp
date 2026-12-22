@@ -1,0 +1,2614 @@
+{
+  "totalProductions": 473,
+  "batchSize": 10,
+  "note": "Batch 1 = 3 shows + 1 category pool (deep pilot). Batches 2.. = remaining shows in quiz_pack order, 10 each.",
+  "batches": [
+    {
+      "batch": 1,
+      "targets": [
+        {
+          "id": "tr_005",
+          "kind": "show"
+        },
+        {
+          "id": "show_001",
+          "kind": "show"
+        },
+        {
+          "id": "crt_023",
+          "kind": "show"
+        },
+        {
+          "id": "cat_nostalgic_cartoons",
+          "kind": "category"
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "targets": [
+        {
+          "id": "movie_001",
+          "kind": "show",
+          "title": "Esaretin Bedeli"
+        },
+        {
+          "id": "movie_002",
+          "kind": "show",
+          "title": "Baba"
+        },
+        {
+          "id": "movie_003",
+          "kind": "show",
+          "title": "Kara Şövalye"
+        },
+        {
+          "id": "movie_006",
+          "kind": "show",
+          "title": "Baba 2"
+        },
+        {
+          "id": "movie_007",
+          "kind": "show",
+          "title": "Yüzüklerin Efendisi: Kralın Dönüşü"
+        },
+        {
+          "id": "movie_008",
+          "kind": "show",
+          "title": "12 Öfkeli Adam"
+        },
+        {
+          "id": "movie_004",
+          "kind": "show",
+          "title": "Schindler'in Listesi"
+        },
+        {
+          "id": "movie_009",
+          "kind": "show",
+          "title": "Yüzüklerin Efendisi: Yüzük Kardeşliği"
+        },
+        {
+          "id": "movie_005",
+          "kind": "show",
+          "title": "Ucuz Roman"
+        },
+        {
+          "id": "movie_010",
+          "kind": "show",
+          "title": "Yüzüklerin Efendisi: İki Kule"
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "targets": [
+        {
+          "id": "movie_011",
+          "kind": "show",
+          "title": "İyi, Kötü ve Çirkin"
+        },
+        {
+          "id": "movie_012",
+          "kind": "show",
+          "title": "Forrest Gump"
+        },
+        {
+          "id": "movie_013",
+          "kind": "show",
+          "title": "Başlangıç"
+        },
+        {
+          "id": "movie_014",
+          "kind": "show",
+          "title": "Dövüş Kulübü"
+        },
+        {
+          "id": "movie_015",
+          "kind": "show",
+          "title": "Yıldız Savaşları: İmparator"
+        },
+        {
+          "id": "movie_016",
+          "kind": "show",
+          "title": "Matrix"
+        },
+        {
+          "id": "movie_017",
+          "kind": "show",
+          "title": "Yıldızlararası"
+        },
+        {
+          "id": "movie_018",
+          "kind": "show",
+          "title": "Sıkı Dostlar"
+        },
+        {
+          "id": "movie_019",
+          "kind": "show",
+          "title": "Guguk Kuşu"
+        },
+        {
+          "id": "movie_020",
+          "kind": "show",
+          "title": "Yedi"
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "targets": [
+        {
+          "id": "movie_021",
+          "kind": "show",
+          "title": "Şahane Hayat"
+        },
+        {
+          "id": "movie_022",
+          "kind": "show",
+          "title": "Kuzuların Sessizliği"
+        },
+        {
+          "id": "movie_023",
+          "kind": "show",
+          "title": "Er Ryan'ı Kurtarmak"
+        },
+        {
+          "id": "movie_024",
+          "kind": "show",
+          "title": "Yedi Samuray"
+        },
+        {
+          "id": "movie_025",
+          "kind": "show",
+          "title": "Yeşil Yol"
+        },
+        {
+          "id": "movie_026",
+          "kind": "show",
+          "title": "Tanrı Kent"
+        },
+        {
+          "id": "movie_027",
+          "kind": "show",
+          "title": "Hayat Güzeldir"
+        },
+        {
+          "id": "movie_028",
+          "kind": "show",
+          "title": "Terminatör 2: Mahşer Günü"
+        },
+        {
+          "id": "movie_029",
+          "kind": "show",
+          "title": "Yıldız Savaşları: Yeni Bir Umut"
+        },
+        {
+          "id": "movie_030",
+          "kind": "show",
+          "title": "Ruhların Kaçışı"
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "targets": [
+        {
+          "id": "movie_031",
+          "kind": "show",
+          "title": "Olağan Şüpheliler"
+        },
+        {
+          "id": "movie_032",
+          "kind": "show",
+          "title": "Harakiri"
+        },
+        {
+          "id": "movie_033",
+          "kind": "show",
+          "title": "Piyanist"
+        },
+        {
+          "id": "movie_034",
+          "kind": "show",
+          "title": "Sapık"
+        },
+        {
+          "id": "movie_035",
+          "kind": "show",
+          "title": "Gladyatör"
+        },
+        {
+          "id": "movie_036",
+          "kind": "show",
+          "title": "Aslan Kral"
+        },
+        {
+          "id": "movie_037",
+          "kind": "show",
+          "title": "Köstebek"
+        },
+        {
+          "id": "movie_038",
+          "kind": "show",
+          "title": "Geçmişin Gölgesinde"
+        },
+        {
+          "id": "movie_039",
+          "kind": "show",
+          "title": "Prestij"
+        },
+        {
+          "id": "movie_040",
+          "kind": "show",
+          "title": "Whiplash"
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "targets": [
+        {
+          "id": "movie_041",
+          "kind": "show",
+          "title": "Can Dostum"
+        },
+        {
+          "id": "movie_042",
+          "kind": "show",
+          "title": "Kazablanka"
+        },
+        {
+          "id": "movie_043",
+          "kind": "show",
+          "title": "Ateşböceklerinin Mezarı"
+        },
+        {
+          "id": "movie_044",
+          "kind": "show",
+          "title": "Arka Pencere"
+        },
+        {
+          "id": "movie_045",
+          "kind": "show",
+          "title": "Bir Zamanlar Batıda"
+        },
+        {
+          "id": "movie_046",
+          "kind": "show",
+          "title": "Modern Zamanlar"
+        },
+        {
+          "id": "movie_047",
+          "kind": "show",
+          "title": "Cennet Sineması"
+        },
+        {
+          "id": "movie_048",
+          "kind": "show",
+          "title": "Yaratık"
+        },
+        {
+          "id": "movie_049",
+          "kind": "show",
+          "title": "Akıl Defteri"
+        },
+        {
+          "id": "movie_050",
+          "kind": "show",
+          "title": "Şehir Işıkları"
+        }
+      ]
+    },
+    {
+      "batch": 7,
+      "targets": [
+        {
+          "id": "movie_051",
+          "kind": "show",
+          "title": "Kıyamet"
+        },
+        {
+          "id": "movie_052",
+          "kind": "show",
+          "title": "Kutsal Hazine Avcıları"
+        },
+        {
+          "id": "movie_053",
+          "kind": "show",
+          "title": "Zincirsiz"
+        },
+        {
+          "id": "movie_054",
+          "kind": "show",
+          "title": "Cinnet"
+        },
+        {
+          "id": "movie_055",
+          "kind": "show",
+          "title": "VOL-İ"
+        },
+        {
+          "id": "movie_056",
+          "kind": "show",
+          "title": "Başkalarının Hayatı"
+        },
+        {
+          "id": "movie_057",
+          "kind": "show",
+          "title": "Sunset Bulvarı"
+        },
+        {
+          "id": "movie_058",
+          "kind": "show",
+          "title": "Zafer Yolları"
+        },
+        {
+          "id": "movie_059",
+          "kind": "show",
+          "title": "Büyük Diktatör"
+        },
+        {
+          "id": "movie_060",
+          "kind": "show",
+          "title": "Avengers: Sonsuzluk Savaşı"
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "targets": [
+        {
+          "id": "movie_061",
+          "kind": "show",
+          "title": "Beklenmeyen Şahit"
+        },
+        {
+          "id": "movie_062",
+          "kind": "show",
+          "title": "Yaratık 2"
+        },
+        {
+          "id": "movie_063",
+          "kind": "show",
+          "title": "Örümcek-Adam: Örümcek Evrenine Geçiş"
+        },
+        {
+          "id": "movie_064",
+          "kind": "show",
+          "title": "Soysuzlar Çetesi"
+        },
+        {
+          "id": "movie_065",
+          "kind": "show",
+          "title": "Amadeus"
+        },
+        {
+          "id": "movie_066",
+          "kind": "show",
+          "title": "Kara Şövalye Yükseliyor"
+        },
+        {
+          "id": "movie_067",
+          "kind": "show",
+          "title": "İhtiyar Delikanlı"
+        },
+        {
+          "id": "movie_068",
+          "kind": "show",
+          "title": "Can Dostum (Good Will Hunting)"
+        },
+        {
+          "id": "movie_069",
+          "kind": "show",
+          "title": "Prenses Mononoke"
+        },
+        {
+          "id": "movie_070",
+          "kind": "show",
+          "title": "Bir Zamanlar Amerika"
+        }
+      ]
+    },
+    {
+      "batch": 9,
+      "targets": [
+        {
+          "id": "movie_071",
+          "kind": "show",
+          "title": "Das Boot"
+        },
+        {
+          "id": "movie_072",
+          "kind": "show",
+          "title": "Oyuncak Hikayesi"
+        },
+        {
+          "id": "movie_073",
+          "kind": "show",
+          "title": "Cesur Yürek"
+        },
+        {
+          "id": "movie_074",
+          "kind": "show",
+          "title": "Onur Savaşı"
+        },
+        {
+          "id": "movie_075",
+          "kind": "show",
+          "title": "Oyuncak Hikayesi 3"
+        },
+        {
+          "id": "movie_076",
+          "kind": "show",
+          "title": "Yıldız Savaşları: Jedi'ın Dönüşü"
+        },
+        {
+          "id": "movie_077",
+          "kind": "show",
+          "title": "Bir Rüya İçin Ağıt"
+        },
+        {
+          "id": "movie_078",
+          "kind": "show",
+          "title": "Rezervuar Köpekleri"
+        },
+        {
+          "id": "movie_079",
+          "kind": "show",
+          "title": "Sil Baştan"
+        },
+        {
+          "id": "movie_080",
+          "kind": "show",
+          "title": "2001: Bir Uzay Destanı"
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "targets": [
+        {
+          "id": "movie_081",
+          "kind": "show",
+          "title": "Yurttaş Kane"
+        },
+        {
+          "id": "movie_082",
+          "kind": "show",
+          "title": "Gel ve Gör"
+        },
+        {
+          "id": "movie_083",
+          "kind": "show",
+          "title": "Ölüm Korkusu"
+        },
+        {
+          "id": "movie_084",
+          "kind": "show",
+          "title": "Gizli Teşkilat"
+        },
+        {
+          "id": "movie_085",
+          "kind": "show",
+          "title": "M - Bir Şehir Katilini Arıyor"
+        },
+        {
+          "id": "movie_086",
+          "kind": "show",
+          "title": "Arabistanlı Lawrence"
+        },
+        {
+          "id": "movie_087",
+          "kind": "show",
+          "title": "Amélie"
+        },
+        {
+          "id": "movie_088",
+          "kind": "show",
+          "title": "Çifte Tazminat"
+        },
+        {
+          "id": "movie_089",
+          "kind": "show",
+          "title": "Otomatik Portakal"
+        },
+        {
+          "id": "movie_090",
+          "kind": "show",
+          "title": "Full Metal Jacket"
+        }
+      ]
+    },
+    {
+      "batch": 11,
+      "targets": [
+        {
+          "id": "movie_091",
+          "kind": "show",
+          "title": "Yaralı Yüz"
+        },
+        {
+          "id": "movie_092",
+          "kind": "show",
+          "title": "İçimdeki Yangın"
+        },
+        {
+          "id": "movie_093",
+          "kind": "show",
+          "title": "Taksi Şoförü"
+        },
+        {
+          "id": "movie_094",
+          "kind": "show",
+          "title": "Oyuncak Hikayesi 4"
+        },
+        {
+          "id": "movie_095",
+          "kind": "show",
+          "title": "Belalılar"
+        },
+        {
+          "id": "movie_096",
+          "kind": "show",
+          "title": "Bülbülü Öldürmek"
+        },
+        {
+          "id": "movie_097",
+          "kind": "show",
+          "title": "Hamilton"
+        },
+        {
+          "id": "movie_098",
+          "kind": "show",
+          "title": "Bir Ayrılık"
+        },
+        {
+          "id": "movie_099",
+          "kind": "show",
+          "title": "Kapışma"
+        },
+        {
+          "id": "movie_100",
+          "kind": "show",
+          "title": "Metropolis"
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "targets": [
+        {
+          "id": "show_004",
+          "kind": "show",
+          "title": "Yeryüzü II"
+        },
+        {
+          "id": "show_005",
+          "kind": "show",
+          "title": "Kardeşler Takımı"
+        },
+        {
+          "id": "show_006",
+          "kind": "show",
+          "title": "Yeryüzü"
+        },
+        {
+          "id": "show_002",
+          "kind": "show",
+          "title": "Çernobil"
+        },
+        {
+          "id": "show_007",
+          "kind": "show",
+          "title": "The Wire"
+        },
+        {
+          "id": "show_008",
+          "kind": "show",
+          "title": "Mavi Gezegen II"
+        },
+        {
+          "id": "show_003",
+          "kind": "show",
+          "title": "The Sopranos"
+        },
+        {
+          "id": "show_009",
+          "kind": "show",
+          "title": "Avatar: Son Havabükücü"
+        },
+        {
+          "id": "show_010",
+          "kind": "show",
+          "title": "Kozmos: Bir Uzay Serüveni"
+        },
+        {
+          "id": "show_011",
+          "kind": "show",
+          "title": "Kozmos"
+        }
+      ]
+    },
+    {
+      "batch": 13,
+      "targets": [
+        {
+          "id": "show_012",
+          "kind": "show",
+          "title": "Taht Oyunları"
+        },
+        {
+          "id": "show_013",
+          "kind": "show",
+          "title": "Alacakaranlık Kuşağı"
+        },
+        {
+          "id": "show_014",
+          "kind": "show",
+          "title": "Amerikan İç Savaşı"
+        },
+        {
+          "id": "show_015",
+          "kind": "show",
+          "title": "Son Dans"
+        },
+        {
+          "id": "show_016",
+          "kind": "show",
+          "title": "Rick and Morty"
+        },
+        {
+          "id": "show_017",
+          "kind": "show",
+          "title": "Fullmetal Alchemist: Brotherhood"
+        },
+        {
+          "id": "show_018",
+          "kind": "show",
+          "title": "Batman: Animasyon Serisi"
+        },
+        {
+          "id": "show_019",
+          "kind": "show",
+          "title": "The Beatles: Get Back"
+        },
+        {
+          "id": "show_020",
+          "kind": "show",
+          "title": "Sherlock"
+        },
+        {
+          "id": "show_021",
+          "kind": "show",
+          "title": "Arcane"
+        }
+      ]
+    },
+    {
+      "batch": 14,
+      "targets": [
+        {
+          "id": "show_022",
+          "kind": "show",
+          "title": "Succession"
+        },
+        {
+          "id": "show_023",
+          "kind": "show",
+          "title": "Scam 1992"
+        },
+        {
+          "id": "show_024",
+          "kind": "show",
+          "title": "The Office (ABD)"
+        },
+        {
+          "id": "show_025",
+          "kind": "show",
+          "title": "Better Call Saul"
+        },
+        {
+          "id": "show_026",
+          "kind": "show",
+          "title": "Firefly"
+        },
+        {
+          "id": "show_027",
+          "kind": "show",
+          "title": "Esrarengiz Kasaba"
+        },
+        {
+          "id": "show_028",
+          "kind": "show",
+          "title": "Halt and Catch Fire"
+        },
+        {
+          "id": "show_029",
+          "kind": "show",
+          "title": "True Detective"
+        },
+        {
+          "id": "show_030",
+          "kind": "show",
+          "title": "Severance"
+        },
+        {
+          "id": "show_031",
+          "kind": "show",
+          "title": "Fargo"
+        }
+      ]
+    },
+    {
+      "batch": 15,
+      "targets": [
+        {
+          "id": "show_032",
+          "kind": "show",
+          "title": "Peaky Blinders"
+        },
+        {
+          "id": "show_033",
+          "kind": "show",
+          "title": "The West Wing"
+        },
+        {
+          "id": "show_034",
+          "kind": "show",
+          "title": "Death Note"
+        },
+        {
+          "id": "show_035",
+          "kind": "show",
+          "title": "The Shield"
+        },
+        {
+          "id": "show_036",
+          "kind": "show",
+          "title": "Freaks and Geeks"
+        },
+        {
+          "id": "show_037",
+          "kind": "show",
+          "title": "It's Always Sunny in Philadelphia"
+        },
+        {
+          "id": "show_038",
+          "kind": "show",
+          "title": "BoJack Horseman"
+        },
+        {
+          "id": "show_039",
+          "kind": "show",
+          "title": "The Crown"
+        },
+        {
+          "id": "show_040",
+          "kind": "show",
+          "title": "Black Mirror"
+        },
+        {
+          "id": "show_041",
+          "kind": "show",
+          "title": "Dexter"
+        }
+      ]
+    },
+    {
+      "batch": 16,
+      "targets": [
+        {
+          "id": "show_042",
+          "kind": "show",
+          "title": "The Mandalorian"
+        },
+        {
+          "id": "show_043",
+          "kind": "show",
+          "title": "Mad Men"
+        },
+        {
+          "id": "show_044",
+          "kind": "show",
+          "title": "The Last of Us"
+        },
+        {
+          "id": "show_045",
+          "kind": "show",
+          "title": "Nathan for You"
+        },
+        {
+          "id": "show_046",
+          "kind": "show",
+          "title": "Community"
+        },
+        {
+          "id": "show_047",
+          "kind": "show",
+          "title": "South Park"
+        },
+        {
+          "id": "show_048",
+          "kind": "show",
+          "title": "Arrested Development"
+        },
+        {
+          "id": "show_049",
+          "kind": "show",
+          "title": "Curb Your Enthusiasm"
+        },
+        {
+          "id": "show_050",
+          "kind": "show",
+          "title": "Boardwalk Empire"
+        },
+        {
+          "id": "show_051",
+          "kind": "show",
+          "title": "İkiz Tepeler"
+        }
+      ]
+    },
+    {
+      "batch": 17,
+      "targets": [
+        {
+          "id": "show_052",
+          "kind": "show",
+          "title": "The Boys"
+        },
+        {
+          "id": "show_053",
+          "kind": "show",
+          "title": "Stranger Things"
+        },
+        {
+          "id": "show_054",
+          "kind": "show",
+          "title": "Atlanta"
+        },
+        {
+          "id": "show_055",
+          "kind": "show",
+          "title": "Downton Abbey"
+        },
+        {
+          "id": "show_056",
+          "kind": "show",
+          "title": "Mindhunter"
+        },
+        {
+          "id": "show_057",
+          "kind": "show",
+          "title": "Gizli Dosyalar"
+        },
+        {
+          "id": "show_058",
+          "kind": "show",
+          "title": "Deadwood"
+        },
+        {
+          "id": "show_059",
+          "kind": "show",
+          "title": "House M.D."
+        },
+        {
+          "id": "show_060",
+          "kind": "show",
+          "title": "Lost"
+        },
+        {
+          "id": "show_061",
+          "kind": "show",
+          "title": "Parks and Recreation"
+        }
+      ]
+    },
+    {
+      "batch": 18,
+      "targets": [
+        {
+          "id": "show_062",
+          "kind": "show",
+          "title": "Schitt's Creek"
+        },
+        {
+          "id": "show_063",
+          "kind": "show",
+          "title": "Ozark"
+        },
+        {
+          "id": "show_064",
+          "kind": "show",
+          "title": "Ted Lasso"
+        },
+        {
+          "id": "show_065",
+          "kind": "show",
+          "title": "Attack on Titan"
+        },
+        {
+          "id": "show_066",
+          "kind": "show",
+          "title": "Invincible"
+        },
+        {
+          "id": "show_067",
+          "kind": "show",
+          "title": "Daredevil"
+        },
+        {
+          "id": "show_068",
+          "kind": "show",
+          "title": "Vikings"
+        },
+        {
+          "id": "show_069",
+          "kind": "show",
+          "title": "Justified"
+        },
+        {
+          "id": "show_070",
+          "kind": "show",
+          "title": "The Punisher"
+        },
+        {
+          "id": "show_071",
+          "kind": "show",
+          "title": "The Grand Tour"
+        }
+      ]
+    },
+    {
+      "batch": 19,
+      "targets": [
+        {
+          "id": "show_072",
+          "kind": "show",
+          "title": "How I Met Your Mother"
+        },
+        {
+          "id": "show_073",
+          "kind": "show",
+          "title": "Friends"
+        },
+        {
+          "id": "show_074",
+          "kind": "show",
+          "title": "The Big Bang Theory"
+        },
+        {
+          "id": "show_075",
+          "kind": "show",
+          "title": "The Office (İngiltere)"
+        },
+        {
+          "id": "show_076",
+          "kind": "show",
+          "title": "Modern Family"
+        },
+        {
+          "id": "show_077",
+          "kind": "show",
+          "title": "The Bear"
+        },
+        {
+          "id": "show_078",
+          "kind": "show",
+          "title": "You"
+        },
+        {
+          "id": "show_079",
+          "kind": "show",
+          "title": "Black Bird"
+        },
+        {
+          "id": "show_080",
+          "kind": "show",
+          "title": "The Queen's Gambit"
+        },
+        {
+          "id": "show_081",
+          "kind": "show",
+          "title": "Sons of Anarchy"
+        }
+      ]
+    },
+    {
+      "batch": 20,
+      "targets": [
+        {
+          "id": "show_082",
+          "kind": "show",
+          "title": "Büyük Kaçış"
+        },
+        {
+          "id": "show_083",
+          "kind": "show",
+          "title": "Vampir Günlükleri"
+        },
+        {
+          "id": "show_084",
+          "kind": "show",
+          "title": "Supernatural"
+        },
+        {
+          "id": "show_085",
+          "kind": "show",
+          "title": "Arrow"
+        },
+        {
+          "id": "show_086",
+          "kind": "show",
+          "title": "The 100"
+        },
+        {
+          "id": "show_087",
+          "kind": "show",
+          "title": "Bir Zamanlar"
+        },
+        {
+          "id": "show_088",
+          "kind": "show",
+          "title": "Gossip Girl"
+        },
+        {
+          "id": "show_089",
+          "kind": "show",
+          "title": "The Mentalist"
+        },
+        {
+          "id": "show_090",
+          "kind": "show",
+          "title": "House of Cards"
+        },
+        {
+          "id": "show_091",
+          "kind": "show",
+          "title": "Damızlık Kızın Öyküsü"
+        }
+      ]
+    },
+    {
+      "batch": 21,
+      "targets": [
+        {
+          "id": "show_092",
+          "kind": "show",
+          "title": "Rome"
+        },
+        {
+          "id": "show_093",
+          "kind": "show",
+          "title": "Hannibal"
+        },
+        {
+          "id": "show_094",
+          "kind": "show",
+          "title": "Person of Interest"
+        },
+        {
+          "id": "show_095",
+          "kind": "show",
+          "title": "The Expanse"
+        },
+        {
+          "id": "show_096",
+          "kind": "show",
+          "title": "Stargate SG-1"
+        },
+        {
+          "id": "show_097",
+          "kind": "show",
+          "title": "Battlestar Galactica"
+        },
+        {
+          "id": "show_098",
+          "kind": "show",
+          "title": "Doctor Who"
+        },
+        {
+          "id": "show_099",
+          "kind": "show",
+          "title": "Star Trek: Yeni Nesil"
+        },
+        {
+          "id": "show_100",
+          "kind": "show",
+          "title": "Simpsonlar"
+        },
+        {
+          "id": "trm_001",
+          "kind": "show",
+          "title": "Hababam Sınıfı"
+        }
+      ]
+    },
+    {
+      "batch": 22,
+      "targets": [
+        {
+          "id": "trm_002",
+          "kind": "show",
+          "title": "Tosun Paşa"
+        },
+        {
+          "id": "trm_003",
+          "kind": "show",
+          "title": "Süt Kardeşler"
+        },
+        {
+          "id": "trm_004",
+          "kind": "show",
+          "title": "Çöpçüler Kralı"
+        },
+        {
+          "id": "trm_005",
+          "kind": "show",
+          "title": "Kibar Feyzo"
+        },
+        {
+          "id": "trm_006",
+          "kind": "show",
+          "title": "Selvi Boylum Al Yazmalım"
+        },
+        {
+          "id": "trm_007",
+          "kind": "show",
+          "title": "Neşeli Günler"
+        },
+        {
+          "id": "trm_008",
+          "kind": "show",
+          "title": "Bizim Aile"
+        },
+        {
+          "id": "trm_009",
+          "kind": "show",
+          "title": "Gülen Gözler"
+        },
+        {
+          "id": "trm_010",
+          "kind": "show",
+          "title": "Mavi Boncuk"
+        },
+        {
+          "id": "trm_011",
+          "kind": "show",
+          "title": "Züğürt Ağa"
+        }
+      ]
+    },
+    {
+      "batch": 23,
+      "targets": [
+        {
+          "id": "trm_012",
+          "kind": "show",
+          "title": "Muhsin Bey"
+        },
+        {
+          "id": "trm_013",
+          "kind": "show",
+          "title": "Eşkıya"
+        },
+        {
+          "id": "trm_014",
+          "kind": "show",
+          "title": "Şabanoğlu Şaban"
+        },
+        {
+          "id": "trm_015",
+          "kind": "show",
+          "title": "Kapıcılar Kralı"
+        },
+        {
+          "id": "trm_016",
+          "kind": "show",
+          "title": "Köyden İndim Şehire"
+        },
+        {
+          "id": "trm_017",
+          "kind": "show",
+          "title": "Canım Kardeşim"
+        },
+        {
+          "id": "trm_018",
+          "kind": "show",
+          "title": "Çiçek Abbas"
+        },
+        {
+          "id": "trm_019",
+          "kind": "show",
+          "title": "Namuslu"
+        },
+        {
+          "id": "trm_020",
+          "kind": "show",
+          "title": "Arabesk"
+        },
+        {
+          "id": "trm_021",
+          "kind": "show",
+          "title": "Salako"
+        }
+      ]
+    },
+    {
+      "batch": 24,
+      "targets": [
+        {
+          "id": "trm_022",
+          "kind": "show",
+          "title": "Davaro"
+        },
+        {
+          "id": "trm_023",
+          "kind": "show",
+          "title": "Selamsız Bandosu"
+        },
+        {
+          "id": "trm_024",
+          "kind": "show",
+          "title": "Susuz Yaz"
+        },
+        {
+          "id": "trm_025",
+          "kind": "show",
+          "title": "Yol"
+        },
+        {
+          "id": "trm_026",
+          "kind": "show",
+          "title": "Vesikalı Yarim"
+        },
+        {
+          "id": "trm_027",
+          "kind": "show",
+          "title": "Ah Nerede"
+        },
+        {
+          "id": "trm_028",
+          "kind": "show",
+          "title": "Hababam Sınıfı Sınıfta Kaldı"
+        },
+        {
+          "id": "trm_029",
+          "kind": "show",
+          "title": "Vizontele"
+        },
+        {
+          "id": "trm_030",
+          "kind": "show",
+          "title": "G.O.R.A."
+        },
+        {
+          "id": "trm_031",
+          "kind": "show",
+          "title": "A.R.O.G."
+        }
+      ]
+    },
+    {
+      "batch": 25,
+      "targets": [
+        {
+          "id": "trm_032",
+          "kind": "show",
+          "title": "Yahşi Batı"
+        },
+        {
+          "id": "trm_033",
+          "kind": "show",
+          "title": "Hokkabaz"
+        },
+        {
+          "id": "trm_034",
+          "kind": "show",
+          "title": "Babam ve Oğlum"
+        },
+        {
+          "id": "trm_035",
+          "kind": "show",
+          "title": "Kış Uykusu"
+        },
+        {
+          "id": "trm_036",
+          "kind": "show",
+          "title": "Bir Zamanlar Anadolu'da"
+        },
+        {
+          "id": "trm_037",
+          "kind": "show",
+          "title": "Ahlat Ağacı"
+        },
+        {
+          "id": "trm_038",
+          "kind": "show",
+          "title": "Uzak"
+        },
+        {
+          "id": "trm_039",
+          "kind": "show",
+          "title": "Masumiyet"
+        },
+        {
+          "id": "trm_040",
+          "kind": "show",
+          "title": "Kader"
+        },
+        {
+          "id": "trm_041",
+          "kind": "show",
+          "title": "Gemide"
+        }
+      ]
+    },
+    {
+      "batch": 26,
+      "targets": [
+        {
+          "id": "trm_042",
+          "kind": "show",
+          "title": "Her Şey Çok Güzel Olacak"
+        },
+        {
+          "id": "trm_043",
+          "kind": "show",
+          "title": "Pardon"
+        },
+        {
+          "id": "trm_044",
+          "kind": "show",
+          "title": "Kaybedenler Kulübü"
+        },
+        {
+          "id": "trm_045",
+          "kind": "show",
+          "title": "Organize İşler"
+        },
+        {
+          "id": "trm_046",
+          "kind": "show",
+          "title": "Ayla"
+        },
+        {
+          "id": "trm_047",
+          "kind": "show",
+          "title": "7. Koğuştaki Mucize"
+        },
+        {
+          "id": "trm_048",
+          "kind": "show",
+          "title": "Devrim Arabaları"
+        },
+        {
+          "id": "trm_049",
+          "kind": "show",
+          "title": "Issız Adam"
+        },
+        {
+          "id": "trm_050",
+          "kind": "show",
+          "title": "Kelebeğin Rüyası"
+        },
+        {
+          "id": "trm_051",
+          "kind": "show",
+          "title": "Düğün Dernek"
+        }
+      ]
+    },
+    {
+      "batch": 27,
+      "targets": [
+        {
+          "id": "trm_052",
+          "kind": "show",
+          "title": "Aşk Tesadüfleri Sever"
+        },
+        {
+          "id": "trm_053",
+          "kind": "show",
+          "title": "Sakar Şakir"
+        },
+        {
+          "id": "trm_054",
+          "kind": "show",
+          "title": "Korkusuz Korkak"
+        },
+        {
+          "id": "trm_055",
+          "kind": "show",
+          "title": "Yüz Numaralı Adam"
+        },
+        {
+          "id": "trm_056",
+          "kind": "show",
+          "title": "Banker Bilo"
+        },
+        {
+          "id": "trm_057",
+          "kind": "show",
+          "title": "Ortadirek Şaban"
+        },
+        {
+          "id": "trm_058",
+          "kind": "show",
+          "title": "Milyarder"
+        },
+        {
+          "id": "trm_059",
+          "kind": "show",
+          "title": "Şekerpare"
+        },
+        {
+          "id": "trm_060",
+          "kind": "show",
+          "title": "Ah Güzel İstanbul"
+        },
+        {
+          "id": "trm_061",
+          "kind": "show",
+          "title": "Sürü"
+        }
+      ]
+    },
+    {
+      "batch": 28,
+      "targets": [
+        {
+          "id": "trm_062",
+          "kind": "show",
+          "title": "Umut"
+        },
+        {
+          "id": "trm_063",
+          "kind": "show",
+          "title": "Sevmek Zamanı"
+        },
+        {
+          "id": "trm_064",
+          "kind": "show",
+          "title": "Anayurt Oteli"
+        },
+        {
+          "id": "trm_065",
+          "kind": "show",
+          "title": "Teyzem"
+        },
+        {
+          "id": "trm_066",
+          "kind": "show",
+          "title": "Aaahh Belinda"
+        },
+        {
+          "id": "trm_067",
+          "kind": "show",
+          "title": "Piano Piano Bacaksız"
+        },
+        {
+          "id": "trm_068",
+          "kind": "show",
+          "title": "Ağır Roman"
+        },
+        {
+          "id": "trm_069",
+          "kind": "show",
+          "title": "Tabutta Rövaşata"
+        },
+        {
+          "id": "trm_070",
+          "kind": "show",
+          "title": "Mustafa Hakkında Her Şey"
+        },
+        {
+          "id": "trm_071",
+          "kind": "show",
+          "title": "Ulak"
+        }
+      ]
+    },
+    {
+      "batch": 29,
+      "targets": [
+        {
+          "id": "trm_072",
+          "kind": "show",
+          "title": "Dedemin İnsanları"
+        },
+        {
+          "id": "trm_073",
+          "kind": "show",
+          "title": "Unutursam Fısılda"
+        },
+        {
+          "id": "trm_074",
+          "kind": "show",
+          "title": "Müslüm"
+        },
+        {
+          "id": "trm_075",
+          "kind": "show",
+          "title": "Bergen"
+        },
+        {
+          "id": "trm_076",
+          "kind": "show",
+          "title": "Cep Herkülü: Naim Süleymanoğlu"
+        },
+        {
+          "id": "trm_077",
+          "kind": "show",
+          "title": "Atatürk 1881 - 1919"
+        },
+        {
+          "id": "trm_078",
+          "kind": "show",
+          "title": "Kuru Otlar Üstüne"
+        },
+        {
+          "id": "trm_079",
+          "kind": "show",
+          "title": "Kurak Günler"
+        },
+        {
+          "id": "trm_080",
+          "kind": "show",
+          "title": "Tepenin Ardı"
+        },
+        {
+          "id": "trm_081",
+          "kind": "show",
+          "title": "Abluka"
+        }
+      ]
+    },
+    {
+      "batch": 30,
+      "targets": [
+        {
+          "id": "trm_082",
+          "kind": "show",
+          "title": "Kız Kardeşler"
+        },
+        {
+          "id": "trm_083",
+          "kind": "show",
+          "title": "Sarmaşık"
+        },
+        {
+          "id": "trm_084",
+          "kind": "show",
+          "title": "Kelebekler"
+        },
+        {
+          "id": "trm_085",
+          "kind": "show",
+          "title": "Gişe Memuru"
+        },
+        {
+          "id": "trm_086",
+          "kind": "show",
+          "title": "Çoğunluk"
+        },
+        {
+          "id": "trm_087",
+          "kind": "show",
+          "title": "Sivas"
+        },
+        {
+          "id": "trm_088",
+          "kind": "show",
+          "title": "Mustang"
+        },
+        {
+          "id": "trm_089",
+          "kind": "show",
+          "title": "Bal"
+        },
+        {
+          "id": "trm_090",
+          "kind": "show",
+          "title": "Yumurta"
+        },
+        {
+          "id": "trm_091",
+          "kind": "show",
+          "title": "Kosmos"
+        }
+      ]
+    },
+    {
+      "batch": 31,
+      "targets": [
+        {
+          "id": "trm_092",
+          "kind": "show",
+          "title": "Takva"
+        },
+        {
+          "id": "trm_093",
+          "kind": "show",
+          "title": "Karpuz Kabuğundan Gemiler Yapmak"
+        },
+        {
+          "id": "trm_094",
+          "kind": "show",
+          "title": "Mayıs Sıkıntısı"
+        },
+        {
+          "id": "trm_095",
+          "kind": "show",
+          "title": "İklimler"
+        },
+        {
+          "id": "trm_096",
+          "kind": "show",
+          "title": "Üç Maymun"
+        },
+        {
+          "id": "trm_097",
+          "kind": "show",
+          "title": "Çalgı Çengi"
+        },
+        {
+          "id": "trm_098",
+          "kind": "show",
+          "title": "Kelebekler Gibi / Ölümlü Dünya"
+        },
+        {
+          "id": "trm_099",
+          "kind": "show",
+          "title": "Limonata"
+        },
+        {
+          "id": "trm_100",
+          "kind": "show",
+          "title": "Aile Arasında"
+        },
+        {
+          "id": "tr_001",
+          "kind": "show",
+          "title": "Şahsiyet"
+        }
+      ]
+    },
+    {
+      "batch": 32,
+      "targets": [
+        {
+          "id": "tr_002",
+          "kind": "show",
+          "title": "Prens"
+        },
+        {
+          "id": "tr_003",
+          "kind": "show",
+          "title": "Gibi"
+        },
+        {
+          "id": "tr_004",
+          "kind": "show",
+          "title": "Bir Başkadır"
+        },
+        {
+          "id": "tr_006",
+          "kind": "show",
+          "title": "Behzat Ç."
+        },
+        {
+          "id": "trs_007",
+          "kind": "show",
+          "title": "Ezel"
+        },
+        {
+          "id": "trs_008",
+          "kind": "show",
+          "title": "Kurtlar Vadisi"
+        },
+        {
+          "id": "trs_009",
+          "kind": "show",
+          "title": "Aşk-ı Memnu"
+        },
+        {
+          "id": "trs_010",
+          "kind": "show",
+          "title": "Avrupa Yakası"
+        },
+        {
+          "id": "trs_011",
+          "kind": "show",
+          "title": "Muhteşem Yüzyıl"
+        },
+        {
+          "id": "trs_012",
+          "kind": "show",
+          "title": "İçerde"
+        }
+      ]
+    },
+    {
+      "batch": 33,
+      "targets": [
+        {
+          "id": "trs_013",
+          "kind": "show",
+          "title": "Çukur"
+        },
+        {
+          "id": "trs_014",
+          "kind": "show",
+          "title": "Yargı"
+        },
+        {
+          "id": "trs_015",
+          "kind": "show",
+          "title": "Kızılcık Şerbeti"
+        },
+        {
+          "id": "trs_016",
+          "kind": "show",
+          "title": "Kızıl Goncalar"
+        },
+        {
+          "id": "trs_017",
+          "kind": "show",
+          "title": "Bahar"
+        },
+        {
+          "id": "trs_018",
+          "kind": "show",
+          "title": "İnci Taneleri"
+        },
+        {
+          "id": "trs_019",
+          "kind": "show",
+          "title": "Mezarlık"
+        },
+        {
+          "id": "trs_020",
+          "kind": "show",
+          "title": "Kuş Uçuşu"
+        },
+        {
+          "id": "trs_021",
+          "kind": "show",
+          "title": "Zeytin Ağacı"
+        },
+        {
+          "id": "trs_022",
+          "kind": "show",
+          "title": "Pera Palas'ta Gece Yarısı"
+        }
+      ]
+    },
+    {
+      "batch": 34,
+      "targets": [
+        {
+          "id": "trs_023",
+          "kind": "show",
+          "title": "Kulüp"
+        },
+        {
+          "id": "trs_024",
+          "kind": "show",
+          "title": "Masum"
+        },
+        {
+          "id": "trs_025",
+          "kind": "show",
+          "title": "Atiye"
+        },
+        {
+          "id": "trs_026",
+          "kind": "show",
+          "title": "Hakan: Muhafız"
+        },
+        {
+          "id": "trs_027",
+          "kind": "show",
+          "title": "Fi"
+        },
+        {
+          "id": "trs_028",
+          "kind": "show",
+          "title": "Poyraz Karayel"
+        },
+        {
+          "id": "trs_029",
+          "kind": "show",
+          "title": "Kuzey Güney"
+        },
+        {
+          "id": "trs_030",
+          "kind": "show",
+          "title": "Yaprak Dökümü"
+        },
+        {
+          "id": "trs_031",
+          "kind": "show",
+          "title": "İkinci Bahar"
+        },
+        {
+          "id": "trs_032",
+          "kind": "show",
+          "title": "Süper Baba"
+        }
+      ]
+    },
+    {
+      "batch": 35,
+      "targets": [
+        {
+          "id": "trs_033",
+          "kind": "show",
+          "title": "Yedi Numara"
+        },
+        {
+          "id": "trs_034",
+          "kind": "show",
+          "title": "Tatlı Hayat"
+        },
+        {
+          "id": "trs_035",
+          "kind": "show",
+          "title": "İşler Güçler"
+        },
+        {
+          "id": "trs_036",
+          "kind": "show",
+          "title": "Kardeş Payı"
+        },
+        {
+          "id": "trs_037",
+          "kind": "show",
+          "title": "Yalan Dünya"
+        },
+        {
+          "id": "trs_038",
+          "kind": "show",
+          "title": "Jet Sosyete"
+        },
+        {
+          "id": "trs_039",
+          "kind": "show",
+          "title": "Bizimkiler"
+        },
+        {
+          "id": "trs_040",
+          "kind": "show",
+          "title": "Mahallenin Muhtarları"
+        },
+        {
+          "id": "trs_041",
+          "kind": "show",
+          "title": "Deli Yürek"
+        },
+        {
+          "id": "trs_042",
+          "kind": "show",
+          "title": "Asmalı Konak"
+        }
+      ]
+    },
+    {
+      "batch": 36,
+      "targets": [
+        {
+          "id": "trs_043",
+          "kind": "show",
+          "title": "Çemberimde Gül Oya"
+        },
+        {
+          "id": "trs_044",
+          "kind": "show",
+          "title": "Hatırla Sevgili"
+        },
+        {
+          "id": "trs_045",
+          "kind": "show",
+          "title": "Öyle Bir Geçer Zaman ki"
+        },
+        {
+          "id": "trs_046",
+          "kind": "show",
+          "title": "Diriliş: Ertuğrul"
+        },
+        {
+          "id": "trs_047",
+          "kind": "show",
+          "title": "Vatanım Sensin"
+        },
+        {
+          "id": "trs_048",
+          "kind": "show",
+          "title": "Suskunlar"
+        },
+        {
+          "id": "trs_049",
+          "kind": "show",
+          "title": "Karadayı"
+        },
+        {
+          "id": "trs_050",
+          "kind": "show",
+          "title": "Sıcak Kafa"
+        },
+        {
+          "id": "trs_051",
+          "kind": "show",
+          "title": "Şahmaran"
+        },
+        {
+          "id": "trs_052",
+          "kind": "show",
+          "title": "Terzi"
+        }
+      ]
+    },
+    {
+      "batch": 37,
+      "targets": [
+        {
+          "id": "trs_053",
+          "kind": "show",
+          "title": "Erşan Kuneri"
+        },
+        {
+          "id": "trs_054",
+          "kind": "show",
+          "title": "Ayak İşleri"
+        },
+        {
+          "id": "art_001",
+          "kind": "show",
+          "title": "İz Sürücü (Stalker)"
+        },
+        {
+          "id": "art_002",
+          "kind": "show",
+          "title": "Ayna (Mirror)"
+        },
+        {
+          "id": "art_003",
+          "kind": "show",
+          "title": "Solaris"
+        },
+        {
+          "id": "art_004",
+          "kind": "show",
+          "title": "Persona"
+        },
+        {
+          "id": "art_005",
+          "kind": "show",
+          "title": "Yedinci Mühür"
+        },
+        {
+          "id": "art_006",
+          "kind": "show",
+          "title": "Yaban Çilekleri"
+        },
+        {
+          "id": "art_007",
+          "kind": "show",
+          "title": "Sekiz Buçuk (8½)"
+        },
+        {
+          "id": "art_008",
+          "kind": "show",
+          "title": "Tatlı Hayat (La Dolce Vita)"
+        }
+      ]
+    },
+    {
+      "batch": 38,
+      "targets": [
+        {
+          "id": "art_009",
+          "kind": "show",
+          "title": "Aşk Zamanı"
+        },
+        {
+          "id": "art_010",
+          "kind": "show",
+          "title": "Chungking Express"
+        },
+        {
+          "id": "art_011",
+          "kind": "show",
+          "title": "Mulholland Çıkmazı"
+        },
+        {
+          "id": "art_012",
+          "kind": "show",
+          "title": "Paris, Texas"
+        },
+        {
+          "id": "art_013",
+          "kind": "show",
+          "title": "Berlin Üzerindeki Gökyüzü"
+        },
+        {
+          "id": "art_014",
+          "kind": "show",
+          "title": "Üç Renk: Mavi"
+        },
+        {
+          "id": "art_015",
+          "kind": "show",
+          "title": "Üç Renk: Kırmızı"
+        },
+        {
+          "id": "art_016",
+          "kind": "show",
+          "title": "Yakın Plan"
+        },
+        {
+          "id": "art_017",
+          "kind": "show",
+          "title": "Kirazın Tadı"
+        },
+        {
+          "id": "art_018",
+          "kind": "show",
+          "title": "Alev Almış Bir Genç Kızın Portresi"
+        }
+      ]
+    },
+    {
+      "batch": 39,
+      "targets": [
+        {
+          "id": "art_019",
+          "kind": "show",
+          "title": "Bir Düşüşün Anatomisi"
+        },
+        {
+          "id": "art_020",
+          "kind": "show",
+          "title": "Drive My Car"
+        },
+        {
+          "id": "art_021",
+          "kind": "show",
+          "title": "Dünyanın En Kötü İnsanı"
+        },
+        {
+          "id": "art_022",
+          "kind": "show",
+          "title": "Roma"
+        },
+        {
+          "id": "art_023",
+          "kind": "show",
+          "title": "Soğuk Savaş"
+        },
+        {
+          "id": "art_024",
+          "kind": "show",
+          "title": "Ida"
+        },
+        {
+          "id": "art_025",
+          "kind": "show",
+          "title": "Hayat Ağacı"
+        },
+        {
+          "id": "ind_001",
+          "kind": "show",
+          "title": "3 Idiots (3 Aptal)"
+        },
+        {
+          "id": "ind_002",
+          "kind": "show",
+          "title": "Dangal"
+        },
+        {
+          "id": "ind_003",
+          "kind": "show",
+          "title": "PK"
+        }
+      ]
+    },
+    {
+      "batch": 40,
+      "targets": [
+        {
+          "id": "ind_004",
+          "kind": "show",
+          "title": "Yerdeki Yıldızlar"
+        },
+        {
+          "id": "ind_005",
+          "kind": "show",
+          "title": "Lagaan"
+        },
+        {
+          "id": "ind_006",
+          "kind": "show",
+          "title": "RRR"
+        },
+        {
+          "id": "ind_007",
+          "kind": "show",
+          "title": "Baahubali: Başlangıç"
+        },
+        {
+          "id": "ind_008",
+          "kind": "show",
+          "title": "Drishyam"
+        },
+        {
+          "id": "ind_009",
+          "kind": "show",
+          "title": "Ghajini"
+        },
+        {
+          "id": "ind_010",
+          "kind": "show",
+          "title": "Benim Adım Khan"
+        },
+        {
+          "id": "ind_011",
+          "kind": "show",
+          "title": "Cesur Yürek Gelini Alır (DDLJ)"
+        },
+        {
+          "id": "ind_012",
+          "kind": "show",
+          "title": "Swades"
+        },
+        {
+          "id": "ind_013",
+          "kind": "show",
+          "title": "Bajrangi Bhaijaan"
+        }
+      ]
+    },
+    {
+      "batch": 41,
+      "targets": [
+        {
+          "id": "ind_014",
+          "kind": "show",
+          "title": "Barfi!"
+        },
+        {
+          "id": "ind_015",
+          "kind": "show",
+          "title": "Andhadhun"
+        },
+        {
+          "id": "ind_016",
+          "kind": "show",
+          "title": "Hayat Bir Kez Yaşanır (ZNMD)"
+        },
+        {
+          "id": "ind_017",
+          "kind": "show",
+          "title": "Kabhi Khushi Kabhie Gham"
+        },
+        {
+          "id": "ind_018",
+          "kind": "show",
+          "title": "Devdas"
+        },
+        {
+          "id": "ind_019",
+          "kind": "show",
+          "title": "Black (Siyah)"
+        },
+        {
+          "id": "ind_020",
+          "kind": "show",
+          "title": "Gangs of Wasseypur"
+        },
+        {
+          "id": "kor_001",
+          "kind": "show",
+          "title": "Squid Game"
+        },
+        {
+          "id": "kor_002",
+          "kind": "show",
+          "title": "Parazit"
+        },
+        {
+          "id": "kor_003",
+          "kind": "show",
+          "title": "Crash Landing on You"
+        }
+      ]
+    },
+    {
+      "batch": 42,
+      "targets": [
+        {
+          "id": "kor_004",
+          "kind": "show",
+          "title": "Goblin (Guardian)"
+        },
+        {
+          "id": "kor_005",
+          "kind": "show",
+          "title": "Kingdom"
+        },
+        {
+          "id": "kor_006",
+          "kind": "show",
+          "title": "Reply 1988"
+        },
+        {
+          "id": "kor_007",
+          "kind": "show",
+          "title": "Vincenzo"
+        },
+        {
+          "id": "kor_008",
+          "kind": "show",
+          "title": "All of Us Are Dead"
+        },
+        {
+          "id": "kor_009",
+          "kind": "show",
+          "title": "The Glory"
+        },
+        {
+          "id": "kor_010",
+          "kind": "show",
+          "title": "Moving"
+        },
+        {
+          "id": "kor_011",
+          "kind": "show",
+          "title": "Extraordinary Attorney Woo"
+        },
+        {
+          "id": "kor_012",
+          "kind": "show",
+          "title": "Itaewon Class"
+        },
+        {
+          "id": "kor_013",
+          "kind": "show",
+          "title": "Descendants of the Sun"
+        }
+      ]
+    },
+    {
+      "batch": 43,
+      "targets": [
+        {
+          "id": "kor_014",
+          "kind": "show",
+          "title": "Signal"
+        },
+        {
+          "id": "kor_015",
+          "kind": "show",
+          "title": "My Mister"
+        },
+        {
+          "id": "kor_016",
+          "kind": "show",
+          "title": "Mr. Sunshine"
+        },
+        {
+          "id": "kor_017",
+          "kind": "show",
+          "title": "Sweet Home"
+        },
+        {
+          "id": "kor_018",
+          "kind": "show",
+          "title": "Hospital Playlist"
+        },
+        {
+          "id": "kor_019",
+          "kind": "show",
+          "title": "Cinayet Günlüğü"
+        },
+        {
+          "id": "kor_020",
+          "kind": "show",
+          "title": "Zombi Ekspresi"
+        },
+        {
+          "id": "kor_021",
+          "kind": "show",
+          "title": "Hizmetçi"
+        },
+        {
+          "id": "kor_022",
+          "kind": "show",
+          "title": "Alchemy of Souls"
+        },
+        {
+          "id": "ani_001",
+          "kind": "show",
+          "title": "One Piece"
+        }
+      ]
+    },
+    {
+      "batch": 44,
+      "targets": [
+        {
+          "id": "ani_002",
+          "kind": "show",
+          "title": "Naruto"
+        },
+        {
+          "id": "ani_003",
+          "kind": "show",
+          "title": "Dragon Ball Z"
+        },
+        {
+          "id": "ani_004",
+          "kind": "show",
+          "title": "Demon Slayer (Kimetsu no Yaiba)"
+        },
+        {
+          "id": "ani_005",
+          "kind": "show",
+          "title": "Jujutsu Kaisen"
+        },
+        {
+          "id": "ani_006",
+          "kind": "show",
+          "title": "Hunter x Hunter"
+        },
+        {
+          "id": "ani_007",
+          "kind": "show",
+          "title": "Cowboy Bebop"
+        },
+        {
+          "id": "ani_008",
+          "kind": "show",
+          "title": "Neon Genesis Evangelion"
+        },
+        {
+          "id": "ani_009",
+          "kind": "show",
+          "title": "Steins;Gate"
+        },
+        {
+          "id": "ani_010",
+          "kind": "show",
+          "title": "Code Geass"
+        },
+        {
+          "id": "ani_011",
+          "kind": "show",
+          "title": "Vinland Saga"
+        }
+      ]
+    },
+    {
+      "batch": 45,
+      "targets": [
+        {
+          "id": "ani_012",
+          "kind": "show",
+          "title": "Monster"
+        },
+        {
+          "id": "ani_013",
+          "kind": "show",
+          "title": "Bleach"
+        },
+        {
+          "id": "ani_014",
+          "kind": "show",
+          "title": "My Hero Academia"
+        },
+        {
+          "id": "ani_015",
+          "kind": "show",
+          "title": "Yürüyen Şato"
+        },
+        {
+          "id": "ani_016",
+          "kind": "show",
+          "title": "Senin Adın"
+        },
+        {
+          "id": "ani_017",
+          "kind": "show",
+          "title": "Akira"
+        },
+        {
+          "id": "ani_018",
+          "kind": "show",
+          "title": "Komşum Totoro"
+        },
+        {
+          "id": "ani_019",
+          "kind": "show",
+          "title": "One Punch Man"
+        },
+        {
+          "id": "ani_020",
+          "kind": "show",
+          "title": "Chainsaw Man"
+        },
+        {
+          "id": "ani_021",
+          "kind": "show",
+          "title": "Frieren: Beyond Journey's End"
+        }
+      ]
+    },
+    {
+      "batch": 46,
+      "targets": [
+        {
+          "id": "ani_022",
+          "kind": "show",
+          "title": "Spy x Family"
+        },
+        {
+          "id": "crt_001",
+          "kind": "show",
+          "title": "Şirinler"
+        },
+        {
+          "id": "crt_002",
+          "kind": "show",
+          "title": "Taş Devri"
+        },
+        {
+          "id": "crt_003",
+          "kind": "show",
+          "title": "Jetgiller"
+        },
+        {
+          "id": "crt_004",
+          "kind": "show",
+          "title": "Tom ve Jerry"
+        },
+        {
+          "id": "crt_005",
+          "kind": "show",
+          "title": "Looney Tunes (Bugs Bunny)"
+        },
+        {
+          "id": "crt_006",
+          "kind": "show",
+          "title": "Scooby-Doo, Where Are You!"
+        },
+        {
+          "id": "crt_007",
+          "kind": "show",
+          "title": "Kaptan Tsubasa"
+        },
+        {
+          "id": "crt_008",
+          "kind": "show",
+          "title": "Pokémon"
+        },
+        {
+          "id": "crt_009",
+          "kind": "show",
+          "title": "Digimon Adventure"
+        }
+      ]
+    },
+    {
+      "batch": 47,
+      "targets": [
+        {
+          "id": "crt_010",
+          "kind": "show",
+          "title": "Yu-Gi-Oh!"
+        },
+        {
+          "id": "crt_011",
+          "kind": "show",
+          "title": "Şeker Kız Candy"
+        },
+        {
+          "id": "crt_012",
+          "kind": "show",
+          "title": "Heidi"
+        },
+        {
+          "id": "crt_013",
+          "kind": "show",
+          "title": "Red Kit (Lucky Luke)"
+        },
+        {
+          "id": "crt_014",
+          "kind": "show",
+          "title": "Müfettiş Gadget"
+        },
+        {
+          "id": "crt_015",
+          "kind": "show",
+          "title": "Ninja Kaplumbağalar (TMNT)"
+        },
+        {
+          "id": "crt_016",
+          "kind": "show",
+          "title": "He-Man ve Evrenin Hakimleri"
+        },
+        {
+          "id": "crt_017",
+          "kind": "show",
+          "title": "Voltran"
+        },
+        {
+          "id": "crt_018",
+          "kind": "show",
+          "title": "Pembe Panter"
+        },
+        {
+          "id": "crt_019",
+          "kind": "show",
+          "title": "Temel Reis (Popeye)"
+        }
+      ]
+    },
+    {
+      "batch": 48,
+      "targets": [
+        {
+          "id": "crt_020",
+          "kind": "show",
+          "title": "Ağaçkakan Woody"
+        },
+        {
+          "id": "crt_021",
+          "kind": "show",
+          "title": "Garfield ve Arkadaşları"
+        },
+        {
+          "id": "crt_022",
+          "kind": "show",
+          "title": "Cedric"
+        },
+        {
+          "id": "crt_024",
+          "kind": "show",
+          "title": "Samuray Jack"
+        },
+        {
+          "id": "crt_025",
+          "kind": "show",
+          "title": "Powerpuff Girls"
+        },
+        {
+          "id": "crt_026",
+          "kind": "show",
+          "title": "Dexter'ın Laboratuvarı"
+        },
+        {
+          "id": "crt_027",
+          "kind": "show",
+          "title": "Johnny Bravo"
+        },
+        {
+          "id": "crt_028",
+          "kind": "show",
+          "title": "Cesur Korkak Köpek"
+        },
+        {
+          "id": "crt_029",
+          "kind": "show",
+          "title": "Ben 10"
+        },
+        {
+          "id": "crt_030",
+          "kind": "show",
+          "title": "Sevimli Hayalet Casper"
+        }
+      ]
+    }
+  ],
+  "batchCount": 48
+}

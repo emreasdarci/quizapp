@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_044_q01",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rear Window (Arka Pencere, 1954) filminin yönetmeni kimdir?",
+    "question_en": "Who directed Rear Window (1954)?",
+    "options_tr": [
+      "Billy Wilder",
+      "John Huston",
+      "Alfred Hitchcock",
+      "Howard Hawks"
+    ],
+    "options_en": [
+      "Billy Wilder",
+      "John Huston",
+      "Alfred Hitchcock",
+      "Howard Hawks"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Rear Window, Alfred Hitchcock tarafından yönetilmiştir.",
+    "explanation_en": "Rear Window was directed by Alfred Hitchcock.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q02",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde bacağı kırıldığı için dairesinden karşı apartmanları gözetleyen foto muhabiri L. B. 'Jeff' Jefferies'i kim canlandırmıştır?",
+    "question_en": "Who starred as wheelchair-bound photojournalist L. B. 'Jeff' Jefferies?",
+    "options_tr": [
+      "Cary Grant",
+      "Gregory Peck",
+      "Henry Fonda",
+      "James Stewart"
+    ],
+    "options_en": [
+      "Cary Grant",
+      "Gregory Peck",
+      "Henry Fonda",
+      "James Stewart"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "L. B. 'Jeff' Jefferies rolünü James Stewart canlandırmıştır.",
+    "explanation_en": "James Stewart starred as L. B. 'Jeff' Jefferies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q03",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jeff'in şık ve sosyetik model sevgilisi Lisa Fremont'ı kim canlandırmıştır?",
+    "question_en": "Who portrayed Jeff's couture-clad model girlfriend Lisa Fremont?",
+    "options_tr": [
+      "Grace Kelly",
+      "Audrey Hepburn",
+      "Kim Novak",
+      "Janet Leigh"
+    ],
+    "options_en": [
+      "Grace Kelly",
+      "Audrey Hepburn",
+      "Kim Novak",
+      "Janet Leigh"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lisa Fremont karakterini Grace Kelly canlandırmıştır.",
+    "explanation_en": "Grace Kelly starred as Lisa Fremont.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q04",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jeff'in karşı apartmandaki eşini öldürdüğünden şüphelendiği komşusu Lars Thorwald'ı kim oynamıştır?",
+    "question_en": "Who played suspected murderer Lars Thorwald?",
+    "options_tr": [
+      "Wendell Corey",
+      "Raymond Burr",
+      "Anthony Perkins",
+      "Martin Balsam"
+    ],
+    "options_en": [
+      "Wendell Corey",
+      "Raymond Burr",
+      "Anthony Perkins",
+      "Martin Balsam"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lars Thorwald karakterini Raymond Burr canlandırmıştır.",
+    "explanation_en": "Raymond Burr played Lars Thorwald.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q05",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jeff'e bakan ve ona esprili yorumlar yapan hemşire Stella'yı kim canlandırmıştır?",
+    "question_en": "Who played Stella, the nurse who visits Jeff?",
+    "options_tr": [
+      "Georgine Darcy",
+      "Judith Evelyn",
+      "Thelma Ritter",
+      "Jesslyn Fax"
+    ],
+    "options_en": [
+      "Georgine Darcy",
+      "Judith Evelyn",
+      "Thelma Ritter",
+      "Jesslyn Fax"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hemşire Stella rolünü Thelma Ritter oynamıştır.",
+    "explanation_en": "Thelma Ritter played Stella, the nurse.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q06",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rear Window, Cornell Woolrich'in 1942 tarihli hangi kısa öyküsünden uyarlanmıştır?",
+    "question_en": "Rear Window is based on which 1942 short story by Cornell Woolrich?",
+    "options_tr": [
+      "Rear Window",
+      "Night Has a Thousand Eyes",
+      "The Bride Wore Black",
+      "It Had to Be Murder"
+    ],
+    "options_en": [
+      "Rear Window",
+      "Night Has a Thousand Eyes",
+      "The Bride Wore Black",
+      "It Had to Be Murder"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "John Michael Hayes'in senaryosu, Cornell Woolrich'in 1942 tarihli 'It Had to Be Murder' öyküsüne dayanmaktadır.",
+    "explanation_en": "The screenplay by John Michael Hayes is based on Cornell Woolrich's 1942 story 'It Had to Be Murder.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q07",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jeff, filmin finalinde karanlık dairesine giren Lars Thorwald'ı durdurmak için tek savunma silahı olarak ne kullanır?",
+    "question_en": "In the darkened apartment climax, what is Jeff's only defense to slow down Lars Thorwald?",
+    "options_tr": [
+      "Fotoğraf makinesinin flaş ampullerini (flash bulbs) patlatmak",
+      "Bir tabanca",
+      "Koltuk değneği",
+      "Mutfak bıçağı"
+    ],
+    "options_en": [
+      "Snapping his camera flash bulbs in Thorwald's eyes",
+      "A pistol",
+      "A crutch",
+      "A kitchen knife"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jeff, karanlık odada fotoğraf makinesinin flaşını Thorwald'ın gözüne patlatarak onu geçici olarak kör edip oyalamaya çalışır.",
+    "explanation_en": "Jeff's only defense in the darkened apartment is snapping his camera flash bulbs in Thorwald's eyes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q08",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rear Window hangi New York semtinde geçmektedir?",
+    "question_en": "In which New York City neighborhood is Jeff's apartment located?",
+    "options_tr": [
+      "Harlem",
+      "Greenwich Village",
+      "Brooklyn Heights",
+      "Upper East Side"
+    ],
+    "options_en": [
+      "Harlem",
+      "Greenwich Village",
+      "Brooklyn Heights",
+      "Upper East Side"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Hikaye Greenwich Village'daki bir apartmanın arka avlusuna bakan dairede geçmektedir.",
+    "explanation_en": "Jeff is wheelchair-bound in his Greenwich Village apartment.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q09",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Alfred Hitchcock'un geleneksel cameo (kısa görünüm) sahnesi Rear Window'da nerededir?",
+    "question_en": "Where does Alfred Hitchcock make his cameo appearance in Rear Window?",
+    "options_tr": [
+      "Avluda köpek gezdirirken",
+      "Polis arabasında",
+      "Bestecinin (songwriter) dairesinde saat kurarken",
+      "Jeff'in kapısında"
+    ],
+    "options_en": [
+      "Walking a dog in the courtyard",
+      "In a police car",
+      "In the songwriter's apartment, winding a clock",
+      "At Jeff's door"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hitchcock, karşı dairedeki bestecinin (Ross Bagdasarian) odasında duvar saatini kurarken görülür.",
+    "explanation_en": "Hitchcock makes his cameo in the songwriter's apartment, where he is seen winding a clock.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q10",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jeff'in araştırmasına yardım etmesini istediği NYPD dedektifi arkadaşı kimdir?",
+    "question_en": "Who is Jeff's NYPD detective friend whom he asks to investigate Thorwald?",
+    "options_tr": [
+      "Al Chambers",
+      "Sam Loomis",
+      "Arbogast",
+      "Tom Doyle"
+    ],
+    "options_en": [
+      "Al Chambers",
+      "Sam Loomis",
+      "Arbogast",
+      "Tom Doyle"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Wendell Corey'nin canlandırdığı NYPD dedektifi Lt. Thomas 'Tom' J. Doyle'dur.",
+    "explanation_en": "Jeff calls his friend, NYPD detective Lt. Thomas 'Tom' J. Doyle (Wendell Corey).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q11",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lisa Fremont, Thorwald'ın dairesine pencereden gizlice girdiğinde Jeff'e pencereden hangi kanıtı gösterir?",
+    "question_en": "What crucial piece of evidence does Lisa signal to Jeff while being questioned by police in Thorwald's apartment?",
+    "options_tr": [
+      "Bayan Thorwald'ın alyansını (parmağına takarak)",
+      "Kanlı bir bıçak",
+      "Bir pasaport",
+      "Bir tren bileti"
+    ],
+    "options_en": [
+      "Mrs. Thorwald's wedding ring on her finger",
+      "A bloody knife",
+      "A passport",
+      "A train ticket"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lisa ellerini arkasına koyup parmağındaki Bayan Thorwald'ın alyansını gösterir; bunu gören Thorwald da Jeff'in kendisini izlediğini anlar.",
+    "explanation_en": "Lisa signals to Jeff that she is wearing Mrs. Thorwald's wedding ring, which Thorwald sees.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q12",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Komşunun küçük köpeği neden öldürülür ve Thorwald onu daha önce nereden kovalamıştır?",
+    "question_en": "Why does Thorwald kill the neighbor's dog?",
+    "options_tr": [
+      "Çok havladığı için",
+      "Köpek bahçedeki çiçek tarhını (flowerbed) kazdığı için",
+      "Ayakkabısını çaldığı için",
+      "Daireye girdiği için"
+    ],
+    "options_en": [
+      "Barking too much",
+      "Because the dog had been digging in Thorwald's garden flowerbed",
+      "Stole his shoe",
+      "Entered his apartment"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Thorwald, çiçek tarhının altına gömdüğü kanıtı kazmaya çalışan köpeği önce kovalar, ardından öldürür.",
+    "explanation_en": "Thorwald had chased the dog away from digging in his garden flowerbed, and later the dog is found dead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q13",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Thorwald sonunda yakalandığında karısının başını nereye sakladığını itiraf eder?",
+    "question_en": "Where does Thorwald confess to relocating his wife's head after the dog tried to dig it up?",
+    "options_tr": [
+      "Bavula",
+      "Fırına",
+      "Bir şapka kutusuna (hat box)",
+      "Çatıya"
+    ],
+    "options_en": [
+      "A suitcase",
+      "An oven",
+      "A hat box",
+      "The roof"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Thorwald, karısının kalıntılarını East River'a attığını, köpek kazmaya çalışınca başını bir şapka kutusuna koyup başka yere taşıdığını itiraf eder.",
+    "explanation_en": "Thorwald confesses to dumping her remains in the East River and relocating a hat box containing her head after the dog tried to dig it up.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q14",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lars Thorwald'ın mesleği nedir?",
+    "question_en": "What is Lars Thorwald's profession?",
+    "options_tr": [
+      "Doktor",
+      "Gazeteci",
+      "Muhasebeci",
+      "Gezici bijuteri/takı satıcısı (traveling costume jewelry salesman)"
+    ],
+    "options_en": [
+      "Doctor",
+      "Journalist",
+      "Accountant",
+      "Traveling costume jewelry salesman"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Lars Thorwald, yatağa bağımlı eşinin sürekli azarladığı gezici bir bijuteri satıcısıdır.",
+    "explanation_en": "Lars Thorwald is a traveling costume jewelry salesman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q15",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rear Window'un müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the music for Rear Window (1954)?",
+    "options_tr": [
+      "Franz Waxman",
+      "Bernard Herrmann",
+      "Max Steiner",
+      "Miklós Rózsa"
+    ],
+    "options_en": [
+      "Franz Waxman",
+      "Bernard Herrmann",
+      "Max Steiner",
+      "Miklós Rózsa"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin müzikleri Franz Waxman tarafından bestelenmiştir.",
+    "explanation_en": "The music was composed by Franz Waxman.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q16",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rear Window'un görüntü yönetmeni ve kurgucusu kimlerdir?",
+    "question_en": "Who were the cinematographer and editor of Rear Window?",
+    "options_tr": [
+      "Arthur Edeson ve Owen Marks",
+      "Robert Burks ve George Tomasini",
+      "John L. Russell ve George Tomasini",
+      "Gregg Toland ve Elmo Williams"
+    ],
+    "options_en": [
+      "Arthur Edeson and Owen Marks",
+      "Robert Burks and George Tomasini",
+      "John L. Russell and George Tomasini",
+      "Gregg Toland and Elmo Williams"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Görüntü yönetmeni Robert Burks, kurgucusu ise George Tomasini'dir.",
+    "explanation_en": "The cinematography was by Robert Burks and the editing by George Tomasini.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q17",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeff'in penceresinden izlediği komşularına taktığı lakaplardan ikisi hangileridir?",
+    "question_en": "Which of the following are nicknames Jeff uses for his neighbors across the courtyard?",
+    "options_tr": [
+      "Lady Blue ve Dr. Jazz",
+      "Miss America ve Mr. Mystery",
+      "Miss Torso ve Miss Lonely-Hearts",
+      "Miss Daisy ve Mr. Smith"
+    ],
+    "options_en": [
+      "Lady Blue and Dr. Jazz",
+      "Miss America and Mr. Mystery",
+      "Miss Torso and Miss Lonely-Hearts",
+      "Miss Daisy and Mr. Smith"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jeff, dansçı komşusuna 'Miss Torso', yalnız yaşayan kadına ise 'Miss Lonely-Hearts' lakabını takar.",
+    "explanation_en": "Jeff watches neighbors including a dancer coined 'Miss Torso' and a spinster called 'Miss Lonely-Hearts.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q18",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rear Window'un süresi, bütçesi ve gişe hasılatı ne kadardır?",
+    "question_en": "What were the running time, budget, and box office gross of Rear Window?",
+    "options_tr": [
+      "100 dakika, 500 bin dolar bütçe, 20 milyon dolar hasılat",
+      "95 dakika, 5 milyon dolar bütçe, 15 milyon dolar hasılat",
+      "130 dakika, 3 milyon dolar bütçe, 80 milyon dolar hasılat",
+      "112 dakika, 1 milyon dolar bütçe, 37.9 milyon dolar hasılat"
+    ],
+    "options_en": [
+      "100 minutes, $500K budget, $20 million gross",
+      "95 minutes, $5 million budget, $15 million gross",
+      "130 minutes, $3 million budget, $80 million gross",
+      "112 minutes, $1 million budget, $37.9 million gross"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "112 dakikalık film 1 milyon dolar bütçeyle çekilmiş ve 37.9 milyon dolar gişe yapmıştır.",
+    "explanation_en": "Running 112 minutes on a $1 million budget, Rear Window grossed $37.9 million.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q19",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rear Window'un senaristi kimdir?",
+    "question_en": "Who wrote the screenplay for Rear Window (1954)?",
+    "options_tr": [
+      "John Michael Hayes",
+      "Joseph Stefano",
+      "Ernest Lehman",
+      "Ben Hecht"
+    ],
+    "options_en": [
+      "John Michael Hayes",
+      "Joseph Stefano",
+      "Ernest Lehman",
+      "Ben Hecht"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Senaryo John Michael Hayes tarafından yazılmıştır.",
+    "explanation_en": "The screenplay was written by John Michael Hayes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q20",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeff, Thorwald'ın dairesini izlemeye başladığı gece ilk olarak hangi sesleri duyar?",
+    "question_en": "What sounds does Jeff hear one night before seeing Thorwald make repeated trips with his sample case?",
+    "options_tr": [
+      "Silah sesi",
+      "Bir kadının çığlığı ve ardından cam kırılma sesi",
+      "Polis sireni",
+      "Yüksek müzik"
+    ],
+    "options_en": [
+      "Gunshot",
+      "A woman screaming, followed by the sound of breaking glass",
+      "Police siren",
+      "Loud music"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bir gece Jeff bir kadın çığlığı ve ardından cam kırılma sesi duyar; sonrasında Thorwald'ın el çantasıyla defalarca dışarı çıktığını görür.",
+    "explanation_en": "One night, Jeff hears a woman scream, followed by the sound of breaking glass.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q21",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rear Window (1954) filminde foto muhabiri L. B. 'Jeff' Jefferies neden tekerlekli sandalyeye mahkumdur?",
+    "question_en": "Why is photojournalist L. B. 'Jeff' Jefferies wheelchair-bound in Rear Window (1954)?",
+    "options_tr": [
+      "Doğuştan engelli olduğu için",
+      "Trafik kazası geçirdiği için",
+      "Görev sırasındaki bir yaralanma sonucu kalçasından ayağına kadar alçıya alındığı için",
+      "Yaşlılık nedeniyle"
+    ],
+    "options_en": [
+      "Born with a disability",
+      "A car accident",
+      "Recuperating from assignment-related injuries in a hip-to-foot cast",
+      "Old age"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jeff, bir görev sırasında yaralanmış ve kalçasından ayağına kadar alçıya alındığı için dairesinde tekerlekli sandalyede oturmaktadır.",
+    "explanation_en": "He is recuperating from assignment-related injuries, in a cast from his hip to his foot.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q22",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rear Window filmi yılın hangi mevsiminde / hava koşulunda geçmektedir?",
+    "question_en": "During what weather event does Rear Window take place?",
+    "options_tr": [
+      "Kar fırtınası",
+      "Sonbahar rüzgarı",
+      "Muson yağmuru",
+      "Sıcak hava dalgası (heat wave)"
+    ],
+    "options_en": [
+      "Blizzard",
+      "Autumn wind",
+      "Monsoon rain",
+      "A heat wave"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film bir sıcak hava dalgası (heat wave) sırasında geçer; bu sayede tüm komşuların pencereleri açıktır.",
+    "explanation_en": "It takes place during a heat wave, when neighbors keep their windows open.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q23",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeff'in avludaki açık pencerelerden izlediği komşularından 'Miss Lonely-Hearts' (Yalnız Kalpler) kimdir?",
+    "question_en": "Who is the neighbor Jeff nicknames 'Miss Lonely-Hearts' in Rear Window?",
+    "options_tr": [
+      "Hayali taliplerle randevular canlandıran yalnız bir kadın",
+      "Genç bir balerin",
+      "Yeni evli bir gelin",
+      "Bir heykeltıraş"
+    ],
+    "options_en": [
+      "A spinster who pantomimes dates with pretend suitors",
+      "A young ballerina",
+      "A newlywed bride",
+      "A sculptress"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'Miss Lonely-Hearts', hayali taliplerle yemek yiyormuş gibi pandomim yapan yalnız bir komşudur.",
+    "explanation_en": "'Miss Lonely-Hearts' is a spinster who pantomimes dates with pretend suitors.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q24",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "'Miss Lonely-Hearts' karakterini hangi oyuncu canlandırmıştır?",
+    "question_en": "Who played 'Miss Lonely-Hearts' in Rear Window?",
+    "options_tr": [
+      "Georgine Darcy",
+      "Judith Evelyn",
+      "Jesslyn Fax",
+      "Sara Berner"
+    ],
+    "options_en": [
+      "Georgine Darcy",
+      "Judith Evelyn",
+      "Jesslyn Fax",
+      "Sara Berner"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "'Miss Lonely-Hearts' rolünü Judith Evelyn canlandırmıştır.",
+    "explanation_en": "Judith Evelyn played 'Miss Lonely-Hearts'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q25",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeff'in penceresinden izlediği dansçı komşusu 'Miss Torso'yu kim canlandırmıştır?",
+    "question_en": "Who played the professional dancer coined 'Miss Torso'?",
+    "options_tr": [
+      "Judith Evelyn",
+      "Grace Kelly",
+      "Georgine Darcy",
+      "Irene Winston"
+    ],
+    "options_en": [
+      "Judith Evelyn",
+      "Grace Kelly",
+      "Georgine Darcy",
+      "Irene Winston"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dansçı 'Miss Torso'yu Georgine Darcy oynamıştır.",
+    "explanation_en": "Georgine Darcy played 'Miss Torso'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q26",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yazar tıkanıklığı (writer's block) yaşayan söz yazarı (songwriter) komşuyu kim oynamıştır?",
+    "question_en": "Who played the songwriter with writer's block in Rear Window?",
+    "options_tr": [
+      "Rand Harper",
+      "Wendell Corey",
+      "Frank Cady",
+      "Ross Bagdasarian"
+    ],
+    "options_en": [
+      "Rand Harper",
+      "Wendell Corey",
+      "Frank Cady",
+      "Ross Bagdasarian"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Söz yazarı komşuyu Ross Bagdasarian canlandırmıştır.",
+    "explanation_en": "Ross Bagdasarian played the songwriter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q27",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeff'in lakap taktığı heykeltıraş kadın komşunun lakabı nedir ve onu kim oynamıştır?",
+    "question_en": "What nickname is given to the sculptress neighbor, and who played her?",
+    "options_tr": [
+      "Miss Hearing Aid / Jesslyn Fax",
+      "Miss Lonely-Hearts / Judith Evelyn",
+      "Miss Torso / Georgine Darcy",
+      "Mrs. Thorwald / Irene Winston"
+    ],
+    "options_en": [
+      "Miss Hearing Aid / Jesslyn Fax",
+      "Miss Lonely-Hearts / Judith Evelyn",
+      "Miss Torso / Georgine Darcy",
+      "Mrs. Thorwald / Irene Winston"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Heykeltıraş kadın komşunun lakabı 'Miss Hearing Aid'dir ve Jesslyn Fax tarafından canlandırılmıştır.",
+    "explanation_en": "Jesslyn Fax played 'Miss Hearing Aid', the sculptress.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q28",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Thorwaldların üst katında yaşayan evli çifti (köpeğin sahiplerini) kimler canlandırmıştır?",
+    "question_en": "Who played the couple living above the Thorwalds?",
+    "options_tr": [
+      "Rand Harper ve Havis Davenport",
+      "Sara Berner ve Frank Cady",
+      "Judith Evelyn ve Ross Bagdasarian",
+      "Grace Kelly ve Thelma Ritter"
+    ],
+    "options_en": [
+      "Rand Harper and Havis Davenport",
+      "Sara Berner and Frank Cady",
+      "Judith Evelyn and Ross Bagdasarian",
+      "Grace Kelly and Thelma Ritter"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Üst kattaki çifti Sara Berner ve Frank Cady canlandırmıştır.",
+    "explanation_en": "Sara Berner and Frank Cady played the couple living above the Thorwalds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q29",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Thorwald'ın yatağa bağımlı eşi Mrs. Anna Thorwald'ı kim oynamıştır?",
+    "question_en": "Who played Lars Thorwald's bedridden wife, Mrs. Anna Thorwald?",
+    "options_tr": [
+      "Havis Davenport",
+      "Thelma Ritter",
+      "Irene Winston",
+      "Jesslyn Fax"
+    ],
+    "options_en": [
+      "Havis Davenport",
+      "Thelma Ritter",
+      "Irene Winston",
+      "Jesslyn Fax"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mrs. Anna Thorwald rolünü Irene Winston oynamıştır.",
+    "explanation_en": "Irene Winston played Mrs. Anna Thorwald.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q30",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeff, o gece bir kadın çığlığı ve kırılan cam sesi duyduktan sonra Lars Thorwald'ın ne yaptığını görür?",
+    "question_en": "What does Jeff observe Lars Thorwald doing later that night after hearing a scream and breaking glass?",
+    "options_tr": [
+      "Polisi aradığını",
+      "Taksiyle havaalanına gittiğini",
+      "Eşyalarını balkondan attığını",
+      "Örnek bavuluyla (sample case) tekrar tekrar dışarı çıkıp döndüğünü"
+    ],
+    "options_en": [
+      "Calling the police",
+      "Taking a taxi to the airport",
+      "Throwing furniture off the balcony",
+      "Making repeated excursions carrying his sample case"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jeff, Thorwald'ın gece boyunca örnek çantasıyla tekrar tekrar gidip geldiğini görür.",
+    "explanation_en": "Jeff observes Thorwald making repeated excursions carrying his sample case.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q31",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ertesi sabah Jeff, Thorwald'ın dairesinde ne temizlediğini ve evden nelerin taşındığını görür?",
+    "question_en": "The next morning, what does Jeff see Thorwald cleaning, and what do movers haul away?",
+    "options_tr": [
+      "Büyük bir bıçak ve el testeresi / büyük bir sandık (trunk)",
+      "Bir tabanca / bir piyano",
+      "Bir halı / bir yatak",
+      "Bir balta / kitap kolileri"
+    ],
+    "options_en": [
+      "A large knife and a handsaw / a large trunk",
+      "A pistol / a piano",
+      "A rug / a bed",
+      "An axe / book boxes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jeff, Thorwald'ın büyük bir bıçak ile testereyi temizlediğini ve nakliyecilerin büyük bir sandığı taşıdığını görür.",
+    "explanation_en": "Jeff sees Thorwald cleaning a large knife and a handsaw, and movers haul away a large trunk.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q32",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lisa Fremont, Thorwald'ın dairesine girdiğinde tam o sırada Thorwald geri döner; polis geldiğinde Lisa Jeff'e nasıl işaret verir?",
+    "question_en": "When Lisa is caught inside Thorwald's apartment and the police question her, how does she signal Jeff?",
+    "options_tr": [
+      "El feneri yakarak",
+      "Mrs. Thorwald'ın evlilik yüzüğünü parmağına takıp ellerini arkasında tutarak gösterir",
+      "Avluya bir not atarak",
+      "Pencereden bağırarak"
+    ],
+    "options_en": [
+      "Flashing a light",
+      "She signals to Jeff that she is wearing Mrs. Thorwald's wedding ring",
+      "Dropping a note",
+      "Yelling out the window"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lisa parmağındaki Mrs. Thorwald'a ait alyansı Jeff'e gösterir; bunu gören Thorwald ise Jeff'in kendisini izlediğini fark eder.",
+    "explanation_en": "Lisa signals to Jeff that she is wearing Mrs. Thorwald's wedding ring; seeing this, Thorwald realizes Jeff is surveilling him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q33",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Thorwald karanlık dairesinde Jeff'e saldırdığında polisler tam hangi anda yetişir?",
+    "question_en": "At what exact moment do the police apprehend Thorwald in Jeff's apartment?",
+    "options_tr": [
+      "Thorwald asansöre binerken",
+      "Jeff polisi aramadan hemen önce",
+      "Thorwald, Jeff'i pencereden aşağı attığı anda",
+      "Kapı kırılırken"
+    ],
+    "options_en": [
+      "As Thorwald enters the elevator",
+      "Right before Jeff calls",
+      "Just as Thorwald drops Jeff out of his window",
+      "As the door breaks"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Polisler, Thorwald'ın Jeff'i pencereden aşağı düşürdüğü anda yetişip onu yakalarlar.",
+    "explanation_en": "Police apprehend Thorwald just as he drops Jeff out of his window.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q34",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Thorwald yakalandıktan sonra karısının cesedinin geri kalanını nereye attığını itiraf eder?",
+    "question_en": "Where does Thorwald confess to dumping the rest of his wife's remains?",
+    "options_tr": [
+      "Central Park'a",
+      "Apartmanın kazan dairesine",
+      "New Jersey otoyoluna",
+      "East River'a (Doğu Nehri)"
+    ],
+    "options_en": [
+      "Central Park",
+      "The building's boiler room",
+      "A New Jersey highway",
+      "The East River"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Thorwald karısını öldürdüğünü ve kalıntılarını East River'a attığını itiraf eder.",
+    "explanation_en": "Thorwald confesses to murdering his wife and dumping her remains in the East River.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q35",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Thorwald, komşunun köpeği bahçedeki çiçek tarhını kazmaya çalışınca kafayı sakladığı hangi eşyayı yerinden taşımıştır?",
+    "question_en": "After the dog tried to dig up his garden flowerbed, what container holding his wife's head did Thorwald relocate?",
+    "options_tr": [
+      "Bir şapka kutusu (hat box)",
+      "Bir ayakkabı kutusu",
+      "Bir metal kova",
+      "Bir valiz"
+    ],
+    "options_en": [
+      "A hat box",
+      "A shoe box",
+      "A metal bucket",
+      "A suitcase"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Thorwald, köpeğin kazmaya çalıştığı çiçek tarhından karısının başının bulunduğu şapka kutusunu (hat box) taşımıştır.",
+    "explanation_en": "Thorwald confesses to relocating a hat box containing her head after the dog tried to dig it up.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q36",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rear Window filminin New York'taki ilk gösterimi ve ABD genel vizyon tarihleri nedir?",
+    "question_en": "When was Rear Window released in New York City and across the United States?",
+    "options_tr": [
+      "12 Haziran 1954 / 1 Temmuz 1954",
+      "4 Ağustos 1954 (NYC) / 1 Eylül 1954 (ABD)",
+      "20 Ekim 1955 / 1 Kasım 1955",
+      "15 Mayıs 1953 / 10 Haziran 1953"
+    ],
+    "options_en": [
+      "June 12, 1954 / July 1, 1954",
+      "August 4, 1954 (NYC) / September 1, 1954 (US)",
+      "October 20, 1955 / November 1, 1955",
+      "May 15, 1953 / June 10, 1953"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film 4 Ağustos 1954'te New York'ta, 1 Eylül 1954'te ise ABD genelinde vizyona girmiştir.",
+    "explanation_en": "It was released on August 4, 1954 in New York City and September 1, 1954 in the United States.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q37",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rear Window'da Dedektif Tom Doyle'u (Lt. Thomas J. Doyle) kim canlandırmıştır?",
+    "question_en": "Who played NYPD detective Lt. Thomas 'Tom' J. Doyle in Rear Window?",
+    "options_tr": [
+      "James Stewart",
+      "Raymond Burr",
+      "Wendell Corey",
+      "Ross Bagdasarian"
+    ],
+    "options_en": [
+      "James Stewart",
+      "Raymond Burr",
+      "Wendell Corey",
+      "Ross Bagdasarian"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dedektif Tom Doyle rolünü Wendell Corey canlandırmıştır.",
+    "explanation_en": "Wendell Corey played Lt. Thomas 'Tom' J. Doyle.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q38",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde yeni evli çifti (the newlyweds) kimler canlandırmıştır?",
+    "question_en": "Who played the newlyweds in Rear Window?",
+    "options_tr": [
+      "James Stewart ve Grace Kelly",
+      "Sara Berner ve Frank Cady",
+      "Judith Evelyn ve Jesslyn Fax",
+      "Rand Harper ve Havis Davenport"
+    ],
+    "options_en": [
+      "James Stewart and Grace Kelly",
+      "Sara Berner and Frank Cady",
+      "Judith Evelyn and Jesslyn Fax",
+      "Rand Harper and Havis Davenport"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yeni evli çifti Rand Harper ve Havis Davenport canlandırmıştır.",
+    "explanation_en": "Rand Harper and Havis Davenport played the newlyweds.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q39",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Rear Window'un görsel anlatımının en ayırt edici özelliği nedir?",
+    "question_en": "What is the defining narrative and visual perspective of Rear Window?",
+    "options_tr": [
+      "Neredeyse tamamen tek bir daire penceresinden Jeff'in bakış açısıyla kurgulanan gizem gerilimi",
+      "Farklı kıtalarda paralel kurgu",
+      "Tamamen gece çekilen siyah-beyaz sahneler",
+      "Dış ses anlatımlı belgesel tarzı"
+    ],
+    "options_en": [
+      "A mystery thriller framed from the perspective of a single apartment window",
+      "Cross-cutting across continents",
+      "Black-and-white night scenes only",
+      "Voiceover documentary style"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hitchcock filmi neredeyse tamamen tek bir oda penceresinden Jeff'in röntgenci bakış açısıyla kurgulamıştır.",
+    "explanation_en": "It is a mystery thriller crafted from the perspective of a single room window.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q40",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeff'in dairesinin arka penceresi tam olarak neye bakmaktadır?",
+    "question_en": "What does Jeff's mid-floor rear window look out onto?",
+    "options_tr": [
+      "Yoğun bir ana caddeye",
+      "Küçük bahçe parsellerinin olduğu bir iç avluya ve komşu apartmanlara",
+      "Hudson Nehri'ne",
+      "Bir metro istasyonuna"
+    ],
+    "options_en": [
+      "A busy main avenue",
+      "A courtyard with small garden plots and neighboring apartments",
+      "The Hudson River",
+      "A subway station"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jeff'in penceresi ortasında küçük bahçeler bulunan bir iç avluya ve etrafındaki komşu dairelere bakar.",
+    "explanation_en": "His mid-floor rear window looks onto a courtyard with small garden plots.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q41",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lisa Fremont karakterinin filmdeki mesleği ve yaşam tarzı nedir?",
+    "question_en": "What is Lisa Fremont's profession and lifestyle in Rear Window?",
+    "options_tr": [
+      "Hemşire",
+      "Polis dedektifi",
+      "Moda ikonu şık bir model ve sosyetik (couture-clad model and socialite)",
+      "Gazete editörü"
+    ],
+    "options_en": [
+      "Nurse",
+      "Police detective",
+      "Couture-clad model and socialite",
+      "Newspaper editor"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Lisa Fremont, şık giyinen bir model ve sosyete üyesidir.",
+    "explanation_en": "Lisa Fremont is a couture-clad model and socialite.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q42",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Stella karakteri Jeff'in hayatında hangi rolü üstlenir?",
+    "question_en": "Who is Stella in Rear Window?",
+    "options_tr": [
+      "Jeff'in kız kardeşi",
+      "Lisa'nın annesi",
+      "Apartman yöneticisi",
+      "Jeff'i düzenli olarak ziyaret eden hemşiresi"
+    ],
+    "options_en": [
+      "Jeff's sister",
+      "Lisa's mother",
+      "The building superintendent",
+      "A nurse who regularly visits Jeff"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Thelma Ritter'ın canlandırdığı Stella, Jeff'e bakan ve onu düzenli ziyaret eden hemşiredir.",
+    "explanation_en": "Stella is a nurse who regularly visits Jeff.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q43",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Thorwald'ın karanlık odadaki flaş sahnesinde Jeff kendini savunmak için tam olarak ne kullanır?",
+    "question_en": "What camera equipment does Jeff use to blind and delay Thorwald in the darkened apartment?",
+    "options_tr": [
+      "Kamerasının flaş ampullerini (flash bulbs)",
+      "Telefoto lensi",
+      "Üçayak (tripod) bacağını",
+      "Film kutularını"
+    ],
+    "options_en": [
+      "His camera's flash bulbs",
+      "A telephoto lens",
+      "A tripod leg",
+      "Film canisters"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jeff, karanlık dairede Thorwald'ın gözlerine arka arkaya kamera flaşı patlatarak onu geçici olarak kör eder.",
+    "explanation_en": "Jeff's only defense in a darkened apartment is snapping his camera flash bulbs in Thorwald's eyes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q44",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rear Window'da Cornell Woolrich'in uyarlanan 1942 tarihli hikayesinin adı nedir?",
+    "question_en": "What was the title of Cornell Woolrich's 1942 story on which Rear Window is based?",
+    "options_tr": [
+      "The Window",
+      "It Had to Be Murder",
+      "Murder in Greenwich",
+      "The Watcher"
+    ],
+    "options_en": [
+      "The Window",
+      "It Had to Be Murder",
+      "Murder in Greenwich",
+      "The Watcher"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Senaryo, Cornell Woolrich'in 1942 tarihli 'It Had to Be Murder' öyküsünden uyarlanmıştır.",
+    "explanation_en": "It is based on Cornell Woolrich's 1942 story 'It Had to Be Murder.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q45",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeff'in arkadaşı Dedektif Tom Doyle başlangıçta Jeff'in Thorwald hakkındaki şüphelerine nasıl yaklaşır?",
+    "question_en": "How does Detective Tom Doyle initially react to Jeff's suspicions about Thorwald?",
+    "options_tr": [
+      "Hemen arama emri çıkarır",
+      "Jeff'i tutuklar",
+      "Şüpheci yaklaşır ve araştırmasında somut kanıt bulamadığını söyler",
+      "Avluyu boşaltır"
+    ],
+    "options_en": [
+      "Immediately gets a warrant",
+      "Arrests Jeff",
+      "Investigates but initially finds no concrete evidence of murder",
+      "Evacuates the courtyard"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jeff arkadaşı Doyle'dan Thorwald'ı araştırmasını ister ancak Doyle ilk aşamada cinayete dair somut bir iz bulamaz.",
+    "explanation_en": "Jeff calls his friend, detective Tom Doyle, to investigate Thorwald.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q46",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jeff, Thorwald'ın dairesini izlerken özellikle hangi gece saatlerinde şüpheli hareketler görür?",
+    "question_en": "Why is Jeff able to see into his neighbors' apartments so clearly throughout the film?",
+    "options_tr": [
+      "Polis ışıkları yüzünden",
+      "Apartmanda elektrik kesildiği için",
+      "Komşular perde kullanmadığı için",
+      "Dürbün ve telefoto lens kullanıp sıcak hava dalgası yüzünden herkesin pencereleri açık olduğu için"
+    ],
+    "options_en": [
+      "Police searchlights",
+      "A power outage",
+      "No curtains in the building",
+      "Because of the heat wave keeping windows open and his camera/binoculars"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sıcak hava dalgası nedeniyle pencereler açıktır ve Jeff fotoğrafçı ekipmanıyla (telefoto lens) karşı daireleri net biçimde gözlemler.",
+    "explanation_en": "During a heat wave, Jeff watches his neighbors through open windows.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q47",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Thorwald, Lisa Fremont'u dairesinde yakaladığında ne yapar?",
+    "question_en": "What does Thorwald do when he returns unexpectedly and catches Lisa inside his apartment?",
+    "options_tr": [
+      "Lisa'yı yakalayıp saldırır",
+      "Ona kahve ikram eder",
+      "Daireyi terk eder",
+      "Polisi arar"
+    ],
+    "options_en": [
+      "Catches and attacks Lisa",
+      "Offers her coffee",
+      "Leaves the apartment",
+      "Calls the police"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Beklenmedik şekilde eve dönen Thorwald, Lisa'yı yakalar ve ona saldırır; polis gelerek Lisa'yı kurtarır.",
+    "explanation_en": "Returning unexpectedly, Thorwald catches and attacks Lisa.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q48",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Rear Window'un bütçesi 1 milyon dolarken dünya çapındaki gişe hasılatı ne kadara ulaşmıştır?",
+    "question_en": "On a $1 million budget, how much did Rear Window earn at the box office?",
+    "options_tr": [
+      "5.2 milyon dolar",
+      "37.9 milyon dolar",
+      "12 milyon dolar",
+      "65 milyon dolar"
+    ],
+    "options_en": [
+      "$5.2 million",
+      "$37.9 million",
+      "$12 million",
+      "$65 million"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1 milyon dolarlık bütçeyle çekilen Rear Window, 37.9 milyon dolar gişe hasılatı elde etmiştir.",
+    "explanation_en": "Rear Window earned $37.9 million on a $1 million budget.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q49",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rear Window'un yapım süresi (running time) kaç dakikadır?",
+    "question_en": "What is the running time of Rear Window (1954)?",
+    "options_tr": [
+      "95 dakika",
+      "128 dakika",
+      "112 dakika",
+      "140 dakika"
+    ],
+    "options_en": [
+      "95 minutes",
+      "128 minutes",
+      "112 minutes",
+      "140 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin süresi 112 dakikadır.",
+    "explanation_en": "The running time of Rear Window is 112 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_044_q50",
+    "showId": "movie_044",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "mystery",
+      "crime_thriller"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Rear Window'da Grace Kelly'nin canlandırdığı karakterin tam adı nedir?",
+    "question_en": "What is the full name of Grace Kelly's character in Rear Window?",
+    "options_tr": [
+      "Lisa Jefferies",
+      "Anna Thorwald",
+      "Stella Fremont",
+      "Lisa Carol Fremont"
+    ],
+    "options_en": [
+      "Lisa Jefferies",
+      "Anna Thorwald",
+      "Stella Fremont",
+      "Lisa Carol Fremont"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Grace Kelly'nin canlandırdığı karakter Lisa Fremont'tur (tam adı Lisa Carol Fremont).",
+    "explanation_en": "Grace Kelly plays Lisa Fremont.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

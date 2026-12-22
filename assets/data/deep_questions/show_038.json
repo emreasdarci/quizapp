@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "show_038_q01",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "BoJack Horseman'ın 1990'larda başrolünde oynadığı ve üç insan yetim çocuğu büyüten bekar bir atı canlandırdığı kurgusal aile sitcom'unun adı nedir?",
+    "question_en": "What is the name of the fictional 1990s family sitcom in which BoJack Horseman starred as a bachelor horse raising three human orphans?",
+    "options_tr": [
+      "Horsin' Around",
+      "Mr. Peanutbutter's House",
+      "Philbert",
+      "Secretariat"
+    ],
+    "options_en": [
+      "Horsin' Around",
+      "Mr. Peanutbutter's House",
+      "Philbert",
+      "Secretariat"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "BoJack, 1987'de başlayan ve dokuz sezon süren 'Horsin' Around' dizisinin yıldızıdır.",
+    "explanation_en": "BoJack starred for nine seasons in 'Horsin' Around' before spending decades living off its residuals.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q02",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "BoJack'in 1. sezonda Hollywood yazısındaki 'D' harfini çalmasının ardından şehrin adı dizi boyunca neye dönüşür?",
+    "question_en": "After BoJack steals the 'D' from the Hollywood sign in Season 1, what does the city's name become for most of the series?",
+    "options_tr": [
+      "Hollyweird",
+      "Hollywoo",
+      "Hollyhorse",
+      "Hollywoob"
+    ],
+    "options_en": [
+      "Hollyweird",
+      "Hollywoo",
+      "Hollyhorse",
+      "Hollywoob"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "D harfi çalınınca şehir 'Hollywoo' olur; final bölümünde ise yanlışlıkla 'Hollywoob'a dönüşür.",
+    "explanation_en": "The city is renamed 'Hollywoo' after BoJack steals the 'D'—and becomes 'Hollywoob' in the finale.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q03",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "BoJack'in pembe İran kedisi menajeri ve eski sevgilisi olan, çalışkanlığı ve tekerleme gibi hızlı konuşmalarıyla tanınan karakter kimdir?",
+    "question_en": "Who is BoJack's pink Persian cat agent, manager, and ex-girlfriend, famous for her tongue-twisters and workaholism?",
+    "options_tr": [
+      "Sarah Lynn",
+      "Diane Nguyen",
+      "Princess Carolyn",
+      "Vanessa Gekko"
+    ],
+    "options_en": [
+      "Sarah Lynn",
+      "Diane Nguyen",
+      "Princess Carolyn",
+      "Vanessa Gekko"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Amy Sedaris tarafından seslendirilen Princess Carolyn, BoJack'in menajeri ve en yakın destekçilerinden biridir.",
+    "explanation_en": "Voiced by Amy Sedaris, Princess Carolyn is a pink Persian cat who manages BoJack's career.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q04",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "BoJack'in anılarını yazması için tutulan Vietnam kökenli Amerikalı hayalet yazarı kimdir?",
+    "question_en": "Who is the Vietnamese-American ghostwriter hired to write BoJack's tell-all memoir?",
+    "options_tr": [
+      "Kelsey Jannings",
+      "Princess Carolyn",
+      "Wanda Pierce",
+      "Diane Nguyen"
+    ],
+    "options_en": [
+      "Kelsey Jannings",
+      "Princess Carolyn",
+      "Wanda Pierce",
+      "Diane Nguyen"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Alison Brie tarafından seslendirilen Diane Nguyen, BoJack'in kitabını yazar ve zamanla onun en derin sırdaşına dönüşür.",
+    "explanation_en": "Diane Nguyen, voiced by Alison Brie, is hired as BoJack's ghostwriter.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q05",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "BoJack'in evinde beş yıldır kira ödemeden koltukta yaşayan işsiz ama yaratıcı ev arkadaşının adı nedir?",
+    "question_en": "What is the name of BoJack's unemployed roommate who has been crashing on his couch for years?",
+    "options_tr": [
+      "Todd Chavez",
+      "Mr. Peanutbutter",
+      "Herb Kazzaz",
+      "Judah Mannowdog"
+    ],
+    "options_en": [
+      "Todd Chavez",
+      "Mr. Peanutbutter",
+      "Herb Kazzaz",
+      "Judah Mannowdog"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aaron Paul'ün seslendirdiği Todd Chavez, BoJack'in evinde yaşar ve her seferinde tuhaf iş fikirlerine atılır.",
+    "explanation_en": "Voiced by Aaron Paul, Todd Chavez sleeps on BoJack's couch and gets tangled in wild schemes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q06",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Her bölümün kapanış jeneriğinde çalan ve BoJack'in 90'lardaki şöhretini hatırlatan 'Back in the '90s' şarkısını hangi grup seslendirir?",
+    "question_en": "Which indie-pop band performs the closing theme song 'Back in the '90s (BoJack's Theme)'?",
+    "options_tr": [
+      "The Black Keys",
+      "Grouplove",
+      "Vampire Weekend",
+      "Foster the People"
+    ],
+    "options_en": [
+      "The Black Keys",
+      "Grouplove",
+      "Vampire Weekend",
+      "Foster the People"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kapanış şarkısı 'Back in the '90s' Grouplove tarafından seslendirilmiştir.",
+    "explanation_en": "The closing theme 'Back in the '90s' is performed by Grouplove.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q07",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki mavi kazak ve turkuaz elmas desenli yelek/ceket kombinasyonu, hangi ana karakterin ikonik görünümünü simgeler?",
+    "question_en": "Which main character's iconic everyday outfit does this blue sweater and dark blazer combination represent?",
+    "options_tr": [
+      "Todd Chavez",
+      "Mr. Peanutbutter",
+      "BoJack Horseman",
+      "Vincent Adultman"
+    ],
+    "options_en": [
+      "Todd Chavez",
+      "Mr. Peanutbutter",
+      "BoJack Horseman",
+      "Vincent Adultman"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "BoJack Horseman, lacivert/gri ceketinin altına giydiği açık mavi kazağı ve koyu pantolonuyla tanınır.",
+    "explanation_en": "BoJack Horseman's signature look is his blue sweater under a tailored dark blazer.",
+    "imageAsset": "assets/images/questions/show_038_q07.png",
+    "visualPrompt_en": "Light blue crewneck sweater layered under a dark slate blazer beside a half-empty bourbon glass, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q08",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sarı bere ve kırmızı kapüşonlu sweatshirt, hangi karakterin her bölümde değişmeyen kıyafetidir?",
+    "question_en": "Which character's signature yellow beanie and red hoodie outfit is illustrated here?",
+    "options_tr": [
+      "Mr. Peanutbutter",
+      "BoJack Horseman",
+      "Diane Nguyen",
+      "Todd Chavez"
+    ],
+    "options_en": [
+      "Mr. Peanutbutter",
+      "BoJack Horseman",
+      "Diane Nguyen",
+      "Todd Chavez"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Todd Chavez, sarı beresi, kırmızı kapüşonlusu ve gri eşofmanıyla dizinin en tanınan silüetlerinden birine sahiptir.",
+    "explanation_en": "Todd Chavez is instantly recognizable in his yellow beanie and red hoodie.",
+    "imageAsset": "assets/images/questions/show_038_q08.png",
+    "visualPrompt_en": "Bright yellow knit beanie resting atop a folded red zip-up hoodie and gray sweatpants on a couch, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q09",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, Mr. Peanutbutter'ın BoJack'i her gördüğünde heyecanla haykırdığı hangi meşhur repliği temsil eder?",
+    "question_en": "Which enthusiastic catchphrase shouted by Mr. Peanutbutter whenever he sees BoJack does this audio clue represent?",
+    "options_tr": [
+      "'Bu bir crossover bölüm mü?!' ('What is this, a crossover episode?!')",
+      "'Köpekler neden uçar?!'",
+      "'Birlikte koşalım!'",
+      "'Horsin' Around geri döndü!'"
+    ],
+    "options_en": [
+      "'What is this, a crossover episode?!'",
+      "'Why do dogs fly?!'",
+      "'Let's go for a run!'",
+      "'Horsin' Around is back!'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Neşeli sarı Labrador Mr. Peanutbutter, BoJack ile her karşılaştığında 'What is this, a crossover episode?' diye bağırır.",
+    "explanation_en": "Mr. Peanutbutter greets BoJack with his signature line, 'What is this, a crossover episode?!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_038_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated overly cheerful male voice greeting an old rival with exaggerated excitement."
+  },
+  {
+    "id": "show_038_q10",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 2. sezon finalinde BoJack'in yokuşta nefes nefese kaldığı an koşucu babunun ona söylediği hangi umut verici sözü simgeler?",
+    "question_en": "In the Season 2 finale, what encouraging truth does the jogging baboon tell an exhausted BoJack on the hill?",
+    "options_tr": [
+      "'Asla durma, arkana bakma!'",
+      "'Gittikçe kolaylaşıyor. Ama bunu her gün yapmalısın—zor kısmı o. Ama kolaylaşıyor.'",
+      "'Yarış atları böyle koşmaz!'",
+      "'Eve dönüp viski iç.'"
+    ],
+    "options_en": [
+      "'Never stop, never look back!'",
+      "'It gets easier. Every day it gets a little easier. But you gotta do it every day—that's the hard part.'",
+      "'Racehorses don't run like that!'",
+      "'Go home and pour a drink.'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Koşucu babunun bu repliği, dizinin en çok paylaşılan ve umut veren alıntılarından biridir.",
+    "explanation_en": "The jogging baboon's advice ('It gets easier... But you gotta do it every day') is one of the series' most beloved quotes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_038_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated rhythmic jogging footsteps on asphalt with steady breathing."
+  },
+  {
+    "id": "show_038_q11",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. sezonda 30 yıllık komadan uyanan baykuş Wanda Pierce'ın BoJack'ten ayrılırken söylediği meşhur 'kırmızı bayrak' repliği nedir?",
+    "question_en": "In Season 2, what famous 'red flags' line does Wanda Pierce tell BoJack when their relationship ends?",
+    "options_tr": [
+      "'Bütün bayrakları indirdin, BoJack.'",
+      "'Kırmızı bayraklar sadece yarış pistinde olur.'",
+      "'Birine pembe gözlüklerle baktığında, bütün kırmızı bayraklar sadece bayrak gibi görünür.'",
+      "'Zaman her bayrağı soldurur.'"
+    ],
+    "options_en": [
+      "'You lowered every flag, BoJack.'",
+      "'Red flags only belong on racetracks.'",
+      "'When you look at someone through rose-colored glasses, all the red flags just look like flags.'",
+      "'Time fades all flags.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Wanda'nın bu repliği dizinin ilişkiler üzerine en sık alıntılanan cümlesidir.",
+    "explanation_en": "Wanda's 'rose-colored glasses' quote is one of the most cited lines of the entire show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q12",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "2. bölümde ('BoJack Hates the Troops') BoJack'in süpermarkette tartıştığı ve keklerini ('muffins') aldığı donanma askeri hayvan kimdir?",
+    "question_en": "In Episode 2 ('BoJack Hates the Troops'), which military animal character does BoJack feud with on live TV over a box of muffins?",
+    "options_tr": [
+      "Cuddlywhiskers",
+      "Tom Jumbo-Grumbo",
+      "Officer Meow Meow Fuzzyface",
+      "Neal McBeal, the Navy SEAL (Fok)"
+    ],
+    "options_en": [
+      "Cuddlywhiskers",
+      "Tom Jumbo-Grumbo",
+      "Officer Meow Meow Fuzzyface",
+      "Neal McBeal, the Navy SEAL"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "BoJack, keklerin üzerine 'dibs' (önce ben gördüm) hakkı olmadığını savunarak Neal McBeal adlı fok askeriyle canlı yayında tartışır.",
+    "explanation_en": "BoJack refuses to respect Neal McBeal the Navy SEAL's 'dibs' on a box of breakfast muffins.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q13",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1. sezonun 'The Telescope' bölümünde BoJack, 20 yıl sonra kanser hastası eski dostu Herb Kazzaz'dan özür dilediğinde Herb ne yanıt verir?",
+    "question_en": "In Season 1's 'The Telescope,' when BoJack apologizes to his dying former friend Herb Kazzaz, how does Herb respond?",
+    "options_tr": [
+      "'Tamam. Seni affetmiyorum. Ölene kadar bununla yaşamak zorundasın.'",
+      "'Sorun değil, seni hep sevdim.'",
+      "'Geri dönüp şovu tekrar çekelim.'",
+      "'Sadece para verirsen affederim.'"
+    ],
+    "options_en": [
+      "'Okay. I don't forgive you. You have to live with the shitty thing you did.'",
+      "'It's fine, I always loved you.'",
+      "'Let's reboot the show.'",
+      "'Only if you pay me.'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Herb, BoJack'e vicdanını rahatlatacak bir 'kapanış' vermeyi reddeder ve 'İhtiyacım olan şey bir arkadaştı ve sen beni terk ettin' der.",
+    "explanation_en": "Herb refuses to give BoJack closure, telling him he won't be a prop so BoJack can feel better.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q14",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Princess Carolyn'in işleri bozulduğunda kendi kendine söylediği meşhur motivasyon cümlesi nedir?",
+    "question_en": "What calming pep-talk line does Princess Carolyn often say to herself when her life and career are falling apart?",
+    "options_tr": [
+      "'Bir kedi dokuz canlıdır.'",
+      "'Her şey yoluna girecek, çünkü Princess Carolyn her zaman ayaklarının üstüne düşer.'",
+      "'Hollywoo affeder.'",
+      "'Yarın yeni bir gün.'"
+    ],
+    "options_en": [
+      "'A cat has nine lives.'",
+      "'You gotta get your shit together... Princess Carolyn always lands on her feet.'",
+      "'Hollywoo forgives.'",
+      "'Tomorrow is another day.'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İran kedisi olan Princess Carolyn kriz anlarında 'ayaklarının üstüne düşme' mottosuna tutunur.",
+    "explanation_en": "Even when everything collapses, Princess Carolyn reminds herself to get it together and land on her feet.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q15",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Princess Carolyn'in bir süre flört ettiği ve aslında trençkotun içinde üst üste duran üç çocuktan ibaret olduğu bariz olan sevgilisinin adı nedir?",
+    "question_en": "What is the name of Princess Carolyn's boyfriend who is transparently three kids stacked inside a trench coat?",
+    "options_tr": [
+      "Charlie Business",
+      "Kevin Grownup",
+      "Vincent Adultman",
+      "Ted Manly"
+    ],
+    "options_en": [
+      "Charlie Business",
+      "Kevin Grownup",
+      "Vincent Adultman",
+      "Ted Manly"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Süpürge elli 'Vincent Adultman', iş yerinde 'yetişkin işleri' (adult stuff) yaptığını söyler ve BoJack dışında kimse durumu fark etmez.",
+    "explanation_en": "Vincent Adultman claims to do 'adult stuff' at the business factory, baffling BoJack while everyone else buys it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q16",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "BoJack'in 2. sezonda başrolünde oynadığı ve çocukluk kahramanını canlandırdığı biyografik yarış atı filminin adı nedir?",
+    "question_en": "What is the name of the biopic about BoJack's childhood hero, the legendary racehorse he stars as in Season 2?",
+    "options_tr": [
+      "War Horse",
+      "Seabiscuit",
+      "Black Beauty",
+      "Secretariat"
+    ],
+    "options_en": [
+      "War Horse",
+      "Seabiscuit",
+      "Black Beauty",
+      "Secretariat"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Secretariat, BoJack'in çocukken mektup yazdığı kahramanıdır; BoJack 2. sezonda bu filmde oynar.",
+    "explanation_en": "BoJack stars in the biopic of Secretariat, his childhood idol who famously told him to keep running forward.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q17",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezon finalinde ('That Went Well') Todd Chavez, cinsel yönelimiyle ilgili hangi önemli gerçeği ilk kez açıkça dile getirir?",
+    "question_en": "In the Season 3 finale ('That Went Well'), what important realization about his identity does Todd Chavez voice for the first time?",
+    "options_tr": [
+      "Aseksüel olduğunu ('Eşcinsel değilim... heteroseksüel de değilim... sanırım hiçbir şeyim')",
+      "Aslında prens olduğunu",
+      "Oyunculuk yapmak istediğini",
+      "BoJack'in oğlu olduğunu"
+    ],
+    "options_en": [
+      "That he is asexual ('I'm not gay... I don't think I'm straight, either')",
+      "That he is secretly a prince",
+      "That he wants to be an actor",
+      "That he is BoJack's son"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Todd daha sonra aseksüel bireyler için 'All About That Ace' adlı bir flört uygulaması kurar.",
+    "explanation_en": "Todd comes out as asexual and later creates the dating app 'All About That Ace.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q18",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eksilmiş tepede duran 'HOLLYWOO' harfleri, BoJack'in kime aşkını kanıtlamak isterken sarhoş olup D harfini çaldığı olayı simgeler?",
+    "question_en": "For whom was BoJack drunkenly trying to steal the 'D' from the Hollywood sign when he created 'Hollywoo'?",
+    "options_tr": [
+      "Princess Carolyn",
+      "Diane Nguyen",
+      "Sarah Lynn",
+      "Charlotte Moore"
+    ],
+    "options_en": [
+      "Princess Carolyn",
+      "Diane Nguyen",
+      "Sarah Lynn",
+      "Charlotte Moore"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "BoJack, Diane için D harfini çalar; ancak Mr. Peanutbutter kendi jesti gibi sahiplenir.",
+    "explanation_en": "BoJack steals the 'D' for Diane, though Mr. Peanutbutter takes credit for the romantic gesture.",
+    "imageAsset": "assets/images/questions/show_038_q18.png",
+    "visualPrompt_en": "Giant white hillside letters spelling HOLLYWOO with a missing final letter gap overlooking a hazy Los Angeles valley, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q19",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki küçük mor kirpi bebeği ve altın saat, Princess Carolyn'in 4. sezonda gelecekten anlatılan 'Ruthie' bölümünün merkezindeki hangi umudu simgeler?",
+    "question_en": "What heartbreaking twist is revealed at the end of Princess Carolyn's Season 4 episode 'Ruthie,' symbolized by this necklace and baby hedgehog?",
+    "options_tr": [
+      "Altın saatin sahte çıkması",
+      "Ruthie'nin ünlü bir aktris olması",
+      "Gelecekteki torunu Ruthie'nin anlattığı hikayenin aslında Princess Carolyn'in düşük yaptığı kötü günle başa çıkma hayali olması",
+      "BoJack'in mirasını ona bırakması"
+    ],
+    "options_en": [
+      "That the heirloom watch is fake",
+      "That Ruthie becomes a famous actress",
+      "That the future descendant's story is actually a coping fantasy Princess Carolyn tells herself after a miscarriage",
+      "That BoJack left her his fortune"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bölümün sonunda Princess Carolyn, 'Ama bu sadece senin kafanda kurduğun bir şey, değil mi?' diyen BoJack'e 'Evet, ama beni iyi hissettiriyor' der.",
+    "explanation_en": "When BoJack points out it's fake, Princess Carolyn replies, 'Yeah, well, it makes me feel better.'",
+    "imageAsset": "assets/images/questions/show_038_q19.png",
+    "visualPrompt_en": "Tiny cute baby hedgehog figurine beside a tarnished gold heirloom watch necklace on a wooden desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q20",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki derin deniz dalış kaskı ve konuşma not defteri, 3. sezonun neredeyse tamamen diyalogsuz geçen hangi ödüllü bölümünü simgeler?",
+    "question_en": "Which nearly silent, underwater Season 3 episode does this diving helmet and handwritten notepad represent?",
+    "options_tr": [
+      "The Telescope",
+      "Free Churro",
+      "Time's Arrow",
+      "Fish Out of Water"
+    ],
+    "options_en": [
+      "The Telescope",
+      "Free Churro",
+      "Time's Arrow",
+      "Fish Out of Water"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Pasifik Okyanusu Film Festivali'nde su altında geçen 'Fish Out of Water'da BoJack, konuşamadığı için Kelsey'ye özür notu yazar—ta ki sonda kaskındaki konuşma düğmesini fark edene kadar.",
+    "explanation_en": "In 'Fish Out of Water,' BoJack spends the whole episode mute underwater—only to realize at the very end his helmet had a speaker button.",
+    "imageAsset": "assets/images/questions/show_038_q20.png",
+    "visualPrompt_en": "Yellow retro underwater diving helmet beside a waterproof notepad and a small lost baby seahorse, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q21",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'Fish Out of Water' bölümünün son saniyelerinde BoJack'in kaskındaki düğmeye basınca konuşabildiğini fark etmesiyle söylediği yarım kalan repliği simgeler; ne der?",
+    "question_en": "In the final second of 'Fish Out of Water,' what cut-off line does BoJack yell when he realizes his helmet actually has a microphone button?",
+    "options_tr": [
+      "'Benimle dalga mı geçiy—!' ('Oh, you have got to be kiddi--!')",
+      "'Sizi seviyorum!'",
+      "'Kelsey geri dön!'",
+      "'Horsin' Around başlıyor!'"
+    ],
+    "options_en": [
+      "'Oh, you have got to be kiddi--!'",
+      "'I love you all!'",
+      "'Kelsey come back!'",
+      "'Horsin' Around is back!'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Tüm bölüm boyunca tek kelime edemeyen BoJack, düğmeyi fark ettiği an 'You have got to be kiddi—' der ve jenerik girer.",
+    "explanation_en": "After 25 minutes of silence, BoJack realizes he could speak all along and cries 'Oh, you have got to be kiddi—!' right before credits.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_038_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated underwater bubble ambience ending with an abrupt metallic button click."
+  },
+  {
+    "id": "show_038_q22",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun ilk bölümünde BoJack'in kahvaltı gevreklerini dökerken yaşadığı hangi komik beceriksizlik sahnesini temsil eder?",
+    "question_en": "In the pilot episode, what relatable kitchen struggle does BoJack have right after Diane tells him he's responsible for his own happiness?",
+    "options_tr": [
+      "Kahve makinesini patlatması",
+      "Kendi kahvaltı gevreğini bile dökemeyip masaya taşırması ve 'Todd! Yardım et!' diye bağırması",
+      "Blenderın kapağını açık bırakması",
+      "Yumurtaları yakması"
+    ],
+    "options_en": [
+      "Exploding the coffee maker",
+      "Failing to pour cereal without spilling it everywhere and yelling 'Todd! I need help!'",
+      "Leaving the blender lid off",
+      "Burning scrambled eggs"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "BoJack 'Kendi mutluluğumdan mı sorumluyum? Kendi kahvaltımdan bile sorumlu olamıyorum!' dedikten sonra gevrek kutusunu masaya boşaltır.",
+    "explanation_en": "BoJack says he can't even be responsible for his own breakfast, then spills the whole cereal box and yells for Todd.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_038_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated dry cereal pouring slowly then cascading all over a table."
+  },
+  {
+    "id": "show_038_q23",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. sezonun tamamen BoJack'in annesi Beatrice'in cenazesindeki tek kişilik konuşmasından oluşan 'Free Churro' bölümünde, BoJack'in yanlış odaya girdiğini fark ettiği son cümlesi nedir?",
+    "question_en": "In the Season 5 monologue episode 'Free Churro,' what devastatingly funny realization does BoJack have in the final moments of his eulogy?",
+    "options_tr": [
+      "'Churro bedava değilmiş!'",
+      "'Annem aslında ölmedi!'",
+      "'Burası B Salonu mu?!' (Yanlış cenazeye konuşma yaptığını fark etmesi)",
+      "'Todd da burada!'"
+    ],
+    "options_en": [
+      "'The churro wasn't free!'",
+      "'My mom isn't dead!'",
+      "'Is this Funeral Parlor B?!' (Realizing he is at the wrong funeral)",
+      "'Todd is here too!'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "25 dakikalık sarsıcı konuşmanın ardından BoJack kertenkelelerle dolu salona bakıp 'Burası B Salonu mu?' diye sorar.",
+    "explanation_en": "After a 25-minute eulogy, BoJack looks at the room full of lizards and asks, 'Is this Funeral Parlor B?'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q24",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Aynı 'Free Churro' bölümünde BoJack, annesinin son sözleri sandığı 'I see you' (Seni görüyorum) ifadesinin aslında neden ibaret olduğunu anlar?",
+    "question_en": "In 'Free Churro,' what does BoJack realize his dying mother actually meant by her last words, 'I see you'?",
+    "options_tr": [
+      "Gözlüğünü istediğini",
+      "'Horsin' Around'daki bir repliği tekrarladığını",
+      "Todd'a seslendiğini",
+      "Hastanedeki yoğun bakım tabelasını ('ICU' – Intensive Care Unit) okuduğunu"
+    ],
+    "options_en": [
+      "She wanted her glasses",
+      "She was quoting 'Horsin' Around'",
+      "She was calling for Todd",
+      "She was just reading the 'ICU' (Intensive Care Unit) sign"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "BoJack, annesinin kendisine nihayet sevgiyle baktığını sanır ama meğer sadece 'ICU' yazısını okuyordur.",
+    "explanation_en": "BoJack thinks his mother finally saw him for who he is, only to realize she was reading the 'ICU' letters.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q25",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezonun 'That's Too Much, Man!' bölümünde Sarah Lynn ile BoJack günlerce süren bir alemin ardından nerede, hangi son sözlerle veda eder?",
+    "question_en": "In Season 3's 'That's Too Much, Man!', where do BoJack and Sarah Lynn end up right before her tragic final words?",
+    "options_tr": [
+      "Bir planetaryumun (gözlemevi) kubbesi altında; Sarah Lynn 'Mimar olmak istiyorum' der",
+      "Horsin' Around setinde",
+      "New Mexico'daki teknede",
+      "Princess Carolyn'in ofisinde"
+    ],
+    "options_en": [
+      "Under the dome of the Griffith Observatory planetarium, where she says 'I wanna be an architect'",
+      "On the Horsin' Around set",
+      "On the boat in New Mexico",
+      "In Princess Carolyn's office"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yıldızların altında 'Kendimizi ne kadar küçük hissediyoruz' derken Sarah Lynn çocukluk hayali olan 'Mimar olmak istiyorum' cümlesini fısıldar.",
+    "explanation_en": "Sitting under the planetarium stars, Sarah Lynn softly repeats her childhood dream: 'I wanna be an architect.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q26",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonun 'Time's Arrow' bölümünde Beatrice Horseman'ın bunama (demans) içindeki zihninde geçmişteki hizmetçilerin ve yüzlerin neden karalanmış göründüğünü hangi çocukluk travması açıklar?",
+    "question_en": "In Season 4's 'Time's Arrow,' what childhood trauma explains Beatrice's mother's eerie advice and the scribbled-out faces in her memory?",
+    "options_tr": [
+      "Okuldan atılması",
+      "Kızıl hastalığı yüzünden tüm oyuncak bebeğinin yakılması ve annesinin lobotomi geçirdikten sonra 'Kimseyi bu kadar çok sevme' demesi",
+      "At yarışını kaybetmesi",
+      "Hollywood'a taşınması"
+    ],
+    "options_en": [
+      "Getting expelled from school",
+      "Her favorite doll being burned due to scarlet fever and her lobotomized mother warning her never to love anyone as much as she loved Crackerjack",
+      "Losing a horse race",
+      "Moving to Hollywood"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Abisi Crackerjack'in savaşta ölümünün ardından Beatrice'in annesi Honey Sugarman lobotomi geçirir ve Beatrice'e bu soğuk öğüdü verir.",
+    "explanation_en": "After her brother Crackerjack dies in WWII, Beatrice's mother undergoes a lobotomy and warns her never to love anyone that much.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q27",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "BoJack'in 2. sezonda eski aşkı Charlotte'un yanına New Mexico'ya gidip kızı Penny ile teknede yakalandıktan sonra Charlotte ona ne tehdit savurur?",
+    "question_en": "In 'Escape from L.A.', after Charlotte catches BoJack on the boat with her teenage daughter Penny, what ultimatum does she give him?",
+    "options_tr": [
+      "'Teknemi bana bırakıp git.'",
+      "'Bir daha Hollywoo'ya dönemezsin.'",
+      "'Otuz dakika içinde garaj yolumdan çıkmazsan polisi ararım. Bir daha benimle veya ailemle iletişime geçersen seni öldürürüm.'",
+      "'Diane'e her şeyi anlatacağım.'"
+    ],
+    "options_en": [
+      "'Leave my boat and go.'",
+      "'You can never return to Hollywoo.'",
+      "'If you're not out of my driveway in thirty minutes, I will call the police. If you ever contact me or my family again, I will fucking kill you.'",
+      "'I'll tell Diane everything.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Charlotte'un bu soğuk tehdidi, BoJack'in hayatındaki en karanlık kırılma anlarından biridir.",
+    "explanation_en": "Charlotte's furious threat marks one of the darkest turning points of BoJack's life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q28",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1. sezonun 'Later' bölümünde, 9 yaşındaki BoJack'in mektubunu okuyan yarış atı Secretariat, üzüldüğünde ne yapması gerektiğini öğütler?",
+    "question_en": "In Season 1's 'Later,' what advice does Secretariat give young 9-year-old BoJack in response to his letter asking how not to be sad?",
+    "options_tr": [
+      "'Her zaman şaka yap.'",
+      "'Duygularını bir kitaba yaz.'",
+      "'Seni üzenlerden intikam al.'",
+      "'Üzüldüğünde dümdüz ileri koş ve ne olursa olsun koşmaya devam et. Arkana hiç bakma; arkanda hiçbir şey yok.'"
+    ],
+    "options_en": [
+      "'Always tell jokes.'",
+      "'Write your feelings in a book.'",
+      "'Get revenge on those who hurt you.'",
+      "'When you get sad, you run straight ahead and you keep running forward... Don't you ever look behind you.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ancak bir ay sonra yarışlardan ömür boyu men edilen Secretariat, bir köprüden atlayarak hayatına son verir.",
+    "explanation_en": "Secretariat tells BoJack never to look behind him—only to leap from a bridge a month later after being banned.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q29",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bedava churro kutusu, 5. sezonun 6. bölümünde BoJack'in annesinin ölümünün ardından Jack in the Box kasiyerinden aldığı o acı-tatlı teselliyi simgeler; bu bölümün adı nedir?",
+    "question_en": "Which iconic Season 5 episode begins with BoJack receiving this item from a fast-food cashier after his mother dies?",
+    "options_tr": [
+      "Free Churro",
+      "The View From Halfway Down",
+      "Time's Arrow",
+      "Nice While It Lasted"
+    ],
+    "options_en": [
+      "Free Churro",
+      "The View From Halfway Down",
+      "Time's Arrow",
+      "Nice While It Lasted"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "BoJack, annesinin ölümünü anlatınca kasiyerin kendisine bedava churro vermesini 'Annem bana hiçbir zaman bedava churro vermedi' diye sorgular.",
+    "explanation_en": "BoJack marvels that a stranger at Jack in the Box showed him more kindness with a free churro than his mother ever did.",
+    "imageAsset": "assets/images/questions/show_038_q29.png",
+    "visualPrompt_en": "Single golden-brown cinnamon churro in a plain white fast-food paper bag resting on a dark podium, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q30",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki karanlık kapı aralığı ve siyah katran damlaları, 6. sezonun sondan bir önceki bölümü 'The View From Halfway Down'da neyi temsil eder?",
+    "question_en": "What does the ominous black tar-filled doorway symbolize in the penultimate episode 'The View From Halfway Down'?",
+    "options_tr": [
+      "Hollywoo'nun yeni stüdyosu",
+      "Ölümün / yokluğun geri dönüşsüz eşiği",
+      "BoJack'in çocukluk evinin bodrumu",
+      "Horsin' Around kulisi"
+    ],
+    "options_en": [
+      "A new Hollywoo studio",
+      "The irreversible threshold of death and oblivion",
+      "BoJack's childhood basement",
+      "The Horsin' Around backstage"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Rüyadaki akşam yemeğinin ardından ölen her karakter sırayla o kapıdan içeri yürüyüp siyah katranın içinde kaybolur.",
+    "explanation_en": "After the dream dinner party, each deceased character performs and walks through the black door into oblivion.",
+    "imageAsset": "assets/images/questions/show_038_q30.png",
+    "visualPrompt_en": "Narrow dark rectangular doorway oozing thick black tar at the edge of a dimly lit theatrical stage, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q31",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 'The View From Halfway Down' bölümünde Secretariat/Butterscotch'un köprüden atlarken okuduğu şiirin son dizesindeki pişmanlığı simgeler; şiirin adı nedir?",
+    "question_en": "In 'The View From Halfway Down,' Secretariat/Butterscotch recites a haunting poem about jumping off a bridge; what is the poem's title?",
+    "options_tr": [
+      "The Old Sugarman Place",
+      "Back in the '90s",
+      "The View From Halfway Down (Yarı Yoldaki Manzara)",
+      "I Will Always Think of You"
+    ],
+    "options_en": [
+      "The Old Sugarman Place",
+      "Back in the '90s",
+      "The View From Halfway Down",
+      "I Will Always Think of You"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Şiirde 'Keşke yarı yoldaki manzarayı görebilseydim' diyerek düşüşün ortasında duyulan pişmanlık anlatılır.",
+    "explanation_en": "The poem captures the immediate regret mid-fall: 'I wish I'd known about the view from halfway down.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_038_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4-second studio-recreated haunting, echoing male voice reciting verse over faint wind."
+  },
+  {
+    "id": "show_038_q32",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 6. sezon finali 'Nice While It Lasted'da BoJack ve Diane'in son kez yan yana oturup gökyüzüne baktığı sahneyi simgeler; Diane BoJack'e hayatla ilgili nasıl veda eder?",
+    "question_en": "In the series finale 'Nice While It Lasted,' as BoJack and Diane sit together on a rooftop one last time, what bittersweet parting thought do they share?",
+    "options_tr": [
+      "Diane Hollywoo'ya geri döner",
+      "Birlikte yeni bir dizi yazmaya karar verirler",
+      "BoJack Diane'e evlenme teklif eder",
+      "Diane Houston'a taşındığını söyler; BoJack 'Bazen hayat bir pisliktir ve yaşamaya devam edersin' der, Diane 'Evet, güzeldi ama bitti' anlamında gülümser"
+    ],
+    "options_en": [
+      "Diane moves back to Hollywoo",
+      "They decide to write a new sitcom together",
+      "BoJack proposes to Diane",
+      "Diane explains she's moving on in Houston; BoJack jokes 'Life's a bitch and then you keep living' as they part peacefully"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Arka planda 'Mr. Blue' çalarken ikili sessizce yıldızlara bakar ve birbirlerinin hayatından çıkar.",
+    "explanation_en": "Sitting on the roof as 'Mr. Blue' plays, they acknowledge they were important to each other, even if it's time to move on.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_038_q32.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated bittersweet acoustic folk guitar chord progression under quiet night air."
+  },
+  {
+    "id": "show_038_q33",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "BoJack'in 6. sezonda ortaya çıkan yarı kız kardeşinin (Hollyhock) tam soyadı zinciri aşağıdakilerden hangisidir?",
+    "question_en": "What is the full hyphenated surname of BoJack's half-sister Hollyhock?",
+    "options_tr": [
+      "Manheim-Mannheim-Guerrero-Robinson-Zilberschlag-Hsung-Fonzarelli-McQuack",
+      "Manheim-Sugarman-Chavez-Robinson-Hsung-Fonzarelli",
+      "Whitman-Draper-Guerrero-Zilberschlag-McQuack",
+      "Manheim-Guerrero-Peanutbutter-Hsung-McQuack"
+    ],
+    "options_en": [
+      "Manheim-Mannheim-Guerrero-Robinson-Zilberschlag-Hsung-Fonzarelli-McQuack",
+      "Manheim-Sugarman-Chavez-Robinson-Hsung-Fonzarelli",
+      "Whitman-Draper-Guerrero-Zilberschlag-McQuack",
+      "Manheim-Guerrero-Peanutbutter-Hsung-McQuack"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hollyhock'un sekiz babasının soyadlarının birleşiminden oluşan bu uzun isim dizinin en ünlü tekrar eden şakalarındandır.",
+    "explanation_en": "Hollyhock carries the hyphenated surnames of all eight of her adoptive fathers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q34",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizide 'Brrap Brrap Pew Pew' adlı şarkıyla tartışmalı bir konuyu hicveden yunus pop yıldızının adı nedir?",
+    "question_en": "What is the name of the dolphin pop star who performs the satirical song 'Brrap Brrap Pew Pew' in Season 3?",
+    "options_tr": [
+      "Katrina Flipper",
+      "Sextina Aquafina",
+      "Gina Cazador",
+      "Ana Spanikopita"
+    ],
+    "options_en": [
+      "Katrina Flipper",
+      "Sextina Aquafina",
+      "Gina Cazador",
+      "Ana Spanikopita"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Diane'in yanlışlıkla attığı tweet üzerine Sextina Aquafina kürtaj hakkında hicivli bir pop şarkısı çıkarır.",
+    "explanation_en": "Sextina Aquafina turns Diane's accidental tweet into the satirical pop hit 'Brrap Brrap Pew Pew.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q35",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "3. sezonda Cuddlywhiskers, kendi mutluluğundan sorumlu olma kararını sorgulayan Diane'e neden artık suçluluk duymadığını söyleyerek veda eder?",
+    "question_en": "In Season 3's 'BoJack Kills,' what candid realization does Cuddlywhiskers share with Diane about finally finding happiness?",
+    "options_tr": [
+      "'BoJack olmadan kimse mutlu olamaz.'",
+      "'Şöhret her şeyi çözer.'",
+      "'Gerçekten ne kadar mutsuz olduğunu fark etmek uzun zaman alıyor; bunun böyle olmak zorunda olmadığını görmek ise daha da uzun.'",
+      "'Sadece Oscar kazanınca mutlu olursun.'"
+    ],
+    "options_en": [
+      "'No one is happy without BoJack.'",
+      "'Fame solves everything.'",
+      "'It takes a long time to realize how truly miserable you are, and even longer to see that it doesn't have to be that way.'",
+      "'Only winning an Oscar brings joy.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cuddlywhiskers'ın bu cümlesi dizinin en sık paylaşılan felsefi repliklerinden biridir.",
+    "explanation_en": "Cuddlywhiskers tells Diane it takes a long time to realize how miserable you are—and even longer to see it doesn't have to be that way.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q36",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "BoJack'in 6. sezonda yaptığı skandal televizyon röportajının yapıldığı 'Xerox of a Xerox' bölümünün adı neye gönderme yapar?",
+    "question_en": "In Season 6's 'Xerox of a Xerox,' BoJack's acclaimed first interview goes so well that he agrees to a second one; what happens in the second interview with Biscuits Braxby?",
+    "options_tr": [
+      "Program yayından kaldırılır",
+      "BoJack Oscar kazanır",
+      "Todd röportajı basar",
+      "Biscuits Braxby bu kez tüm gerçekleri (Sarah Lynn için 17 dakika beklediğini vb.) ortaya döküp BoJack'i canlı yayında yerle bir eder"
+    ],
+    "options_en": [
+      "The show is canceled",
+      "BoJack wins an Oscar",
+      "Todd crashes the interview",
+      "Biscuits Braxby confronts him with the truth—including waiting 17 minutes to call 911 for Sarah Lynn—destroying his comeback"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İlk röportajdan sarhoş olan BoJack, ikinci röportajda 'Xerox'un fotokopisi gibi' yapaylaşır ve Sarah Lynn gerçeğiyle yüzleşir.",
+    "explanation_en": "Overconfident after the first interview, BoJack walks into a second one where Biscuits exposes his 17-minute delay.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q37",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin görsel tasarımını yapan ve yaratıcı Raphael Bob-Waksberg ile liseden beri arkadaş olan çizer kimdir?",
+    "question_en": "Who is the cartoonist and longtime friend of Raphael Bob-Waksberg who designed BoJack Horseman's visual style and characters?",
+    "options_tr": [
+      "Lisa Hanawalt",
+      "Kate Purdy",
+      "Alison Brie",
+      "Amy Winfrey"
+    ],
+    "options_en": [
+      "Lisa Hanawalt",
+      "Kate Purdy",
+      "Alison Brie",
+      "Amy Winfrey"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lisa Hanawalt, Bob-Waksberg'in liseden arkadaşıdır ve insan-hayvan hibrit dünyasının tüm görsel estetiğini tasarlamıştır.",
+    "explanation_en": "Cartoonist Lisa Hanawalt designed the show's distinctive anthropomorphic aesthetic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q38",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki elmas şeklindeki yıldız motifi ve 'I Will Always Think of You' yazılı eski piyano notası, 4. sezonun 'The Old Sugarman Place' bölümündeki hangi iki dönemi birleştirir?",
+    "question_en": "Which two timelines converge in 'The Old Sugarman Place' around this old lakeside piano and 'I Will Always Think of You'?",
+    "options_tr": [
+      "1990'lar Horsin' Around seti ve Hollywoo",
+      "1940'larda Beatrice'in annesi Honey ile babası Joseph'in hikayesi ve günümüzde BoJack ile sinek Eddie'nin evi onarması",
+      "New Mexico ve Los Angeles",
+      "Vigor Ajansı ve VIM"
+    ],
+    "options_en": [
+      "1990s Horsin' Around and Hollywoo",
+      "Honey and Joseph Sugarman in the 1940s and BoJack renovating the Michigan lake house with Eddie the dragonfly",
+      "New Mexico and Los Angeles",
+      "Vigor and VIM"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Honey Sugarman ile sinek Eddie'nin farklı zamanlarda aynı şarkıyı aynı mekanda söylemesi dizinin en sanatsal sahnelerinden biridir.",
+    "explanation_en": "Honey Sugarman in the 1940s and Eddie in the present sing 'I Will Always Think of You' in a haunting duet across time.",
+    "imageAsset": "assets/images/questions/show_038_q38.png",
+    "visualPrompt_en": "Dusty vintage upright piano inside a dilapidated lakeside wooden cabin with sunlight streaming through broken slats, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_038_q39",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 3. sezonda ('Best Thing That Ever Happened') restoranın ortasında BoJack ve Princess Carolyn'in bütün bir gece tartışıp geçmişi döktüğü sahneyi simgeler; Princess Carolyn neden 25 yıldır BoJack'i bırakamadığını söyler?",
+    "question_en": "In Season 3's 'Best Thing That Ever Happened,' during their all-night argument at Elefante, why does Princess Carolyn say she kept loving BoJack?",
+    "options_tr": [
+      "'Çünkü ikimiz de ünlüyüz.'",
+      "'Çünkü bana en yüksek komisyonu sen veriyorsun.'",
+      "'Seni 25 yıldır sevdim ve hiç kimseyi daha çok sevmedim. O tür bir aşk sadece genç ve aptalken yaşanır.'",
+      "'Çünkü Todd'a bakmak zorundaydım.'"
+    ],
+    "options_en": [
+      "'Because we are both famous.'",
+      "'Because you pay the highest commission.'",
+      "'I have loved you for 25 years, and I never loved anyone better. That kind of love, you only get it when you're young and stupid.'",
+      "'Because I had to watch Todd.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bu konuşmanın sonunda Princess Carolyn işten kovulsa da ikili arasındaki derin bağ açıkça görülür.",
+    "explanation_en": "Princess Carolyn confesses she loved him for 25 years, knowing she will never have that kind of young, foolish love again.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_038_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated clinking wine glasses and quiet empty-restaurant ambience at night."
+  },
+  {
+    "id": "show_038_q40",
+    "showId": "show_038",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 6. sezonun 'The View From Halfway Down' bölümünün sonunda BoJack uyanmak üzereyken arkada çalan hangi ürpertici sesi temsil eder?",
+    "question_en": "At the very end of 'The View From Halfway Down,' what haunting sound plays over the final moments before the finale?",
+    "options_tr": [
+      "Yarış atı nal sesleri",
+      "Horsin' Around jeneriği",
+      "Polis sireni",
+      "Kalp monitörünün düz çizgi (flatline) sesi—ardından son anda yeniden atan kalp sesi"
+    ],
+    "options_en": [
+      "Racehorse hoofbeats",
+      "The Horsin' Around theme",
+      "A police siren",
+      "A hospital heart monitor flatlining—before faint beeps resume"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bölüm düz çizgi (flatline) sesiyle biter; ancak finalin jeneriğinde kalp atışı yeniden başlar ve BoJack'in hayatta olduğu anlaşılır.",
+    "explanation_en": "The episode ends on a flatline tone, which switches back to steady heart monitor beeps during the credits.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_038_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second studio-recreated hospital heart monitor flatline tone transitioning to a faint steady beep."
+  }
+]

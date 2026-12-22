@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_015_q01",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "2020 yapımı 10 bölümlük spor belgeseli The Last Dance, Michael Jordan'ın ve Chicago Bulls'un özellikle hangi şampiyonluk sezonuna odaklanmaktadır?",
+    "question_en": "Which Chicago Bulls season is the primary focus of the 2020 ten-part sports documentary miniseries The Last Dance?",
+    "options_tr": [
+      "1995–96 sezonu",
+      "1990–91 sezonu",
+      "1992–93 sezonu",
+      "1997–98 sezonu"
+    ],
+    "options_en": [
+      "1995–96 season",
+      "1990–91 season",
+      "1992–93 season",
+      "1997–98 season"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "The Last Dance, Michael Jordan'ın Chicago Bulls ile son sezonu olan 1997–98 sezonunda takıma tam erişim izniyle çekilen görüntülere odaklanır.",
+    "explanation_en": "The Last Dance revolves around Michael Jordan's career with particular focus on the 1997–98 season, his final season with the Chicago Bulls.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q02",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Last Dance belgeselinin yönetmeni kimdir?",
+    "question_en": "Who directed the documentary miniseries The Last Dance?",
+    "options_tr": [
+      "Ezra Edelman",
+      "Ken Burns",
+      "Jason Hehir",
+      "Spike Lee"
+    ],
+    "options_en": [
+      "Ezra Edelman",
+      "Ken Burns",
+      "Jason Hehir",
+      "Spike Lee"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "ESPN Films ve Netflix ortak yapımı olan The Last Dance, Jason Hehir tarafından yönetilmiştir.",
+    "explanation_en": "The Last Dance was co-produced by ESPN Films and Netflix and directed by Jason Hehir.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q03",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1997–98 sezonunda Chicago Bulls'un başantrenörü kimdi?",
+    "question_en": "Who was the head coach of the Chicago Bulls during the 1997–98 'Last Dance' season?",
+    "options_tr": [
+      "Doug Collins",
+      "Bill Cartwright",
+      "Jerry Krause",
+      "Phil Jackson"
+    ],
+    "options_en": [
+      "Doug Collins",
+      "Bill Cartwright",
+      "Jerry Krause",
+      "Phil Jackson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Phil Jackson, 1997–98 sezonuna 'The Last Dance' adını veren ve takımın altıncı NBA şampiyonluğuna liderlik eden başantrenördür.",
+    "explanation_en": "Phil Jackson served as the Chicago Bulls head coach during the 1997–98 season.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q04",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Last Dance'in ilk yayın tarihi, COVID-19 pandemisi nedeniyle Haziran 2020'den hangi tarihe öne çekilmiştir?",
+    "question_en": "Due to the COVID-19 pandemic, ESPN moved the premiere of The Last Dance from June 2020 up to which date?",
+    "options_tr": [
+      "10 Mayıs 2020",
+      "1 Mart 2020",
+      "19 Nisan 2020",
+      "4 Temmuz 2020"
+    ],
+    "options_en": [
+      "May 10, 2020",
+      "March 1, 2020",
+      "April 19, 2020",
+      "July 4, 2020"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Canlı spor yayınlarının durduğu karantina döneminde ESPN, dizinin prömiyerini 19 Nisan 2020'ye öne çekmiştir.",
+    "explanation_en": "Because of the COVID-19 pandemic halting live sports, ESPN accelerated production and moved the premiere to April 19, 2020.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q05",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Michael Jordan 1993 yılında babasının vefatının ardından basketbola ara verip hangi sporu profesyonel olarak oynamaya yönelmiştir?",
+    "question_en": "Following the death of his father in 1993, which sport did Michael Jordan retire from basketball to pursue?",
+    "options_tr": [
+      "Golf",
+      "Amerikan futbolu",
+      "Tenis",
+      "Beyzbol"
+    ],
+    "options_en": [
+      "Golf",
+      "American football",
+      "Tennis",
+      "Baseball"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "7. bölümde işlendiği üzere, zihinsel olarak tükenen Jordan 1993'te basketboldan emekli olup beyzbol oynamaya başlamıştır.",
+    "explanation_en": "As covered in Episode 7, a mentally exhausted Jordan retired in 1993 to play baseball.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q06",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Last Dance, 72. Primetime Emmy Ödülleri'nde hangi kategoride ödül kazanmıştır?",
+    "question_en": "Which award did The Last Dance win at the 72nd Primetime Emmy Awards?",
+    "options_tr": [
+      "En İyi Spor Programı",
+      "En İyi Ses Miksajı",
+      "En İyi Kurgu",
+      "En İyi Belgesel veya Kurgudışı Dizi"
+    ],
+    "options_en": [
+      "Outstanding Sports Program",
+      "Outstanding Sound Mixing",
+      "Outstanding Picture Editing",
+      "Outstanding Documentary or Nonfiction Series"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Belgesel, 2020 Primetime Creative Arts Emmy Ödülleri'nde En İyi Belgesel veya Kurgudışı Dizi ödülünü kazanmıştır.",
+    "explanation_en": "The Last Dance won the Primetime Emmy Award for Outstanding Documentary or Nonfiction Series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q07",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Belgeselin 1997–98 sezonunda Bulls'un altıncı ve son şampiyonluğunu kazanarak hanedanı tamamladığı final serisi hangi takıma karşı oynanmıştır?",
+    "question_en": "Against which team did the Chicago Bulls win their sixth NBA championship in 1998 to conclude 'The Last Dance'?",
+    "options_tr": [
+      "Detroit Pistons",
+      "Los Angeles Lakers",
+      "Utah Jazz",
+      "Seattle SuperSonics"
+    ],
+    "options_en": [
+      "Detroit Pistons",
+      "Los Angeles Lakers",
+      "Utah Jazz",
+      "Seattle SuperSonics"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bulls hem 1997 hem de 1998 NBA Finallerinde Utah Jazz'i mağlup ederek hanedanlığını altıncı şampiyonlukla noktalamıştır.",
+    "explanation_en": "The Bulls won both the 1997 and 1998 NBA Finals against the Utah Jazz to capture their sixth championship.",
+    "imageAsset": "assets/images/questions/show_015_q07.png",
+    "visualPrompt_en": "A polished hardwood basketball court key illuminated by arena spotlights with a leather basketball resting beside a shiny gold championship trophy and a netless hoop silhouette, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q08",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Belgesel boyunca yönetmen Jason Hehir'in, eski takım arkadaşlarının veya rakiplerinin tartışmalı yorumlarını Michael Jordan'a izletip anlık tepkilerini çekmek için kullandığı cihaz hangisidir?",
+    "question_en": "Throughout The Last Dance, what device did director Jason Hehir hand to Michael Jordan to show him clips of what others had said about him?",
+    "options_tr": [
+      "Kaset çalar",
+      "Polaroid fotoğraf",
+      "Eski CRT televizyon",
+      "iPad"
+    ],
+    "options_en": [
+      "Cassette player",
+      "Polaroid photographs",
+      "An old CRT television",
+      "An iPad"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yönetmen Jason Hehir, röportajlarda tartışmalı yorumları bir iPad üzerinden Jordan'a izletip anlık tepkilerini kaydetmiştir.",
+    "explanation_en": "Director Jason Hehir handed Michael Jordan an iPad during interviews to play back quotes from teammates and rivals.",
+    "imageAsset": "assets/images/questions/show_015_q08.png",
+    "visualPrompt_en": "A sleek black tablet resting on a wooden side table beside a crystal tumbler of amber liquid and a leather armchair in a dimly lit modern living room, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q09",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "The Last Dance belgeselinin özgün müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the original score for The Last Dance?",
+    "options_tr": [
+      "Ramin Djawadi",
+      "Hans Zimmer",
+      "Thomas Caffey",
+      "Ludwig Göransson"
+    ],
+    "options_en": [
+      "Ramin Djawadi",
+      "Hans Zimmer",
+      "Thomas Caffey",
+      "Ludwig Göransson"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "10 bölümlük belgesel dizinin müzikleri Thomas Caffey tarafından bestelenmiştir.",
+    "explanation_en": "The music for The Last Dance was composed by Thomas Caffey.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_015_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second 1990s Chicago arena-inspired hip-hop bassline and tense synth pulse."
+  },
+  {
+    "id": "show_015_q10",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Belgeselde 'Episode V'in açılışında röportajına yer verilen ve Ocak 2020'deki helikopter kazasında hayatını kaybettiği için bölümün kendisine ithaf edildiği NBA yıldızı kimdir?",
+    "question_en": "Whose interview opens Episode V of The Last Dance, and to whom was the episode dedicated following his January 2020 death?",
+    "options_tr": [
+      "Magic Johnson",
+      "Charles Barkley",
+      "Kobe Bryant",
+      "Larry Bird"
+    ],
+    "options_en": [
+      "Magic Johnson",
+      "Charles Barkley",
+      "Kobe Bryant",
+      "Larry Bird"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "5. bölüm, 26 Ocak 2020'de helikopter kazasında hayatını kaybeden Kobe Bryant'a ithaf edilmiştir.",
+    "explanation_en": "Episode V was dedicated to Kobe Bryant, who died in a January 26, 2020 helicopter crash and was featured in the episode's opening.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_015_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second respectful basketball interview voice-over over distant arena crowd murmur."
+  },
+  {
+    "id": "show_015_q11",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1997–98 sezonunda çekilen ve The Last Dance'in temelini oluşturan özel erişim (all-access) arşiv görüntüleri toplam kaç saatin üzerindeydi?",
+    "question_en": "Over how many hours of never-before-aired all-access footage from the 1997–98 Chicago Bulls season were used to create The Last Dance?",
+    "options_tr": [
+      "100 saat",
+      "250 saat",
+      "500 saat",
+      "1.000 saat"
+    ],
+    "options_en": [
+      "100 hours",
+      "250 hours",
+      "500 hours",
+      "1,000 hours"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "NBA Entertainment ekibi tarafından 1997–98 sezonunda kaydedilen 500 saatten fazla arşiv görüntüsü belgeselde kullanılmıştır.",
+    "explanation_en": "Over 500 hours of all-access footage from the 1997–98 Chicago Bulls season was filmed and used to create the 10-part series.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q12",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Belgeselin 1. bölümünde Chicago Bulls'un sezon öncesi hazırlık turnuvası için gittiği şehir hangisidir?",
+    "question_en": "In Episode I, to which European city do the Chicago Bulls travel for a preseason trip amid tension with GM Jerry Krause?",
+    "options_tr": [
+      "Londra",
+      "Roma",
+      "Barselona",
+      "Paris"
+    ],
+    "options_en": [
+      "London",
+      "Rome",
+      "Barcelona",
+      "Paris"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "1. bölümde Bulls, genel menajer Jerry Krause ile yaşanan gerginliklerin ortasında Paris'e sezon öncesi turnuvasına gider.",
+    "explanation_en": "In Episode I, the Bulls make a preseason trip to Paris amid tension with GM Jerry Krause.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q13",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jordan'ın uzun yıllar süren retlerinin ardından 2016 yılında belgesel teklifini kabul etmesini sağlayan yapımcı kimdir?",
+    "question_en": "Which producer finally secured Michael Jordan's agreement in 2016 after years of refusals?",
+    "options_tr": [
+      "Adam Silver",
+      "Curtis Polk",
+      "David Falk",
+      "Mike Tollin"
+    ],
+    "options_en": [
+      "Adam Silver",
+      "Curtis Polk",
+      "David Falk",
+      "Mike Tollin"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "NBA Entertainment başkanı Adam Silver'ın belirttiğine göre Jordan, yıllar süren retlerden sonra 2016'da yapımcı Mike Tollin'in teklifini kabul etmiştir.",
+    "explanation_en": "After many refusals, Jordan finally agreed in 2016 to a documentary proposal from producer Mike Tollin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q14",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Last Dance'de toplam kaç kişiyle röportaj yapılmıştır?",
+    "question_en": "How many people in total were interviewed for The Last Dance?",
+    "options_tr": [
+      "45 kişi",
+      "65 kişi",
+      "90 kişi",
+      "120 kişi"
+    ],
+    "options_en": [
+      "45 people",
+      "65 people",
+      "90 people",
+      "120 people"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Belgeselde Michael Jordan, Phil Jackson, Scottie Pippen ve iki ABD başkanı dahil toplam 90 kişiyle röportaj yapılmıştır.",
+    "explanation_en": "A total of 90 people were interviewed for the documentary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q15",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Röportaj yapılan 90 kişi arasında yer alan iki eski ABD Başkanı kimlerdir ve jenerikte hangi unvanlarla anılmışlardır?",
+    "question_en": "Which two former US Presidents were interviewed in The Last Dance, and how were they credited?",
+    "options_tr": [
+      "Bill Clinton (eski Arkansas Valisi) ve Barack Obama (eski Chicago sakini)",
+      "George W. Bush ve Barack Obama (ABD Başkanları)",
+      "Jimmy Carter ve Bill Clinton",
+      "Barack Obama ve Joe Biden"
+    ],
+    "options_en": [
+      "Bill Clinton (former Arkansas Governor) and Barack Obama (former Chicago resident)",
+      "George W. Bush and Barack Obama (US Presidents)",
+      "Jimmy Carter and Bill Clinton",
+      "Barack Obama and Joe Biden"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Belgeselde Barack Obama 'eski Chicago sakini', Bill Clinton ise 'eski Arkansas Valisi' olarak yer almıştır.",
+    "explanation_en": "Barack Obama appeared credited as 'former Chicago resident' and Bill Clinton as 'former Arkansas Governor'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q16",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Bulls'un 1995–96 normal sezonunda kırdığı ve 4. şampiyonlukla taçlandırdığı galibiyet rekoru kaç galibiyetti?",
+    "question_en": "How many regular-season wins did the Bulls achieve in their record-breaking 1995–96 championship season covered in Episode VIII?",
+    "options_tr": [
+      "68 galibiyet",
+      "70 galibiyet",
+      "72 galibiyet",
+      "73 galibiyet"
+    ],
+    "options_en": [
+      "68 wins",
+      "70 wins",
+      "72 wins",
+      "73 wins"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "8. bölümde anlatıldığı üzere Bulls, 1995–96 normal sezonunda 72 galibiyet alarak dönemin rekorunu kırmış ve finalde Seattle'ı yenmiştir.",
+    "explanation_en": "Episode VIII covers the Bulls' fourth NBA championship over Seattle in 1996, following a record-breaking 72-win season.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q17",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Last Dance'in aile izlemesine uygun olması amacıyla argo ve küfürlerin temizlendiği alternatif sansürlü versiyonu ABD'de hangi kanalda yayınlanmıştır?",
+    "question_en": "Which sister network aired an alternate censored version of The Last Dance removing most profanity for family viewing?",
+    "options_tr": [
+      "ESPN Classic",
+      "NBA TV",
+      "TNT",
+      "ESPN2"
+    ],
+    "options_en": [
+      "ESPN Classic",
+      "NBA TV",
+      "TNT",
+      "ESPN2"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "ESPN'deki ana yayınla eşzamanlı olarak ESPN2 (ve daha sonra ABC), küfürlerin çıkarıldığı sansürlü aile versiyonunu yayınlamıştır.",
+    "explanation_en": "ESPN2 aired an alternate censored version of the series intended for family viewing alongside the main ESPN broadcast.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q18",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Belgeselin 3. bölümünde ele alınan ve Bulls'un 1980'lerin sonunda playofflarda geçmekte zorlandığı sert rakip takım hangisidir?",
+    "question_en": "Covered in Episodes III and IV, which physical Eastern Conference rival did the Bulls struggle to overcome in the late 1980s?",
+    "options_tr": [
+      "Boston Celtics",
+      "Cleveland Cavaliers",
+      "New York Knicks",
+      "Detroit Pistons"
+    ],
+    "options_en": [
+      "Boston Celtics",
+      "Cleveland Cavaliers",
+      "New York Knicks",
+      "Detroit Pistons"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "3. ve 4. bölümlerde Bulls'un 'Bad Boys' lakaplı Detroit Pistons engelini nihayet aşarak 1991'de Lakers ile finale çıkışı anlatılır.",
+    "explanation_en": "Episodes III and IV chronicle the Bulls' struggle to overcome the Detroit Pistons in the late '80s before finally breaking through in 1991.",
+    "imageAsset": "assets/images/questions/show_015_q18.png",
+    "visualPrompt_en": "A rugged 1980s basketball court scene with a pair of vintage red-and-black high-top basketball sneakers and an old blue-and-red leather basketball resting near the paint, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q19",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "9. bölümde Indiana ve Utah serilerinde kritik şutlarıyla hanedana damgasını vuran rol oyuncusu kimdir?",
+    "question_en": "Featured in Episode IX, which role player made his mark on the Bulls dynasty with clutch shooting against Utah and Indiana?",
+    "options_tr": [
+      "Steve Kerr",
+      "B. J. Armstrong",
+      "John Paxson",
+      "Jud Buechler"
+    ],
+    "options_en": [
+      "Steve Kerr",
+      "B. J. Armstrong",
+      "John Paxson",
+      "Jud Buechler"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "9. bölümde Steve Kerr'ün Bulls hanedanındaki rolü ve şampiyonluk şutu öne çıkarılır.",
+    "explanation_en": "Episode IX highlights role player Steve Kerr making his mark on the dynasty during the 1997 and 1998 runs.",
+    "imageAsset": "assets/images/questions/show_015_q19.png",
+    "visualPrompt_en": "An NBA basketball arc swishing cleanly through a white nylon net from just behind the free-throw line inside a packed, dimly lit 1990s arena, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q20",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "5. bölümde ele alınan ve Michael Jordan'ı küresel bir kültür ikonuna dönüştüren 1992 Barselona Olimpiyatları kadrosu hangi adla anılır?",
+    "question_en": "Featured in Episode V alongside Air Jordan, what was the nickname of the 1992 US Olympic basketball team?",
+    "options_tr": [
+      "Redeem Team",
+      "Dream Team",
+      "Showtime",
+      "The Invincibles"
+    ],
+    "options_en": [
+      "Redeem Team",
+      "Dream Team",
+      "Showtime",
+      "The Invincibles"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "5. bölüm; Air Jordan, 'Be Like Mike' reklamları ve 1992 Olimpiyat Rüya Takımı (Dream Team) üzerinden Jordan'ın küresel ikonluğunu anlatır.",
+    "explanation_en": "Episode V examines Jordan's rise as a global icon through Air Jordan, 'Be Like Mike', and the 1992 Olympic Dream Team.",
+    "imageAsset": "assets/images/questions/show_015_q20.png",
+    "visualPrompt_en": "A pair of iconic red, white, and black high-top basketball sneakers placed beside a gold Olympic medal on a dark wooden locker room bench, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q21",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "9. bölümde kanser teşhisi konulan ve Michael Jordan'ın çok yakını olan güvenlik görevlisinin adı nedir?",
+    "question_en": "In Episode IX, what is the name of Michael Jordan's close bodyguard who is diagnosed with cancer?",
+    "options_tr": [
+      "George Koehler",
+      "Gus Lett",
+      "Tim Grover",
+      "Chip Schaefer"
+    ],
+    "options_en": [
+      "George Koehler",
+      "Gus Lett",
+      "Tim Grover",
+      "Chip Schaefer"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "9. bölümde Jordan, yakın dostu ve güvenlik görevlisi Gus Lett'in kanser teşhisiyle mücadele ederken büyük üzüntü yaşar.",
+    "explanation_en": "In Episode IX, Jordan struggles as his bodyguard and close friend Gus Lett is diagnosed with cancer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_015_q21.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second quiet, emotional locker-room reflection voice over soft piano chord."
+  },
+  {
+    "id": "show_015_q22",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "The Last Dance yayınlandıktan sonra takımın ilk 11 oyuncusu Ron Harper'ın belgeselde ne kadar az yer aldığı eleştirilmişti. Harper, 'The Last Dance' sezonunda (1997–98) 82 maçın kaçında ilk beş başlamıştı?",
+    "question_en": "Critics noted the lack of coverage of point guard Ron Harper, who appeared for only seconds discussing 1989. How many of the 82 games did Harper start during the 1997–98 season?",
+    "options_tr": [
+      "41 maçta",
+      "65 maçta",
+      "82 maçın tamamında",
+      "Hiçbirinde (altıncı adamdı)"
+    ],
+    "options_en": [
+      "41 games",
+      "65 games",
+      "All 82 games",
+      "None (he was sixth man)"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ron Harper 1997–98 sezonundaki 82 maçın tamamında ilk beş başlamasına rağmen belgeselde sadece 1989 Cleveland günlerinden birkaç saniye gösterilmiştir.",
+    "explanation_en": "Ron Harper started all 82 games during the 1997–98 Last Dance season, yet barely appeared in the docuseries.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_015_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second rapid sneaker squeaks on hardwood followed by a crisp basketball bounce."
+  },
+  {
+    "id": "show_015_q23",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Last Dance'de başlangıç beşinden olmasına rağmen tamamen dışarıda bırakılan ve 2021'de Avustralya'da 'Australian Story' belgeseliyle kendi yanıtını veren Bulls pivotu kimdir?",
+    "question_en": "Which starting center on the 1997–98 Bulls was omitted from The Last Dance, prompting a 2021 'Australian Story' episode about his missing chapter?",
+    "options_tr": [
+      "Bill Wennington",
+      "Luc Longley",
+      "Bill Cartwright",
+      "Will Perdue"
+    ],
+    "options_en": [
+      "Bill Wennington",
+      "Luc Longley",
+      "Bill Cartwright",
+      "Will Perdue"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Avustralyalı pivot Luc Longley belgeselde hiç yer almamış, ardından 2021'de 'Luc Longley and the missing chapter of The Last Dance' belgeseli çekilmiştir.",
+    "explanation_en": "Starting center Luc Longley was omitted from the series, leading to a 2021 'Australian Story' documentary featuring Jordan and Pippen.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q24",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Luc Longley belgeselinin ardından Chicago Bulls organizasyonu, takımın Hırvat altıncı adamı Toni Kukoč için hangi lakabını taşıyan ek bir belgesel yayımlamıştır?",
+    "question_en": "Following Longley's documentary, what was the title of the Bulls' feature documentary on sixth man Toni Kukoč, referencing his Croatian nickname?",
+    "options_tr": [
+      "The Maestro",
+      "The Waiter",
+      "The Croatian Sensation",
+      "The Sixth Man"
+    ],
+    "options_en": [
+      "The Maestro",
+      "The Waiter",
+      "The Croatian Sensation",
+      "The Sixth Man"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bulls organizasyonu, Toni Kukoč'un Hırvatistan'daki lakabına ithafen 'The Waiter' adlı belgeseli yayımlamıştır.",
+    "explanation_en": "The Bulls released 'The Waiter', paying tribute to Toni Kukoč's nickname acquired in his native Croatia.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q25",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Scottie Pippen, The Last Dance'deki tasvirinden duyduğu rahatsızlığın ardından 2021 yılında hangi adlı otobiyografisini yayımlayarak Jordan'ı sert şekilde eleştirmiştir?",
+    "question_en": "What is the title of Scottie Pippen's 2021 autobiography in which he sharply criticized Michael Jordan following The Last Dance?",
+    "options_tr": [
+      "The Jordan Rules",
+      "Unguarded",
+      "My Last Dance",
+      "Six Rings"
+    ],
+    "options_en": [
+      "The Jordan Rules",
+      "Unguarded",
+      "My Last Dance",
+      "Six Rings"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Scottie Pippen, 2021'de yayımladığı 'Unguarded' adlı otobiyografisinde kendi bakış açısını anlatarak Jordan'ı eleştirmiştir.",
+    "explanation_en": "In 2021, Scottie Pippen published his autobiography 'Unguarded', offering his own perspective and criticizing Jordan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q26",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yönetmen Jason Hehir'e göre Michael Jordan, mahremiyetini korumak için The Last Dance röportajlarını nerede çekmeyi reddetmiş ve çekimler nerede yapılmıştır?",
+    "question_en": "According to director Jason Hehir, where did Michael Jordan refuse to film his interviews, and where were they filmed instead?",
+    "options_tr": [
+      "Kendi evinde reddetti; kiralanan bir evde ve yapım ekibinin iki arkadaşının evinde çekildi",
+      "Bulls tesislerinde reddetti; bir otelde çekildi",
+      "ESPN stüdyosunda reddetti; golf sahasında çekildi",
+      "Paris'te reddetti; Charlotte'ta çekildi"
+    ],
+    "options_en": [
+      "He refused his own home; filmed in one rented house and two friends' houses",
+      "He refused the Bulls facility; filmed in a hotel",
+      "He refused the ESPN studio; filmed on a golf course",
+      "He refused Paris; filmed in Charlotte"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jordan mahremiyeti nedeniyle kendi evinde çekim yapılmasını istememiş; röportajlar kiralanan bir ev ile yapıma yakın iki arkadaşının evinde gerçekleştirilmiştir.",
+    "explanation_en": "Jordan refused to film interviews in his own home; instead, they were filmed in one rented house and two homes of friends of the production.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q27",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Jordan, belgeselin yapımından elde edilen gelirlerden 'Friends of the Children' adlı kar amacı gütmeyen kuruluşa ne kadar bağış yapmıştır?",
+    "question_en": "How much did Michael Jordan donate to the nonprofit 'Friends of the Children' from funds raised based on The Last Dance?",
+    "options_tr": [
+      "1 milyon dolar",
+      "5 milyon dolar",
+      "10 milyon dolar",
+      "25 milyon dolar"
+    ],
+    "options_en": [
+      "$1 million",
+      "$5 million",
+      "$10 million",
+      "$25 million"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Michael Jordan, belgeselin yapımından elde edilen fonlardan Friends of the Children kuruluşuna 25 milyon dolar bağışlamıştır.",
+    "explanation_en": "Jordan made a $25 million donation to Friends of the Children from funds raised based on the creation of the miniseries.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q28",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Belgesel yapımcısı Ken Burns, The Last Dance'i neden 'iyi gazetecilik yapma yolu değil' sözleriyle eleştirmiştir?",
+    "question_en": "Why did documentary filmmaker Ken Burns criticize The Last Dance as 'not the way you do good journalism'?",
+    "options_tr": [
+      "Çok fazla müzik kullanıldığı için",
+      "Jordan'ın yapım şirketi Jump 23'ün ortak olması ve Jordan'ın editoryal süreçte etkili olması nedeniyle",
+      "Sadece 10 bölüm olduğu için",
+      "Siyah-beyaz arşiv görüntüsü kullanmadığı için"
+    ],
+    "options_en": [
+      "For using too much music",
+      "Because Jordan's production company Jump 23 was a partner influencing the narrative",
+      "Because it was only 10 episodes",
+      "For not using black-and-white archival footage"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Ken Burns, Jordan'ın şirketi Jump 23'ün yapım ortağı olarak yer almasını eleştirmiş; Hehir ise Jordan'ın kurgu odasına hiç girmediğini savunmuştur.",
+    "explanation_en": "Ken Burns criticized Michael Jordan's production company Jump 23 being listed as a partner, though Hehir maintained Jordan never entered the editing room.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q29",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "6. bölümde Jordan'ın itibarını sarsan incelemeler arasında gösterilen Sam Smith'in yazdığı ünlü kitabın ve kumar tartışmalarının ardından Jordan kaçıncı üst üste şampiyonluğu kazanmıştır?",
+    "question_en": "In Episode VI, following scrutiny of his gambling and a revealing book, Jordan remained focused on winning which consecutive NBA title in 1993?",
+    "options_tr": [
+      "İkinci üst üste şampiyonluk",
+      "Üçüncü üst üste şampiyonluk",
+      "Dördüncü üst üste şampiyonluk",
+      "İlk şampiyonluk"
+    ],
+    "options_en": [
+      "Second consecutive title",
+      "Third consecutive title (first three-peat)",
+      "Fourth consecutive title",
+      "First title"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "6. bölüm, Jordan'ın 1993'te üst üste üçüncü şampiyonluğunu (ilk three-peat) kazanmaya odaklandığı dönemi anlatır.",
+    "explanation_en": "Episode VI examines the gambling scrutiny and revealing book as Jordan focuses on winning a third straight title in 1993.",
+    "imageAsset": "assets/images/questions/show_015_q29.png",
+    "visualPrompt_en": "Three gleaming gold NBA-style basketball championship trophies lined up symmetrically on a dark polished mahogany table beside a pair of 1993-era leather basketballs, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q30",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "4. bölümde Phil Jackson'ın eşsiz felsefesi ve koçluk yaklaşımıyla Chicago Bulls'u taşıdığı ilk NBA Finali eşleşmesi hangi takıma karşıydı?",
+    "question_en": "In Episode IV, Phil Jackson's philosophy helped the Bulls finally get past Detroit and reach their dream NBA Finals matchup against which team?",
+    "options_tr": [
+      "Magic Johnson ve Los Angeles Lakers",
+      "Clyde Drexler ve Portland Trail Blazers",
+      "Charles Barkley ve Phoenix Suns",
+      "Karl Malone ve Utah Jazz"
+    ],
+    "options_en": [
+      "Magic Johnson and the Los Angeles Lakers",
+      "Clyde Drexler and the Portland Trail Blazers",
+      "Charles Barkley and the Phoenix Suns",
+      "Karl Malone and the Utah Jazz"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "4. bölümde Detroit'i geçen Bulls, 1991 Finallerinde Magic Johnson'lı Los Angeles Lakers ile rüya eşleşmesine çıkar.",
+    "explanation_en": "Episode IV culminates with the Bulls getting past Detroit to earn a dream NBA Finals matchup against Magic Johnson and the Lakers.",
+    "imageAsset": "assets/images/questions/show_015_q30.png",
+    "visualPrompt_en": "A purple-and-gold basketball jersey number 32 facing a red-and-black jersey number 23 silhouetted under bright arena spotlights above a polished hardwood center court, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q31",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "The Last Dance'de Chicago Bulls'un ilk iki şampiyonluk kadrosunda yer alan ve Jordan'ın 1980'lerdeki kokain yorumları nedeniyle eleştirdiği eski takım arkadaşı kimdir?",
+    "question_en": "Which member of the Bulls' first two championship teams criticized Jordan for discussing 1980s cocaine use in The Last Dance and for not being interviewed?",
+    "options_tr": [
+      "Craig Hodges",
+      "Horace Grant",
+      "John Paxson",
+      "Bill Cartwright"
+    ],
+    "options_en": [
+      "Craig Hodges",
+      "Horace Grant",
+      "John Paxson",
+      "Bill Cartwright"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Craig Hodges, kendisiyle röportaj yapılmamasını ve Jordan'ın 1980'ler takımındaki kokain kullanımı hakkındaki sözlerini sertçe eleştirmiştir.",
+    "explanation_en": "Craig Hodges criticized not being interviewed and slammed Jordan's 'cocaine circus' comments about the 1980s team.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_015_q31.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second serious radio sports talk interview commentary tone."
+  },
+  {
+    "id": "show_015_q32",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "The Last Dance yayınlandığı dönemde ilk 10 bölüm içinde kaç kez 'Best Edited Documentary' veya Emmy kurgu adaylığı alan 'Episode I'in kurgucuları kimlerdir?",
+    "question_en": "Which editing team won the American Cinema Editors (ACE) Eddie Award for 'Episode I' of The Last Dance?",
+    "options_tr": [
+      "Chad Beck, Devin Concannon, Abhay Sofsky ve Ben Sozanski",
+      "Jason Hehir ve Mike Tollin",
+      "Paul Barnes ve Bruce Shaw",
+      "Thomas Caffey ve Keith Hodne"
+    ],
+    "options_en": [
+      "Chad Beck, Devin Concannon, Abhay Sofsky, and Ben Sozanski",
+      "Jason Hehir and Mike Tollin",
+      "Paul Barnes and Bruce Shaw",
+      "Thomas Caffey and Keith Hodne"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Chad Beck, Devin Concannon, Abhay Sofsky ve Ben Sozanski, 'Episode I' ile ACE Eddie Ödülü'nü kazanmışlardır.",
+    "explanation_en": "Editors Chad Beck, Devin Concannon, Abhay Sofsky, and Ben Sozanski won the ACE Eddie Award for 'Episode I'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_015_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second crisp film reel cut and archival VHS tape rewind whoosh."
+  },
+  {
+    "id": "show_015_q33",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Last Dance'in ilk tanıtım fragmanı (teaser trailer) ESPN tarafından hangi özel günde yayınlanmıştır?",
+    "question_en": "On what holiday did ESPN release the very first official teaser trailer for The Last Dance in 2018?",
+    "options_tr": [
+      "Şükran Günü (22 Kasım 2018)",
+      "Noel Günü (25 Aralık 2018)",
+      "Yılbaşı Gecesi (31 Aralık 2018)",
+      "All-Star Hafta Sonu (18 Şubat 2018)"
+    ],
+    "options_en": [
+      "Thanksgiving Day (November 22, 2018)",
+      "Christmas Day (December 25, 2018)",
+      "New Year's Eve (December 31, 2018)",
+      "All-Star Weekend (February 18, 2018)"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mayıs 2018'de duyurulan belgeselin ilk resmi tanıtım fragmanı 25 Aralık 2018 Noel Günü yayınlanmıştır.",
+    "explanation_en": "ESPN and Netflix announced the series in May 2018, and the official teaser trailer was released on Christmas Day, December 25, 2018.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q34",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Last Dance'in 10 bölümlük ilk yayınında ABD'de canlı reytinglerde en yüksek izleyici sayısına ulaşan bölümü hangisidir ve kaç milyon kişi izlemiştir?",
+    "question_en": "Which episode of The Last Dance drew the highest live U.S. television viewership during its initial ESPN broadcast?",
+    "options_tr": [
+      "Episode I — 5,73 milyon",
+      "Episode III — 5,31 milyon",
+      "Episode IX — 5,02 milyon",
+      "Episode X — 4,59 milyon"
+    ],
+    "options_en": [
+      "Episode I — 5.73 million",
+      "Episode III — 5.31 million",
+      "Episode IX — 5.02 million",
+      "Episode X — 4.59 million"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "19 Nisan 2020'de yayınlanan 'Episode I' canlı yayında 5,73 milyon izleyiciye ulaşarak (DVR ile 7,25 milyon) serinin en çok izlenen bölümü oldu.",
+    "explanation_en": "'Episode I' drew 5.73 million live viewers (7.25 million with DVR), the highest U.S. viewership of the ten episodes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q35",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Horace Grant, Bill Cartwright'ın podcast'inde The Last Dance'in gerçekçiliği hakkında hangi oranı telaffuz ederek belgeseli eleştirmiştir?",
+    "question_en": "What percentage did former Bulls forward Horace Grant cite when criticizing the authenticity of The Last Dance?",
+    "options_tr": [
+      "%50'sinin uydurma olduğunu söyledi",
+      "%90'ının uydurma (BS) olduğunu söyledi",
+      "%100'ünün sahte olduğunu söyledi",
+      "%25'inin eksik olduğunu söyledi"
+    ],
+    "options_en": [
+      "Said 50% of it was made up",
+      "Said about 90% of it was BS in terms of realness",
+      "Said 100% of it was fake",
+      "Said 25% of it was missing"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Horace Grant, belgeselin Jordan lehine kurgulandığını savunarak gerçekçilik açısından yaklaşık %90'ının 'BS' olduğunu söylemiştir.",
+    "explanation_en": "Horace Grant remarked that The Last Dance was edited to favor Jordan and that 'about 90% of it [was] BS in terms of the realness of it'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q36",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "2020 AAFCA Ödülleri'nde The Last Dance, En İyi Belgesel ödülünü hangi başka yapımla paylaşmıştır (berabere kalmıştır)?",
+    "question_en": "At the August 2020 AAFCA Awards, with which other documentary did The Last Dance tie for Best Documentary?",
+    "options_tr": [
+      "13th",
+      "Atlanta's Missing and Murdered: The Lost Children",
+      "Time",
+      "Crip Camp"
+    ],
+    "options_en": [
+      "13th",
+      "Atlanta's Missing and Murdered: The Lost Children",
+      "Time",
+      "Crip Camp"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "The Last Dance, 22 Ağustos 2020'deki AAFCA Ödülleri'nde En İyi Belgesel ödülünü 'Atlanta's Missing and Murdered: The Lost Children' ile paylaşmıştır.",
+    "explanation_en": "At the 2020 AAFCA Awards, The Last Dance tied with 'Atlanta's Missing and Murdered: The Lost Children' for Best Documentary.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q37",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "The Last Dance'in hem ABD'de Netflix'e eklendiği tarih hangisidir, hem de ESPN dışındaki ücretsiz açık kanal (ABC) yayını ne zaman başlamıştır?",
+    "question_en": "When did The Last Dance become available on Netflix in the United States, and on which network did its censored version air back-to-back starting May 23, 2020?",
+    "options_tr": [
+      "19 Temmuz 2020 — ABC",
+      "1 Haziran 2020 — NBC",
+      "19 Mayıs 2020 — CBS",
+      "1 Ağustos 2020 — Fox"
+    ],
+    "options_en": [
+      "July 19, 2020 — ABC",
+      "June 1, 2020 — NBC",
+      "May 19, 2020 — CBS",
+      "August 1, 2020 — Fox"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "23 Mayıs 2020'den itibaren ABC'de ikişer bölüm arka arkaya yayınlanan belgesel, 19 Temmuz 2020'de ABD Netflix kataloğuna eklenmiştir.",
+    "explanation_en": "Starting May 23, two episodes aired back-to-back on ABC, and the series became available on Netflix in the US on July 19, 2020.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q38",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "The Last Dance'in hangi bölümü yönetmen Jason Hehir'e Primetime Creative Arts Emmy Ödülleri'nde En İyi Yönetmen adaylığı getirmiştir?",
+    "question_en": "Which episode of The Last Dance earned director Jason Hehir a Creative Arts Emmy nomination for Outstanding Directing for a Documentary/Nonfiction Program?",
+    "options_tr": [
+      "Episode I",
+      "Episode V",
+      "Episode VII",
+      "Episode X"
+    ],
+    "options_en": [
+      "Episode I",
+      "Episode V",
+      "Episode VII",
+      "Episode X"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jason Hehir 'Episode VII' (Jordan'ın babasının ölümü ve beyzbola geçişini anlatan bölüm) ile En İyi Yönetmen dalında Emmy'ye aday gösterilmiştir.",
+    "explanation_en": "Jason Hehir was nominated for the Creative Arts Emmy for Outstanding Directing for 'Episode VII'.",
+    "imageAsset": "assets/images/questions/show_015_q38.png",
+    "visualPrompt_en": "A worn brown leather baseball glove and a white stitched baseball resting beside a folded red number 23 basketball jersey on a wooden locker bench, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_015_q39",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Golden Reel Ödülleri'nde 'Episode I' ile kurgudışı belgeselde En İyi Ses Kurgusu adaylığı alan ses editörü kimdir?",
+    "question_en": "Who received a Golden Reel Award nomination for Sound Editing in a Non-Theatrical Documentary for 'Episode I' of The Last Dance?",
+    "options_tr": [
+      "Keith Hodne",
+      "Giles Martin",
+      "Thomas Caffey",
+      "Abhay Sofsky"
+    ],
+    "options_en": [
+      "Keith Hodne",
+      "Giles Martin",
+      "Thomas Caffey",
+      "Abhay Sofsky"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ses editörü Keith Hodne, 'Episode I'deki çalışmasıyla 2021 Golden Reel Ödülleri'ne aday gösterilmiştir.",
+    "explanation_en": "Keith Hodne was nominated at the 2021 Golden Reel Awards for Outstanding Achievement in Sound Editing on 'Episode I'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_015_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second booming 1990s stadium PA echo transitioning into a crisp 16mm film projector clatter."
+  },
+  {
+    "id": "show_015_q40",
+    "showId": "show_015",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Belgeselde 'The Jordan Rules' kitabının sızdıran kaynağı olduğu iddiasını reddeden ve Jordan'ın kendisine haksızlık yaptığını savunan eski Bulls forveti kimdir?",
+    "question_en": "Which former Bulls forward denied Jordan's accusation that he was the source for the book 'The Jordan Rules'?",
+    "options_tr": [
+      "Horace Grant",
+      "John Paxson",
+      "Bill Wennington",
+      "B. J. Armstrong"
+    ],
+    "options_en": [
+      "Horace Grant",
+      "John Paxson",
+      "Bill Wennington",
+      "B. J. Armstrong"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Horace Grant, 'The Jordan Rules' kitabının kaynağı olduğu yönündeki Jordan'ın suçlamasını reddetmiştir.",
+    "explanation_en": "Horace Grant denied Jordan's accusation that Grant was the source for Sam Smith's book 'The Jordan Rules'.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_015_q40.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3-second firm, defensive sports interview response over subtle studio room tone."
+  }
+]

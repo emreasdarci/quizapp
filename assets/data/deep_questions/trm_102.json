@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "trm_102_q01",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Kemal Sunal'ın canlandırdığı iyi kalpli, yoksul ama gururlu ana karakterin adı nedir?",
+    "question_en": "What is the name of the kind-hearted, humble protagonist portrayed by Kemal Sunal in Garip?",
+    "options_tr": [
+      "Kemal",
+      "Şaban",
+      "Seyit",
+      "Hüsnü"
+    ],
+    "options_en": [
+      "Kemal",
+      "Şaban",
+      "Seyit",
+      "Hüsnü"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kemal Sunal bu filmde kendi adını taşıyan yoksul ama yüreği zengin Kemal karakterini canlandırır.",
+    "explanation_en": "Kemal Sunal portrays Kemal, a humble man with a heart of gold who shares his own first name.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q02",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kemal'in bebekken bulup binbir emekle büyüttüğü küçük kızın adı nedir?",
+    "question_en": "What is the name of the little girl whom Kemal finds as an abandoned baby and lovingly raises?",
+    "options_tr": [
+      "Ayşe",
+      "Fatoş",
+      "Güllüşah",
+      "Elif"
+    ],
+    "options_en": [
+      "Ayşe",
+      "Fatoş",
+      "Güllüşah",
+      "Elif"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kemal, terk edilmiş halde bulduğu bebeğe Fatoş adını verir ve ona hem anne hem baba olur.",
+    "explanation_en": "Kemal names the abandoned baby Fatoş and raises her with selfless devotion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q03",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "1986 yapımı Garip filminin yönetmeni kimdir?",
+    "question_en": "Who directed the 1986 film Garip?",
+    "options_tr": [
+      "Ertem Eğilmez",
+      "Natuk Baytan",
+      "Memduh Ün",
+      "Kartal Tibet"
+    ],
+    "options_en": [
+      "Ertem Eğilmez",
+      "Natuk Baytan",
+      "Memduh Ün",
+      "Kartal Tibet"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Garip, Kemal Sunal'ın dramatik oyunculuğunu öne çıkaran usta yönetmen Memduh Ün imzasını taşır.",
+    "explanation_en": "Garip was directed by master filmmaker Memduh Ün, showcasing Kemal Sunal's dramatic range.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q04",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Garip filmi hangi yılda vizyona girmiştir?",
+    "question_en": "In which year was Garip released?",
+    "options_tr": [
+      "1988",
+      "1982",
+      "1984",
+      "1986"
+    ],
+    "options_en": [
+      "1988",
+      "1982",
+      "1984",
+      "1986"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Garip, 1986 yılında izleyiciyle buluşmuş ve Kemal Sunal'ın en duygusal filmi olarak anılmıştır.",
+    "explanation_en": "Garip premiered in 1986 and became cherished as Kemal Sunal's most emotional film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q05",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde Kemal ile Fatoş'un büyük bir coşkuyla taraftarı olduğu futbol kulübü hangisidir?",
+    "question_en": "Which football club are Kemal and Fatoş passionately devoted to in the film?",
+    "options_tr": [
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Bursaspor"
+    ],
+    "options_en": [
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Bursaspor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Siyah-beyaz atkılarıyla Beşiktaş maç heyecanı yaşamaları filmin en sıcak sahnelerindendir.",
+    "explanation_en": "Their shared passion for Beşiktaş creates some of the film's warmest, funniest moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q06",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yıllar sonra ortaya çıkıp Fatoş'u Kemal'in elinden almak isteyen zengin kadın kimdir?",
+    "question_en": "Who is the wealthy woman who appears years later determined to take Fatoş away from Kemal?",
+    "options_tr": [
+      "Fatoş'un öğretmeni",
+      "Fatoş'un biyolojik annesi Şahika",
+      "Kemal'in eski komşusu",
+      "Okul müdürü"
+    ],
+    "options_en": [
+      "Fatoş's teacher",
+      "Fatoş's biological mother, Şahika",
+      "Kemal's neighbor",
+      "The school principal"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Zengin ve nüfuzlu biyolojik anne Şahika, yıllar sonra kızını geri almak için Kemal'in karşısına çıkar.",
+    "explanation_en": "Wealthy biological mother Şahika resurfaces years later to claim custody of Fatoş.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q07",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah-beyaz atkı, Kemal ile Fatoş'un ortak tutkusunu temsil eden hangi kulübe aittir?",
+    "question_en": "This black-and-white scarf represents which club passionately supported by Kemal and Fatoş?",
+    "options_tr": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Bursaspor"
+    ],
+    "options_en": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Bursaspor"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Siyah-beyaz atkı ve futbol tutkusu, baba-kız dayanışmasının en neşeli simgelerindendir.",
+    "explanation_en": "The black-and-white scarf symbolizes the joyful Beşiktaş fandom bonding Kemal and Fatoş.",
+    "imageAsset": "assets/images/questions/trm_102_q07.png",
+    "visualPrompt_en": "Classic knitted black-and-white striped football fan scarf beside a vintage leather soccer ball, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q08",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Filmin başında görseldeki gibi terk edilmiş bulunan bebek, Kemal'in yalnız yaşamını nasıl değiştirir?",
+    "question_en": "Finding a baby abandoned like this transforms Kemal's lonely life in what way?",
+    "options_tr": [
+      "Polis olmasına vesile olur",
+      "Şehri terk etmesine yol açar",
+      "Büyük bir miras getirir",
+      "Ona yaşama sevinci ve sarsılmaz bir baba-kız bağı kazandırır"
+    ],
+    "options_en": [
+      "He becomes a police officer",
+      "It forces him to leave town",
+      "It brings a huge inheritance",
+      "It fills his life with purpose and an unbreakable father-daughter bond"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Terk edilmiş bebeği sahiplenen Kemal, tüm yoksulluğuna rağmen hayatının en büyük anlamını bulur.",
+    "explanation_en": "Taking in the baby gives humble Kemal his deepest purpose as a devoted father.",
+    "imageAsset": "assets/images/questions/trm_102_q08.png",
+    "visualPrompt_en": "Humble wooden crate lined with a soft folded pastel baby blanket near calm dawn harbor waves, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q09",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu içten ve çocuksu sesleniş, Kemal'e sınırsız sevgi gösteren hangi karaktere aittir?",
+    "question_en": "This heartfelt affectionate call belongs to which character expressing boundless love for Kemal?",
+    "options_tr": [
+      "Fatoş",
+      "Şahika",
+      "Mahalle komşusu",
+      "Okul müdürü"
+    ],
+    "options_en": [
+      "Fatoş",
+      "Şahika",
+      "A neighbor",
+      "The school principal"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Küçük Fatoş, Kemal'i gerçek babası gibi sever ve zenginlik uğruna ondan ayrılmak istemez.",
+    "explanation_en": "Little Fatoş loves Kemal as her true father and refuses to trade him for wealth.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_102_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s sweet determined young girl Turkish studio voice."
+  },
+  {
+    "id": "trm_102_q10",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu stadyum tezahüratı ve düdük sesi ikilinin birlikte en çok keyif aldığı hangi etkinliği çağrıştırır?",
+    "question_en": "These stadium cheers and referee whistle evoke which favorite weekend pastime shared by Kemal and Fatoş?",
+    "options_tr": [
+      "At yarışı izlemeyi",
+      "Beşiktaş futbol maçlarına gidip takımlarını desteklemeyi",
+      "Sirk gösterisini",
+      "Konser dinlemeyi"
+    ],
+    "options_en": [
+      "Watching horse races",
+      "Going to Beşiktaş football matches together",
+      "Attending a circus",
+      "Rock concerts"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kemal ve Fatoş'un maç heyecanı yaşaması filmin en neşeli sahnelerindendir.",
+    "explanation_en": "Cheering together for Beşiktaş creates some of the film's warmest scenes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_102_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s lively football stadium crowd cheer and crisp referee whistle."
+  },
+  {
+    "id": "trm_102_q11",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kemal ile Fatoş yoksul ama neşeli yaşamlarında evlerinin geçimini nasıl sağlarlar?",
+    "question_en": "In their modest life together, how do Kemal and Fatoş make ends meet?",
+    "options_tr": [
+      "Gazinoda şarkı söyleyerek",
+      "Banka memurluğu yaparak",
+      "Sokak satıcılığı, boyacılık ve gündelik işlerle alın teri dökerek",
+      "İthalat yaparak"
+    ],
+    "options_en": [
+      "Singing at a club",
+      "Working at a bank",
+      "Working together at street vending and humble daily labor",
+      "Importing goods"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kemal ve küçük Fatoş sokaklarda omuz omuza çalışarak azla yetinmeyi bilen sıcak bir hayat sürerler.",
+    "explanation_en": "Kemal and little Fatoş team up on humble street jobs, rich in affection despite poverty.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q12",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Biyolojik anne Şahika, kızını Kemal'den alabilmek için hangi resmi yola başvurur?",
+    "question_en": "What official route does biological mother Şahika take to claim Fatoş from Kemal?",
+    "options_tr": [
+      "Fabrika hediye eder",
+      "Kemal'le evlenmeyi teklif eder",
+      "Fatoş'u gizlice kaçırır",
+      "Resmi velayeti olmamasını öne sürerek mahkeme ve polis yoluyla alır"
+    ],
+    "options_en": [
+      "Gifting a factory",
+      "Proposing marriage",
+      "Smuggling her abroad",
+      "Using lack of legal custody to take Fatoş through courts and police"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Kemal'in resmi evlat edinme belgesi olmaması yüzünden Şahika yasal güçle Fatoş'u köşküne götürür.",
+    "explanation_en": "Exploiting the lack of legal guardianship papers, Şahika removes Fatoş to her mansion.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q13",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Lüks köşke götürülen küçük Fatoş bu yeni ortamda nasıl bir ruh hâline bürünür?",
+    "question_en": "How does little Fatoş feel after being taken to her biological mother's grand mansion?",
+    "options_tr": [
+      "Tüm zenginliğe rağmen mutsuzlaşır ve sürekli Kemal'e dönmek ister",
+      "Kemal'i hemen unutur",
+      "Lüks hayatı çok sever",
+      "Futbol takımı kurar"
+    ],
+    "options_en": [
+      "Deeply miserable despite the luxury, longing constantly for Kemal",
+      "Quickly forgets Kemal",
+      "Loves luxury",
+      "Forms a football team"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Hiçbir pahalı oyuncak Fatoş'un gözünde Kemal'in şefkatinin yerini tutamaz.",
+    "explanation_en": "No expensive toy can replace Kemal's warmth in Fatoş's heart.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q14",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kemal, Fatoş'un daha iyi bir geleceğe kavuşması için hangi büyük baba fedakârlığını göze alır?",
+    "question_en": "What heartbreaking sacrifice does Kemal consider so Fatoş might have a better future?",
+    "options_tr": [
+      "Başka şehre gönderir",
+      "Kendi acısını içine gömüp ondan uzaklaşmayı bile göze alır",
+      "Şahika'dan para ister",
+      "Köşkte bahçıvan olur"
+    ],
+    "options_en": [
+      "Sending her away",
+      "Enduring heartbreak and stepping back for her future",
+      "Demanding money",
+      "Becoming the gardener"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kemal, gerçek babalığın evladının iyiliği için kendi acısına katlanmak olduğunu gösterir.",
+    "explanation_en": "Kemal proves true fatherhood puts a child's well-being ahead of one's own pain.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q15",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Fatoş'un ayrı kalınca hastalanıp yemeden içmeden kesilmesi Şahika'ya hangi gerçeği gösterir?",
+    "question_en": "Seeing Fatoş grow heartbroken away from Kemal forces Şahika to realize what truth?",
+    "options_tr": [
+      "Yatılı okulun en doğrusu olduğunu",
+      "Kemal'i yeniden şikâyet etmesi gerektiğini",
+      "Paranın ve kan bağının gerçek sevgi ve emeğin yerini tutamayacağını",
+      "Köşkün tadilat istediğini"
+    ],
+    "options_en": [
+      "Boarding school is best",
+      "She must sue again",
+      "Wealth and blood ties cannot replace genuine love and devotion",
+      "The mansion needs repairs"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kızının Kemal olmadan mutlu olamayacağını gören Şahika sevginin üstünlüğünü kabul eder.",
+    "explanation_en": "Seeing her daughter wilt compels Şahika to accept that love outweighs money.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q16",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kemal'in küçük Fatoş'u büyütürken sergilediği yaklaşım hangi evrensel temayı merkeze alır?",
+    "question_en": "Which universal human theme sits at the heart of Kemal's devotion to Fatoş?",
+    "options_tr": [
+      "Sporun okuldan önemli olduğunu",
+      "Sadece zenginlerin iyi ebeveyn olacağını",
+      "Büyük şehirde çocuk büyütmenin imkânsız olduğunu",
+      "Gerçek ebeveynliğin kan bağından çok emek ve karşılıksız sevgiyle kurulduğunu"
+    ],
+    "options_en": [
+      "Sports beat school",
+      "Only the rich are good parents",
+      "City parenting is impossible",
+      "True parenthood is built on care and unconditional love rather than bloodlines alone"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Garip, 'doğuran mı büyüten mi?' sorusuna Kemal'in şefkati üzerinden unutulmaz bir yanıt verir.",
+    "explanation_en": "Garip answers whether blood or selfless love makes a true parent.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q17",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filme adını veren 'Garip' sözcüğü Kemal'in hangi özelliğini yansıtır?",
+    "question_en": "What quality of Kemal's character is reflected in the title 'Garip'?",
+    "options_tr": [
+      "Kimsesiz, yoksul ama gönlü zengin bir halk insanı olmasını",
+      "Tuhaf icatlar yapmasını",
+      "Yabancı ülkeden gelmesini",
+      "Sirk palyaçosu olmasını"
+    ],
+    "options_en": [
+      "Being a lonely, humble underdog with a heart of gold",
+      "Eccentric inventor",
+      "Foreign visitor",
+      "Circus clown"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Türkçede 'garip' kimsesiz ve mazlum insan demektir; Kemal ve Fatoş'un dayanışmasını anlatır.",
+    "explanation_en": "In Turkish, 'garip' evokes a humble, lonely underdog.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q18",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki lüks oyuncak ile eski bez bebek zıtlığı Fatoş'un hangi seçimini simgeler?",
+    "question_en": "This visual contrast symbolizes which emotional choice little Fatoş faces?",
+    "options_tr": [
+      "Hangi okula gideceğini",
+      "Soğuk zenginlik yerine Kemal'in sevgi dolu yuvasını seçmesini",
+      "İki spor kulübü arasında kalmasını",
+      "Yaz tatilini"
+    ],
+    "options_en": [
+      "Picking a school",
+      "Choosing Kemal's love-filled home over a cold wealthy mansion",
+      "Choosing a club",
+      "Vacation spot"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Fatoş, lüks oyuncaklar yerine her zaman Kemal'in sıcak elini seçer.",
+    "explanation_en": "Between luxury and love, Fatoş unhesitatingly chooses Kemal.",
+    "imageAsset": "assets/images/questions/trm_102_q18.png",
+    "visualPrompt_en": "Split illustration contrasting a pristine porcelain doll in a velvet box with a worn ragdoll beside a warm lantern, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q19",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yağmurlu araba camına dayalı küçük el hangi sarsıcı sahneyi çağrıştırır?",
+    "question_en": "This heartbreaking image evokes which tear-jerking turning point in the film?",
+    "options_tr": [
+      "Yeni işe başlamasını",
+      "Maç biletini kaybetmesini",
+      "Fatoş'un Kemal'den ayrılıp Şahika'nın arabasına bindirildiği sahneyi",
+      "Okulun ilk gününü"
+    ],
+    "options_en": [
+      "Starting a job",
+      "Losing a ticket",
+      "The agonizing moment Fatoş is taken away from Kemal by car",
+      "First day of school"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Fatoş'un gözyaşları içinde el sallayarak uzaklaştığı sahne unutulmazdır.",
+    "explanation_en": "Fatoş tearfully reaching out for Kemal remains an unforgettable Turkish cinema scene.",
+    "imageAsset": "assets/images/questions/trm_102_q19.png",
+    "visualPrompt_en": "Small child's hand gently pressing against a rain-streaked car rear window while a cloth cap silhouette stands on the wet street, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q20",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki neşeli final kucaklaşması filmin hangi mesajını mühürler?",
+    "question_en": "How does Kemal and Fatoş's story conclude in this emotional finale?",
+    "options_tr": [
+      "Kemal'i unutmasını",
+      "Yurt dışına gidip bir daha görüşmemelerini",
+      "Piyango kazanıp köşk almalarını",
+      "Kemal ile Fatoş'un yeniden kavuşup sevginin engelleri aşmasını"
+    ],
+    "options_en": [
+      "Forgetting Kemal",
+      "Never meeting again",
+      "Winning the lottery",
+      "Kemal and Fatoş joyfully reuniting as love overcomes every barrier"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Finalde birbirinden koparılamayan baba-kız yeniden kucaklaşır.",
+    "explanation_en": "In the tearful finale, Kemal and Fatoş reunite at last.",
+    "imageAsset": "assets/images/questions/trm_102_q20.png",
+    "visualPrompt_en": "Warm golden sunset silhouette of a humble father gently embracing a joyful young daughter beside a park bench, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q21",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu dingin ve hüzünlü ezgi filmin hangi duygusal yönünü öne çıkarır?",
+    "question_en": "This tender, melancholic melody highlights which emotional dimension of Garip?",
+    "options_tr": [
+      "Yoksulluk içindeki masum baba-kız sevgisinin hem güldüren hem ağlatan sıcaklığını",
+      "Aksiyon kovalamacasını",
+      "Sert siyasi taşlamayı",
+      "Korku atmosferini"
+    ],
+    "options_en": [
+      "The tender warmth of an innocent father-daughter bond amid poverty",
+      "Action chases",
+      "Political satire",
+      "Horror mood"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Garip, izleyiciyi hem güldüren hem derinden ağlatan bir dram-komedi başyapıtıdır.",
+    "explanation_en": "Garip makes audiences laugh and cry in equal measure.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_102_q21.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s nostalgic 1980s Turkish acoustic guitar and soft solo violin lullaby."
+  },
+  {
+    "id": "trm_102_q22",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu çaresiz ama vakur baba sözleri hangi karakterin yüreğini yansıtır?",
+    "question_en": "These heartbroken yet dignified words reflect the feelings of which character?",
+    "options_tr": [
+      "Şahika",
+      "Kemal",
+      "Avukat",
+      "Hakim"
+    ],
+    "options_en": [
+      "Şahika",
+      "Kemal",
+      "The lawyer",
+      "The judge"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Parası olmasa da sevgisi sınırsız olan Kemal onurundan ödün vermez.",
+    "explanation_en": "Though penniless, Kemal faces separation with quiet dignity and boundless love.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_102_q22.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s gentle choking-back-tears Turkish father studio voice."
+  },
+  {
+    "id": "trm_102_q23",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Garip filminin senaryosunu hangi üretken Yeşilçam senaristi kaleme almıştır?",
+    "question_en": "Which prolific veteran screenwriter penned the screenplay of Garip?",
+    "options_tr": [
+      "Umur Bugay",
+      "Sadık Şendil",
+      "Bülent Oran",
+      "Yavuz Turgul"
+    ],
+    "options_en": [
+      "Umur Bugay",
+      "Sadık Şendil",
+      "Bülent Oran",
+      "Yavuz Turgul"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yeşilçam'ın en üretken senaristlerinden Bülent Oran Garip'in senaryosunu yazmıştır.",
+    "explanation_en": "One of Yeşilçam's most prolific writers, Bülent Oran penned Garip.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q24",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde küçük Fatoş rolünü oynayan çocuk oyuncu kimdir?",
+    "question_en": "Which child actress portrayed little Fatoş in Garip?",
+    "options_tr": [
+      "Sezer İnanoğlu",
+      "Zeynep Değirmencioğlu",
+      "Gülşah Soydan",
+      "Ece Alton"
+    ],
+    "options_en": [
+      "Sezer İnanoğlu",
+      "Zeynep Değirmencioğlu",
+      "Gülşah Soydan",
+      "Ece Alton"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ece Alton, Kemal Sunal ile yakaladığı uyumla tüm Türkiye'nin sevgisini kazanmıştır.",
+    "explanation_en": "Ece Alton's chemistry with Kemal Sunal made her a beloved child star.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q25",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Garip'in hikâyesi hangi 1921 Charlie Chaplin başyapıtından esinlenmektedir?",
+    "question_en": "Garip draws direct inspiration from which 1921 Charlie Chaplin masterpiece?",
+    "options_tr": [
+      "Yumurcak (The Kid)",
+      "Modern Zamanlar",
+      "Altına Hücum",
+      "Şehir Işıkları"
+    ],
+    "options_en": [
+      "The Kid",
+      "Modern Times",
+      "The Gold Rush",
+      "City Lights"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Terk edilmiş bebeği büyüten yoksul adam öyküsü, Chaplin'in 1921 yapımı The Kid klasiğinin sıcak bir yorumudur.",
+    "explanation_en": "The story is a beloved Turkish homage to Chaplin's 1921 classic The Kid.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q26",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Garip'in duygu yüklü özgün müziklerini hangi usta besteci hazırlamıştır?",
+    "question_en": "Which master composer created Garip's poignant original score?",
+    "options_tr": [
+      "Melih Kibar",
+      "Cahit Berkay",
+      "Atilla Özdemiroğlu",
+      "Arif Erkin"
+    ],
+    "options_en": [
+      "Melih Kibar",
+      "Cahit Berkay",
+      "Atilla Özdemiroğlu",
+      "Arif Erkin"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Cahit Berkay, Postacı'nın ardından Garip'te de Memduh Ün ve Kemal Sunal'la buluşmuştur.",
+    "explanation_en": "Cahit Berkay composed Garip's deeply moving soundtrack.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q27",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Filmde Fatoş'un biyolojik annesi Şahika'yı hangi oyuncu canlandırmaktadır?",
+    "question_en": "Which actress portrays Fatoş's wealthy biological mother, Şahika?",
+    "options_tr": [
+      "Nevra Serezli",
+      "Fatma Girik",
+      "Nilgün Saraylı",
+      "Oya Aydoğan"
+    ],
+    "options_en": [
+      "Nevra Serezli",
+      "Fatma Girik",
+      "Nilgün Saraylı",
+      "Oya Aydoğan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Oyuncu Nilgün Saraylı filmde Şahika karakterine hayat verir.",
+    "explanation_en": "Actress Nilgün Saraylı portrays Şahika.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q28",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "1986 yılında Garip'le aynı yıl vizyona giren Kemal Sunal'ın diğer toplumsal dram-komedisi hangisidir?",
+    "question_en": "Which other 1986 Kemal Sunal social dramedy released the same year highlighted his mature period?",
+    "options_tr": [
+      "Salako",
+      "Tosun Paşa",
+      "Sakar Şakir",
+      "Yoksul"
+    ],
+    "options_en": [
+      "Salako",
+      "Tosun Paşa",
+      "Sakar Şakir",
+      "Yoksul"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "1986'da Garip, Yoksul ve Davacı Kemal Sunal'ın olgunluk dönemine damga vurmuştur.",
+    "explanation_en": "In 1986, Kemal Sunal shone across Garip, Yoksul, and Davacı.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q29",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki melon şapka ve baston, Garip'in hangi büyük sinema ustasının 1921 başyapıtına selam durduğunu gösterir?",
+    "question_en": "This bowler hat and cane symbolize Garip's tribute to which legendary filmmaker's 1921 masterpiece?",
+    "options_tr": [
+      "Charlie Chaplin",
+      "Alfred Hitchcock",
+      "Federico Fellini",
+      "Akira Kurosawa"
+    ],
+    "options_en": [
+      "Charlie Chaplin",
+      "Alfred Hitchcock",
+      "Federico Fellini",
+      "Akira Kurosawa"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Melon şapka ve baston, Garip'e ilham veren Charlie Chaplin'in simgesidir.",
+    "explanation_en": "The bowler hat and cane honor Charlie Chaplin, creator of The Kid.",
+    "imageAsset": "assets/images/questions/trm_102_q29.png",
+    "visualPrompt_en": "Classic black bowler hat and curved bamboo cane beside a small child's knitted cap, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q30",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki hakim tokmağı ve çocuk çizimi, Kemal'in hangi zorlu hukuki sınavla yüzleştiğini anlatır?",
+    "question_en": "This judge's gavel and child's drawing reflect which painful legal battle Kemal faces?",
+    "options_tr": [
+      "Kira borcu tahliyesiyle",
+      "Resmi velayeti olmadığı için Fatoş'u kaybetme davasıyla",
+      "Trafik cezasıyla",
+      "Miras kavgasıyla"
+    ],
+    "options_en": [
+      "Eviction dispute",
+      "A custody battle threatening to take Fatoş due to no legal papers",
+      "Traffic fine",
+      "Inheritance case"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kemal'in mahkemede tek savunması Fatoş'a yıllarca verdiği karşılıksız sevgidir.",
+    "explanation_en": "In court, Kemal's only defense is the years of selfless love he gave Fatoş.",
+    "imageAsset": "assets/images/questions/trm_102_q30.png",
+    "visualPrompt_en": "Polished wooden judge's gavel beside a simple child's crayon drawing of two figures holding hands, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q31",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Garip'in müziklerini yapan Cahit Berkay, Kemal Sunal'ın hangi efsane 1978 köy taşlamasını da bestelemişti?",
+    "question_en": "Composer Cahit Berkay also scored which iconic 1978 Kemal Sunal rural satire?",
+    "options_tr": [
+      "Hababam Sınıfı",
+      "Tosun Paşa",
+      "Kibar Feyzo",
+      "Süt Kardeşler"
+    ],
+    "options_en": [
+      "Hababam Sınıfı",
+      "Tosun Paşa",
+      "Kibar Feyzo",
+      "Süt Kardeşler"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Cahit Berkay; Kibar Feyzo, Davaro, Postacı ve Garip gibi pek çok klasiğe imza atmıştır.",
+    "explanation_en": "Cahit Berkay scored Kibar Feyzo, Davaro, Postacı, and Garip.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_102_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s warm bittersweet 1980s Turkish cello and acoustic guitar motif."
+  },
+  {
+    "id": "trm_102_q32",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli çocuk kahkahası ikilinin tüm yokluğa rağmen paylaştığı hangi yaşam felsefesini yansıtır?",
+    "question_en": "This joyful child's laughter reflects which philosophy shared by Kemal and Fatoş?",
+    "options_tr": [
+      "Sadece para için yaşamayı",
+      "Zengin olmadan mutlu olunamayacağını",
+      "Kimseye güvenmemeyi",
+      "Azla yetinip sevgi ve dayanışma içinde birlikte gülümseyebilmeyi"
+    ],
+    "options_en": [
+      "Work only for money",
+      "Happiness requires wealth",
+      "Trust nobody",
+      "Finding joy together through love and solidarity despite having little"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Birbirine tutunup gülümseyen Kemal ve Fatoş gerçek zenginliğin sevgi olduğunu gösterir.",
+    "explanation_en": "Kemal and Fatoş show that true wealth is love.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_102_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s bright joyful young girl's laughter on a sunny street."
+  },
+  {
+    "id": "trm_102_q33",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Garip'te Fatoş'u oynayan Ece Alton yetişkinliğinde hangi alanda kariyer yapmıştır?",
+    "question_en": "After playing Fatoş, which field did Ece Alton pursue in adulthood?",
+    "options_tr": [
+      "İtalyan Dili ve Edebiyatı ile butik otelcilik / turizm",
+      "Profesyonel futbolculuk",
+      "Siyaset",
+      "Orkestra şefliği"
+    ],
+    "options_en": [
+      "Italian Language & Literature and boutique hospitality",
+      "Pro football",
+      "Politics",
+      "Orchestra conducting"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Ece Alton üniversitede İtalyan Dili ve Edebiyatı okuyup butik otelcilik ve turizme yönelmiştir.",
+    "explanation_en": "Ece Alton studied Italian Literature and built a career in boutique hospitality.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q34",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Senarist Bülent Oran'ın Türk sineması tarihindeki dikkat çekici rekoru/özelliği nedir?",
+    "question_en": "What remarkable fact distinguishes screenwriter Bülent Oran's career in Yeşilçam?",
+    "options_tr": [
+      "Hiç komedi yazmaması",
+      "600'ü aşkın senaryoyla en üretken senaristlerden biri olması",
+      "Tek senaryo yazması",
+      "Yurt dışında çalışması"
+    ],
+    "options_en": [
+      "Never writing comedy",
+      "Authoring over 600 screenplays, among Turkey's most prolific writers",
+      "Writing one script",
+      "Working only abroad"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bülent Oran, Safa Önal ile birlikte 600'ü aşkın senaryoya imza atmış en üretken yazarlardandır.",
+    "explanation_en": "With over 600 screenplays, Bülent Oran is one of Turkish cinema's most prolific writers.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q35",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Kemal Sunal, Garip'ten 9 yıl önce (1977) Atıf Yılmaz yönetimindeki İbo ile Güllüşah'ta kiminle başrolü paylaşmıştır?",
+    "question_en": "Nine years before Garip, alongside which young child star did Kemal Sunal headline 1977's İbo ile Güllüşah?",
+    "options_tr": [
+      "Zeynep Değirmencioğlu",
+      "Ece Alton",
+      "Gülşah Soydan",
+      "Sezer İnanoğlu"
+    ],
+    "options_en": [
+      "Zeynep Değirmencioğlu",
+      "Ece Alton",
+      "Gülşah Soydan",
+      "Sezer İnanoğlu"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Kemal Sunal, 1977'de İbo ile Güllüşah'ta küçük Gülşah ile sıcak bir ekran uyumu yakalamıştır.",
+    "explanation_en": "Kemal Sunal previously starred with young Gülşah Soydan in 1977's İbo ile Güllüşah.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q36",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Yönetmen Memduh Ün ile Kemal Sunal'ın 1980'lerde oluşturduğu duygusal üçlünün doğru listesi hangisidir?",
+    "question_en": "Which option correctly lists the three 1980s collaborations between director Memduh Ün and Kemal Sunal?",
+    "options_tr": [
+      "Tosun Paşa, Kibar Feyzo, Çöpçüler Kralı",
+      "Sakar Şakir, Korkusuz Korkak, Tokatçı",
+      "Zübük, Davaro, Milyarder",
+      "Devlet Kuşu (1980), Postacı (1984) ve Garip (1986)"
+    ],
+    "options_en": [
+      "Tosun Paşa, Kibar Feyzo, Çöpçüler Kralı",
+      "Sakar Şakir, Korkusuz Korkak, Tokatçı",
+      "Zübük, Davaro, Milyarder",
+      "Devlet Kuşu (1980), Postacı (1984), and Garip (1986)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bu üç film Kemal Sunal'ın en insancıl ve dramatik yönünü beyazperdeye taşımıştır.",
+    "explanation_en": "Those three films showcased Kemal Sunal's most tender dramatic range.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q37",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Garip'in vizyona girdiği 1986 yılında Beşiktaş Türk futbol tarihinde hangi başarıya ulaşmıştı?",
+    "question_en": "Which major football milestone did Beşiktaş reach in the 1985–86 season coinciding with Garip?",
+    "options_tr": [
+      "Türkiye 1. Ligi şampiyonluğu",
+      "2. Lig'e düşme",
+      "Avrupa Kupası finali",
+      "Yeni stadyum açılışı"
+    ],
+    "options_en": [
+      "Winning the 1985–86 Turkish First League title",
+      "Relegation",
+      "European Cup final",
+      "New stadium opening"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1986'daki Garip, Beşiktaş'ın 1985–86 şampiyonluğu coşkusuna denk gelmiştir.",
+    "explanation_en": "Garip released as Beşiktaş celebrated the 1985–86 First League championship.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q38",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki tarihi açık tribünlü stadyum 1986'da Beşiktaş taraftarlarının maçlarını izlediği hangi ünlü stattır?",
+    "question_en": "This historic Istanbul stadium atmosphere evokes which 1986 home ground of Beşiktaş?",
+    "options_tr": [
+      "Ali Sami Yen Stadyumu",
+      "BJK İnönü Stadyumu",
+      "Şükrü Saracoğlu Stadyumu",
+      "Atatürk Olimpiyat Stadyumu"
+    ],
+    "options_en": [
+      "Ali Sami Yen Stadium",
+      "BJK İnönü Stadium",
+      "Şükrü Saracoğlu Stadium",
+      "Atatürk Olympic Stadium"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dolmabahçe'deki tarihi BJK İnönü Stadyumu 1986'da siyah-beyazlıların yuvasıdır.",
+    "explanation_en": "Historic BJK İnönü Stadium in Dolmabahçe was Beşiktaş's beloved home in 1986.",
+    "imageAsset": "assets/images/questions/trm_102_q38.png",
+    "visualPrompt_en": "Classic 1980s stone-arch open-air Istanbul football stadium overlooking the blue Bosphorus with black-and-white flags, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "trm_102_q39",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli ve hüzünlü 1980'ler ezgisi Garip'i Kemal Sunal filmografisinde nasıl ayrı bir yere koyar?",
+    "question_en": "What unique distinction do audiences give Garip within Kemal Sunal's filmography?",
+    "options_tr": [
+      "En uzun dönem filmi",
+      "En çok aksiyon içeren filmi",
+      "Hem en çok gülümseten hem en derinden ağlatan baba-kız filmi olması",
+      "İlk kötü adam rolü"
+    ],
+    "options_en": [
+      "Longest historical epic",
+      "Most action-packed",
+      "His most deeply emotional father-daughter dramedy",
+      "First villain role"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Garip, Kemal Sunal'ın komedisi ile baba şefkatini birleştiren en dokunaklı eseridir.",
+    "explanation_en": "Blending comedy with paternal tenderness, Garip is cherished as his most emotional classic.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_102_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s uplifting yet nostalgic 1980s Turkish guitar and strings melody."
+  },
+  {
+    "id": "trm_102_q40",
+    "showId": "trm_102",
+    "scope": "single_show",
+    "collections": [
+      "turkish_yesilcam_cinema"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Charlie Chaplin'in 1921 yapımı 'The Kid' başyapıtından tam kaç yıl sonra Garip (1986) vizyona girmiştir?",
+    "question_en": "How many years after Charlie Chaplin's 1921 classic 'The Kid' did Garip premiere in 1986?",
+    "options_tr": [
+      "55 yıl",
+      "45 yıl",
+      "50 yıl",
+      "65 yıl"
+    ],
+    "options_en": [
+      "55 years",
+      "45 years",
+      "50 years",
+      "65 years"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "1921 yapımı The Kid'den tam 65 yıl sonra 1986'da Garip beyazperdede buluşmuştur.",
+    "explanation_en": "Garip debuted in 1986, exactly 65 years after Chaplin's 1921 classic The Kid.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/trm_102_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s vintage 35mm cinema film projector reel clicking SFX."
+  }
+]

@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "tr_005_q01",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mecnun Çınar ve ailesi İstanbul'un hangi semtinde yaşamaktadır?",
+    "question_en": "In which Istanbul neighborhood do Mecnun Çınar and his family live?",
+    "options_tr": [
+      "Kireçburnu",
+      "Moda",
+      "Balat",
+      "Bebek"
+    ],
+    "options_en": [
+      "Kireçburnu",
+      "Moda",
+      "Balat",
+      "Bebek"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizinin ana mekânı Sarıyer'e bağlı Kireçburnu sahili ve mahallesidir.",
+    "explanation_en": "The series is primarily set in the seaside neighborhood of Kireçburnu in Sarıyer, Istanbul.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q02",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mecnun'un babası İskender Çınar'ın mesleği nedir?",
+    "question_en": "What is the profession of Mecnun's father, İskender Çınar?",
+    "options_tr": [
+      "Bakkal",
+      "Taksi şoförü",
+      "Fırıncı",
+      "Kaptan"
+    ],
+    "options_en": [
+      "Grocer",
+      "Taxi driver",
+      "Baker",
+      "Ship captain"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İskender, mahallede yıllardır taksi şoförlüğü yapmaktadır.",
+    "explanation_en": "İskender has worked as a neighborhood taxi driver for years.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q03",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "İsmail Abi sahilde yıllarca neyin gelmesini beklemektedir?",
+    "question_en": "What does İsmail Abi wait for at the Kireçburnu shore for years?",
+    "options_tr": [
+      "Bir uçağın",
+      "Bir trenin",
+      "Bir geminin",
+      "Bir otobüsün"
+    ],
+    "options_en": [
+      "An airplane",
+      "A train",
+      "A ship",
+      "A bus"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İsmail Abi, babasını ya da beklediği o gemiyi Kireçburnu sahilinde el sallayarak bekler.",
+    "explanation_en": "İsmail Abi famously stands by the shore waving and waiting for a ship to arrive.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q04",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mahallenin cimri ve esprili bakkalının adı nedir?",
+    "question_en": "What is the name of the neighborhood's witty and stingy grocer?",
+    "options_tr": [
+      "Arda",
+      "Yavuz",
+      "Kamil",
+      "Erdal Bakkal"
+    ],
+    "options_en": [
+      "Arda",
+      "Yavuz",
+      "Kamil",
+      "Erdal Bakkal"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Cengiz Bozkurt'un canlandırdığı Erdal Bakkal, mahallenin en ikonik esnafıdır.",
+    "explanation_en": "Played by Cengiz Bozkurt, Erdal Bakkal is the neighborhood's iconic grocer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q05",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mecnun'un rüyalarına ve hayatına girip ona akıl veren gizemli karakter kimdir?",
+    "question_en": "Who is the mysterious figure who appears in Mecnun's life and dreams to give him advice?",
+    "options_tr": [
+      "Aksakallı Dede",
+      "Benjamin",
+      "Dosto",
+      "Kaan"
+    ],
+    "options_en": [
+      "White-Bearded Grandpa (Aksakallı Dede)",
+      "Benjamin",
+      "Dosto",
+      "Kaan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Aksakallı Dede, Mecnun'a yol gösteren ama sık sık tuhaf tavsiyeler veren bilge karakterdir.",
+    "explanation_en": "Aksakallı Dede is the eccentric sage who guides Mecnun with unconventional advice.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q06",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yavuz karakterinin mahallede herkesçe bilinen mesleği nedir?",
+    "question_en": "What is Yavuz's well-known 'profession' in the neighborhood?",
+    "options_tr": [
+      "Avukat",
+      "Hırsız",
+      "Doktor",
+      "Berber"
+    ],
+    "options_en": [
+      "Lawyer",
+      "Burglar",
+      "Doctor",
+      "Barber"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yavuz, kendisine 'performans sanatçısı' dese de aslında iyi kalpli bir hırsızdır.",
+    "explanation_en": "Though he calls himself a 'performance artist', Yavuz is a kind-hearted burglar.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q07",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki parlak renkli pullu ceket hangi karakterin imza kıyafetidir?",
+    "question_en": "Which character's signature outfit is the bright sequined jacket shown here?",
+    "options_tr": [
+      "İskender",
+      "Erdal Bakkal",
+      "İsmail Abi",
+      "Yavuz"
+    ],
+    "options_en": [
+      "İskender",
+      "Erdal Bakkal",
+      "İsmail Abi",
+      "Yavuz"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İsmail Abi, neredeyse her bölümde renkli ve parlak pullu ceketleriyle görünür.",
+    "explanation_en": "İsmail Abi is instantly recognizable by his vibrant, shimmering sequined jackets.",
+    "imageAsset": "assets/images/questions/tr_005_q07.png",
+    "visualPrompt_en": "Vibrant shiny colorful sequined men's jacket on a minimalist hanger, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q08",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki veresiye defteri ve ince belli çay bardağı hangi mahalle mekânını simgeler?",
+    "question_en": "Which neighborhood spot is symbolized by this credit ledger and tulip tea glass?",
+    "options_tr": [
+      "Hastane kantini",
+      "İskender'in taksi durağı",
+      "Mecnun'un evi",
+      "Erdal Bakkal'ın dükkânı"
+    ],
+    "options_en": [
+      "Hospital canteen",
+      "İskender's taxi stand",
+      "Mecnun's house",
+      "Erdal Bakkal's grocery shop"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Erdal Bakkal'ın dükkânı, mahallelinin çay içip sohbet ettiği ve veresiye yazdırdığı merkezdir.",
+    "explanation_en": "Erdal Bakkal's grocery shop is the hub where neighbors drink tea and run tabs.",
+    "imageAsset": "assets/images/questions/tr_005_q08.png",
+    "visualPrompt_en": "Vintage neighborhood grocery notebook and Turkish tulip glass of tea on a wooden counter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q09",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli 'Hoooop!' diye uzanan sesleniş hangi karaktere aittir?",
+    "question_en": "Which character is famous for this cheerful drawn-out 'Hoooop!' greeting?",
+    "options_tr": [
+      "İsmail Abi",
+      "Mecnun",
+      "Yavuz",
+      "Kaan"
+    ],
+    "options_en": [
+      "İsmail Abi",
+      "Mecnun",
+      "Yavuz",
+      "Kaan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İsmail Abi sahilde ya da sokakta Mecnun'u görünce kendine has 'Hoooop!' selamını verir.",
+    "explanation_en": "İsmail Abi greets Mecnun with his trademark drawn-out 'Hoooop!' call.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_005_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s studio voice-actor recreation of an upbeat seaside shout."
+  },
+  {
+    "id": "tr_005_q10",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu eski kasetçalardan yükselen arabesk melodi hangi karakterin dertlendiği sahnelerin simgesidir?",
+    "question_en": "This nostalgic arabesque melody from an old cassette player signals which character's melancholic moments?",
+    "options_tr": [
+      "Benjamin",
+      "Mecnun Çınar",
+      "Metin",
+      "Arda"
+    ],
+    "options_en": [
+      "Benjamin",
+      "Mecnun Çınar",
+      "Metin",
+      "Arda"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mecnun, Leyla'ya duyduğu hasreti sık sık arabesk şarkılar eşliğinde yaşar.",
+    "explanation_en": "Mecnun frequently expresses his longing for Leyla alongside classic arabesque tunes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_005_q10.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s original studio strings cue inspired by Turkish melancholy."
+  },
+  {
+    "id": "tr_005_q11",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mecnun ile Leyla'nın bebekken aynı hastanede doğup aileleri tarafından beşik kertmesi yapılmasının temel sebebi nedir?",
+    "question_en": "Why were baby Mecnun and Leyla promised to each other at birth in the hospital?",
+    "options_tr": [
+      "Doktorun önerisi",
+      "Ailelerin eski borcu",
+      "Yatak kalmadığı için aynı beşikte yatmaları",
+      "Aynı apartmanda oturmaları"
+    ],
+    "options_en": [
+      "The doctor's suggestion",
+      "An old family debt",
+      "They shared a crib due to a bed shortage",
+      "Living in the same building"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Hastanede boş yatak kalmayınca iki bebek aynı yatağa konulur ve aileler onları beşik kertmesi ilan eder.",
+    "explanation_en": "When the hospital ran out of cribs, the two newborns shared one and their families betrothed them.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q12",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mecnun'un ilk sezon boyunca büyük bir aşkla peşinden koştuğu ilk Leyla'nın babasının adı nedir?",
+    "question_en": "What is the name of the first Leyla's father in Season 1?",
+    "options_tr": [
+      "Sami",
+      "İskender Çınar",
+      "Nuri",
+      "Metin Yılmaz"
+    ],
+    "options_en": [
+      "Sami",
+      "İskender Çınar",
+      "Nuri",
+      "Metin Yılmaz"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Leyla'nın babası, İskender'le sık sık tartışan Metin Yılmaz'dır.",
+    "explanation_en": "Leyla's father is Metin Yılmaz, who frequently clashes with İskender.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q13",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Erdal Bakkal'ın eşinin adı nedir?",
+    "question_en": "What is the name of Erdal Bakkal's wife?",
+    "options_tr": [
+      "Nurten",
+      "Pakize",
+      "Sevim",
+      "Eylül"
+    ],
+    "options_en": [
+      "Nurten",
+      "Pakize",
+      "Sevim",
+      "Eylül"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Erdal Bakkal'ın eşi Nurten'dir; ilerleyen bölümlerde ikilinin maceraları sıkça işlenir.",
+    "explanation_en": "Erdal Bakkal is married to Nurten, a recurring figure in the neighborhood.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q14",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mecnun'un üniversitede yıllardır bitiremediği bölüm hangisidir?",
+    "question_en": "Which university major does Mecnun struggle to graduate from for years?",
+    "options_tr": [
+      "Hukuk",
+      "Açıköğretim İşletme",
+      "Tıp",
+      "Mimarlık"
+    ],
+    "options_en": [
+      "Law",
+      "Open Education Business Administration",
+      "Medicine",
+      "Architecture"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mecnun, Açıköğretim İşletme öğrencisi olarak yıllarca sınavlarla boğuşur.",
+    "explanation_en": "Mecnun remains an Open Education Business student for years.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q15",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mecnun'un annesi Pakize, evi terk ettikten sonra İskender'in en büyük yardımcısı ve arkadaşı kim olmuştur?",
+    "question_en": "Who stays closest to İskender as his loyal neighbor and friend around the neighborhood?",
+    "options_tr": [
+      "Sarp",
+      "Benjamin",
+      "Erdal Bakkal",
+      "Ömer"
+    ],
+    "options_en": [
+      "Sarp",
+      "Benjamin",
+      "Erdal Bakkal",
+      "Ömer"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İskender ile Erdal Bakkal sürekli atışsalar da en zor anlarda hep yan yanadırlar.",
+    "explanation_en": "Despite constant bickering, İskender and Erdal Bakkal always have each other's backs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q16",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yavuz'un gizlice aşık olduğu ve sık sık çiçek bıraktığı karakter kimdir?",
+    "question_en": "Which character is Yavuz secretly in love with?",
+    "options_tr": [
+      "Zeynep",
+      "Şirin",
+      "Sedef",
+      "Eylül"
+    ],
+    "options_en": [
+      "Zeynep",
+      "Şirin",
+      "Sedef",
+      "Eylül"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yavuz, çiçekçi Eylül'e derin ve saf bir aşkla bağlıdır.",
+    "explanation_en": "Yavuz holds a deep, earnest love for Eylül.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q17",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "İsmail Abi'nin mahallede kurduğu ve herkesin dahil olduğu müzik grubunun adı nedir?",
+    "question_en": "What is the name of the neighborhood band formed by the characters?",
+    "options_tr": [
+      "Leyla The Band",
+      "Kireçburnu Beşlisi",
+      "Mecnun ve Dostları",
+      "Çöl Rüzgarı"
+    ],
+    "options_en": [
+      "Leyla The Band",
+      "Kireçburnu Five",
+      "Mecnun and Friends",
+      "Desert Wind"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizinin oyuncuları 'Leyla The Band' adıyla gerçek konserler de vermiştir.",
+    "explanation_en": "The cast formed 'Leyla The Band' and even performed live concerts.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q18",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sarı damalı eski ticari taksi hangi karakterin geçim kaynağıdır?",
+    "question_en": "Which character makes his living driving this vintage yellow checkered taxi?",
+    "options_tr": [
+      "Metin Yılmaz",
+      "İskender Çınar",
+      "İsmail Abi",
+      "Kaan"
+    ],
+    "options_en": [
+      "Metin Yılmaz",
+      "İskender Çınar",
+      "İsmail Abi",
+      "Kaan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İskender'in sarı taksisi, mahalle maceralarında ekibin ana ulaşım aracıdır.",
+    "explanation_en": "İskender's yellow taxi is the crew's main ride throughout their neighborhood adventures.",
+    "imageAsset": "assets/images/questions/tr_005_q18.png",
+    "visualPrompt_en": "Classic yellow Turkish checkered taxi parked by a calm seaside road, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q19",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki beyaz uzun sakal ve beyaz asa hangi karakteri temsil eder?",
+    "question_en": "Which character is represented by this long white beard and wooden staff?",
+    "options_tr": [
+      "İskender",
+      "Kamil",
+      "Aksakallı Dede",
+      "Erdal Bakkal"
+    ],
+    "options_en": [
+      "İskender",
+      "Kamil",
+      "Aksakallı Dede",
+      "Erdal Bakkal"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Aksakallı Dede, beyaz sakalı ve asasıyla Mecnun'un karşısına beklenmedik anlarda çıkar.",
+    "explanation_en": "Aksakallı Dede appears unexpectedly to Mecnun with his white beard and wooden staff.",
+    "imageAsset": "assets/images/questions/tr_005_q19.png",
+    "visualPrompt_en": "Stylized long white sage beard and polished wooden walking staff floating on light backdrop, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q20",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki beyaz kâğıt gemi hangi karakterin umut ve bekleyiş sembolüdür?",
+    "question_en": "Which character's hope and longing is symbolized by this white paper boat?",
+    "options_tr": [
+      "Arda",
+      "Yavuz",
+      "Erdal Bakkal",
+      "İsmail Abi"
+    ],
+    "options_en": [
+      "Arda",
+      "Yavuz",
+      "Erdal Bakkal",
+      "İsmail Abi"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Gemi motifi, İsmail Abi'nin 'O gemi bir gün gelecek' inancının simgesidir.",
+    "explanation_en": "The ship motif embodies İsmail Abi's iconic belief that 'That ship will come one day.'",
+    "imageAsset": "assets/images/questions/tr_005_q20.png",
+    "visualPrompt_en": "Crisp white folded paper boat resting on calm blue water ripples, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q21",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu derin vapur düdüğü sesi, hangi karakterin sahile koşmasına yol açar?",
+    "question_en": "This deep ferry horn sound makes which character rush to the shoreline?",
+    "options_tr": [
+      "İsmail Abi",
+      "Erdal Bakkal",
+      "Metin",
+      "Yavuz"
+    ],
+    "options_en": [
+      "İsmail Abi",
+      "Erdal Bakkal",
+      "Metin",
+      "Yavuz"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İsmail Abi her gemi düdüğünde beklediği geminin geldiğini umut ederek sahile koşar.",
+    "explanation_en": "Whenever a ship horn blows, İsmail Abi runs to the shore hoping his ship has arrived.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_005_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s deep harbor ship horn sound effect."
+  },
+  {
+    "id": "tr_005_q22",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu kapı zili ve ardından gelen 'Çay var mı?' vurgusu hangi mekânda sıkça duyulur?",
+    "question_en": "This shop-bell chime followed by a call for tea is heard constantly in which place?",
+    "options_tr": [
+      "Üniversite amfisi",
+      "Erdal Bakkal",
+      "Belediye binası",
+      "Vapur iskelesi"
+    ],
+    "options_en": [
+      "University lecture hall",
+      "Erdal Bakkal's shop",
+      "City hall",
+      "Ferry pier"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mahalleli Erdal Bakkal'a girer girmez çay ister, Erdal da her seferinde sitem eder.",
+    "explanation_en": "Neighbors immediately ask for tea upon entering Erdal's grocery shop.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_005_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s small shop door bell chime and clinking tea spoon SFX."
+  },
+  {
+    "id": "tr_005_q23",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Mecnun'un ilk sezonda rakiplerinden biri olan ve Leyla ile nişanlanmaya çalışan varlıklı karakter kimdir?",
+    "question_en": "Who is the wealthy rival in Season 1 who tries to get engaged to Leyla?",
+    "options_tr": [
+      "Sarp",
+      "Benjamin",
+      "Arda",
+      "Kaan"
+    ],
+    "options_en": [
+      "Sarp",
+      "Benjamin",
+      "Arda",
+      "Kaan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Arda, ilk sezonda Mecnun'un Leyla'ya kavuşmasının önündeki en büyük engellerden biridir.",
+    "explanation_en": "Arda is Mecnun's primary romantic rival for Leyla in the first season.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q24",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "İsmail Abi'nin sürekli iş değiştirirken yaptığı işlerden biri olarak dizide sıkça anılan meslek hangisidir?",
+    "question_en": "Which odd job is İsmail Abi famously shown doing among his many temporary jobs?",
+    "options_tr": [
+      "Cerrahlık",
+      "Pilotluk",
+      "Hakimlik",
+      "Tüpçülük ve garsonluk"
+    ],
+    "options_en": [
+      "Surgeon",
+      "Airline pilot",
+      "Judge",
+      "Gas cylinder delivery & waiter"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İsmail Abi hemen her bölümde farklı bir geçici işte (garson, tüpçü, güvenlik vb.) çalışır.",
+    "explanation_en": "İsmail Abi rotates through quirky temporary jobs almost every episode.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q25",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Aksakallı Dede'nin karanlık ikizi ve baş düşmanı olarak diziye dahil olan karakterin adı nedir?",
+    "question_en": "What is the name of Aksakallı Dede's dark counterpart and nemesis?",
+    "options_tr": [
+      "Karabasan",
+      "Kızıl Sakal",
+      "Gölge Adam",
+      "Karanlık Bilge"
+    ],
+    "options_en": [
+      "Karabasan",
+      "Red Beard",
+      "Shadow Man",
+      "Dark Sage"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Karabasan, Aksakallı Dede'nin tam zıttı olarak Mecnun'u yanlış yollara sürüklemeye çalışır.",
+    "explanation_en": "Karabasan serves as Aksakallı Dede's mischievous dark counterpart.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q26",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Erdal Bakkal'ın dükkânda beslediği ve üzerine titrediği ünlü evcil hayvanının adı nedir?",
+    "question_en": "What is the name of the famous pet Erdal Bakkal dotes on in his shop?",
+    "options_tr": [
+      "Boncuk",
+      "Şakir",
+      "Paşa",
+      "Duman"
+    ],
+    "options_en": [
+      "Boncuk",
+      "Şakir",
+      "Paşa",
+      "Duman"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Erdal Bakkal'ın siyah kedisi ya da kuşu değil, mahallede efsaneleşen kedisinin adı Şakir'dir.",
+    "explanation_en": "Erdal Bakkal's beloved shop cat is famously named Şakir.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q27",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Mecnun'un evinin hemen önündeki ünlü çeşme ve park sahneleri hangi sahil hattında çekilmiştir?",
+    "question_en": "Along which Istanbul coastline were the famous neighborhood park and shore scenes filmed?",
+    "options_tr": [
+      "Bakırköy - Yeşilköy",
+      "Kadıköy - Bostancı",
+      "Sarıyer - Kireçburnu",
+      "Üsküdar - Çengelköy"
+    ],
+    "options_en": [
+      "Bakırköy - Yeşilköy",
+      "Kadıköy - Bostancı",
+      "Sarıyer - Kireçburnu",
+      "Üsküdar - Çengelköy"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dizinin ikonik sahil bankı ve sokakları Sarıyer Kireçburnu'nda yer alır.",
+    "explanation_en": "The show's iconic seaside bench and streets are located in Sarıyer's Kireçburnu.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q28",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Yavuz'un hırsızlık yaparken taktığı ve kendini gizlediğini sandığı komik aksesuar hangisidir?",
+    "question_en": "Which humorous accessory does Yavuz wear during his burglaries?",
+    "options_tr": [
+      "Pelerin",
+      "Kovboy şapkası",
+      "Güneş gözlüğü",
+      "Siyah kar maskesi"
+    ],
+    "options_en": [
+      "Cape",
+      "Cowboy hat",
+      "Sunglasses",
+      "Black ski mask"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yavuz eve girerken siyah kar maskesi takar ama sesi ve tavırlarından herkes onu hemen tanır.",
+    "explanation_en": "Yavuz wears a black ski mask, though everyone still instantly recognizes him.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q29",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki bu ahşap sahil bankı dizide hangi ikilinin dertleşme noktasıdır?",
+    "question_en": "This wooden seaside bench is the famous heart-to-heart spot for which pair?",
+    "options_tr": [
+      "Mecnun ve İsmail Abi",
+      "Metin ve Arda",
+      "Erdal ve Nurten",
+      "Yavuz ve Kaan"
+    ],
+    "options_en": [
+      "Mecnun and İsmail Abi",
+      "Metin and Arda",
+      "Erdal and Nurten",
+      "Yavuz and Kaan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Mecnun ile İsmail Abi, Kireçburnu sahilindeki bankta oturup hayat ve aşk üzerine dertleşir.",
+    "explanation_en": "Mecnun and İsmail Abi sit on the Kireçburnu bench talking about life and love.",
+    "imageAsset": "assets/images/questions/tr_005_q29.png",
+    "visualPrompt_en": "Weathered wooden seaside park bench facing calm blue strait at dusk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q30",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki siyah el feneri ve maske ikilisi hangi karakterin gece 'mesaisini' anlatır?",
+    "question_en": "This black flashlight and mask pair represents which character's night shift?",
+    "options_tr": [
+      "İskender",
+      "Yavuz",
+      "Kamil",
+      "Benjamin"
+    ],
+    "options_en": [
+      "İskender",
+      "Yavuz",
+      "Kamil",
+      "Benjamin"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Yavuz gece işlerine el feneri ve siyah maskesiyle gider.",
+    "explanation_en": "Yavuz heads out on his nightly 'performances' with a flashlight and black mask.",
+    "imageAsset": "assets/images/questions/tr_005_q30.png",
+    "visualPrompt_en": "Black knitted ski mask next to a compact metal flashlight on neutral surface, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q31",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Ben de özledim' temalı hüzünlü akustik gitar tınısı dizinin hangi duygusal anlarında duyulur?",
+    "question_en": "This melancholic acoustic guitar motif accompanies which emotional moments in the series?",
+    "options_tr": [
+      "Taksi yarışlarında",
+      "Erdal'ın zam yaptığı anlarda",
+      "Mecnun'un Leyla'yı kaybettiği sahnelerde",
+      "Mahalle düğünlerinde"
+    ],
+    "options_en": [
+      "During taxi races",
+      "When Erdal raises prices",
+      "When Mecnun loses or misses Leyla",
+      "At neighborhood weddings"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Akustik gitar ezgisi, dizinin komediden aniden derin hüzne geçtiği sahnelerin imzasıdır.",
+    "explanation_en": "The acoustic guitar cue underscores the show's sudden shifts from comedy to heartbreak.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_005_q31.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s melancholic solo acoustic guitar arpeggio."
+  },
+  {
+    "id": "tr_005_q32",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu sertçe çalınan eski taksi kornası hangi karakterin sinirlenip kapı önünde bağırdığını haber verir?",
+    "question_en": "This impatient vintage taxi horn announces which character shouting outside the house?",
+    "options_tr": [
+      "Benjamin",
+      "Aksakallı Dede",
+      "Kaan",
+      "İskender Çınar"
+    ],
+    "options_en": [
+      "Benjamin",
+      "Aksakallı Dede",
+      "Kaan",
+      "İskender Çınar"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İskender, Mecnun'a ya da Erdal'a kızdığında taksinin kornasına uzun uzun basar.",
+    "explanation_en": "İskender lays on his taxi horn whenever he loses his patience with Mecnun or Erdal.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_005_q32.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s vintage car double-honk sound effect."
+  },
+  {
+    "id": "tr_005_q33",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin senaristi kimdir?",
+    "question_en": "Who is the screenwriter of the series?",
+    "options_tr": [
+      "Burak Aksak",
+      "Gülse Birsel",
+      "Ali Atay",
+      "Onur Ünlü"
+    ],
+    "options_en": [
+      "Burak Aksak",
+      "Gülse Birsel",
+      "Ali Atay",
+      "Onur Ünlü"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Leyla ile Mecnun'un absürt ve dokunaklı senaryosu Burak Aksak tarafından kaleme alınmıştır.",
+    "explanation_en": "The show's surreal and heartfelt script was written by Burak Aksak.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q34",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin genel yönetmeni kimdir?",
+    "question_en": "Who is the primary director of the series?",
+    "options_tr": [
+      "Nuri Bilge Ceylan",
+      "Onur Ünlü",
+      "Zeki Demirkubuz",
+      "Emin Alper"
+    ],
+    "options_en": [
+      "Nuri Bilge Ceylan",
+      "Onur Ünlü",
+      "Zeki Demirkubuz",
+      "Emin Alper"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dizinin özgün görsel dilini ve mizah temposunu yönetmen Onur Ünlü kurmuştur.",
+    "explanation_en": "Director Onur Ünlü shaped the series' distinctive visual style and absurd pacing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q35",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Erdal Bakkal'ın dükkânında çalışan ve sürekli sessizliğiyle dikkat çeken çırağının adı nedir?",
+    "question_en": "What is the name of Erdal Bakkal's quiet apprentice who works at the grocery?",
+    "options_tr": [
+      "Sarp",
+      "Arda",
+      "Kamil",
+      "Ömer"
+    ],
+    "options_en": [
+      "Sarp",
+      "Arda",
+      "Kamil",
+      "Ömer"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Çırak Kamil, Erdal Bakkal'ın yanında çalışan ve az konuşmasıyla bilinen karakterdir.",
+    "explanation_en": "Apprentice Kamil works alongside Erdal Bakkal and is known for barely speaking.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q36",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Dizinin 104. bölümde planlanan ancak TRT döneminde yayınlanamayıp yıllar sonra ortaya çıkan final teorisi ne üzerine kuruludur?",
+    "question_en": "What is the famous original ending theory revealed by writer Burak Aksak?",
+    "options_tr": [
+      "Yavuz'un polis olması",
+      "İsmail Abi'nin gemiyle dünyayı gezmesi",
+      "Erdal Bakkal'ın belediye başkanı olması",
+      "Tüm olayların felçli Mecnun'un zihninde geçmesi"
+    ],
+    "options_en": [
+      "Yavuz becoming a police officer",
+      "İsmail Abi sailing around the world",
+      "Erdal Bakkal becoming mayor",
+      "Everything happened inside paralyzed Mecnun's mind"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Burak Aksak, orijinal final fikrinde tüm karakterlerin Mecnun'un hayal dünyasından doğduğunu açıklamıştır.",
+    "explanation_en": "Writer Burak Aksak revealed the original finale concept where the whole world existed in Mecnun's mind.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q37",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Mecnun'un 2. sezonda kalbini çalan ve müzikle uğraşan yeni karakterin adı nedir?",
+    "question_en": "What is the name of the Season 2 character who captures Mecnun's heart?",
+    "options_tr": [
+      "Sedef",
+      "Nurten",
+      "Pakize",
+      "Meltem"
+    ],
+    "options_en": [
+      "Sedef",
+      "Nurten",
+      "Pakize",
+      "Meltem"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "İlk Leyla'nın ardından Mecnun'un hayatına Sedef ve Şirin dâhil olur.",
+    "explanation_en": "After the first Leyla, Sedef and Şirin enter Mecnun's life in Season 2.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q38",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki çatlamış eski gözlük ve kalın ciltli kitap hangi karakterin 'entellektüel' pozlarını simgeler?",
+    "question_en": "This vintage glasses and thick hardcover book symbolize which character's self-proclaimed intellectual persona?",
+    "options_tr": [
+      "Erdal Bakkal",
+      "Dosto (Kaan'ın çevresindeki mahalleli)",
+      "İsmail Abi",
+      "İskender"
+    ],
+    "options_en": [
+      "Erdal Bakkal",
+      "Erdal Bakkal's rival intellectual (Dosto)",
+      "İsmail Abi",
+      "İskender"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mahallede edebiyat ve felsefe göndermeleri yapan karakterler dizinin absürt mizahını besler.",
+    "explanation_en": "Literary and philosophical nods are a recurring source of absurd humor in the neighborhood.",
+    "imageAsset": "assets/images/questions/tr_005_q38.png",
+    "visualPrompt_en": "Thick vintage hardcover novel with round spectacles resting on top, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "tr_005_q39",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'O gemi bir gün gelecek' tonlamasındaki dingin deniz dalgası ve martı sesi hangi sahneyi çağrıştırır?",
+    "question_en": "This calm sea wave and seagull ambiance evokes which iconic recurring scene?",
+    "options_tr": [
+      "Erdal'ın sayım yapması",
+      "İskender'in taksi yıkaması",
+      "İsmail Abi'nin sahilde beklemesi",
+      "Mecnun'un sınav salonu"
+    ],
+    "options_en": [
+      "Erdal doing inventory",
+      "İskender washing his taxi",
+      "İsmail Abi waiting by the shore",
+      "Mecnun's exam hall"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Martı ve dalga sesleri, İsmail Abi'nin Kireçburnu sahilindeki sessiz umudunun arka planıdır.",
+    "explanation_en": "Seagulls and gentle waves form the sonic backdrop of İsmail Abi's quiet vigil by the shore.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_005_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s gentle Bosphorus shore waves and distant seagulls SFX."
+  },
+  {
+    "id": "tr_005_q40",
+    "showId": "tr_005",
+    "scope": "single_show",
+    "collections": [
+      "turkish_tv_series"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Çay Erdal Bakkal'da içilir' tarzı neşeli nefesli çalgı jingle'ı hangi mizahi anlara eşlik eder?",
+    "question_en": "This playful brass jingle accompanies which comedic moments in the series?",
+    "options_tr": [
+      "Gece soygunlarına",
+      "Aksakallı Dede'nin vedasına",
+      "Hastane acil sahnelerine",
+      "Erdal Bakkal'ın kendi reklamını yaptığı sahnelere"
+    ],
+    "options_en": [
+      "Midnight burglaries",
+      "Aksakallı Dede's farewell",
+      "Hospital emergency scenes",
+      "Erdal Bakkal's self-promotion schemes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Erdal Bakkal, dükkânını tanıtmak için sık sık abartılı sloganlar ve jingle'lar uydurur.",
+    "explanation_en": "Erdal Bakkal frequently invents over-the-top slogans and jingles to promote his tiny shop.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/tr_005_q40.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s jaunty comedy brass fanfare recorded in studio."
+  }
+]

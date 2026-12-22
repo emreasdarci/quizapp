@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soru kontrolü</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f1e6;color:#18342f;margin:0;font:16px/1.5 system-ui}
+main,nav{max-width:980px;margin:auto;padding:16px}header{background:#163933;color:#fff5da;position:sticky;top:0}
+nav,section,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+input,select,button,textarea{font:inherit;color:#163933;background:#fffaf0;padding:9px;border:1px solid #cfcbc1;border-radius:6px;max-width:100%}
+button{cursor:pointer;background:#ffbe8d;border:0}input,textarea{flex:1;min-width:160px}
+article{padding:22px 0;border-bottom:2px solid #c8bca9}section{align-items:baseline;gap:22px}
+section div{flex:1;min-width:min(100%,330px)}b{color:#006449}li{padding:4px}li b{background:#c6e7ce;padding:3px 6px}
+h2,h3,p{margin:8px 0}small{color:#49625c}footer{margin-top:12px}#count{font-variant-numeric:tabular-nums}
+</style>
+<header><nav><strong>Soru kontrolü</strong><input id="term" placeholder="Yapım, kelime veya kimlik" aria-label="Ara">
+<select id="kind" aria-label="Tür"><option value="">Tüm türler</option><option>Sahne</option><option>Viral / ikonik</option><option>Künye</option><option>Önceki tur</option></select>
+<select id="state" aria-label="Durum"><option value="">Hepsi</option><option>Bekliyor</option><option>Onay</option><option>Düzelt</option></select>
+<button id="save">Notları indir</button><span id="count"></span></nav></header>
+<main><p id="hint">Doğru cevaplar yeşil. Notlar bu tarayıcıda saklanır. Paylaşmak veya yedeklemek için notları indir.</p>
+<div id="list"></div><footer><button id="prev">← Geri</button><span id="page"></span><button id="next">İleri →</button></footer></main>
+<script>
+const bank=__BANK__;
+const $=id=>document.getElementById(id);
+const key="sahne-review-1";
+let notes={},offset=0;
+try{notes=JSON.parse(localStorage.getItem(key)||"{}")}catch{}
+function node(parent,tag,txt){
+ const el=document.createElement(tag);
+ if(txt!=null) el.textContent=txt;
+ parent.append(el);
+ return el;
+}
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i")}
+const index=bank.map(q=>norm(JSON.stringify(q)));
+function draw(){
+ const term=norm($("term").value.trim());
+ const state=$("state").value,kind=$("kind").value;
+ const filtered=bank.filter((q,i)=>(!term||index[i].includes(term))&&(!kind||kind===q.kind)&&(!state||state===(notes[q.id]?.state||"Bekliyor")));
+ if(offset>=filtered.length)offset=0;
+ $("list").replaceChildren();
+ $("count").textContent=filtered.length+" soru";
+ $("page").textContent=filtered.length?(offset+1)+"–"+Math.min(offset+15,filtered.length):"Sonuç yok";
+ $("prev").disabled=offset===0;
+ $("next").disabled=offset+15>=filtered.length;
+ for(const q of filtered.slice(offset,offset+15)){
+  const card=node($("list"),"article");
+  node(card,"small",q.kind+" · "+q.id+" · Zorluk "+q.difficulty);
+  node(card,"h2",q.title.tr);
+  const section=node(card,"section");
+  for(const lang of ["tr","en"]){
+   const col=node(section,"div");
+   node(col,"h3",q["question_"+lang]);
+   const ol=node(col,"ol");ol.type="A";
+   q["options_"+lang].forEach((option,i)=>node(node(ol,"li"),i===q.correctIndex?"b":"span",option));
+   node(col,"p",q["explanation_"+lang]);
+  }
+  const foot=node(card,"footer");
+  const status=node(foot,"select");
+  for(const val of ["Bekliyor","Onay","Düzelt"])status.add(new Option(val,val));
+  status.value=notes[q.id]?.state||"Bekliyor";
+  const note=node(foot,"textarea");
+  note.rows=1;note.placeholder="Düzeltme notu";note.value=notes[q.id]?.note||"";
+  status.onchange=note.oninput=()=>{
+   notes[q.id]={state:status.value,note:note.value};
+   try{localStorage.setItem(key,JSON.stringify(notes))}catch{$("hint").textContent="Tarayıcı yerel kaydı engelledi. Sayfayı kapatmadan notları indir."}
+  };
+ }
+}
+for(const id of ["term","kind","state"])$(id).oninput=()=>{offset=0;draw()};
+for(const id of ["prev","next"])$(id).onclick=()=>{offset+=id==="prev"?-15:15;draw();window.scrollTo(0,0)};
+$("save").onclick=()=>{
+ const out=bank.filter(q=>notes[q.id]).map(q=>({id:q.id,title:q.title.tr,question:q.question_tr,answer:q.options_tr[q.correctIndex],state:notes[q.id].state,note:notes[q.id].note}));
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:"application/json"}));
+ a.download="soru-notlari.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+draw();
+</script></html>

@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_037_q01",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Departed (Köstebek, 2006) filminin yönetmeni kimdir?",
+    "question_en": "Who directed The Departed (2006)?",
+    "options_tr": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma",
+      "Michael Mann"
+    ],
+    "options_en": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma",
+      "Michael Mann"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "The Departed, Martin Scorsese tarafından yönetilmiş ve kendisine ilk ve tek En İyi Yönetmen Oscar'ını kazandırmıştır.",
+    "explanation_en": "The Departed was directed by Martin Scorsese, earning him his only personal Oscar win.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q02",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Departed, 2002 yapımı hangi Hong Kong filminin yeniden çevrimidir?",
+    "question_en": "The Departed is a remake of which 2002 Hong Kong film?",
+    "options_tr": [
+      "Hard Boiled",
+      "Infernal Affairs",
+      "Chungking Express",
+      "A Better Tomorrow"
+    ],
+    "options_en": [
+      "Hard Boiled",
+      "Infernal Affairs",
+      "Chungking Express",
+      "A Better Tomorrow"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, Alan Mak ve Felix Chong'un yazdığı 2002 yapımı 'Infernal Affairs' filminin yeniden çevrimidir.",
+    "explanation_en": "It is a remake of the 2002 Hong Kong film 'Infernal Affairs.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q03",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Filmde İrlanda mafyasına sızan gizli polis Billy Costigan'ı kim canlandırmaktadır?",
+    "question_en": "Who plays undercover state trooper Billy Costigan?",
+    "options_tr": [
+      "Matt Damon",
+      "Mark Wahlberg",
+      "Leonardo DiCaprio",
+      "Alec Baldwin"
+    ],
+    "options_en": [
+      "Matt Damon",
+      "Mark Wahlberg",
+      "Leonardo DiCaprio",
+      "Alec Baldwin"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Billy Costigan rolünü Leonardo DiCaprio canlandırmıştır.",
+    "explanation_en": "Leonardo DiCaprio plays Trooper Billy Costigan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q04",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Polis teşkilatı içindeki mafya köstebeği Colin Sullivan'ı kim oynamaktadır?",
+    "question_en": "Who plays Colin Sullivan, the mob's mole inside the Massachusetts State Police?",
+    "options_tr": [
+      "Leonardo DiCaprio",
+      "James Badge Dale",
+      "Mark Wahlberg",
+      "Matt Damon"
+    ],
+    "options_en": [
+      "Leonardo DiCaprio",
+      "James Badge Dale",
+      "Mark Wahlberg",
+      "Matt Damon"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Colin Sullivan rolünü Matt Damon canlandırmıştır.",
+    "explanation_en": "Matt Damon plays Staff Sergeant Colin Sullivan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q05",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Boston'daki acımasız İrlanda mafyası lideri Frank Costello'yu kim canlandırmaktadır?",
+    "question_en": "Who portrays Irish mob boss Frank Costello?",
+    "options_tr": [
+      "Jack Nicholson",
+      "Robert De Niro",
+      "Al Pacino",
+      "Ray Winstone"
+    ],
+    "options_en": [
+      "Jack Nicholson",
+      "Robert De Niro",
+      "Al Pacino",
+      "Ray Winstone"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Frank Costello'yu Jack Nicholson canlandırmıştır.",
+    "explanation_en": "Jack Nicholson plays Francis 'Frank' Costello.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q06",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "The Departed ağırlıklı olarak hangi ABD şehrinde geçmektedir?",
+    "question_en": "In which U.S. city is The Departed primarily set?",
+    "options_tr": [
+      "New York",
+      "Boston (South Boston)",
+      "Chicago",
+      "Philadelphia"
+    ],
+    "options_en": [
+      "New York",
+      "Boston (South Boston)",
+      "Chicago",
+      "Philadelphia"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, ağırlıklı olarak Güney Boston'da (South Boston) geçmektedir.",
+    "explanation_en": "The film is set primarily in South Boston.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q07",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "79. Akademi Ödülleri'nde The Departed kaç Oscar kazanmıştır?",
+    "question_en": "How many Academy Awards did The Departed win at the 79th Oscars?",
+    "options_tr": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "options_en": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film; En İyi Film, En İyi Yönetmen, En İyi Uyarlama Senaryo ve En İyi Kurgu olmak üzere 4 Oscar kazanmıştır.",
+    "explanation_en": "The Departed won four Oscars: Best Picture, Best Director, Best Adapted Screenplay, and Best Film Editing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q08",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Sert mizaçlı Başçavuş Sean Dignam'ı kim oynamıştır?",
+    "question_en": "Who played Staff Sergeant Sean Dignam?",
+    "options_tr": [
+      "Alec Baldwin",
+      "Ray Winstone",
+      "Martin Sheen",
+      "Mark Wahlberg"
+    ],
+    "options_en": [
+      "Alec Baldwin",
+      "Ray Winstone",
+      "Martin Sheen",
+      "Mark Wahlberg"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Sean Dignam rolünü Mark Wahlberg canlandırmıştır.",
+    "explanation_en": "Mark Wahlberg played Staff Sergeant Sean Dignam.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q09",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Billy Costigan'ın gizli görevinden haberdar olan Yüzbaşı Oliver Queenan'ı kim canlandırmaktadır?",
+    "question_en": "Who plays Captain Oliver 'Charlie' Queenan?",
+    "options_tr": [
+      "Martin Sheen",
+      "Alec Baldwin",
+      "Jack Nicholson",
+      "Kevin Corrigan"
+    ],
+    "options_en": [
+      "Martin Sheen",
+      "Alec Baldwin",
+      "Jack Nicholson",
+      "Kevin Corrigan"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yüzbaşı Queenan'ı Martin Sheen oynamıştır.",
+    "explanation_en": "Martin Sheen plays Captain Oliver 'Charlie' Queenan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q10",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Hem Sullivan'ın nişanlısı hem de Costigan'ın terapisti olan polis psikiyatristi Dr. Madolyn Madden'ı kim canlandırmaktadır?",
+    "question_en": "Who portrays police psychiatrist Dr. Madolyn Madden?",
+    "options_tr": [
+      "Kate Winslet",
+      "Vera Farmiga",
+      "Rachel Weisz",
+      "Amy Adams"
+    ],
+    "options_en": [
+      "Kate Winslet",
+      "Vera Farmiga",
+      "Rachel Weisz",
+      "Amy Adams"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Dr. Madolyn Madden karakterini Vera Farmiga canlandırmıştır.",
+    "explanation_en": "Vera Farmiga plays Dr. Madolyn Madden.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q11",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Departed'ın uyarlama senaryosuyla Oscar kazanan senaristi kimdir?",
+    "question_en": "Who won the Oscar for Best Adapted Screenplay for The Departed?",
+    "options_tr": [
+      "Aaron Sorkin",
+      "Steven Zaillian",
+      "William Monahan",
+      "Eric Roth"
+    ],
+    "options_en": [
+      "Aaron Sorkin",
+      "Steven Zaillian",
+      "William Monahan",
+      "Eric Roth"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Senaryo William Monahan tarafından yazılmıştır.",
+    "explanation_en": "The screenplay was written by William Monahan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q12",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Departed'ın kurgusunu yapıp Oscar kazanan ve Scorsese'nin daimi kurgucusu olan isim kimdir?",
+    "question_en": "Who edited The Departed and won the Academy Award for Best Film Editing?",
+    "options_tr": [
+      "Sally Menke",
+      "Lee Smith",
+      "Anne V. Coates",
+      "Thelma Schoonmaker"
+    ],
+    "options_en": [
+      "Sally Menke",
+      "Lee Smith",
+      "Anne V. Coates",
+      "Thelma Schoonmaker"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Thelma Schoonmaker, The Departed ile En İyi Kurgu Oscar'ını kazanmıştır.",
+    "explanation_en": "Thelma Schoonmaker won Best Film Editing for The Departed.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q13",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Frank Costello karakteri gerçek hayatta hangi Bostonlı İrlanda-Amerikan suç patronundan esinlenilmiştir?",
+    "question_en": "Which real-life Irish-American crime boss was Frank Costello loosely based on?",
+    "options_tr": [
+      "Whitey Bulger",
+      "Al Capone",
+      "John Gotti",
+      "Meyer Lansky"
+    ],
+    "options_en": [
+      "Whitey Bulger",
+      "Al Capone",
+      "John Gotti",
+      "Meyer Lansky"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Frank Costello karakteri, FBI muhbiri olan gerçek Bostonlı mafya lideri Whitey Bulger'dan esinlenilmiştir.",
+    "explanation_en": "Costello was loosely based on Irish-American crime boss Whitey Bulger.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q14",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonunda asansör sahnesinde Billy Costigan'ı vurup öldüren ikinci köstebek kimdir?",
+    "question_en": "Who shoots and kills Billy Costigan in the shocking elevator scene?",
+    "options_tr": [
+      "Colin Sullivan",
+      "Polis Memuru Barrigan (Trooper Barrigan)",
+      "Polis Memuru Brown",
+      "Sean Dignam"
+    ],
+    "options_en": [
+      "Colin Sullivan",
+      "Trooper Barrigan",
+      "Trooper Brown",
+      "Sean Dignam"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Asansör kapısı açıldığında Polis Memuru Barrigan (James Badge Dale) Costigan'ı vurur ve kendisinin de Costello'nun adamı olduğunu açıklar.",
+    "explanation_en": "Costigan is shot and killed in the elevator by Trooper Barrigan, who reveals he is another of Costello's spies.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q15",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin en son sahnesinde evine dönen Colin Sullivan'ı kim başından vurarak öldürür?",
+    "question_en": "Who kills Colin Sullivan in his apartment in the final scene?",
+    "options_tr": [
+      "Madolyn Madden",
+      "Ajan Lazio",
+      "Sean Dignam",
+      "Yüzbaşı Ellerby"
+    ],
+    "options_en": [
+      "Madolyn Madden",
+      "Agent Lazio",
+      "Sean Dignam",
+      "Captain Ellerby"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Sullivan evine döndüğünde onu bekleyen Sean Dignam tarafından başından vurularak öldürülür.",
+    "explanation_en": "Sullivan arrives home to find Dignam, who shoots him in the head and departs.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q16",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin son karesinde balkon korkuluğunun üzerinde ne görülür?",
+    "question_en": "What appears on the balcony railing in the final shot of The Departed?",
+    "options_tr": [
+      "Bir karga",
+      "Bir kedi",
+      "Bir güvercin",
+      "Bir fare (rat)"
+    ],
+    "options_en": [
+      "A crow",
+      "A cat",
+      "A pigeon",
+      "A rat"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Son karede balkon korkuluğunda yürüyen bir fare görülür (köstebek / ihanet sembolü).",
+    "explanation_en": "A rat is seen scurrying along the balcony railing in the final shot.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q17",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Martin Scorsese film boyunca ölümden hemen önce karakterlerin yakınında görsel bir işaret olarak hangi harfi/motifi kullanır?",
+    "question_en": "Which visual motif does Scorsese repeatedly use throughout The Departed to foreshadow death?",
+    "options_tr": [
+      "'X' işareti",
+      "Bir daire",
+      "Kırmızı gül",
+      "Kırık ayna"
+    ],
+    "options_en": [
+      "An 'X' motif",
+      "A circle",
+      "A red rose",
+      "A broken mirror"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Scorsese, 1932 yapımı Scarface filmine saygı duruşu olarak ölecek karakterlerin sahnelerinde 'X' motifi kullanır.",
+    "explanation_en": "Scorsese uses an 'X' motif to foreshadow death, paying homage to Howard Hawks's 1932 Scarface.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q18",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Frank Costello'nun telefon zil sesi olarak da kullandığı, sevdiği opera hangisidir?",
+    "question_en": "Which Donizetti opera does Frank Costello listen to and use as his phone ringtone?",
+    "options_tr": [
+      "La Traviata",
+      "Lucia di Lammermoor",
+      "Carmen",
+      "Tosca"
+    ],
+    "options_en": [
+      "La Traviata",
+      "Lucia di Lammermoor",
+      "Carmen",
+      "Tosca"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Costello, Gaetano Donizetti'nin 'Lucia di Lammermoor' operasından 2. perde sekstetini dinler ve zil sesi olarak kullanır.",
+    "explanation_en": "Costello listens to Donizetti's 'Lucia di Lammermoor' and uses its theme as his phone ringtone.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q19",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Costello'nun sağ kolu Arnold 'Frenchie' French'i kim canlandırmıştır?",
+    "question_en": "Who played Costello's right-hand man Arnold 'Frenchie' French?",
+    "options_tr": [
+      "Harvey Keitel",
+      "Tim Roth",
+      "Ray Winstone",
+      "Brendan Gleeson"
+    ],
+    "options_en": [
+      "Harvey Keitel",
+      "Tim Roth",
+      "Ray Winstone",
+      "Brendan Gleeson"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Arnold 'Frenchie' French karakterini Ray Winstone canlandırmıştır.",
+    "explanation_en": "Ray Winstone played Arnold 'Frenchie' French.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q20",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Yüzbaşı George Ellerby rolünü kim canlandırmıştır?",
+    "question_en": "Who portrayed Captain George Ellerby?",
+    "options_tr": [
+      "Bill Paxton",
+      "Martin Sheen",
+      "Kevin Bacon",
+      "Alec Baldwin"
+    ],
+    "options_en": [
+      "Bill Paxton",
+      "Martin Sheen",
+      "Kevin Bacon",
+      "Alec Baldwin"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Yüzbaşı George Ellerby'yi Alec Baldwin oynamıştır.",
+    "explanation_en": "Alec Baldwin played Captain George Ellerby.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q21",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Billy Costigan ve Yüzbaşı Queenan, Costello'nun aslında hangi kurum için korunan bir muhbir olduğunu öğrenirler?",
+    "question_en": "Which agency do Costigan and Queenan learn is protecting Frank Costello as an informant?",
+    "options_tr": [
+      "FBI",
+      "CIA",
+      "DEA",
+      "NSA"
+    ],
+    "options_en": [
+      "FBI",
+      "CIA",
+      "DEA",
+      "NSA"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Costigan ve Queenan, Frank Costello'nun FBI tarafından korunan bir muhbir olduğunu keşfederler.",
+    "explanation_en": "Costigan and Queenan learn that Costello is a protected FBI informant.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q22",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Costello'nun çetesi Yüzbaşı Queenan'ı nasıl öldürür?",
+    "question_en": "How does Costello's gang kill Captain Queenan?",
+    "options_tr": [
+      "Arabasına bomba koyarak",
+      "Bir binanın penceresinden/çatısından aşağı atarak",
+      "Zehirleyerek",
+      "Köprüde vurarak"
+    ],
+    "options_en": [
+      "Car bomb",
+      "Throwing him from a building to his death",
+      "Poisoning him",
+      "Shooting him on a bridge"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Costello'nun adamları binaya baskın yapınca Costigan'ın kaçmasına yardım eden Queenan'ı binadan aşağı atarak öldürürler.",
+    "explanation_en": "Costello's men arrive and throw Queenan from the building to his death.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q23",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Departed'ın müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the original score for The Departed?",
+    "options_tr": [
+      "Carter Burwell",
+      "Danny Elfman",
+      "Howard Shore",
+      "Elmer Bernstein"
+    ],
+    "options_en": [
+      "Carter Burwell",
+      "Danny Elfman",
+      "Howard Shore",
+      "Elmer Bernstein"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin özgün müzikleri Howard Shore tarafından bestelenmiştir.",
+    "explanation_en": "The original score was composed by Howard Shore.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q24",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmde Dropkick Murphys grubunun Boston ile özdeşleşen hangi ünlü şarkısı çalmaktadır?",
+    "question_en": "Which iconic Dropkick Murphys song is featured on The Departed soundtrack?",
+    "options_tr": [
+      "Rose Tattoo",
+      "Tessie",
+      "The State of Massachusetts",
+      "I'm Shipping Up to Boston"
+    ],
+    "options_en": [
+      "Rose Tattoo",
+      "Tessie",
+      "The State of Massachusetts",
+      "I'm Shipping Up to Boston"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dropkick Murphys'in 'I'm Shipping Up to Boston' şarkısı filmin en ikonik parçalarındandır.",
+    "explanation_en": "Dropkick Murphys' 'I'm Shipping Up to Boston' is prominently featured.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q25",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Departed'ın süresi kaç dakikadır?",
+    "question_en": "What is the running time of The Departed?",
+    "options_tr": [
+      "151 dakika",
+      "125 dakika",
+      "175 dakika",
+      "134 dakika"
+    ],
+    "options_en": [
+      "151 minutes",
+      "125 minutes",
+      "175 minutes",
+      "134 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin süresi 151 dakikadır.",
+    "explanation_en": "The running time of The Departed is 151 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q26",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Başlangıçta Colin Sullivan rolü için düşünülen ancak rolü daha genç bir oyuncunun oynamasını isteyip filmin yapımcılarından biri olmayı seçen ünlü aktör kimdir?",
+    "question_en": "Which actor was initially slated to play Sullivan, declined saying a younger actor should play the part, and served as producer instead?",
+    "options_tr": [
+      "Tom Cruise",
+      "Brad Pitt",
+      "George Clooney",
+      "Ben Affleck"
+    ],
+    "options_en": [
+      "Tom Cruise",
+      "Brad Pitt",
+      "George Clooney",
+      "Ben Affleck"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Brad Pitt, yapım şirketi Plan B ile hakları satın almış ve Sullivan rolünü oynamak yerine yapımcılığı üstlenmiştir.",
+    "explanation_en": "Brad Pitt declined the role of Sullivan, saying a younger actor should play it, and produced the film instead.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q27",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Queenan rolü ilk olarak hangi ünlü oyuncuya teklif edilmiş, ancak 'The Good Shepherd' filmini yöneteceği için reddetmiştir?",
+    "question_en": "Which actor was approached to play Queenan but declined in order to direct 'The Good Shepherd'?",
+    "options_tr": [
+      "Al Pacino",
+      "Joe Pesci",
+      "Robert De Niro",
+      "Harvey Keitel"
+    ],
+    "options_en": [
+      "Al Pacino",
+      "Joe Pesci",
+      "Robert De Niro",
+      "Harvey Keitel"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Robert De Niro, 'The Good Shepherd' filmini yönetmek için Queenan rolünü geri çevirmiştir.",
+    "explanation_en": "Robert De Niro was approached to play Queenan but declined in order to direct 'The Good Shepherd.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q28",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Departed'ın bütçesi ve dünya çapındaki gişe hasılatı ne kadardır?",
+    "question_en": "What were the budget and worldwide box office gross of The Departed?",
+    "options_tr": [
+      "60 milyon dolar bütçe, 200 milyon dolar hasılat",
+      "40 milyon dolar bütçe, 150 milyon dolar hasılat",
+      "120 milyon dolar bütçe, 500 milyon dolar hasılat",
+      "90 milyon dolar bütçe, 291.5 milyon dolar hasılat"
+    ],
+    "options_en": [
+      "$60 million budget, $200 million gross",
+      "$40 million budget, $150 million gross",
+      "$120 million budget, $500 million gross",
+      "$90 million budget, $291.5 million gross"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "90 milyon dolar bütçeli film dünya çapında 291.5 milyon dolar hasılat yapmıştır.",
+    "explanation_en": "On a $90 million budget, The Departed grossed $291.5 million worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q29",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Departed'ın görüntü yönetmeni kimdir?",
+    "question_en": "Who was the cinematographer of The Departed?",
+    "options_tr": [
+      "Michael Ballhaus",
+      "Robert Richardson",
+      "Rodrigo Prieto",
+      "Emmanuel Lubezki"
+    ],
+    "options_en": [
+      "Michael Ballhaus",
+      "Robert Richardson",
+      "Rodrigo Prieto",
+      "Emmanuel Lubezki"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin görüntü yönetmenliğini Michael Ballhaus yapmıştır.",
+    "explanation_en": "The cinematography was by Michael Ballhaus.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q30",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Scorsese'nin 5 önceki adaylıktan sonra Oscar kazandığı gece DGA ödülünde yaptığı ünlü espri neydi?",
+    "question_en": "What did Martin Scorsese joke was the reason he finally won awards for The Departed?",
+    "options_tr": [
+      "'Boston'da çektiğim için'",
+      "'Çünkü ilk kez konusu/olay örgüsü (plot) olan bir film yaptım'",
+      "'Jack Nicholson sayesinde'",
+      "'Daha kısa olduğu için'"
+    ],
+    "options_en": [
+      "'Because it was shot in Boston'",
+      "'Because this is the first movie I've done with a plot'",
+      "'Thanks to Jack Nicholson'",
+      "'Because it was shorter'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Scorsese, 'Bu, konusu (plot) olan yaptığım ilk film olduğu için kazandım' diye espri yapmıştır.",
+    "explanation_en": "Scorsese joked he won because 'this is the first movie I've done with a plot.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q31",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Costello'nun çetesinin Çinli mafyaya satmaya çalıştığı ve polisin baskın düzenlediği çalıntı mallar nelerdir?",
+    "question_en": "What stolen items is Costello attempting to sell to Chinese mobsters when Costigan tips off the police?",
+    "options_tr": [
+      "Elmaslar",
+      "Silahlar",
+      "Mikroişlemciler (microprocessors)",
+      "Sanat eserleri"
+    ],
+    "options_en": [
+      "Diamonds",
+      "Weapons",
+      "Microprocessors",
+      "Artworks"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Costigan, Costello'nun Çinli mafyaya çalıntı mikroişlemciler satacağını polise bildirir.",
+    "explanation_en": "Costigan notifies the MSP that Costello will be selling stolen microprocessors to Chinese mobsters.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q32",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Costigan ve Sullivan'ın akademideki sınıf arkadaşı olan Polis Memuru Brown'ı kim canlandırmıştır?",
+    "question_en": "Who played Trooper Brown, Costigan's police academy classmate?",
+    "options_tr": [
+      "Jeffrey Wright",
+      "Don Cheadle",
+      "Terrence Howard",
+      "Anthony Anderson"
+    ],
+    "options_en": [
+      "Jeffrey Wright",
+      "Don Cheadle",
+      "Terrence Howard",
+      "Anthony Anderson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Trooper Brown'ı Anthony Anderson canlandırmıştır.",
+    "explanation_en": "Anthony Anderson played Trooper Brown.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q33",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Costigan'ın öldürülmeden önce kanıtları içeren bir zarfı emanet ettiği kişi kimdir?",
+    "question_en": "Whom does Costigan leave an envelope of incriminating evidence with before meeting Sullivan?",
+    "options_tr": [
+      "Dr. Madolyn Madden",
+      "Yüzbaşı Ellerby",
+      "Sean Dignam",
+      "Trooper Brown"
+    ],
+    "options_en": [
+      "Dr. Madolyn Madden",
+      "Captain Ellerby",
+      "Sean Dignam",
+      "Trooper Brown"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Costigan kanıt zarfını Madolyn Madden'a bırakır; Madden zarfın içinde Sullivan ile Costello'nun ses kayıtlarını bulur.",
+    "explanation_en": "Costigan leaves an envelope of evidence with Madden, who finds recordings of Sullivan's conversations with Costello.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q34",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Costigan, Sullivan'ın Costello'nun köstebeği olduğunu ofisinde neyi görünce anlar?",
+    "question_en": "What does Costigan recognize on Sullivan's desk that makes him deduce Sullivan is Costello's mole?",
+    "options_tr": [
+      "Bir silah",
+      "Costello'nun zarfını (Costello's envelope)",
+      "Bir fotoğraf",
+      "Lucia di Lammermoor plağını"
+    ],
+    "options_en": [
+      "A gun",
+      "Costello's envelope",
+      "A photograph",
+      "A Lucia di Lammermoor record"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Görevini tamamlayan Costigan, Sullivan'ın masasında Costello'nun zarfını görünce gerçeği anlar ve kaçar.",
+    "explanation_en": "Costigan recognizes Costello's envelope on Sullivan's desk and deduces that Sullivan is Costello's mole.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q35",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Departed, hangi iki ülkenin ortak yapımı olarak listelenmektedir?",
+    "question_en": "The Departed is credited as a co-production of which two countries?",
+    "options_tr": [
+      "ABD ve İrlanda",
+      "ABD ve Birleşik Krallık",
+      "ABD ve Hong Kong",
+      "ABD ve Kanada"
+    ],
+    "options_en": [
+      "United States and Ireland",
+      "United States and United Kingdom",
+      "United States and Hong Kong",
+      "United States and Canada"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Yapım şirketleri arasında Hong Kong merkezli Media Asia Films de bulunduğu için ABD ve Hong Kong ortak yapımıdır.",
+    "explanation_en": "The film's countries are listed as the United States and Hong Kong.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q36",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Costigan, Costello'nun çetesine sızabilmek için öncesinde kılıf (cover) olarak ne yapar?",
+    "question_en": "What does Billy Costigan do as cover to draw Costello's attention and infiltrate his gang?",
+    "options_tr": [
+      "Barmenlik yapar",
+      "Banka soyar",
+      "Avukat olur",
+      "Polisten istifa edip hapse girer ve suçlar işler"
+    ],
+    "options_en": [
+      "Works as a bartender",
+      "Robs a bank",
+      "Becomes a lawyer",
+      "Serves a prison term as cover and commits several crimes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Costigan gizli görev kılıfı olarak hapis yatar ve birkaç suç işleyerek Costello'nun dikkatini çeker.",
+    "explanation_en": "Serving a prison term as cover, Costigan commits several crimes and is recruited into Costello's gang.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q37",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Costello'nun restoran masasında DiCaprio ile yaptığı ve sosyal medyada çok paylaşılan gergin sahnenin ünlü repliği nedir?",
+    "question_en": "What famous line does Frank Costello say in the tense restaurant scene with Billy Costigan?",
+    "options_tr": [
+      "'I smell a rat'",
+      "'You're a cop!'",
+      "'We have a problem'",
+      "'Trust nobody'"
+    ],
+    "options_en": [
+      "'I smell a rat'",
+      "'You're a cop!'",
+      "'We have a problem'",
+      "'Trust nobody'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Costello'nun DiCaprio'nun yüzüne karşı 'I smell a rat' ('Bir fare kokusu alıyorum') dediği sahne viral sahneler arasındadır.",
+    "explanation_en": "Costello's 'I smell a rat' scene with Costigan is one of the film's most famous moments.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q38",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Dış mekanları Boston'da çekilse de iç mekan sahnelerinin çoğu vergi teşvikleri nedeniyle hangi şehirde çekilmiştir?",
+    "question_en": "Due to tax incentives at the time, where were many of The Departed's interior scenes shot?",
+    "options_tr": [
+      "Toronto",
+      "New York City",
+      "Chicago",
+      "Los Angeles"
+    ],
+    "options_en": [
+      "Toronto",
+      "New York City",
+      "Chicago",
+      "Los Angeles"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bütçe ve vergi teşvikleri nedeniyle pek çok iç mekan sahnesi New York City'de çekilmiştir.",
+    "explanation_en": "Many scenes, particularly interiors, were shot in New York City, which had tax incentives that Boston lacked at the time.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q39",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mark Rolston'ın canlandırdığı ve ölmeden önce Costigan'a 'senin köstebek olduğunu biliyorum' diyen Costello adamı kimdir?",
+    "question_en": "Which dying Costello henchman tells Costigan he knows he's the mole?",
+    "options_tr": [
+      "Frenchie",
+      "Fitzy",
+      "Timothy Delahunt",
+      "Barrigan"
+    ],
+    "options_en": [
+      "Frenchie",
+      "Fitzy",
+      "Timothy Delahunt",
+      "Barrigan"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Çatışmada ölümcül yara alan Timothy Delahunt (Mark Rolston), ölmeden önce Costigan'a köstebek olduğunu bildiğini söyler.",
+    "explanation_en": "Fatally wounded in a firefight, Timothy Delahunt tells Costigan that he knows he's the mole before dying.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q40",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Departed, 64. Altın Küre Ödülleri'nde kaç adaylık arasından hangi ödülü kazanmıştır?",
+    "question_en": "At the 64th Golden Globe Awards, which award did The Departed win out of six nominations?",
+    "options_tr": [
+      "En İyi Film",
+      "En İyi Senaryo",
+      "En İyi Erkek Oyuncu",
+      "En İyi Yönetmen (Martin Scorsese)"
+    ],
+    "options_en": [
+      "Best Motion Picture",
+      "Best Screenplay",
+      "Best Actor",
+      "Best Director (Martin Scorsese)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Altı adaylıktan Martin Scorsese'ye En İyi Yönetmen Altın Küre'sini kazandırmıştır.",
+    "explanation_en": "Out of six nominations, it won Best Director for Martin Scorsese.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q41",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "The Departed'ın yapımı için Media Asia Entertainment Group'tan 'Infernal Affairs' hakları ne kadara satın alınmıştır?",
+    "question_en": "For how much were the remake rights to 'Infernal Affairs' bought in January 2003?",
+    "options_tr": [
+      "1.75 milyon dolar",
+      "500.000 dolar",
+      "5 milyon dolar",
+      "10 milyon dolar"
+    ],
+    "options_en": [
+      "$1.75 million",
+      "$500,000",
+      "$5 million",
+      "$10 million"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Warner Bros., Brad Grey ve Brad Pitt hakları 1.75 milyon dolara satın almıştır.",
+    "explanation_en": "Warner Bros., Brad Grey, and Brad Pitt bought the rights for $1.75 million.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q42",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Costigan'ın ölümünün ardından Madolyn Madden neden Colin Sullivan'ı terk eder?",
+    "question_en": "Why does Madolyn leave Colin Sullivan after Costigan's funeral?",
+    "options_tr": [
+      "Başka şehre taşındığı için",
+      "Costigan'ın bıraktığı ses kayıtlarını dinleyip Sullivan'ın gerçek yüzünü öğrendiği için",
+      "İşten ayrıldığı için",
+      "Dignam söylediği için"
+    ],
+    "options_en": [
+      "She moves away",
+      "She found the incriminating recordings Costigan left and learned the truth",
+      "She quit her job",
+      "Dignam told her"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Costigan'ın bıraktığı zarftaki ses kayıtlarından gerçeği öğrenen hamile Madolyn, cenazeden sonra Sullivan'ı terk eder.",
+    "explanation_en": "After finding the incriminating recordings in Costigan's envelope, a pregnant Madden leaves Sullivan after the funeral.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q43",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Departed'ın dağıtımını ABD'de hangi stüdyo yapmıştır?",
+    "question_en": "Which studio distributed The Departed in the United States?",
+    "options_tr": [
+      "Universal Pictures",
+      "Paramount Pictures",
+      "Warner Bros. Pictures",
+      "Miramax"
+    ],
+    "options_en": [
+      "Universal Pictures",
+      "Paramount Pictures",
+      "Warner Bros. Pictures",
+      "Miramax"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Film ABD'de Warner Bros. Pictures tarafından dağıtılmıştır.",
+    "explanation_en": "Warner Bros. Pictures distributed the film in the United States.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q44",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dignam ile Ellerby'nin olduğu polis teşkilatında Costigan'a başlangıçta 'anan nasıl?' ('How's your mother?') diye sataşan ve viral olan replik kime aittir?",
+    "question_en": "In the police interrogation/interview scene, who exchanges the viral 'How's your mother?' banter with Costigan?",
+    "options_tr": [
+      "Trooper Brown",
+      "Frank Costello",
+      "Colin Sullivan",
+      "Sean Dignam (Mark Wahlberg)"
+    ],
+    "options_en": [
+      "Trooper Brown",
+      "Frank Costello",
+      "Colin Sullivan",
+      "Sean Dignam (Mark Wahlberg)"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Dignam'ın Costigan'la yaptığı sert ve küfürlü 'How's your mother?' atışması filmin en ünlü repliklerindendir.",
+    "explanation_en": "Sgt. Dignam's sharp 'How's your mother?' banter is one of the film's most quoted exchanges.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q45",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sullivan, asansör lobisinde Barrigan'ı neden vurarak öldürür?",
+    "question_en": "Why does Sullivan shoot Barrigan in the lobby after Barrigan kills Costigan and Brown?",
+    "options_tr": [
+      "Barrigan'ı Costello'nun tek köstebeği gibi gösterip kendini temize çıkarmak için",
+      "Nefsi müdafaa için",
+      "Barrigan ona saldırdığı için",
+      "Yanlışlıkla"
+    ],
+    "options_en": [
+      "To frame Barrigan as Costello's only mole",
+      "Self-defense",
+      "Barrigan attacked him",
+      "By accident"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sullivan, Barrigan'ı vurarak onu Costello'nun tek köstebeği olarak gösterir ve kendi suçunu örter.",
+    "explanation_en": "Sullivan shoots Barrigan, framing Barrigan as Costello's only mole.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q46",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Costigan'ın kuzeni Sean Costigan'ı ve Costello'nun tetikçisi Fitzy'yi kimler canlandırmıştır?",
+    "question_en": "Who played Sean Costigan and Patrick 'Fitzy' Fitzgibbons?",
+    "options_tr": [
+      "Anthony Anderson ve Mark Rolston",
+      "Kevin Corrigan ve David O'Hara",
+      "Robert Wahlberg ve Shay Duffin",
+      "Ray Winstone ve James Badge Dale"
+    ],
+    "options_en": [
+      "Anthony Anderson and Mark Rolston",
+      "Kevin Corrigan and David O'Hara",
+      "Robert Wahlberg and Shay Duffin",
+      "Ray Winstone and James Badge Dale"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Sean Costigan'ı Kevin Corrigan, Fitzy'yi ise David O'Hara canlandırmıştır.",
+    "explanation_en": "Kevin Corrigan played Sean Costigan and David O'Hara played Fitzy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q47",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Simpsons dizisinin hangi bölümü The Departed'ı parodi yapmıştır?",
+    "question_en": "Which episode of The Simpsons parodies The Departed?",
+    "options_tr": [
+      "Springfield Affairs",
+      "Bart the Mole",
+      "The Debarted",
+      "Homer's Rat"
+    ],
+    "options_en": [
+      "Springfield Affairs",
+      "Bart the Mole",
+      "The Debarted",
+      "Homer's Rat"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "The Simpsons'ın 'The Debarted' adlı bölümü The Departed'ın parodisidir.",
+    "explanation_en": "'The Debarted' is an episode of The Simpsons that parodies the film.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q48",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "The Departed, Amerikan Film Enstitüsü'nün (AFI) 2008 Top 10 listesinde hangi kategoriye aday gösterilmiştir?",
+    "question_en": "In which AFI's 10 Top 10 genre category was The Departed nominated in 2008?",
+    "options_tr": [
+      "Gizem Filmleri",
+      "Bilim Kurgu",
+      "Mahkeme Dramaları",
+      "Gangster Filmleri (Top 10 Gangster Films)"
+    ],
+    "options_en": [
+      "Mystery Films",
+      "Sci-Fi",
+      "Courtroom Dramas",
+      "Gangster Films"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Film, 2008'de AFI'nın En İyi 10 Gangster Filmi listesine aday gösterilmiştir.",
+    "explanation_en": "In 2008, it was nominated for AFI's Top 10 Gangster Films list.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q49",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Colin Sullivan'ın Costello ile olan tüm geçmişi hangi on yılda Costello ile tanışmasıyla başlar?",
+    "question_en": "In which decade is Colin Sullivan first introduced to Frank Costello?",
+    "options_tr": [
+      "1980'ler",
+      "1970'ler",
+      "1990'lar",
+      "2000'ler"
+    ],
+    "options_en": [
+      "1980s",
+      "1970s",
+      "1990s",
+      "2000s"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Sullivan, 1980'lerde çocukken Frank Costello ile tanışır ve polis teşkilatına sızmak üzere yetiştirilir.",
+    "explanation_en": "Sullivan is first introduced to Frank Costello in the 1980s and groomed as his spy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_037_q50",
+    "showId": "movie_037",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "crime_thriller",
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Senarist William Monahan'ın yazdığı ancak pahalı olduğu ve Scorsese ilgilenmediği için rafa kaldırılan proje neydi?",
+    "question_en": "What project did William Monahan write a script for that was ultimately shelved?",
+    "options_tr": [
+      "Costello'nun gençliğini anlatan bir ön film",
+      "Çoğu ana karakterin ölmesine rağmen devam eden bir The Departed devam filmi (sequel)",
+      "Bir TV dizisi",
+      "Infernal Affairs belgeseli"
+    ],
+    "options_en": [
+      "A Costello prequel",
+      "A sequel to The Departed",
+      "A TV series",
+      "An Infernal Affairs documentary"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Monahan bir devam filmi senaryosu yazmış ancak maliyet ve Scorsese'nin ilgisizliği nedeniyle proje iptal edilmiştir.",
+    "explanation_en": "Monahan wrote a script for a sequel, which was ultimately shelved due to expense and Scorsese's lack of interest.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

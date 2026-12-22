@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_024_q01",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dunder Mifflin kâğıt şirketinin ana şubesi hangi şehirde yer almaktadır?",
+    "question_en": "In which city is the main Dunder Mifflin Paper Company branch located?",
+    "options_tr": [
+      "Scranton",
+      "Stamford",
+      "Utica",
+      "Nashua"
+    ],
+    "options_en": [
+      "Scranton",
+      "Stamford",
+      "Utica",
+      "Nashua"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dizi, Pensilvanya eyaletindeki Scranton şubesinin çalışanlarına odaklanır.",
+    "explanation_en": "The series centers on the Scranton, Pennsylvania branch of Dunder Mifflin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q02",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Scranton şubesinin ilk 7 sezon boyunca bölge müdürlüğünü yapan karakter kimdir?",
+    "question_en": "Who serves as the Regional Manager of the Scranton branch for the first seven seasons?",
+    "options_tr": [
+      "David Wallace",
+      "Michael Scott",
+      "Charles Miner",
+      "Robert California"
+    ],
+    "options_en": [
+      "David Wallace",
+      "Michael Scott",
+      "Charles Miner",
+      "Robert California"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Steve Carell'ın canlandırdığı Michael Scott, kendisini 'Dünyanın En İyi Patronu' olarak görür.",
+    "explanation_en": "Played by Steve Carell, Michael Scott famously considers himself the 'World's Best Boss.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q03",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Dwight Schrute, kâğıt satıcılığının yanı sıra ailesinin çiftliğinde hangi sebzeyi yetiştirmektedir?",
+    "question_en": "Besides selling paper, which crop does Dwight Schrute farm at Schrute Farms?",
+    "options_tr": [
+      "Patates",
+      "Mısır",
+      "Pancar (Beets)",
+      "Havuç"
+    ],
+    "options_en": [
+      "Potatoes",
+      "Corn",
+      "Beets",
+      "Carrots"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dwight, Schrute Farms'ta pancar yetiştiriciliği ve pansiyon işletmeciliği yapar.",
+    "explanation_en": "Dwight grows beets and runs an agritourism bed-and-breakfast at Schrute Farms.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q04",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jim Halpert'ın ofiste yıllarca şaka yaptığı ve evlendiği resepsiyonist kimdir?",
+    "question_en": "Who is the office receptionist whom Jim Halpert falls in love with and marries?",
+    "options_tr": [
+      "Kelly Kapoor",
+      "Karen Filippelli",
+      "Erin Hannon",
+      "Pam Beesly"
+    ],
+    "options_en": [
+      "Kelly Kapoor",
+      "Karen Filippelli",
+      "Erin Hannon",
+      "Pam Beesly"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jim Halpert ve Pam Beesly'nin dostluktan aşka uzanan hikâyesi dizinin kalbidir.",
+    "explanation_en": "Jim Halpert and Pam Beesly's romance from desk-side friends to marriage is the heart of the show.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q05",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Jim, 1. bölümde Dwight'ın zımbasını hangi yiyeceğin içine hapsederek şaka yapar?",
+    "question_en": "In the pilot episode, inside what food does Jim encase Dwight's stapler as a prank?",
+    "options_tr": [
+      "Jöle (Jell-O)",
+      "Puding",
+      "Turta",
+      "Dondurma"
+    ],
+    "options_en": [
+      "Jell-O",
+      "Pudding",
+      "Pie",
+      "Ice cream"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jim'in Dwight'ın zımbasını sarı jölenin içine koyması dizinin en klasik şakasıdır.",
+    "explanation_en": "Jim suspending Dwight's stapler in Jell-O is the show's signature opening prank.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q06",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Michael Scott'ın ofiste en çok nefret ettiği ve sürekli sataştığı İnsan Kaynakları (HR) temsilcisi kimdir?",
+    "question_en": "Who is the Human Resources representative whom Michael Scott despises above all others?",
+    "options_tr": [
+      "Creed Bratton",
+      "Toby Flenderson",
+      "Stanley Hudson",
+      "Oscar Martinez"
+    ],
+    "options_en": [
+      "Creed Bratton",
+      "Toby Flenderson",
+      "Stanley Hudson",
+      "Oscar Martinez"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Michael, kurumsal merkezden geldiği için Toby'ye 'Aileden değil' diyerek sürekli takılır.",
+    "explanation_en": "Michael constantly berates Toby Flenderson, claiming he isn't really part of the office family.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q07",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki sarı jöle kalıbının içindeki ofis zımbası hangi ikilinin şaka savaşını simgeler?",
+    "question_en": "This office stapler suspended in yellow gelatin symbolizes the prank war between which pair?",
+    "options_tr": [
+      "Kevin ve Oscar",
+      "Michael ve Toby",
+      "Jim ve Dwight",
+      "Ryan ve Kelly"
+    ],
+    "options_en": [
+      "Kevin and Oscar",
+      "Michael and Toby",
+      "Jim and Dwight",
+      "Ryan and Kelly"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jim'in Dwight'a yaptığı jöleli zımba şakası dizinin açılışından itibaren ikonikleşmiştir.",
+    "explanation_en": "Jim putting Dwight's stapler in Jell-O kicked off their legendary prank rivalry.",
+    "imageAsset": "assets/images/questions/show_024_q07.png",
+    "visualPrompt_en": "Black metal office stapler suspended inside a translucent wobbling yellow gelatin mold on a plate, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q08",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki beyaz seramik kahve kupası hangi karakterin masasında 'kendi kendine aldığı' bir ödül gibi durur?",
+    "question_en": "This classic white ceramic mug sits on whose desk as a self-bought trophy?",
+    "options_tr": [
+      "Meredith Palmer",
+      "Stanley Hudson",
+      "Angela Martin",
+      "Michael Scott"
+    ],
+    "options_en": [
+      "Meredith Palmer",
+      "Stanley Hudson",
+      "Angela Martin",
+      "Michael Scott"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Michael Scott, 'World's Best Boss' kupasını Spencer Gifts'ten kendi parasıyla satın almıştır.",
+    "explanation_en": "Michael Scott proudly bought his 'World's Best Boss' mug himself at Spencer Gifts.",
+    "imageAsset": "assets/images/questions/show_024_q08.png",
+    "visualPrompt_en": "Glossy white ceramic office coffee mug with a small golden star emblem on a tidy wooden desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q09",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu neşeli piyano ve akordeon temalı açılış melodisi hangi ofis atmosferini kurar?",
+    "question_en": "This upbeat piano and accordion intro melody sets the tone for which workplace?",
+    "options_tr": [
+      "Dunder Mifflin Scranton",
+      "Wernham Hogg",
+      "Sterling Cooper",
+      "Pawnee Parks Dept"
+    ],
+    "options_en": [
+      "Dunder Mifflin Scranton",
+      "Wernham Hogg",
+      "Sterling Cooper",
+      "Pawnee Parks Dept"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "The Scrantones tarafından çalınan hareketli piyano-akordeon teması dizinin imzasıdır.",
+    "explanation_en": "The lively piano-and-accordion theme by The Scrantones is instantly linked to Scranton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_024_q09.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s cheerful upbeat acoustic piano and accordion office-comedy riff."
+  },
+  {
+    "id": "show_024_q10",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Bears. Beets. Battlestar Galactica.' vurgusundaki hızlı ve otoriter konuşma tonu hangi karaktere aittir?",
+    "question_en": "The iconic deadpan line 'Bears. Beets. Battlestar Galactica.' is spoken by Jim impersonating which coworker?",
+    "options_tr": [
+      "Andy Bernard",
+      "Dwight Schrute",
+      "Kevin Malone",
+      "Creed Bratton"
+    ],
+    "options_en": [
+      "Andy Bernard",
+      "Dwight Schrute",
+      "Kevin Malone",
+      "Creed Bratton"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jim, hardal sarısı gömlek giyip Dwight kılığına girerek 'Identity theft is not a joke!' sahnesini başlatır.",
+    "explanation_en": "Jim dresses in a mustard shirt to impersonate Dwight, prompting 'Identity theft is not a joke, Jim!'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_024_q10.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s deadpan assertive studio male voice listing three crisp words."
+  },
+  {
+    "id": "show_024_q11",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Dwight Schrute'un her fırsatta övündüğü ama aslında resmi olmayan unvanı nedir?",
+    "question_en": "What is Dwight Schrute's actual job title, which Michael constantly corrects?",
+    "options_tr": [
+      "Satış Direktörü",
+      "Genel Müdür",
+      "Bölge Müdürünün Yardımcısı (Assistant to the Regional Manager)",
+      "İnsan Kaynakları Şefi"
+    ],
+    "options_en": [
+      "Sales Director",
+      "General Manager",
+      "Assistant to the Regional Manager",
+      "Head of HR"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Dwight kendisine 'Assistant Regional Manager' dese de Michael her seferinde 'to the' diye düzeltir.",
+    "explanation_en": "Dwight calls himself 'Assistant Regional Manager', only for Michael to correct: 'Assistant TO the Regional Manager.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q12",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Michael Scott'ın her yıl Chili's restoranında düzenlediği geleneksel ofis ödül töreninin adı nedir?",
+    "question_en": "What is the name of Michael Scott's annual office awards ceremony held at Chili's?",
+    "options_tr": [
+      "Scott Awards",
+      "Scranties",
+      "Mifflins",
+      "Dundies (The Dundies)"
+    ],
+    "options_en": [
+      "The Scott Awards",
+      "The Scranties",
+      "The Mifflins",
+      "The Dundies"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "The Dundies töreninde Pam 'En Beyaz Spor Ayakkabı', Kevin ise komik unvanlar kazanır.",
+    "explanation_en": "At The Dundies, Michael hands out quirky trophies like 'Whitest Sneakers' to Pam.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q13",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Kevin Malone'un ofise büyük bir tencerede getirip halıya döktüğü meşhur aile yemeği nedir?",
+    "question_en": "What famous homemade dish does Kevin Malone tragically spill all over the office carpet?",
+    "options_tr": [
+      "Ünlü acılı fasulye (Kevin's Famous Chili)",
+      "Domates çorbası",
+      "Lazanya",
+      "Peynirli makarna"
+    ],
+    "options_en": [
+      "Kevin's Famous Chili",
+      "Tomato soup",
+      "Lasagna",
+      "Mac and cheese"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Kevin'ın soğanları az pişirerek hazırladığı dev tencere chili'yi halıya dökmesi ikonik bir soğuk açılıştır.",
+    "explanation_en": "Kevin's catastrophic spill of his beloved homemade chili is one of the show's most famous cold opens.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q14",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Stanley Hudson'ın ofiste yıl boyunca en çok sabırsızlıkla beklediği gün hangisidir?",
+    "question_en": "Which office event does Stanley Hudson eagerly look forward to all year?",
+    "options_tr": [
+      "Noel Partisi",
+      "Simit Günü (Pretzel Day)",
+      "Piknik Günü",
+      "Dundies Gecesi"
+    ],
+    "options_en": [
+      "Christmas Party",
+      "Pretzel Day",
+      "Company Picnic",
+      "Dundies Night"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Stanley, 'Uyanırım, işimden nefret ederim... ama Pretzel Day'i severim!' diyerek sıraya girer.",
+    "explanation_en": "Stanley famously declares: 'I wake up every morning in a bed that's too small... but on Pretzel Day? Well, I like Pretzel Day.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q15",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Andy Bernard'ın neredeyse her sohbette övünerek bahsettiği mezun olduğu üniversite hangisidir?",
+    "question_en": "Which university does Andy Bernard obsessively brag about attending?",
+    "options_tr": [
+      "Yale",
+      "Harvard",
+      "Cornell",
+      "Princeton"
+    ],
+    "options_en": [
+      "Yale",
+      "Harvard",
+      "Cornell",
+      "Princeton"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Andy, Cornell'de 'Here Comes Treble' a cappella grubunda söylediğini her fırsatta hatırlatır.",
+    "explanation_en": "Andy constantly mentions Cornell and his college a cappella group, Here Comes Treble.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q16",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Angela Martin'in ofisteki diğer tüm canlılardan daha çok sevdiği evcil hayvanlar nelerdir?",
+    "question_en": "Which animals does Angela Martin adore more than almost any human in the office?",
+    "options_tr": [
+      "Balıklar",
+      "Köpekler",
+      "Kuşlar",
+      "Kediler"
+    ],
+    "options_en": [
+      "Fish",
+      "Dogs",
+      "Birds",
+      "Cats"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Angela, Sprinkles ve Bandit başta olmak üzere ofiste gizlice kedi bile besler.",
+    "explanation_en": "Angela owns a houseful of cats including Sprinkles and Bandit, even hiding one in a desk drawer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q17",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Jim ve Pam'in 6. sezonda büyük bir sürprizle gizlice evlendikleri doğa harikası neresidir?",
+    "question_en": "At which famous natural landmark do Jim and Pam secretly get married on a boat in Season 6?",
+    "options_tr": [
+      "Niagara Şelalesi",
+      "Büyük Kanyon",
+      "Yellowstone",
+      "Central Park"
+    ],
+    "options_en": [
+      "Niagara Falls",
+      "Grand Canyon",
+      "Yellowstone",
+      "Central Park"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jim ve Pam, kilise karmaşasından kaçıp 'Maid of the Mist' teknesinde Niagara Şelalesi'nde evlenir.",
+    "explanation_en": "Escaping wedding chaos, Jim and Pam tie the knot aboard the Maid of the Mist at Niagara Falls.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q18",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki dev çelik tencereden ofis halısına dökülen yemek hangi karakterin en hüzünlü anıdır?",
+    "question_en": "This giant metal pot spilling stew onto an office carpet captures which character's saddest moment?",
+    "options_tr": [
+      "Toby Flenderson",
+      "Kevin Malone",
+      "Creed Bratton",
+      "Ryan Howard"
+    ],
+    "options_en": [
+      "Toby Flenderson",
+      "Kevin Malone",
+      "Creed Bratton",
+      "Ryan Howard"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kevin, halıya dökülen ünlü chili'sini dosya klasörleriyle tekrar tencereye toplamaya çalışır.",
+    "explanation_en": "Kevin desperately scoops his spilled Famous Chili off the carpet using manila folders.",
+    "imageAsset": "assets/images/questions/show_024_q18.png",
+    "visualPrompt_en": "Large stainless steel stockpot tipped over on gray office carpet spilling thick red bean chili, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q19",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki parlak altın renkli kâğıt satıcısı heykelciği hangi ofis geleneğinin ödülüdür?",
+    "question_en": "This shiny miniature golden trophy is awarded during which annual office tradition?",
+    "options_tr": [
+      "Scranton Olimpiyatları",
+      "Yılın Satıcısı Kupası",
+      "Dundies Ödülleri",
+      "Noel Çekilişi"
+    ],
+    "options_en": [
+      "Office Olympics",
+      "Salesman of the Year",
+      "The Dundies",
+      "Secret Santa"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Michael Scott'ın dağıttığı Dundie heykelleri kimi zaman bowlingçi figürü bile taşır.",
+    "explanation_en": "Michael's Dundie trophies are handed out annually at Chili's to bewildered coworkers.",
+    "imageAsset": "assets/images/questions/show_024_q19.png",
+    "visualPrompt_en": "Small shiny golden miniature figurine trophy mounted on a polished wooden pedestal, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q20",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki taze sıcak tuzlu simit (pretzel) hangi karakterin yüzünde nadir görülen kocaman bir gülümseme yaratır?",
+    "question_en": "This warm soft pretzel brings a rare, beaming smile to which famously grumpy employee?",
+    "options_tr": [
+      "Oscar Martinez",
+      "Angela Martin",
+      "Dwight Schrute",
+      "Stanley Hudson"
+    ],
+    "options_en": [
+      "Oscar Martinez",
+      "Angela Martin",
+      "Dwight Schrute",
+      "Stanley Hudson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Stanley, yılda bir kez gelen Pretzel Day'de sıraya girmek için tüm ciddiyetini bir kenara bırakır.",
+    "explanation_en": "Stanley drops his usual grumpiness and beams with joy on the annual Pretzel Day.",
+    "imageAsset": "assets/images/questions/show_024_q20.png",
+    "visualPrompt_en": "Warm golden baked soft pretzel dusted with coarse salt resting on a small paper napkin, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q21",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Acil yangın tatbikatı!' alarmı ve panik kargaşası hangi karakterin gizlice çıkardığı sahte yangına aittir?",
+    "question_en": "This chaotic fire alarm and panic belongs to which character's rogue 'Stress Relief' fire drill?",
+    "options_tr": [
+      "Dwight Schrute",
+      "Ryan Howard",
+      "Kevin Malone",
+      "Creed Bratton"
+    ],
+    "options_en": [
+      "Dwight Schrute",
+      "Ryan Howard",
+      "Kevin Malone",
+      "Creed Bratton"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dwight, kimse güvenlik sunumunu dinlemeyince çöp kutusunu yakıp kapıları kilitleyerek tatbikat yapar.",
+    "explanation_en": "Frustrated that nobody read his fire safety memo, Dwight locks the doors and starts a real smoke drill.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_024_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s loud office building fire alarm bell ringing rapidly."
+  },
+  {
+    "id": "show_024_q22",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Stayin' Alive' temposundaki ritmik kalp masajı vuruşu hangi ünlü eğitim sahnesini hatırlatır?",
+    "question_en": "This rhythmic disco-beat CPR compression tempo recalls which hilarious training scene?",
+    "options_tr": [
+      "Ofis Olimpiyatları",
+      "İlk yardım (CPR) eğitiminde Dwight'ın mankeni kesmesi",
+      "Plaj Günü",
+      "Dundies töreni"
+    ],
+    "options_en": [
+      "Office Olympics",
+      "The CPR training class where Dwight slices the dummy",
+      "Beach Games",
+      "The Dundies"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "İlk yardım eğitmeni 'Stayin' Alive' ritmini önerince Michael şarkıyı söyleyip dans eder, Kelly de katılır.",
+    "explanation_en": "When the instructor suggests 'Stayin' Alive' for CPR rhythm, the office turns it into a dance party.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_024_q22.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s upbeat 103-BPM disco bassline and handclap groove."
+  },
+  {
+    "id": "show_024_q23",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Michael Scott'ın yıllarca yazıp kendi ofis çalışanlarıyla çektiği aksiyon filminin adı nedir?",
+    "question_en": "What is the title of the action movie Michael Scott writes, directs, and stars in with his coworkers?",
+    "options_tr": [
+      "Scranton Noir",
+      "Agent Scarn Returns",
+      "Threat Level Midnight",
+      "Goldenface Rising"
+    ],
+    "options_en": [
+      "Scranton Noir",
+      "Agent Scarn Returns",
+      "Threat Level Midnight",
+      "Goldenface Rising"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Michael'ın gizli ajan Michael Scarn rolünde oynadığı 'Threat Level Midnight', 7. sezonda izlenir.",
+    "explanation_en": "Starring Michael as secret agent Michael Scarn, 'Threat Level Midnight' finally premieres in Season 7.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q24",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Michael Scott'ın 'Threat Level Midnight' filmindeki baş kötüsü 'Goldenface' karakterini kim canlandırır?",
+    "question_en": "Who plays the villain 'Goldenface' in Michael Scott's homemade movie 'Threat Level Midnight'?",
+    "options_tr": [
+      "Ryan Howard",
+      "Dwight Schrute",
+      "Toby Flenderson",
+      "Jim Halpert"
+    ],
+    "options_en": [
+      "Ryan Howard",
+      "Dwight Schrute",
+      "Toby Flenderson",
+      "Jim Halpert"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jim Halpert, yüzünü altın boyayla boyayıp Michael Scarn'ın baş düşmanı Goldenface'i oynar.",
+    "explanation_en": "Jim Halpert paints his face gold to play Michael Scarn's nemesis, Goldenface.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q25",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Ryan Howard, 2. sezonda mutfakta fırında peynirli pita unuttuğu için ofiste neye sebep olur?",
+    "question_en": "What office emergency does temp Ryan Howard cause in Season 2 by leaving a cheesy pita in the toaster oven?",
+    "options_tr": [
+      "Yangın (Ryan Started the Fire)",
+      "Su baskını",
+      "Elektrik kesintisi",
+      "Asansör arızası"
+    ],
+    "options_en": [
+      "A fire ('Ryan Started the Fire')",
+      "A flood",
+      "A blackout",
+      "An elevator outage"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dwight, Billy Joel'un şarkısını uyarlayarak 'Ryan started the fire!' diye dalga geçer.",
+    "explanation_en": "Dwight taunts him by singing 'Ryan started the fire!' to the tune of Billy Joel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q26",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Michael Scott'ın 5. sezonda Dunder Mifflin'den ayrılıp Pam ve Ryan ile kurduğu rakip şirketin adı nedir?",
+    "question_en": "What is the name of the rival paper company Michael starts with Pam and Ryan in Season 5?",
+    "options_tr": [
+      "Scranton Paper Co.",
+      "Michael Scott Paper Company",
+      "Scott & Beesly Paper",
+      "Dunder Scott"
+    ],
+    "options_en": [
+      "Scranton Paper Co.",
+      "Michael Scott Paper Company",
+      "Scott & Beesly Paper",
+      "Dunder Scott"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Üçlü, aynı binadaki dar bir depoda 'Michael Scott Paper Company'yi kurup Dunder Mifflin'i zor durumda bırakır.",
+    "explanation_en": "Operating out of a tiny storage closet, the Michael Scott Paper Company forces a buyout from Dunder Mifflin.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q27",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Michael Scott'ın 7. sezonda evlenip birlikte Colorado'ya taşındığı ruh eşi kimdir?",
+    "question_en": "Who is Michael Scott's soulmate whom he moves to Colorado with in Season 7?",
+    "options_tr": [
+      "Carol Stills",
+      "Jan Levinson",
+      "Holly Flax",
+      "Donna Newton"
+    ],
+    "options_en": [
+      "Carol Stills",
+      "Jan Levinson",
+      "Holly Flax",
+      "Donna Newton"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Toby'nin yerine gelen İK uzmanı Holly Flax, Michael'ın mizahını gerçekten anlayan tek kişidir.",
+    "explanation_en": "HR rep Holly Flax matches Michael's quirky humor and becomes the love of his life.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q28",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Pam Beesly, 1. sezonda resepsiyon masasından ayrılıp ilerleyen sezonlarda hangi departmana geçer?",
+    "question_en": "Which roles does Pam Beesly move into after leaving the reception desk?",
+    "options_tr": [
+      "Depo şefliği",
+      "Muhasebe",
+      "İnsan Kaynakları",
+      "Satış ve ardından Ofis Yöneticiliği"
+    ],
+    "options_en": [
+      "Warehouse foreman",
+      "Accounting",
+      "Human Resources",
+      "Sales and later Office Administrator"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Pam önce Michael Scott Paper Company ile satışa geçer, sonra kendi yarattığı Ofis Yöneticisi görevini üstlenir.",
+    "explanation_en": "Pam transitions to sales and later cleverly invents the Office Administrator position for herself.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q29",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki mor bandana, Michael Scott'ın ofise hapishane hayatının zorluğunu anlatmak için büründüğü hangi alter egoya aittir?",
+    "question_en": "This purple bandana belongs to which alter ego Michael invents to lecture the office about prison?",
+    "options_tr": [
+      "Prison Mike",
+      "Date Mike",
+      "Ping",
+      "Michael Klump"
+    ],
+    "options_en": [
+      "Prison Mike",
+      "Date Mike",
+      "Ping",
+      "Michael Klump"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Prison Mike, hapishanedeki en kötü şeyin 'Dementor'lar (Ruh Emiciler)' olduğunu söyler.",
+    "explanation_en": "Prison Mike infamously claims the worst thing about prison was 'the Dementors!'",
+    "imageAsset": "assets/images/questions/show_024_q29.png",
+    "visualPrompt_en": "Folded purple paisley cotton bandana resting next to a grey office desk chair, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q30",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki yeşil nane çayı ve kedi desenli küçük çaydanlık, Jim'in Pam'e gizli aşk mektubunu sakladığı hangi hediyedir?",
+    "question_en": "This mint-green teapot is the Secret Santa gift in which Jim hides a heartfelt card for Pam?",
+    "options_tr": [
+      "Angela'nın düğün hediyesi",
+      "Jim'in Pam'e aldığı Noel (Secret Santa) çaydanlığı",
+      "Phyllis'in el yapımı kupası",
+      "Michael'ın iPod hediyesi"
+    ],
+    "options_en": [
+      "Angela's wedding gift",
+      "Jim's Secret Santa teapot for Pam",
+      "Phyllis's handmade mug",
+      "Michael's iPod gift"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Jim, 2. sezondaki Secret Santa'da Pam'e içi anılarla dolu yeşil çaydanlığı hediye eder.",
+    "explanation_en": "In Season 2's Secret Santa, Jim fills a mint-green teapot with inside jokes and a secret note for Pam.",
+    "imageAsset": "assets/images/questions/show_024_q30.png",
+    "visualPrompt_en": "Cute vintage mint-green ceramic teapot with a small folded note tucked beside it, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q31",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'Parkour!' bağırışları ve devrilen ofis kolileri sesi 6. sezonun hangi soğuk açılışına aittir?",
+    "question_en": "These 'Parkour!' shouts and crashing cardboard boxes come from which Season 6 cold open?",
+    "options_tr": [
+      "Kâğıt teslimatı",
+      "Depo taşınması",
+      "Michael, Dwight ve Andy'nin ofiste parkur yapması",
+      "Noel süslemesi"
+    ],
+    "options_en": [
+      "Paper delivery",
+      "Warehouse relocation",
+      "Michael, Dwight, and Andy doing 'Parkour!' around the office",
+      "Christmas decorating"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Üçlü kanepelerin üzerinden atlayıp 'Hardcore Parkour!' diye bağırırken Andy boş kutunun içine düşer.",
+    "explanation_en": "The trio leaps over desks yelling 'Parkour!' until Andy jumps straight into an empty refrigerator box.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_024_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s comical cardboard box crash and energetic footsteps SFX."
+  },
+  {
+    "id": "show_024_q32",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu 'NO! GOD! PLEASE NO!' tarzı çaresiz haykırış, Michael'ın ofiste kimin geri döndüğünü görmesiyle patlar?",
+    "question_en": "Michael's iconic desperate scream ('No! God! Please no!') erupts when he sees who has returned to the office?",
+    "options_tr": [
+      "Todd Packer",
+      "Jan Levinson",
+      "Charles Miner",
+      "Toby Flenderson"
+    ],
+    "options_en": [
+      "Todd Packer",
+      "Jan Levinson",
+      "Charles Miner",
+      "Toby Flenderson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Toby Kosta Rika'dan dönünce Michael inanamayarak o efsane 'No, God, please no!' tepkisini verir.",
+    "explanation_en": "When Toby returns from Costa Rica, Michael unleashes his legendary 'No, God, please no!' meltdown.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_024_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s theatrical comedic male studio gasp of exaggerated dismay."
+  },
+  {
+    "id": "show_024_q33",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Creed Bratton'ın ofisteki resmi unvanı (kendisinin bile zor hatırladığı) nedir?",
+    "question_en": "What is Creed Bratton's official job title at Dunder Mifflin, which he barely remembers?",
+    "options_tr": [
+      "Kalite Güvence (Quality Assurance — 'Quabity Assuance')",
+      "Müşteri İlişkileri",
+      "Lojistik Sorumlusu",
+      "Bilgi İşlem"
+    ],
+    "options_en": [
+      "Quality Assurance ('Quabity Assuance')",
+      "Customer Service",
+      "Logistics Coordinator",
+      "IT Specialist"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Creed, görevinin ne olduğunu hatırlamaya çalışırken 'Quabity Assuance!' diye mırıldanır.",
+    "explanation_en": "Creed hilariously fumbles his own job title as 'Quabity Assuance.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q34",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "4. sezondaki efsane 'Dinner Party' bölümünde Michael'ın duvara monte ettiği minik televizyon ne boyuttadır?",
+    "question_en": "In the legendary Season 4 episode 'Dinner Party', what is the comedic highlight of Michael's wall-mounted plasma TV?",
+    "options_tr": [
+      "Tüm duvarı kaplaması",
+      "Yaklaşık 35 cm (14 inç) olup duvara yaslanıp 'yer açabilmesi'",
+      "Sadece siyah-beyaz göstermesi",
+      "Tavana asılı olması"
+    ],
+    "options_en": [
+      "It covers the whole wall",
+      "It's a tiny 14-inch screen that folds right into the wall",
+      "It only plays in black and white",
+      "It hangs from the ceiling"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Michael, minicik plazma TV'yi 2 cm geriye itip 'Bazen burada saatlerce ayakta izliyorum' der.",
+    "explanation_en": "Michael proudly pushes the tiny plasma TV two inches back to 'create space' and says he stands watching it for hours.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q35",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "9. sezon finalinde Dwight Schrute'un sağdıcı ('Bestest Mensch') olarak sürpriz şekilde düğüne gelen kişi kimdir?",
+    "question_en": "Who makes a surprise return in the series finale as Dwight Schrute's 'Bestest Mensch' (best man)?",
+    "options_tr": [
+      "Andy Bernard",
+      "Mose Schrute",
+      "Michael Scott",
+      "David Wallace"
+    ],
+    "options_en": [
+      "Andy Bernard",
+      "Mose Schrute",
+      "Michael Scott",
+      "David Wallace"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jim, kendisinin yerine daha yaşlı birini bulduğunu söyleyince kapıdan Michael Scott girer.",
+    "explanation_en": "Jim steps aside for a surprise 'older' best man, revealing Michael Scott back for Dwight's wedding.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q36",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Jim ve Pam'in 'Ofis Olimpiyatları' bölümünde yoğurt kapaklarından yaptıkları madalyalar hangi yarışma için verilmiştir?",
+    "question_en": "In 'Office Olympics', what homemade materials do Jim and Pam use to craft the medals?",
+    "options_tr": [
+      "Zımba telleri",
+      "Kâğıt bardaklar",
+      "Kalem kapakları",
+      "Yoğurt kapakları ve ataşlar"
+    ],
+    "options_en": [
+      "Staples",
+      "Paper cups",
+      "Pen caps",
+      "Yogurt lids and paper clips"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Pam, yoğurt kapaklarına ataş geçirerek Flonkerton gibi ofis oyunlarının madalyalarını yapar.",
+    "explanation_en": "Pam crafts gold, silver, and bronze medals out of yogurt lids and paper clips for games like Flonkerton.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q37",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Michael Scott, 6. sezondaki 'Scott's Tots' bölümünde 10 yıl önce bir sınıfa hangi tutamayacağı sözü vermiştir?",
+    "question_en": "In 'Scott's Tots', what massive promise did Michael make to a class of third-graders ten years earlier?",
+    "options_tr": [
+      "Hepsinin üniversite harcını ödemek",
+      "Hepsine araba almak",
+      "Hepsini Avrupa'ya götürmek",
+      "Hepsine Dunder Mifflin'de iş vermek"
+    ],
+    "options_en": [
+      "To pay their college tuition",
+      "To buy them cars",
+      "To take them to Europe",
+      "To hire them all at Dunder Mifflin"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Michael harç yerine öğrencilere dizüstü bilgisayar pili hediye edince dizinin en utandırıcı anı yaşanır.",
+    "explanation_en": "Unable to pay their tuition, Michael offers laptop batteries instead in the show's cringiest episode.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q38",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki gümüş yoğurt kapağından yapılmış madalya hangi efsane 2. sezon bölümüne aittir?",
+    "question_en": "This homemade silver medal crafted from a yogurt lid belongs to which beloved Season 2 episode?",
+    "options_tr": [
+      "The Dundies",
+      "Office Olympics",
+      "Casino Night",
+      "Booze Cruise"
+    ],
+    "options_en": [
+      "The Dundies",
+      "Office Olympics",
+      "Casino Night",
+      "Booze Cruise"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Michael eve bakmaya gidince Jim ve Pam ofiste yoğurt kapağı madalyalı olimpiyatlar düzenler.",
+    "explanation_en": "While Michael closes on his condo, Jim and Pam host the Office Olympics with yogurt-lid medals.",
+    "imageAsset": "assets/images/questions/show_024_q38.png",
+    "visualPrompt_en": "Foil yogurt lid attached to a silver paperclip ribbon like an Olympic medal on a desk, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_024_q39",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu '9,986,000 Minutes' tarzı duygusal ofis korosu şarkısı hangi veda anında Michael Scott için söylenmiştir?",
+    "question_en": "This heartfelt office choir song ('9,986,000 Minutes') is performed as a farewell surprise for whom?",
+    "options_tr": [
+      "Stanley'nin emekliliğinde",
+      "Jim'in Stamford'a gidişinde",
+      "Michael Scott'ın Scranton'dan ayrılışında",
+      "Andy'nin tekne gezisinde"
+    ],
+    "options_en": [
+      "Stanley's retirement",
+      "Jim transferring to Stamford",
+      "Michael Scott's departure from Scranton",
+      "Andy's boat trip"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Çalışanlar, Michael'ın Scranton'da çalıştığı dakikaları hesaplayıp sürpriz veda şarkısını söyler.",
+    "explanation_en": "The staff calculates Michael's exact minutes at Dunder Mifflin and serenades him before he leaves.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_024_q39.mp3",
+    "audioType": "episode_score",
+    "maxDurationSec": 4,
+    "audioProductionNote": "Royalty-free 4s warm uplifting ensemble vocal harmony with soft piano accompaniment."
+  },
+  {
+    "id": "show_024_q40",
+    "showId": "show_024",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu bilgisayar yeniden başlama sesi ('bing!') ve mavi nane şekeri ikramı hangi klasik Pavlov şakasına aittir?",
+    "question_en": "This computer reboot chime paired with offering a mint belongs to which classic Jim-to-Dwight prank?",
+    "options_tr": [
+      "Asya Jim şakası",
+      "Bilgisayar virüsü şakası",
+      "Faks makinesi şakası",
+      "Jim'in Dwight'ı Pavlov koşullandırmasıyla nane şekerine alıştırması"
+    ],
+    "options_en": [
+      "Asian Jim prank",
+      "The computer virus prank",
+      "Future Dwight fax prank",
+      "Jim conditioning Dwight with Altoids like Pavlov's dog"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jim her bilgisayar açılış sesinde Dwight'a nane şekeri verir; sonunda sadece sesi duyunca Dwight'ın ağzı kurur.",
+    "explanation_en": "Jim trains Dwight to expect a mint every time his computer chimes, leaving Dwight's mouth mysteriously dry.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_024_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 3,
+    "audioProductionNote": "Royalty-free 3s clean desktop computer startup chime followed by a mint tin rattle."
+  }
+]

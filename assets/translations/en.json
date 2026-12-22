@@ -1,0 +1,57 @@
+{
+  "auth": {
+    "login_title": "Sign In",
+    "email_label": "Email",
+    "password_label": "Password",
+    "sign_in_email": "Sign In with Email",
+    "sign_up_email": "Create Account",
+    "sign_in_google": "Continue with Google",
+    "sign_in_apple": "Continue with Apple",
+    "auth_error": "Sign-in failed. Please try again."
+  },
+  "home": {
+    "title": "QuiZapp",
+    "categories": "Categories",
+    "shows": "Shows & Movies",
+    "create_room": "Create Room",
+    "join_room": "Join Room"
+  },
+  "room": {
+    "waiting_players": "Waiting for players...",
+    "time_left": "Time Left",
+    "answer_submitted": "Answer submitted",
+    "time_up": "Time's up!",
+    "correct": "Correct!",
+    "wrong": "Wrong!",
+    "score": "Score",
+    "streak": "Streak"
+  },
+  "chat": {
+    "placeholder": "Type a message...",
+    "send": "Send",
+    "rate_limit": "You are sending messages too fast.",
+    "report_message": "Report Message",
+    "report_sent": "Report submitted."
+  },
+  "profile": {
+    "title": "Profile",
+    "coins": "Coins",
+    "points": "Total Points",
+    "language": "Language",
+    "logout": "Sign Out"
+  },
+  "account_deletion": {
+    "button": "Delete Account Permanently",
+    "confirm_title": "Are you sure you want to delete your account?",
+    "confirm_body": "Your profile and sign-in credentials will be permanently removed. This cannot be undone.",
+    "confirm_action": "Yes, Delete",
+    "cancel": "Cancel",
+    "success": "Your account has been deleted."
+  },
+  "ads": {
+    "watch_rewarded": "Watch Ad for Coins",
+    "loading": "Loading ad...",
+    "not_ready": "Ad is not ready right now.",
+    "reward_pending": "Your reward will be credited after server verification."
+  }
+}

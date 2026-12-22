@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "movie_029_q01",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Star Wars: Episode IV – A New Hope (1977) filminin senaristi ve yönetmeni kimdir?",
+    "question_en": "Who wrote and directed Star Wars: Episode IV – A New Hope (1977)?",
+    "options_tr": [
+      "George Lucas",
+      "Steven Spielberg",
+      "Irvin Kershner",
+      "Richard Marquand"
+    ],
+    "options_en": [
+      "George Lucas",
+      "Steven Spielberg",
+      "Irvin Kershner",
+      "Richard Marquand"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "1977 yapımı ilk Star Wars filmi George Lucas tarafından yazılıp yönetilmiştir.",
+    "explanation_en": "The 1977 film was written and directed by George Lucas.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q02",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) filminde Luke Skywalker karakterini kim canlandırmaktadır?",
+    "question_en": "Who plays Luke Skywalker in Star Wars (1977)?",
+    "options_tr": [
+      "Harrison Ford",
+      "Mark Hamill",
+      "Alec Guinness",
+      "Peter Cushing"
+    ],
+    "options_en": [
+      "Harrison Ford",
+      "Mark Hamill",
+      "Alec Guinness",
+      "Peter Cushing"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Luke Skywalker rolünü Mark Hamill canlandırmıştır.",
+    "explanation_en": "Luke Skywalker is portrayed by Mark Hamill.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q03",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Kaçakçı Han Solo karakterini kim canlandırmaktadır?",
+    "question_en": "Who plays the smuggler Han Solo?",
+    "options_tr": [
+      "Mark Hamill",
+      "Alec Guinness",
+      "Harrison Ford",
+      "David Prowse"
+    ],
+    "options_en": [
+      "Mark Hamill",
+      "Alec Guinness",
+      "Harrison Ford",
+      "David Prowse"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Millennium Falcon'ın kaptanı Han Solo'yu Harrison Ford oynamıştır.",
+    "explanation_en": "Han Solo is played by Harrison Ford.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q04",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Prenses Leia Organa rolünü hangi oyuncu canlandırmıştır?",
+    "question_en": "Which actress portrayed Princess Leia Organa?",
+    "options_tr": [
+      "Natalie Portman",
+      "Daisy Ridley",
+      "Sigourney Weaver",
+      "Carrie Fisher"
+    ],
+    "options_en": [
+      "Natalie Portman",
+      "Daisy Ridley",
+      "Sigourney Weaver",
+      "Carrie Fisher"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Prenses Leia Organa'yı Carrie Fisher canlandırmıştır.",
+    "explanation_en": "Princess Leia Organa was played by Carrie Fisher.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q05",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Yaşlı Jedi ustası Obi-Wan (Ben) Kenobi'yi kim canlandırmıştır?",
+    "question_en": "Who portrayed the elderly Jedi Master Obi-Wan (Ben) Kenobi?",
+    "options_tr": [
+      "Alec Guinness",
+      "Peter Cushing",
+      "Christopher Lee",
+      "Ewan McGregor"
+    ],
+    "options_en": [
+      "Alec Guinness",
+      "Peter Cushing",
+      "Christopher Lee",
+      "Ewan McGregor"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Obi-Wan Kenobi rolünü Sir Alec Guinness üstlenmiştir.",
+    "explanation_en": "Obi-Wan Kenobi was portrayed by Alec Guinness.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q06",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) filminin efsanevi müziklerini kim bestelemiştir?",
+    "question_en": "Who composed the iconic score for Star Wars (1977)?",
+    "options_tr": [
+      "Jerry Goldsmith",
+      "John Williams",
+      "Hans Zimmer",
+      "Howard Shore"
+    ],
+    "options_en": [
+      "Jerry Goldsmith",
+      "John Williams",
+      "Hans Zimmer",
+      "Howard Shore"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin müzikleri John Williams tarafından bestelenmiştir.",
+    "explanation_en": "The score was composed by John Williams.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q07",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Galaktik İmparatorluk'un gezegenleri yok edebilen dev uzay istasyonunun adı nedir?",
+    "question_en": "What is the name of the Galactic Empire's colossal planet-destroying space station?",
+    "options_tr": [
+      "Star Destroyer",
+      "Millennium Falcon",
+      "Ölüm Yıldızı (Death Star)",
+      "Executor"
+    ],
+    "options_en": [
+      "Star Destroyer",
+      "Millennium Falcon",
+      "Death Star",
+      "Executor"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İmparatorluğun gezegenleri yok edebilen devasa istasyonunun adı Ölüm Yıldızı'dır (Death Star).",
+    "explanation_en": "The Empire's colossal space station capable of destroying entire planets is the Death Star.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q08",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Prenses Leia'nın yardım mesajını taşıyan iki droidin adları nedir?",
+    "question_en": "What are the names of the two droids carrying Princess Leia's message and the Death Star plans?",
+    "options_tr": [
+      "BB-8 ve C-3PO",
+      "IG-88 ve C-3PO",
+      "K-2SO ve R2-D2",
+      "R2-D2 ve C-3PO"
+    ],
+    "options_en": [
+      "BB-8 and C-3PO",
+      "IG-88 and C-3PO",
+      "K-2SO and R2-D2",
+      "R2-D2 and C-3PO"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ölüm Yıldızı planlarını ve Leia'nın mesajını R2-D2 ve C-3PO taşır.",
+    "explanation_en": "R2-D2 and C-3PO escape with the Death Star plans and Leia's message.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q09",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Han Solo'nun Wookiee ortağı ve Millennium Falcon'ın yardımcı pilotu kimdir?",
+    "question_en": "Who is Han Solo's Wookiee partner and co-pilot of the Millennium Falcon?",
+    "options_tr": [
+      "Chewbacca",
+      "Greedo",
+      "Jabba",
+      "Yoda"
+    ],
+    "options_en": [
+      "Chewbacca",
+      "Greedo",
+      "Jabba",
+      "Yoda"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Han Solo'nun Wookiee ortağı Chewbacca'dır.",
+    "explanation_en": "Han Solo's Wookiee partner is Chewbacca.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q10",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Darth Vader'ın seslendirmesini yapan (ve başta jenerikte adı yazmayan) efsanevi ses sanatçısı kimdir?",
+    "question_en": "Who voiced Darth Vader in Star Wars (1977)?",
+    "options_tr": [
+      "David Prowse",
+      "James Earl Jones",
+      "Orson Welles",
+      "Christopher Lee"
+    ],
+    "options_en": [
+      "David Prowse",
+      "James Earl Jones",
+      "Orson Welles",
+      "Christopher Lee"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Darth Vader'ı fiziksel olarak David Prowse oynamış, seslendirmesini ise James Earl Jones yapmıştır.",
+    "explanation_en": "James Earl Jones provided the voice of Darth Vader (while David Prowse physically portrayed him).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q11",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Luke Skywalker'ın büyüdüğü çöl gezegeninin adı nedir?",
+    "question_en": "What is the name of the desert planet where Luke Skywalker grows up?",
+    "options_tr": [
+      "Alderaan",
+      "Yavin 4",
+      "Tatooine",
+      "Jakku"
+    ],
+    "options_en": [
+      "Alderaan",
+      "Yavin 4",
+      "Tatooine",
+      "Jakku"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Luke, amcası Owen ve yengesi Beru ile Tatooine çöl gezegeninde yaşar.",
+    "explanation_en": "Luke lives on the desert planet Tatooine with his aunt and uncle, Owen and Beru Lars.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q12",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Grand Moff Tarkin komutasındaki Ölüm Yıldızı, dev lazeriyle hangi gezegeni yok eder?",
+    "question_en": "Which planet does Grand Moff Tarkin obliterate with the Death Star's giant laser?",
+    "options_tr": [
+      "Tatooine",
+      "Coruscant",
+      "Yavin 4",
+      "Alderaan"
+    ],
+    "options_en": [
+      "Tatooine",
+      "Coruscant",
+      "Yavin 4",
+      "Alderaan"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Ölüm Yıldızı, Prenses Leia'nın memleketi olan Alderaan gezegenini yok eder.",
+    "explanation_en": "The Death Star, under Grand Moff Tarkin's command, obliterates Leia's homeworld Alderaan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q13",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Grand Moff Tarkin karakterini hangi İngiliz oyuncu canlandırmıştır?",
+    "question_en": "Which British actor portrayed Grand Moff Tarkin?",
+    "options_tr": [
+      "Peter Cushing",
+      "Alec Guinness",
+      "Christopher Lee",
+      "Donald Pleasence"
+    ],
+    "options_en": [
+      "Peter Cushing",
+      "Alec Guinness",
+      "Christopher Lee",
+      "Donald Pleasence"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Grand Moff Tarkin rolünü Peter Cushing oynamıştır.",
+    "explanation_en": "Grand Moff Tarkin was played by Peter Cushing.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q14",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Mos Eisley Cantina'da Han Solo ile karşı karşıya gelen ödül avcısının adı nedir?",
+    "question_en": "What is the name of the bounty hunter Han Solo confronts in the Mos Eisley Cantina?",
+    "options_tr": [
+      "Boba Fett",
+      "Greedo",
+      "Bossk",
+      "Dengar"
+    ],
+    "options_en": [
+      "Boba Fett",
+      "Greedo",
+      "Bossk",
+      "Dengar"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Han Solo, Cantina'da ödül avcısı Greedo ile karşılaşır.",
+    "explanation_en": "Han Solo has a standoff with the bounty hunter Greedo in the Cantina.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q15",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "1977 orijinal versiyonu ile 1997 değiştirilmiş versiyonu arasında hayranların 'Han Shot First' tartışmasına yol açan fark nedir?",
+    "question_en": "What difference between the 1977 original and 1997 altered version sparked the 'Han Shot First' debate?",
+    "options_tr": [
+      "Greedo'nun kaçması",
+      "Luke'un Greedo'yu vurması",
+      "1977'de sadece Han'ın ateş etmesi, 1997'de ise Greedo'nun önce ateş edip Han'ın karşılık vermesi",
+      "Chewbacca'nın ateş etmesi"
+    ],
+    "options_en": [
+      "Greedo escapes",
+      "Luke shoots Greedo",
+      "In 1977 only Han fires, whereas the 1997 version shows Greedo firing first before Han responds",
+      "Chewbacca fires"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "1977 orijinalinde yalnızca Han Solo ateş ederken, 1997 sürümünde Greedo'nun önce ateş ettiği gösterilmiştir.",
+    "explanation_en": "In the 1977 original, Han is the only one who fires, whereas the 1997 version depicts Greedo firing first.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q16",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Darth Vader'ın toplantı masasında Güç'ü kullanarak bir subayı boğarken söylediği ünlü replik nedir?",
+    "question_en": "What famous line does Darth Vader say while choking an Imperial officer at the conference table?",
+    "options_tr": [
+      "'You have failed me for the last time'",
+      "'Impressive, most impressive'",
+      "'The Force is strong with this one'",
+      "'I find your lack of faith disturbing'"
+    ],
+    "options_en": [
+      "'You have failed me for the last time'",
+      "'Impressive, most impressive'",
+      "'The Force is strong with this one'",
+      "'I find your lack of faith disturbing'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Darth Vader, Ölüm Yıldızı'nın gücünü övüp Güç'ü küçümseyen subaya 'I find your lack of faith disturbing' der.",
+    "explanation_en": "Vader says, 'I find your lack of faith disturbing,' while Force-choking the officer.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q17",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Luke Skywalker'ın Tatooine'deki amcası ve yengesinin adları nedir?",
+    "question_en": "What are the names of Luke Skywalker's aunt and uncle on Tatooine?",
+    "options_tr": [
+      "Owen ve Beru Lars",
+      "Bail ve Breha Organa",
+      "Cliegg ve Shmi Lars",
+      "Wedge ve Biggs"
+    ],
+    "options_en": [
+      "Owen and Beru Lars",
+      "Bail and Breha Organa",
+      "Cliegg and Shmi Lars",
+      "Wedge and Biggs"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Luke, nem çiftçileri Owen ve Beru Lars'ın yanında büyümüştür.",
+    "explanation_en": "Luke lives with moisture farmers Owen and Beru Lars.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q18",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Luke, R2-D2'yu temizlerken onun içinde kime hitaben bir kayıt bulur?",
+    "question_en": "While cleaning R2-D2, Luke discovers a recording from Leia asking for help from whom?",
+    "options_tr": [
+      "Han Solo",
+      "Obi-Wan Kenobi",
+      "Yoda",
+      "Mon Mothma"
+    ],
+    "options_en": [
+      "Han Solo",
+      "Obi-Wan Kenobi",
+      "Yoda",
+      "Mon Mothma"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Kayıtta Prenses Leia, Obi-Wan Kenobi'den yardım istemektedir.",
+    "explanation_en": "Luke discovers a recording of Leia requesting help from Obi-Wan Kenobi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q19",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tatooine'de kayıp R2-D2'yu ararken Luke'a saldıranlar kimlerdir?",
+    "question_en": "Who attacks Luke while he searches for the missing R2-D2 on Tatooine?",
+    "options_tr": [
+      "İmparatorluk askerleri",
+      "Jawalar",
+      "Kum İnsanları (Sand People)",
+      "Klon askerler"
+    ],
+    "options_en": [
+      "Imperial stormtroopers",
+      "Jawas",
+      "Sand People",
+      "Clone troopers"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Luke, Kum İnsanları (Sand People) tarafından saldırıya uğrar ve Ben (Obi-Wan) Kenobi tarafından kurtarılır.",
+    "explanation_en": "Luke is attacked by Sand People and rescued by Ben (Obi-Wan) Kenobi.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q20",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Asilerin gizli üssü hangi uyduda bulunmaktadır?",
+    "question_en": "On which moon is the Rebel Alliance's secret base located?",
+    "options_tr": [
+      "Endor",
+      "Dagobah",
+      "Hoth",
+      "Yavin 4"
+    ],
+    "options_en": [
+      "Endor",
+      "Dagobah",
+      "Hoth",
+      "Yavin 4"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İmparatorluk, Millennium Falcon'a yerleştirdiği takip cihazıyla asi üssünün Yavin 4 uydusunda olduğunu tespit eder.",
+    "explanation_en": "Using a tracking device on the Falcon, the Empire locates the rebel base on the moon Yavin 4.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q21",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ölüm Yıldızı'nın planlarında tespit edilen zayıf nokta nedir?",
+    "question_en": "What weakness is discovered in the Death Star schematics?",
+    "options_tr": [
+      "Doğrudan reaktöre giden küçük bir egzoz çıkışı (exhaust port)",
+      "Kalkan jeneratörü",
+      "Ana hangardaki kapı",
+      "Köprü kulesi"
+    ],
+    "options_en": [
+      "A small exhaust port leading directly to the reactor",
+      "The shield generator",
+      "The main hangar door",
+      "The bridge tower"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Planlar, doğrudan istasyonun ana reaktörüne giden küçük bir egzoz çıkışını ortaya koyar.",
+    "explanation_en": "Analysis reveals a small exhaust port that leads directly to the station's reactor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q22",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Han Solo ve Chewbacca başlangıçta neden Yavin 4'teki savaştan önce ayrılırlar?",
+    "question_en": "Why do Han Solo and Chewbacca initially leave before the Battle of Yavin?",
+    "options_tr": [
+      "Yakıtları bittiği için",
+      "Suç baronu Jabba the Hutt'a olan borçlarını ödemek için",
+      "İmparatorlukla anlaştıkları için",
+      "Alderaan'a gitmek için"
+    ],
+    "options_en": [
+      "They ran out of fuel",
+      "To pay off a debt to crime lord Jabba the Hutt",
+      "They made a deal with the Empire",
+      "To go to Alderaan"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Han ve Chewbacca, Jabba the Hutt'a olan borçlarını ödemek için ayrılır ancak son anda savaşa geri dönerler.",
+    "explanation_en": "Han and Chewbacca leave to pay off a debt to Jabba the Hutt, but unexpectedly return to save Luke.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q23",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Luke, Ölüm Yıldızı saldırısında hangi tip savaş uçağıyla uçar?",
+    "question_en": "What type of starfighter does Luke fly in the attack on the Death Star?",
+    "options_tr": [
+      "Y-wing",
+      "TIE fighter",
+      "X-wing",
+      "A-wing"
+    ],
+    "options_en": [
+      "Y-wing",
+      "TIE fighter",
+      "X-wing",
+      "A-wing"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Luke, Asilerin X-wing filosuna katılır.",
+    "explanation_en": "Luke joins the Rebellion's X-wing squadron.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q24",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Obi-Wan Kenobi, Ölüm Yıldızı'nda hangi görevi tamamladıktan sonra Darth Vader ile ışın kılıcı düellosunda ölür?",
+    "question_en": "Which task does Obi-Wan complete on the Death Star before being killed by Darth Vader?",
+    "options_tr": [
+      "Prenses Leia'yı kurtardıktan sonra",
+      "Tarkin'i esir aldıktan sonra",
+      "Reaktörü patlattıktan sonra",
+      "Çekim ışınını (tractor beam) devre dışı bıraktıktan sonra"
+    ],
+    "options_en": [
+      "After rescuing Leia",
+      "After capturing Tarkin",
+      "After blowing up the reactor",
+      "After deactivating the tractor beam"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Obi-Wan, Millennium Falcon'ı tutan çekim ışınını devre dışı bıraktıktan sonra Vader ile düelloda ölür.",
+    "explanation_en": "After disabling the tractor beam, Obi-Wan is killed by Darth Vader in a lightsaber duel.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q25",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) filminin bütçesi ve dünya çapındaki gişe hasılatı ne kadardır?",
+    "question_en": "What were the budget and worldwide box office gross of Star Wars (1977)?",
+    "options_tr": [
+      "11 milyon dolar bütçe, 775.4 milyon dolar hasılat",
+      "50 milyon dolar bütçe, 300 milyon dolar hasılat",
+      "5 milyon dolar bütçe, 150 milyon dolar hasılat",
+      "25 milyon dolar bütçe, 500 milyon dolar hasılat"
+    ],
+    "options_en": [
+      "$11 million budget, $775.4 million gross",
+      "$50 million budget, $300 million gross",
+      "$5 million budget, $150 million gross",
+      "$25 million budget, $500 million gross"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "11 milyon dolar bütçeyle çekilen film, 775.4 milyon dolar gişe hasılatı elde etmiştir.",
+    "explanation_en": "Made on an $11 million budget, the film grossed $775.4 million worldwide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q26",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Chewbacca'yı canlandıran Peter Mayhew (2.21 m boyunda) başlangıçta hangi rol için seçmelere girmişti?",
+    "question_en": "Which role did 7-foot-3-inch Peter Mayhew initially audition for before being cast as Chewbacca?",
+    "options_tr": [
+      "Luke Skywalker",
+      "Darth Vader",
+      "Grand Moff Tarkin",
+      "R2-D2"
+    ],
+    "options_en": [
+      "Luke Skywalker",
+      "Darth Vader",
+      "Grand Moff Tarkin",
+      "R2-D2"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Mayhew başlangıçta Darth Vader için seçmelere girmiş, ancak boyu nedeniyle hemen Chewbacca rolüne seçilmiştir.",
+    "explanation_en": "Mayhew initially auditioned for Darth Vader, but was quickly cast as Chewbacca due to his stature.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q27",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Peter Mayhew, Chewbacca'nın hareketlerini ve tavırlarını nerede gözlemlediği hayvanlardan modellemiştir?",
+    "question_en": "Where did Peter Mayhew observe gorillas and bears to model Chewbacca's mannerisms?",
+    "options_tr": [
+      "Bir sirkte",
+      "Vahşi doğa belgesellerinde",
+      "Bir hayvanat bahçesinde (at a zoo)",
+      "Bir çiftlikte"
+    ],
+    "options_en": [
+      "At a circus",
+      "In wildlife documentaries",
+      "At a zoo",
+      "On a farm"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Mayhew, Chewbacca'nın hareketlerini bir hayvanat bahçesinde gözlemlediği gorillerden ve ayılardan modellemiştir.",
+    "explanation_en": "Mayhew modeled his performance on the mannerisms of gorillas and bears he observed at a zoo.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q28",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Vücut geliştirici David Prowse'a başlangıçta Chewbacca rolü teklif edildiğinde neden reddetmiştir?",
+    "question_en": "Why did bodybuilder David Prowse turn down the role of Chewbacca?",
+    "options_tr": [
+      "Kostümü sevmediği için",
+      "Boyu kısa olduğu için",
+      "Ücreti düşük bulduğu için",
+      "Darth Vader'ı oynamak istediği için"
+    ],
+    "options_en": [
+      "He disliked the costume",
+      "He was too short",
+      "The pay was too low",
+      "In favor of playing Darth Vader"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "David Prowse, Chewbacca rolünü geri çevirip Darth Vader'ı oynamayı tercih etmiştir.",
+    "explanation_en": "David Prowse turned down Chewbacca in favor of playing Darth Vader.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q29",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "James Earl Jones, Darth Vader'ın tüm repliklerini ne kadar sürede kaydetmiş ve neden jenerikte adının yazmamasını istemiştir?",
+    "question_en": "How long did James Earl Jones take to record Darth Vader's lines, and why did he elect to go uncredited?",
+    "options_tr": [
+      "Tek bir günde; performansını yalnızca 'özel efekt' olarak gördüğü için",
+      "Bir ayda; rolü küçük gördüğü için",
+      "Bir haftada; sözleşme gereği",
+      "Üç günde; utandığı için"
+    ],
+    "options_en": [
+      "In a single day; he considered his performance merely 'special effects'",
+      "One month; he thought the role was small",
+      "One week; contractual obligation",
+      "Three days; he was embarrassed"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Jones tüm repliklerini tek bir günde kaydetmiş ve performansını sadece 'özel efekt' saydığı için jenerikte adını yazdırmamıştır.",
+    "explanation_en": "Jones recorded all his lines in a single day and went uncredited because he considered his performance merely 'special effects.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q30",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "R2-D2'yu canlandıran Kenny Baker'ın boyu ne kadardı?",
+    "question_en": "How tall was Kenny Baker, who played R2-D2?",
+    "options_tr": [
+      "1.50 metre",
+      "1.12 metre (3 ft 8 in)",
+      "1.35 metre",
+      "0.90 metre"
+    ],
+    "options_en": [
+      "1.50 m",
+      "1.12 m (3 ft 8 in)",
+      "1.35 m",
+      "0.90 m"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1.12 metre (3 ft 8 in) boyundaki Kenny Baker, mülakatın hemen ardından R2-D2 rolünü almıştır.",
+    "explanation_en": "At 3 feet 8 inches (1.12 m), Kenny Baker was immediately offered the role of R2-D2.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q31",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) filminin kurgusunu kimler yapmıştır?",
+    "question_en": "Who edited Star Wars (1977)?",
+    "options_tr": [
+      "Thelma Schoonmaker ve Lee Smith",
+      "George Lucas ve Walter Murch",
+      "Paul Hirsch, Marcia Lucas ve Richard Chew",
+      "Conrad Buff ve Pietro Scalia"
+    ],
+    "options_en": [
+      "Thelma Schoonmaker and Lee Smith",
+      "George Lucas and Walter Murch",
+      "Paul Hirsch, Marcia Lucas, and Richard Chew",
+      "Conrad Buff and Pietro Scalia"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin kurgusu Paul Hirsch, Marcia Lucas ve Richard Chew tarafından yapılmıştır.",
+    "explanation_en": "The film was edited by Paul Hirsch, Marcia Lucas, and Richard Chew.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q32",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) filminin yapımcısı kimdir?",
+    "question_en": "Who produced Star Wars (1977)?",
+    "options_tr": [
+      "Rick McCallum",
+      "Frank Marshall",
+      "Kathleen Kennedy",
+      "Gary Kurtz"
+    ],
+    "options_en": [
+      "Rick McCallum",
+      "Frank Marshall",
+      "Kathleen Kennedy",
+      "Gary Kurtz"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Filmin yapımcılığını Gary Kurtz üstlenmiştir.",
+    "explanation_en": "The film was produced by Gary Kurtz.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q33",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) filminin görüntü yönetmeni kimdir?",
+    "question_en": "Who was the cinematographer of Star Wars (1977)?",
+    "options_tr": [
+      "Gilbert Taylor",
+      "Vilmos Zsigmond",
+      "Gordon Willis",
+      "Douglas Slocombe"
+    ],
+    "options_en": [
+      "Gilbert Taylor",
+      "Vilmos Zsigmond",
+      "Gordon Willis",
+      "Douglas Slocombe"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin görüntü yönetmeni Gilbert Taylor'dır.",
+    "explanation_en": "The cinematography was by Gilbert Taylor.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q34",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) filminin ABD'deki vizyon tarihi nedir?",
+    "question_en": "What was the U.S. release date of Star Wars (1977)?",
+    "options_tr": [
+      "4 Temmuz 1977",
+      "25 Mayıs 1977",
+      "21 Aralık 1977",
+      "15 Mart 1977"
+    ],
+    "options_en": [
+      "July 4, 1977",
+      "May 25, 1977",
+      "December 21, 1977",
+      "March 15, 1977"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Film, 25 Mayıs 1977 tarihinde vizyona girmiştir.",
+    "explanation_en": "Star Wars was released on May 25, 1977.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q35",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin süresi kaç dakikadır?",
+    "question_en": "What is the running time of Star Wars (1977)?",
+    "options_tr": [
+      "105 dakika",
+      "140 dakika",
+      "121 dakika",
+      "155 dakika"
+    ],
+    "options_en": [
+      "105 minutes",
+      "140 minutes",
+      "121 minutes",
+      "155 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Filmin orijinal süresi 121 dakikadır.",
+    "explanation_en": "The running time of the 1977 film is 121 minutes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q36",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "C-3PO karakterini canlandıran oyuncu kimdir?",
+    "question_en": "Who portrayed C-3PO in Star Wars?",
+    "options_tr": [
+      "Kenny Baker",
+      "Frank Oz",
+      "Peter Mayhew",
+      "Anthony Daniels"
+    ],
+    "options_en": [
+      "Kenny Baker",
+      "Frank Oz",
+      "Peter Mayhew",
+      "Anthony Daniels"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "C-3PO'yu Anthony Daniels canlandırmıştır.",
+    "explanation_en": "Anthony Daniels portrayed C-3PO.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q37",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Luke'un Yavin 4 savaşında torpidoları egzoz deliğine nişanlarken kimin ruhundan rehberlik alır?",
+    "question_en": "Whose spirit guides Luke as he uses the Force to aim his torpedoes into the Death Star's exhaust port?",
+    "options_tr": [
+      "Obi-Wan Kenobi'nin",
+      "Anakin Skywalker'ın",
+      "Yoda'nın",
+      "Qui-Gon Jinn'in"
+    ],
+    "options_en": [
+      "Obi-Wan Kenobi's",
+      "Anakin Skywalker's",
+      "Yoda's",
+      "Qui-Gon Jinn's"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Obi-Wan Kenobi'nin ruhu Luke'a Güç'ü kullanması için rehberlik eder.",
+    "explanation_en": "Guided by Obi-Wan's spirit, Luke uses the Force to aim his torpedoes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q38",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Filmin sonundaki törende Prenses Leia, kahramanlıkları için kimlere madalya takar?",
+    "question_en": "Whom does Leia award medals for heroism in the final ceremony?",
+    "options_tr": [
+      "Luke ve Obi-Wan'a",
+      "Luke ve Han'a",
+      "R2-D2 ve C-3PO'ya",
+      "Wedge ve Biggs'e"
+    ],
+    "options_en": [
+      "Luke and Obi-Wan",
+      "Luke and Han",
+      "R2-D2 and C-3PO",
+      "Wedge and Biggs"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Zafer töreninde Leia, Luke Skywalker ve Han Solo'ya madalya verir.",
+    "explanation_en": "In a triumphant ceremony, Leia awards Luke and Han medals for their heroism.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q39",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Luke ve Obi-Wan, Tatooine'den ayrılmak için Han Solo'yu nerede kiralarlar?",
+    "question_en": "Where do Luke and Obi-Wan hire Han Solo to get off Tatooine?",
+    "options_tr": [
+      "Anchorhead",
+      "Jabba'nın Sarayı",
+      "Mos Eisley",
+      "Cloud City"
+    ],
+    "options_en": [
+      "Anchorhead",
+      "Jabba's Palace",
+      "Mos Eisley",
+      "Cloud City"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "İkili, Mos Eisley uzay limanına giderek Han Solo ve Chewbacca'yı kiralar.",
+    "explanation_en": "Luke and Obi-Wan travel to Mos Eisley and hire Han Solo and Chewbacca.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q40",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Luke başlangıçta Obi-Wan'ın Alderaan'a gitme teklifini neden reddeder, sonra fikrini ne değiştirir?",
+    "question_en": "Why does Luke quickly change his mind and decide to accompany Obi-Wan after initially declining?",
+    "options_tr": [
+      "Han Solo ikna ettiği için",
+      "Leia'yı rüyasında gördüğü için",
+      "R2-D2 kaybolduğu için",
+      "İmparatorluk askerlerinin ailesini öldürüp evini yakması üzerine"
+    ],
+    "options_en": [
+      "Han Solo convinces him",
+      "He dreams of Leia",
+      "Because R2-D2 goes missing",
+      "After Imperial stormtroopers murder his family and destroy his home"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "İmparatorluk askerlerinin droidleri ararken amcası ve yengesini öldürüp evini yakması üzerine Luke teklifi kabul eder.",
+    "explanation_en": "He changes his mind after Imperial stormtroopers murder his family and destroy his home while searching for the droids.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q41",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "Star Wars'un 2012 sonrası sürümlerinde Greedo'nun Han Solo'ya ateş etmeden önce eklenen meşhur kelimesi (viral replik) nedir?",
+    "question_en": "What viral word was added to Greedo's dialogue before shooting at Han Solo in later editions?",
+    "options_tr": [
+      "Maclunkey",
+      "Utini",
+      "Bantha",
+      "Gonk"
+    ],
+    "options_en": [
+      "Maclunkey",
+      "Utini",
+      "Bantha",
+      "Gonk"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Greedo'nun sonradan eklenen 'Maclunkey' repliği sosyal medyada ve meme kültüründe viral olmuştur.",
+    "explanation_en": "Greedo's added line 'Maclunkey' became a widely shared viral meme.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q42",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Obi-Wan Kenobi, Luke'a babasına ait hangi Jedi silahını verir?",
+    "question_en": "What signature Jedi weapon belonging to his father does Obi-Wan give Luke?",
+    "options_tr": [
+      "Blaster tabanca",
+      "Işın kılıcı (lightsaber)",
+      "Holocron",
+      "Kalkan"
+    ],
+    "options_en": [
+      "Blaster pistol",
+      "Lightsaber",
+      "Holocron",
+      "Shield"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Obi-Wan, Luke'a babasının ışın kılıcını verir.",
+    "explanation_en": "Obi-Wan gives Luke his father's lightsaber, the Jedi's signature weapon.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q43",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Ölüm Yıldızı, Millennium Falcon'ı yörüngeye çekerken ne kullanır?",
+    "question_en": "What does the Death Star use to capture the Millennium Falcon?",
+    "options_tr": [
+      "İyon topu",
+      "Kanca",
+      "Çekim ışını (tractor beam)",
+      "Hiperuzay ağı"
+    ],
+    "options_en": [
+      "Ion cannon",
+      "Grappling hook",
+      "Tractor beam",
+      "Hyperspace net"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Ölüm Yıldızı, Millennium Falcon'ı çekim ışını (tractor beam) ile yakalar.",
+    "explanation_en": "The Death Star captures the Falcon with a tractor beam.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q44",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Millennium Falcon'a saldıran Darth Vader liderliğindeki İmparatorluk savaş uçaklarının adı nedir?",
+    "question_en": "What type of Imperial fighters does Darth Vader lead in the Battle of Yavin?",
+    "options_tr": [
+      "X-wing",
+      "Star Destroyer",
+      "Millennium Falcon",
+      "TIE fighter"
+    ],
+    "options_en": [
+      "X-wing",
+      "Star Destroyer",
+      "Millennium Falcon",
+      "TIE fighter"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Darth Vader, bir TIE fighter filosuna liderlik ederek asi gemilerine saldırır.",
+    "explanation_en": "Vader leads a squadron of TIE fighters and destroys several rebel ships.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q45",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) filminin yapım şirketi hangisidir?",
+    "question_en": "Which production company made Star Wars (1977)?",
+    "options_tr": [
+      "Lucasfilm Ltd.",
+      "Industrial Light & Magic",
+      "Pixar",
+      "Miramax"
+    ],
+    "options_en": [
+      "Lucasfilm Ltd.",
+      "Industrial Light & Magic",
+      "Pixar",
+      "Miramax"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Filmin yapım şirketi George Lucas'ın kurduğu Lucasfilm Ltd.'dir.",
+    "explanation_en": "The film was produced by Lucasfilm Ltd.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q46",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) filminin dağıtımını hangi stüdyo yapmıştır?",
+    "question_en": "Which studio distributed Star Wars (1977)?",
+    "options_tr": [
+      "Universal Pictures",
+      "Twentieth Century-Fox",
+      "Warner Bros.",
+      "Paramount Pictures"
+    ],
+    "options_en": [
+      "Universal Pictures",
+      "Twentieth Century-Fox",
+      "Warner Bros.",
+      "Paramount Pictures"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Filmin dağıtımını Twentieth Century-Fox üstlenmiştir.",
+    "explanation_en": "The film was distributed by Twentieth Century-Fox.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q47",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Prenses Leia, İmparatorluk güçleri gemisini ele geçirdiğinde kim tarafından esir alınır?",
+    "question_en": "Under whose command is Princess Leia's ship intercepted and she taken prisoner?",
+    "options_tr": [
+      "Grand Moff Tarkin",
+      "İmparator Palpatine",
+      "Darth Vader",
+      "Boba Fett"
+    ],
+    "options_en": [
+      "Grand Moff Tarkin",
+      "Emperor Palpatine",
+      "Darth Vader",
+      "Boba Fett"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Darth Vader komutasındaki İmparatorluk güçleri Leia'nın gemisini ele geçirip onu esir alır.",
+    "explanation_en": "Imperial forces under Darth Vader's command intercept her ship and take Leia prisoner.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q48",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Tatooine'de R2-D2 ve C-3PO'yu yakalayıp Lars çiftliğine satan tüccarlar kimlerdir?",
+    "question_en": "Which traders capture the droids on Tatooine and sell them to Owen and Beru Lars?",
+    "options_tr": [
+      "Kum İnsanları",
+      "Ödül avcıları",
+      "Wookieeler",
+      "Jawalar (Jawa traders)"
+    ],
+    "options_en": [
+      "Sand People",
+      "Bounty hunters",
+      "Wookiees",
+      "Jawa traders"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Jawa tüccarları iki droidi yakalayıp nem çiftçileri Owen ve Beru Lars'a satarlar.",
+    "explanation_en": "Jawa traders capture the droids and sell them to moisture farmers Owen and Beru Lars.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q49",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Obi-Wan Kenobi'nin Tatooine'de münzevi olarak yaşarken kullandığı takma ad nedir?",
+    "question_en": "What name does the elderly hermit Obi-Wan go by on Tatooine?",
+    "options_tr": [
+      "Ben Kenobi",
+      "Boba Kenobi",
+      "Qui-Gon",
+      "Bail"
+    ],
+    "options_en": [
+      "Ben Kenobi",
+      "Boba Kenobi",
+      "Qui-Gon",
+      "Bail"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Yaşlı münzevi Ben Kenobi, Luke'u kurtardıktan sonra kendisinin Obi-Wan olduğunu açıklar.",
+    "explanation_en": "The elderly hermit Ben Kenobi rescues Luke and soon reveals himself as Obi-Wan.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "movie_029_q50",
+    "showId": "movie_029",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_movies"
+    ],
+    "genres": [
+      "sci_fi",
+      "fantasy"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Star Wars (1977) daha sonra hangi alt başlıkla yeniden adlandırılmıştır?",
+    "question_en": "Under what full title was the 1977 film Star Wars later retitled?",
+    "options_tr": [
+      "Episode I – The Phantom Menace",
+      "Episode IV – A New Hope",
+      "Episode V – The Empire Strikes Back",
+      "Episode VI – Return of the Jedi"
+    ],
+    "options_en": [
+      "Episode I – The Phantom Menace",
+      "Episode IV – A New Hope",
+      "Episode V – The Empire Strikes Back",
+      "Episode VI – Return of the Jedi"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "1977 yapımı film daha sonra 'Star Wars: Episode IV – A New Hope' olarak adlandırılmıştır.",
+    "explanation_en": "The film was later retitled 'Star Wars: Episode IV – A New Hope.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "show_043_q01",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mad Men dizisinin başkahramanı Don Draper'ın Kore Savaşı'nda ölen komutanının kimliğini almadan önceki gerçek adı nedir?",
+    "question_en": "What is Don Draper's real birth name before he assumed his commanding officer's identity during the Korean War?",
+    "options_tr": [
+      "Richard 'Dick' Whitman",
+      "Roger Sterling",
+      "Donald Francis",
+      "Pete Campbell"
+    ],
+    "options_en": [
+      "Richard 'Dick' Whitman",
+      "Roger Sterling",
+      "Donald Francis",
+      "Pete Campbell"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Dick Whitman, Kore Savaşı'ndaki bir pusu sırasında ölen Teğmen Don Draper'ın künyesini alıp yeni bir hayata başlar.",
+    "explanation_en": "Dick Whitman took the identity of his fallen commanding officer, Lt. Don Draper, to escape his past.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q02",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Don Draper, 1960'larda New York'ta Madison Avenue'daki hangi reklam ajansında yaratıcı direktör olarak çalışmaya başlar?",
+    "question_en": "At which Manhattan advertising agency does Don Draper work as creative director at the start of Mad Men?",
+    "options_tr": [
+      "McCann Erickson",
+      "Sterling Cooper",
+      "Cutler Gleason and Chaough",
+      "Leo Burnett"
+    ],
+    "options_en": [
+      "McCann Erickson",
+      "Sterling Cooper",
+      "Cutler Gleason and Chaough",
+      "Leo Burnett"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Roger Sterling ve Bertram Cooper'ın kurduğu Sterling Cooper, daha sonra SCDP ve SC&P adlarını alır.",
+    "explanation_en": "Don starts at Sterling Cooper, which later evolves into Sterling Cooper Draper Pryce (SCDP).",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q03",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mad Men'de Don Draper rolünü canlandıran aktör kimdir?",
+    "question_en": "Which actor stars as Don Draper in Mad Men?",
+    "options_tr": [
+      "Vincent Kartheiser",
+      "John Slattery",
+      "Jon Hamm",
+      "Jared Harris"
+    ],
+    "options_en": [
+      "Vincent Kartheiser",
+      "John Slattery",
+      "Jon Hamm",
+      "Jared Harris"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Jon Hamm, Don Draper rolüyle 8 Emmy adaylığının ardından final sezonuyla 2015'te Primetime Emmy ödülünü kazandı.",
+    "explanation_en": "Jon Hamm portrayed Don Draper, winning the Primetime Emmy Award for the final season.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q04",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Don Draper'ın sekreteri olarak işe başlayıp kendi yeteneğiyle reklam yazarlığına (copywriter) yükselen karakter kimdir?",
+    "question_en": "Which character starts as Don Draper's secretary and rises to become an accomplished copywriter at the agency?",
+    "options_tr": [
+      "Megan Calvet",
+      "Joan Holloway",
+      "Betty Draper",
+      "Peggy Olson"
+    ],
+    "options_en": [
+      "Megan Calvet",
+      "Joan Holloway",
+      "Betty Draper",
+      "Peggy Olson"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Elisabeth Moss'un canlandırdığı Peggy Olson, 'Belle Jolie' ruj kampanyasından başlayarak ajansın en parlak yazarlarından biri olur.",
+    "explanation_en": "Elisabeth Moss plays Peggy Olson, who rises from Don's secretary to copy chief.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q05",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Don Draper'ın neredeyse her akşam ve çalışma saatinde barlarda ya da ofisinde tercih ettiği klasik kokteyl nedir?",
+    "question_en": "What classic whiskey cocktail is Don Draper most famously seen ordering and making throughout the series?",
+    "options_tr": [
+      "Old Fashioned",
+      "Cosmopolitan",
+      "Mojito",
+      "Bloody Mary"
+    ],
+    "options_en": [
+      "An Old Fashioned",
+      "A Cosmopolitan",
+      "A Mojito",
+      "A Bloody Mary"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "'My Old Kentucky Home' bölümünde Don bizzat barın arkasına geçip Conrad Hilton'a ve kendisine Old Fashioned hazırlar.",
+    "explanation_en": "Don's signature cocktail is the Old Fashioned, which he even mixes behind the bar in 'My Old Kentucky Home.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q06",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "text",
+    "question_tr": "Mad Men'in açılış jeneriğinde gökdelenlerin arasından düşen siyah-beyaz iş adamı silüetine eşlik eden RJD2 parçasının adı nedir?",
+    "question_en": "What is the title of the instrumental RJD2 track featured in Mad Men's opening title sequence?",
+    "options_tr": [
+      "Smoke Gets in Your Eyes",
+      "A Beautiful Mine",
+      "Ghostwriter",
+      "Mad World"
+    ],
+    "options_en": [
+      "Smoke Gets in Your Eyes",
+      "A Beautiful Mine",
+      "Ghostwriter",
+      "Mad World"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Saul Bass'ın Hitchcock afişlerinden ilham alan açılış jeneriğinde RJD2'nun 'A Beautiful Mine' parçası çalar.",
+    "explanation_en": "The opening titles feature an edited version of RJD2's 'A Beautiful Mine.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q07",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki eski döner slayt projektörü (Carousel), Don Draper'ın 1. sezon finalinde 'Zaman makinesi' olarak tanımladığı ve herkesi ağlattığı hangi sunumunu simgeler?",
+    "question_en": "Which famous Season 1 finale pitch—where Don calls the device 'a time machine'—does this circular slide projector symbolize?",
+    "options_tr": [
+      "Hershey's sunumu",
+      "Lucky Strike sunumu",
+      "Kodak Carousel sunumu ('Nostalgia')",
+      "Coca-Cola sunumu"
+    ],
+    "options_en": [
+      "The Hershey's pitch",
+      "The Lucky Strike pitch",
+      "The Kodak Carousel ('Nostalgia') pitch",
+      "The Coca-Cola pitch"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Don, kendi aile fotoğraflarını döndürerek nostaljinin 'eski bir yaradan gelen acı' olduğunu anlatır ve müşteriyi gözyaşlarına boğar.",
+    "explanation_en": "Using his own family slides, Don pitches Kodak's slide wheel as a 'Carousel' time machine, moving the room to tears.",
+    "imageAsset": "assets/images/questions/show_043_q07.png",
+    "visualPrompt_en": "1960s circular carousel slide projector casting a warm beam of light in a dark wood-paneled conference room, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q08",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki cam küllük, daktilo ve viski bardağı, 1960'lar Madison Avenue ofis kültürünün merkezindeki hangi sigara markasının Sterling Cooper'ın en büyük müşterisi olduğunu hatırlatır?",
+    "question_en": "Which cigarette brand was Sterling Cooper's biggest account, accounting for over half of the firm's billings in early seasons?",
+    "options_tr": [
+      "Chesterfield",
+      "Marlboro",
+      "Camel",
+      "Lucky Strike"
+    ],
+    "options_en": [
+      "Chesterfield",
+      "Marlboro",
+      "Camel",
+      "Lucky Strike"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Pilot bölümde Don, sağlık uyarılarına karşı Lucky Strike için 'It's toasted' (Kavrulmuştur) sloganını bularak günü kurtarır.",
+    "explanation_en": "Lucky Strike was the agency's cornerstone account until it pulled out in Season 4.",
+    "imageAsset": "assets/images/questions/show_043_q08.png",
+    "visualPrompt_en": "Vintage 1960s heavy glass ashtray with a burning cigarette beside a rocks glass of amber whiskey and a manual typewriter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q09",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 5. sezonun 'Dark Shadows' bölümünde metin yazarı Michael Ginsberg'in 'Senin için üzülüyorum' demesi üzerine Don Draper'ın verdiği en acımasız repliği simgeler; Don ne der?",
+    "question_en": "In Season 5's 'Dark Shadows,' when copywriter Michael Ginsberg tells Don 'I feel sorry for you,' what famously cutting reply does Don deliver?",
+    "options_tr": [
+      "'Seni hiç düşünmüyorum bile.' ('I don't think about you at all.')",
+      "'Ben de senin için üzülüyorum.'",
+      "'Kovuldun.'",
+      "'Ajans benim.'"
+    ],
+    "options_en": [
+      "'I don't think about you at all.'",
+      "'I feel sorry for you too.'",
+      "'You're fired.'",
+      "'I own this agency.'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Don, Ginsberg'in Sno Ball fikrini çöpe atıp kendi fikrini sunduktan sonra asansörde bu efsanevi repliği söyler.",
+    "explanation_en": "Inside the elevator, Don delivers one of TV's coldest put-downs: 'I don't think about you at all.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_043_q09.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated smooth, icy baritone voice speaking calmly inside a closing elevator."
+  },
+  {
+    "id": "show_043_q10",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 1,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 4. sezonda Don Draper'ın ajansa her zaman öğütlediği ve aynı zamanda Stephanie'ye söylediği o iki kelimelik yaşam felsefesini simgeler; Don kötü bir olaydan sonra ne der?",
+    "question_en": "What two-part motto does Don Draper famously give Peggy in the hospital—and repeat throughout the series—about burying painful events?",
+    "options_tr": [
+      "'Her şeyi yaz ve sakla.'",
+      "'Bu hiç olmamış gibi şaşıracaksın. İleriye bakmaya devam et.' ('It will shock you how much it never happened.')",
+      "'Geçmişi asla unutma.'",
+      "'Bir içki iç ve uyu.'"
+    ],
+    "options_en": [
+      "'Write everything down.'",
+      "'It will shock you how much it never happened. Move forward.'",
+      "'Never forget the past.'",
+      "'Have a drink and sleep.'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Don, Peggy'ye ve kendine her travmanın ardından 'İleriye devam et, bu hiç olmamış gibi şaşıracaksın' diyerek geçmişini bastırır.",
+    "explanation_en": "Don tells Peggy to move forward, insisting, 'It will shock you how much it never happened.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_043_q10.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated crisp leather briefcase snap followed by confident footsteps."
+  },
+  {
+    "id": "show_043_q11",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Pilot bölümde Don Draper, Reader's Digest'in sigaranın kansere yol açtığına dair haberine rağmen Lucky Strike için hangi 2 kelimelik sloganı uydurur?",
+    "question_en": "In the pilot episode, how does Don Draper save the Lucky Strike account amid health scares by inventing a two-word slogan?",
+    "options_tr": [
+      "'Pure gold.'",
+      "'Smoke free.'",
+      "'It's toasted.' ('Kavrulmuştur.')",
+      "'Doctor's choice.'"
+    ],
+    "options_en": [
+      "'Pure gold.'",
+      "'Smoke free.'",
+      "'It's toasted.'",
+      "'Doctor's choice.'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Diğer tüm markaların tütününün de kavrulduğunu söyleyen müşteriye Don, 'Diğerleri zehirli, Lucky Strike ise kavrulmuş' diyerek reklamcılık dehasını gösterir.",
+    "explanation_en": "Don pivots away from health claims entirely with 'It's toasted,' noting that other brands are poisonous while Lucky Strike is toasted.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q12",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Don Draper, 1. sezonda Lucky Strike galibiyetinin ardından Peggy'ye ilham kaynağını hangi üç kelimelik cümleyle açıklar?",
+    "question_en": "In Season 1's pilot, what three-word line does Don Draper use to explain to Peggy where his creative inspiration comes from?",
+    "options_tr": [
+      "'Rekabet her şeydir.'",
+      "'Alkol zihnimi açar.'",
+      "'Para beni motive eder.'",
+      "'Korku hayal gücümü tetikler.' ('Fear stimulates my imagination.')"
+    ],
+    "options_en": [
+      "'Rivalry is everything.'",
+      "'Whiskey clears my mind.'",
+      "'Money motivates me.'",
+      "'Fear stimulates my imagination.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Don, son teslim tarihinin ve müşteri kaybetme korkusunun yaratıcılığını beslediğini söyler.",
+    "explanation_en": "Don explains his Lucky Strike breakthrough to Peggy by saying, 'Fear stimulates my imagination.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q13",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Peggy Olson ile Don Draper'ın 4. sezonun 'The Suitcase' bölümünde bütün gece ofiste kalıp Samsonite bavul kampanyası üzerinde çalıştıkları gece neyi öğrenirler?",
+    "question_en": "In Season 4's acclaimed episode 'The Suitcase,' what personal tragedy does Don learn about while pulling an all-nighter with Peggy?",
+    "options_tr": [
+      "Kaliforniya'daki gerçek Don Draper'ın eşi Anna Draper'ın kanserden öldüğünü",
+      "Betty'nin tekrar evlendiğini",
+      "Roger'ın kalp krizi geçirdiğini",
+      "Ajansın iflas ettiğini"
+    ],
+    "options_en": [
+      "That Anna Draper, the real Don Draper's widow in California, has died of cancer",
+      "That Betty remarried",
+      "That Roger had a heart attack",
+      "That the agency went bankrupt"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Don ve Peggy'nin el ele tutuşup ağladığı bu bölüm, dizinin en iyi bölümü olarak sıkça anılır.",
+    "explanation_en": "'The Suitcase' peaks as Don breaks down in Peggy's arms upon learning Anna Draper has passed away.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q14",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "5. sezonda Don Draper'ın ikinci eşi Megan'ın (Jessica Paré), Don'ın 40. doğum günü partisinde tüm ajans çalışanları önünde Fransızca seslendirdiği şarkı hangisidir?",
+    "question_en": "In Season 5, what French song does Megan Draper perform for Don at his surprise 40th birthday party?",
+    "options_tr": [
+      "La Vie en Rose",
+      "Zou Bisou Bisou",
+      "Non, je ne regrette rien",
+      "Comme d'habitude"
+    ],
+    "options_en": [
+      "La Vie en Rose",
+      "Zou Bisou Bisou",
+      "Non, je ne regrette rien",
+      "Comme d'habitude"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Megan'ın 'Zou Bisou Bisou' performansı Don'ı utandırırken Roger ve iş arkadaşları ertesi gün ofiste şarkıyla dalga geçer.",
+    "explanation_en": "Megan's sultry 'Zou Bisou Bisou' performance mortifies Don and becomes an instant office joke.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q15",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Sterling Cooper'ın eksantrik kıdemli ortağı Bertram Cooper (Robert Morse), kendi ofisine girecek herkesten—müşteriler dahil—ne yapmasını ister?",
+    "question_en": "What strict rule does eccentric senior partner Bertram Cooper enforce for anyone entering his Japanese-decorated office?",
+    "options_tr": [
+      "Kravatını gevşetmesini",
+      "Şapkasını takmasını",
+      "Ayakkabılarını çıkarmasını",
+      "Ceketini asmasını"
+    ],
+    "options_en": [
+      "Loosening their tie",
+      "Wearing a hat",
+      "Removing their shoes",
+      "Hanging up their coat"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Japon kültürüne hayran olan Bert Cooper'ın ofisine Don ve Roger bile çoraplarıyla girer.",
+    "explanation_en": "Fascinated by Japanese culture, Bert Cooper requires everyone—including clients—to take off their shoes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q16",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "Don Draper, 'Mutluluk nedir?' sorusunu 5. sezonda bir reklam sunumunda nasıl tanımlar?",
+    "question_en": "How does Don Draper famously define 'happiness' during an advertising pitch?",
+    "options_tr": [
+      "'Mutluluk başarılı bir kampanyadır.'",
+      "'Mutluluk yeni bir arabadır.'",
+      "'Mutluluk çocukluk anılarıdır.'",
+      "'Mutluluk, daha fazla mutluluğa ihtiyaç duymadan hemen önceki andır.'"
+    ],
+    "options_en": [
+      "'Happiness is a successful campaign.'",
+      "'Happiness is a new car.'",
+      "'Happiness is childhood memories.'",
+      "'Happiness is just a moment before you need more happiness.'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Hayranların en çok paylaştığı bu Don Draper sözü, reklamcılığın ve Don'ın kendi doyumsuz ruhunun özetidir.",
+    "explanation_en": "Don defines happiness in consumerism—and his own life—as 'a moment before you need more happiness.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q17",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "text",
+    "question_tr": "3. sezonda John Deere marka bir çim biçme makinesinin Sterling Cooper ofisinin içinde kontrolden çıkıp Britanyalı yönetici Guy MacKendrick'in ayağını ezdiği bölümün adı nedir?",
+    "question_en": "In Season 3, in which infamous episode does a secretary accidentally drive a John Deere riding mower over British executive Guy MacKendrick's foot inside the office?",
+    "options_tr": [
+      "Guy Walks Into an Advertising Agency",
+      "Shut the Door. Have a Seat.",
+      "The Gypsy and the Hobo",
+      "Souvenir"
+    ],
+    "options_en": [
+      "Guy Walks Into an Advertising Agency",
+      "Shut the Door. Have a Seat.",
+      "The Gypsy and the Hobo",
+      "Souvenir"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Bu kanlı kazadan sonra yönetim ekibi 'Bir daha asla golf oynayamayacak' diyerek adamın kariyerini bir anda bitirir.",
+    "explanation_en": "Lois crashes the lawnmower into Guy's foot in 'Guy Walks Into an Advertising Agency,' ending his career instantly.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q18",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki el yazısı 'The New York Times' tam sayfa ilan taslağı ve sönmüş sigara, 4. sezonda Lucky Strike'ı kaybettikten sonra Don Draper'ın yazdığı hangi meşhur mektubu simgeler?",
+    "question_en": "Which Season 4 turning point does this full-page newspaper ad draft and extinguished cigarette symbolize?",
+    "options_tr": [
+      "Don'ın evlilik ilanı",
+      "Don'ın The New York Times'a verdiği 'Why I'm Quitting Tobacco' (Tütünü Neden Bırakıyorum) ilanı",
+      "Peggy'nin istifa mektubu",
+      "SCDP'nin kapanış duyurusu"
+    ],
+    "options_en": [
+      "Don's wedding announcement",
+      "Don's full-page New York Times letter, 'Why I'm Quitting Tobacco'",
+      "Peggy's resignation letter",
+      "SCDP's closure notice"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Lucky Strike ajansı terk edince Don, ortaklara danışmadan 'Why I'm Quitting Tobacco' ilanını yayımlayarak krizi PR hamlesine çevirir.",
+    "explanation_en": "After Lucky Strike drops SCDP, Don unilaterally publishes 'Why I'm Quitting Tobacco' in The New York Times.",
+    "imageAsset": "assets/images/questions/show_043_q18.png",
+    "visualPrompt_en": "Open broadsheet newspaper page next to a stubbed-out cigarette in a glass tray and a black fountain pen, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q19",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı kalem ve yeşil çim biçme makinesi tekeri, 3. sezondaki hangi şoke edici ofis kazasını temsil eder?",
+    "question_en": "Which shocking Season 3 Sterling Cooper office party accident does this green riding lawnmower wheel symbolize?",
+    "options_tr": [
+      "Harry'nin televizyonları devirmesi",
+      "Roger'ın ofiste bisiklet sürmesi",
+      "Sekreter Lois'in ofiste çim biçme makinesini kontrol edemeyip Guy MacKendrick'in ayağını biçmesi",
+      "Pete'in asansör kapısını kırması"
+    ],
+    "options_en": [
+      "Harry knocking over TVs",
+      "Roger riding a bicycle through the office",
+      "Lois accidentally driving a John Deere mower over Guy MacKendrick's foot",
+      "Pete breaking the elevator door"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Joan'ın soğukkanlılıkla turnike uyguladığı bu sahne, dizinin en beklenmedik kara mizah anlarından biridir.",
+    "explanation_en": "Lois runs over Guy MacKendrick's foot during an office celebration, showering the glass wall in blood.",
+    "imageAsset": "assets/images/questions/show_043_q19.png",
+    "visualPrompt_en": "Bright green-and-yellow riding lawnmower parked on gray mid-century office carpeting beside a startled spilled coffee cup, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q20",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki kırmızı elma/kutulu eski tarz ofis kapısı ve üzerinde duran Samsonite bavul, hangi efsanevi 4. sezon bölümünün adını taşır?",
+    "question_en": "Which acclaimed Season 4 episode centered on Don and Peggy working through the night is represented by this vintage leather suitcase?",
+    "options_tr": [
+      "Blowing Smoke",
+      "The Chrysanthemum and the Sword",
+      "Hands and Knees",
+      "The Suitcase"
+    ],
+    "options_en": [
+      "Blowing Smoke",
+      "The Chrysanthemum and the Sword",
+      "Hands and Knees",
+      "The Suitcase"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Peggy'nin 26. yaş gününde geçen 'The Suitcase', Don ve Peggy arasındaki baba-kız/akıl hocası-çırak bağının zirvesidir.",
+    "explanation_en": "Set on Peggy's 26th birthday, 'The Suitcase' is widely hailed as one of the finest hours of Mad Men.",
+    "imageAsset": "assets/images/questions/show_043_q20.png",
+    "visualPrompt_en": "1960s tan hard-shell leather suitcase standing beside a cluttered advertising desk with crumpled sketch pads, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q21",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 5. sezonun 'Lady Lazarus' bölümünde Megan'ın Don'a 'Bunu dinlemelisin' diyerek plak çalara koyduğu hangi Beatles şarkısını simgeler?",
+    "question_en": "In Season 5's 'Lady Lazarus,' Megan tells Don to listen to a groundbreaking Beatles track on vinyl; which song is it?",
+    "options_tr": [
+      "'Tomorrow Never Knows'",
+      "'Hey Jude'",
+      "'Yesterday'",
+      "'Come Together'"
+    ],
+    "options_en": [
+      "'Tomorrow Never Knows'",
+      "'Hey Jude'",
+      "'Yesterday'",
+      "'Come Together'"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Lionsgate bu şarkının kullanım hakkı için yaklaşık 250.000 dolar ödemiş; Don ise plağı yarısında kapatıp kafası karışmış halde odadan çıkmıştır.",
+    "explanation_en": "Lionsgate paid roughly $250,000 to license 'Tomorrow Never Knows,' which Don abruptly lifts the needle off mid-play.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_043_q21.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated vinyl record needle dropping onto spinning record then abruptly lifting off."
+  },
+  {
+    "id": "show_043_q22",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 2,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonun 'The Hobo Code' bölümünde genç Dick Whitman'ın kapılarına gelen gezginden (hobo) öğrendiği ve kapı direğine kazınan hangi gizli işareti simgeler?",
+    "question_en": "In Season 1's 'The Hobo Code,' what does the hobo tell young Dick Whitman the symbol carved into their fence post means?",
+    "options_tr": [
+      "'Burada bedava yemek var'",
+      "'Burada sahtekar / dürüst olmayan bir adam yaşıyor' (Üvey babası Archie için)",
+      "'Buradan uzak durun'",
+      "'Polis evi'"
+    ],
+    "options_en": [
+      "'Free food here'",
+      "'A dishonest man lives here' (referring to his father Archie)",
+      "'Keep out'",
+      "'Police live here'"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Üvey babası Archie Whitman'ın işçiye parasını ödemeyip kovmasının ardından gezgin, çite 'Burada sahtekar bir adam yaşıyor' işaretini kazır.",
+    "explanation_en": "After Archie cheats the hobo out of his pay, the hobo carves the symbol meaning 'A dishonest man lives here.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_043_q22.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated pocketknife carving wood in quiet rural night air."
+  },
+  {
+    "id": "show_043_q23",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "7. sezonun 'The Strategy' bölümünde Don Draper ve Peggy Olson Burger Chef sunumuna hazırlanırken ofiste hangi şarkı eşliğinde dans ederler?",
+    "question_en": "In Season 7's 'The Strategy,' what song plays on the radio as Don and Peggy share a tender dance in the office?",
+    "options_tr": [
+      "Ella Fitzgerald – 'Dream a Little Dream'",
+      "The Beatles – 'In My Life'",
+      "Frank Sinatra – 'My Way'",
+      "Bob Dylan – 'The Times They Are a-Changin''"
+    ],
+    "options_en": [
+      "Ella Fitzgerald – 'Dream a Little Dream'",
+      "The Beatles – 'In My Life'",
+      "Frank Sinatra – 'My Way'",
+      "Bob Dylan – 'The Times They Are a-Changin''"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Don'ın Peggy'nin elini tutup alnını başına dayadığı bu dans sahnesi, ikilinin 10 yıllık yolculuğunun en duygusal anlarından biridir.",
+    "explanation_en": "Don and Peggy dance to Frank Sinatra's 'My Way' before Don hands the Burger Chef pitch to Peggy.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q24",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "6. sezonda Don Draper, Hershey's çikolata yöneticilerinin önünde mükemmel bir reklam sunumu yaparken neden birdenbire her şeyi mahvedip itirafta bulunur?",
+    "question_en": "In Season 6, why does Don Draper derail his own Hershey's pitch in front of the executives?",
+    "options_tr": [
+      "Sarhoş olduğu için bayıldığı için",
+      "Çikolataya alerjisi olduğu için",
+      "Ted Chaough onu sabote ettiği için",
+      "Çocukluğunun bir genelevde geçtiğini ve orada kendisine verilen tek sevgi göstergesinin Hershey's çikolatası olduğunu itiraf ettiği için"
+    ],
+    "options_en": [
+      "Because he passed out drunk",
+      "Because he was allergic to chocolate",
+      "Because Ted Chaough sabotaged him",
+      "He breaks down and confesses he grew up in a whorehouse where a Hershey's bar was the only sweet thing in his life"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bu sarsıcı itirafın ardından ortaklar Don'ı süresiz izne çıkarır ve kariyeri dibe vurur.",
+    "explanation_en": "Don's raw confession about growing up in a brothel shocks the Hershey executives and leads to his forced leave.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q25",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "4. sezonda Roger Sterling'in, kızının düğünü ya da ofis kutlamaları yerine kendi 1940'lar/60'lar anılarını ses kaydına alıp bastırdığı kurgusal kitabının adı nedir?",
+    "question_en": "What is the title of Roger Sterling's self-published memoir that he records onto audio tapes in Season 4?",
+    "options_tr": [
+      "Sterling's Gold",
+      "Madison Avenue Nights",
+      "Silver Fox",
+      "My Life at Cooper's"
+    ],
+    "options_en": [
+      "Sterling's Gold",
+      "Madison Avenue Nights",
+      "Silver Fox",
+      "My Life at Cooper's"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Roger'ın hazırcevap sözlerini ve anılarını topladığı 'Sterling's Gold', gerçek hayatta da bir kitap olarak yayımlanmıştır.",
+    "explanation_en": "Roger Sterling's witty memoir 'Sterling's Gold' was even published as a real tie-in book.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q26",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "5. sezonda İngiliz finans sorumlusu Lane Pryce (Jared Harris), ajansın muhasebesinde ne yaptıktan sonra Don tarafından istifaya zorlanır ve trajik bir sonla karşılaşır?",
+    "question_en": "In Season 5, what desperate act by financial officer Lane Pryce leads Don Draper to demand his resignation?",
+    "options_tr": [
+      "Müşteri bilgilerini McCann'e satması",
+      "İngiltere vergi borcunu kapatmak için ajans çekine Don'ın imzasını taklit ederek gizlice 7.500 dolar çekmesi",
+      "Joan'ı işten çıkarması",
+      "Lucky Strike ile gizli anlaşma yapması"
+    ],
+    "options_en": [
+      "Selling client data to McCann",
+      "Forging Don's signature on a company check to cover his British tax debt",
+      "Firing Joan",
+      "Making a secret deal with Lucky Strike"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Don, Lane'e sessizce istifa etmesi için fırsat verir ancak gururu kırılan Lane ofisinde hayatına son verir.",
+    "explanation_en": "After Cooper discovers the forged check, Don demands Lane's quiet resignation, leading to Lane's tragic suicide.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q27",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "3. sezon finalinde ('Shut the Door. Have a Seat.') Sterling Cooper'ın İngiliz alıcılara satılmasını engellemek için Don, Roger, Bert ve Lane nasıl bir hafta sonu operasyonu düzenler?",
+    "question_en": "In the Season 3 finale 'Shut the Door. Have a Seat.', how do Don, Roger, Bert, and Lane escape the British buyout?",
+    "options_tr": [
+      "Bütün müşterileri yakarlar",
+      "İngiltere'ye dava açarlar",
+      "Lane'den kendilerini 'kovmasını' isteyerek kontratlarını feshedip hafta sonu gizlice kendi ofislerinden dosyaları çalarak yeni ajans (SCDP) kurarlar",
+      "McCann ile birleşirler"
+    ],
+    "options_en": [
+      "They burn all client files",
+      "They sue London",
+      "They have Lane fire them to void their non-competes, raid their own office over the weekend, and launch SCDP",
+      "They merge with McCann"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Joan'ın her dosyanın yerini bildiği ve Peggy ile Pete'in dahil edildiği bu hafta sonu soygunu dizinin en heyecanlı bölümlerindendir.",
+    "explanation_en": "Lane fires the partners to void their contracts, and the team steals their own files to launch SCDP from a hotel room.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q28",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "text",
+    "question_tr": "7. sezonun 7. bölümünde ('Waterloo') ölen Bertram Cooper'ın son sahnesinde Don Draper'a gördüğü müzikal hayalette hangi şarkıyı söyleyip dans ettiği görülür?",
+    "question_en": "In Season 7's 'Waterloo,' what song does Bertram Cooper sing and dance to in Don Draper's farewell hallucination?",
+    "options_tr": [
+      "'Singin' in the Rain'",
+      "'New York, New York'",
+      "'My Way'",
+      "'The Best Things in Life Are Free'"
+    ],
+    "options_en": [
+      "'Singin' in the Rain'",
+      "'New York, New York'",
+      "'My Way'",
+      "'The Best Things in Life Are Free'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Broadway efsanesi Robert Morse, Bert Cooper olarak son kez dans edip şarkı söyleyerek diziye veda eder.",
+    "explanation_en": "Broadway veteran Robert Morse performs 'The Best Things in Life Are Free' as Bert's ghost bids Don farewell.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q29",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki cam sürahi ve limonlu kolye ya da yeşil halı üzerindeki kırmızı Jaguar anahtarı, 5. sezonda Joan Holloway'in ortaklık hissesi almasıyla sonuçlanan hangi ahlaki ikilemi simgeler?",
+    "question_en": "Which agonizing Season 5 dilemma involving Joan Holloway does this luxury car dealership key symbolize?",
+    "options_tr": [
+      "Jaguar otomobil hesabını kazanmak için müşterinin iğrenç talebini (bir gece geçirmeyi) ortaklık (%5 hisse) karşılığında kabul etmesi",
+      "Jaguar reklamında modellik yapması",
+      "Don'ın arabasını satması",
+      "Lane ile gizli şirket kurması"
+    ],
+    "options_en": [
+      "Accepting a %5 partnership stake in exchange for spending a night with a Jaguar dealer to win the account",
+      "Modeling in a Jaguar ad",
+      "Selling Don's car",
+      "Starting a secret firm with Lane"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Don buna karşı çıkıp Joan'a gitse de Joan çoktan kararını vermiştir; üstelik Don 6. sezonda Jaguar'ı kovunca Joan ona öfkelenir.",
+    "explanation_en": "Joan agrees to Herb Rennet's indecent proposal for a 5% partnership stake, which causes lasting tension when Don later fires Jaguar.",
+    "imageAsset": "assets/images/questions/show_043_q29.png",
+    "visualPrompt_en": "Polished brass luxury car key beside a small red velvet jewelry box on a mahogany conference table, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q30",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki 'Meditations in an Emergency' şiir kitabı ve tek başına barda içki içen adam silüeti, 2. sezonun ilk bölümünde Don Draper'ın hangi şairin 'Mayakovsky' şiirini okumasını simgeler?",
+    "question_en": "In the Season 2 premiere 'For Those Who Think Young,' Don Draper reads Frank O'Hara's 'Meditations in an Emergency'; what real-world effect did this scene have?",
+    "options_tr": [
+      "Şair diziye dava açtı",
+      "1957 tarihli şiir kitabının satışlarının patlamasına ve yeniden baskı yapmasına yol açtı",
+      "Kitap yasaklandı",
+      "Don şiir yazmaya başladı"
+    ],
+    "options_en": [
+      "The poet sued the show",
+      "Sales of Frank O'Hara's 1957 poetry collection surged, prompting new printings",
+      "The book was banned",
+      "Don became a poet"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Don'ın 'Mayakovsky' şiirini okuduğu kapanış sahnesi o kadar etkileyiciydi ki kitap yıllar sonra yeniden çok satanlara girdi.",
+    "explanation_en": "Don reading Frank O'Hara's poem sparked a real-life resurgence in sales of the 1957 book.",
+    "imageAsset": "assets/images/questions/show_043_q30.png",
+    "visualPrompt_en": "Small vintage 1950s paperback poetry book resting beside a half-empty rocks glass on a dimly lit bar counter, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q31",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, dizinin 1970'te geçen final sahnesinde Kaliforniya'daki Esalen Enstitüsü'nde meditasyon yapan Don Draper'ın yüzünde beliren gülümsemeyle hemen ardından gelen hangi efsanevi 1971 televizyon reklamını simgeler?",
+    "question_en": "In the final moments of Mad Men, Don smiles during meditation in California, cutting directly to which iconic 1971 television commercial?",
+    "options_tr": [
+      "Kodak Carousel reklamı",
+      "Lucky Strike 'It's Toasted' reklamı",
+      "Coca-Cola'nın 'I'd Like to Buy the World a Coke' (Hilltop) reklamı",
+      "Volkswagen 'Think Small' reklamı"
+    ],
+    "options_en": [
+      "Kodak Carousel",
+      "Lucky Strike 'It's Toasted'",
+      "Coca-Cola's 'I'd Like to Buy the World a Coke' (Hilltop) commercial",
+      "Volkswagen 'Think Small'"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Matthew Weiner'ın finali, Don'ın aydınlanma anını bile tarihin en ünlü reklam kampanyalarından biri olan 'Hilltop' Coca-Cola reklamına bağlar.",
+    "explanation_en": "Don's zen 'ding!' smile cuts straight to Coca-Cola's 1971 'Hilltop' commercial, implying he returned to McCann to create it.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_043_q31.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated bright single meditation bell 'ding!' over faint coastal ocean breeze."
+  },
+  {
+    "id": "show_043_q32",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 3,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 1. sezonda Pete Campbell'ın Don'ın aslında Dick Whitman olduğunu öğrenip Bert Cooper'a ispiyonladığında Cooper'ın verdiği şoke edici 'Umurumda değil' yanıtını simgeler; Cooper hangi ünlü soruyu sorar?",
+    "question_en": "In Season 1, when Pete Campbell tells Bert Cooper that Don Draper is actually Dick Whitman, what three-word reply does Cooper give?",
+    "options_tr": [
+      "'Bunu biliyordum.'",
+      "'Hemen polise git!'",
+      "'Onu kovuyorum!'",
+      "'Kimin umurunda?' ('Who cares?')"
+    ],
+    "options_en": [
+      "'I knew it already.'",
+      "'Call the police!'",
+      "'Fire him immediately!'",
+      "'Who cares?'"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Bert Cooper, 'Bir adam istediğin ismi kullanabilir... Bay Campbell, bu ülke kendi geçmişinden kaçan insanlar tarafından kuruldu' diyerek Pete'i bozar.",
+    "explanation_en": "Cooper brushes Pete off with 'Who cares?', noting that Don is a brilliant asset while Pete should mind his place.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_043_q32.mp3",
+    "audioType": "character_voice",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated dry, amused elderly executive voice dismissing a young employee."
+  },
+  {
+    "id": "show_043_q33",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Mad Men, 2008–2011 yılları arasında üst üste 4 yıl En İyi Drama Dizisi Emmy Ödülü'nü kazanarak temel kablolu yayın (basic cable) tarihinde hangi ilki başarmıştır?",
+    "question_en": "By winning Outstanding Drama Series four consecutive times from 2008 to 2011, what Emmy milestone did Mad Men achieve?",
+    "options_tr": [
+      "En İyi Drama Dizisi Emmy'sini kazanan ilk temel kablolu (basic cable) dizi olması",
+      "En çok oyunculuk ödülü alan dizi olması",
+      "Aynı yıl tüm dalları süpüren ilk dizi olması",
+      "En kısa sürede 4 Emmy alan dizi"
+    ],
+    "options_en": [
+      "The first basic cable series ever to win the Emmy for Outstanding Drama Series",
+      "The show with the most acting wins",
+      "The first to sweep every category",
+      "The fastest to win four Emmys"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "AMC'nin ilk orijinal dizisi olan Mad Men, HBO/Showtime dışındaki temel kablolu kanallar için kapıyı açtı.",
+    "explanation_en": "Mad Men was the first basic cable series to win Outstanding Drama Series, tying the record of four total wins.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q34",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Matthew Weiner'ın 2000 yılında yazdığı Mad Men pilot senaryosunu okuyup onu kendi dizisinin yazar kadrosuna alan ünlü televizyon yapımcısı kimdir?",
+    "question_en": "After reading Matthew Weiner's Mad Men pilot script in 2002, which legendary showrunner hired Weiner to write for his HBO series?",
+    "options_tr": [
+      "Vince Gilligan (Breaking Bad)",
+      "David Chase (The Sopranos)",
+      "Aaron Sorkin (The West Wing)",
+      "David Simon (The Wire)"
+    ],
+    "options_en": [
+      "Vince Gilligan (Breaking Bad)",
+      "David Chase (The Sopranos)",
+      "Aaron Sorkin (The West Wing)",
+      "David Simon (The Wire)"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "David Chase, Weiner'ı The Sopranos kadrosuna aldı; Weiner da Mad Men'in derin psikolojik tonunu The Sopranos'tan öğrendiğini söyledi.",
+    "explanation_en": "David Chase recruited Weiner for The Sopranos after reading the Mad Men pilot script.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q35",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "6. sezonda Sally Draper'ın yatılı okuldan eve geldiğinde babası Don'ı komşuları Sylvia Rosen ile uygunsuz bir durumda yakalaması üzerine Don bunu Sally'ye nasıl açıklamaya çalışır?",
+    "question_en": "In Season 6, when teenage Sally Draper walks in on Don having an affair with neighbor Sylvia Rosen, what lame excuse does Don try to tell her?",
+    "options_tr": [
+      "Film provası yaptıklarını söyler",
+      "Tıbbi bir müdahale yaptığını söyler",
+      "Sadece 'onunla teselli verici bir şekilde ilgilendiğini' ('I was comforting her') iddia eder",
+      "Sylvia'nın hırsız olduğunu söyler"
+    ],
+    "options_en": [
+      "He says they were rehearsing a play",
+      "He claims it was a medical emergency",
+      "He claims he was merely 'comforting her'",
+      "He says Sylvia broke in"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Bu travmatik olay sonrası Sally ve Don arasındaki ilişki uzun süre kopma noktasına gelir.",
+    "explanation_en": "Sally catches Don with Sylvia and refuses to buy his weak excuse that he was 'comforting her.'",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q36",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Mad Men setinde oyuncuların sürekli içtiği sigaralar hakkında Matthew Weiner neden 'Sigarasız bir dizi şaka gibi olurdu' demiş, ancak oyuncular gerçekte ne içmiştir?",
+    "question_en": "While Matthew Weiner insisted Mad Men needed constant smoking for historical accuracy, what did the actors actually smoke on set?",
+    "options_tr": [
+      "Kağıt pipetler",
+      "Elektronik sigaralar",
+      "Gerçek Lucky Strike",
+      "Tütün içermeyen bitkisel (herbal) sigaralar"
+    ],
+    "options_en": [
+      "Paper props",
+      "E-cigarettes",
+      "Real Lucky Strikes",
+      "Tobacco-free herbal cigarettes"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Weiner, 'Oyunculara gerçek sigara içiremezsiniz, çok fazla içtikleri için sette kusarlar' diyerek bitkisel sigara kullandıklarını açıklamıştır.",
+    "explanation_en": "Actors smoked herbal cigarettes rather than real tobacco to avoid nicotine sickness during multiple takes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q37",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "text",
+    "question_tr": "Don Draper'ın 7. sezonda California'daki reklamcı Bill Backer'dan kısmen esinlenerek kurgulanan karakterinin gerçek hayattaki diğer ilham kaynağı, Leo Burnett ajansında Marlboro Man'i yaratan kimdir?",
+    "question_en": "Besides Bill Backer (Coca-Cola), which real-life 1950s Leo Burnett creative director who worked on the Marlboro Man campaign partially inspired Don Draper?",
+    "options_tr": [
+      "Draper Daniels",
+      "David Ogilvy",
+      "Leo Burnett",
+      "Jerry Della Femina"
+    ],
+    "options_en": [
+      "Draper Daniels",
+      "David Ogilvy",
+      "Leo Burnett",
+      "Jerry Della Femina"
+    ],
+    "correctIndex": 0,
+    "explanation_tr": "Karakterin 'Draper' soyadı, Chicago'daki ünlü reklamcı Draper Daniels'tan gelmektedir.",
+    "explanation_en": "Don Draper was partially inspired by Leo Burnett creative director Draper Daniels.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q38",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "image_clue",
+    "question_tr": "Görseldeki Japon tarzı paravan ve Ayn Rand'ın 'Atlas Shrugged' kitabı, Bertram Cooper'ın genç Pete Campbell'a Don Draper'ın sırrını öğrendiğinde değil, hangi felsefeyle Don'ı övdüğü anı simgeler?",
+    "question_en": "Which Ayn Rand novel does Bertram Cooper give Don Draper in Season 1 as a mark of admiration for Don's self-made ruthlessness?",
+    "options_tr": [
+      "The Fountainhead",
+      "Atlas Shrugged",
+      "Anthem",
+      "We the Living"
+    ],
+    "options_en": [
+      "The Fountainhead",
+      "Atlas Shrugged",
+      "Anthem",
+      "We the Living"
+    ],
+    "correctIndex": 1,
+    "explanation_tr": "Bert Cooper, Don'a bir bonus çekiyle birlikte Ayn Rand'ın 'Atlas Shrugged' kitabını verir.",
+    "explanation_en": "Bertram Cooper rewards Don with a bonus and a copy of Ayn Rand's 'Atlas Shrugged.'",
+    "imageAsset": "assets/images/questions/show_043_q38.png",
+    "visualPrompt_en": "Hardcover 1950s novel beside a crisp white envelope on a Japanese tatami mat inside a wooden-screened office, clean studio illustration, no text",
+    "audioAsset": null,
+    "audioType": null,
+    "maxDurationSec": null,
+    "audioProductionNote": null
+  },
+  {
+    "id": "show_043_q39",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 7. sezonda Peggy Olson'ın McCann Erickson binasının koridorundan elinde kutusu, güneş gözlüğü ve kolunun altında hangi ünlü erotik Japon tablosuyla havalı bir şekilde yürüdüğü sahneyi simgeler?",
+    "question_en": "In Season 7, Peggy Olson struts down the McCann Erickson hallway wearing sunglasses, a cigarette, and carrying what iconic item from Bert Cooper's office?",
+    "options_tr": [
+      "Lucky Strike afişi",
+      "Kodak slayt makinesi",
+      "Hokusai'nin 'Balıkçının Karısının Rüyası' (ahtapotlu) tablosu",
+      "Bir daktilo"
+    ],
+    "options_en": [
+      "A Lucky Strike poster",
+      "The Kodak slide projector",
+      "Hokusai's 'The Dream of the Fisherman's Wife' octopus woodblock print",
+      "A typewriter"
+    ],
+    "correctIndex": 2,
+    "explanation_tr": "Roger'ın kendisine verdiği Bert Cooper yadigarı tabloyu koltuğunun altına alıp güneş gözlükleriyle koridorda yürümesi dizinin en ikonik görüntülerindendir.",
+    "explanation_en": "Peggy's swaggering walk into McCann with sunglasses, a cigarette, and Hokusai's print became an instant fan favorite.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_043_q39.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated confident clicking high heels echoing down a sleek corporate marble hallway."
+  },
+  {
+    "id": "show_043_q40",
+    "showId": "show_043",
+    "scope": "single_show",
+    "collections": [
+      "imdb_top_100_shows"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "difficulty": 4,
+    "questionType": "audio_clue",
+    "question_tr": "Bu ses ipucu, 7. sezonun sondan bir önceki bölümünde Betty Draper'ın merdivenlerden inerken nefesinin kesilmesiyle ortaya çıkan ve kızı Sally'ye yazdığı veda mektubuna yol açan hangi gerçeği simgeler?",
+    "question_en": "In the penultimate episode of Mad Men, what devastating diagnosis does heavy smoker Betty Draper receive?",
+    "options_tr": [
+      "Felç",
+      "Kalp yetmezliği",
+      "Zatürre",
+      "İlerlemiş akciğer kanseri (Terminal lung cancer)"
+    ],
+    "options_en": [
+      "A stroke",
+      "Heart failure",
+      "Pneumonia",
+      "Terminal lung cancer"
+    ],
+    "correctIndex": 3,
+    "explanation_tr": "Betty son sahnelerinde Sally'ye cenazesinde hangi elbiseyi giymek istediğini yazan sakin bir mektup bırakır.",
+    "explanation_en": "Betty is diagnosed with terminal lung cancer and writes Sally a composed letter outlining her funeral wishes.",
+    "imageAsset": null,
+    "visualPrompt_en": null,
+    "audioAsset": "assets/audio/questions/show_043_q40.mp3",
+    "audioType": "sfx_clue",
+    "maxDurationSec": 2,
+    "audioProductionNote": "Royalty-free 2-second studio-recreated dry smoker's cough followed by quiet rustling stationery paper."
+  }
+]

@@ -1,0 +1,2382 @@
+{
+ "movie_001": [
+  "b",
+  "Stephen King",
+  "https://en.wikipedia.org/wiki/The_Shawshank_Redemption"
+ ],
+ "movie_002": [
+  "b",
+  "Mario Puzo",
+  "https://en.wikipedia.org/wiki/The_Godfather"
+ ],
+ "movie_003": [
+  "w",
+  "Jonathan Nolan",
+  "https://en.wikipedia.org/wiki/The_Dark_Knight"
+ ],
+ "movie_004": [
+  "w",
+  "Steven Zaillian",
+  "https://en.wikipedia.org/wiki/Schindler's_List"
+ ],
+ "movie_005": [
+  "w",
+  "Quentin Tarantino",
+  "https://en.wikipedia.org/wiki/Pulp_Fiction"
+ ],
+ "movie_006": [
+  "w",
+  "Mario Puzo",
+  "https://en.wikipedia.org/wiki/The_Godfather_Part_II"
+ ],
+ "movie_007": [
+  "w",
+  "Fran Walsh",
+  "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+ ],
+ "movie_008": [
+  "w",
+  "Reginald Rose",
+  "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)"
+ ],
+ "movie_009": [
+  "b",
+  "J. R. R. Tolkien",
+  "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+ ],
+ "movie_010": [
+  "w",
+  "Philippa Boyens",
+  "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+ ],
+ "movie_011": [
+  "m",
+  "Ennio Morricone",
+  "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly"
+ ],
+ "movie_012": [
+  "b",
+  "Winston Groom",
+  "https://en.wikipedia.org/wiki/Forrest_Gump"
+ ],
+ "movie_013": [
+  "m",
+  "Hans Zimmer",
+  "https://en.wikipedia.org/wiki/Inception"
+ ],
+ "movie_014": [
+  "b",
+  "Chuck Palahniuk",
+  "https://en.wikipedia.org/wiki/Fight_Club"
+ ],
+ "movie_015": [
+  "w",
+  "Lawrence Kasdan",
+  "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back"
+ ],
+ "movie_016": [
+  "m",
+  "Don Davis",
+  "https://en.wikipedia.org/wiki/The_Matrix"
+ ],
+ "movie_017": [
+  "w",
+  "Jonathan Nolan",
+  "https://en.wikipedia.org/wiki/Interstellar_(film)"
+ ],
+ "movie_018": [
+  "b",
+  "Nicholas Pileggi",
+  "https://en.wikipedia.org/wiki/Goodfellas"
+ ],
+ "movie_019": [
+  "b",
+  "Ken Kesey",
+  "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo's_Nest_(film)"
+ ],
+ "movie_020": [
+  "w",
+  "Andrew Kevin Walker",
+  "https://en.wikipedia.org/wiki/Seven_(1995_film)"
+ ],
+ "movie_021": [
+  "m",
+  "Dimitri Tiomkin",
+  "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life"
+ ],
+ "movie_022": [
+  "b",
+  "Thomas Harris",
+  "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)"
+ ],
+ "movie_023": [
+  "w",
+  "Robert Rodat",
+  "https://en.wikipedia.org/wiki/Saving_Private_Ryan"
+ ],
+ "movie_024": [
+  "w",
+  "Shinobu Hashimoto",
+  "https://en.wikipedia.org/wiki/Seven_Samurai"
+ ],
+ "movie_025": [
+  "b",
+  "Stephen King",
+  "https://en.wikipedia.org/wiki/The_Green_Mile_(film)"
+ ],
+ "movie_026": [
+  "b",
+  "Paulo Lins",
+  "https://en.wikipedia.org/wiki/City_of_God_(2002_film)"
+ ],
+ "movie_027": [
+  "m",
+  "Nicola Piovani",
+  "https://en.wikipedia.org/wiki/Life_Is_Beautiful"
+ ],
+ "movie_028": [
+  "w",
+  "William Wisher",
+  "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day"
+ ],
+ "movie_029": [
+  "m",
+  "John Williams",
+  "https://en.wikipedia.org/wiki/Star_Wars_(film)"
+ ],
+ "movie_030": [
+  "m",
+  "Joe Hisaishi",
+  "https://en.wikipedia.org/wiki/Spirited_Away"
+ ],
+ "movie_031": [
+  "w",
+  "Christopher McQuarrie",
+  "https://en.wikipedia.org/wiki/The_Usual_Suspects"
+ ],
+ "movie_032": [
+  "w",
+  "Shinobu Hashimoto",
+  "https://www.criterion.com/current/posts/5812-screenwriter-shinobu-hashimoto-dies-at-100"
+ ],
+ "movie_033": [
+  "b",
+  "Władysław Szpilman",
+  "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)"
+ ],
+ "movie_034": [
+  "b",
+  "Robert Bloch",
+  "https://en.wikipedia.org/wiki/Psycho_(1960_film)"
+ ],
+ "movie_035": [
+  "m",
+  "Hans Zimmer",
+  "https://en.wikipedia.org/wiki/Gladiator_(2000_film)"
+ ],
+ "movie_036": [
+  "m",
+  "Hans Zimmer",
+  "https://en.wikipedia.org/wiki/The_Lion_King"
+ ],
+ "movie_037": [
+  "w",
+  "William Monahan",
+  "https://en.wikipedia.org/wiki/The_Departed"
+ ],
+ "movie_038": [
+  "w",
+  "David McKenna",
+  "https://en.wikipedia.org/wiki/American_History_X"
+ ],
+ "movie_039": [
+  "b",
+  "Christopher Priest",
+  "https://en.wikipedia.org/wiki/The_Prestige_(film)"
+ ],
+ "movie_040": [
+  "m",
+  "Justin Hurwitz",
+  "https://music.apple.com/us/artist/justin-hurwitz/918231350"
+ ],
+ "movie_041": [
+  "m",
+  "Ludovico Einaudi",
+  "https://en.wikipedia.org/wiki/The_Intouchables"
+ ],
+ "movie_042": [
+  "m",
+  "Max Steiner",
+  "https://en.wikipedia.org/wiki/Casablanca_(film)"
+ ],
+ "movie_043": [
+  "b",
+  "Akiyuki Nosaka",
+  "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies"
+ ],
+ "movie_044": [
+  "w",
+  "John Michael Hayes",
+  "https://en.wikipedia.org/wiki/Rear_Window"
+ ],
+ "movie_045": [
+  "m",
+  "Ennio Morricone",
+  "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West"
+ ],
+ "movie_046": [
+  "d",
+  "Charlie Chaplin",
+  "https://en.wikipedia.org/wiki/Modern_Times_(film)"
+ ],
+ "movie_047": [
+  "m",
+  "Ennio Morricone",
+  "https://en.wikipedia.org/wiki/Cinema_Paradiso"
+ ],
+ "movie_048": [
+  "w",
+  "Dan O'Bannon",
+  "https://en.wikipedia.org/wiki/Alien_(film)"
+ ],
+ "movie_049": [
+  "m",
+  "David Julyan",
+  "https://en.wikipedia.org/wiki/Memento_(film)"
+ ],
+ "movie_050": [
+  "w",
+  "Charlie Chaplin",
+  "https://en.wikipedia.org/wiki/City_Lights"
+ ],
+ "movie_051": [
+  "w",
+  "John Milius",
+  "https://en.wikipedia.org/wiki/Apocalypse_Now"
+ ],
+ "movie_052": [
+  "w",
+  "Lawrence Kasdan",
+  "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark"
+ ],
+ "movie_053": [
+  "w",
+  "Quentin Tarantino",
+  "https://en.wikipedia.org/wiki/Django_Unchained"
+ ],
+ "movie_054": [
+  "b",
+  "Stephen King",
+  "https://en.wikipedia.org/wiki/The_Shining_(film)"
+ ],
+ "movie_055": [
+  "m",
+  "Thomas Newman",
+  "https://en.wikipedia.org/wiki/WALL-E"
+ ],
+ "movie_056": [
+  "w",
+  "Florian Henckel von Donnersmarck",
+  "https://en.wikipedia.org/wiki/The_Lives_of_Others"
+ ],
+ "movie_057": [
+  "w",
+  "Charles Brackett",
+  "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)"
+ ],
+ "movie_058": [
+  "w",
+  "Calder Willingham",
+  "https://en.wikipedia.org/wiki/Paths_of_Glory"
+ ],
+ "movie_059": [
+  "w",
+  "Charlie Chaplin",
+  "https://en.wikipedia.org/wiki/The_Great_Dictator"
+ ],
+ "movie_060": [
+  "w",
+  "Christopher Markus",
+  "https://en.wikipedia.org/wiki/Avengers:_Infinity_War"
+ ],
+ "movie_061": [
+  "b",
+  "Agatha Christie",
+  "https://www.agathachristie.com/en/film-and-tv/the-witness-for-the-prosecution"
+ ],
+ "movie_062": [
+  "m",
+  "James Horner",
+  "https://en.wikipedia.org/wiki/Aliens_(film)"
+ ],
+ "movie_063": [
+  "m",
+  "Daniel Pemberton",
+  "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse"
+ ],
+ "movie_064": [
+  "w",
+  "Quentin Tarantino",
+  "https://en.wikipedia.org/wiki/Inglourious_Basterds"
+ ],
+ "movie_065": [
+  "w",
+  "Peter Shaffer",
+  "https://en.wikipedia.org/wiki/Amadeus_(film)"
+ ],
+ "movie_066": [
+  "w",
+  "Jonathan Nolan",
+  "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises"
+ ],
+ "movie_067": [
+  "b",
+  "Garon Tsuchiya",
+  "https://en.wikipedia.org/wiki/Oldboy_(2003_film)"
+ ],
+ "movie_068": [
+  "w",
+  "Matt Damon",
+  "https://en.wikipedia.org/wiki/Good_Will_Hunting"
+ ],
+ "movie_069": [
+  "m",
+  "Joe Hisaishi",
+  "https://en.wikipedia.org/wiki/Princess_Mononoke"
+ ],
+ "movie_070": [
+  "m",
+  "Ennio Morricone",
+  "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_America"
+ ],
+ "movie_071": [
+  "b",
+  "Lothar-Günther Buchheim",
+  "https://en.wikipedia.org/wiki/Das_Boot"
+ ],
+ "movie_072": [
+  "m",
+  "Randy Newman",
+  "https://en.wikipedia.org/wiki/Toy_Story"
+ ],
+ "movie_073": [
+  "w",
+  "Randall Wallace",
+  "https://en.wikipedia.org/wiki/Braveheart"
+ ],
+ "movie_074": [
+  "w",
+  "Tobias Lindholm",
+  "https://en.wikipedia.org/wiki/The_Hunt_(2012_film)"
+ ],
+ "movie_075": [
+  "w",
+  "Michael Arndt",
+  "https://en.wikipedia.org/wiki/Toy_Story_3"
+ ],
+ "movie_076": [
+  "w",
+  "Lawrence Kasdan",
+  "https://en.wikipedia.org/wiki/Return_of_the_Jedi"
+ ],
+ "movie_077": [
+  "b",
+  "Hubert Selby Jr.",
+  "https://en.wikipedia.org/wiki/Requiem_for_a_Dream"
+ ],
+ "movie_078": [
+  "w",
+  "Quentin Tarantino",
+  "https://en.wikipedia.org/wiki/Reservoir_Dogs"
+ ],
+ "movie_079": [
+  "w",
+  "Charlie Kaufman",
+  "https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind"
+ ],
+ "movie_080": [
+  "w",
+  "Arthur C. Clarke",
+  "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey"
+ ],
+ "movie_081": [
+  "w",
+  "Herman J. Mankiewicz",
+  "https://en.wikipedia.org/wiki/Citizen_Kane"
+ ],
+ "movie_082": [
+  "w",
+  "Ales Adamovich",
+  "https://en.wikipedia.org/wiki/Come_and_See"
+ ],
+ "movie_083": [
+  "m",
+  "Bernard Herrmann",
+  "https://en.wikipedia.org/wiki/Vertigo_(film)"
+ ],
+ "movie_084": [
+  "w",
+  "Ernest Lehman",
+  "https://www.carygrant.com/people/ernest-lehman"
+ ],
+ "movie_085": [
+  "w",
+  "Thea von Harbou",
+  "https://www.munzinger.de/register/portrait/biographien/harbou%20thea%20von/00/3714"
+ ],
+ "movie_086": [
+  "m",
+  "Maurice Jarre",
+  "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)"
+ ],
+ "movie_087": [
+  "m",
+  "Yann Tiersen",
+  "https://en.wikipedia.org/wiki/Am%C3%A9lie"
+ ],
+ "movie_088": [
+  "w",
+  "Raymond Chandler",
+  "https://en.wikipedia.org/wiki/Double_Indemnity"
+ ],
+ "movie_089": [
+  "b",
+  "Anthony Burgess",
+  "https://en.wikipedia.org/wiki/A_Clockwork_Orange_(film)"
+ ],
+ "movie_090": [
+  "b",
+  "Gustav Hasford",
+  "https://en.wikipedia.org/wiki/Full_Metal_Jacket"
+ ],
+ "movie_091": [
+  "w",
+  "Oliver Stone",
+  "https://en.wikipedia.org/wiki/Scarface_(1983_film)"
+ ],
+ "movie_092": [
+  "b",
+  "Wajdi Mouawad",
+  "https://en.wikipedia.org/wiki/Incendies"
+ ],
+ "movie_093": [
+  "w",
+  "Paul Schrader",
+  "https://en.wikipedia.org/wiki/Taxi_Driver"
+ ],
+ "movie_094": [
+  "w",
+  "Stephany Folsom",
+  "https://en.wikipedia.org/wiki/Toy_Story_4"
+ ],
+ "movie_095": [
+  "w",
+  "David S. Ward",
+  "https://catalog.afi.com/Film/54391-"
+ ],
+ "movie_096": [
+  "b",
+  "Harper Lee",
+  "https://www.audible.com/blog/summary-to-kill-a-mockingbird-by-harper-lee"
+ ],
+ "movie_097": [
+  "m",
+  "Lin-Manuel Miranda",
+  "https://en.wikipedia.org/wiki/Hamilton_(2020_film)"
+ ],
+ "movie_098": [
+  "w",
+  "Asghar Farhadi",
+  "https://en.wikipedia.org/wiki/A_Separation"
+ ],
+ "movie_099": [
+  "w",
+  "Guy Ritchie",
+  "https://en.wikipedia.org/wiki/Snatch_(film)"
+ ],
+ "movie_100": [
+  "w",
+  "Thea von Harbou",
+  "https://en.wikipedia.org/wiki/Metropolis_(1927_film)"
+ ],
+ "show_001": [
+  "m",
+  "Dave Porter",
+  "https://en.wikipedia.org/wiki/Breaking_Bad"
+ ],
+ "show_002": [
+  "m",
+  "Hildur Guðnadóttir",
+  "https://en.wikipedia.org/wiki/Chernobyl_(miniseries)"
+ ],
+ "show_003": [
+  "c",
+  "David Chase",
+  "https://en.wikipedia.org/wiki/The_Sopranos"
+ ],
+ "show_004": [
+  "n",
+  "David Attenborough",
+  "https://en.wikipedia.org/wiki/Planet_Earth_II"
+ ],
+ "show_005": [
+  "b",
+  "Stephen E. Ambrose",
+  "https://en.wikipedia.org/wiki/Band_of_Brothers_(miniseries)"
+ ],
+ "show_006": [
+  "n",
+  "David Attenborough",
+  "https://en.wikipedia.org/wiki/Planet_Earth_(2006_TV_series)"
+ ],
+ "show_007": [
+  "c",
+  "David Simon",
+  "https://en.wikipedia.org/wiki/The_Wire"
+ ],
+ "show_008": [
+  "n",
+  "David Attenborough",
+  "https://www.televisionacademy.com/shows/blue-planet-ii"
+ ],
+ "show_009": [
+  "c",
+  "Michael Dante DiMartino",
+  "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender"
+ ],
+ "show_010": [
+  "n",
+  "Neil deGrasse Tyson",
+  "https://en.wikipedia.org/wiki/Cosmos:_A_Spacetime_Odyssey"
+ ],
+ "show_011": [
+  "n",
+  "Carl Sagan",
+  "https://en.wikipedia.org/wiki/Cosmos:_A_Personal_Voyage"
+ ],
+ "show_012": [
+  "b",
+  "George R. R. Martin",
+  "https://en.wikipedia.org/wiki/Game_of_Thrones"
+ ],
+ "show_013": [
+  "c",
+  "Rod Serling",
+  "https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series)"
+ ],
+ "show_014": [
+  "d",
+  "Ken Burns",
+  "https://kenburns.com/films/civil-war/"
+ ],
+ "show_015": [
+  "d",
+  "Jason Hehir",
+  "https://en.wikipedia.org/wiki/The_Last_Dance_(miniseries)"
+ ],
+ "show_016": [
+  "c",
+  "Dan Harmon",
+  "https://en.wikipedia.org/wiki/Rick_and_Morty"
+ ],
+ "show_017": [
+  "b",
+  "Hiromu Arakawa",
+  "https://en.wikipedia.org/wiki/Fullmetal_Alchemist:_Brotherhood"
+ ],
+ "show_018": [
+  "a",
+  "Bruce Timm",
+  "https://en.wikipedia.org/wiki/Batman:_The_Animated_Series"
+ ],
+ "show_019": [
+  "d",
+  "Peter Jackson",
+  "https://en.wikipedia.org/wiki/The_Beatles:_Get_Back"
+ ],
+ "show_020": [
+  "b",
+  "Arthur Conan Doyle",
+  "https://en.wikipedia.org/wiki/Sherlock_(TV_series)"
+ ],
+ "show_021": [
+  "c",
+  "Christian Linke",
+  "https://en.wikipedia.org/wiki/Arcane_(TV_series)"
+ ],
+ "show_022": [
+  "m",
+  "Nicholas Britell",
+  "https://en.wikipedia.org/wiki/Succession_(TV_series)"
+ ],
+ "show_023": [
+  "d",
+  "Hansal Mehta",
+  "https://en.wikipedia.org/wiki/Scam_1992"
+ ],
+ "show_024": [
+  "a",
+  "Greg Daniels",
+  "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)"
+ ],
+ "show_025": [
+  "c",
+  "Peter Gould",
+  "https://en.wikipedia.org/wiki/Better_Call_Saul"
+ ],
+ "show_026": [
+  "c",
+  "Joss Whedon",
+  "https://en.wikipedia.org/wiki/Firefly_(TV_series)"
+ ],
+ "show_027": [
+  "c",
+  "Alex Hirsch",
+  "https://en.wikipedia.org/wiki/Gravity_Falls"
+ ],
+ "show_028": [
+  "c",
+  "Christopher Cantwell",
+  "https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(TV_series)"
+ ],
+ "show_029": [
+  "c",
+  "Nic Pizzolatto",
+  "https://en.wikipedia.org/wiki/True_Detective"
+ ],
+ "show_030": [
+  "c",
+  "Dan Erickson",
+  "https://en.wikipedia.org/wiki/Severance_(TV_series)"
+ ],
+ "show_031": [
+  "c",
+  "Noah Hawley",
+  "https://en.wikipedia.org/wiki/Fargo_(TV_series)"
+ ],
+ "show_032": [
+  "c",
+  "Steven Knight",
+  "https://en.wikipedia.org/wiki/Peaky_Blinders_(TV_series)"
+ ],
+ "show_033": [
+  "c",
+  "Aaron Sorkin",
+  "https://en.wikipedia.org/wiki/The_West_Wing"
+ ],
+ "show_034": [
+  "b",
+  "Tsugumi Ohba",
+  "https://en.wikipedia.org/wiki/Death_Note"
+ ],
+ "show_035": [
+  "c",
+  "Shawn Ryan",
+  "https://en.wikipedia.org/wiki/The_Shield"
+ ],
+ "show_036": [
+  "c",
+  "Paul Feig",
+  "https://en.wikipedia.org/wiki/Freaks_and_Geeks"
+ ],
+ "show_037": [
+  "c",
+  "Rob McElhenney",
+  "https://en.wikipedia.org/wiki/It's_Always_Sunny_in_Philadelphia"
+ ],
+ "show_038": [
+  "c",
+  "Raphael Bob-Waksberg",
+  "https://en.wikipedia.org/wiki/BoJack_Horseman"
+ ],
+ "show_039": [
+  "c",
+  "Peter Morgan",
+  "https://en.wikipedia.org/wiki/The_Crown_(TV_series)"
+ ],
+ "show_040": [
+  "c",
+  "Charlie Brooker",
+  "https://en.wikipedia.org/wiki/Black_Mirror"
+ ],
+ "show_041": [
+  "b",
+  "Jeff Lindsay",
+  "https://en.wikipedia.org/wiki/Dexter_(TV_series)"
+ ],
+ "show_042": [
+  "m",
+  "Ludwig Göransson",
+  "https://en.wikipedia.org/wiki/The_Mandalorian"
+ ],
+ "show_043": [
+  "c",
+  "Matthew Weiner",
+  "https://en.wikipedia.org/wiki/Mad_Men"
+ ],
+ "show_044": [
+  "c",
+  "Neil Druckmann",
+  "https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)"
+ ],
+ "show_045": [
+  "c",
+  "Nathan Fielder",
+  "https://en.wikipedia.org/wiki/Nathan_for_You"
+ ],
+ "show_046": [
+  "c",
+  "Dan Harmon",
+  "https://en.wikipedia.org/wiki/Community_(TV_series)"
+ ],
+ "show_047": [
+  "c",
+  "Trey Parker",
+  "https://en.wikipedia.org/wiki/South_Park"
+ ],
+ "show_048": [
+  "c",
+  "Mitchell Hurwitz",
+  "https://en.wikipedia.org/wiki/Arrested_Development"
+ ],
+ "show_049": [
+  "c",
+  "Larry David",
+  "https://en.wikipedia.org/wiki/Curb_Your_Enthusiasm"
+ ],
+ "show_050": [
+  "b",
+  "Nelson Johnson",
+  "https://en.wikipedia.org/wiki/Boardwalk_Empire"
+ ],
+ "show_051": [
+  "m",
+  "Angelo Badalamenti",
+  "https://en.wikipedia.org/wiki/Twin_Peaks"
+ ],
+ "show_052": [
+  "b",
+  "Garth Ennis",
+  "https://en.wikipedia.org/wiki/The_Boys_(TV_series)"
+ ],
+ "show_053": [
+  "m",
+  "Kyle Dixon",
+  "https://en.wikipedia.org/wiki/Stranger_Things"
+ ],
+ "show_054": [
+  "c",
+  "Donald Glover",
+  "https://en.wikipedia.org/wiki/Atlanta_(TV_series)"
+ ],
+ "show_055": [
+  "c",
+  "Julian Fellowes",
+  "https://en.wikipedia.org/wiki/Downton_Abbey"
+ ],
+ "show_056": [
+  "b",
+  "John E. Douglas",
+  "https://en.wikipedia.org/wiki/Mindhunter_(TV_series)"
+ ],
+ "show_057": [
+  "c",
+  "Chris Carter",
+  "https://en.wikipedia.org/wiki/The_X-Files"
+ ],
+ "show_058": [
+  "c",
+  "David Milch",
+  "https://en.wikipedia.org/wiki/Deadwood_(TV_series)"
+ ],
+ "show_059": [
+  "c",
+  "David Shore",
+  "https://en.wikipedia.org/wiki/House_(TV_series)"
+ ],
+ "show_060": [
+  "m",
+  "Michael Giacchino",
+  "https://en.wikipedia.org/wiki/Lost_(2004_TV_series)"
+ ],
+ "show_061": [
+  "c",
+  "Michael Schur",
+  "https://en.wikipedia.org/wiki/Parks_and_Recreation"
+ ],
+ "show_062": [
+  "c",
+  "Eugene Levy",
+  "https://en.wikipedia.org/wiki/Schitt's_Creek"
+ ],
+ "show_063": [
+  "c",
+  "Bill Dubuque",
+  "https://en.wikipedia.org/wiki/Ozark_(TV_series)"
+ ],
+ "show_064": [
+  "a",
+  "Jason Sudeikis",
+  "https://en.wikipedia.org/wiki/Ted_Lasso"
+ ],
+ "show_065": [
+  "b",
+  "Hajime Isayama",
+  "https://en.wikipedia.org/wiki/Attack_on_Titan_(TV_series)"
+ ],
+ "show_066": [
+  "b",
+  "Robert Kirkman",
+  "https://en.wikipedia.org/wiki/Invincible_(TV_series)"
+ ],
+ "show_067": [
+  "a",
+  "Drew Goddard",
+  "https://en.wikipedia.org/wiki/Daredevil_(TV_series)"
+ ],
+ "show_068": [
+  "c",
+  "Michael Hirst",
+  "https://en.wikipedia.org/wiki/Vikings_(TV_series)"
+ ],
+ "show_069": [
+  "b",
+  "Elmore Leonard",
+  "https://en.wikipedia.org/wiki/Justified_(TV_series)"
+ ],
+ "show_070": [
+  "c",
+  "Steve Lightfoot",
+  "https://en.wikipedia.org/wiki/The_Punisher_(TV_series)"
+ ],
+ "show_071": [
+  "p",
+  "Andy Wilman",
+  "https://en.wikipedia.org/wiki/The_Grand_Tour"
+ ],
+ "show_072": [
+  "c",
+  "Carter Bays",
+  "https://en.wikipedia.org/wiki/How_I_Met_Your_Mother"
+ ],
+ "show_073": [
+  "c",
+  "Marta Kauffman",
+  "https://en.wikipedia.org/wiki/Friends"
+ ],
+ "show_074": [
+  "c",
+  "Bill Prady",
+  "https://en.wikipedia.org/wiki/The_Big_Bang_Theory"
+ ],
+ "show_075": [
+  "c",
+  "Stephen Merchant",
+  "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)"
+ ],
+ "show_076": [
+  "c",
+  "Steven Levitan",
+  "https://en.wikipedia.org/wiki/Modern_Family"
+ ],
+ "show_077": [
+  "c",
+  "Christopher Storer",
+  "https://en.wikipedia.org/wiki/The_Bear_(TV_series)"
+ ],
+ "show_078": [
+  "b",
+  "Caroline Kepnes",
+  "https://en.wikipedia.org/wiki/You_(TV_series)"
+ ],
+ "show_079": [
+  "a",
+  "Dennis Lehane",
+  "https://en.wikipedia.org/wiki/Black_Bird_(miniseries)"
+ ],
+ "show_080": [
+  "b",
+  "Walter Tevis",
+  "https://en.wikipedia.org/wiki/The_Queen's_Gambit_(miniseries)"
+ ],
+ "show_081": [
+  "c",
+  "Kurt Sutter",
+  "https://en.wikipedia.org/wiki/Sons_of_Anarchy"
+ ],
+ "show_082": [
+  "c",
+  "Paul Scheuring",
+  "https://en.wikipedia.org/wiki/Prison_Break"
+ ],
+ "show_083": [
+  "b",
+  "L. J. Smith",
+  "https://en.wikipedia.org/wiki/The_Vampire_Diaries"
+ ],
+ "show_084": [
+  "c",
+  "Eric Kripke",
+  "https://en.wikipedia.org/wiki/Supernatural_(American_TV_series)"
+ ],
+ "show_085": [
+  "a",
+  "Greg Berlanti",
+  "https://en.wikipedia.org/wiki/Arrow_(TV_series)"
+ ],
+ "show_086": [
+  "b",
+  "Kass Morgan",
+  "https://en.wikipedia.org/wiki/The_100_(TV_series)"
+ ],
+ "show_087": [
+  "c",
+  "Edward Kitsis",
+  "https://en.wikipedia.org/wiki/Once_Upon_a_Time_(TV_series)"
+ ],
+ "show_088": [
+  "b",
+  "Cecily von Ziegesar",
+  "https://en.wikipedia.org/wiki/Gossip_Girl"
+ ],
+ "show_089": [
+  "c",
+  "Bruno Heller",
+  "https://en.wikipedia.org/wiki/The_Mentalist"
+ ],
+ "show_090": [
+  "a",
+  "Beau Willimon",
+  "https://en.wikipedia.org/wiki/House_of_Cards_(American_TV_series)"
+ ],
+ "show_091": [
+  "b",
+  "Margaret Atwood",
+  "https://en.wikipedia.org/wiki/The_Handmaid's_Tale_(TV_series)"
+ ],
+ "show_092": [
+  "c",
+  "Bruno Heller",
+  "https://en.wikipedia.org/wiki/Rome_(TV_series)"
+ ],
+ "show_093": [
+  "b",
+  "Thomas Harris",
+  "https://en.wikipedia.org/wiki/Hannibal_(TV_series)"
+ ],
+ "show_094": [
+  "c",
+  "Jonathan Nolan",
+  "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)"
+ ],
+ "show_095": [
+  "b",
+  "James S. A. Corey",
+  "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)"
+ ],
+ "show_096": [
+  "c",
+  "Brad Wright",
+  "https://en.wikipedia.org/wiki/Stargate_SG-1"
+ ],
+ "show_097": [
+  "a",
+  "Ronald D. Moore",
+  "https://en.wikipedia.org/wiki/Battlestar_Galactica_(2004_TV_series)"
+ ],
+ "show_098": [
+  "m",
+  "Murray Gold",
+  "https://www.youtube.com/watch?v=RViJr3Jth_Y"
+ ],
+ "show_099": [
+  "c",
+  "Gene Roddenberry",
+  "https://en.wikipedia.org/wiki/Star_Trek:_The_Next_Generation"
+ ],
+ "show_100": [
+  "t",
+  "Danny Elfman",
+  "https://en.wikipedia.org/wiki/The_Simpsons"
+ ],
+ "show_101": [
+  "c",
+  "Jantje Friese",
+  "https://en.wikipedia.org/wiki/Dark_(TV_series)"
+ ],
+ "trm_001": [
+  "b",
+  "Rıfat Ilgaz",
+  "https://tr.wikipedia.org/wiki/Hababam_S%C4%B1n%C4%B1f%C4%B1_(film)"
+ ],
+ "trm_002": [
+  "w",
+  "Yavuz Turgul",
+  "https://turkceninsesi.yee.org.tr/programlar/unutulmaz-10-turk-filmi4/unutulmaz-10-turk-filmi4"
+ ],
+ "trm_003": [
+  "b",
+  "Hüseyin Rahmi Gürpınar",
+  "https://tr.wikipedia.org/wiki/S%C3%BCt_Karde%C5%9Fler_(film)"
+ ],
+ "trm_004": [
+  "w",
+  "Umur Bugay",
+  "https://www.sinematurk.com/film/2820/"
+ ],
+ "trm_005": [
+  "w",
+  "İhsan Yüce",
+  "https://antalyaerunalsbl.meb.k12.tr/meb_iys_dosyalar/07/01/969464/dosyalar/2018_11/28112824_MAKALELER_V-en_son.pdf?CHK=b4e1011fe3f48737193f705dfee8e1e2#page=18"
+ ],
+ "trm_006": [
+  "b",
+  "Cengiz Aytmatov",
+  "https://tr.wikipedia.org/wiki/Selvi_Boylum_Al_Yazmal%C4%B1m"
+ ],
+ "trm_007": [
+  "w",
+  "Sadık Şendil",
+  "https://www.sinematurk.com/film/5176-neseli-gunler"
+ ],
+ "trm_008": [
+  "d",
+  "Ergin Orbey",
+  "https://tr.wikipedia.org/wiki/Bizim_Aile_(film)"
+ ],
+ "trm_009": [
+  "d",
+  "Ertem Eğilmez",
+  "https://www.sinematurk.com/film/3519/"
+ ],
+ "trm_010": [
+  "d",
+  "Ertem Eğilmez",
+  "https://tr.wikipedia.org/wiki/Mavi_Boncuk_(film)"
+ ],
+ "trm_011": [
+  "w",
+  "Yavuz Turgul",
+  "https://tr.wikipedia.org/wiki/Z%C3%BC%C4%9F%C3%BCrt_A%C4%9Fa"
+ ],
+ "trm_012": [
+  "w",
+  "Yavuz Turgul",
+  "https://tr.wikipedia.org/wiki/Muhsin_Bey"
+ ],
+ "trm_013": [
+  "m",
+  "Erkan Oğur",
+  "https://tr.wikipedia.org/wiki/E%C5%9Fk%C4%B1ya_(film)"
+ ],
+ "trm_014": [
+  "w",
+  "Sadık Şendil",
+  "https://tr.wikipedia.org/wiki/%C5%9Eabano%C4%9Flu_%C5%9Eaban"
+ ],
+ "trm_015": [
+  "w",
+  "Umur Bugay",
+  "https://tr.wikipedia.org/wiki/Kap%C4%B1c%C4%B1lar_Kral%C4%B1"
+ ],
+ "trm_016": [
+  "d",
+  "Ertem Eğilmez",
+  "https://tr.wikipedia.org/wiki/K%C3%B6yden_%C4%B0ndim_%C5%9Eehire_(film)"
+ ],
+ "trm_017": [
+  "w",
+  "Sadık Şendil",
+  "https://tr.wikipedia.org/wiki/Can%C4%B1m_Karde%C5%9Fim_(film)"
+ ],
+ "trm_018": [
+  "w",
+  "Yavuz Turgul",
+  "https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek_Abbas"
+ ],
+ "trm_019": [
+  "w",
+  "Başar Sabuncu",
+  "https://dergipark.org.tr/tr/download/article-file/3013158#page=8"
+ ],
+ "trm_020": [
+  "w",
+  "Gani Müjde",
+  "https://tr.wikipedia.org/wiki/Arabesk_(film)"
+ ],
+ "trm_021": [
+  "d",
+  "Atıf Yılmaz",
+  "https://www.sinematurk.com/film/5585/"
+ ],
+ "trm_022": [
+  "d",
+  "Kartal Tibet",
+  "https://unis.karabuk.edu.tr/app_files/2025/12/Yayin_Pdf_57957_d3c33cb9.pdf#page=22"
+ ],
+ "trm_023": [
+  "w",
+  "Nesli Çölgeçen",
+  "https://tr.wikipedia.org/wiki/Selams%C4%B1z_Bandosu"
+ ],
+ "trm_024": [
+  "b",
+  "Necati Cumalı",
+  "https://tr.wikipedia.org/wiki/Susuz_Yaz_(film)"
+ ],
+ "trm_025": [
+  "w",
+  "Yılmaz Güney",
+  "https://tr.wikipedia.org/wiki/Yol_(film)"
+ ],
+ "trm_026": [
+  "w",
+  "Safa Önal",
+  "https://sinematek.kadikoy.bel.tr/Program/Detay?slug=vesikali-yarim-18-09-2026"
+ ],
+ "trm_027": [
+  "d",
+  "Orhan Aksoy",
+  "https://tr.wikipedia.org/wiki/Ah_Nerede_(film)"
+ ],
+ "trm_028": [
+  "b",
+  "Rıfat Ilgaz",
+  "https://tr.wikipedia.org/wiki/Hababam_S%C4%B1n%C4%B1f%C4%B1_S%C4%B1n%C4%B1fta_Kald%C4%B1"
+ ],
+ "trm_029": [
+  "w",
+  "Yılmaz Erdoğan",
+  "https://tr.wikipedia.org/wiki/Vizontele"
+ ],
+ "trm_030": [
+  "w",
+  "Cem Yılmaz",
+  "https://www.showtv.com.tr/film/fragmanlar/gora/75658"
+ ],
+ "trm_031": [
+  "w",
+  "Cem Yılmaz",
+  "https://www.showtv.com.tr/film/fragmanlar/arog-sezon-1-bolum-1-izle/19555"
+ ],
+ "trm_032": [
+  "w",
+  "Cem Yılmaz",
+  "https://www.sinematurk.com/film/28953-yahsi-bati"
+ ],
+ "trm_033": [
+  "w",
+  "Cem Yılmaz",
+  "https://tr.wikipedia.org/wiki/Hokkabaz_(film)"
+ ],
+ "trm_034": [
+  "w",
+  "Çağan Irmak",
+  "https://tr.wikipedia.org/wiki/Babam_ve_O%C4%9Flum"
+ ],
+ "trm_035": [
+  "w",
+  "Ebru Ceylan",
+  "https://tr.wikipedia.org/wiki/K%C4%B1%C5%9F_Uykusu_(film)"
+ ],
+ "trm_036": [
+  "w",
+  "Ercan Kesal",
+  "https://tr.wikipedia.org/wiki/Bir_Zamanlar_Anadolu'da"
+ ],
+ "trm_037": [
+  "w",
+  "Akın Aksu",
+  "https://tr.wikipedia.org/wiki/Ahlat_A%C4%9Fac%C4%B1"
+ ],
+ "trm_038": [
+  "w",
+  "Nuri Bilge Ceylan",
+  "https://tr.wikipedia.org/wiki/Uzak_(film)"
+ ],
+ "trm_039": [
+  "w",
+  "Zeki Demirkubuz",
+  "https://tr.wikipedia.org/wiki/Masumiyet_(film)"
+ ],
+ "trm_040": [
+  "w",
+  "Zeki Demirkubuz",
+  "https://tr.wikipedia.org/wiki/Kader_(film)"
+ ],
+ "trm_041": [
+  "d",
+  "Serdar Akar",
+  "https://www.sinematurk.com/film/1080-gemide"
+ ],
+ "trm_042": [
+  "w",
+  "Cem Yılmaz",
+  "https://tr.wikipedia.org/wiki/Her_%C5%9Eey_%C3%87ok_G%C3%BCzel_Olacak"
+ ],
+ "trm_043": [
+  "w",
+  "Ferhan Şensoy",
+  "https://www.sinematurk.com/film/8575/"
+ ],
+ "trm_044": [
+  "d",
+  "Tolga Örnek",
+  "https://tr.wikipedia.org/wiki/Kaybedenler_Kul%C3%BCb%C3%BC"
+ ],
+ "trm_045": [
+  "w",
+  "Yılmaz Erdoğan",
+  "https://tr.wikipedia.org/wiki/Organize_%C4%B0%C5%9Fler"
+ ],
+ "trm_046": [
+  "d",
+  "Can Ulkay",
+  "https://tr.wikipedia.org/wiki/Ayla_(film)"
+ ],
+ "trm_047": [
+  "d",
+  "Mehmet Ada Öztekin",
+  "https://tr.wikipedia.org/wiki/7._Ko%C4%9Fu%C5%9Ftaki_Mucize"
+ ],
+ "trm_048": [
+  "d",
+  "Tolga Örnek",
+  "https://tr.wikipedia.org/wiki/Devrim_Arabalar%C4%B1"
+ ],
+ "trm_049": [
+  "w",
+  "Çağan Irmak",
+  "https://boxofficeturkiye.com/film/issiz-adam--2010051"
+ ],
+ "trm_050": [
+  "w",
+  "Yılmaz Erdoğan",
+  "https://tr.wikipedia.org/wiki/Kelebe%C4%9Fin_R%C3%BCyas%C4%B1"
+ ],
+ "trm_051": [
+  "w",
+  "Selçuk Aydemir",
+  "https://tr.wikipedia.org/wiki/D%C3%BC%C4%9F%C3%BCn_Dernek"
+ ],
+ "trm_052": [
+  "d",
+  "Ömer Faruk Sorak",
+  "https://tr.wikipedia.org/wiki/A%C5%9Fk_Tesad%C3%BCfleri_Sever"
+ ],
+ "trm_053": [
+  "d",
+  "Natuk Baytan",
+  "https://tr.wikipedia.org/wiki/Sakar_%C5%9Eakir"
+ ],
+ "trm_054": [
+  "d",
+  "Natuk Baytan",
+  "https://tr.wikipedia.org/wiki/Korkusuz_Korkak"
+ ],
+ "trm_055": [
+  "d",
+  "Osman F. Seden",
+  "https://www.kanald.com.tr/sinemalar/yuz-numarali-adam"
+ ],
+ "trm_056": [
+  "d",
+  "Ertem Eğilmez",
+  "https://www.sinematurk.com/film/2045-fragmanlar/"
+ ],
+ "trm_057": [
+  "d",
+  "Kartal Tibet",
+  "https://tr.wikipedia.org/wiki/Ortadirek_%C5%9Eaban"
+ ],
+ "trm_058": [
+  "d",
+  "Kartal Tibet",
+  "https://tr.wikipedia.org/wiki/Milyarder_(film)"
+ ],
+ "trm_059": [
+  "d",
+  "Atıf Yılmaz",
+  "https://www.sinematurk.com/film/6108-sekerpare/"
+ ],
+ "trm_060": [
+  "d",
+  "Atıf Yılmaz",
+  "https://akmistanbul.gov.tr/tr/arsiv/ah-guzel-istanbul-bkyf"
+ ],
+ "trm_061": [
+  "w",
+  "Yılmaz Güney",
+  "https://tr.wikipedia.org/wiki/S%C3%BCr%C3%BC_(film)"
+ ],
+ "trm_062": [
+  "w",
+  "Yılmaz Güney",
+  "https://yilmazguneyofficial.com/projects/umut/"
+ ],
+ "trm_063": [
+  "d",
+  "Metin Erksan",
+  "https://www.sinematurk.com/film/5817-sevmek-zamani/"
+ ],
+ "trm_064": [
+  "b",
+  "Yusuf Atılgan",
+  "https://tr.wikipedia.org/wiki/Anayurt_Oteli_(film)"
+ ],
+ "trm_065": [
+  "d",
+  "Halit Refiğ",
+  "https://catalogues.iksv.org/film_katalog_1987_high_res.pdf#page=169"
+ ],
+ "trm_066": [
+  "d",
+  "Atıf Yılmaz",
+  "https://tr.wikipedia.org/wiki/Aaahh_Belinda"
+ ],
+ "trm_067": [
+  "d",
+  "Tunç Başaran",
+  "https://tr.wikipedia.org/wiki/Piano_Piano_Bacaks%C4%B1z"
+ ],
+ "trm_068": [
+  "b",
+  "Metin Kaçan",
+  "https://tr.wikipedia.org/wiki/A%C4%9F%C4%B1r_Roman_(film)"
+ ],
+ "trm_069": [
+  "d",
+  "Derviş Zaim",
+  "https://tr.wikipedia.org/wiki/Tabutta_R%C3%B6va%C5%9Fata"
+ ],
+ "trm_070": [
+  "w",
+  "Çağan Irmak",
+  "https://tr.wikipedia.org/wiki/Mustafa_Hakk%C4%B1nda_Her_%C5%9Eey"
+ ],
+ "trm_071": [
+  "w",
+  "Çağan Irmak",
+  "https://tr.wikipedia.org/wiki/Ulak_(film)"
+ ],
+ "trm_072": [
+  "w",
+  "Çağan Irmak",
+  "https://tr.wikipedia.org/wiki/Dedemin_%C4%B0nsanlar%C4%B1"
+ ],
+ "trm_073": [
+  "w",
+  "Çağan Irmak",
+  "https://tr.wikipedia.org/wiki/Unutursam_F%C4%B1s%C4%B1lda"
+ ],
+ "trm_074": [
+  "d",
+  "Can Ulkay",
+  "https://tr.wikipedia.org/wiki/M%C3%BCsl%C3%BCm_(film)"
+ ],
+ "trm_075": [
+  "d",
+  "Mehmet Binay",
+  "https://tr.wikipedia.org/wiki/Bergen_(film)"
+ ],
+ "trm_076": [
+  "d",
+  "Özer Feyzioğlu",
+  "https://tr.wikipedia.org/wiki/Cep_Herk%C3%BCl%C3%BC:_Naim_S%C3%BCleymano%C4%9Flu"
+ ],
+ "trm_077": [
+  "d",
+  "Mehmet Ada Öztekin",
+  "https://biletinial.com/tr-tr/crew/ataturk-1881-1919-1-film"
+ ],
+ "trm_078": [
+  "w",
+  "Ebru Ceylan",
+  "https://www.sinematurk.com/film/74492-kuru-otlar-uestuene"
+ ],
+ "trm_079": [
+  "w",
+  "Emin Alper",
+  "https://sakarya.bel.tr/tr/Film/kurak-gunler/3352"
+ ],
+ "trm_080": [
+  "w",
+  "Emin Alper",
+  "https://www.istanbulmodern.org/basin-bultenleri/biz-de-variz-ct-1259"
+ ],
+ "trm_081": [
+  "w",
+  "Emin Alper",
+  "https://tr.wikipedia.org/wiki/Abluka_(film)"
+ ],
+ "trm_082": [
+  "w",
+  "Emin Alper",
+  "https://biletinial.com/tr-tr/sinema/kiz-kardesler"
+ ],
+ "trm_083": [
+  "w",
+  "Tolga Karaçelik",
+  "https://tr.wikipedia.org/wiki/Sarma%C5%9F%C4%B1k_(film)"
+ ],
+ "trm_084": [
+  "w",
+  "Tolga Karaçelik",
+  "https://tr.wikipedia.org/wiki/Kelebekler_(film)"
+ ],
+ "trm_085": [
+  "w",
+  "Tolga Karaçelik",
+  "https://www.sinematurk.com/film/37309-gise-memuru"
+ ],
+ "trm_086": [
+  "w",
+  "Seren Yüce",
+  "https://tr.wikipedia.org/wiki/%C3%87o%C4%9Funluk_(film)"
+ ],
+ "trm_087": [
+  "w",
+  "Kaan Müjdeci",
+  "https://tr.wikipedia.org/wiki/Sivas_(film)"
+ ],
+ "trm_088": [
+  "d",
+  "Deniz Gamze Ergüven",
+  "https://tr.wikipedia.org/wiki/Mustang_(film)"
+ ],
+ "trm_089": [
+  "d",
+  "Semih Kaplanoğlu",
+  "https://tr.wikipedia.org/wiki/Bal_(film)"
+ ],
+ "trm_090": [
+  "d",
+  "Semih Kaplanoğlu",
+  "https://tr.wikipedia.org/wiki/Yumurta_(film)"
+ ],
+ "trm_091": [
+  "w",
+  "Reha Erdem",
+  "https://tr.wikipedia.org/wiki/Kosmos_(film)"
+ ],
+ "trm_092": [
+  "w",
+  "Önder Çakar",
+  "https://tr.wikipedia.org/wiki/Takva_(film)"
+ ],
+ "trm_093": [
+  "w",
+  "Ahmet Uluçay",
+  "https://tr.wikipedia.org/wiki/Karpuz_Kabu%C4%9Fundan_Gemiler_Yapmak"
+ ],
+ "trm_094": [
+  "d",
+  "Nuri Bilge Ceylan",
+  "https://tr.wikipedia.org/wiki/May%C4%B1s_S%C4%B1k%C4%B1nt%C4%B1s%C4%B1"
+ ],
+ "trm_095": [
+  "d",
+  "Nuri Bilge Ceylan",
+  "https://www.sinematurk.com/film/9096-iklimler"
+ ],
+ "trm_096": [
+  "w",
+  "Ercan Kesal",
+  "https://www.senaristbir.org.tr/movie/uc-maymun-268"
+ ],
+ "trm_097": [
+  "w",
+  "Selçuk Aydemir",
+  "https://tr.wikipedia.org/wiki/%C3%87alg%C4%B1_%C3%87engi"
+ ],
+ "trm_098": [
+  "d",
+  "Ali Atay",
+  "https://www.sinematurk.com/film/69137-olumlu-dunya"
+ ],
+ "trm_099": [
+  "d",
+  "Ali Atay",
+  "https://tr.wikipedia.org/wiki/Limonata_(film)"
+ ],
+ "trm_100": [
+  "w",
+  "Gülse Birsel",
+  "https://tr.wikipedia.org/wiki/Aile_Aras%C4%B1nda"
+ ],
+ "trm_101": [
+  "d",
+  "Natuk Baytan",
+  "https://tr.wikipedia.org/wiki/Yedi_Bela_H%C3%BCsn%C3%BC"
+ ],
+ "trm_102": [
+  "d",
+  "Memduh Ün",
+  "https://tr.wikipedia.org/wiki/Garip_(film)"
+ ],
+ "tr_001": [
+  "w",
+  "Hakan Günday",
+  "https://tr.wikipedia.org/wiki/%C5%9Eahsiyet_(dizi)"
+ ],
+ "tr_002": [
+  "w",
+  "Giray Altınok",
+  "https://tr.wikipedia.org/wiki/Prens_(dizi)"
+ ],
+ "tr_003": [
+  "w",
+  "Aziz Kedi",
+  "https://akmb.gov.tr/wp-content/uploads/2025/10/145-154-turk-mizah-kulturu-sempozyum-kitabi-son-DILEK-TURKYILMAZ.pdf#page=1"
+ ],
+ "tr_004": [
+  "w",
+  "Berkun Oya",
+  "https://tr.wikipedia.org/wiki/Bir_Ba%C5%9Fkad%C4%B1r"
+ ],
+ "tr_005": [
+  "w",
+  "Burak Aksak",
+  "https://katalog.marmara.edu.tr/veriler/yordambt/cokluortam/3C/5d19e863ae735.pdf#page=44"
+ ],
+ "tr_006": [
+  "b",
+  "Emrah Serbes",
+  "https://tr.wikipedia.org/wiki/Behzat_%C3%87."
+ ],
+ "trs_007": [
+  "w",
+  "Kerem Deren",
+  "https://tr.wikipedia.org/wiki/Ezel_(dizi)"
+ ],
+ "trs_008": [
+  "p",
+  "Osman Sınav",
+  "https://tr.wikipedia.org/wiki/Kurtlar_Vadisi_(dizi)"
+ ],
+ "trs_009": [
+  "b",
+  "Halit Ziya Uşaklıgil",
+  "https://www.yapikrediyayinlari.com.tr/ask-i-memnu.aspx"
+ ],
+ "trs_010": [
+  "w",
+  "Gülse Birsel",
+  "https://tr.wikipedia.org/wiki/Avrupa_Yakas%C4%B1_(dizi)"
+ ],
+ "trs_011": [
+  "w",
+  "Meral Okay",
+  "https://tims.tv/diziler/muhtesem-yuzyil"
+ ],
+ "trs_012": [
+  "d",
+  "Uluç Bayraktar",
+  "https://www.showtv.com.tr/dizi/tanitim/icerde/1681"
+ ],
+ "trs_013": [
+  "w",
+  "Gökhan Horzum",
+  "https://tr.wikipedia.org/wiki/%C3%87ukur_(dizi)"
+ ],
+ "trs_014": [
+  "w",
+  "Sema Ergenekon",
+  "https://tr.wikipedia.org/wiki/Yarg%C4%B1_(dizi)"
+ ],
+ "trs_015": [
+  "w",
+  "Melis Civelek",
+  "https://www.birsenaltuntas.com/dizi/kizilcik-serbetinin-yapim-sirketinden-melis-civelek-ve-zeynep-gur-aciklamasi/78310/"
+ ],
+ "trs_016": [
+  "w",
+  "Şükrü Necati Şahin",
+  "https://www.nowtv.com.tr/index.php/Kizil-Goncalar/bilgi"
+ ],
+ "trs_017": [
+  "w",
+  "Ayça Üzüm",
+  "https://tr.wikipedia.org/wiki/Bahar_(dizi)"
+ ],
+ "trs_018": [
+  "w",
+  "Yılmaz Erdoğan",
+  "https://www.sinematurk.com/film/74894-inci-taneleri"
+ ],
+ "trs_019": [
+  "d",
+  "Abdullah Oğuz",
+  "https://tr.wikipedia.org/wiki/Mezarl%C4%B1k_(dizi)"
+ ],
+ "trs_020": [
+  "w",
+  "Meriç Acemi",
+  "https://tr.wikipedia.org/wiki/Ku%C5%9F_U%C3%A7u%C5%9Fu_(dizi)"
+ ],
+ "trs_021": [
+  "w",
+  "Nuran Evren Şit",
+  "https://tr.wikipedia.org/wiki/Zeytin_A%C4%9Fac%C4%B1_(dizi)"
+ ],
+ "trs_022": [
+  "w",
+  "Elif Usman",
+  "https://www.haberturk.com/pera-palas-ta-gece-yarisi-konusu-ne-oyunculari-kim-netflix-pera-palas-ta-gece-yarisi-kac-bolum-ve-ataturk-detayi-nedir-3363319-magazin"
+ ],
+ "trs_023": [
+  "d",
+  "Zeynep Günay Tan",
+  "https://www.o3medya.com/portfolyo/kulup"
+ ],
+ "trs_024": [
+  "w",
+  "Berkun Oya",
+  "https://tr.wikipedia.org/wiki/Masum_(dizi)"
+ ],
+ "trs_025": [
+  "b",
+  "Şengül Boybaş",
+  "https://tr.wikipedia.org/wiki/Atiye_(dizi)"
+ ],
+ "trs_026": [
+  "b",
+  "N. İpek Gökdel",
+  "https://www.ipekgokdel.com.tr/"
+ ],
+ "trs_027": [
+  "b",
+  "Azra Kohen",
+  "https://tr.wikipedia.org/wiki/Fi_(dizi)"
+ ],
+ "trs_028": [
+  "w",
+  "Ethem Özışık",
+  "https://www.kanald.com.tr/poyraz-karayel/hikaye-ve-kunye"
+ ],
+ "trs_029": [
+  "w",
+  "Ece Yörenç",
+  "https://www.sinematurk.com/film/44692-kuzey-guney-1-sezon"
+ ],
+ "trs_030": [
+  "b",
+  "Reşat Nuri Güntekin",
+  "https://www.turkedebiyati.org/yaprak-dokumu-resat-nuri-guntekin/"
+ ],
+ "trs_031": [
+  "w",
+  "Yavuz Turgul",
+  "https://www.sinematurk.com/film/7395-ikinci-bahar/"
+ ],
+ "trs_032": [
+  "w",
+  "Sulhi Dölek",
+  "https://tr.wikipedia.org/wiki/S%C3%BCper_Baba_(dizi)"
+ ],
+ "trs_033": [
+  "w",
+  "Oya Yüce",
+  "https://www.sinematurk.com/film/8093-yedi-numara"
+ ],
+ "trs_034": [
+  "d",
+  "Bora Tekay",
+  "https://tr.wikipedia.org/wiki/Tatl%C4%B1_Hayat_(dizi)"
+ ],
+ "trs_035": [
+  "w",
+  "Selçuk Aydemir",
+  "https://www.startv.com.tr/dizi/isler-gucler/oyuncular"
+ ],
+ "trs_036": [
+  "w",
+  "Selçuk Aydemir",
+  "https://www.sinematurk.com/film/52959-kardes-payi-1-sezon"
+ ],
+ "trs_037": [
+  "w",
+  "Gülse Birsel",
+  "https://tr.wikipedia.org/wiki/Yalan_D%C3%BCnya_(dizi)"
+ ],
+ "trs_038": [
+  "w",
+  "Gülse Birsel",
+  "https://www.cumhuriyet.com.tr/yasam/gulse-birselden-jet-sosyete-paylasimi-kadina-siddet-daha-da-korkunc-halde-1886842"
+ ],
+ "trs_039": [
+  "w",
+  "Umur Bugay",
+  "https://tr.wikipedia.org/wiki/Bizimkiler_(dizi)"
+ ],
+ "trs_040": [
+  "w",
+  "Kandemir Konduk",
+  "https://www.sinematurk.com/film/7332-mahallenin-muhtarlari/"
+ ],
+ "trs_041": [
+  "d",
+  "Osman Sınav",
+  "https://www.aa.com.tr/tr/gundem/yonetmen-ve-yapimci-osman-sinav-son-yolculuguna-ugurlandi/3517185"
+ ],
+ "trs_042": [
+  "d",
+  "Çağan Irmak",
+  "https://sinematurkiye.com/dizi/asmali-konak-2002"
+ ],
+ "trs_043": [
+  "d",
+  "Çağan Irmak",
+  "https://tr.wikipedia.org/wiki/%C3%87emberimde_G%C3%BCl_Oya_(dizi)"
+ ],
+ "trs_044": [
+  "w",
+  "Nilgün Öneş",
+  "https://www.sinematurk.com/film/24839-hatirla-sevgili-1-sezon"
+ ],
+ "trs_045": [
+  "w",
+  "Coşkun Irmak",
+  "https://www.sinematurk.com/film/37153-oyle-bir-gecer-zaman-/"
+ ],
+ "trs_046": [
+  "w",
+  "Mehmet Bozdağ",
+  "https://mehmetbozdag.com.tr/"
+ ],
+ "trs_047": [
+  "d",
+  "Yağmur Taylan",
+  "https://eurod.kanald.com.tr/vatanim-sensin/hikaye-ve-kunye"
+ ],
+ "trs_048": [
+  "w",
+  "Pınar Bulut",
+  "https://tr.wikipedia.org/wiki/Suskunlar_(dizi)"
+ ],
+ "trs_049": [
+  "w",
+  "Sema Ergenekon",
+  "https://tr.wikipedia.org/wiki/Karaday%C4%B1_(dizi)"
+ ],
+ "trs_050": [
+  "b",
+  "Afşin Kum",
+  "https://www.dr.com.tr/kitap/sicak-kafa/edebiyat/roman/turkiye-roman/urunno%3D0000000719355"
+ ],
+ "trs_051": [
+  "w",
+  "Pınar Bulut",
+  "https://tr.wikipedia.org/wiki/%C5%9Eahmaran_(dizi)"
+ ],
+ "trs_052": [
+  "d",
+  "Cem Karcı",
+  "https://tr.wikipedia.org/wiki/Terzi_(dizi)"
+ ],
+ "trs_053": [
+  "w",
+  "Cem Yılmaz",
+  "https://www.sinematurk.com/film/75252-ersan-kuneri"
+ ],
+ "trs_054": [
+  "d",
+  "Caner Özyurtlu",
+  "https://boxofficeturkiye.com/dizi/ayak-isleri--1184"
+ ],
+ "art_001": [
+  "b",
+  "Arkady Strugatsky",
+  "https://en.wikipedia.org/wiki/Stalker_(1979_film)"
+ ],
+ "art_002": [
+  "w",
+  "Andrei Tarkovsky",
+  "https://bfidatadigipres.github.io/sight%20and%20sound%20greatest%20films%20of%20all%20time%202022%3Cbr%3E31%3D/2023/02/13/mirror/"
+ ],
+ "art_003": [
+  "b",
+  "Stanisław Lem",
+  "https://en.wikipedia.org/wiki/Solaris_(1972_film)"
+ ],
+ "art_004": [
+  "w",
+  "Ingmar Bergman",
+  "https://www.ingmarbergman.se/en/production/persona"
+ ],
+ "art_005": [
+  "w",
+  "Ingmar Bergman",
+  "https://en.wikipedia.org/wiki/The_Seventh_Seal"
+ ],
+ "art_006": [
+  "w",
+  "Ingmar Bergman",
+  "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)"
+ ],
+ "art_007": [
+  "d",
+  "Federico Fellini",
+  "https://en.wikipedia.org/wiki/8%C2%BD"
+ ],
+ "art_008": [
+  "d",
+  "Federico Fellini",
+  "https://en.wikipedia.org/wiki/La_Dolce_Vita"
+ ],
+ "art_009": [
+  "w",
+  "Wong Kar-wai",
+  "https://en.wikipedia.org/wiki/In_the_Mood_for_Love"
+ ],
+ "art_010": [
+  "w",
+  "Wong Kar-wai",
+  "https://en.wikipedia.org/wiki/Chungking_Express"
+ ],
+ "art_011": [
+  "w",
+  "David Lynch",
+  "https://en.wikipedia.org/wiki/Mulholland_Drive_(film)"
+ ],
+ "art_012": [
+  "w",
+  "Sam Shepard",
+  "https://en.wikipedia.org/wiki/Paris,_Texas_(film)"
+ ],
+ "art_013": [
+  "d",
+  "Wim Wenders",
+  "https://en.wikipedia.org/wiki/Wings_of_Desire"
+ ],
+ "art_014": [
+  "d",
+  "Krzysztof Kieślowski",
+  "https://en.wikipedia.org/wiki/Three_Colours:_Blue"
+ ],
+ "art_015": [
+  "d",
+  "Krzysztof Kieślowski",
+  "https://en.wikipedia.org/wiki/Three_Colours:_Red"
+ ],
+ "art_016": [
+  "d",
+  "Abbas Kiarostami",
+  "https://en.wikipedia.org/wiki/Close-Up_(1990_film)"
+ ],
+ "art_017": [
+  "w",
+  "Abbas Kiarostami",
+  "https://www.bfi.org.uk/film/bee435cd-f132-54a7-8180-8118f64536f2/taste-of-cherry"
+ ],
+ "art_018": [
+  "w",
+  "Céline Sciamma",
+  "https://mk2films.com/wp-content/uploads/sites/4/2018/08/portrait-of-a-lady-on-fire-presskit.pdf#page=16"
+ ],
+ "art_019": [
+  "w",
+  "Arthur Harari",
+  "https://en.wikipedia.org/wiki/Anatomy_of_a_Fall"
+ ],
+ "art_020": [
+  "b",
+  "Haruki Murakami",
+  "https://en.wikipedia.org/wiki/Drive_My_Car_(film)"
+ ],
+ "art_021": [
+  "w",
+  "Eskil Vogt",
+  "https://en.wikipedia.org/wiki/The_Worst_Person_in_the_World_(film)"
+ ],
+ "art_022": [
+  "d",
+  "Alfonso Cuarón",
+  "https://en.wikipedia.org/wiki/Roma_(2018_film)"
+ ],
+ "art_023": [
+  "d",
+  "Paweł Pawlikowski",
+  "https://en.wikipedia.org/wiki/Cold_War_(2018_film)"
+ ],
+ "art_024": [
+  "d",
+  "Paweł Pawlikowski",
+  "https://en.wikipedia.org/wiki/Ida_(film)"
+ ],
+ "art_025": [
+  "w",
+  "Terrence Malick",
+  "https://en.wikipedia.org/wiki/The_Tree_of_Life_(film)"
+ ],
+ "ind_001": [
+  "b",
+  "Chetan Bhagat",
+  "https://en.wikipedia.org/wiki/3_Idiots"
+ ],
+ "ind_002": [
+  "d",
+  "Nitesh Tiwari",
+  "https://ymal.net/person/nitesh-tiwari"
+ ],
+ "ind_003": [
+  "w",
+  "Abhijat Joshi",
+  "https://en.wikipedia.org/wiki/PK_(film)"
+ ],
+ "ind_004": [
+  "w",
+  "Amole Gupte",
+  "https://en.wikipedia.org/wiki/Taare_Zameen_Par"
+ ],
+ "ind_005": [
+  "m",
+  "A. R. Rahman",
+  "https://www.youtube.com/watch?v=t4tr4p2DVIs"
+ ],
+ "ind_006": [
+  "m",
+  "M. M. Keeravani",
+  "https://en.wikipedia.org/wiki/RRR"
+ ],
+ "ind_007": [
+  "d",
+  "S. S. Rajamouli",
+  "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning"
+ ],
+ "ind_008": [
+  "d",
+  "Nishikant Kamat",
+  "https://en.wikipedia.org/wiki/Drishyam_(2015_film)"
+ ],
+ "ind_009": [
+  "d",
+  "A. R. Murugadoss",
+  "https://en.wikipedia.org/wiki/Ghajini_%282005_film%29"
+ ],
+ "ind_010": [
+  "d",
+  "Karan Johar",
+  "https://en.wikipedia.org/wiki/My_Name_Is_Khan"
+ ],
+ "ind_011": [
+  "d",
+  "Aditya Chopra",
+  "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge"
+ ],
+ "ind_012": [
+  "m",
+  "A. R. Rahman",
+  "https://www.youtube.com/watch?v=_Ma0FAnMX8Q"
+ ],
+ "ind_013": [
+  "d",
+  "Kabir Khan",
+  "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan"
+ ],
+ "ind_014": [
+  "d",
+  "Anurag Basu",
+  "https://en.wikipedia.org/wiki/Barfi!"
+ ],
+ "ind_015": [
+  "d",
+  "Sriram Raghavan",
+  "https://en.wikipedia.org/wiki/Andhadhun"
+ ],
+ "ind_016": [
+  "d",
+  "Zoya Akhtar",
+  "https://en.wikipedia.org/wiki/Zindagi_Na_Milegi_Dobara"
+ ],
+ "ind_017": [
+  "d",
+  "Karan Johar",
+  "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham..."
+ ],
+ "ind_018": [
+  "d",
+  "Sanjay Leela Bhansali",
+  "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)"
+ ],
+ "ind_019": [
+  "d",
+  "Sanjay Leela Bhansali",
+  "https://dff.nic.in/images/Documents/49_53Nfacatalogue-%20.pdf#page=153"
+ ],
+ "ind_020": [
+  "d",
+  "Anurag Kashyap",
+  "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur_%E2%80%93_Part_1"
+ ],
+ "kor_001": [
+  "w",
+  "Hwang Dong-hyuk",
+  "https://en.wikipedia.org/wiki/Squid_Game"
+ ],
+ "kor_002": [
+  "w",
+  "Han Jin-won",
+  "https://en.wikipedia.org/wiki/Parasite_(2019_film)"
+ ],
+ "kor_003": [
+  "w",
+  "Park Ji-eun",
+  "https://en.wikipedia.org/wiki/Crash_Landing_on_You"
+ ],
+ "kor_004": [
+  "w",
+  "Kim Eun-sook",
+  "https://en.wikipedia.org/wiki/Guardian:_The_Lonely_and_Great_God"
+ ],
+ "kor_005": [
+  "w",
+  "Kim Eun-hee",
+  "https://en.wikipedia.org/wiki/Kingdom_(South_Korean_TV_series)"
+ ],
+ "kor_006": [
+  "w",
+  "Lee Woo-jung",
+  "https://www.cjenm.com/en/featured-contents/reply-1988/"
+ ],
+ "kor_007": [
+  "w",
+  "Park Jae-bum",
+  "https://www.cjenm.com/en/featured-contents/vincenzo/"
+ ],
+ "kor_008": [
+  "w",
+  "Chun Sung-il",
+  "https://en.wikipedia.org/wiki/All_of_Us_Are_Dead"
+ ],
+ "kor_009": [
+  "w",
+  "Kim Eun-sook",
+  "https://en.wikipedia.org/wiki/The_Glory_(TV_series)"
+ ],
+ "kor_010": [
+  "w",
+  "Kang Full",
+  "https://bessatsu.com/en/articles/moving/"
+ ],
+ "kor_011": [
+  "w",
+  "Moon Ji-won",
+  "https://studiogenie.co.kr/en/business/drama/10"
+ ],
+ "kor_012": [
+  "w",
+  "Gwang Jin",
+  "https://en.wikipedia.org/wiki/Itaewon_Class"
+ ],
+ "kor_013": [
+  "w",
+  "Kim Eun-sook",
+  "https://en.wikipedia.org/wiki/Descendants_of_the_Sun"
+ ],
+ "kor_014": [
+  "w",
+  "Kim Eun-hee",
+  "https://en.wikipedia.org/wiki/Signal_(South_Korean_TV_series)"
+ ],
+ "kor_015": [
+  "w",
+  "Park Hae-young",
+  "https://en.wikipedia.org/wiki/My_Mister"
+ ],
+ "kor_016": [
+  "w",
+  "Kim Eun-sook",
+  "https://en.wikipedia.org/wiki/Mr._Sunshine_(South_Korean_TV_series)"
+ ],
+ "kor_017": [
+  "d",
+  "Lee Eung-bok",
+  "https://en.yna.co.kr/view/AEN20240725008500315"
+ ],
+ "kor_018": [
+  "w",
+  "Lee Woo-jung",
+  "https://wiki.d-addicts.com/Hospital_Playlist"
+ ],
+ "kor_019": [
+  "d",
+  "Bong Joon-ho",
+  "https://koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20030046"
+ ],
+ "kor_020": [
+  "d",
+  "Yeon Sang-ho",
+  "https://en.wikipedia.org/wiki/Train_to_Busan"
+ ],
+ "kor_021": [
+  "b",
+  "Sarah Waters",
+  "https://en.wikipedia.org/wiki/The_Handmaiden"
+ ],
+ "kor_022": [
+  "w",
+  "Hong Jung-eun",
+  "https://en.wikipedia.org/wiki/Alchemy_of_Souls"
+ ],
+ "ani_001": [
+  "b",
+  "Eiichiro Oda",
+  "https://en.wikipedia.org/wiki/One_Piece"
+ ],
+ "ani_002": [
+  "b",
+  "Masashi Kishimoto",
+  "https://en.wikipedia.org/wiki/Naruto"
+ ],
+ "ani_003": [
+  "b",
+  "Akira Toriyama",
+  "https://en.wikipedia.org/wiki/Dragon_Ball_Z"
+ ],
+ "ani_004": [
+  "b",
+  "Koyoharu Gotouge",
+  "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba"
+ ],
+ "ani_005": [
+  "b",
+  "Gege Akutami",
+  "https://en.wikipedia.org/wiki/Jujutsu_Kaisen"
+ ],
+ "ani_006": [
+  "b",
+  "Yoshihiro Togashi",
+  "https://en.wikipedia.org/wiki/Hunter_%C3%97_Hunter"
+ ],
+ "ani_007": [
+  "d",
+  "Shinichirō Watanabe",
+  "https://en.wikipedia.org/wiki/Cowboy_Bebop"
+ ],
+ "ani_008": [
+  "d",
+  "Hideaki Anno",
+  "https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion"
+ ],
+ "ani_009": [
+  "w",
+  "Jukki Hanada",
+  "https://en.wikipedia.org/wiki/Steins;Gate_(TV_series)"
+ ],
+ "ani_010": [
+  "w",
+  "Ichirō Ōkouchi",
+  "https://en.wikipedia.org/wiki/Code_Geass"
+ ],
+ "ani_011": [
+  "b",
+  "Makoto Yukimura",
+  "https://animecorner.me/interview-vinland-saga-creator-makoto-yukimura/"
+ ],
+ "ani_012": [
+  "b",
+  "Naoki Urasawa",
+  "https://en.wikipedia.org/wiki/Monster_(manga)"
+ ],
+ "ani_013": [
+  "b",
+  "Tite Kubo",
+  "https://en.wikipedia.org/wiki/Bleach_(manga)"
+ ],
+ "ani_014": [
+  "b",
+  "Kōhei Horikoshi",
+  "https://en.wikipedia.org/wiki/My_Hero_Academia"
+ ],
+ "ani_015": [
+  "b",
+  "Diana Wynne Jones",
+  "https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)"
+ ],
+ "ani_016": [
+  "w",
+  "Makoto Shinkai",
+  "https://en.wikipedia.org/wiki/Your_Name"
+ ],
+ "ani_017": [
+  "d",
+  "Katsuhiro Otomo",
+  "https://en.wikipedia.org/wiki/Akira_(1988_film)"
+ ],
+ "ani_018": [
+  "m",
+  "Joe Hisaishi",
+  "https://en.wikipedia.org/wiki/My_Neighbor_Totoro"
+ ],
+ "ani_019": [
+  "b",
+  "ONE",
+  "https://en.wikipedia.org/wiki/One-Punch_Man"
+ ],
+ "ani_020": [
+  "b",
+  "Tatsuki Fujimoto",
+  "https://en.wikipedia.org/wiki/Chainsaw_Man"
+ ],
+ "ani_021": [
+  "b",
+  "Kanehito Yamada",
+  "https://en.wikipedia.org/wiki/Frieren"
+ ],
+ "ani_022": [
+  "b",
+  "Tatsuya Endo",
+  "https://en.wikipedia.org/wiki/Spy_%C3%97_Family"
+ ],
+ "crt_001": [
+  "b",
+  "Peyo",
+  "https://en.wikipedia.org/wiki/The_Smurfs_(1981_TV_series)"
+ ],
+ "crt_002": [
+  "c",
+  "William Hanna",
+  "https://en.wikipedia.org/wiki/The_Flintstones"
+ ],
+ "crt_003": [
+  "c",
+  "Joseph Barbera",
+  "https://en.wikipedia.org/wiki/The_Jetsons"
+ ],
+ "crt_004": [
+  "c",
+  "William Hanna",
+  "https://en.wikipedia.org/wiki/Tom_and_Jerry"
+ ],
+ "crt_005": [
+  "m",
+  "Carl Stalling",
+  "https://www.northcountrypublicradio.org/news/npr/1114630/warner-brothers-music"
+ ],
+ "crt_006": [
+  "c",
+  "Joe Ruby",
+  "https://en.wikipedia.org/wiki/Scooby-Doo,_Where_Are_You!"
+ ],
+ "crt_007": [
+  "b",
+  "Yōichi Takahashi",
+  "https://en.wikipedia.org/wiki/Captain_Tsubasa"
+ ],
+ "crt_008": [
+  "g",
+  "Satoshi Tajiri",
+  "https://bulbapedia.bulbagarden.net/wiki/Satoshi_Tajiri"
+ ],
+ "crt_009": [
+  "d",
+  "Hiroyuki Kakudō",
+  "https://www.toei-anim.co.jp/tv/digimon_selection/en/"
+ ],
+ "crt_010": [
+  "b",
+  "Kazuki Takahashi",
+  "https://en.wikipedia.org/wiki/Yu-Gi-Oh!"
+ ],
+ "crt_011": [
+  "b",
+  "Kyoko Mizuki",
+  "https://en.wikipedia.org/wiki/Candy_Candy"
+ ],
+ "crt_012": [
+  "d",
+  "Isao Takahata",
+  "https://en.wikipedia.org/wiki/Heidi,_Girl_of_the_Alps"
+ ],
+ "crt_013": [
+  "b",
+  "Morris",
+  "https://en.wikipedia.org/wiki/Lucky_Luke"
+ ],
+ "crt_014": [
+  "c",
+  "Bruno Bianchi",
+  "https://en.wikipedia.org/wiki/Inspector_Gadget_(1983_TV_series)"
+ ],
+ "crt_015": [
+  "b",
+  "Kevin Eastman",
+  "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)"
+ ],
+ "crt_016": [
+  "p",
+  "Lou Scheimer",
+  "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe"
+ ],
+ "crt_017": [
+  "p",
+  "Peter Keefe",
+  "https://en.wikipedia.org/wiki/Voltron_(TV_series)"
+ ],
+ "crt_018": [
+  "d",
+  "Friz Freleng",
+  "https://en.wikipedia.org/wiki/The_Pink_Phink"
+ ],
+ "crt_019": [
+  "b",
+  "E. C. Segar",
+  "https://en.wikipedia.org/wiki/Popeye"
+ ],
+ "crt_020": [
+  "c",
+  "Walter Lantz",
+  "https://www.washingtonpost.com/archive/local/1994/03/24/walter-lantz-dies-at-93/b17bc132-7010-4b57-be5c-0ad61c7e373d/"
+ ],
+ "crt_021": [
+  "b",
+  "Jim Davis",
+  "https://en.wikipedia.org/wiki/Garfield_and_Friends"
+ ],
+ "crt_022": [
+  "b",
+  "Raoul Cauvin",
+  "https://capesterelascape.fr/wp-content/uploads/2025/02/LE_LIEN_175.pdf.pdf#page=8"
+ ],
+ "crt_023": [
+  "c",
+  "Stephen Hillenburg",
+  "https://en.wikipedia.org/wiki/Band_Geeks"
+ ],
+ "crt_024": [
+  "c",
+  "Genndy Tartakovsky",
+  "https://en.wikipedia.org/wiki/Samurai_Jack"
+ ],
+ "crt_025": [
+  "c",
+  "Craig McCracken",
+  "https://en.wikipedia.org/wiki/The_Powerpuff_Girls"
+ ],
+ "crt_026": [
+  "c",
+  "Genndy Tartakovsky",
+  "https://en.wikipedia.org/wiki/Dexter's_Laboratory"
+ ],
+ "crt_027": [
+  "c",
+  "Van Partible",
+  "https://en.wikipedia.org/wiki/Johnny_Bravo"
+ ],
+ "crt_028": [
+  "c",
+  "John R. Dilworth",
+  "https://en.wikipedia.org/wiki/Courage_the_Cowardly_Dog"
+ ],
+ "crt_029": [
+  "c",
+  "Man of Action",
+  "https://en.wikipedia.org/wiki/Ben_10_(2005_TV_series)"
+ ],
+ "crt_030": [
+  "c",
+  "Seymour Reit",
+  "https://en.wikipedia.org/wiki/Casper_the_Friendly_Ghost"
+ ]
+}
