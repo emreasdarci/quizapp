@@ -15,6 +15,45 @@ void main() {
       expect(isAccountLink(Uri.parse(url)), isFalse);
     }
   });
+  test('Google and Apple OAuth URLs include PKCE challenge and app callback', () async {
+    final client = createAccounts(
+      'https://example.supabase.co',
+      'sb_publishable_fixture',
+    );
+    try {
+      for (final provider in [OAuthProvider.google, OAuthProvider.apple]) {
+        final res = await client.auth.getOAuthSignInUrl(
+          provider: provider,
+          redirectTo: authCallback,
+        );
+        final uri = Uri.parse(res.url.toString());
+        expect(uri.path, '/auth/v1/authorize');
+        expect(uri.queryParameters['provider'], provider.name);
+        expect(uri.queryParameters['redirect_to'], authCallback);
+        expect(uri.queryParameters['code_challenge'], isNotEmpty);
+      }
+    } finally {
+      await client.dispose();
+    }
+  });
+  test('OAuth nickname derivation sanitizes full name and falls back safely', () {
+    final named = User(
+      id: '12345678-abcd',
+      appMetadata: const {},
+      userMetadata: const {'full_name': 'Emre Asdarci!'},
+      aud: 'authenticated',
+      createdAt: '2026-12-27T00:00:00Z',
+    );
+    expect(deriveOAuthNickname(named), 'Emre_Asdarci');
+    final anonymous = User(
+      id: '98765432-abcd',
+      appMetadata: const {},
+      userMetadata: const {'full_name': '!!'},
+      aud: 'authenticated',
+      createdAt: '2026-12-27T00:00:00Z',
+    );
+    expect(deriveOAuthNickname(anonymous), 'Sinefil_98765');
+  });
   test(
     'Supabase signup, code verification, recovery and authenticated RPC use the intended endpoints',
     () async {

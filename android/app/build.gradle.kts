@@ -12,7 +12,7 @@ val upload = Properties()
 if (signingFile.isFile) signingFile.inputStream().use { upload.load(it) }
 
 android {
-    namespace = "com.dizifilmquiz.dizi_film_quiz"
+    namespace = "blog.quizapp.app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -26,7 +26,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.dizifilmquiz.dizi_film_quiz"
+        applicationId = "blog.quizapp.app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

@@ -16,8 +16,11 @@ void main() {
       expect(html, web.renderPrivacy());
       expect(html, contains('info@quizapp.blog'));
       expect(html, contains('quizapp.blog'));
+      expect(html, contains('Apple iCloud+'));
+      expect(html, contains('Resend'));
+      expect(html, contains('Google AdMob'));
+      expect(html, isNot(contains('Reklam veya kullanıcı takibi yapmayız')));
       expect(html, isNot(contains('emreasdarci@icloud.com')));
-      expect(html, isNot(contains('Apple iCloud')));
       for (final id in ['sil', 'support', 'english', 'kvkk', 'kurallar']) {
         expect(html, contains('id="$id"'));
       }

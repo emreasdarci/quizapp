@@ -60,6 +60,10 @@ node_modules/
 *.keystore
 *.dpapi
 *.pem
+*.p8
+*.p12
+*.cer
+*.mobileprovision
 
 # Generated output
 /android/build/
@@ -68,3 +72,12 @@ node_modules/
 /ios/Pods/
 /output/
 /flutter_01.log
+*.aab
+*.apk
+
+# Heavy marketing/store renders (not required for CI builds)
+/store/google-play/
+/store/instagram/
+/store/instagram-en/
+/store/site-upload/
+/store/app-store/*/*.png

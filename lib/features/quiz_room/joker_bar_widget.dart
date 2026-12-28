@@ -114,9 +114,13 @@ class JokerBarWidget extends StatelessWidget {
                     fontWeight: FontWeight.w500,
                   ),
                 ),
-                Icon(Icons.card_giftcard_rounded, size: 15, color: c.brand),
+                Icon(
+                  Icons.play_circle_outline_rounded,
+                  size: 16,
+                  color: c.brand,
+                ),
                 Text(
-                  isEn ? 'Claim 25 bonus coins' : '25 bonus jeton al',
+                  isEn ? 'Watch ad · +25 coins' : 'Reklam izle · +25 jeton',
                   style: TextStyle(
                     fontSize: 12,
                     color: c.textPrimary,

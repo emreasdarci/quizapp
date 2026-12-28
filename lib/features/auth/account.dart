@@ -38,6 +38,15 @@ class _AccountSheetState extends State<AccountSheet> {
 
   Future<void> verifyLink(Uri link) async {
     try {
+      if (link.queryParameters['error'] == 'access_denied') {
+        if (mounted) {
+          setState(() {
+            busy = false;
+            error = t('Giriş iptal edildi.', 'Sign-in cancelled.');
+          });
+        }
+        return;
+      }
       final code = link.queryParameters['code'];
       if (!isAccountLink(link) || code == null || code.isEmpty) {
         throw const FormatException();
@@ -84,7 +93,7 @@ class _AccountSheetState extends State<AccountSheet> {
 
   Future<void> finishLogin() async {
     final user = accounts.auth.currentUser!;
-    final mail = user.email!;
+    final mail = user.email ?? '';
     final profile = await accounts.rpc('quiz_enter');
     if (profile['id'] != user.id) throw StateError('Invalid profile');
     if (!mounted) {
@@ -93,16 +102,46 @@ class _AccountSheetState extends State<AccountSheet> {
     }
     final b = DemoBackend.instance;
     if (!b.resumeLocal(uid: user.id, email: mail)) {
+      final candidate = deriveOAuthNickname(user);
+      final safeName = MessageModerationService.instance
+              .evaluate(candidate)
+              .allowed
+          ? candidate
+          : 'Sinefil_${user.id.substring(0, 5)}';
       b.signIn(
-        username:
-            user.userMetadata?['nickname'] as String? ??
-            'Sinefil_${user.id.substring(0, 5)}',
+        username: safeName,
         email: mail,
         accountId: user.id,
         action: 'online',
       );
     }
     Navigator.pop(context, true);
+  }
+
+  Future<void> signInWithProvider(OAuthProvider provider) async {
+    if (busy) return;
+    setState(() {
+      busy = true;
+      error = null;
+    });
+    try {
+      final callback = await startOAuthSignIn(provider);
+      if (callback != null && mounted) {
+        await verifyLink(callback);
+        return;
+      }
+      if (mounted) setState(() => busy = false);
+    } catch (_) {
+      if (mounted) {
+        setState(() {
+          busy = false;
+          error = t(
+            'Giriş penceresi açılamadı. İnternet bağlantını kontrol edip tekrar dene.',
+            'Could not open sign-in. Check your connection and try again.',
+          );
+        });
+      }
+    }
   }
 
   Future<void> submit() async {
@@ -228,6 +267,54 @@ class _AccountSheetState extends State<AccountSheet> {
               ),
             ),
             PrivacyLink(en: widget.en),
+            if (!sent && !recovery && !resetting) ...[
+              const SizedBox(height: 8),
+              OutlinedButton.icon(
+                key: const ValueKey('oauth_google_button'),
+                onPressed: busy || (register && !accepted)
+                    ? null
+                    : () => signInWithProvider(OAuthProvider.google),
+                style: OutlinedButton.styleFrom(
+                  minimumSize: const Size(48, 50),
+                ),
+                icon: const Icon(Icons.g_mobiledata_rounded, size: 28),
+                label: Text(
+                  t('Google ile devam et', 'Continue with Google'),
+                ),
+              ),
+              if (appleAuthEnabled) ...[
+                const SizedBox(height: 10),
+                OutlinedButton.icon(
+                  key: const ValueKey('oauth_apple_button'),
+                  onPressed: busy || (register && !accepted)
+                      ? null
+                      : () => signInWithProvider(OAuthProvider.apple),
+                  style: OutlinedButton.styleFrom(
+                    minimumSize: const Size(48, 50),
+                  ),
+                  icon: const Icon(Icons.apple, size: 22),
+                  label: Text(
+                    t('Apple ile devam et', 'Continue with Apple'),
+                  ),
+                ),
+              ],
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 14),
+                child: Row(
+                  children: [
+                    const Expanded(child: Divider()),
+                    Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 12),
+                      child: Text(
+                        t('veya e-posta ile', 'or with email'),
+                        style: Theme.of(context).textTheme.bodySmall,
+                      ),
+                    ),
+                    const Expanded(child: Divider()),
+                  ],
+                ),
+              ),
+            ],
             if (register) ...[
               TextField(
                 controller: nickname,

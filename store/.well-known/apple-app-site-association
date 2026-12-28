@@ -1,0 +1,24 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "TQW2VS4798.blog.quizapp.app",
+        "appIDs": [
+          "TQW2VS4798.blog.quizapp.app"
+        ],
+        "components": [
+          {
+            "/": "/auth/*",
+            "comment": "QuiZapp authentication callback paths"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "TQW2VS4798.blog.quizapp.app"
+    ]
+  }
+}

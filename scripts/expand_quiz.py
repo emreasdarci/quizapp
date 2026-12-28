@@ -234,7 +234,7 @@ def double_bill(peers):
   if kind==0:
    emit('credits2',pair(label,('İki boşluğu sırayla hangi ikili doldurur?', 'Which pair fits in this order?'),' — '),combo(x,y),why,3)
   if kind==1:
-   emit('match',(f'?{tr}? i?in {a1.lower()} bilgisi ile ?{v}? yap?m?n?n ??k?? y?l? hangi ??kta birlikte do?ru?',f'Which pair matches the {a2.lower()} credit for ?{en}? and the debut year of ?{w}??'),combo(x,year_options(Y[u])[:2]),pair(labelled(k,r,x[0][0]),timeline(u)),3)
+   emit('match',(f'“{tr}” için {a1.lower()} bilgisi ile “{v}” yapımının çıkış yılı hangi şıkta birlikte doğru?',f'Which pair matches the {a2.lower()} credit for “{en}” and the debut year of “{w}”?'),combo(x,year_options(Y[u])[:2]),pair(labelled(k,r,x[0][0]),timeline(u)),3)
   if kind==2:
    q1=scene(k)[j//8%2];q2=rng.choice(scene(u))
    st,ax,bx=quizpart(q1);st2,ay,by=quizpart(q2)

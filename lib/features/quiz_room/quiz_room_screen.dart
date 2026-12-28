@@ -7,6 +7,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import '../../core/l10n/app_translations.dart';
 import '../../core/services/demo_backend.dart';
+import '../../core/services/rewarded_ad_service.dart';
 import '../../core/theme/app_tokens.dart';
 import '../../core/utils/haptics.dart';
 import '../../core/widgets/swipe_nav_scaffold.dart';
@@ -344,23 +345,70 @@ class _QuizRoomScreenState extends State<QuizRoomScreen> {
     }
   }
 
-  void _watchAdForCoins() {
+  bool _watchingAd = false;
+
+  Future<void> _watchAdForCoins() async {
+    if (_watchingAd) return;
     final backend = DemoBackend.instance;
-    final lang = backend.language;
-    final ok = backend.grantServerVerifiedAdReward(25);
-    if (ok) Studio.instance.play(Cue.reward);
-    setState(() {});
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(
-        content: Text(
-          ok
-              ? (lang == 'en' ? '+25 bonus coins!' : '+25 bonus jeton eklendi!')
-              : (lang == 'en'
-                    ? 'Daily bonus limit reached.'
-                    : 'Günlük bonus limitine ulaşıldı.'),
-        ),
-      ),
-    );
+    final isEn = backend.language == 'en';
+    final messenger = ScaffoldMessenger.of(context);
+
+    if (backend.remainingAdsToday <= 0) {
+      messenger
+        ..hideCurrentSnackBar()
+        ..showSnackBar(
+          SnackBar(
+            content: Text(
+              isEn
+                  ? 'Daily rewarded ad limit reached.'
+                  : 'Günlük ödüllü reklam limitine ulaşıldı.',
+            ),
+          ),
+        );
+      return;
+    }
+
+    setState(() => _watchingAd = true);
+    if (!RewardedAdService.instance.isReady) {
+      messenger
+        ..hideCurrentSnackBar()
+        ..showSnackBar(
+          SnackBar(
+            duration: const Duration(seconds: 2),
+            content: Text(
+              isEn ? 'Loading ad...' : 'Reklam yükleniyor...',
+            ),
+          ),
+        );
+    }
+
+    final outcome = await RewardedAdService.instance.showForReward();
+    if (!mounted) return;
+    setState(() => _watchingAd = false);
+
+    String notice;
+    if (outcome == AdWatchOutcome.rewarded) {
+      final ok = backend.grantServerVerifiedAdReward(25);
+      if (ok) Studio.instance.play(Cue.reward);
+      setState(() {});
+      notice = ok
+          ? (isEn ? '+25 coins earned!' : '+25 jeton hesabına eklendi!')
+          : (isEn
+                ? 'Daily rewarded ad limit reached.'
+                : 'Günlük ödüllü reklam limitine ulaşıldı.');
+    } else if (outcome == AdWatchOutcome.dismissed) {
+      notice = isEn
+          ? 'Watch the full ad to earn coins.'
+          : 'Jeton kazanmak için reklamı sonuna kadar izlemelisin.';
+    } else {
+      notice = isEn
+          ? 'Ad is not ready right now. Please try again shortly.'
+          : 'Reklam şu an hazır değil. Biraz sonra tekrar dene.';
+    }
+
+    messenger
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(notice)));
   }
 
   void _openChatSheet() {

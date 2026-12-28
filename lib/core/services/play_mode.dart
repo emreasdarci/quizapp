@@ -2,6 +2,7 @@ export 'privacy_notice.dart'
     show privacyUrl, supportEmail, websiteDomain, websiteUrl;
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:supabase/supabase.dart';
 
 const serverUrl = String.fromEnvironment('QUIZ_SERVER');
@@ -17,15 +18,61 @@ const publicKey = String.fromEnvironment(
 const networkPreview =
     kDebugMode && bool.fromEnvironment('QUIZ_NETWORK_PREVIEW');
 const accountsEnabled = databaseUrl != '' && publicKey != '';
+const appleAuthEnabled = bool.fromEnvironment(
+  'APPLE_AUTH_ENABLED',
+  defaultValue: true,
+);
 const liveEnabled = (accountsEnabled && serverUrl != '') || networkPreview;
 
 const authCallback = 'com.dizifilmquiz.quizapp://auth/callback';
+const _authBrowserChannel = MethodChannel('blog.quizapp.app/auth_browser');
+
 bool isAccountLink(Uri uri) =>
     uri.scheme == 'com.dizifilmquiz.quizapp' &&
     uri.host == 'auth' &&
     uri.path == '/callback' &&
     !uri.hasPort &&
     uri.userInfo.isEmpty;
+
+Future<Uri?> startOAuthSignIn(
+  OAuthProvider provider, {
+  SupabaseClient? client,
+}) async {
+  final res = await (client ?? accounts).auth.getOAuthSignInUrl(
+    provider: provider,
+    redirectTo: authCallback,
+  );
+  final callback = await _authBrowserChannel.invokeMethod<String>('openUrl', {
+    'url': res.url.toString(),
+    'callbackScheme': 'com.dizifilmquiz.quizapp',
+  });
+  if (callback != null && callback.isNotEmpty) {
+    return Uri.tryParse(callback);
+  }
+  return null;
+}
+
+String deriveOAuthNickname(User user) {
+  final meta = user.userMetadata;
+  final candidates = [
+    meta?['nickname'],
+    meta?['full_name'],
+    meta?['name'],
+    meta?['preferred_username'],
+  ];
+  for (final raw in candidates) {
+    if (raw is! String) continue;
+    final cleaned = raw
+        .trim()
+        .replaceAll(RegExp(r'\s+'), '_')
+        .replaceAll(RegExp(r'[^a-zA-Z0-9_ğüşöçıİĞÜŞÖÇ]'), '');
+    if (cleaned.length >= 3) {
+      return cleaned.length > 20 ? cleaned.substring(0, 20) : cleaned;
+    }
+  }
+  final suffix = user.id.length >= 5 ? user.id.substring(0, 5) : user.id;
+  return 'Sinefil_$suffix';
+}
 
 // Keep the PKCE verifier available if the OS closes the app during verification.
 class _VerifierStorage implements GotrueAsyncStorage {

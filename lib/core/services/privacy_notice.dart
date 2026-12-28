@@ -1,5 +1,5 @@
 // Bump when the notice or room disclosure changes. Never use this as an auth claim.
-const noticeVersion = '2026-12-22.2';
+const noticeVersion = '2026-12-27.1';
 const roomConsentVersion = 'social-room-v1';
 const websiteDomain = 'quizapp.blog';
 const websiteUrl = 'https://quizapp.blog';
@@ -14,15 +14,19 @@ List<(String, String)> privacySections(bool en) => en
     ? [
         (
           'Who handles your data?',
-          '$operatorName operates QuiZapp ($websiteDomain) as data controller. Data comes from your entries, other players’ messages and reports, automatic app and server events and email correspondence. We use no advertising or tracking.',
+          '$operatorName operates QuiZapp ($websiteDomain) as data controller. Data comes from your entries, other players’ messages and reports, automatic app and server events, optional rewarded ad requests and email correspondence.',
         ),
         (
           'Playing on this device',
           'Your nickname, avatar, favorites, progress, coins, events, settings and saved social handles stay on this device for the features you request. Others using this device can access the offline profile. You can clear handles in Profile.',
         ),
         (
+          'Optional rewarded ads (Google AdMob)',
+          'We show no forced pop-up ads. Only when you choose to watch an optional rewarded ad for bonus or doubled coins may Google AdMob (Google Ireland Limited / Google LLC) process your device and advertising ID, IP address, approximate location, ad interaction and diagnostic data on servers abroad for ad delivery, frequency capping, reward verification and fraud prevention. Where required, personalization choices are collected via Google’s consent form (UMP) and can be updated in the Privacy sheet or your Android ad settings.',
+        ),
+        (
           'Accounts and transfers abroad',
-          'To register, sign in and reset your password, Supabase processes your email, nickname, password, IDs, notice version and session data. The project is in Frankfurt, Germany. Account records, blocks, reports and private messaging data described below are transferred there. The email delivery service receives your address and verification or reset link/code to deliver account emails.',
+          'To register, sign in and reset your password, Supabase processes your email, nickname, password, IDs, notice version and session data. If you choose Sign in with Google (Google LLC / Google Ireland Limited) or Sign in with Apple (Apple Inc.), those providers authenticate your account and share your provider ID, email address (or Apple Private Relay address) and display name with Supabase. The project is in Frankfurt, Germany. Account records, blocks, reports and private messaging data described below are transferred there. Resend processes your email address and verification or reset link/code to deliver account emails.',
         ),
         (
           'Live rooms',
@@ -42,7 +46,7 @@ List<(String, String)> privacySections(bool en) => en
         ),
         (
           'Legal grounds under Law 6698',
-          'Article 5(2)(c) covers providing requested game, account, messaging and technical support services. Article 5(2)(f) covers preventing abuse and protecting players subject to their fundamental rights. Article 5(2)(e) covers documenting sharing choices to protect rights. Article 5(2)(ç) covers documenting notice delivery and handling statutory requests. Support correspondence is handled at $supportEmail via our email service provider.',
+          'Article 5(2)(c) covers providing requested game, account, rewarded coin, messaging and technical support services. Article 5(2)(f) covers preventing abuse and fraud and protecting players subject to their fundamental rights. Article 5(1) covers optional ad personalization where consent is requested. Article 5(2)(e) covers documenting sharing choices to protect rights. Article 5(2)(ç) covers documenting notice delivery and handling statutory requests. Support correspondence at $supportEmail is handled via Apple iCloud+.',
         ),
         (
           'Deletion',
@@ -60,15 +64,19 @@ List<(String, String)> privacySections(bool en) => en
     : [
         (
           'Veri sorumlusu ve toplama yöntemi',
-          'QuiZapp’in ($websiteDomain) veri sorumlusu $operatorName’dır. Verilerini uygulamadaki formlardan, diğer oyuncuların mesaj ve bildirimlerinden, otomatik oluşan oyun ve sunucu kayıtlarından ve e-posta yazışmalarından elektronik ortamda toplarız. Reklam veya kullanıcı takibi yapmayız.',
+          'QuiZapp’in ($websiteDomain) veri sorumlusu $operatorName’dır. Verilerini uygulamadaki formlardan, diğer oyuncuların mesaj ve bildirimlerinden, otomatik oluşan oyun ve sunucu kayıtlarından, isteğe bağlı ödüllü reklam isteklerinden ve e-posta yazışmalarından elektronik ortamda toplarız.',
         ),
         (
           'Bu cihazda oyun',
           'Takma adın, avatarın, favorilerin, oyun ilerlemen, jetonların, etkinliklerin, ayarların ve kaydettiğin sosyal hesaplar istediğin özellikleri sunmak için cihazında tutulur. Aynı cihazı kullananlar çevrimdışı profile erişebilir. Sosyal hesaplarını Profil bölümünden kaldırabilirsin.',
         ),
         (
+          'İsteğe bağlı ödüllü reklamlar (Google AdMob)',
+          'Oyun akışını bölen zorunlu reklam gösterilmez. Yalnızca jeton kazanmak veya tur kazancını ikiye katlamak için kendi isteğinle ödüllü reklam izlemeyi seçtiğinde Google AdMob (Google Ireland Limited / Google LLC) reklam sunumu, sıklık sınırı, ödül doğrulaması ve dolandırıcılık önleme amacıyla cihaz ve reklam kimliğini (Advertising ID), IP adresini, yaklaşık konumu, reklam etkileşimini ve tanılama verilerini yurt dışındaki sunucularında işleyebilir. Zorunlu bölgelerde kişiselleştirme tercihi Google izin ekranı (UMP) ile sorulur; tercihini Gizlilik bölümünden veya Android reklam ayarlarından değiştirebilirsin.',
+        ),
+        (
           'Hesap ve yurt dışına aktarım',
-          'Kayıt, giriş ve şifre yenileme için Supabase e-posta adresini, takma adını, şifreni, hesap ve oyuncu kodlarını, metin sürümünü ve oturum bilgilerini işler. Proje Almanya’nın Frankfurt şehrindedir. Hesap, engel, şikâyet ve aşağıda açıklanan özel mesaj verileri buraya aktarılır. E-posta gönderim hizmeti, doğrulama veya şifre yenileme bağlantısını ya da onay kodunu iletmek için e-posta adresini ve ileti içeriğini işler.',
+          'Kayıt, giriş ve şifre yenileme için Supabase e-posta adresini, takma adını, şifreni, hesap ve oyuncu kodlarını, metin sürümünü ve oturum bilgilerini işler. Google ile Giriş (Google LLC / Google Ireland Limited) veya Apple ile Giriş (Apple Inc.) seçeneklerini tercih edersen kimlik doğrulama ilgili sağlayıcı üzerinden yapılır ve sağlayıcı kimliğin, e-posta adresin (veya Apple gizli aktarım adresin) ile görünen adın Supabase’e aktarılır. Proje Almanya’nın Frankfurt şehrindedir. Hesap, engel, şikâyet ve aşağıda açıklanan özel mesaj verileri buraya aktarılır. Hesap doğrulama ve şifre yenileme e-postaları Resend e-posta gönderim hizmeti üzerinden iletilir; bu kapsamda e-posta adresin ve doğrulama veya yenileme iletisi işlenir.',
         ),
         (
           'Canlı oda',
@@ -88,7 +96,7 @@ List<(String, String)> privacySections(bool en) => en
         ),
         (
           '6698 sayılı Kanun kapsamındaki hukuki sebepler',
-          'İstediğin oyun, hesap, mesajlaşma ve teknik destek hizmetlerini sunmak için sözleşmenin kurulması veya ifasına (m. 5/2-c) dayanırız. İhlalleri önlemek ve oyuncuları korumak için temel haklarına zarar vermemek kaydıyla meşru menfaat (m. 5/2-f), paylaşım tercihlerini belgelemek için bir hakkın korunması (m. 5/2-e), aydınlatmayı belgelemek ve yasal başvuruları yanıtlamak için hukuki yükümlülük (m. 5/2-ç) esas alınır. Destek yazışmalarını $supportEmail adresi üzerinden e-posta hizmet sağlayıcımız aracılığıyla alırız.',
+          'İstediğin oyun, hesap, ödüllü jeton, mesajlaşma ve teknik destek hizmetlerini sunmak için sözleşmenin kurulması veya ifasına (m. 5/2-c) dayanırız. İhlalleri ve reklam suistimalini önlemek ve oyuncuları korumak için temel haklarına zarar vermemek kaydıyla meşru menfaat (m. 5/2-f), kişiselleştirilmiş reklam izni sorulan hallerde açık rıza (m. 5/1), paylaşım tercihlerini belgelemek için bir hakkın korunması (m. 5/2-e), aydınlatmayı belgelemek ve yasal başvuruları yanıtlamak için hukuki yükümlülük (m. 5/2-ç) esas alınır. $supportEmail adresine iletilen destek ve başvuru yazışmalarını Apple iCloud+ e-posta hizmeti üzerinden alırız.',
         ),
         (
           'Verilerini silme',

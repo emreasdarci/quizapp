@@ -1,0 +1,9 @@
+# Google Play Yükleme Anahtarı Şablonu
+# Bu dosyayı kopyalayıp `android/key.properties` olarak kaydedin veya doğrudan
+# proje kökünden `powershell -ExecutionPolicy Bypass -File scripts/build_play_release.ps1` çalıştırın.
+# DİKKAT: Gerçek `key.properties` ve `.jks` dosyalarını asla Git deposuna eklemeyin (.gitignore içinde engellidir).
+
+storeFile=C:/Users/KULLANICI_ADINIZ/AppData/Local/QuiZapp/Signing/quizapp-upload.jks
+storePassword=GUCLU_PAROLANIZ
+keyAlias=upload
+keyPassword=GUCLU_PAROLANIZ

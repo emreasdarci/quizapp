@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:app_links/app_links.dart';
 import 'features/auth/account.dart';
 import 'core/services/play_mode.dart';
+import 'core/services/rewarded_ad_service.dart';
 import 'core/widgets/projection.dart';
 import 'core/services/studio.dart';
 import 'core/widgets/motion.dart';
@@ -42,16 +43,16 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
   @override
   void initState() {
     super.initState();
-    if (accountsEnabled && !kIsWeb) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) {
-          _links = AppLinks().uriLinkStream.listen(
-            _handleLink,
-            onError: (Object _) {},
-          );
-        }
-      });
-    }
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      unawaited(RewardedAdService.instance.init());
+      if (accountsEnabled && !kIsWeb) {
+        _links = AppLinks().uriLinkStream.listen(
+          _handleLink,
+          onError: (Object _) {},
+        );
+      }
+    });
   }
 
   Future<void> _handleLink(Uri uri) async {

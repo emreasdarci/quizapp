@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../core/services/privacy_notice.dart';
+import '../../core/services/rewarded_ad_service.dart';
 
 class PrivacyLink extends StatelessWidget {
   const PrivacyLink({super.key, required this.en});
@@ -46,6 +47,25 @@ void showPrivacy(BuildContext context, bool en) {
               Text(body, style: const TextStyle(height: 1.45)),
               const SizedBox(height: 18),
             ],
+            ListenableBuilder(
+              listenable: RewardedAdService.instance,
+              builder: (context, _) {
+                if (!RewardedAdService.instance.privacyOptionsRequired) {
+                  return const SizedBox.shrink();
+                }
+                return Padding(
+                  padding: const EdgeInsets.only(bottom: 12),
+                  child: OutlinedButton.icon(
+                    onPressed: () =>
+                        RewardedAdService.instance.showPrivacyOptionsForm(),
+                    icon: const Icon(Icons.tune_rounded, size: 18),
+                    label: Text(
+                      en ? 'Ad privacy preferences' : 'Reklam izin tercihleri',
+                    ),
+                  ),
+                );
+              },
+            ),
             FilledButton(
               onPressed: () => Navigator.pop(ctx),
               child: Text(en ? 'Close' : 'Kapat'),

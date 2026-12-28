@@ -2,6 +2,7 @@ import '../../core/widgets/motion.dart';
 import '../../core/services/studio.dart';
 import 'package:flutter/material.dart';
 import '../../core/services/demo_backend.dart';
+import '../../core/services/rewarded_ad_service.dart';
 import '../../core/theme/app_tokens.dart';
 
 /// Mac sonu: kazanan, RP / jeton, lig ilerlemesi ve rahatsiz etmeyen 2x jeton butonu.
@@ -27,23 +28,59 @@ class MatchResultSheet extends StatefulWidget {
 
 class _MatchResultSheetState extends State<MatchResultSheet> {
   String? _message;
+  bool _busyAd = false;
 
-  void _claim2x(String lang) {
+  Future<void> _claim2x(String lang) async {
+    if (_busyAd) return;
+    final isEn = lang == 'en';
+    if (DemoBackend.instance.remainingAdsToday <= 0) {
+      setState(
+        () => _message = isEn
+            ? 'Daily rewarded ad limit reached (5/5).'
+            : 'Günlük ödüllü reklam limitine ulaşıldı (5/5).',
+      );
+      return;
+    }
+
+    setState(() {
+      _busyAd = true;
+      if (!RewardedAdService.instance.isReady) {
+        _message = isEn ? 'Loading ad...' : 'Reklam yükleniyor...';
+      }
+    });
+
+    final outcome = await RewardedAdService.instance.showForReward();
+    if (!mounted) return;
+    setState(() => _busyAd = false);
+
+    if (outcome != AdWatchOutcome.rewarded) {
+      setState(
+        () => _message = outcome == AdWatchOutcome.dismissed
+            ? (isEn
+                  ? 'Watch the full ad to double your coins.'
+                  : 'Jetonu ikiye katlamak için reklamı tamamlamalısın.')
+            : (isEn
+                  ? 'Ad is not ready right now. Try again shortly.'
+                  : 'Reklam şu an hazır değil. Biraz sonra tekrar dene.'),
+      );
+      return;
+    }
+
     try {
       final extra = DemoBackend.instance.claimMatch2xReward(
         widget.result.roomId,
       );
       Studio.instance.play(Cue.reward);
       setState(
-        () => _message = lang == 'en'
+        () => _message = isEn
             ? 'Doubled! +$extra coins'
             : '2x uygulandı! +$extra jeton',
       );
     } on DemoFunctionsException catch (e) {
       setState(
-        () => _message = lang == 'en'
+        () => _message = isEn
             ? (e.code == 'resource-exhausted'
-                  ? 'Daily bonus limit reached (5/5).'
+                  ? 'Daily rewarded ad limit reached (5/5).'
                   : 'Reward already claimed.')
             : e.message,
       );
@@ -181,12 +218,12 @@ class _MatchResultSheetState extends State<MatchResultSheet> {
                   side: BorderSide(color: c.gold.withValues(alpha: 0.6)),
                   padding: const EdgeInsets.symmetric(vertical: 12),
                 ),
-                onPressed: () => _claim2x(lang),
-                icon: const Icon(Icons.card_giftcard_rounded, size: 18),
+                onPressed: _busyAd ? null : () => _claim2x(lang),
+                icon: const Icon(Icons.play_circle_outline_rounded, size: 18),
                 label: Text(
                   lang == 'en'
-                      ? 'Double coins ($adsLeft left today)'
-                      : 'Jetonu ikiye katla (bugün $adsLeft hak)',
+                      ? 'Watch ad · Double coins ($adsLeft left today)'
+                      : 'Reklam izle · Jetonu ikiye katla (bugün $adsLeft hak)',
                 ),
               )
             else if (!doubled)

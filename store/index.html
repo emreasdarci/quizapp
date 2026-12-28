@@ -1,44 +1,2020 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" id="top">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>QuiZapp · Dizi, Film ve Çizgi Film Bilgi Yarışması</title>
-  <meta name="description" content="QuiZapp — Dizi, film ve çizgi film bilgi yarışması. KVKK aydınlatma metni, gizlilik, destek ve hesap silme bilgileri.">
+  <meta name="description" content="QuiZapp — 476+ dizi, film ve çizgi filmle çevrimdışı veya canlı odalarda yarış. Zorunlu reklam yok, KVKK uyumlu bilgi yarışması.">
   <link rel="canonical" href="https://quizapp.blog/">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <meta name="apple-itunes-app" content="app-id=6852990466">
+  <meta name="apple-mobile-web-app-title" content="QuiZapp">
+  <meta property="og:title" content="QuiZapp · Sahneyi hatırladın mı?">
+  <meta property="og:description" content="476+ dizi, film ve çizgi filmle çevrimdışı oyna ya da 12 kişilik canlı odalarda yarış.">
+  <meta property="og:url" content="https://quizapp.blog/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://quizapp.blog/assets/cinema.png">
+  <meta name="theme-color" content="#10101c">
   <style>
-    body{font:17px/1.65 system-ui,sans-serif;margin:auto;padding:36px 6vw 80px;max-width:720px;background:#10101c;color:#eae8fa}
-    header{font-size:26px;font-weight:800;color:#ffca62}
-    h1{font-size:clamp(32px,6vw,50px);line-height:1.15;letter-spacing:-.02em;margin:.6em 0 .4em}
-    p{color:#d7d4ee}
-    .cards{display:grid;gap:14px;margin:28px 0}
-    .card{display:block;background:#212135;padding:18px 22px;border-radius:18px;text-decoration:none;color:#eae8fa;border:1px solid #30304d}
-    .card:hover{border-color:#ffca62}
-    .card strong{display:block;color:#ffda94;font-size:18px;margin-bottom:4px}
-    footer{margin-top:40px;font-size:14px;color:#aba7c9}
-    footer a{color:#c9bfff}
+    :root {
+      --bg: #10101c;
+      --bg-deep: #0b0b14;
+      --surface: #1d1d30;
+      --surface-2: #26263d;
+      --surface-3: #2f2f4a;
+      --text: #f6f5fb;
+      --muted: #bcbbd2;
+      --subtle: #8e8ca8;
+      --border: #34344b;
+      --violet: #6743df;
+      --violet-lip: #4529a8;
+      --violet-light: #ad9bff;
+      --violet-soft: rgba(103, 67, 223, 0.18);
+      --gold: #ffca62;
+      --gold-dark: #d99b26;
+      --gold-soft: rgba(255, 202, 98, 0.14);
+      --correct: #1f9d7e;
+      --correct-soft: rgba(31, 157, 126, 0.18);
+      --wrong: #d94854;
+      --wrong-soft: rgba(217, 72, 84, 0.18);
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 24px;
+      --radius-xl: 32px;
+      --max-w: 1140px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--text); }
+    body {
+      margin: 0;
+      font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(900px 520px at 50% -120px, rgba(103, 67, 223, 0.36), transparent 70%),
+        radial-gradient(650px 420px at 88% 18%, rgba(255, 202, 98, 0.11), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    button { font: inherit; cursor: pointer; }
+
+    .container {
+      width: min(var(--max-w), 92vw);
+      margin: 0 auto;
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(16, 16, 28, 0.82);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      font-weight: 900;
+      font-size: 21px;
+      letter-spacing: -0.03em;
+    }
+    .brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 14.5px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      transition: color 0.18s, background 0.18s;
+    }
+    .nav-links a:hover, .nav-links a:focus-visible {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 800;
+      font-size: 12.5px;
+      letter-spacing: 0.04em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: background 0.18s, color 0.18s;
+    }
+    .lang-btn.active {
+      background: var(--violet);
+      color: #fff;
+    }
+    .menu-toggle {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 11px;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    /* Tactile Buttons (matching Flutter AppTokens & TactileButton) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 13px 22px;
+      border-radius: 16px;
+      border: 1.5px solid transparent;
+      transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.18s, border-color 0.18s;
+      user-select: none;
+    }
+    .btn:active {
+      transform: translateY(2px);
+    }
+    .btn-primary {
+      background: var(--violet);
+      color: #fff;
+      border-color: #7d5cf0;
+      box-shadow: 0 4px 0 var(--violet-lip), 0 10px 24px rgba(103, 67, 223, 0.35);
+    }
+    .btn-primary:hover {
+      background: #7350ea;
+    }
+    .btn-primary:active {
+      box-shadow: 0 1px 0 var(--violet-lip);
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: #171522;
+      border-color: #ffd98a;
+      box-shadow: 0 4px 0 #b87e14, 0 10px 24px rgba(255, 202, 98, 0.22);
+    }
+    .btn-gold:hover {
+      background: #ffd37a;
+    }
+    .btn-gold:active {
+      box-shadow: 0 1px 0 #b87e14;
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+      box-shadow: 0 3px 0 #121220;
+    }
+    .btn-outline:hover {
+      border-color: var(--violet-light);
+      background: var(--surface-2);
+    }
+    .btn-sm {
+      padding: 9px 15px;
+      font-size: 13.5px;
+      border-radius: 12px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 54px 0 44px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(255, 202, 98, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(36px, 5.4vw, 60px);
+      line-height: 1.06;
+      letter-spacing: -0.035em;
+      margin: 18px 0 16px;
+      font-weight: 900;
+    }
+    .hero h1 .accent {
+      background: linear-gradient(135deg, #fff 15%, var(--gold) 55%, var(--violet-light) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-lead {
+      font-size: clamp(16.5px, 1.9vw, 19px);
+      color: var(--muted);
+      max-width: 560px;
+      margin: 0 0 28px;
+    }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .store-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .store-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      background: rgba(29, 29, 48, 0.9);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 16px;
+      border-radius: 14px;
+      text-align: left;
+      transition: border-color 0.18s, transform 0.12s, background 0.18s;
+    }
+    .store-btn:hover {
+      border-color: var(--gold);
+      background: var(--surface-2);
+      transform: translateY(-1px);
+    }
+    .store-btn svg {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      color: var(--gold);
+    }
+    .store-btn small {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.1;
+    }
+    .store-btn strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+    .hero-note {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--subtle);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .hero-note span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Hero Stage */
+    .hero-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 460px;
+    }
+    .stage-glow {
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(103, 67, 223, 0.45), rgba(255, 202, 98, 0.12) 60%, transparent 75%);
+      filter: blur(22px);
+      z-index: 0;
+    }
+    .phone-card {
+      position: relative;
+      z-index: 1;
+      width: 278px;
+      border-radius: 34px;
+      padding: 10px;
+      background: linear-gradient(160deg, #353554, #171728);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.6);
+    }
+    .phone-card img {
+      width: 100%;
+      border-radius: 25px;
+    }
+    .floating-clapper {
+      position: absolute;
+      z-index: 2;
+      right: -6px;
+      bottom: -14px;
+      width: 168px;
+      filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.6));
+      animation: floatY 4.5s ease-in-out infinite;
+    }
+    .floating-pill {
+      position: absolute;
+      z-index: 2;
+      left: -8px;
+      top: 26px;
+      background: rgba(29, 29, 48, 0.94);
+      border: 1px solid rgba(255, 202, 98, 0.4);
+      padding: 10px 14px;
+      border-radius: 16px;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .floating-pill strong {
+      color: var(--gold);
+      display: block;
+      font-size: 15px;
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50% { transform: translateY(-9px) rotate(1deg); }
+    }
+
+    /* Stats Strip */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 22px 0 56px;
+    }
+    .stat-box {
+      background: rgba(29, 29, 48, 0.78);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      text-align: center;
+    }
+    .stat-num {
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 900;
+      color: var(--gold);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    .stat-label {
+      margin-top: 5px;
+      font-size: 13.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Section Headers */
+    section {
+      padding: 46px 0;
+    }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 30px;
+    }
+    .section-tag {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .section-head h2 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin: 8px 0 10px;
+      font-weight: 900;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16.5px;
+    }
+
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      transition: transform 0.18s, border-color 0.18s;
+    }
+    .feature-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(173, 155, 255, 0.5);
+    }
+    .feature-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      background: var(--violet-soft);
+      border: 1px solid rgba(173, 155, 255, 0.28);
+      margin-bottom: 14px;
+    }
+    .feature-card h3 {
+      margin: 0 0 8px;
+      font-size: 18.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .feature-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14.8px;
+    }
+
+    /* Interactive Mini-Quiz */
+    .quiz-shell {
+      background: linear-gradient(165deg, #221f3a, #171728);
+      border: 1px solid rgba(173, 155, 255, 0.3);
+      border-radius: var(--radius-xl);
+      padding: clamp(20px, 4vw, 36px);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.42);
+    }
+    .quiz-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .quiz-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .badge-pill {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(255, 202, 98, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 800;
+    }
+    .score-pill {
+      background: var(--violet-soft);
+      color: var(--violet-light);
+      border: 1px solid rgba(173, 155, 255, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 800;
+    }
+    .timer-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      margin-bottom: 18px;
+    }
+    .timer-track {
+      flex: 1;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.09);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .timer-bar {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, var(--violet-light), var(--gold));
+      border-radius: 999px;
+      transition: width 0.25s linear;
+    }
+    .timer-text {
+      font-weight: 800;
+      font-size: 13.5px;
+      color: var(--gold);
+      min-width: 42px;
+      text-align: right;
+    }
+    .quiz-question-box {
+      background: rgba(16, 16, 28, 0.65);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    .quiz-show {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .quiz-q {
+      font-size: clamp(18px, 2.4vw, 22px);
+      font-weight: 800;
+      margin: 0;
+      line-height: 1.35;
+    }
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .quiz-opt {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      padding: 14px 16px;
+      border-radius: 16px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: border-color 0.15s, background 0.15s, opacity 0.2s, transform 0.1s;
+    }
+    .quiz-opt:hover:not(:disabled) {
+      border-color: var(--violet-light);
+      background: var(--surface-2);
+    }
+    .quiz-opt:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+    .quiz-opt .letter {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--violet-soft);
+      color: var(--violet-light);
+      font-weight: 900;
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+    .quiz-opt.eliminated {
+      opacity: 0.28;
+      pointer-events: none;
+      text-decoration: line-through;
+    }
+    .quiz-opt.correct {
+      background: var(--correct-soft);
+      border-color: var(--correct);
+    }
+    .quiz-opt.correct .letter {
+      background: var(--correct);
+      color: #fff;
+    }
+    .quiz-opt.wrong {
+      background: var(--wrong-soft);
+      border-color: var(--wrong);
+    }
+    .quiz-opt.wrong .letter {
+      background: var(--wrong);
+      color: #fff;
+    }
+    .quiz-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .joker-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .joker-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: border-color 0.15s, opacity 0.15s;
+    }
+    .joker-btn:hover:not(:disabled) {
+      border-color: var(--gold);
+    }
+    .joker-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+    .quiz-feedback {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    /* Screens Showcase */
+    .screens-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: clamp(22px, 4vw, 40px);
+    }
+    .screen-preview-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .screen-frame {
+      width: min(286px, 78vw);
+      border-radius: 32px;
+      padding: 9px;
+      background: linear-gradient(160deg, #39395a, #141423);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.52);
+    }
+    .screen-frame img {
+      width: 100%;
+      border-radius: 24px;
+      aspect-ratio: 390 / 844;
+      object-fit: cover;
+    }
+    .screen-arrows {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 17px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .icon-btn:hover {
+      border-color: var(--gold);
+      background: var(--surface-3);
+    }
+    .screen-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .screen-tab {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted);
+      padding: 9px 15px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 13.5px;
+      transition: all 0.16s;
+    }
+    .screen-tab:hover {
+      color: var(--text);
+      border-color: var(--violet-light);
+    }
+    .screen-tab.active {
+      background: var(--violet);
+      border-color: var(--violet-light);
+      color: #fff;
+    }
+    .screen-info h3 {
+      font-size: clamp(22px, 3vw, 30px);
+      margin: 0 0 10px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .screen-info p {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0 0 18px;
+    }
+    .screen-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+    }
+    .screen-bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .screen-bullets li::before {
+      content: "✦";
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 4px 20px;
+      transition: border-color 0.18s;
+    }
+    details.faq-item[open] {
+      border-color: rgba(173, 155, 255, 0.45);
+    }
+    details.faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 15px 0;
+      font-weight: 800;
+      font-size: 16.5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 22px;
+      color: var(--gold);
+      font-weight: 700;
+      line-height: 1;
+    }
+    details.faq-item[open] summary::after {
+      content: "−";
+    }
+    details.faq-item p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Legal & Support Cards */
+    .legal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .legal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .legal-card h3 {
+      margin: 0 0 6px;
+      font-size: 18.5px;
+      color: var(--gold);
+      font-weight: 800;
+    }
+    .legal-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    .legal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 44px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 32px 0 48px;
+      color: var(--subtle);
+      font-size: 14px;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .footer-links a:hover {
+      color: var(--gold);
+      text-decoration: underline;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(8, 8, 16, 0.76);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid rgba(255, 202, 98, 0.35);
+      border-radius: var(--radius-lg);
+      max-width: 470px;
+      width: 100%;
+      padding: 26px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+    }
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .modal-head h3 {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 900;
+    }
+    .modal-close {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      font-size: 18px;
+      line-height: 1;
+    }
+    .modal-card p {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0 0 18px;
+    }
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 120;
+      background: #19715d;
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .hero-grid, .screens-layout {
+        grid-template-columns: 1fr;
+      }
+      .hero-stage {
+        min-height: 410px;
+        margin-top: 10px;
+      }
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stats-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 680px) {
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 4vw;
+        right: 4vw;
+        flex-direction: column;
+        align-items: stretch;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 10px;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      }
+      .nav-links.open { display: flex; }
+      .features-grid, .quiz-options, .legal-grid {
+        grid-template-columns: 1fr;
+      }
+      .floating-clapper {
+        width: 132px;
+        right: 2px;
+      }
+      .floating-pill {
+        left: 4px;
+      }
+    }
   </style>
 </head>
 <body>
-  <header>QuiZapp</header>
-  <main>
-    <h1>Sahneyi hatırladın mı?</h1>
-    <p>Dizi, film ve çizgi film bilgi yarışması. Çevrimdışı oyna ya da canlı odalarda arkadaşlarınla yarış.</p>
-    <div class="cards">
-      <a class="card" href="/privacy.html#kvkk">
-        <strong>KVKK ve Gizlilik Politikası</strong>
-        Kişisel verilerin işlenmesi, saklama süreleri ve hakların.
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="QuiZapp">
+        <img src="assets/logo.png" alt="QuiZapp Logo" width="38" height="38">
+        <span>QuiZapp</span>
       </a>
-      <a class="card" href="/privacy.html#sil">
-        <strong>Hesap Silme</strong>
-        QuiZapp hesabını ve ilişkili verilerini kalıcı olarak kaldırma adımları.
-      </a>
-      <a class="card" href="/privacy.html#support">
-        <strong>Destek ve İletişim</strong>
-        Soruların ve veri taleplerin için: info@quizapp.blog
-      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Ana menü">
+        <a href="#features" data-i18n="nav_features">Özellikler</a>
+        <a href="#demo" data-i18n="nav_demo">Örnek Soru</a>
+        <a href="#screens" data-i18n="nav_screens">Ekranlar</a>
+        <a href="#faq" data-i18n="nav_faq">SSS</a>
+        <a href="privacy.html#kvkk" data-privacy-link="kvkk" data-i18n="nav_privacy">KVKK &amp; Gizlilik</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Dil seçimi / Language">
+          <button type="button" class="lang-btn active" id="btnTr" data-lang="tr">TR</button>
+          <button type="button" class="lang-btn" id="btnEn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
     </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="hero_eyebrow">🎬 DİZİ · FİLM · ÇİZGİ FİLM YARIŞMASI</span>
+          <h1>
+            <span class="accent" data-i18n="hero_title">Sahneyi hatırladın mı?</span>
+          </h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            476’dan fazla dizi, film ve çizgi film arasından favorilerini seç; 15 saniyelik turlarda ipuçlarını yakala. Hesapsız çevrimdışı oyna ya da Apple, Google veya e-posta hesabınla şifreli canlı odalarda arkadaşlarınla düello yap.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#demo" data-i18n="hero_btn_play">▶ Örnek Soruyu Çöz</a>
+            <a class="btn btn-outline" href="#screens" data-i18n="hero_btn_screens">Uygulama Ekranları</a>
+          </div>
+
+          <div class="store-badges">
+            <button type="button" class="store-btn" data-open-modal="android">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.4c-.4.4-.6 1-.6 1.7v15.8c0 .7.2 1.3.6 1.7l.1.1L13 12.4v-.2L3.7 2.3l-.1.1zm12.5 13.1-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.8 2zm-3.4-3.2L3.9 21.1c.4.4 1.1.5 1.9 0l10.2-5.8-3.3-3zm0-.6 3.3-3L5.8 2.9c-.8-.5-1.5-.4-1.9 0l8.8 8.8z"/></svg>
+              <span>
+                <small data-i18n="store_soon">Yakında</small>
+                <strong>Google Play</strong>
+              </span>
+            </button>
+
+            <button type="button" class="store-btn" data-open-modal="ios">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.7 19.5c-.8 1.2-1.7 2.4-3 2.4-1.3 0-1.7-.8-3.2-.8-1.5 0-2 .8-3.2.8-1.3 0-2.3-1.3-3.1-2.5-1.7-2.4-3-6.8-1.2-9.8.9-1.5 2.4-2.5 4.1-2.5 1.3 0 2.5.9 3.2.9.7 0 2.2-1.1 3.7-.9.6 0 2.4.2 3.5 1.9-.1.1-2.1 1.2-2.1 3.7 0 2.9 2.5 3.9 2.6 3.9-.1.2-.4 1.4-1.3 2.9zM15.9 6.4c.7-.8 1.1-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+              <span>
+                <small data-i18n="store_soon">Yakında</small>
+                <strong>App Store</strong>
+              </span>
+            </button>
+          </div>
+
+          <div class="hero-note">
+            <span data-i18n="hero_note_1">✓ Zorunlu reklam yok</span>
+            <span data-i18n="hero_note_2">✓ Çevrimdışı mod açık</span>
+            <span data-i18n="hero_note_3">✓ TR &amp; EN dil desteği</span>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="stage-glow" aria-hidden="true"></div>
+          <div class="floating-pill">
+            <strong data-i18n="stage_pill_title">1v1 &amp; 12 Oyuncu</strong>
+            <span data-i18n="stage_pill_sub">Canlı düello odaları</span>
+          </div>
+          <div class="phone-card">
+            <img src="assets/screen-discover.png" alt="QuiZapp Keşfet Ekranı" width="278" height="600">
+          </div>
+          <img class="floating-clapper" src="assets/cinema.png" alt="QuiZapp Sinema Klapeti" width="168" height="145">
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-strip">
+          <div class="stat-box">
+            <div class="stat-num">476+</div>
+            <div class="stat-label" data-i18n="stat_1">Dizi, Film &amp; Çizgi Film</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">15 sn</div>
+            <div class="stat-label" data-i18n="stat_2">Hızlı Tur &amp; 4 Stratejik Joker</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">2–12</div>
+            <div class="stat-label" data-i18n="stat_3">Kişilik Şifreli Canlı Odalar</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">0</div>
+            <div class="stat-label" data-i18n="stat_4">Zorunlu Geçiş Reklamı</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Mini Quiz -->
+    <section id="demo">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag" data-i18n="demo_tag">CANLI ÖNİZLEME</div>
+          <h2 data-i18n="demo_title">Hemen bir sahne sorusu dene</h2>
+          <p data-i18n="demo_desc">Uygulamadaki 15 saniyelik tur heyecanını ve 50/50 jokerini doğrudan tarayıcında test et.</p>
+        </div>
+
+        <div class="quiz-shell" aria-live="polite">
+          <div class="quiz-top">
+            <div class="quiz-meta">
+              <span class="badge-pill" id="quizStepBadge">Soru 1 / 3</span>
+              <span class="score-pill" id="quizScoreBadge">Puan: 0</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="quizRestartBtn" data-i18n="demo_restart">↻ Baştan Başla</button>
+          </div>
+
+          <div class="timer-wrap">
+            <div class="timer-track"><div class="timer-bar" id="quizTimerBar"></div></div>
+            <div class="timer-text" id="quizTimerText">15s</div>
+          </div>
+
+          <div class="quiz-question-box">
+            <div class="quiz-show" id="quizShowLabel">DARK · SAHNE</div>
+            <p class="quiz-q" id="quizQuestionText"></p>
+          </div>
+
+          <div class="quiz-options" id="quizOptions"></div>
+
+          <div class="quiz-footer">
+            <div class="joker-bar">
+              <button type="button" class="joker-btn" id="joker50Btn" data-i18n="demo_joker_50">🃏 50/50 Jokeri</button>
+              <button type="button" class="joker-btn" id="jokerSkipBtn" data-i18n="demo_joker_skip">⏭ Pas Geç</button>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <span class="quiz-feedback" id="quizFeedback"></span>
+              <button type="button" class="btn btn-gold btn-sm" id="quizNextBtn" style="display:none;" data-i18n="demo_next">Sonraki Soru →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag" data-i18n="feat_tag">ÖZELLİKLER</div>
+          <h2 data-i18n="feat_title">Sinefiller için tasarlanmış yarışma stüdyosu</h2>
+          <p data-i18n="feat_desc">Tek başına pratik yapmaktan arkadaş grubunla canlı turnuva kurmaya kadar her detay hız ve gizlilik üzerine kuruldu.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🎞️</div>
+            <h3 data-i18n="f1_title">476+ Yapım &amp; Özel Koleksiyon</h3>
+            <p data-i18n="f1_desc">IMDb Top 100 klasikleri, kült Türk dizileri, Yeşilçam efsaneleri, bilim kurgu, anime ve nostaljik çizgi filmler tek çatıda.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3 data-i18n="f2_title">Hesapsız Çevrimdışı Oyun</h3>
+            <p data-i18n="f2_desc">Kayıt zorunluluğu olmadan anında oynamaya başla. Favori 4 yapımını profilinde vitrine sabitle, ilerlemen cihazında kalsın.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🎮</div>
+            <h3 data-i18n="f3_title">Canlı Düello &amp; 12 Kişilik Odalar</h3>
+            <p data-i18n="f3_desc">6 karakterli oda koduyla arkadaşlarını davet et; 1v1 düelloda veya 12 kişilik grup odasında aynı sorularla eşzamanlı yarış.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🃏</div>
+            <h3 data-i18n="f4_title">4 Taktiksel Joker</h3>
+            <p data-i18n="f4_desc">50/50, Çift Şans, Pas Geç ve İstatistik jokerlerini doğru anda kullanarak zorlu sahne sorularında serini koru.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🔐</div>
+            <h3 data-i18n="f5_title">Şifreli Oda Sohbeti &amp; Özel Mesaj</h3>
+            <p data-i18n="f5_desc">Canlı oda sohbeti şifreli iletilir ve oyun sunucusunda diske yazılmaz. Özel mesajlarda şifre çözme anahtarı yalnız cihazındadır.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3 data-i18n="f6_title">Zorunlu Reklam Yok &amp; KVKK Uyumlu</h3>
+            <p data-i18n="f6_desc">Oyun akışını bölen zorunlu reklam yok; yalnızca istersen ödüllü reklamla ekstra jeton kazanırsın. Engelleme, bildirme ve tek dokunuşla kalıcı hesap silme her zaman elinin altında.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Screens Interactive Gallery -->
+    <section id="screens">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag" data-i18n="scr_tag">UYGULAMA İÇİ GÖRÜNÜM</div>
+          <h2 data-i18n="scr_title">QuiZapp ekranlarını yakından incele</h2>
+          <p data-i18n="scr_desc">Sekmelere tıklayarak uygulamanın temel modları arasında geçiş yapabilirsin.</p>
+        </div>
+
+        <div class="screens-layout">
+          <div class="screen-preview-col">
+            <div class="screen-frame">
+              <img id="activeScreenImg" src="assets/screen-discover.png" alt="QuiZapp uygulama ekran görüntüsü" width="286" height="618">
+            </div>
+            <div class="screen-arrows">
+              <button type="button" class="icon-btn" id="prevScreenBtn" aria-label="Önceki ekran">←</button>
+              <span id="screenCounter" style="font-size:13.5px;font-weight:800;color:var(--muted);min-width:54px;text-align:center;">1 / 4</span>
+              <button type="button" class="icon-btn" id="nextScreenBtn" aria-label="Sonraki ekran">→</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="screen-tabs" role="tablist" id="screenTabs">
+              <button type="button" class="screen-tab active" data-screen="0" data-i18n="tab_discover">Keşfet</button>
+              <button type="button" class="screen-tab" data-screen="1" data-i18n="tab_quiz">Yarışma Anı</button>
+              <button type="button" class="screen-tab" data-screen="2" data-i18n="tab_duel">Canlı Oda</button>
+              <button type="button" class="screen-tab" data-screen="3" data-i18n="tab_rank">Liderlik &amp; Lig</button>
+            </div>
+
+            <div class="screen-info">
+              <h3 id="screenTitle"></h3>
+              <p id="screenDesc"></p>
+              <ul class="screen-bullets" id="screenBullets"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag" data-i18n="faq_tag">SIK SORULAN SORULAR</div>
+          <h2 data-i18n="faq_title">Merak edilenler</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="q1">Oynamak için hesap açmak zorunlu mu?</summary>
+            <p data-i18n="a1">Hayır. Giriş ekranındaki “Çevrimdışı oyna” düğmesiyle hiçbir kişisel bilgi paylaşmadan tek oyunculu turları, yerel ligleri ve favori yapımlarını kullanabilirsin. Çevrimiçi hesap yalnızca canlı düello odaları ve özel mesajlaşma için gerekir.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q2">Canlı odalarda sosyal medya hesabım diğer oyunculara görünür mü?</summary>
+            <p data-i18n="a2">Varsayılan olarak görünmez. Yalnızca o odada ayrıca açık rıza verirsen seçtiğin kullanıcı adları odadaki oyunculara gösterilir; bağlantıyı kes simgesine dokunduğunda veya odadan çıktığında paylaşım anında durur.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q3">Özel mesajlar ve oda sohbetleri nerede saklanıyor?</summary>
+            <p data-i18n="a3">Canlı oda sohbeti şifreli olarak iletilir ve oyun sunucusunda diske yazılmaz. Özel mesajlar uçtan uca şifrelenir; şifre çözme anahtarı yalnızca kendi cihazında tutulur ve taraflardan biri hesabını sildiğinde ilişkili kayıtlar kaldırılır.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q4">Hesabımı ve verilerimi nasıl kalıcı olarak silebilirim?</summary>
+            <p data-i18n="a4">Uygulama içinden Profil → “Hesabı Kalıcı Olarak Sil” (çevrimdışı kayıtlar için “Yerel profili sil”) adımıyla anında silebilirsin. Uygulamaya erişemiyorsan kayıtlı e-posta adresinden info@quizapp.blog adresine silme talebi göndermen yeterlidir.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legal, KVKK & Support Hub -->
+    <section id="legal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag" data-i18n="leg_tag">ŞEFFAFLIK, KVKK &amp; DESTEK</div>
+          <h2 data-i18n="leg_title">Aydınlatma metni, hesap silme ve iletişim</h2>
+          <p data-i18n="leg_desc">6698 sayılı KVKK kapsamındaki tüm aydınlatma bilgilerimize, topluluk kurallarımıza ve destek kanallarımıza tek tıkla ulaşabilirsin.</p>
+        </div>
+
+        <div class="legal-grid">
+          <div class="legal-card">
+            <div>
+              <h3 data-i18n="l1_title">KVKK Aydınlatma Metni &amp; Gizlilik</h3>
+              <p data-i18n="l1_desc">İşlenen veriler, Almanya (Frankfurt) Supabase altyapısı, saklama süreleri ve KVKK m. 11 kapsamındaki hakların.</p>
+            </div>
+            <div class="legal-actions">
+              <a class="btn btn-primary btn-sm" href="privacy.html#kvkk" data-privacy-link="kvkk" data-i18n="l1_btn">Aydınlatma Metnini Aç →</a>
+            </div>
+          </div>
+
+          <div class="legal-card">
+            <div>
+              <h3 data-i18n="l2_title">Hesap ve Veri Silme (#sil)</h3>
+              <p data-i18n="l2_desc">Uygulama içinden veya uygulamaya erişemediğinde e-posta yoluyla hesabını, mesaj adreslerini ve kayıtlarını kalıcı silme adımları.</p>
+            </div>
+            <div class="legal-actions">
+              <a class="btn btn-outline btn-sm" href="privacy.html#sil" data-privacy-link="sil" data-i18n="l2_btn">Silme Rehberi</a>
+              <a class="btn btn-outline btn-sm" id="deleteMailLink" href="mailto:info@quizapp.blog?subject=QuiZapp%20hesap%20silme" data-i18n="l2_mail_btn">Silme E-postası Gönder</a>
+            </div>
+          </div>
+
+          <div class="legal-card">
+            <div>
+              <h3 data-i18n="l3_title">Topluluk Kuralları &amp; Güvenlik</h3>
+              <p data-i18n="l3_desc">Canlı odalarda ve özel sohbette güvenli oyun ortamı, anında engelleme ve kötüye kullanım bildirim süreci.</p>
+            </div>
+            <div class="legal-actions">
+              <a class="btn btn-outline btn-sm" href="privacy.html#kurallar" data-privacy-link="kurallar" data-i18n="l3_btn">Topluluk Kurallarını Gör</a>
+            </div>
+          </div>
+
+          <div class="legal-card" id="support">
+            <div>
+              <h3 data-i18n="l4_title">Destek &amp; Veri Sorumlusu İletişim</h3>
+              <p data-i18n="l4_desc">Veri sorumlusu: Emre ASDARCI. Tüm destek soruları ve KVKK başvuruları için resmi e-posta adresimiz: <strong>info@quizapp.blog</strong></p>
+            </div>
+            <div class="legal-actions">
+              <a class="btn btn-gold btn-sm" href="mailto:info@quizapp.blog?subject=QuiZapp%20Destek" id="supportMailLink" data-i18n="l4_mail_btn">✉ info@quizapp.blog</a>
+              <button type="button" class="btn btn-outline btn-sm" id="copyEmailBtn" data-i18n="l4_copy_btn">Adresi Kopyala</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer>Emre ASDARCI · <a href="mailto:info@quizapp.blog">info@quizapp.blog</a> · <a href="/privacy.html#english">English</a></footer>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--text);">QuiZapp</strong> · Emre ASDARCI · <a href="mailto:info@quizapp.blog" style="color:var(--gold);text-decoration:none;">info@quizapp.blog</a>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html#kvkk" data-i18n="foot_kvkk">KVKK</a>
+        <a href="privacy.html#sil" data-i18n="foot_delete">Hesap Silme</a>
+        <a href="privacy.html#kurallar" data-i18n="foot_rules">Topluluk Kuralları</a>
+        <a href="privacy.html#support" data-i18n="foot_support">Destek</a>
+        <a href="privacy.html#english">English Notice</a>
+        <a href="#top" data-i18n="foot_top">Yukarı Çık ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Store Release Modal -->
+  <div class="modal-backdrop" id="storeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modalTitle">QuiZapp Mağaza Yayını</h3>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Kapat">✕</button>
+      </div>
+      <p id="modalBody">QuiZapp Android (Google Play) ve iOS (App Store) sürümleri yayın hazırlığındadır. Yayınlandığında haberdar olmak veya erken test erişimi istemek için bize yazabilirsin.</p>
+      <div class="modal-actions">
+        <a class="btn btn-primary btn-sm" id="modalMailBtn" href="mailto:info@quizapp.blog?subject=QuiZapp%20Ma%C4%9Faza%20Yay%C4%B1n%20Bildirimi">✉ E-posta ile Haberdar Ol</a>
+        <button type="button" class="btn btn-outline btn-sm" id="modalCopyBtn">info@quizapp.blog Kopyala</button>
+        <button type="button" class="btn btn-outline btn-sm" id="modalOkBtn">Tamam</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const EMAIL = 'info@quizapp.blog';
+
+      const I18N = {
+        tr: {
+          page_title: 'QuiZapp · Dizi, Film ve Çizgi Film Bilgi Yarışması',
+          nav_features: 'Özellikler',
+          nav_demo: 'Örnek Soru',
+          nav_screens: 'Ekranlar',
+          nav_faq: 'SSS',
+          nav_privacy: 'KVKK & Gizlilik',
+          hero_eyebrow: '🎬 DİZİ · FİLM · ÇİZGİ FİLM YARIŞMASI',
+          hero_title: 'Sahneyi hatırladın mı?',
+          hero_lead: '476’dan fazla dizi, film ve çizgi film arasından favorilerini seç; 15 saniyelik turlarda ipuçlarını yakala. Hesapsız çevrimdışı oyna ya da Apple, Google veya e-posta hesabınla şifreli canlı odalarda arkadaşlarınla düello yap.',
+          hero_btn_play: '▶ Örnek Soruyu Çöz',
+          hero_btn_screens: 'Uygulama Ekranları',
+          store_soon: 'Yakında',
+          hero_note_1: '✓ Zorunlu reklam yok',
+          hero_note_2: '✓ Çevrimdışı mod açık',
+          hero_note_3: '✓ TR & EN dil desteği',
+          stage_pill_title: '1v1 & 12 Oyuncu',
+          stage_pill_sub: 'Canlı düello odaları',
+          stat_1: 'Dizi, Film & Çizgi Film',
+          stat_2: 'Hızlı Tur & 4 Stratejik Joker',
+          stat_3: 'Kişilik Şifreli Canlı Odalar',
+          stat_4: 'Zorunlu Geçiş Reklamı',
+          demo_tag: 'CANLI ÖNİZLEME',
+          demo_title: 'Hemen bir sahne sorusu dene',
+          demo_desc: 'Uygulamadaki 15 saniyelik tur heyecanını ve 50/50 jokerini doğrudan tarayıcında test et.',
+          demo_restart: '↻ Baştan Başla',
+          demo_joker_50: '🃏 50/50 Jokeri',
+          demo_joker_skip: '⏭ Pas Geç',
+          demo_next: 'Sonraki Soru →',
+          demo_finish: 'Turu Tamamla →',
+          feat_tag: 'ÖZELLİKLER',
+          feat_title: 'Sinefiller için tasarlanmış yarışma stüdyosu',
+          feat_desc: 'Tek başına pratik yapmaktan arkadaş grubunla canlı turnuva kurmaya kadar her detay hız ve gizlilik üzerine kuruldu.',
+          f1_title: '476+ Yapım & Özel Koleksiyon',
+          f1_desc: 'IMDb Top 100 klasikleri, kült Türk dizileri, Yeşilçam efsaneleri, bilim kurgu, anime ve nostaljik çizgi filmler tek çatıda.',
+          f2_title: 'Hesapsız Çevrimdışı Oyun',
+          f2_desc: 'Kayıt zorunluluğu olmadan anında oynamaya başla. Favori 4 yapımını profilinde vitrine sabitle, ilerlemen cihazında kalsın.',
+          f3_title: 'Canlı Düello & 12 Kişilik Odalar',
+          f3_desc: '6 karakterli oda koduyla arkadaşlarını davet et; 1v1 düelloda veya 12 kişilik grup odasında aynı sorularla eşzamanlı yarış.',
+          f4_title: '4 Taktiksel Joker',
+          f4_desc: '50/50, Çift Şans, Pas Geç ve İstatistik jokerlerini doğru anda kullanarak zorlu sahne sorularında serini koru.',
+          f5_title: 'Şifreli Oda Sohbeti & Özel Mesaj',
+          f5_desc: 'Canlı oda sohbeti şifreli iletilir ve oyun sunucusunda diske yazılmaz. Özel mesajlarda şifre çözme anahtarı yalnız cihazındadır.',
+          f6_title: 'Zorunlu Reklam Yok & KVKK Uyumlu',
+          f6_desc: 'Oyun akışını bölen zorunlu reklam yok; yalnızca istersen ödüllü reklamla ekstra jeton kazanırsın. Engelleme, bildirme ve tek dokunuşla kalıcı hesap silme her zaman elinin altında.',
+          scr_tag: 'UYGULAMA İÇİ GÖRÜNÜM',
+          scr_title: 'QuiZapp ekranlarını yakından incele',
+          scr_desc: 'Sekmelere tıklayarak uygulamanın temel modları arasında geçiş yapabilirsin.',
+          tab_discover: 'Keşfet',
+          tab_quiz: 'Yarışma Anı',
+          tab_duel: 'Canlı Oda',
+          tab_rank: 'Liderlik & Lig',
+          faq_tag: 'SIK SORULAN SORULAR',
+          faq_title: 'Merak edilenler',
+          q1: 'Oynamak için hesap açmak zorunlu mu?',
+          a1: 'Hayır. Giriş ekranındaki “Çevrimdışı oyna” düğmesiyle hiçbir kişisel bilgi paylaşmadan tek oyunculu turları, yerel ligleri ve favori yapımlarını kullanabilirsin. Çevrimiçi hesap (e-posta, Google ile Giriş veya Apple ile Giriş) yalnızca canlı düello odaları ve özel mesajlaşma için gerekir.',
+          q2: 'Canlı odalarda sosyal medya hesabım diğer oyunculara görünür mü?',
+          a2: 'Varsayılan olarak görünmez. Yalnızca o odada ayrıca açık rıza verirsen seçtiğin kullanıcı adları odadaki oyunculara gösterilir; bağlantıyı kes simgesine dokunduğunda veya odadan çıktığında paylaşım anında durur.',
+          q3: 'Özel mesajlar ve oda sohbetleri nerede saklanıyor?',
+          a3: 'Canlı oda sohbeti şifreli olarak iletilir ve oyun sunucusunda diske yazılmaz. Özel mesajlar uçtan uca şifrelenir; şifre çözme anahtarı yalnızca kendi cihazında tutulur ve taraflardan biri hesabını sildiğinde ilişkili kayıtlar kaldırılır.',
+          q4: 'Hesabımı ve verilerimi nasıl kalıcı olarak silebilirim?',
+          a4: 'Uygulama içinden Profil → “Hesabı Kalıcı Olarak Sil” (çevrimdışı kayıtlar için “Yerel profili sil”) adımıyla anında silebilirsin. Uygulamaya erişemiyorsan kayıtlı e-posta adresinden info@quizapp.blog adresine silme talebi göndermen yeterlidir.',
+          leg_tag: 'ŞEFFAFLIK, KVKK & DESTEK',
+          leg_title: 'Aydınlatma metni, hesap silme ve iletişim',
+          leg_desc: '6698 sayılı KVKK kapsamındaki tüm aydınlatma bilgilerimize, topluluk kurallarımıza ve destek kanallarımıza tek tıkla ulaşabilirsin.',
+          l1_title: 'KVKK Aydınlatma Metni & Gizlilik',
+          l1_desc: 'İşlenen veriler, Almanya (Frankfurt) Supabase altyapısı, saklama süreleri ve KVKK m. 11 kapsamındaki hakların.',
+          l1_btn: 'Aydınlatma Metnini Aç →',
+          l2_title: 'Hesap ve Veri Silme (#sil)',
+          l2_desc: 'Uygulama içinden veya uygulamaya erişemediğinde e-posta yoluyla hesabını, mesaj adreslerini ve kayıtlarını kalıcı silme adımları.',
+          l2_btn: 'Silme Rehberi',
+          l2_mail_btn: 'Silme E-postası Gönder',
+          l3_title: 'Topluluk Kuralları & Güvenlik',
+          l3_desc: 'Canlı odalarda ve özel sohbette güvenli oyun ortamı, anında engelleme ve kötüye kullanım bildirim süreci.',
+          l3_btn: 'Topluluk Kurallarını Gör',
+          l4_title: 'Destek & Veri Sorumlusu İletişim',
+          l4_desc: 'Veri sorumlusu: Emre ASDARCI. Tüm destek soruları ve KVKK başvuruları için resmi e-posta adresimiz: <strong>info@quizapp.blog</strong>',
+          l4_mail_btn: '✉ info@quizapp.blog',
+          l4_copy_btn: 'Adresi Kopyala',
+          foot_kvkk: 'KVKK',
+          foot_delete: 'Hesap Silme',
+          foot_rules: 'Topluluk Kuralları',
+          foot_support: 'Destek',
+          foot_top: 'Yukarı Çık ↑',
+          toast_copied: 'E-posta adresi kopyalandı: info@quizapp.blog',
+          modal_title_android: 'Google Play Yayın Hazırlığı',
+          modal_title_ios: 'App Store Yayın Hazırlığı',
+          modal_body: 'QuiZapp mobil sürümleri mağaza inceleme ve yayın aşamasındadır. Yayınlandığı anda bildirim almak veya test sürümü hakkında bilgi istemek için bize e-posta gönderebilirsin.',
+          modal_mail: '✉ E-posta ile Haberdar Ol',
+          modal_copy: 'info@quizapp.blog Kopyala',
+          modal_ok: 'Kapat',
+          quiz_step: 'Soru',
+          quiz_score: 'Puan',
+          quiz_correct: '✓ Doğru cevap! +100 puan',
+          quiz_wrong: '✕ Yanlış cevap!',
+          quiz_timeout: '⏱ Süre doldu!',
+          quiz_skipped: '⏭ Soru pas geçildi.',
+          quiz_done: '🎉 Örnek tur tamamlandı! Toplam puanın: '
+        },
+        en: {
+          page_title: 'QuiZapp · Movie, TV & Cartoon Trivia Arena',
+          nav_features: 'Features',
+          nav_demo: 'Try a Question',
+          nav_screens: 'Screens',
+          nav_faq: 'FAQ',
+          nav_privacy: 'Privacy & KVKK',
+          hero_eyebrow: '🎬 MOVIE · TV · CARTOON TRIVIA ARENA',
+          hero_title: 'Remember the scene?',
+          hero_lead: 'Pick your favorites across 476+ movies, TV series and cartoons; spot the clues before the 15-second clock runs out. Play offline with no account or sign in with Apple, Google or email to duel friends in encrypted live rooms.',
+          hero_btn_play: '▶ Play Sample Question',
+          hero_btn_screens: 'Explore App Screens',
+          store_soon: 'Coming Soon',
+          hero_note_1: '✓ No forced pop-up ads',
+          hero_note_2: '✓ Offline play included',
+          hero_note_3: '✓ Full TR & EN support',
+          stage_pill_title: '1v1 & Up to 12',
+          stage_pill_sub: 'Live multiplayer rooms',
+          stat_1: 'Movies, Series & Cartoons',
+          stat_2: 'Fast Rounds & 4 Jokers',
+          stat_3: 'Players in Encrypted Rooms',
+          stat_4: 'Forced Pop-up Ads',
+          demo_tag: 'INTERACTIVE PREVIEW',
+          demo_title: 'Try a live scene question right now',
+          demo_desc: 'Test the 15-second round timer and the 50/50 joker right inside your browser.',
+          demo_restart: '↻ Restart Demo',
+          demo_joker_50: '🃏 50/50 Joker',
+          demo_joker_skip: '⏭ Skip',
+          demo_next: 'Next Question →',
+          demo_finish: 'Finish Round →',
+          feat_tag: 'FEATURES',
+          feat_title: 'A trivia studio built for film & TV lovers',
+          feat_desc: 'From solo offline practice to live group tournaments, every detail is engineered for speed, fairness and privacy.',
+          f1_title: '476+ Titles & Curated Packs',
+          f1_desc: 'IMDb Top 100 classics, cult series, world cinema, sci-fi, anime and nostalgic cartoons in one arena.',
+          f2_title: 'Instant Offline Mode',
+          f2_desc: 'Jump right in without creating an account. Pin your 4 favorite titles to your home showcase and keep your progress on your device.',
+          f3_title: '1v1 Duels & 12-Player Rooms',
+          f3_desc: 'Share a 6-character room code with friends to compete head-to-head or in a 12-player party room on identical questions.',
+          f4_title: '4 Tactical Jokers',
+          f4_desc: 'Deploy 50/50, Double Chance, Skip and Audience Stats at critical moments to protect your winning streak.',
+          f5_title: 'Encrypted Room Chat & Private DM',
+          f5_desc: 'Live room chat is relayed encrypted and never written to disk. Private message decryption keys stay exclusively on your device.',
+          f6_title: 'No Forced Ads & Privacy-First',
+          f6_desc: 'Zero forced pop-up ads — only watch optional rewarded ads when you want extra coins. Built-in player blocking, reporting and one-tap permanent account deletion.',
+          scr_tag: 'INSIDE THE APP',
+          scr_title: 'Take a closer look at QuiZapp',
+          scr_desc: 'Click through the tabs to preview the core modes of the mobile app.',
+          tab_discover: 'Discover',
+          tab_quiz: 'Quiz Arena',
+          tab_duel: 'Live Room',
+          tab_rank: 'Leagues & Rank',
+          faq_tag: 'FREQUENTLY ASKED QUESTIONS',
+          faq_title: 'Good to know',
+          q1: 'Do I need an account to play QuiZapp?',
+          a1: 'No. Tap “Play offline” on the welcome screen to enjoy solo rounds, local leagues and favorite titles without sharing any personal data. An online account (email, Sign in with Google, or Sign in with Apple) is only needed for live rooms and private messaging.',
+          q2: 'Are my social media handles visible to others in live rooms?',
+          a2: 'Never by default. Selected handles are shown to participants in your current room only if you give separate explicit consent for that room, and sharing stops immediately when you unlink or leave.',
+          q3: 'How are room chats and private messages stored?',
+          a3: 'Live room chat is relayed encrypted and is never written to disk by the game server. Private messages are end-to-end encrypted with your decryption key stored on your device until either account is deleted.',
+          q4: 'How can I permanently delete my account and data?',
+          a4: 'Open Profile → “Delete Account Permanently” (or “Delete local profile” for offline data) inside the app. If you cannot sign in, email info@quizapp.blog from your registered address.',
+          leg_tag: 'PRIVACY, KVKK & SUPPORT',
+          leg_title: 'Privacy notice, account deletion & contact',
+          leg_desc: 'Access our full KVKK / privacy notice, community rules, account deletion instructions and official support channel in one click.',
+          l1_title: 'KVKK Privacy Notice & Data Policy',
+          l1_desc: 'Details on processed data, Frankfurt (Germany) Supabase hosting, retention periods and your statutory rights.',
+          l1_btn: 'Read Privacy Notice →',
+          l2_title: 'Account & Data Deletion',
+          l2_desc: 'Step-by-step instructions to permanently erase your online account, message addresses and records in-app or by email.',
+          l2_btn: 'Deletion Guide',
+          l2_mail_btn: 'Request Deletion by Email',
+          l3_title: 'Community Rules & Safety',
+          l3_desc: 'Our zero-tolerance policy against abuse, plus instant in-room blocking and human-reviewed moderation.',
+          l3_btn: 'View Community Rules',
+          l4_title: 'Support & Data Controller Contact',
+          l4_desc: 'Data controller: Emre ASDARCI. Official email for support inquiries and data requests: <strong>info@quizapp.blog</strong>',
+          l4_mail_btn: '✉ info@quizapp.blog',
+          l4_copy_btn: 'Copy Email Address',
+          foot_kvkk: 'Privacy (TR)',
+          foot_delete: 'Account Deletion',
+          foot_rules: 'Community Rules',
+          foot_support: 'Support',
+          foot_top: 'Back to Top ↑',
+          toast_copied: 'Email copied to clipboard: info@quizapp.blog',
+          modal_title_android: 'Google Play Release Status',
+          modal_title_ios: 'App Store Release Status',
+          modal_body: 'QuiZapp for Android and iOS is currently in final store review preparation. Send us a quick email if you would like a launch notification or early test details.',
+          modal_mail: '✉ Notify Me by Email',
+          modal_copy: 'Copy info@quizapp.blog',
+          modal_ok: 'Close',
+          quiz_step: 'Question',
+          quiz_score: 'Score',
+          quiz_correct: '✓ Correct! +100 points',
+          quiz_wrong: '✕ Not quite!',
+          quiz_timeout: '⏱ Time’s up!',
+          quiz_skipped: '⏭ Question skipped.',
+          quiz_done: '🎉 Demo round complete! Final score: '
+        }
+      };
+
+      const SCREENS = [
+        {
+          img: 'assets/screen-discover.png',
+          tr: {
+            title: 'Keşfet & Favori Vitrini',
+            desc: 'Öne çıkan yapımlarla tek dokunuşta tura başla, 476+ yapımda anında arama yap ve favori 4 yapımını ana ekranına sabitle.',
+            bullets: [
+              'Dizi, film, Yeşilçam, anime ve çizgi film katalogları',
+              'Ana ekrandan Düello, Kodla Katıl ve Etkinlikler kısayolları',
+              'Koyu ve açık stüdyo teması ile akıcı deneyim'
+            ]
+          },
+          en: {
+            title: 'Discover & Favorites Showcase',
+            desc: 'Launch featured 10-question rounds in one tap, search across 476+ titles and pin your top 4 favorites right to your home screen.',
+            bullets: [
+              'Curated catalogs spanning series, cinema, anime and cartoons',
+              'One-tap shortcuts for Duels, Join by Code and Events',
+              'Crisp dark and light cinema studio themes'
+            ]
+          }
+        },
+        {
+          img: 'assets/screen-quiz.png',
+          tr: {
+            title: '15 Saniyelik Sahne & Detay Soruları',
+            desc: 'Ezber bozan sahne detaylarında zamana karşı yarış. Kritik anlarda alt bardaki 4 taktiksel jokeri devreye sok.',
+            bullets: [
+              '50/50, Çift Şans, Pas Geç ve İstatistik jokerleri',
+              'Doğru cevap serileri ve anlık rakip skor takibi',
+              'Dikkat dağıtmayan temiz, okunaklı soru kartları'
+            ]
+          },
+          en: {
+            title: '15-Second Scene & Lore Questions',
+            desc: 'Race the clock on memorable scene details and plot twists. Trigger your 4 tactical jokers from the bottom bar when the stakes rise.',
+            bullets: [
+              '50/50, Double Chance, Skip and Stats jokers built in',
+              'Live opponent score comparison and answer streaks',
+              'Distraction-free, high-contrast question cards'
+            ]
+          }
+        },
+        {
+          img: 'assets/screen-duel.png',
+          tr: {
+            title: '1v1 Düello & 12 Kişilik Grup Odası',
+            desc: 'İster kategori ister tek bir dizi/film seç, soru sayısını (5, 10, 15) belirle ve arkadaşlarınla canlı odayı kur.',
+            bullets: [
+              '6 karakterli oda koduyla saniyeler içinde katılım',
+              'Sunucuda diske kaydedilmeyen şifreli oda sohbeti',
+              'Çevrimdışı pratik için “Botla prova yap” seçeneği'
+            ]
+          },
+          en: {
+            title: '1v1 Duel & 12-Player Group Rooms',
+            desc: 'Pick a genre or a specific show, choose 5, 10 or 15 questions, and spin up a live multiplayer room for your crew.',
+            bullets: [
+              'Join in seconds with a 6-character room code',
+              'Encrypted room chat that is never written to server disk',
+              'Built-in “Practice with bot” mode for solo warm-ups'
+            ]
+          }
+        },
+        {
+          img: 'assets/screen-rank.png',
+          tr: {
+            title: 'Liderlik Tablosu & Sinema Ligleri',
+            desc: 'Figüran liginden başlayıp Yardımcı Oyuncu, Başrol ve Yönetmen liglerine yüksel; haftalık ve genel sıralamada yerini al.',
+            bullets: [
+              'Sinema temalı rütbe ve lig ilerleme sistemi',
+              'Haftalık ve genel puan sıralaması görünümleri',
+              'Çevrimdışı modda yerel bot ligiyle kesintisiz rekabet'
+            ]
+          },
+          en: {
+            title: 'Leaderboards & Cinema Leagues',
+            desc: 'Climb from Extra to Supporting Cast, Lead Actor and Director leagues across weekly and all-time rankings.',
+            bullets: [
+              'Cinema-inspired rank progression and milestones',
+              'Weekly and all-time leaderboard views',
+              'Offline local league progression whenever you play solo'
+            ]
+          }
+        }
+      ];
+
+      const QUIZ_QUESTIONS = [
+        {
+          showTr: 'DARK · SAHNE SORUSU',
+          showEn: 'DARK · SCENE QUESTION',
+          qTr: 'Dark’ta Jonas, babasının ölümünden önceki güne gittiğinde Michael’a hangi belgeyi gösterir?',
+          qEn: 'In Dark, when Jonas travels to the day before his father’s death, which document does he show Michael?',
+          optsTr: ['Veda mektubu', 'Kayıp ilanı', 'Doğum belgesi', 'Mağara haritası'],
+          optsEn: ['The farewell letter', 'Missing person poster', 'Birth certificate', 'The cave map'],
+          answer: 0
+        },
+        {
+          showTr: 'YÜZÜKLERİN EFENDİSİ · REPLİK & SAHNE',
+          showEn: 'THE LORD OF THE RINGS · SCENE',
+          qTr: 'Moria Kapıları’nın açılması için Gandalf’ın Elfçe söylemesi gereken parola hangi kelimedir?',
+          qEn: 'Which Elvish word must Gandalf speak to open the Doors of Durin into Moria?',
+          optsTr: ['Mellon (Dost)', 'Mithril (Gümüş)', 'Andúril (Alev)', 'Valar (Güç)'],
+          optsEn: ['Mellon (Friend)', 'Mithril (Silver)', 'Andúril (Flame)', 'Valar (Power)'],
+          answer: 0
+        },
+        {
+          showTr: 'GİBİ · YERLİ DİZİ',
+          showEn: 'GIBI · CULT SERIES',
+          qTr: 'Yılmaz, İlkkan ve Ersoy’un her bölümde sıradan bir olayı büyütüp içinden çıkılmaz hale getirdiği komedi dizisinin adı nedir?',
+          qEn: 'Which cult Turkish comedy follows Yılmaz, İlkkan and Ersoy turning tiny everyday disputes into absurd crises?',
+          optsTr: ['Leyla ile Mecnun', 'Gibi', 'Prens', 'Ayak İşleri'],
+          optsEn: ['Leyla ile Mecnun', 'Gibi', 'The Prince (Prens)', 'Ayak İşleri'],
+          answer: 1
+        }
+      ];
+
+      let lang = 'tr';
+      let currentScreen = 0;
+      let qIndex = 0;
+      let score = 0;
+      let locked = false;
+      let used50 = false;
+      let timeLeft = 15;
+      let timerId = null;
+
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+      }
+
+      function copyEmail() {
+        const msg = I18N[lang].toast_copied;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(EMAIL).then(() => showToast(msg)).catch(() => fallbackCopy(msg));
+        } else {
+          fallbackCopy(msg);
+        }
+      }
+
+      function fallbackCopy(msg) {
+        const ta = document.createElement('textarea');
+        ta.value = EMAIL;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (_) {}
+        document.body.removeChild(ta);
+        showToast(msg);
+      }
+
+      function renderScreen(idx) {
+        currentScreen = (idx + SCREENS.length) % SCREENS.length;
+        const item = SCREENS[currentScreen];
+        const copy = item[lang];
+        document.getElementById('activeScreenImg').src = item.img;
+        document.getElementById('activeScreenImg').alt = copy.title;
+        document.getElementById('screenTitle').textContent = copy.title;
+        document.getElementById('screenDesc').textContent = copy.desc;
+        document.getElementById('screenCounter').textContent = (currentScreen + 1) + ' / ' + SCREENS.length;
+
+        const ul = document.getElementById('screenBullets');
+        ul.innerHTML = '';
+        copy.bullets.forEach((b) => {
+          const li = document.createElement('li');
+          li.textContent = b;
+          ul.appendChild(li);
+        });
+
+        document.querySelectorAll('.screen-tab').forEach((btn, i) => {
+          btn.classList.toggle('active', i === currentScreen);
+        });
+      }
+
+      function stopTimer() {
+        if (timerId) {
+          clearInterval(timerId);
+          timerId = null;
+        }
+      }
+
+      function updateTimerUI() {
+        const pct = Math.max(0, (timeLeft / 15) * 100);
+        document.getElementById('quizTimerBar').style.width = pct + '%';
+        document.getElementById('quizTimerText').textContent = timeLeft + 's';
+      }
+
+      function startTimer() {
+        stopTimer();
+        timeLeft = 15;
+        updateTimerUI();
+        timerId = setInterval(() => {
+          if (locked) {
+            stopTimer();
+            return;
+          }
+          timeLeft -= 1;
+          updateTimerUI();
+          if (timeLeft <= 0) {
+            stopTimer();
+            revealAnswer(-1, I18N[lang].quiz_timeout);
+          }
+        }, 1000);
+      }
+
+      function updateQuizBadges() {
+        const d = I18N[lang];
+        document.getElementById('quizStepBadge').textContent =
+          d.quiz_step + ' ' + (qIndex + 1) + ' / ' + QUIZ_QUESTIONS.length;
+        document.getElementById('quizScoreBadge').textContent =
+          d.quiz_score + ': ' + score;
+      }
+
+      function renderQuestion(resetTimer) {
+        const item = QUIZ_QUESTIONS[qIndex];
+        const d = I18N[lang];
+        locked = false;
+        updateQuizBadges();
+        document.getElementById('quizShowLabel').textContent =
+          lang === 'en' ? item.showEn : item.showTr;
+        document.getElementById('quizQuestionText').textContent =
+          lang === 'en' ? item.qEn : item.qTr;
+        document.getElementById('quizFeedback').textContent = '';
+        const nextBtn = document.getElementById('quizNextBtn');
+        nextBtn.style.display = 'none';
+        nextBtn.textContent =
+          qIndex < QUIZ_QUESTIONS.length - 1 ? d.demo_next : d.demo_finish;
+
+        document.getElementById('joker50Btn').disabled = used50;
+        document.getElementById('jokerSkipBtn').disabled = false;
+
+        const opts = lang === 'en' ? item.optsEn : item.optsTr;
+        const letters = ['A', 'B', 'C', 'D'];
+        const wrap = document.getElementById('quizOptions');
+        wrap.innerHTML = '';
+
+        opts.forEach((text, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'quiz-opt';
+          btn.dataset.idx = String(idx);
+          const badge = document.createElement('span');
+          badge.className = 'letter';
+          badge.textContent = letters[idx];
+          const label = document.createElement('span');
+          label.textContent = text;
+          btn.appendChild(badge);
+          btn.appendChild(label);
+          btn.addEventListener('click', () => {
+            if (locked) return;
+            if (idx === item.answer) {
+              score += 100;
+              revealAnswer(idx, I18N[lang].quiz_correct);
+            } else {
+              revealAnswer(idx, I18N[lang].quiz_wrong);
+            }
+          });
+          wrap.appendChild(btn);
+        });
+
+        if (resetTimer) startTimer();
+      }
+
+      function revealAnswer(pickedIdx, feedbackText) {
+        locked = true;
+        stopTimer();
+        updateQuizBadges();
+        const correctIdx = QUIZ_QUESTIONS[qIndex].answer;
+        document.querySelectorAll('#quizOptions .quiz-opt').forEach((btn) => {
+          const idx = Number(btn.dataset.idx);
+          btn.disabled = true;
+          if (idx === correctIdx) btn.classList.add('correct');
+          else if (idx === pickedIdx) btn.classList.add('wrong');
+        });
+        document.getElementById('joker50Btn').disabled = true;
+        document.getElementById('jokerSkipBtn').disabled = true;
+        document.getElementById('quizFeedback').textContent = feedbackText;
+        const nextBtn = document.getElementById('quizNextBtn');
+        nextBtn.textContent =
+          qIndex < QUIZ_QUESTIONS.length - 1 ? I18N[lang].demo_next : I18N[lang].demo_finish;
+        nextBtn.style.display = 'inline-flex';
+      }
+
+      function applyLanguage(newLang) {
+        lang = newLang === 'en' ? 'en' : 'tr';
+        document.documentElement.lang = lang;
+        const dict = I18N[lang];
+        document.title = dict.page_title;
+
+        document.getElementById('btnTr').classList.toggle('active', lang === 'tr');
+        document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (!dict[key]) return;
+          if (key === 'l4_desc') {
+            el.innerHTML = dict[key];
+          } else {
+            el.textContent = dict[key];
+          }
+        });
+
+        // Update privacy links so EN readers jump straight to the English section
+        document.querySelectorAll('[data-privacy-link]').forEach((a) => {
+          const target = a.getAttribute('data-privacy-link');
+          a.setAttribute('href', lang === 'en' ? 'privacy.html#english' : 'privacy.html#' + target);
+        });
+
+        document.getElementById('deleteMailLink').setAttribute(
+          'href',
+          lang === 'en'
+            ? 'mailto:info@quizapp.blog?subject=QuiZapp%20account%20deletion'
+            : 'mailto:info@quizapp.blog?subject=QuiZapp%20hesap%20silme'
+        );
+        document.getElementById('supportMailLink').setAttribute(
+          'href',
+          lang === 'en'
+            ? 'mailto:info@quizapp.blog?subject=QuiZapp%20Support'
+            : 'mailto:info@quizapp.blog?subject=QuiZapp%20Destek'
+        );
+
+        renderScreen(currentScreen);
+        renderQuestion(false);
+        try { localStorage.setItem('quizapp_lang', lang); } catch (_) {}
+      }
+
+      // Modal logic
+      const modal = document.getElementById('storeModal');
+      function openStoreModal(platform) {
+        const d = I18N[lang];
+        document.getElementById('modalTitle').textContent =
+          platform === 'ios' ? d.modal_title_ios : d.modal_title_android;
+        document.getElementById('modalBody').textContent = d.modal_body;
+        const mailBtn = document.getElementById('modalMailBtn');
+        mailBtn.textContent = d.modal_mail;
+        mailBtn.setAttribute(
+          'href',
+          lang === 'en'
+            ? 'mailto:info@quizapp.blog?subject=QuiZapp%20Launch%20Notification%20(' + platform.toUpperCase() + ')'
+            : 'mailto:info@quizapp.blog?subject=QuiZapp%20Yayın%20Bildirimi%20(' + platform.toUpperCase() + ')'
+        );
+        document.getElementById('modalCopyBtn').textContent = d.modal_copy;
+        document.getElementById('modalOkBtn').textContent = d.modal_ok;
+        modal.classList.add('open');
+      }
+      function closeStoreModal() {
+        modal.classList.remove('open');
+      }
+
+      // Wire events
+      document.getElementById('btnTr').addEventListener('click', () => applyLanguage('tr'));
+      document.getElementById('btnEn').addEventListener('click', () => applyLanguage('en'));
+
+      const menuToggle = document.getElementById('menuToggle');
+      const navLinks = document.getElementById('navLinks');
+      menuToggle.addEventListener('click', () => {
+        const open = navLinks.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(open));
+      });
+      navLinks.querySelectorAll('a').forEach((a) => {
+        a.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.querySelectorAll('[data-open-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => openStoreModal(btn.getAttribute('data-open-modal')));
+      });
+      document.getElementById('modalCloseBtn').addEventListener('click', closeStoreModal);
+      document.getElementById('modalOkBtn').addEventListener('click', closeStoreModal);
+      document.getElementById('modalCopyBtn').addEventListener('click', copyEmail);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeStoreModal(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeStoreModal(); });
+
+      document.getElementById('copyEmailBtn').addEventListener('click', copyEmail);
+
+      document.querySelectorAll('.screen-tab').forEach((btn) => {
+        btn.addEventListener('click', () => renderScreen(Number(btn.getAttribute('data-screen'))));
+      });
+      document.getElementById('prevScreenBtn').addEventListener('click', () => renderScreen(currentScreen - 1));
+      document.getElementById('nextScreenBtn').addEventListener('click', () => renderScreen(currentScreen + 1));
+
+      // Mini-quiz controls
+      document.getElementById('joker50Btn').addEventListener('click', () => {
+        if (locked || used50) return;
+        used50 = true;
+        document.getElementById('joker50Btn').disabled = true;
+        const correctIdx = QUIZ_QUESTIONS[qIndex].answer;
+        let removed = 0;
+        document.querySelectorAll('#quizOptions .quiz-opt').forEach((btn) => {
+          const idx = Number(btn.dataset.idx);
+          if (idx !== correctIdx && removed < 2) {
+            btn.classList.add('eliminated');
+            btn.disabled = true;
+            removed += 1;
+          }
+        });
+      });
+
+      document.getElementById('jokerSkipBtn').addEventListener('click', () => {
+        if (locked) return;
+        revealAnswer(-1, I18N[lang].quiz_skipped);
+      });
+
+      document.getElementById('quizNextBtn').addEventListener('click', () => {
+        if (qIndex < QUIZ_QUESTIONS.length - 1) {
+          qIndex += 1;
+          renderQuestion(true);
+        } else {
+          stopTimer();
+          document.getElementById('quizFeedback').textContent =
+            I18N[lang].quiz_done + score + ' / ' + (QUIZ_QUESTIONS.length * 100);
+          document.getElementById('quizNextBtn').style.display = 'none';
+        }
+      });
+
+      document.getElementById('quizRestartBtn').addEventListener('click', () => {
+        qIndex = 0;
+        score = 0;
+        used50 = false;
+        renderQuestion(true);
+      });
+
+      // Init language from URL (?lang=en) or localStorage
+      let initialLang = 'tr';
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const qLang = params.get('lang');
+        const saved = localStorage.getItem('quizapp_lang');
+        if (qLang === 'en' || qLang === 'tr') initialLang = qLang;
+        else if (saved === 'en' || saved === 'tr') initialLang = saved;
+      } catch (_) {}
+
+      applyLanguage(initialLang);
+      startTimer();
+    })();
+  </script>
 </body>
 </html>

@@ -10,10 +10,23 @@ void main() {
     final paths = (await AssetManifest.loadFromAssetBundle(rootBundle))
         .listAssets()
         .toSet();
+    final corrupted = RegExp(
+      r'\?[a-zA-ZçğıöşüÇĞİÖŞÜ0-9]|[a-zA-ZçğıöşüÇĞİÖŞÜ0-9]\?[a-zA-ZçğıöşüÇĞİÖŞÜ]|\?\?|\uFFFD',
+    );
     final ids = <String>{};
     for (final q in backend.questions) {
       expect(ids.add(q.id), isTrue, reason: q.id);
       expect(backend.getRevealCorrectIndex(q.id), inInclusiveRange(0, 3));
+      for (final text in [
+        q.textTr,
+        q.textEn,
+        q.explanationTr,
+        q.explanationEn,
+        ...q.optionsTr,
+        ...q.optionsEn,
+      ]) {
+        expect(corrupted.hasMatch(text), isFalse, reason: '${q.id}: $text');
+      }
       for (final options in [q.optionsTr, q.optionsEn]) {
         expect(options.length, 4, reason: q.id);
         expect(options.toSet().length, 4, reason: q.id);
