@@ -5,7 +5,8 @@
 #   2. Add an App Store Connect integration named "app_store_connect" under
 #      Teams -> Integrations -> Developer Portal (using Issuer ID, Key ID, and .p8 key).
 #   3. Optional: add environment variable group "quizapp_ios" if using live WSS server
-#      (QUIZ_SERVER) or overriding AdMob iOS rewarded unit ID (ADMOB_REWARDED_IOS).
+#      (QUIZ_SERVER), overriding AdMob iOS rewarded unit ID (ADMOB_REWARDED_IOS),
+#      or pinning CERTIFICATE_PRIVATE_KEY.
 workflows:
   ios-release:
     name: QuiZapp iOS Release (TestFlight & App Store)
@@ -14,9 +15,6 @@ workflows:
     integrations:
       app_store_connect: app_store_connect
     environment:
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: blog.quizapp.app
       flutter: stable
       xcode: latest
       cocoapods: default
@@ -25,6 +23,20 @@ workflows:
         APP_STORE_APPLE_ID: "6852990466"
         APPLE_AUTH_ENABLED: "true"
     scripts:
+      - name: Set up keychain and fetch or create Apple signing files
+        script: |
+          keychain initialize
+          if [ -n "$CERTIFICATE_PRIVATE_KEY" ]; then
+            CERT_KEY_ARG="--certificate-key=@env:CERTIFICATE_PRIVATE_KEY"
+          else
+            openssl genrsa -out /tmp/ios_dist_key.pem 2048
+            CERT_KEY_ARG="--certificate-key=@file:/tmp/ios_dist_key.pem"
+          fi
+          app-store-connect fetch-signing-files "$BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --create \
+            "$CERT_KEY_ARG"
+          keychain add-certificates
       - name: Get Flutter packages and iOS artifacts
         script: |
           flutter --version
