@@ -34,6 +34,43 @@ void main() {
       expect(b.currentUser, isNull);
     },
   );
+  test('Active session restores across restart until explicit logout', () async {
+    SharedPreferences.setMockInitialValues({});
+    final b = DemoBackend.instance;
+    await b.initStorage();
+
+    // Online user sign-in -> simulated app restart
+    b.signIn(
+      username: 'Sinefil',
+      email: 'user@example.com',
+      accountId: 'online-uid-1',
+      action: 'online',
+    );
+    b.currentUser!.coins = 99;
+    b.saveLocal();
+    b.endSession();
+    expect(b.currentUser, isNull);
+
+    expect(b.restoreActiveSession(), isTrue);
+    expect(b.currentUser, isNotNull);
+    expect(b.currentUser!.uid, 'online-uid-1');
+    expect(b.currentUser!.email, 'user@example.com');
+    expect(b.currentUser!.coins, 99);
+
+    // Explicit logout clears active session so next launch shows LoginScreen
+    await b.clearActiveSession();
+    b.endSession();
+    expect(b.restoreActiveSession(), isFalse);
+    expect(b.currentUser, isNull);
+
+    // Local guest also persists until logout or removal
+    b.signIn(username: 'Misafir', email: '', action: 'local');
+    b.endSession();
+    expect(b.restoreActiveSession(), isTrue);
+    expect(b.currentUser!.uid, 'local');
+    expect(await b.removeLocal('local'), isTrue);
+    expect(b.restoreActiveSession(), isFalse);
+  });
   test('Service origins and mutual room exclusions', () {
     expect(validService('wss://example.com:8443', 'wss'), isTrue);
     for (final url in [

@@ -1,5 +1,7 @@
 export 'privacy_notice.dart'
     show privacyUrl, supportEmail, websiteDomain, websiteUrl;
+import 'dart:async';
+import 'dart:convert';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -74,9 +76,13 @@ String deriveOAuthNickname(User user) {
   return 'Sinefil_$suffix';
 }
 
+const _sessionStorageKey = 'quiz_supabase_session_v1';
+const _secureStorage = FlutterSecureStorage();
+StreamSubscription<AuthState>? _authSubscription;
+
 // Keep the PKCE verifier available if the OS closes the app during verification.
 class _VerifierStorage implements GotrueAsyncStorage {
-  static const storage = FlutterSecureStorage();
+  static const storage = _secureStorage;
   @override
   Future<String?> getItem({required String key}) =>
       storage.read(key: 'quiz_auth_$key');
@@ -103,6 +109,19 @@ class _SessionStorage implements GotrueAsyncStorage {
   }
 }
 
+Future<void> _persistSession(Session? session) async {
+  try {
+    if (session == null) {
+      await _secureStorage.delete(key: _sessionStorageKey);
+    } else {
+      await _secureStorage.write(
+        key: _sessionStorageKey,
+        value: jsonEncode(session.toJson()),
+      );
+    }
+  } catch (_) {}
+}
+
 SupabaseClient createAccounts(String url, String key) => SupabaseClient(
   url,
   key,
@@ -113,10 +132,51 @@ SupabaseClient createAccounts(String url, String key) => SupabaseClient(
   ),
 );
 SupabaseClient? _client;
-SupabaseClient get accounts =>
-    _client ??= createAccounts(databaseUrl, publicKey);
+SupabaseClient get accounts {
+  if (_client == null) {
+    final client = createAccounts(databaseUrl, publicKey);
+    _authSubscription?.cancel();
+    _authSubscription = client.auth.onAuthStateChange.listen((state) {
+      if (state.event == AuthChangeEvent.signedOut) {
+        unawaited(_persistSession(null));
+      } else if (state.session != null) {
+        unawaited(_persistSession(state.session));
+      }
+    });
+    _client = client;
+  }
+  return _client!;
+}
+
 bool get signedInOnline =>
     accountsEnabled && _client?.auth.currentSession != null;
+
+Future<User?> restoreOnlineSession() async {
+  if (!accountsEnabled) return null;
+  String? raw;
+  try {
+    raw = await _secureStorage.read(key: _sessionStorageKey);
+  } catch (_) {
+    return null;
+  }
+  if (raw == null || raw.isEmpty) return null;
+  try {
+    final res = await accounts.auth.recoverSession(raw);
+    if (res.session != null) {
+      await _persistSession(res.session);
+    }
+    return res.user ?? accounts.auth.currentUser;
+  } on AuthException catch (e) {
+    final status = e.statusCode;
+    if (status == '400' || status == '401' || status == '403') {
+      await _persistSession(null);
+    }
+    return null;
+  } catch (_) {
+    // Keep stored session on transient network/offline errors.
+    return accounts.auth.currentUser;
+  }
+}
 
 bool validService(String url, String scheme) {
   final u = Uri.tryParse(url);
@@ -141,6 +201,7 @@ void checkConfiguration() {
 }
 
 Future<void> logoutOnline() async {
+  await _persistSession(null);
   if (!signedInOnline) return;
   await accounts.auth.signOut(scope: SignOutScope.local);
 }

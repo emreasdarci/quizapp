@@ -1,3 +1,4 @@
+import 'dart:async';
 import '../social/dm_client.dart';
 import '../privacy/privacy.dart';
 import '../../core/services/play_mode.dart';
@@ -441,6 +442,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     }
                   }
                   if (!mounted) return;
+                  unawaited(backend.clearActiveSession());
                   backend.endSession();
                   _leave();
                 },

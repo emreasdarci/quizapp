@@ -46,7 +46,7 @@ workflows:
           if [ -n "$CERTIFICATE_PRIVATE_KEY" ]; then
             CERT_KEY_ARG="--certificate-key=@env:CERTIFICATE_PRIVATE_KEY"
           else
-            app-store-connect certificates delete 4LC69MXM98 || true
+            app-store-connect certificates delete GZ938LA72F || true
             openssl genrsa -out /tmp/ios_dist_key.pem 2048
             CERT_KEY_ARG="--certificate-key=@file:/tmp/ios_dist_key.pem"
           fi

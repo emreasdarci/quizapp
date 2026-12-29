@@ -25,6 +25,7 @@ Future<void> main() async {
     DemoBackend.instance.loadPack(),
     DemoBackend.instance.initStorage(),
   ]);
+  DemoBackend.instance.restoreActiveSession();
   runApp(const DiziFilmQuizApp());
 }
 
@@ -47,12 +48,30 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
       if (!mounted) return;
       unawaited(RewardedAdService.instance.init());
       if (accountsEnabled && !kIsWeb) {
+        unawaited(_restoreOnline());
         _links = AppLinks().uriLinkStream.listen(
           _handleLink,
           onError: (Object _) {},
         );
       }
     });
+  }
+
+  Future<void> _restoreOnline() async {
+    final user = await restoreOnlineSession();
+    if (!mounted || user == null) return;
+    final b = DemoBackend.instance;
+    if (b.currentUser == null) {
+      if (!b.resumeLocal(uid: user.id, email: user.email ?? '')) {
+        b.signIn(
+          username: deriveOAuthNickname(user),
+          email: user.email ?? '',
+          accountId: user.id,
+          action: 'online',
+        );
+      }
+      if (mounted) setState(() {});
+    }
   }
 
   Future<void> _handleLink(Uri uri) async {

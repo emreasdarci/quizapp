@@ -1016,6 +1016,7 @@ class DemoBackend {
 
   DateTime? _lastChatTime;
   static const _profileKey = 'quiz.local.v1';
+  static const _activeSessionKey = 'quiz.active_session.v1';
   SharedPreferences? _storage;
   String _key(String uid) => uid == 'local' ? _profileKey : '$_profileKey.$uid';
   String? get localName => nameFor('local');
@@ -1030,6 +1031,38 @@ class DemoBackend {
 
   Future<void> initStorage() async {
     _storage = await SharedPreferences.getInstance();
+  }
+
+  bool restoreActiveSession() {
+    final prefs = _storage;
+    if (prefs == null) return false;
+    final raw = prefs.getString(_activeSessionKey);
+    if (raw == null || raw.isEmpty) return false;
+    try {
+      final data = jsonDecode(raw) as Map;
+      final uid = data['uid'] as String?;
+      final email = (data['email'] as String?) ?? '';
+      if (uid == null || uid.isEmpty) return false;
+      return resumeLocal(uid: uid, email: email);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  Future<void> clearActiveSession() async {
+    final prefs = _storage ?? await SharedPreferences.getInstance();
+    await prefs.remove(_activeSessionKey);
+  }
+
+  void _saveActiveSession(DemoUser user) {
+    final prefs = _storage;
+    if (prefs == null) return;
+    unawaited(
+      prefs.setString(
+        _activeSessionKey,
+        jsonEncode({'uid': user.uid, 'email': user.email}),
+      ),
+    );
   }
 
   bool resumeLocal({String uid = 'local', String email = ''}) {
@@ -1059,6 +1092,7 @@ class DemoBackend {
       endSession();
       currentUser = user;
       solvedQuestionIds.addAll(solved);
+      _saveActiveSession(user);
       return true;
     } catch (_) {
       return false;
@@ -1083,10 +1117,20 @@ class DemoBackend {
       'solved': solvedQuestionIds.toList(),
     });
     unawaited(prefs.setString(_key(u.uid), json));
+    _saveActiveSession(u);
   }
 
   Future<bool> removeLocal(String uid) async {
     final prefs = _storage ?? await SharedPreferences.getInstance();
+    final activeRaw = prefs.getString(_activeSessionKey);
+    if (activeRaw != null) {
+      try {
+        final activeData = jsonDecode(activeRaw) as Map;
+        if (activeData['uid'] == uid) {
+          await prefs.remove(_activeSessionKey);
+        }
+      } catch (_) {}
+    }
     if (!await prefs.remove(eventKey(uid))) return false;
     if (!await prefs.remove('profile.links.$uid')) return false;
     if (!await prefs.remove(_key(uid))) return false;
