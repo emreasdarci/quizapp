@@ -65,9 +65,12 @@ void main() {
 
     // Local guest also persists until logout or removal
     b.signIn(username: 'Misafir', email: '', action: 'local');
+    expect(b.currentUser!.favoriteShowIds, isEmpty);
+    expect(b.favoriteShows, isEmpty);
     b.endSession();
     expect(b.restoreActiveSession(), isTrue);
     expect(b.currentUser!.uid, 'local');
+    expect(b.currentUser!.favoriteShowIds, isEmpty);
     expect(await b.removeLocal('local'), isTrue);
     expect(b.restoreActiveSession(), isFalse);
   });

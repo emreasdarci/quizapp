@@ -14,6 +14,7 @@ import '../../core/widgets/swipe_nav_scaffold.dart';
 import '../../core/widgets/tactile_button.dart';
 import '../events/events_hub_screen.dart';
 import '../leaderboard/leaderboard_and_rank_screen.dart';
+import '../profile/favorite_shows_picker.dart';
 import '../profile/profile_screen.dart';
 import '../quiz_room/quiz_room_screen.dart';
 import '../rooms/create_custom_room_screen.dart';
@@ -402,7 +403,7 @@ class _HomeScreenState extends State<HomeScreen> {
         if (favorites.isNotEmpty) ...[
           _sectionHeader(
             isEn ? 'Your picks' : 'Favorilerin',
-            '${favorites.length}',
+            '${favorites.length}/4',
             c,
           ),
           SliverToBoxAdapter(
@@ -451,6 +452,82 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                   );
                 },
+              ),
+            ),
+          ),
+        ] else ...[
+          _sectionHeader(isEn ? 'Your picks' : 'Favorilerin', '0/4', c),
+          SliverToBoxAdapter(
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(18),
+                onTap: () async {
+                  final picked = await FavoriteShowsPickerSheet.show(
+                    context,
+                    initialSelectedIds: const [],
+                  );
+                  if (picked != null && picked.length == 4 && mounted) {
+                    backend.updateFavoriteShows(picked);
+                    setState(() {});
+                  }
+                },
+                child: Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 14,
+                  ),
+                  decoration: BoxDecoration(
+                    color: c.surface,
+                    borderRadius: BorderRadius.circular(18),
+                    border: Border.all(color: c.border),
+                  ),
+                  child: Row(
+                    children: [
+                      Container(
+                        width: 42,
+                        height: 42,
+                        decoration: BoxDecoration(
+                          color: c.goldSoft,
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                        child: Icon(
+                          Icons.favorite_border_rounded,
+                          color: c.gold,
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              isEn
+                                  ? 'No favorite titles chosen yet'
+                                  : 'Henüz favori yapım seçmedin',
+                              style: TextStyle(
+                                fontWeight: FontWeight.w800,
+                                fontSize: 14,
+                                color: c.textPrimary,
+                              ),
+                            ),
+                            const SizedBox(height: 2),
+                            Text(
+                              isEn
+                                  ? 'Tap here to choose 4 favorite shows or movies'
+                                  : '4 favori dizi veya filmini kendin seçmek için dokun',
+                              style: TextStyle(
+                                fontSize: 12,
+                                color: c.textSecondary,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      Icon(Icons.add_rounded, color: c.brand),
+                    ],
+                  ),
+                ),
               ),
             ),
           ),

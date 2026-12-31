@@ -135,22 +135,12 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
     if (!_canSubmit) return;
     AppHaptics.correct();
     final backend = DemoBackend.instance;
-    final matchingShows = backend.shows
-        .where(
-          (s) => s.allCategoryKeys.any((k) => _selectedCategories.contains(k)),
-        )
-        .take(4)
-        .map((s) => s.id)
-        .toList();
-
     backend.signIn(
       username: _usernameCtrl.text.trim(),
       email: widget.initialEmail,
       action: 'signup_${widget.provider}',
       avatarAsset: _selectedAvatar,
-      favoriteShowIds: matchingShows.length == 4
-          ? matchingShows
-          : DemoUser.defaultFavoriteShowIds,
+      favoriteShowIds: const [],
     );
     widget.onCompleted();
   }

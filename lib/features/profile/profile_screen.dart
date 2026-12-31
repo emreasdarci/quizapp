@@ -43,8 +43,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
   Future<void> _editFavoriteShows() async {
     final backend = DemoBackend.instance;
-    final currentIds =
-        backend.currentUser?.favoriteShowIds ?? DemoUser.defaultFavoriteShowIds;
+    final currentIds = backend.currentUser?.favoriteShowIds ?? const <String>[];
     final picked = await FavoriteShowsPickerSheet.show(
       context,
       initialSelectedIds: currentIds,

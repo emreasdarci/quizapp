@@ -23,12 +23,7 @@ class DemoAvatar {
 }
 
 class DemoUser {
-  static const List<String> defaultFavoriteShowIds = [
-    'show_001',
-    'tr_002',
-    'movie_003',
-    'tr_005',
-  ];
+  static const List<String> defaultFavoriteShowIds = [];
 
   DemoUser({
     required this.uid,
@@ -415,15 +410,9 @@ class DemoBackend {
       return result;
     }
 
-    final userIds =
-        currentUser?.favoriteShowIds ?? DemoUser.defaultFavoriteShowIds;
-    final resolved = resolveIds(userIds);
-    if (resolved.isNotEmpty) return resolved;
-
-    final fallback = resolveIds(DemoUser.defaultFavoriteShowIds);
-    if (fallback.isNotEmpty) return fallback;
-
-    return shows.take(4).toList();
+    final userIds = currentUser?.favoriteShowIds ?? const <String>[];
+    if (userIds.isEmpty) return const [];
+    return resolveIds(userIds);
   }
 
   static String eventKey(String uid) => 'local.events.$uid';
