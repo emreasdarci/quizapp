@@ -31,10 +31,10 @@ class _MatchChatDrawerState extends State<MatchChatDrawer> {
      child:Column(children:[
        const SizedBox(height:9),
        Container(height:4,width:38,decoration:BoxDecoration(color:Theme.of(context).dividerColor,borderRadius:BorderRadius.circular(6))),
-       ListTile(leading:const CircleAvatar(child:Icon(Icons.sports_esports_rounded)),title:Text(en?'Match chat':'Ma? sohbeti',style:const TextStyle(fontWeight:FontWeight.w800)),
+       ListTile(leading:const CircleAvatar(child:Icon(Icons.sports_esports_rounded)),title:Text(en?'Match chat':'Maç sohbeti',style:const TextStyle(fontWeight:FontWeight.w800)),
          subtitle:Text(en?'Local chat':'Yerel sohbet'),trailing:const CloseButton()),
        Expanded(child:ChatThread(en:en,group:true,inputKey:'match_chat',messages:widget.messages,mutedUntil:widget.chatMutedUntil,
-         notice:Padding(padding:const EdgeInsets.all(6),child:Text(en?'Only on this device until the match ends.':'Ma? bitene kadar yaln?zca bu cihazda.',style:Theme.of(context).textTheme.bodySmall)),
+         notice:Padding(padding:const EdgeInsets.all(6),child:Text(en?'Only on this device until the match ends.':'Maç bitene kadar yalnızca bu cihazda.',style:Theme.of(context).textTheme.bodySmall)),
          onSend:(text)async=>widget.onSend(text))),
      ]))));
  }

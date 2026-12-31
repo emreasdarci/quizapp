@@ -39,7 +39,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
     ]))
   ])),body:SafeArea(child:ChatThread(en:en,messages:messages,emptyTitle:widget.peerName,
     avatar:CircleAvatar(radius:38,backgroundImage:AssetImage(widget.peerAvatarAsset)),disabled:widget.isBlocked,mutedUntil:widget.chatMutedUntil,
-    notice:Padding(padding:const EdgeInsets.all(12),child:Text(widget.isBlocked?(en?'Blocked':'Engellendi'):(en?'Only on this device. Messages disappear when you leave.':'Yaln?zca bu cihazda. Ekrandan ??k?nca mesajlar silinir.'),textAlign:TextAlign.center,style:Theme.of(context).textTheme.bodySmall)),
+    notice:Padding(padding:const EdgeInsets.all(12),child:Text(widget.isBlocked?(en?'Blocked':'Engellendi'):(en?'Only on this device. Messages disappear when you leave.':'Yalnızca bu cihazda. Ekrandan çıkınca mesajlar silinir.'),textAlign:TextAlign.center,style:Theme.of(context).textTheme.bodySmall)),
     onSend:(text)async{final now=DateTime.now();setState(()=>messages.add(SocialChatMessage(id:now.microsecondsSinceEpoch.toString(),senderName:'',text:text,isMine:true,at:now)));})));
  }
 }

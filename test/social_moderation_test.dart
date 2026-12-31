@@ -68,6 +68,10 @@ void main() {
       ),
     );
     expect(find.text('Yerel sohbet'), findsOneWidget);
+    expect(
+      find.text('Yalnızca bu cihazda. Ekrandan çıkınca mesajlar silinir.'),
+      findsOneWidget,
+    );
     expect(find.textContaining('AES'), findsNothing);
 
     await tester.pumpWidget(
@@ -78,7 +82,9 @@ void main() {
         ),
       ),
     );
+    expect(find.text('Maç sohbeti'), findsOneWidget);
     expect(find.text('Yerel sohbet'), findsOneWidget);
+    expect(find.text('Maç bitene kadar yalnızca bu cihazda.'), findsOneWidget);
     expect(find.textContaining('AES'), findsNothing);
   });
 
