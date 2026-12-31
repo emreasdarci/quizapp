@@ -321,11 +321,31 @@ class _HomeScreenState extends State<HomeScreen> {
                     value: '${user.coins}',
                     tooltip: _t('profile.coins'),
                   ),
-                  if (networkPreview || (liveEnabled && signedInOnline))
-                    IconButton(
-                      tooltip: isEn ? 'Messages' : 'Mesajlar',
-                      onPressed: () => openInbox(context, user, isEn),
-                      icon: const Icon(Icons.chat_outlined),
+                  if (networkPreview || liveEnabled)
+                    Padding(
+                      padding: const EdgeInsets.only(left: 6),
+                      child: Tooltip(
+                        message: isEn ? 'Messages' : 'Mesajlar',
+                        child: InkWell(
+                          onTap: () => openInbox(context, user, isEn),
+                          borderRadius: BorderRadius.circular(14),
+                          child: Container(
+                            padding: const EdgeInsets.all(8),
+                            decoration: BoxDecoration(
+                              color: c.brandSoft,
+                              borderRadius: BorderRadius.circular(14),
+                              border: Border.all(
+                                color: c.brand.withValues(alpha: 0.28),
+                              ),
+                            ),
+                            child: Icon(
+                              Icons.forum_rounded,
+                              size: 20,
+                              color: c.brand,
+                            ),
+                          ),
+                        ),
+                      ),
                     ),
                   IconButton(
                     key: const ValueKey('theme_toggle_button'),

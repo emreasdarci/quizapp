@@ -1,10 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:dizi_film_quiz/core/l10n/app_translations.dart';
 import 'package:dizi_film_quiz/core/services/demo_backend.dart';
 import 'package:dizi_film_quiz/core/services/handles.dart';
+import 'package:dizi_film_quiz/core/services/play_mode.dart';
+import 'package:dizi_film_quiz/features/home/home_screen.dart';
 import 'package:dizi_film_quiz/features/profile/social_links.dart';
+import 'package:dizi_film_quiz/features/quiz_room/quiz_room_screen.dart';
+import 'package:dizi_film_quiz/features/rooms/create_custom_room_screen.dart';
 import 'package:dizi_film_quiz/features/social/live_room.dart';
+import 'package:dizi_film_quiz/features/social/match_chat_drawer.dart';
 import 'package:dizi_film_quiz/features/events/events_hub_screen.dart';
 import 'package:dizi_film_quiz/core/theme/app_theme.dart';
 
@@ -13,6 +19,11 @@ void main() {
   final b = DemoBackend.instance;
   void login(String user) =>
       b.signIn(username: user, email: '$user@test.test', action: 'test');
+  setUpAll(() async {
+    SharedPreferences.setMockInitialValues({});
+    await AppTranslations.instance.loadAll();
+    await b.loadPack();
+  });
   setUp(() {
     SharedPreferences.setMockInitialValues({});
     login('Alice');
@@ -140,4 +151,75 @@ void main() {
     expect(tester.takeException(), isNull);
     await tester.pumpWidget(const SizedBox());
   });
+  test('Serverless Supabase live mode and broadcast unwrapping', () {
+    expect(accountsEnabled, isTrue);
+    expect(liveEnabled, isTrue);
+    expect(
+      unwrapRealtimePayload({
+        'event': 'room_state',
+        'payload': {'phase': 'lobby', 'epoch': 1},
+      }),
+      {'phase': 'lobby', 'epoch': 1},
+    );
+    expect(unwrapRealtimePayload({'phase': 'reveal'}), {'phase': 'reveal'});
+    expect(unwrapRealtimePayload('invalid'), isNull);
+  });
+  testWidgets(
+    'Live controls, inbox, join code and match chat are discoverable without QUIZ_SERVER',
+    (tester) async {
+      login('Alice');
+
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.light,
+          home: HomeScreen(onLoggedOut: () {}, onLanguageChanged: (_) {}),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.byTooltip('Mesajlar'), findsOneWidget);
+      expect(find.text('Kodla katıl'), findsOneWidget);
+
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.light,
+          home: const CreateCustomRoomScreen(),
+        ),
+      );
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(find.byKey(const Key('live_create')), findsOneWidget);
+
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.light,
+          home: const QuizRoomScreen(
+            roomId: 'ROOM-show_101',
+            questionCount: 1,
+          ),
+        ),
+      );
+      await tester.pump(const Duration(milliseconds: 550));
+      await tester.tap(find.byTooltip('Sohbet'));
+      await tester.pump(const Duration(milliseconds: 450));
+      expect(find.byType(MatchChatDrawer), findsOneWidget);
+      await tester.pumpWidget(const SizedBox.shrink());
+      await tester.pump();
+    },
+  );
+  testWidgets(
+    'LiveRoom serverless mode requires online login instead of WSS URL',
+    (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          home: LiveRoom(const {'op': 'join', 'code': 'ABC234'}, '', const {}),
+        ),
+      );
+      await tester.tap(find.byType(CheckboxListTile));
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.byType(FilledButton));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byType(FilledButton));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('yeniden giriş yap'), findsOneWidget);
+    },
+  );
 }

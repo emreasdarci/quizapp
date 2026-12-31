@@ -4,8 +4,10 @@ import '../../core/services/play_mode.dart';
 import '../../core/widgets/projection.dart';
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math' show Random;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:supabase/supabase.dart';
 import '../../core/services/secure_chat.dart';
 import '../../core/services/message_moderation_service.dart';
 import 'chat_thread.dart';
@@ -121,6 +123,11 @@ class _LiveRoomState extends State<LiveRoom> {
   }
 
   dynamic socket;
+  RealtimeChannel? _channel;
+  Timer? _advanceTimer;
+  Timer? _cloudSyncTimer;
+  bool _cloud = false;
+  int _cloudGen = 0;
   Packet? state;
   Timer? ticker;
   Timer? timeout;
@@ -131,6 +138,29 @@ class _LiveRoomState extends State<LiveRoom> {
   DateTime? deadline;
   bool get en => DemoBackend.instance.language == 'en';
   String tr(String a, String b) => en ? b : a;
+  void _teardownCloud() {
+    _cloudGen++;
+    _advanceTimer?.cancel();
+    _advanceTimer = null;
+    _cloudSyncTimer?.cancel();
+    _cloudSyncTimer = null;
+    final ch = _channel;
+    _channel = null;
+    if (ch != null) {
+      unawaited(accounts.removeChannel(ch));
+    }
+    final leavingCode = code;
+    final wasCloud = _cloud;
+    _cloud = false;
+    if (wasCloud && leavingCode.isNotEmpty && signedInOnline) {
+      unawaited(
+        accounts
+            .rpc('quiz_room_leave', params: {'p_code': leavingCode})
+            .then((_) {}, onError: (_) {}),
+      );
+    }
+  }
+
   @override
   void dispose() {
     withdrawing?.cancel();
@@ -138,6 +168,7 @@ class _LiveRoomState extends State<LiveRoom> {
     ticker?.cancel();
     timeout?.cancel();
     socket?.close();
+    _teardownCloud();
     address.dispose();
     nickname.dispose();
     forget();
@@ -152,6 +183,7 @@ class _LiveRoomState extends State<LiveRoom> {
     ticker?.cancel();
     ticker = null;
     old?.close();
+    _teardownCloud();
     forget();
     setState(() {
       withdrawing?.cancel();
@@ -170,11 +202,348 @@ class _LiveRoomState extends State<LiveRoom> {
     });
   }
 
-  void send(Packet msg) => socket?.add(jsonEncode(msg));
+  void send(Packet msg) {
+    if (_cloud) {
+      unawaited(_sendCloud(msg, _cloudGen));
+      return;
+    }
+    socket?.add(jsonEncode(msg));
+  }
+
+  Future<void> _pullCloudState(int gen) async {
+    if (!_cloud || code.isEmpty || gen != _cloudGen) return;
+    try {
+      final res = await accounts.rpc('quiz_room_sync', params: {'p_code': code});
+      if (!mounted || gen != _cloudGen) return;
+      if (res is Map) receive(Map<String, dynamic>.from(res));
+    } catch (_) {}
+  }
+
+  Future<void> _sendCloud(Packet msg, int gen) async {
+    try {
+      final op = msg['op'];
+      dynamic res;
+      switch (op) {
+        case 'ready':
+          res = await accounts.rpc('quiz_room_ready', params: {'p_code': code});
+        case 'answer':
+          res = await accounts.rpc(
+            'quiz_room_answer',
+            params: {
+              'p_code': code,
+              'p_round': msg['round'],
+              'p_choice': msg['choice'],
+            },
+          );
+        case 'verified':
+          res = await accounts.rpc(
+            'quiz_room_verify',
+            params: {'p_code': code, 'p_epoch': msg['epoch']},
+          );
+        case 'mute':
+          await accounts.rpc(
+            'quiz_room_mute',
+            params: {
+              'p_code': code,
+              'p_target_id': msg['id'],
+              'p_mute': msg['value'] == true,
+            },
+          );
+          return;
+        case 'unshare':
+          res = await accounts.rpc(
+            'quiz_room_unshare',
+            params: {'p_code': code},
+          );
+        case 'sealed':
+          res = await accounts.rpc(
+            'quiz_room_chat',
+            params: {
+              'p_code': code,
+              'p_epoch': msg['epoch'],
+              'p_seq': msg['seq'],
+              'p_boxes': msg['boxes'],
+              'p_to': msg['to'],
+            },
+          );
+      }
+      if (!mounted || gen != _cloudGen) return;
+      if (res is Map) receive(Map<String, dynamic>.from(res));
+    } catch (_) {
+      if (!mounted || gen != _cloudGen) return;
+      if (msg['op'] == 'sealed' && pendingSend?.isCompleted == false) {
+        pendingSend!.completeError(
+          FormatException(
+            tr(
+              'Teslim edilemedi. Katılımcıları kontrol et ve iki saniye bekle.',
+              'Not delivered. Check participants and wait two seconds.',
+            ),
+          ),
+        );
+      }
+    }
+  }
+
+  List<Map<String, dynamic>> _buildCloudQuestions(Packet req) {
+    final custom = req['custom'];
+    if (custom is List && custom.isNotEmpty) {
+      final out = <Map<String, dynamic>>[];
+      for (final raw in custom.take(15)) {
+        final row = Map<String, dynamic>.from(raw as Map);
+        final text = (row['text'] as String).trim();
+        final opts = (row['opts'] as List)
+            .cast<String>()
+            .map((v) => v.trim())
+            .toList();
+        final key = (row['key'] as num).toInt();
+        if (!MessageModerationService.instance.evaluate(text).allowed ||
+            opts.any(
+              (v) => !MessageModerationService.instance.evaluate(v).allowed,
+            ) ||
+            text.isEmpty ||
+            text.length > 600 ||
+            opts.length != 4 ||
+            opts.any((o) => o.isEmpty || o.length > 240) ||
+            opts.map((v) => v.toLowerCase()).toSet().length != 4 ||
+            key < 0 ||
+            key > 3) {
+          throw const FormatException();
+        }
+        out.add({
+          'text': {'tr': text, 'en': text},
+          'opts': [
+            for (final opt in opts) {'tr': opt, 'en': opt},
+          ],
+          'key': key,
+        });
+      }
+      return out;
+    }
+
+    final poolKey = (req['pool'] as String?)?.trim() ?? '';
+    final count = (req['count'] as num?)?.toInt() ?? 10;
+    if (poolKey.isEmpty || ![5, 10, 15].contains(count)) {
+      throw const FormatException();
+    }
+    final backend = DemoBackend.instance;
+    final titles = <String, ({String tr, String en})>{
+      for (final s in backend.shows) s.id: (tr: s.titleTr, en: s.titleEn),
+    };
+    final pool = <Map<String, dynamic>>[];
+    for (final q in backend.questions) {
+      if (!const ['text', 'classic', 'quote'].contains(q.questionType)) {
+        continue;
+      }
+      if (q.showId != poolKey && !q.allCategoryKeys.contains(poolKey)) {
+        continue;
+      }
+      final key = backend.getRevealCorrectIndex(q.id);
+      final title = titles[q.showId];
+      final prefixTr =
+          poolKey == q.showId || title == null || q.textTr.contains(title.tr);
+      final prefixEn =
+          poolKey == q.showId || title == null || q.textEn.contains(title.en);
+      pool.add({
+        'text': {
+          'tr': prefixTr ? q.textTr : '${title.tr}\n${q.textTr}',
+          'en': prefixEn ? q.textEn : '${title.en}\n${q.textEn}',
+        },
+        'opts': [
+          for (var i = 0; i < 4; i++)
+            {'tr': q.optionsTr[i], 'en': q.optionsEn[i]},
+        ],
+        'key': key,
+      });
+    }
+    if (pool.isEmpty) throw const FormatException();
+    pool.shuffle(Random.secure());
+    return pool.take(count).toList();
+  }
+
+  Future<void> _connectCloud() async {
+    _cloudGen++;
+    final gen = _cloudGen;
+    setState(() {
+      busy = true;
+      error = null;
+    });
+    final lost = tr('Oda bağlantısı kesildi.', 'Connection closed.');
+    try {
+      final token = accounts.auth.currentSession?.accessToken;
+      if (token == null) {
+        setState(() {
+          busy = false;
+          error = tr('Lütfen yeniden giriş yap.', 'Please sign in again.');
+        });
+        return;
+      }
+      final nick = nickname.text.trim();
+      if (!MessageModerationService.instance.evaluate(nick).allowed ||
+          nick.length > 40) {
+        setState(() {
+          busy = false;
+          error = tr(
+            'Takma adını kontrol et.',
+            'Please check your nickname.',
+          );
+        });
+        return;
+      }
+      final fresh = await ChatIdentity.create();
+      if (!mounted || gen != _cloudGen) {
+        fresh.dispose();
+        return;
+      }
+      identity = fresh;
+      await accounts.realtime.setAuth(token);
+
+      final isCreate = widget.request['op'] == 'create';
+      final dynamic rawRes;
+      if (isCreate) {
+        final title = (widget.request['title'] as String? ?? '').trim();
+        if (title.isEmpty ||
+            title.length > 150 ||
+            !MessageModerationService.instance.evaluate(title).allowed) {
+          throw const FormatException();
+        }
+        final questions = _buildCloudQuestions(widget.request);
+        rawRes = await accounts.rpc(
+          'quiz_room_create',
+          params: {
+            'p_title': title,
+            'p_party': widget.request['party'] == true,
+            'p_questions': questions,
+            'p_name': nick,
+            'p_key': identity!.publicKey,
+            'p_links': shared,
+            'p_link_consent': shared.isNotEmpty ? roomConsentVersion : null,
+          },
+        );
+      } else {
+        rawRes = await accounts.rpc(
+          'quiz_room_join',
+          params: {
+            'p_code': (widget.request['code'] as String? ?? '').trim().toUpperCase(),
+            'p_name': nick,
+            'p_key': identity!.publicKey,
+            'p_links': shared,
+            'p_link_consent': shared.isNotEmpty ? roomConsentVersion : null,
+          },
+        );
+      }
+      if (!mounted || gen != _cloudGen) return;
+      final joined = Map<String, dynamic>.from(rawRes as Map);
+      me = joined['id'] as String;
+      code = joined['code'] as String;
+      _cloud = true;
+
+      final channel = accounts.channel(
+        'room:$code',
+        opts: const RealtimeChannelConfig(private: true),
+      );
+      _channel = channel;
+      final subscribed = Completer<void>();
+      channel
+          .onBroadcast(
+            event: 'room_state',
+            callback: (raw) {
+              if (!mounted || gen != _cloudGen || _channel != channel) return;
+              final payload = unwrapRealtimePayload(raw);
+              if (payload != null) receive(payload);
+            },
+          )
+          .onBroadcast(
+            event: 'room_chat',
+            callback: (raw) {
+              if (!mounted || gen != _cloudGen || _channel != channel) return;
+              final payload = unwrapRealtimePayload(raw);
+              if (payload != null && payload['target'] == me) {
+                receive(payload);
+              }
+            },
+          )
+          .subscribe((status, [err]) {
+            if (!mounted || gen != _cloudGen || _channel != channel) return;
+            if (status == RealtimeSubscribeStatus.subscribed) {
+              if (!subscribed.isCompleted) subscribed.complete();
+            } else if (status == RealtimeSubscribeStatus.channelError ||
+                status == RealtimeSubscribeStatus.timedOut ||
+                status == RealtimeSubscribeStatus.closed) {
+              if (!subscribed.isCompleted) {
+                subscribed.completeError(err ?? StateError('Realtime error'));
+              } else {
+                fail(lost);
+              }
+            }
+          });
+      await subscribed.future.timeout(const Duration(seconds: 15));
+      if (!mounted || gen != _cloudGen) return;
+
+      final initialState = Map<String, dynamic>.from(joined['state'] as Map);
+      receive(initialState);
+      unawaited(_pullCloudState(gen));
+      _cloudSyncTimer?.cancel();
+      _cloudSyncTimer = Timer.periodic(const Duration(seconds: 4), (_) {
+        if (!mounted || gen != _cloudGen || !_cloud || code.isEmpty) return;
+        final ph = state?['phase'];
+        if (ph == 'finished' || ph == 'aborted') return;
+        unawaited(_pullCloudState(gen));
+      });
+    } on FormatException {
+      fail(
+        tr(
+          'Oda bilgileri geçersiz. İçeriği kontrol et.',
+          'Invalid room content.',
+        ),
+      );
+    } on PostgrestException catch (e) {
+      final msg = e.message.toLowerCase();
+      fail(
+        msg.contains('room limit')
+            ? tr(
+                'Açık oda sınırına ulaşıldı. Bir süre sonra yeniden dene.',
+                'Active room limit reached. Try again later.',
+              )
+            : tr(
+                'Oda bulunamadı, dolu, başlamış veya erişime kapalı.',
+                'Room not found, full, started or unavailable.',
+              ),
+      );
+    } catch (_) {
+      fail(
+        tr(
+          'Canlı odaya bağlanılamadı. İnternetini kontrol et.',
+          'Could not join live room. Check your connection.',
+        ),
+      );
+    }
+  }
+
   Future<void> connect() async {
     if (busy || !accepted) return;
 
-    final uri = Uri.tryParse(address.text.trim());
+    final rawAddress = address.text.trim();
+    if (rawAddress.isEmpty && accountsEnabled) {
+      if (nickname.text.trim().isEmpty) {
+        setState(
+          () => error = tr(
+            'Odadaki takma adını kontrol et.',
+            'Check your room nickname.',
+          ),
+        );
+        return;
+      }
+      if (!signedInOnline) {
+        setState(
+          () => error = tr('Lütfen yeniden giriş yap.', 'Please sign in again.'),
+        );
+        return;
+      }
+      await _connectCloud();
+      return;
+    }
+
+    final uri = Uri.tryParse(rawAddress);
     if (uri == null ||
         uri.scheme != 'wss' ||
         uri.host.isEmpty ||
@@ -310,11 +679,27 @@ class _LiveRoomState extends State<LiveRoom> {
         if (msg['phase'] == 'reveal' && old?['phase'] != 'reveal') {
           Studio.instance.play(pick == msg['key'] ? Cue.correct : Cue.wrong);
         }
+        _advanceTimer?.cancel();
+        _advanceTimer = null;
         if (msg['phase'] == 'question') {
-          deadline = DateTime.now().add(Duration(milliseconds: msg['left']));
+          final left = (msg['left'] as num?)?.toInt() ?? 0;
+          deadline = DateTime.now().add(Duration(milliseconds: left));
           ticker ??= Timer.periodic(const Duration(milliseconds: 250), (_) {
             if (mounted && state?['phase'] == 'question') setState(() {});
           });
+          if (_cloud) {
+            final gen = _cloudGen;
+            _advanceTimer = Timer(
+              Duration(milliseconds: left + 250),
+              () => _pullCloudState(gen),
+            );
+          }
+        } else if (msg['phase'] == 'reveal' && _cloud) {
+          final gen = _cloudGen;
+          _advanceTimer = Timer(
+            const Duration(milliseconds: 3100),
+            () => _pullCloudState(gen),
+          );
         }
         setState(() => state = msg);
       case 'sealed':
@@ -377,10 +762,15 @@ class _LiveRoomState extends State<LiveRoom> {
         ),
       ),
       Text(
-        tr(
-          'Odadakiler adını, oyuncu kodunu ve puanını görür. Sunucu oyun verilerini ve şifreli sohbeti iletir. IP ve port kaydı sunucu çalışırken en fazla 7 gün tutulur. Bildirmek veya engellemek için oyuncuya dokun. Destek: $supportEmail',
-          'Players see your name, player ID and score. The server relays game data and encrypted chat. IP and port logs expire within seven days while running. Tap a player to report or block. Support: $supportEmail',
-        ),
+        address.text.trim().isEmpty
+            ? tr(
+                'Odadakiler adını, oyuncu kodunu, puanını ve paylaştığın soruları görür. Oda verisi ve şifreli sohbet Supabase üzerinden iletilir; oda en fazla 2 saat sürer. Bildirmek veya engellemek için oyuncuya dokun. Destek: $supportEmail',
+                'Players see your name, player ID, score and shared questions. Room data and encrypted chat are relayed via Supabase for up to two hours. Tap a player to report or block. Support: $supportEmail',
+              )
+            : tr(
+                'Odadakiler adını, oyuncu kodunu ve puanını görür. Sunucu oyun verilerini ve şifreli sohbeti iletir. IP ve port kaydı sunucu çalışırken en fazla 7 gün tutulur. Bildirmek veya engellemek için oyuncuya dokun. Destek: $supportEmail',
+                'Players see your name, player ID and score. The server relays game data and encrypted chat. IP and port logs expire within seven days while running. Tap a player to report or block. Support: $supportEmail',
+              ),
       ),
       PrivacyLink(en: en),
       CheckboxListTile(
@@ -494,6 +884,7 @@ class _LiveRoomState extends State<LiveRoom> {
       );
       if (!mounted) return;
       if (block) {
+        _teardownCloud();
         socket?.close();
         Navigator.pop(context);
       } else {
@@ -702,6 +1093,9 @@ class _LiveRoomState extends State<LiveRoom> {
     if (user == null) return;
     try {
       final dm = await DmClient.load(user.uid, user.username);
+      if (signedInOnline) {
+        await dm.registerDevice();
+      }
       final code = dm.address;
       dm.dispose();
       if (!mounted || crypto != current || recipient?['id'] != to || !viewing) {
@@ -968,12 +1362,47 @@ class _LiveRoomState extends State<LiveRoom> {
                 ],
               ),
               if (phase == 'lobby') ...[
-                Text(
-                  tr(
-                    'Kodu arkadaşına gönder. Herkes hazır olduğunda tur başlar.',
-                    'Share the code. The round starts when everyone is ready.',
+                if (code.isNotEmpty) ...[
+                  const SizedBox(height: 12),
+                  Card(
+                    child: ListTile(
+                      leading: const Icon(Icons.vpn_key_rounded),
+                      title: SelectableText(
+                        code,
+                        style: const TextStyle(
+                          fontWeight: FontWeight.w900,
+                          letterSpacing: 3,
+                          fontSize: 20,
+                        ),
+                      ),
+                      subtitle: Text(
+                        tr(
+                          'Kodu arkadaşına gönder (${players.length} oyuncu odada). Herkes hazır olduğunda tur başlar.',
+                          'Share this code (${players.length} in room). Starts when everyone is ready.',
+                        ),
+                      ),
+                      trailing: IconButton(
+                        tooltip: tr('Kopyala', 'Copy'),
+                        icon: const Icon(Icons.copy_rounded),
+                        onPressed: () {
+                          Clipboard.setData(ClipboardData(text: code));
+                          ScaffoldMessenger.of(context).showSnackBar(
+                            SnackBar(
+                              content: Text(tr('Kod kopyalandı', 'Code copied')),
+                            ),
+                          );
+                        },
+                      ),
+                    ),
                   ),
-                ),
+                  const SizedBox(height: 8),
+                ] else
+                  Text(
+                    tr(
+                      'Kodu arkadaşına gönder. Herkes hazır olduğunda tur başlar.',
+                      'Share the code. The round starts when everyone is ready.',
+                    ),
+                  ),
                 FilledButton(
                   onPressed: () => send({'op': 'ready'}),
                   child: Text(
@@ -1028,6 +1457,17 @@ class _LiveRoomState extends State<LiveRoom> {
                             ? Theme.of(context).colorScheme.primary
                             : Theme.of(context).colorScheme.onSurface,
                       ),
+                    ),
+                  ),
+                if (phase == 'question' && pick != null)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 10),
+                    child: Text(
+                      tr(
+                        'Cevabın kaydedildi, diğer oyuncu bekleniyor…',
+                        'Answer locked in, waiting for other players…',
+                      ),
+                      style: Theme.of(context).textTheme.bodySmall,
                     ),
                   ),
               ],

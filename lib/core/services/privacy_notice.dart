@@ -1,5 +1,5 @@
 // Bump when the notice or room disclosure changes. Never use this as an auth claim.
-const noticeVersion = '2026-12-27.1';
+const noticeVersion = '2026-12-31.1';
 const roomConsentVersion = 'social-room-v1';
 const websiteDomain = 'quizapp.blog';
 const websiteUrl = 'https://quizapp.blog';
@@ -30,7 +30,7 @@ List<(String, String)> privacySections(bool en) => en
         ),
         (
           'Live rooms',
-          'The game server checks your session and processes your answers. Participants see your nickname, player ID, score and shared questions. Room chat is relayed encrypted and is not written to disk by the relay. A room lasts up to two hours.',
+          'Supabase or the configured game server checks your session and processes your answers. Participants see your nickname, player ID, score and shared questions. Room chat is relayed encrypted and is not written to permanent room tables. A room lasts up to two hours.',
         ),
         (
           'Optional social profiles',
@@ -38,11 +38,11 @@ List<(String, String)> privacySections(bool en) => en
         ),
         (
           'Private messages',
-          'The server relays encrypted messages to recipients. Supabase stores device public keys, message addresses, encrypted content, timestamps and delivery and read receipts until either account is deleted. The decryption key stays on your device. Undo replaces the stored message with a withdrawal record.',
+          'Supabase or the configured messaging server relays encrypted messages to recipients. Supabase stores device public keys, message addresses, encrypted content, timestamps and delivery and read receipts until either account is deleted. The decryption key stays on your device. Undo replaces the stored message with a withdrawal record.',
         ),
         (
           'Safety and reports',
-          'To prevent abuse we process blocks, reports, account IDs and connection logs. A report sends selected evidence in plain text to $operatorName for review. Linked blocks and reports are removed on account deletion. The game server records IP, port, session and time. For sharing choices it records version, networks and time under the session ID without handles. Logs expire after seven days while running, or on restart.',
+          'To prevent abuse we process blocks, reports, account IDs and connection logs. A report sends selected evidence in plain text to $operatorName for review. Linked blocks and reports are removed on account deletion. For sharing choices it records version, networks and time without handles for up to seven days; when using a custom game server, connection logs expire after seven days while running, or on restart.',
         ),
         (
           'Legal grounds under Law 6698',
@@ -80,7 +80,7 @@ List<(String, String)> privacySections(bool en) => en
         ),
         (
           'Canlı oda',
-          'Oyun sunucusu oturumunu doğrular ve cevaplarını işler. Odadakiler takma adını, oyuncu kodunu, puanını ve paylaştığın soruları görür. Oda sohbeti şifreli iletilir ve oyun sunucusunda diske yazılmaz. Oda en fazla iki saat sürer.',
+          'Supabase veya yapılandırılmış oyun sunucusu oturumunu doğrular ve cevaplarını işler. Odadakiler takma adını, oyuncu kodunu, puanını ve paylaştığın soruları görür. Oda sohbeti şifreli iletilir ve kalıcı oda tablolarına yazılmaz. Oda en fazla iki saat sürer.',
         ),
         (
           'İsteğe bağlı sosyal hesap paylaşımı',
@@ -88,11 +88,11 @@ List<(String, String)> privacySections(bool en) => en
         ),
         (
           'Özel mesajlar',
-          'Sunucu şifreli mesajı alıcıya iletir. Supabase cihazın açık anahtarını, mesaj adreslerini, şifreli içeriği, zaman, teslim ve okundu bilgilerini taraflardan biri hesabını silene kadar tutar. Şifre çözme anahtarı cihazındadır. Geri aldığın mesajın yerine geri alma kaydı geçer.',
+          'Supabase veya yapılandırılmış mesajlaşma sunucusu şifreli mesajı alıcıya iletir. Supabase cihazın açık anahtarını, mesaj adreslerini, şifreli içeriği, zaman, teslim ve okundu bilgilerini taraflardan biri hesabını silene kadar tutar. Şifre çözme anahtarı cihazındadır. Geri aldığın mesajın yerine geri alma kaydı geçer.',
         ),
         (
           'Güvenlik ve şikâyetler',
-          'Kötüye kullanımı önlemek için engelleri, şikâyetleri, hesap kodlarını ve bağlantı kayıtlarını işleriz. Şikâyette seçilen kanıt inceleme için $operatorName’a açık metin olarak iletilir. İlişkili engel ve şikâyetler hesap silindiğinde kaldırılır. Oyun sunucusu IP, port, oturum ve zamanı kaydeder. Paylaşım ve geri alma işlemlerinde oturum koduyla sürüm, platform ve zaman kaydedilir. Kullanıcı adları bu günlüğe yazılmaz. Günlükler sunucu çalışırken yedi gün sonunda, kapalıysa yeniden açılışta temizlenir.',
+          'Kötüye kullanımı önlemek için engelleri, şikâyetleri, hesap kodlarını ve bağlantı kayıtlarını işleriz. Şikâyette seçilen kanıt inceleme için $operatorName’a açık metin olarak iletilir. İlişkili engel ve şikâyetler hesap silindiğinde kaldırılır. Paylaşım ve geri alma işlemlerinde kullanıcı adları yazılmadan sürüm, platform ve zaman bilgisi en fazla yedi gün tutulur; özel oyun sunucusu kullanıldığında sunucu IP, port, oturum ve zaman günlükleri çalışırken yedi gün sonunda temizlenir.',
         ),
         (
           '6698 sayılı Kanun kapsamındaki hukuki sebepler',

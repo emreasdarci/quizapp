@@ -80,7 +80,13 @@ class _InboxState extends State<Inbox> {
 
   void connect() {
     final uri = endpoint(server);
-    if (uri != null) client!.connect(uri);
+    if (uri != null) {
+      client!.connect(uri);
+    } else if (server.isEmpty &&
+        accountsEnabled &&
+        (!networkPreview || signedInOnline)) {
+      client!.connectCloud();
+    }
   }
 
   @override
@@ -251,19 +257,26 @@ class _InboxState extends State<Inbox> {
                       if (!dm.online)
                         Card(
                           child: ListTile(
-                            onTap: networkPreview ? () => entry(true) : connect,
+                            onTap: networkPreview && server.isNotEmpty
+                                ? () => entry(true)
+                                : connect,
                             leading: const Icon(Icons.cloud_outlined),
                             title: Text(
                               dm.connecting
                                   ? t('Bağlanıyor…', 'Connecting…')
-                                  : t('Sunucuya bağlan', 'Connect to server'),
+                                  : t('Sohbete bağlan', 'Connect to chat'),
                             ),
                             subtitle: Text(
                               server.isEmpty
-                                  ? t(
-                                      'Mesajlaşmak için sunucu adresi ekle.',
-                                      'Set a server to send messages.',
-                                    )
+                                  ? (networkPreview && !signedInOnline
+                                        ? t(
+                                            'Mesajlaşmak için sunucu adresi ekle veya giriş yap.',
+                                            'Set a server or sign in to send messages.',
+                                          )
+                                        : t(
+                                            'Yeniden bağlanmak için dokun.',
+                                            'Tap to reconnect.',
+                                          ))
                                   : server,
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
@@ -700,6 +713,15 @@ Future<void> openInbox(
 }) async {
   if (!networkPreview &&
       (!signedInOnline || accounts.auth.currentUser?.id != user.uid)) {
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(
+          en
+              ? 'Sign in with your online account from Welcome or Profile to send messages.'
+              : 'Mesajlaşmak için Başlangıç veya Profil ekranından çevrimiçi hesabınla giriş yap.',
+        ),
+      ),
+    );
     return;
   }
   final accepted = await showDialog<bool>(

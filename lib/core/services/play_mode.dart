@@ -24,7 +24,8 @@ const appleAuthEnabled = bool.fromEnvironment(
   'APPLE_AUTH_ENABLED',
   defaultValue: true,
 );
-const liveEnabled = (accountsEnabled && serverUrl != '') || networkPreview;
+const hasWssServer = serverUrl != '';
+const liveEnabled = accountsEnabled || networkPreview;
 
 const authCallback = 'com.dizifilmquiz.quizapp://auth/callback';
 const _authBrowserChannel = MethodChannel('blog.quizapp.app/auth_browser');
@@ -176,6 +177,13 @@ Future<User?> restoreOnlineSession() async {
     // Keep stored session on transient network/offline errors.
     return accounts.auth.currentUser;
   }
+}
+
+Map<String, dynamic>? unwrapRealtimePayload(dynamic raw) {
+  if (raw is! Map) return null;
+  final inner = raw['payload'];
+  if (inner is Map) return Map<String, dynamic>.from(inner);
+  return Map<String, dynamic>.from(raw);
 }
 
 bool validService(String url, String scheme) {

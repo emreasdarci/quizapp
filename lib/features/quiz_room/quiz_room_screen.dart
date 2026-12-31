@@ -1,4 +1,3 @@
-import '../../core/services/play_mode.dart';
 import '../social/match_chat_drawer.dart';
 import '../../core/widgets/projection.dart';
 import '../../core/services/studio.dart';
@@ -569,15 +568,14 @@ class _QuizRoomScreenState extends State<QuizRoomScreen> {
               ),
             ),
           ),
-          if (networkPreview)
-            IconButton(
-              tooltip: isEn ? 'Chat' : 'Sohbet',
-              onPressed: _openChatSheet,
-              icon: Icon(
-                Icons.chat_bubble_outline_rounded,
-                color: c.textPrimary,
-              ),
+          IconButton(
+            tooltip: isEn ? 'Chat' : 'Sohbet',
+            onPressed: _openChatSheet,
+            icon: Icon(
+              Icons.chat_bubble_outline_rounded,
+              color: c.textPrimary,
             ),
+          ),
         ],
       ),
       body: SwipeNavRegion(
