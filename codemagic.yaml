@@ -47,6 +47,7 @@ workflows:
             CERT_KEY_ARG="--certificate-key=@env:CERTIFICATE_PRIVATE_KEY"
           else
             app-store-connect certificates delete GZ938LA72F || true
+            app-store-connect certificates delete RZHN85GN58 || true
             openssl genrsa -out /tmp/ios_dist_key.pem 2048
             CERT_KEY_ARG="--certificate-key=@file:/tmp/ios_dist_key.pem"
           fi
@@ -87,5 +88,5 @@ workflows:
     publishing:
       app_store_connect:
         auth: integration
-        submit_to_testflight: true
+        submit_to_testflight: false
         submit_to_app_store: false
