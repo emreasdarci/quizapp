@@ -7,6 +7,7 @@ import '../../core/services/studio.dart';
 import 'package:flutter/material.dart';
 import '../../core/l10n/app_translations.dart';
 import '../../core/services/demo_backend.dart';
+import '../../core/widgets/cover_image.dart';
 import '../../core/theme/app_tokens.dart';
 import '../../core/theme/theme_controller.dart';
 import '../../core/utils/haptics.dart';
@@ -447,7 +448,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           children: [
                             ClipRRect(
                               borderRadius: BorderRadius.circular(18),
-                              child: Image.asset(
+                              child: CoverImage(
                                 show.coverAsset,
                                 width: 144,
                                 height: 117,

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../core/services/demo_backend.dart';
 import '../../core/theme/app_tokens.dart';
+import '../../core/widgets/cover_image.dart';
 import '../../core/widgets/motion.dart';
 import '../../core/widgets/projection.dart';
 
@@ -50,7 +51,7 @@ class FeaturedRound extends StatelessWidget {
             duration: beat(context, 440),
             child: SizedBox.expand(
               key: ValueKey(show.id),
-              child: Image.asset(
+              child: CoverImage(
                 show.coverAsset,
                 fit: BoxFit.cover,
                 cacheWidth: 1200,

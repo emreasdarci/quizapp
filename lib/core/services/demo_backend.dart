@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'ota_content_service.dart';
 import 'play_mode.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'message_moderation_service.dart';
@@ -712,14 +713,85 @@ class DemoBackend {
     return ev;
   }
 
+  Set<String> bundledAssets = <String>{};
+  int packVersion = 1;
+
   Future<void> loadPack() async {
-    final assets = (await AssetManifest.loadFromAssetBundle(
+    bundledAssets = (await AssetManifest.loadFromAssetBundle(
       rootBundle,
     )).listAssets().toSet();
-    final raw = await rootBundle.loadString('assets/data/quiz_pack.json');
-    final data = jsonDecode(raw) as Map<String, dynamic>;
+    final bundledRaw = await rootBundle.loadString('assets/data/quiz_pack.json');
+    final bundledData = jsonDecode(bundledRaw) as Map<String, dynamic>;
+    final bundledVer = (bundledData['packVersion'] as num?)?.toInt() ?? 1;
 
-    categories = (data['categories'] as List<dynamic>).map((c) {
+    final cached = await OtaContentService.instance.loadNewerCachedPack(
+      bundledVersion: bundledVer,
+    );
+    if (cached != null) {
+      final applied = await applyPackJsonString(
+        cached.rawJson,
+        packVersion: cached.version,
+      );
+      if (!applied) {
+        _applyDecodedPack(bundledData, packVersion: bundledVer);
+        OtaContentService.instance.activeVersion = bundledVer;
+      }
+    } else {
+      _applyDecodedPack(bundledData, packVersion: bundledVer);
+      OtaContentService.instance.activeVersion = bundledVer;
+    }
+
+    final avRaw = await rootBundle.loadString('assets/data/avatars.json');
+    final avList = jsonDecode(avRaw) as List<dynamic>;
+    avatars = avList.map((a) {
+      final m = a as Map<String, dynamic>;
+      return DemoAvatar(
+        id: m['id'] as String,
+        name: m['name'] as String,
+        show: m['show'] as String,
+        group: m['group'] as String,
+        assetPath: m['assetPath'] as String,
+      );
+    }).toList();
+
+    events.clear();
+    _owned.clear();
+    if (networkPreview) _seedDefaultEvents();
+  }
+
+  Future<bool> applyPackJsonString(String raw, {int? packVersion}) async {
+    try {
+      final decoded = jsonDecode(raw);
+      if (decoded is! Map<String, dynamic>) return false;
+      final cats = decoded['categories'];
+      final sh = decoded['shows'];
+      final qs = decoded['questions'];
+      final secs = decoded['question_secrets'];
+      if (cats is! List ||
+          sh is! List ||
+          qs is! List ||
+          secs is! List ||
+          cats.isEmpty ||
+          sh.isEmpty ||
+          qs.isEmpty ||
+          secs.isEmpty) {
+        return false;
+      }
+      final ver =
+          packVersion ?? (decoded['packVersion'] as num?)?.toInt() ?? this.packVersion;
+      _applyDecodedPack(decoded, packVersion: ver);
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  void _applyDecodedPack(
+    Map<String, dynamic> data, {
+    required int packVersion,
+  }) {
+    final assets = bundledAssets;
+    final nextCategories = (data['categories'] as List<dynamic>).map((c) {
       final m = c as Map<String, dynamic>;
       final name = m['name'] as Map<String, dynamic>;
       return DemoCategory(
@@ -734,7 +806,7 @@ class DemoBackend {
       );
     }).toList();
 
-    shows = (data['shows'] as List<dynamic>).map((s) {
+    final nextShows = (data['shows'] as List<dynamic>).map((s) {
       final m = s as Map<String, dynamic>;
       final title = m['title'] as Map<String, dynamic>;
       final collections =
@@ -766,7 +838,7 @@ class DemoBackend {
       );
     }).toList();
 
-    questions = (data['questions'] as List<dynamic>).map((q) {
+    final nextQuestions = (data['questions'] as List<dynamic>).map((q) {
       final m = q as Map<String, dynamic>;
       final text = m['text'] as Map<String, dynamic>;
       final exp = (m['explanation'] as Map<String, dynamic>?) ?? const {};
@@ -825,6 +897,26 @@ class DemoBackend {
       );
     }).toList();
 
+    final preservedEventSecrets = <String, int>{};
+    for (final ev in events) {
+      for (final q in ev.customQuestions) {
+        final idx = _questionSecrets[q.id];
+        if (idx != null) preservedEventSecrets[q.id] = idx;
+      }
+    }
+
+    final nextSecrets = <String, int>{...preservedEventSecrets};
+    for (final sec in (data['question_secrets'] as List<dynamic>)) {
+      final m = sec as Map<String, dynamic>;
+      nextSecrets[m['questionId'] as String] = (m['correctIndex'] as num)
+          .toInt();
+    }
+
+    categories = nextCategories;
+    shows = nextShows;
+    questions = nextQuestions;
+    this.packVersion = packVersion;
+
     _questionsByShow.clear();
     _questionsByCategory.clear();
     for (final q in questions) {
@@ -834,29 +926,9 @@ class DemoBackend {
       }
     }
 
-    _questionSecrets.clear();
-    for (final sec in (data['question_secrets'] as List<dynamic>)) {
-      final m = sec as Map<String, dynamic>;
-      _questionSecrets[m['questionId'] as String] = (m['correctIndex'] as num)
-          .toInt();
-    }
-
-    final avRaw = await rootBundle.loadString('assets/data/avatars.json');
-    final avList = jsonDecode(avRaw) as List<dynamic>;
-    avatars = avList.map((a) {
-      final m = a as Map<String, dynamic>;
-      return DemoAvatar(
-        id: m['id'] as String,
-        name: m['name'] as String,
-        show: m['show'] as String,
-        group: m['group'] as String,
-        assetPath: m['assetPath'] as String,
-      );
-    }).toList();
-
-    events.clear();
-    _owned.clear();
-    if (networkPreview) _seedDefaultEvents();
+    _questionSecrets
+      ..clear()
+      ..addAll(nextSecrets);
   }
 
   int questionCountForShow(String showId) =>

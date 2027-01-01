@@ -78,6 +78,7 @@ node_modules/
 # Heavy marketing/store renders (not required for CI builds)
 /store/google-play/
 /store/instagram/
+/.quiz_batches/
 /store/instagram-en/
 /store/site-upload/
 /store/app-store/*/*.png

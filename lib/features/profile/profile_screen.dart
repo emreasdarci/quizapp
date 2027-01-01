@@ -1,7 +1,9 @@
 import 'dart:async';
 import '../social/dm_client.dart';
 import '../privacy/privacy.dart';
+import '../../core/services/ota_content_service.dart';
 import '../../core/services/play_mode.dart';
+import '../../core/widgets/cover_image.dart';
 import '../../core/widgets/screen_print.dart';
 import '../home/marquee.dart';
 import 'social_links.dart';
@@ -419,6 +421,50 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   ),
                 ),
               ),
+              if (accountsEnabled) ...[
+                const SizedBox(height: 12),
+                Card(
+                  child: ListTile(
+                    leading: const Icon(Icons.cloud_download_outlined),
+                    title: Text(
+                      isEn ? 'Question pack updates' : 'Soru paketi güncellemeleri',
+                    ),
+                    subtitle: Text(
+                      isEn
+                          ? 'v${backend.packVersion} · ${backend.shows.length} titles · ${backend.questions.length} questions'
+                          : 'v${backend.packVersion} · ${backend.shows.length} yapım · ${backend.questions.length} soru',
+                    ),
+                    trailing: const Icon(Icons.refresh_rounded),
+                    onTap: () async {
+                      final messenger = ScaffoldMessenger.of(context);
+                      final res = await OtaContentService.instance.syncNow(
+                        force: true,
+                      );
+                      if (!mounted) return;
+                      setState(() {});
+                      final msg = switch (res.status) {
+                        OtaSyncStatus.updated =>
+                          isEn
+                              ? 'Updated to v${res.version} (${res.questionCount} questions).'
+                              : 'Soru paketi v${res.version} olarak güncellendi (${res.questionCount} soru).',
+                        OtaSyncStatus.upToDate =>
+                          isEn
+                              ? 'Questions are already up to date (v${res.version}).'
+                              : 'Soru paketi zaten güncel (v${res.version}).',
+                        OtaSyncStatus.offlineOrFailed =>
+                          isEn
+                              ? 'Could not reach update server. Check your connection.'
+                              : 'Güncelleme kontrol edilemedi. İnternetini kontrol et.',
+                        OtaSyncStatus.disabled =>
+                          isEn
+                              ? 'Cloud updates unavailable.'
+                              : 'Bulut güncellemesi kullanılamıyor.',
+                      };
+                      messenger.showSnackBar(SnackBar(content: Text(msg)));
+                    },
+                  ),
+                ),
+              ],
               const SizedBox(height: 16),
               Card(
                 child: ListTile(
@@ -485,7 +531,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       child: Stack(
         fit: StackFit.expand,
         children: [
-          Image.asset(
+          CoverImage(
             show.coverAsset,
             fit: BoxFit.cover,
             errorBuilder: (_, _, _) => Container(

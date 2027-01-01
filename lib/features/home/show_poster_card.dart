@@ -1,3 +1,4 @@
+import '../../core/widgets/cover_image.dart';
 import '../../core/widgets/motion.dart';
 import 'package:flutter/material.dart';
 import '../../core/services/demo_backend.dart';
@@ -65,7 +66,7 @@ class ShowPosterCard extends StatelessWidget {
                 child: Stack(
                   fit: StackFit.expand,
                   children: [
-                    Image.asset(
+                    CoverImage(
                       show.coverAsset,
                       fit: BoxFit.cover,
                       cacheWidth: 540,

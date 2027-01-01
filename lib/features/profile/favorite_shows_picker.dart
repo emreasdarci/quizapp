@@ -1,3 +1,4 @@
+import '../../core/widgets/cover_image.dart';
 import '../../core/widgets/motion.dart';
 import '../../core/services/studio.dart';
 import 'package:flutter/material.dart';
@@ -497,7 +498,7 @@ class _FavoriteShowsPickerSheetState extends State<FavoriteShowsPickerSheet> {
       child: Stack(
         fit: StackFit.expand,
         children: [
-          Image.asset(
+          CoverImage(
             show.coverAsset,
             fit: BoxFit.cover,
             errorBuilder: (_, _, _) => Container(
@@ -617,7 +618,7 @@ class _FavoriteShowsPickerSheetState extends State<FavoriteShowsPickerSheet> {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              Image.asset(
+              CoverImage(
                 show.coverAsset,
                 fit: BoxFit.cover,
                 errorBuilder: (_, _, _) => Container(

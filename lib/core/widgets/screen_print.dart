@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'cover_image.dart';
 
 /// Illustrated backdrop with a dark text area for overlaid titles.
 class ScreenPrint extends StatelessWidget {
@@ -19,7 +20,7 @@ class ScreenPrint extends StatelessWidget {
     child: Stack(
       children: [
         Positioned.fill(
-          child: Image.asset(
+          child: CoverImage(
             asset,
             fit: BoxFit.cover,
             cacheWidth: 860,

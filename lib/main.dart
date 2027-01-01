@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart' show kIsWeb;
 import 'dart:async';
 import 'package:app_links/app_links.dart';
 import 'features/auth/account.dart';
+import 'core/services/ota_content_service.dart';
 import 'core/services/play_mode.dart';
 import 'core/services/rewarded_ad_service.dart';
 import 'core/widgets/projection.dart';
@@ -49,6 +50,7 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
       unawaited(RewardedAdService.instance.init());
       if (accountsEnabled && !kIsWeb) {
         unawaited(_restoreOnline());
+        unawaited(OtaContentService.instance.syncNow());
         _links = AppLinks().uriLinkStream.listen(
           _handleLink,
           onError: (Object _) {},
@@ -126,6 +128,7 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
       animation: Listenable.merge([
         ThemeModeController.instance,
         Studio.instance,
+        OtaContentService.instance.revision,
       ]),
       builder: (context, _) {
         return MaterialApp(

@@ -1,3 +1,4 @@
+import '../../core/widgets/cover_image.dart';
 import '../../core/widgets/motion.dart';
 import 'package:flutter/material.dart';
 import '../../core/services/demo_backend.dart';
@@ -33,7 +34,7 @@ class CategoryCard extends StatelessWidget {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              Image.asset(
+              CoverImage(
                 category.coverAsset,
                 fit: BoxFit.cover,
                 cacheWidth: 520,
