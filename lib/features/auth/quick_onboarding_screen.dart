@@ -5,10 +5,11 @@ import '../../core/services/demo_backend.dart';
 import '../../core/theme/app_tokens.dart';
 import '../../core/utils/haptics.dart';
 import '../../core/widgets/tactile_button.dart';
+import '../../core/services/message_moderation_service.dart';
 import '../profile/avatar_picker_sheet.dart';
+import '../profile/favorite_shows_picker.dart';
+import '../profile/social_links.dart';
 
-/// Shown ONLY when a new `users/{uid}` profile is created.
-/// Lets the user choose a validated unique username + 3 favorite categories.
 class QuickOnboardingScreen extends StatefulWidget {
   const QuickOnboardingScreen({
     super.key,
@@ -38,32 +39,23 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
     r'^[a-zA-Z0-9_ğüşöçıİĞÜŞÖÇ]{3,20}$',
   );
 
-  static const List<(String id, String emoji, String tr, String en)>
-  _categories = [
-    ('imdb_top_100_movies', '🏆', 'IMDb Top 100', 'IMDb Top 100'),
-    ('turkish_tv_series', '🔥', 'Sözlük & Gündem', 'Trending & Cult'),
-    ('comedy', '😂', 'Komedi', 'Comedy'),
-    ('nostalgic_cartoons', '🎨', 'Çizgi Film', 'Cartoons'),
-    ('sci_fi', '🚀', 'Bilim Kurgu', 'Sci-Fi'),
-    ('drama', '🎭', 'Dram', 'Drama'),
-    ('turkish_yesilcam_cinema', '🎬', 'Türk Sineması', 'Turkish Cinema'),
-    ('action', '⚡', 'Aksiyon', 'Action'),
-  ];
-
   late final TextEditingController _usernameCtrl;
-  final Set<String> _selectedCategories = {};
-  String _selectedAvatar = 'assets/images/avatars/av_002.jpg';
+  late final DemoUser? _account;
+  late String _selectedAvatar;
+  late List<String> _favorites;
+  Map<String, String>? _links;
+  bool _saving = false;
 
   @override
   void initState() {
     super.initState();
-    final prefix = widget.initialEmail
-        .split('@')
-        .first
-        .replaceAll(RegExp(r'[^a-zA-Z0-9_]'), '');
-    _usernameCtrl = TextEditingController(
-      text: prefix.length >= 3 ? prefix : 'Sinefil_TR',
-    );
+    _account = widget.provider == 'local'
+        ? null
+        : DemoBackend.instance.currentUser;
+    _usernameCtrl = TextEditingController(text: _account?.username ?? '');
+    _selectedAvatar =
+        _account?.avatarAsset ?? 'assets/images/avatars/av_002.jpg';
+    _favorites = List.of(_account?.favoriteShowIds ?? const <String>[]);
   }
 
   @override
@@ -84,36 +76,31 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
           ? '3-20 chars (letters, numbers, _)'
           : '3-20 karakter (harf, rakam, _)';
     }
-    if (_takenUsernames.contains(raw.toLowerCase())) {
+    if (_takenUsernames.contains(raw.toLowerCase()) ||
+        !MessageModerationService.instance.evaluate(raw).allowed) {
       return _isEn ? 'Choose a different nickname' : 'Başka bir takma ad seç';
     }
     return null;
   }
 
   bool get _canSubmit =>
-      _usernameError() == null && _selectedCategories.length == 3;
+      !_saving && _usernameError() == null && _favorites.isNotEmpty;
 
-  void _toggleCategory(String id) {
-    AppHaptics.tap();
-    setState(() {
-      if (_selectedCategories.contains(id)) {
-        _selectedCategories.remove(id);
-      } else if (_selectedCategories.length < 3) {
-        _selectedCategories.add(id);
-      } else {
-        ScaffoldMessenger.of(context)
-          ..hideCurrentSnackBar()
-          ..showSnackBar(
-            SnackBar(
-              content: Text(
-                _isEn
-                    ? 'You can pick up to 3 favorite categories.'
-                    : 'En fazla 3 favori kategori seçebilirsin.',
-              ),
-            ),
-          );
-      }
-    });
+  Future<void> _pickFavorites() async {
+    FocusScope.of(context).unfocus();
+    final selected = await FavoriteShowsPickerSheet.show(
+      context,
+      initialSelectedIds: _favorites,
+    );
+    if (mounted && selected != null) setState(() => _favorites = selected);
+  }
+
+  Future<void> _pickLinks() async {
+    FocusScope.of(context).unfocus();
+    final values = _links ?? await profileLinks(_account?.uid ?? 'local');
+    if (!mounted) return;
+    final edited = await editProfileLinks(context, values, _isEn);
+    if (mounted && edited != null) setState(() => _links = edited);
   }
 
   Future<void> _pickAvatar() async {
@@ -124,25 +111,54 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(22)),
       ),
-      builder: (_) => const AvatarPickerSheet(),
+      builder: (_) => AvatarPickerSheet(selectedAsset: _selectedAvatar),
     );
     if (picked != null && mounted) {
       setState(() => _selectedAvatar = picked.assetPath);
     }
   }
 
-  void _completeOnboarding() {
+  Future<void> _completeOnboarding() async {
     if (!_canSubmit) return;
-    AppHaptics.correct();
     final backend = DemoBackend.instance;
-    backend.signIn(
-      username: _usernameCtrl.text.trim(),
-      email: widget.initialEmail,
-      action: 'signup_${widget.provider}',
-      avatarAsset: _selectedAvatar,
-      favoriteShowIds: const [],
-    );
-    widget.onCompleted();
+    final name = _usernameCtrl.text.trim();
+    setState(() => _saving = true);
+    try {
+      if (_links != null &&
+          !await saveProfileLinks(_account?.uid ?? 'local', _links!)) {
+        throw StateError('Could not save links');
+      }
+      if (!mounted || backend.currentUser != _account) return;
+      if (_account == null) {
+        backend.signIn(
+          username: name,
+          email: widget.initialEmail,
+          action: 'signup_local',
+          avatarAsset: _selectedAvatar,
+          favoriteShowIds: _favorites,
+        );
+      } else {
+        backend.completeProfile(
+          username: name,
+          avatar: _selectedAvatar,
+          favorites: _favorites,
+        );
+      }
+      AppHaptics.correct();
+      widget.onCompleted();
+    } catch (_) {
+      if (!mounted) return;
+      setState(() => _saving = false);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            _isEn
+                ? 'Could not save your profile. Try again.'
+                : 'Profil kaydedilemedi. Tekrar dene.',
+          ),
+        ),
+      );
+    }
   }
 
   @override
@@ -155,7 +171,7 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
       backgroundColor: c.bg,
       appBar: AppBar(
         backgroundColor: c.bg,
-        title: StudioTitle(isEn ? 'Quick Setup' : 'Hızlı Kurulum'),
+        title: StudioTitle(isEn ? 'Create profile' : 'Profilini oluştur'),
       ),
       body: SafeArea(
         child: Center(
@@ -179,8 +195,8 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
                   const SizedBox(height: 6),
                   Text(
                     isEn
-                        ? 'Pick your username and 3 favorite categories to personalize your arena.'
-                        : 'Kullanıcı adını belirle ve favori 3 kategorini seç, hemen yarışmaya başla.',
+                        ? 'Choose a name, an avatar and up to four favorite titles.'
+                        : 'Kullanıcı adını yaz, avatarını ve en sevdiğin yapımları seç.',
                     style: TextStyle(
                       color: c.textSecondary,
                       fontSize: 13.5,
@@ -204,7 +220,7 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
                           children: [
                             Press(
                               child: GestureDetector(
-                                onTap: _pickAvatar,
+                                onTap: _saving ? null : _pickAvatar,
                                 child: Stack(
                                   children: [
                                     Flourish(
@@ -249,6 +265,8 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
                                   'onboarding_username_field',
                                 ),
                                 controller: _usernameCtrl,
+                                enabled: !_saving,
+                                autocorrect: false,
                                 onChanged: (_) => setState(() {}),
                                 style: TextStyle(
                                   color: c.textPrimary,
@@ -309,59 +327,59 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
 
                   const SizedBox(height: 18),
 
-                  // Favorite 3 Categories Picker
-                  Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          isEn ? 'Favorite 3 Categories' : 'Favori 3 Kategori',
-                          style: TextStyle(
-                            color: c.textPrimary,
-                            fontSize: 16,
-                            fontWeight: FontWeight.w800,
-                          ),
-                        ),
-                      ),
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 10,
-                          vertical: 4,
-                        ),
-                        decoration: BoxDecoration(
-                          color: _selectedCategories.length == 3
-                              ? c.correct.withValues(alpha: 0.16)
-                              : c.brandSoft,
-                          borderRadius: BorderRadius.circular(AppTokens.rPill),
-                        ),
-                        child: Text(
-                          '${_selectedCategories.length} / 3',
-                          style: TextStyle(
-                            color: _selectedCategories.length == 3
-                                ? c.correctDark
-                                : c.brand,
-                            fontSize: 12,
-                            fontWeight: FontWeight.w800,
-                          ),
-                        ),
-                      ),
-                    ],
+                  TextButton.icon(
+                    onPressed: _saving ? null : _pickAvatar,
+                    icon: const Icon(Icons.face_outlined),
+                    label: Text(isEn ? 'Choose avatar' : 'Avatar seç'),
                   ),
-                  const SizedBox(height: 12),
-                  Wrap(
-                    spacing: 10,
-                    runSpacing: 10,
-                    children: [
-                      for (final cat in _categories)
-                        _CategorySelectChip(
-                          key: ValueKey('onboarding_cat_${cat.$1}'),
-                          emoji: cat.$2,
-                          label: isEn ? cat.$4 : cat.$3,
-                          selected: _selectedCategories.contains(cat.$1),
-                          onTap: () => _toggleCategory(cat.$1),
+                  Card(
+                    child: Column(
+                      children: [
+                        ListTile(
+                          key: const ValueKey('onboarding_favorites'),
+                          leading: Icon(
+                            Icons.favorite_border_rounded,
+                            color: c.brand,
+                          ),
+                          title: Text(
+                            isEn ? 'Favorite titles' : 'Favori yapımlar',
+                          ),
+                          subtitle: Text(
+                            _favorites.isEmpty
+                                ? (isEn
+                                      ? 'Pick 1 to 4 films or series'
+                                      : '1–4 film veya dizi seç')
+                                : DemoBackend.instance.shows
+                                      .where((s) => _favorites.contains(s.id))
+                                      .map((s) => isEn ? s.titleEn : s.titleTr)
+                                      .join(' • '),
+                          ),
+                          trailing: Text('${_favorites.length}/4'),
+                          onTap: _saving ? null : _pickFavorites,
                         ),
-                    ],
+                        const Divider(height: 1),
+                        ListTile(
+                          key: const ValueKey('onboarding_social'),
+                          leading: Icon(
+                            Icons.alternate_email_rounded,
+                            color: c.brand,
+                          ),
+                          title: Text(
+                            isEn ? 'Social accounts' : 'Sosyal hesaplar',
+                          ),
+                          subtitle: Text(
+                            _links?.isNotEmpty == true
+                                ? _links!.keys.join(' • ')
+                                : (isEn
+                                      ? 'Optional · stored on this device'
+                                      : 'İsteğe bağlı · bu cihazda saklanır'),
+                          ),
+                          trailing: const Icon(Icons.chevron_right_rounded),
+                          onTap: _saving ? null : _pickLinks,
+                        ),
+                      ],
+                    ),
                   ),
-
                   const SizedBox(height: 28),
 
                   TactileButton(
@@ -374,7 +392,7 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
                     lipHeight: 3.0,
                     child: Center(
                       child: Text(
-                        isEn ? 'Start Competing →' : 'Yarışmaya Başla →',
+                        isEn ? 'Save and continue' : 'Kaydet ve devam et',
                         style: const TextStyle(
                           color: Colors.white,
                           fontSize: 15.5,
@@ -386,63 +404,6 @@ class _QuickOnboardingScreenState extends State<QuickOnboardingScreen> {
                 ],
               ),
             ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _CategorySelectChip extends StatelessWidget {
-  const _CategorySelectChip({
-    super.key,
-    required this.emoji,
-    required this.label,
-    required this.selected,
-    required this.onTap,
-  });
-
-  final String emoji;
-  final String label;
-  final bool selected;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final c = QuiZappColors.of(context);
-    return Material(
-      color: selected ? AppTokens.violet : c.surface,
-      borderRadius: BorderRadius.circular(AppTokens.rPill),
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(AppTokens.rPill),
-        child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(AppTokens.rPill),
-            border: Border.all(
-              color: selected ? c.brand : c.border,
-              width: 1.4,
-            ),
-          ),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text(emoji, style: const TextStyle(fontSize: 15)),
-              const SizedBox(width: 6),
-              Text(
-                label,
-                style: TextStyle(
-                  color: selected ? Colors.white : c.textPrimary,
-                  fontSize: 13,
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
-              if (selected) ...[
-                const SizedBox(width: 6),
-                const Icon(Icons.check_rounded, size: 15, color: Colors.white),
-              ],
-            ],
           ),
         ),
       ),

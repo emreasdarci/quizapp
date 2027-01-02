@@ -18,7 +18,7 @@ class LoginScreen extends StatelessWidget {
   final VoidCallback onSignedIn;
   final ValueChanged<String> onLanguageChanged;
 
-  void _play(BuildContext context, bool personalize) {
+  void _play(BuildContext context) {
     final b = DemoBackend.instance;
     if (b.localName != null) {
       if (b.resumeLocal()) {
@@ -34,7 +34,7 @@ class LoginScreen extends StatelessWidget {
           ),
         );
       }
-    } else if (personalize) {
+    } else {
       Navigator.of(context).push(
         MaterialPageRoute(
           builder: (page) => QuickOnboardingScreen(
@@ -47,14 +47,6 @@ class LoginScreen extends StatelessWidget {
           ),
         ),
       );
-    } else {
-      b.signIn(
-        username: b.language == 'en' ? 'Player' : 'Oyuncu',
-        email: '',
-        action: 'local',
-        avatarAsset: 'assets/images/avatars/av_001.jpg',
-      );
-      onSignedIn();
     }
   }
 
@@ -186,7 +178,7 @@ class LoginScreen extends StatelessWidget {
                           const SizedBox(height: 28),
                           FilledButton.icon(
                             key: const ValueKey('login_guest_button'),
-                            onPressed: () => _play(context, false),
+                            onPressed: () => _play(context),
                             style: FilledButton.styleFrom(
                               minimumSize: const Size(48, 56),
                             ),
@@ -220,17 +212,6 @@ class LoginScreen extends StatelessWidget {
                                 en
                                     ? 'Sign in or register'
                                     : 'Giriş yap veya kayıt ol',
-                              ),
-                            ),
-                          ],
-                          if (name == null && !accountsEnabled) ...[
-                            const SizedBox(height: 12),
-                            OutlinedButton.icon(
-                              key: const Key('local_profile'),
-                              onPressed: () => _play(context, true),
-                              icon: const Icon(Icons.face_outlined),
-                              label: Text(
-                                en ? 'Customize my player' : 'Oyuncumu oluştur',
                               ),
                             ),
                           ],

@@ -51,12 +51,14 @@ class ThemeModeController extends ChangeNotifier {
   static const _storageKey = 'quizapp_theme_mode';
 
   final ThemeStorage _storage;
+  Future<void> _pendingWrite = Future.value();
   ThemeMode _mode = ThemeMode.light;
 
   ThemeMode get mode => _mode;
   bool get isDark => _mode == ThemeMode.dark;
 
   Future<void> load() async {
+    await _pendingWrite;
     final saved = await _storage.read(_storageKey);
     if (saved == 'dark') {
       _mode = ThemeMode.dark;
@@ -69,15 +71,20 @@ class ThemeModeController extends ChangeNotifier {
   }
 
   Future<void> setMode(ThemeMode next) async {
-    if (_mode == next) return;
+    if (_mode == next) return _pendingWrite;
     _mode = next;
-    notifyListeners();
     final raw = switch (next) {
       ThemeMode.dark => 'dark',
       ThemeMode.system => 'system',
       ThemeMode.light => 'light',
     };
-    await _storage.write(_storageKey, raw);
+    // Keep rapid taps ordered even when platform writes take different times.
+    final write = _pendingWrite.then((_) => _storage.write(_storageKey, raw));
+    _pendingWrite = write.catchError((Object e) {
+      debugPrint('Theme persistence failed: $e');
+    });
+    notifyListeners();
+    await write;
   }
 
   Future<void> toggleLightDark() {

@@ -1,3 +1,4 @@
+import 'chat_safety.dart';
 import '../privacy/privacy.dart';
 import '../../core/services/privacy_notice.dart' show roomConsentVersion;
 import '../../core/services/play_mode.dart';
@@ -15,9 +16,14 @@ import 'dm_client.dart';
 import 'inbox.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../../core/services/demo_backend.dart';
+import '../../core/services/social_hub_service.dart';
 import '../../core/services/studio.dart';
 import '../../core/services/handles.dart';
+import '../../core/theme/app_tokens.dart';
+import '../../core/widgets/tactile_button.dart';
 import '../profile/social_links.dart';
+import '../quiz_room/quiz_room_screen.dart';
+import 'player_profile_sheet.dart';
 import 'live_web.dart' if (dart.library.io) 'live_socket.dart';
 
 typedef Packet = Map<String, dynamic>;
@@ -49,10 +55,19 @@ Future<void> openLive(BuildContext context, Packet request) async {
 }
 
 class LiveRoom extends StatefulWidget {
-  const LiveRoom(this.request, this.server, this.links, {super.key});
+  const LiveRoom(
+    this.request,
+    this.server,
+    this.links, {
+    super.key,
+    this.previewSeed,
+    this.submitModeration,
+  });
   final Packet request;
   final String server;
   final Map<String, String> links;
+  final Packet? previewSeed;
+  final Future<void> Function(String, {String? evidence})? submitModeration;
   @override
   State<LiveRoom> createState() => _LiveRoomState();
 }
@@ -92,11 +107,72 @@ class _LiveRoomState extends State<LiveRoom> {
     text: DemoBackend.instance.currentUser!.username,
   );
   final chat = <Packet>[];
+  final quickChat = <Packet>[];
+  final quickChatTick = ValueNotifier<int>(0);
+  String? floatingBanner;
+  Timer? _floatingTimer;
+  int quickUnread = 0;
+  bool _quickSheetOpen = false;
+  int _invitedCount = 0;
+  bool _matchTimedOut = false;
+  Timer? _matchTimeoutTimer;
+  // Post-match rematch voting & shared pool picker state
+  final Set<String> _rematchWants = {};
+  final Set<String> _rematchDeclines = {};
+  final Map<String, ({String poolKey, String title})> _rematchPicks = {};
+  bool _rematchLaunching = false;
   final muted = <String>{};
+  final _blockedPlayers = <String>{};
+  late final StreamSubscription<String> _blockSubscription;
+  late final StreamSubscription<Packet> _roomSubscription;
+  String? _bannerPlayer;
   bool busy = false, accepted = false;
   Map<String, String> shared = const {};
   final rosterView = ValueNotifier<List<Packet>>([]);
   Timer? withdrawing;
+  bool get _isMatchmake => widget.request['op'] == 'matchmake';
+
+  @override
+  void initState() {
+    super.initState();
+    _blockSubscription = SocialHubService.instance.blockedPlayers.listen(
+      _hideBlockedPlayer,
+    );
+    _roomSubscription = SocialHubService.instance.privateRoomMessages.listen(
+      (event) {
+        if (mounted &&
+            _cloud &&
+            event['roomCode'] == code &&
+            event['target'] == me) {
+          _onQuickChatEvent(event);
+        }
+      },
+    );
+    final seed = widget.previewSeed;
+    if (seed != null) {
+      accepted = true;
+      _cloud = true;
+      me = (seed['me'] as String?) ?? 'p1';
+      code = (seed['code'] as String?) ?? 'M4X8Q2';
+      state = Map<String, dynamic>.from(seed['state'] as Map);
+      deadline = DateTime.now().add(const Duration(seconds: 11));
+      floatingBanner = seed['floatingBanner'] as String?;
+      quickUnread = (seed['quickUnread'] as num?)?.toInt() ?? 0;
+      final msgs = seed['quickChat'] as List?;
+      if (msgs != null) {
+        for (final m in msgs) {
+          quickChat.add(Map<String, dynamic>.from(m as Map));
+        }
+      }
+      return;
+    }
+    if (_isMatchmake) {
+      accepted = true;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) unawaited(_connectCloud());
+      });
+    }
+  }
 
   Future<void> toggleSharing(bool enable) async {
     final selection = enable
@@ -164,11 +240,17 @@ class _LiveRoomState extends State<LiveRoom> {
   @override
   void dispose() {
     withdrawing?.cancel();
+    _floatingTimer?.cancel();
+    _matchTimeoutTimer?.cancel();
+    _blockSubscription.cancel();
+    _roomSubscription.cancel();
+    quickChatTick.dispose();
     rosterView.dispose();
     ticker?.cancel();
     timeout?.cancel();
     socket?.close();
     _teardownCloud();
+    unawaited(SocialHubService.instance.setPresenceStatus('idle'));
     address.dispose();
     nickname.dispose();
     forget();
@@ -198,6 +280,10 @@ class _LiveRoomState extends State<LiveRoom> {
       recipient = null;
 
       muted.clear();
+      quickChat.clear();
+      quickUnread = 0;
+      floatingBanner = null;
+      _bannerPlayer = null;
       pick = null;
     });
   }
@@ -288,7 +374,7 @@ class _LiveRoomState extends State<LiveRoom> {
     final custom = req['custom'];
     if (custom is List && custom.isNotEmpty) {
       final out = <Map<String, dynamic>>[];
-      for (final raw in custom.take(15)) {
+      for (final raw in custom.take(DemoBackend.maxEventQuestions)) {
         final row = Map<String, dynamic>.from(raw as Map);
         final text = (row['text'] as String).trim();
         final opts = (row['opts'] as List)
@@ -322,7 +408,7 @@ class _LiveRoomState extends State<LiveRoom> {
 
     final poolKey = (req['pool'] as String?)?.trim() ?? '';
     final count = (req['count'] as num?)?.toInt() ?? 10;
-    if (poolKey.isEmpty || ![5, 10, 15].contains(count)) {
+    if (poolKey.isEmpty || count < 1 || count > DemoBackend.maxEventQuestions) {
       throw const FormatException();
     }
     final backend = DemoBackend.instance;
@@ -398,8 +484,57 @@ class _LiveRoomState extends State<LiveRoom> {
       await accounts.realtime.setAuth(token);
 
       final isCreate = widget.request['op'] == 'create';
+      final isMatchmake = _isMatchmake;
       final dynamic rawRes;
-      if (isCreate) {
+      bool matchedImmediately = false;
+      if (isMatchmake) {
+        final title = (widget.request['title'] as String? ?? '').trim();
+        final poolKey = (widget.request['pool'] as String? ?? '').trim();
+        final targetPlayerId = (widget.request['targetPlayerId'] as String?)
+            ?.trim();
+        if (title.isEmpty ||
+            title.length > 150 ||
+            !MessageModerationService.instance.evaluate(title).allowed) {
+          throw const FormatException();
+        }
+        final questions = _buildCloudQuestions(widget.request);
+        unawaited(
+          SocialHubService.instance.setPresenceStatus(
+            'searching',
+            poolKey: poolKey,
+          ),
+        );
+        if (targetPlayerId != null && targetPlayerId.isNotEmpty) {
+          rawRes = await accounts.rpc(
+            'quiz_room_create',
+            params: {
+              'p_title': title,
+              'p_party': false,
+              'p_questions': questions,
+              'p_name': nick,
+              'p_key': identity!.publicKey,
+              'p_links': shared,
+              'p_link_consent': shared.isNotEmpty ? roomConsentVersion : null,
+            },
+          );
+        } else {
+          rawRes = await accounts.rpc(
+            'quiz_match_find_or_open',
+            params: {
+              'p_pool_key': poolKey,
+              'p_title': title,
+              'p_questions': questions,
+              'p_name': nick,
+              'p_key': identity!.publicKey,
+              'p_links': shared,
+              'p_link_consent': shared.isNotEmpty ? roomConsentVersion : null,
+            },
+          );
+          if (rawRes is Map && rawRes['matched'] == true) {
+            matchedImmediately = true;
+          }
+        }
+      } else if (isCreate) {
         final title = (widget.request['title'] as String? ?? '').trim();
         if (title.isEmpty ||
             title.length > 150 ||
@@ -462,6 +597,14 @@ class _LiveRoomState extends State<LiveRoom> {
               }
             },
           )
+          .onBroadcast(
+            event: 'room',
+            callback: (raw) {
+              if (!mounted || gen != _cloudGen || _channel != channel) return;
+              final payload = unwrapRealtimePayload(raw);
+              if (payload != null) _onQuickChatEvent(payload);
+            },
+          )
           .subscribe((status, [err]) {
             if (!mounted || gen != _cloudGen || _channel != channel) return;
             if (status == RealtimeSubscribeStatus.subscribed) {
@@ -481,6 +624,13 @@ class _LiveRoomState extends State<LiveRoom> {
 
       final initialState = Map<String, dynamic>.from(joined['state'] as Map);
       receive(initialState);
+      if (isMatchmake) {
+        if (matchedImmediately) {
+          send({'op': 'ready'});
+        } else {
+          unawaited(_dispatchMatchInvites());
+        }
+      }
       unawaited(_pullCloudState(gen));
       _cloudSyncTimer?.cancel();
       _cloudSyncTimer = Timer.periodic(const Duration(seconds: 4), (_) {
@@ -650,6 +800,9 @@ class _LiveRoomState extends State<LiveRoom> {
         final old = state;
         final members = List<Packet>.from(msg['players']);
         rosterView.value = members;
+        for (final member in members) {
+          if (_blockedPlayers.contains(member['player'])) muted.add(member['id']);
+        }
         final own = members.firstWhere((p) => p['id'] == me);
         if (shared.isNotEmpty && (own['links'] as Map).isEmpty) {
           withdrawing?.cancel();
@@ -682,6 +835,8 @@ class _LiveRoomState extends State<LiveRoom> {
         _advanceTimer?.cancel();
         _advanceTimer = null;
         if (msg['phase'] == 'question') {
+          _matchTimeoutTimer?.cancel();
+          unawaited(SocialHubService.instance.setPresenceStatus('in_match'));
           final left = (msg['left'] as num?)?.toInt() ?? 0;
           deadline = DateTime.now().add(Duration(milliseconds: left));
           ticker ??= Timer.periodic(const Duration(milliseconds: 250), (_) {
@@ -694,6 +849,9 @@ class _LiveRoomState extends State<LiveRoom> {
               () => _pullCloudState(gen),
             );
           }
+        } else if (msg['phase'] == 'finished' || msg['phase'] == 'aborted') {
+          _matchTimeoutTimer?.cancel();
+          unawaited(SocialHubService.instance.setPresenceStatus('idle'));
         } else if (msg['phase'] == 'reveal' && _cloud) {
           final gen = _cloudGen;
           _advanceTimer = Timer(
@@ -909,6 +1067,16 @@ class _LiveRoomState extends State<LiveRoom> {
   }
 
   void profile(Packet p) {
+    final playerUuid = p['player']?.toString();
+    if (_cloud && playerUuid != null && playerUuid.isNotEmpty) {
+      PlayerProfileSheet.show(
+        context,
+        playerId: playerUuid,
+        initialName: p['name']?.toString(),
+        en: en,
+      );
+      return;
+    }
     final id = p['id'];
     showModalBottomSheet<void>(
       context: context,
@@ -971,7 +1139,7 @@ class _LiveRoomState extends State<LiveRoom> {
                         Navigator.pop(ctx);
                       },
                     ),
-                  if (me != p['id'])
+                  if (me != p['id'] && !_blockedPlayers.contains(p['player']))
                     ListTile(
                       leading: const Icon(Icons.volume_off),
                       title: Text(
@@ -1267,6 +1435,16 @@ class _LiveRoomState extends State<LiveRoom> {
                 key: ValueKey([s['epoch'], to].join('/')),
                 en: en,
                 inputKey: 'live',
+                incomingBuilder: (message, bubble) {
+                  final sender = players.where((p) => p['id'] == message.senderId).firstOrNull;
+                  return _withMatchSafety(
+                    playerId: sender?['player']?.toString(),
+                    name: message.senderName,
+                    text: message.text,
+                    messageId: message.id,
+                    bubble: bubble,
+                  );
+                },
                 group: to == null,
                 disabled: !ready,
                 onSend: post,
@@ -1327,42 +1505,1036 @@ class _LiveRoomState extends State<LiveRoom> {
     );
   }
 
+  Future<void> _dispatchMatchInvites() async {
+    if (!mounted || !_cloud || code.isEmpty) return;
+    final poolKey = (widget.request['pool'] as String? ?? '').trim();
+    final title = (widget.request['title'] as String? ?? '').trim();
+    final targetPlayerId = (widget.request['targetPlayerId'] as String?)
+        ?.trim();
+    int sent = 0;
+
+    if (targetPlayerId != null && targetPlayerId.isNotEmpty) {
+      try {
+        await SocialHubService.instance.sendMatchInvite(
+          targetPlayerId: targetPlayerId,
+          roomCode: code,
+          poolKey: poolKey,
+          title: title,
+        );
+        sent = 1;
+      } catch (_) {}
+    } else {
+      final candidates = SocialHubService.instance
+          .idleCandidates(poolKey: poolKey)
+          .take(3)
+          .toList();
+      for (final cand in candidates) {
+        if (!mounted || state?['phase'] != 'lobby') break;
+        try {
+          await SocialHubService.instance.sendMatchInvite(
+            targetPlayerId: cand.playerId,
+            roomCode: code,
+            poolKey: poolKey,
+            title: title,
+          );
+          sent++;
+        } catch (_) {}
+      }
+    }
+
+    if (!mounted) return;
+    setState(() {
+      _invitedCount = sent;
+      _matchTimedOut = false;
+    });
+    _matchTimeoutTimer?.cancel();
+    _matchTimeoutTimer = Timer(const Duration(seconds: 18), () {
+      if (!mounted) return;
+      final players = List<Packet>.from((state?['players'] as List?) ?? const []);
+      if (state?['phase'] == 'lobby' && players.length < 2) {
+        setState(() => _matchTimedOut = true);
+      }
+    });
+  }
+
+  void _onQuickChatEvent(Packet payload) {
+    final type = (payload['type'] ?? '').toString();
+    if (type == 'rematch') {
+      _onRematchEvent(payload);
+      return;
+    }
+    if (type != 'quick_chat' && type != 'reaction') return;
+    final senderId = (payload['id'] ?? '').toString();
+    if (muted.contains(senderId) || _blockedPlayers.contains(payload['player'])) {
+      return;
+    }
+    final body = (payload['body'] ?? '').toString().trim();
+    if (body.isEmpty) return;
+    if (!MessageModerationService.instance.evaluate(body).allowed) return;
+    final senderName = (payload['name'] ?? '').toString();
+    final entry = <String, dynamic>{
+      'id': senderId,
+      'player': payload['player']?.toString(),
+      'name': senderName,
+      'body': body,
+      'isReaction': type == 'reaction',
+      'time': DateTime.now(),
+      'messageId': payload['at'] == null ? null : "${payload['id']}-${payload['at']}",
+    };
+    setState(() {
+      quickChat.add(entry);
+      if (quickChat.length > 80) quickChat.removeAt(0);
+      if (!_quickSheetOpen && senderId != me) {
+        quickUnread++;
+      }
+      if (!_quickSheetOpen) {
+        _bannerPlayer = entry['player'];
+        floatingBanner = '$senderName: $body';
+      }
+    });
+    quickChatTick.value++;
+    _floatingTimer?.cancel();
+    _floatingTimer = Timer(const Duration(seconds: 3), () {
+      if (mounted) setState(() => floatingBanner = null);
+    });
+  }
+
+  Future<void> _sendQuickChat(String text, {bool reaction = false}) async {
+    final clean = text.trim();
+    if (!_cloud || code.isEmpty || clean.isEmpty) return;
+    if (!MessageModerationService.instance.evaluate(clean).allowed) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              tr(
+                'Mesaj topluluk kurallarına uygun değil.',
+                'Message violates community guidelines.',
+              ),
+            ),
+          ),
+        );
+      }
+      return;
+    }
+    try {
+      await accounts.rpc(
+        'quiz_room_quick_chat',
+        params: {
+          'p_code': code,
+          'p_body': clean,
+          'p_is_reaction': reaction,
+        },
+      );
+    } catch (_) {}
+  }
+
+  void _hideBlockedPlayer(String playerId) {
+    if (!mounted || !_blockedPlayers.add(playerId)) return;
+    final ids = <String>{
+      for (final p in [...rosterView.value, ...quickChat])
+        if (p['player'] == playerId && p['id'] is String && p['id'] != me)
+          p['id'] as String,
+    };
+    if (ids.isEmpty) return;
+    setState(() {
+      muted.addAll(ids);
+      chat.removeWhere((m) => ids.contains(m['id']) || ids.contains(m['thread']));
+      quickChat.removeWhere((m) => m['player'] == playerId || ids.contains(m['id']));
+      if (ids.contains(recipient?['id'])) {
+        // Do not turn a private draft into a message to the whole room.
+        recipient = null;
+        viewing = false;
+      }
+      if (ids.contains(unread)) unread = null;
+      if (_bannerPlayer == playerId) {
+        floatingBanner = null;
+        _bannerPlayer = null;
+      }
+    });
+    quickChatTick.value++;
+  }
+
+  Widget _withMatchSafety({
+    required String? playerId,
+    required String name,
+    required String text,
+    required Widget bubble,
+    String? messageId,
+  }) {
+    if (playerId == null ||
+        playerId.isEmpty ||
+        playerId == SocialHubService.instance.myPlayerId) {
+      return bubble;
+    }
+    return MatchMessageSafety(
+      en: en,
+      key: messageId == null ? null : ValueKey(messageId),
+      onSelected: (action) async {
+        final done = await moderateChat(
+          context,
+          action: action,
+          player: playerId,
+          name: name,
+          en: en,
+          message: text,
+          messageId: messageId,
+          roomCode: code,
+          submit: widget.submitModeration,
+        );
+        if (done && action == ChatSafetyAction.block) _hideBlockedPlayer(playerId);
+      },
+      child: bubble,
+    );
+  }
+
+  Future<void> _openQuickChatSheet() async {
+    if (!_cloud) return;
+    setState(() {
+      _quickSheetOpen = true;
+      quickUnread = 0;
+      _bannerPlayer = null;
+      floatingBanner = null;
+    });
+    final ctrl = TextEditingController();
+    try {
+      await showModalBottomSheet<void>(
+        context: context,
+        isScrollControlled: true,
+        barrierColor: Colors.black26,
+        backgroundColor: Theme.of(context).colorScheme.surface,
+        shape: const RoundedRectangleBorder(
+          borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+        ),
+        builder: (ctx) {
+          final inset = MediaQuery.viewInsetsOf(ctx).bottom;
+          final h = (MediaQuery.sizeOf(ctx).height - inset) * 0.52;
+          return Padding(
+            padding: EdgeInsets.only(bottom: inset),
+            child: SafeArea(
+              top: false,
+              child: SizedBox(
+                height: h.clamp(280.0, 520.0),
+                child: Column(
+                  children: [
+                    const SizedBox(height: 8),
+                    Container(
+                      width: 38,
+                      height: 4,
+                      decoration: BoxDecoration(
+                        color: Theme.of(ctx).dividerColor,
+                        borderRadius: BorderRadius.circular(6),
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 8, 8, 4),
+                      child: Row(
+                        children: [
+                          const Icon(Icons.forum_rounded, size: 18),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              tr(
+                                'Maç Sohbeti (Maç bitince silinir)',
+                                'Match Chat (Ephemeral)',
+                              ),
+                              style: const TextStyle(
+                                fontWeight: FontWeight.w800,
+                                fontSize: 14,
+                              ),
+                            ),
+                          ),
+                          IconButton(
+                            icon: const Icon(Icons.close_rounded),
+                            onPressed: () => Navigator.pop(ctx),
+                          ),
+                        ],
+                      ),
+                    ),
+                    Expanded(
+                      child: ValueListenableBuilder<int>(
+                        valueListenable: quickChatTick,
+                        builder: (_, _, _) {
+                          if (quickChat.isEmpty) {
+                            return Center(
+                              child: Text(
+                                tr(
+                                  'Hemen selam ver! Mesaj gönderenlerin adına dokunup profiline gidebilirsin.',
+                                  'Say hi! Tap a player name to view their profile.',
+                                ),
+                                textAlign: TextAlign.center,
+                                style: Theme.of(ctx).textTheme.bodySmall,
+                              ),
+                            );
+                          }
+                          return ListView.builder(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 14,
+                              vertical: 6,
+                            ),
+                            itemCount: quickChat.length,
+                            itemBuilder: (_, i) {
+                              final m = quickChat[i];
+                              final mine = m['id'] == me;
+                              final pid = m['player']?.toString();
+                              final bubble = Align(
+                                alignment: mine
+                                    ? Alignment.centerRight
+                                    : Alignment.centerLeft,
+                                child: Container(
+                                  margin: const EdgeInsets.symmetric(
+                                    vertical: 3,
+                                  ),
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 12,
+                                    vertical: 8,
+                                  ),
+                                  decoration: BoxDecoration(
+                                    color: mine
+                                        ? Theme.of(
+                                            ctx,
+                                          ).colorScheme.primaryContainer
+                                        : Theme.of(
+                                            ctx,
+                                          ).colorScheme.surfaceContainerHigh,
+                                    borderRadius: BorderRadius.circular(14),
+                                  ),
+                                  child: Column(
+                                    crossAxisAlignment: mine
+                                        ? CrossAxisAlignment.end
+                                        : CrossAxisAlignment.start,
+                                    children: [
+                                      if (!mine)
+                                        GestureDetector(
+                                          onTap: pid == null || pid.isEmpty
+                                              ? null
+                                              : () {
+                                                  PlayerProfileSheet.show(
+                                                    ctx,
+                                                    playerId: pid,
+                                                    initialName:
+                                                        m['name']?.toString(),
+                                                    en: en,
+                                                  );
+                                                },
+                                          child: Text(
+                                            '${m['name']} ›',
+                                            style: TextStyle(
+                                              fontSize: 11.5,
+                                              fontWeight: FontWeight.w800,
+                                              color: Theme.of(
+                                                ctx,
+                                              ).colorScheme.primary,
+                                            ),
+                                          ),
+                                        ),
+                                      Text(
+                                        (m['body'] ?? '').toString(),
+                                        style: const TextStyle(fontSize: 13.5),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                              );
+                              if (mine) return bubble;
+                              return _withMatchSafety(
+                                playerId: pid,
+                                name: m['name']?.toString() ?? '',
+                                text: m['body']?.toString() ?? '',
+                                messageId: m['messageId']?.toString(),
+                                bubble: bubble,
+                              );
+                            },
+                          );
+                        },
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(12, 6, 12, 10),
+                      child: Row(
+                        children: [
+                          Expanded(
+                            child: TextField(
+                              controller: ctrl,
+                              textInputAction: TextInputAction.send,
+                              maxLength: 200,
+                              decoration: InputDecoration(
+                                counterText: '',
+                                isDense: true,
+                                hintText: tr('Mesaj yaz…', 'Write a message…'),
+                                border: OutlineInputBorder(
+                                  borderRadius: BorderRadius.circular(20),
+                                ),
+                              ),
+                              onSubmitted: (v) {
+                                final t = v.trim();
+                                if (t.isEmpty) return;
+                                ctrl.clear();
+                                unawaited(_sendQuickChat(t));
+                              },
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          IconButton.filled(
+                            icon: const Icon(Icons.send_rounded),
+                            onPressed: () {
+                              final t = ctrl.text.trim();
+                              if (t.isEmpty) return;
+                              ctrl.clear();
+                              unawaited(_sendQuickChat(t));
+                            },
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          );
+        },
+      );
+    } finally {
+      ctrl.dispose();
+      if (mounted) setState(() => _quickSheetOpen = false);
+    }
+  }
+
+  void _onRematchEvent(Packet payload) {
+    final senderId = (payload['id'] ?? '').toString();
+    final action = (payload['action'] ?? '').toString();
+    final poolKey = payload['poolKey']?.toString();
+    final title = payload['title']?.toString();
+    final nextCode = payload['nextCode']?.toString();
+    if (senderId.isEmpty) return;
+
+    if (action == 'want') {
+      setState(() {
+        _rematchDeclines.remove(senderId);
+        _rematchWants.add(senderId);
+      });
+    } else if (action == 'decline') {
+      setState(() {
+        _rematchWants.remove(senderId);
+        _rematchPicks.remove(senderId);
+        _rematchDeclines.add(senderId);
+      });
+    } else if (action == 'pick' &&
+        poolKey != null &&
+        poolKey.isNotEmpty &&
+        title != null &&
+        title.isNotEmpty) {
+      setState(() {
+        _rematchDeclines.remove(senderId);
+        _rematchWants.add(senderId);
+        _rematchPicks[senderId] = (poolKey: poolKey, title: title);
+      });
+      // If both players picked the exact same show/category, auto-start!
+      final myPick = _rematchPicks[me];
+      final otherPick = _rematchPicks.entries
+          .where((e) => e.key != me)
+          .firstOrNull;
+      if (myPick != null &&
+          otherPick != null &&
+          myPick.poolKey == otherPick.value.poolKey &&
+          !_rematchLaunching) {
+        // Deterministically let the lexicographically smaller memberId create the room
+        if (me.compareTo(otherPick.key) < 0) {
+          unawaited(_launchAgreedRematch(myPick.poolKey, myPick.title));
+        }
+      }
+    } else if (action == 'start' &&
+        nextCode != null &&
+        nextCode.isNotEmpty &&
+        senderId != me &&
+        !_rematchLaunching) {
+      _rematchLaunching = true;
+      if (!mounted) return;
+      Navigator.of(context).pushReplacement(
+        MaterialPageRoute(
+          builder: (_) => LiveRoom(
+            {'op': 'join', 'code': nextCode},
+            widget.server,
+            widget.links,
+          ),
+        ),
+      );
+    }
+  }
+
+  Future<void> _sendRematchSignal(
+    String action, {
+    String? poolKey,
+    String? title,
+    String? nextCode,
+  }) async {
+    if (!_cloud || code.isEmpty) return;
+    try {
+      await accounts.rpc(
+        'quiz_room_rematch_signal',
+        params: {
+          'p_code': code,
+          'p_action': action,
+          'p_pool_key': poolKey,
+          'p_title': title,
+          'p_next_code': nextCode,
+        },
+      );
+    } catch (_) {}
+  }
+
+  Future<void> _launchAgreedRematch(String poolKey, String title) async {
+    if (_rematchLaunching || !_cloud) return;
+    setState(() => _rematchLaunching = true);
+    try {
+      final questions = _buildCloudQuestions({
+        'pool': poolKey,
+        'count': 10,
+      });
+      final fresh = await ChatIdentity.create();
+      final nick = nickname.text.trim().isEmpty
+          ? DemoBackend.instance.currentUser!.username
+          : nickname.text.trim();
+      final rawRes = await accounts.rpc(
+        'quiz_room_create',
+        params: {
+          'p_title': title,
+          'p_party': false,
+          'p_questions': questions,
+          'p_name': nick,
+          'p_key': fresh.publicKey,
+          'p_links': shared,
+          'p_link_consent': shared.isNotEmpty ? roomConsentVersion : null,
+        },
+      );
+      fresh.dispose();
+      final nextCode = (Map<String, dynamic>.from(rawRes as Map)['code'] ?? '')
+          .toString();
+      if (nextCode.isEmpty || !mounted) {
+        if (mounted) setState(() => _rematchLaunching = false);
+        return;
+      }
+      await _sendRematchSignal(
+        'start',
+        poolKey: poolKey,
+        title: title,
+        nextCode: nextCode,
+      );
+      if (!mounted) return;
+      Navigator.of(context).pushReplacement(
+        MaterialPageRoute(
+          builder: (_) => LiveRoom(
+            {
+              'op': 'join',
+              'code': nextCode,
+              'pool': poolKey,
+              'title': title,
+            },
+            widget.server,
+            widget.links,
+          ),
+        ),
+      );
+    } catch (_) {
+      if (mounted) {
+        setState(() => _rematchLaunching = false);
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              tr(
+                'Rövanş odası başlatılamadı, tekrar dene.',
+                'Could not start rematch room, please try again.',
+              ),
+            ),
+          ),
+        );
+      }
+    }
+  }
+
+  Future<void> _openRematchPoolPicker() async {
+    final backend = DemoBackend.instance;
+    final searchCtrl = TextEditingController();
+    int tab = 0; // 0: Categories, 1: Shows
+    final picked = await showModalBottomSheet<({String poolKey, String title})>(
+      context: context,
+      isScrollControlled: true,
+      useSafeArea: true,
+      showDragHandle: true,
+      backgroundColor: QuiZappColors.of(context).surface,
+      shape: const RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+      ),
+      builder: (ctx) {
+        return StatefulBuilder(
+          builder: (ctx, refresh) {
+            final c = QuiZappColors.of(ctx);
+            final q = searchCtrl.text.trim().toLowerCase();
+            final cats = backend.categories
+                .where(
+                  (cat) =>
+                      q.isEmpty ||
+                      cat.nameTr.toLowerCase().contains(q) ||
+                      cat.nameEn.toLowerCase().contains(q),
+                )
+                .toList();
+            final shows = backend.shows
+                .where(
+                  (sh) =>
+                      q.isEmpty ||
+                      sh.titleTr.toLowerCase().contains(q) ||
+                      sh.titleEn.toLowerCase().contains(q),
+                )
+                .take(80)
+                .toList();
+            return SizedBox(
+              height: MediaQuery.sizeOf(ctx).height * 0.72,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(18, 0, 18, 10),
+                    child: Text(
+                      tr(
+                        'Ortak Yapım veya Kategori Seç',
+                        'Choose Shared Title or Category',
+                      ),
+                      style: TextStyle(
+                        color: c.textPrimary,
+                        fontSize: 17,
+                        fontWeight: FontWeight.w900,
+                      ),
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 18),
+                    child: SegmentedButton<int>(
+                      segments: [
+                        ButtonSegment(
+                          value: 0,
+                          label: Text(tr('Kategoriler', 'Categories')),
+                        ),
+                        ButtonSegment(
+                          value: 1,
+                          label: Text(tr('Yapımlar', 'Titles')),
+                        ),
+                      ],
+                      selected: {tab},
+                      onSelectionChanged: (v) => refresh(() => tab = v.first),
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(18, 10, 18, 8),
+                    child: TextField(
+                      controller: searchCtrl,
+                      decoration: InputDecoration(
+                        isDense: true,
+                        prefixIcon: const Icon(Icons.search_rounded),
+                        hintText: tr(
+                          'Yapım veya kategori ara…',
+                          'Search title or category…',
+                        ),
+                        border: OutlineInputBorder(
+                          borderRadius: BorderRadius.circular(14),
+                        ),
+                      ),
+                      onChanged: (_) => refresh(() {}),
+                    ),
+                  ),
+                  Expanded(
+                    child: tab == 0
+                        ? ListView.builder(
+                            itemCount: cats.length,
+                            itemBuilder: (_, i) {
+                              final cat = cats[i];
+                              final label = en ? cat.nameEn : cat.nameTr;
+                              return ListTile(
+                                leading: Text(
+                                  cat.icon,
+                                  style: const TextStyle(fontSize: 20),
+                                ),
+                                title: Text(
+                                  label,
+                                  style: const TextStyle(
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                                trailing: const Icon(
+                                  Icons.chevron_right_rounded,
+                                ),
+                                onTap: () => Navigator.pop(ctx, (
+                                  poolKey: cat.id,
+                                  title: label,
+                                )),
+                              );
+                            },
+                          )
+                        : ListView.builder(
+                            itemCount: shows.length,
+                            itemBuilder: (_, i) {
+                              final sh = shows[i];
+                              final label = en ? sh.titleEn : sh.titleTr;
+                              return ListTile(
+                                leading: const Icon(Icons.movie_outlined),
+                                title: Text(
+                                  label,
+                                  style: const TextStyle(
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                                subtitle: Text(sh.year),
+                                trailing: const Icon(
+                                  Icons.chevron_right_rounded,
+                                ),
+                                onTap: () => Navigator.pop(ctx, (
+                                  poolKey: sh.id,
+                                  title: label,
+                                )),
+                              );
+                            },
+                          ),
+                  ),
+                ],
+              ),
+            );
+          },
+        );
+      },
+    );
+    searchCtrl.dispose();
+    if (picked == null || !mounted) return;
+    setState(() {
+      _rematchDeclines.remove(me);
+      _rematchWants.add(me);
+      _rematchPicks[me] = picked;
+    });
+    await _sendRematchSignal(
+      'pick',
+      poolKey: picked.poolKey,
+      title: picked.title,
+    );
+  }
+
+  QuizOptionState _liveOptionState(Packet s, int index) {
+    final phase = s['phase'];
+    if (phase == 'reveal') {
+      final key = s['key'];
+      if (index == key) return QuizOptionState.correct;
+      if (index == pick && pick != key) return QuizOptionState.wrong;
+      return QuizOptionState.idle;
+    }
+    if (index == pick) return QuizOptionState.selected;
+    return QuizOptionState.idle;
+  }
+
   Widget room(Packet s) {
     if (viewing) return conversation(s);
+    final c = QuiZappColors.of(context);
     final phase = s['phase'];
     final players = List<Packet>.from(s['players'])
       ..sort((a, b) => (b['score'] as int).compareTo(a['score']));
     final ready = players.firstWhere((p) => p['id'] == me)['ready'] == true;
     final lang = en ? 'en' : 'tr';
-    final secs =
-        ((deadline?.difference(DateTime.now()).inMilliseconds ?? 0) / 1000)
-            .ceil()
-            .clamp(0, 15);
+    final leftMs =
+        (deadline?.difference(DateTime.now()).inMilliseconds ?? 0).clamp(
+          0,
+          15000,
+        );
+    final secs = (leftMs / 1000).ceil().clamp(0, 15);
+    final progress = (leftMs / 15000).clamp(0.0, 1.0);
+    final urgent = secs <= 4 && phase == 'question';
+    final timerColor = urgent ? c.wrong : c.brand;
+    final myPlayer = players.where((p) => p['id'] == me).firstOrNull;
+    final oppPlayer = players.where((p) => p['id'] != me).firstOrNull;
+    final isDuelQuestion =
+        (phase == 'question' || phase == 'reveal') &&
+        myPlayer != null &&
+        oppPlayer != null;
+    const letters = ['A', 'B', 'C', 'D'];
     return Column(
       children: [
         Expanded(
           child: ListView(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
             children: [
-              Text(s['title'], style: Theme.of(context).textTheme.titleLarge),
-              Wrap(
-                spacing: 7,
-                children: [
-                  for (final p in players)
-                    ActionChip(
-                      avatar: Icon(
-                        p['ready'] == true && phase == 'lobby'
-                            ? Icons.check_circle
-                            : Icons.person_outline,
-                        size: 16,
+              if (floatingBanner != null)
+                Container(
+                  margin: const EdgeInsets.only(bottom: 10),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 8,
+                  ),
+                  decoration: BoxDecoration(
+                    color: Theme.of(context).colorScheme.primaryContainer,
+                    borderRadius: BorderRadius.circular(14),
+                  ),
+                  child: Row(
+                    children: [
+                      const Icon(Icons.chat_bubble_rounded, size: 15),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: Text(
+                          floatingBanner!,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            fontWeight: FontWeight.w700,
+                            fontSize: 13,
+                          ),
+                        ),
                       ),
-                      label: Text('${p['name']}  ·  ${p['score']}'),
-                      onPressed: () => profile(p),
+                    ],
+                  ),
+                ),
+              if (isDuelQuestion) ...[
+                // Normal QuizRoomScreen-style 2-player header
+                Row(
+                  children: [
+                    Expanded(
+                      child: InkWell(
+                        onTap: () => profile(myPlayer),
+                        borderRadius: BorderRadius.circular(14),
+                        child: Row(
+                          children: [
+                            CircleAvatar(
+                              radius: 18,
+                              backgroundColor: c.surfaceMuted,
+                              child: Icon(
+                                Icons.person_rounded,
+                                color: c.brand,
+                                size: 20,
+                              ),
+                            ),
+                            const SizedBox(width: 8),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    '${myPlayer['name']}',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
+                                      color: c.textPrimary,
+                                      fontSize: 13,
+                                      fontWeight: FontWeight.w800,
+                                    ),
+                                  ),
+                                  Text(
+                                    '${myPlayer['score']} ${tr('Puan', 'Pts')}',
+                                    style: TextStyle(
+                                      color: c.brand,
+                                      fontSize: 14,
+                                      fontWeight: FontWeight.w900,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
                     ),
-                ],
-              ),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 4,
+                      ),
+                      decoration: BoxDecoration(
+                        color: c.surfaceMuted,
+                        borderRadius: BorderRadius.circular(AppTokens.rPill),
+                      ),
+                      child: Text(
+                        '${s['round'] + 1}/${s['total']}',
+                        style: TextStyle(
+                          color: c.textSecondary,
+                          fontSize: 12,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                    ),
+                    Expanded(
+                      child: InkWell(
+                        onTap: () => profile(oppPlayer),
+                        borderRadius: BorderRadius.circular(14),
+                        child: Row(
+                          children: [
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.end,
+                                children: [
+                                  Text(
+                                    '${oppPlayer['name']}',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
+                                      color: c.textPrimary,
+                                      fontSize: 13,
+                                      fontWeight: FontWeight.w800,
+                                    ),
+                                  ),
+                                  Text(
+                                    '${oppPlayer['score']} ${tr('Puan', 'Pts')}',
+                                    style: TextStyle(
+                                      color: c.brand,
+                                      fontSize: 14,
+                                      fontWeight: FontWeight.w900,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                            const SizedBox(width: 8),
+                            CircleAvatar(
+                              radius: 18,
+                              backgroundColor: c.surfaceMuted,
+                              child: Icon(
+                                Icons.person_outline_rounded,
+                                color: c.textSecondary,
+                                size: 20,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 12),
+                // Countdown progress bar (identical to QuizRoomScreen)
+                Row(
+                  children: [
+                    Expanded(
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(8),
+                        child: LinearProgressIndicator(
+                          value: phase == 'reveal' ? 0 : progress,
+                          minHeight: 7,
+                          backgroundColor: c.surfaceMuted,
+                          valueColor: AlwaysStoppedAnimation(timerColor),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    Text(
+                      phase == 'reveal' ? tr('Cevap', 'Answer') : '${secs}s',
+                      style: TextStyle(
+                        fontWeight: FontWeight.w800,
+                        color: timerColor,
+                      ),
+                    ),
+                  ],
+                ),
+              ] else ...[
+                Text(s['title'], style: Theme.of(context).textTheme.titleLarge),
+                const SizedBox(height: 6),
+                Wrap(
+                  spacing: 7,
+                  children: [
+                    for (final p in players)
+                      ActionChip(
+                        avatar: Icon(
+                          p['ready'] == true && phase == 'lobby'
+                              ? Icons.check_circle
+                              : Icons.person_outline,
+                          size: 16,
+                        ),
+                        label: Text('${p['name']}  ·  ${p['score']}'),
+                        onPressed: () => profile(p),
+                      ),
+                  ],
+                ),
+              ],
               if (phase == 'lobby') ...[
-                if (code.isNotEmpty) ...[
+                if (_isMatchmake && players.length < 2) ...[
+                  const SizedBox(height: 12),
+                  Card(
+                    child: Padding(
+                      padding: const EdgeInsets.all(14),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Row(
+                            children: [
+                              if (!_matchTimedOut)
+                                const SizedBox(
+                                  width: 18,
+                                  height: 18,
+                                  child: CircularProgressIndicator(
+                                    strokeWidth: 2.2,
+                                  ),
+                                )
+                              else
+                                const Icon(Icons.hourglass_empty_rounded),
+                              const SizedBox(width: 10),
+                              Expanded(
+                                child: Text(
+                                  _matchTimedOut
+                                      ? tr(
+                                          'Şu an uygun online rakip yanıt vermedi.',
+                                          'No online opponent responded right now.',
+                                        )
+                                      : _invitedCount > 0
+                                      ? tr(
+                                          'Rastgele rakip aranıyor… $_invitedCount müsait çevrimiçi oyuncuya davet gönderildi.',
+                                          'Finding opponent… Invited $_invitedCount online player(s).',
+                                        )
+                                      : tr(
+                                          'Rastgele online rakip aranıyor… (Oda kodu: $code)',
+                                          'Searching for a random online opponent… (Code: $code)',
+                                        ),
+                                  style: const TextStyle(
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                          if (_matchTimedOut) ...[
+                            const SizedBox(height: 12),
+                            Row(
+                              children: [
+                                Expanded(
+                                  child: OutlinedButton.icon(
+                                    onPressed: _dispatchMatchInvites,
+                                    icon: const Icon(Icons.refresh_rounded),
+                                    label: Text(
+                                      tr('Tekrar Davet Et', 'Retry Invites'),
+                                    ),
+                                  ),
+                                ),
+                                if (widget.request['roomId'] is String) ...[
+                                  const SizedBox(width: 10),
+                                  Expanded(
+                                    child: FilledButton.icon(
+                                      onPressed: () {
+                                        final rid =
+                                            widget.request['roomId'] as String;
+                                        Navigator.of(context).pushReplacement(
+                                          MaterialPageRoute(
+                                            builder: (_) =>
+                                                QuizRoomScreen(roomId: rid),
+                                          ),
+                                        );
+                                      },
+                                      icon: const Icon(
+                                        Icons.sports_esports_rounded,
+                                      ),
+                                      label: Text(
+                                        tr('Botla Başla', 'Play Bot'),
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                              ],
+                            ),
+                          ],
+                        ],
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                ] else if (code.isNotEmpty) ...[
                   const SizedBox(height: 12),
                   Card(
                     child: ListTile(
@@ -1411,7 +2583,8 @@ class _LiveRoomState extends State<LiveRoom> {
                         : tr('Hazırım', 'Ready'),
                   ),
                 ),
-              ] else if (phase == 'finished' || phase == 'aborted')
+              ] else if (phase == 'finished' || phase == 'aborted') ...[
+                const SizedBox(height: 12),
                 Text(
                   phase == 'aborted'
                       ? tr(
@@ -1423,18 +2596,302 @@ class _LiveRoomState extends State<LiveRoom> {
                           'Results · Ranked by score',
                         ),
                   style: Theme.of(context).textTheme.titleLarge,
-                )
-              else ...[
-                Text(
-                  '${s['round'] + 1} / ${s['total']}     •     ${phase == 'reveal' ? tr('Cevap', 'Answer') : '${secs}s'}',
                 ),
+                const SizedBox(height: 8),
                 Text(
-                  s['text'][lang],
-                  style: Theme.of(context).textTheme.titleLarge,
+                  tr(
+                    'İpucu: Takip etmek veya DM’de devam etmek için yukarıdan rakibinin adına dokun.',
+                    'Tip: Tap your opponent above to view their profile, follow, or continue in DMs.',
+                  ),
+                  style: Theme.of(context).textTheme.bodySmall,
                 ),
-                for (var i = 0; i < 4; i++)
-                  OutlinedButton(
-                    onPressed: phase != 'question' || pick != null || secs == 0
+                if (_cloud && phase == 'finished' && oppPlayer != null) ...[
+                  const SizedBox(height: 16),
+                  Builder(
+                    builder: (_) {
+                      final oppId = oppPlayer['id'].toString();
+                      final oppName = oppPlayer['name'].toString();
+                      final iWant = _rematchWants.contains(me);
+                      final oppWants = _rematchWants.contains(oppId);
+                      final oppDeclined = _rematchDeclines.contains(oppId);
+                      final myPick = _rematchPicks[me];
+                      final oppPick = _rematchPicks[oppId];
+                      return Container(
+                        padding: const EdgeInsets.all(16),
+                        decoration: BoxDecoration(
+                          color: c.surface,
+                          borderRadius: BorderRadius.circular(20),
+                          border: Border.all(
+                            color: c.brand.withValues(alpha: 0.4),
+                          ),
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            Row(
+                              children: [
+                                Icon(Icons.replay_rounded, color: c.brand),
+                                const SizedBox(width: 8),
+                                Expanded(
+                                  child: Text(
+                                    tr(
+                                      '$oppName ile tekrar yarışmak ister misin?',
+                                      'Rematch with $oppName?',
+                                    ),
+                                    style: TextStyle(
+                                      color: c.textPrimary,
+                                      fontSize: 15.5,
+                                      fontWeight: FontWeight.w900,
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                            const SizedBox(height: 6),
+                            Text(
+                              oppDeclined
+                                  ? tr(
+                                      '$oppName şu an rövanşa katılamıyor.',
+                                      '$oppName declined the rematch.',
+                                    )
+                                  : iWant && oppWants
+                                  ? tr(
+                                      'İkiniz de hazırsınız! Ortak bir yapım veya kategori seçin.',
+                                      'Both ready! Pick a shared title or category.',
+                                    )
+                                  : oppWants
+                                  ? tr(
+                                      '$oppName tekrar yarışmak istiyor!',
+                                      '$oppName wants a rematch!',
+                                    )
+                                  : iWant
+                                  ? tr(
+                                      'İsteğin iletildi. $oppName bekleniyor; şimdiden yapım/kategori önerebilirsin.',
+                                      'Request sent. Waiting for $oppName — you can pick a title/category now.',
+                                    )
+                                  : tr(
+                                      '“İstiyorum” derseniz ikiniz ortak bir yapım veya kategori seçip hemen tekrar yarışabilirsiniz.',
+                                      'Say "Yes" to pick a shared title or category and play again.',
+                                    ),
+                              style: TextStyle(
+                                color: c.textSecondary,
+                                fontSize: 12.5,
+                              ),
+                            ),
+                            if (myPick != null) ...[
+                              const SizedBox(height: 10),
+                              Text(
+                                '${tr("Senin seçimin:", "Your pick:")} ${myPick.title}',
+                                style: TextStyle(
+                                  color: c.brand,
+                                  fontWeight: FontWeight.w800,
+                                  fontSize: 13,
+                                ),
+                              ),
+                            ],
+                            if (oppPick != null) ...[
+                              const SizedBox(height: 8),
+                              Container(
+                                padding: const EdgeInsets.all(10),
+                                decoration: BoxDecoration(
+                                  color: c.brandSoft,
+                                  borderRadius: BorderRadius.circular(12),
+                                ),
+                                child: Row(
+                                  children: [
+                                    Expanded(
+                                      child: Text(
+                                        '$oppName ${tr("önerdi:", "suggested:")} ${oppPick.title}',
+                                        style: TextStyle(
+                                          color: c.textPrimary,
+                                          fontWeight: FontWeight.w800,
+                                          fontSize: 13,
+                                        ),
+                                      ),
+                                    ),
+                                    if (!_rematchLaunching)
+                                      FilledButton(
+                                        onPressed: () {
+                                          setState(() {
+                                            _rematchWants.add(me);
+                                            _rematchPicks[me] = oppPick;
+                                          });
+                                          unawaited(
+                                            _launchAgreedRematch(
+                                              oppPick.poolKey,
+                                              oppPick.title,
+                                            ),
+                                          );
+                                        },
+                                        child: Text(
+                                          tr('Kabul Et & Başla', 'Accept'),
+                                        ),
+                                      ),
+                                  ],
+                                ),
+                              ),
+                            ],
+                            const SizedBox(height: 12),
+                            if (_rematchLaunching)
+                              const Center(
+                                child: Padding(
+                                  padding: EdgeInsets.all(8),
+                                  child: CircularProgressIndicator(),
+                                ),
+                              )
+                            else if (!iWant && !oppDeclined)
+                              Row(
+                                children: [
+                                  Expanded(
+                                    child: OutlinedButton(
+                                      onPressed: () {
+                                        setState(() {
+                                          _rematchDeclines.add(me);
+                                        });
+                                        unawaited(
+                                          _sendRematchSignal('decline'),
+                                        );
+                                      },
+                                      child: Text(tr('Hayır', 'No')),
+                                    ),
+                                  ),
+                                  const SizedBox(width: 10),
+                                  Expanded(
+                                    flex: 2,
+                                    child: FilledButton.icon(
+                                      onPressed: () {
+                                        setState(() => _rematchWants.add(me));
+                                        unawaited(_sendRematchSignal('want'));
+                                        unawaited(_openRematchPoolPicker());
+                                      },
+                                      icon: const Icon(Icons.check_rounded),
+                                      label: Text(
+                                        tr('İstiyorum', 'Yes, Rematch'),
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                              )
+                            else if (iWant && !oppDeclined)
+                              FilledButton.icon(
+                                onPressed: _openRematchPoolPicker,
+                                icon: const Icon(Icons.movie_filter_rounded),
+                                label: Text(
+                                  myPick == null
+                                      ? tr(
+                                          'Ortak Yapım / Kategori Seç',
+                                          'Pick Shared Title / Category',
+                                        )
+                                      : tr(
+                                          'Seçimi Değiştir',
+                                          'Change Selection',
+                                        ),
+                                ),
+                              ),
+                          ],
+                        ),
+                      );
+                    },
+                  ),
+                ],
+                if (_isMatchmake && phase == 'finished') ...[
+                  const SizedBox(height: 10),
+                  OutlinedButton.icon(
+                    onPressed: () {
+                      Navigator.of(context).pushReplacement(
+                        MaterialPageRoute(
+                          builder: (_) => LiveRoom(
+                            widget.request,
+                            widget.server,
+                            widget.links,
+                          ),
+                        ),
+                      );
+                    },
+                    icon: const Icon(Icons.bolt_rounded),
+                    label: Text(
+                      tr('Yeni Rastgele Rakip Bul', 'Find New Random Opponent'),
+                    ),
+                  ),
+                ],
+              ] else ...[
+                const SizedBox(height: 14),
+                // Gradient Question Card matching normal QuizRoomScreen
+                Container(
+                  margin: const EdgeInsets.only(bottom: 14),
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(22),
+                    gradient: LinearGradient(
+                      colors: [c.brandSoft, c.surface],
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                    ),
+                  ),
+                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 19),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Text(
+                            tr('SORU', 'QUESTION'),
+                            style: TextStyle(
+                              color: c.gold,
+                              letterSpacing: 1.65,
+                              fontSize: 11,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                          const Spacer(),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 8,
+                              vertical: 3,
+                            ),
+                            decoration: BoxDecoration(
+                              color: c.brandSoft,
+                              borderRadius: BorderRadius.circular(
+                                AppTokens.rPill,
+                              ),
+                            ),
+                            child: Text(
+                              '${s['title']}',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                color: c.brand,
+                                fontSize: 11,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 12),
+                      Text(
+                        '${s['text'][lang]}',
+                        style: TextStyle(
+                          color: c.textPrimary,
+                          fontFamily: 'DM',
+                          letterSpacing: -.4,
+                          fontSize:
+                              '${s['text'][lang]}'.length > 105 ? 18.5 : 21,
+                          fontWeight: FontWeight.w700,
+                          height: 1.32,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                // 4 Tactile QuizOptionTiles matching normal QuizRoomScreen
+                for (var i = 0; i < 4; i++) ...[
+                  if (i > 0) const SizedBox(height: 10),
+                  QuizOptionTile(
+                    letter: letters[i],
+                    label: '${s['opts'][i][lang]}',
+                    state: _liveOptionState(s, i),
+                    isEn: en,
+                    onTap: phase != 'question' || pick != null || secs == 0
                         ? null
                         : () {
                             setState(() => pick = i);
@@ -1444,32 +2901,110 @@ class _LiveRoomState extends State<LiveRoom> {
                               'choice': i,
                             });
                           },
-                    child: Text(
-                      '${i == s['key']
-                          ? '✓ '
-                          : i == pick
-                          ? '● '
-                          : ''}${s['opts'][i][lang]}',
-                      style: TextStyle(
-                        color: i == s['key']
-                            ? Colors.green
-                            : i == pick
-                            ? Theme.of(context).colorScheme.primary
-                            : Theme.of(context).colorScheme.onSurface,
-                      ),
-                    ),
                   ),
-                if (phase == 'question' && pick != null)
+                ],
+                if (phase == 'question') ...[
                   Padding(
                     padding: const EdgeInsets.only(top: 10),
-                    child: Text(
-                      tr(
-                        'Cevabın kaydedildi, diğer oyuncu bekleniyor…',
-                        'Answer locked in, waiting for other players…',
+                    child: Center(
+                      child: Text(
+                        () {
+                          final answeredCnt =
+                              (s['answeredCount'] as num?)?.toInt() ??
+                              players
+                                  .where((p) => p['answered'] == true)
+                                  .length;
+                          final totalCnt =
+                              (s['playerCount'] as num?)?.toInt() ??
+                              players.length;
+                          return pick != null
+                              ? tr(
+                                  'Cevabın kilitlendi • $answeredCnt/$totalCnt cevapladı • Süre bitince doğru cevap açıklanacak',
+                                  'Answer locked • $answeredCnt/$totalCnt answered • Revealed when timer ends',
+                                )
+                              : tr(
+                                  'Yarışma modu • $answeredCnt/$totalCnt cevapladı • Doğru cevap süre bitince açıklanır',
+                                  'Competition mode • $answeredCnt/$totalCnt answered • Revealed after timer ends',
+                                );
+                        }(),
+                        textAlign: TextAlign.center,
+                        style: TextStyle(
+                          color: c.textSecondary,
+                          fontSize: 12.5,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
-                      style: Theme.of(context).textTheme.bodySmall,
                     ),
                   ),
+                ],
+                if (_cloud) ...[
+                  const SizedBox(height: 14),
+                  Row(
+                    children: [
+                      Icon(Icons.bolt_rounded, size: 14, color: c.gold),
+                      const SizedBox(width: 4),
+                      Text(
+                        tr('Hızlı Mesajlar', 'Quick Messages'),
+                        style: TextStyle(
+                          color: c.textSecondary,
+                          fontSize: 11.5,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: 0.4,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 6),
+                  SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: Row(
+                      children: [
+                        for (final r in [
+                          (
+                            icon: Icons.local_fire_department_rounded,
+                            label: tr('İyi tahmin', 'Good guess'),
+                          ),
+                          (
+                            icon: Icons.psychology_alt_rounded,
+                            label: tr('Bu zordu', 'Tough one'),
+                          ),
+                          (
+                            icon: Icons.bolt_rounded,
+                            label: tr('Hızlısın', 'Fast!'),
+                          ),
+                          (
+                            icon: Icons.thumb_up_alt_rounded,
+                            label: tr('Helal', 'Nice!'),
+                          ),
+                          (
+                            icon: Icons.movie_rounded,
+                            label: tr('Biliyordum!', 'Knew it!'),
+                          ),
+                        ])
+                          Padding(
+                            padding: const EdgeInsets.only(right: 6),
+                            child: ActionChip(
+                              avatar: Icon(
+                                r.icon,
+                                size: 15,
+                                color: c.brand,
+                              ),
+                              label: Text(
+                                r.label,
+                                style: const TextStyle(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                              onPressed: () => unawaited(
+                                _sendQuickChat(r.label, reaction: true),
+                              ),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
+                ],
               ],
             ],
           ),
@@ -1486,7 +3021,10 @@ class _LiveRoomState extends State<LiveRoom> {
                   borderRadius: BorderRadius.circular(26),
                 ),
                 leading: Badge(
-                  isLabelVisible: unread != null,
+                  isLabelVisible: _cloud ? quickUnread > 0 : unread != null,
+                  label: _cloud && quickUnread > 0
+                      ? Text('$quickUnread')
+                      : null,
                   child: const CircleAvatar(
                     backgroundColor: Color(0xff6846dc),
                     child: Icon(Icons.forum_rounded, color: Colors.white),
@@ -1497,20 +3035,36 @@ class _LiveRoomState extends State<LiveRoom> {
                   style: const TextStyle(fontWeight: FontWeight.w800),
                 ),
                 subtitle: Text(
-                  unread != null
-                      ? tr('Yeni mesaj', 'New message')
-                      : crypto?.verified == true
-                      ? tr('Uçtan uca şifreli', 'End-to-end encrypted')
-                      : tr('Güvenlik kodunu doğrula', 'Verify safety code'),
+                  _cloud
+                      ? (quickUnread > 0
+                            ? tr(
+                                '$quickUnread yeni mesaj • Soruyu kapatmadan aç',
+                                '$quickUnread new message(s) • Half-screen chat',
+                              )
+                            : tr(
+                                'Anında maç sohbeti • Soruyu kapatmadan aç',
+                                'Instant match chat • Half-screen overlay',
+                              ))
+                      : (unread != null
+                            ? tr('Yeni mesaj', 'New message')
+                            : crypto?.verified == true
+                            ? tr('Uçtan uca şifreli', 'End-to-end encrypted')
+                            : tr('Güvenlik kodunu doğrula', 'Verify safety code')),
                 ),
                 trailing: const Icon(Icons.chevron_right_rounded),
-                onTap: () => setState(() {
-                  viewing = true;
-                  recipient = players
-                      .where((p) => p['id'] == unread)
-                      .firstOrNull;
-                  unread = null;
-                }),
+                onTap: () {
+                  if (_cloud) {
+                    unawaited(_openQuickChatSheet());
+                  } else {
+                    setState(() {
+                      viewing = true;
+                      recipient = players
+                          .where((p) => p['id'] == unread)
+                          .firstOrNull;
+                      unread = null;
+                    });
+                  }
+                },
               ),
             ),
           ),

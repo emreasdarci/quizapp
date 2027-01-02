@@ -31,6 +31,7 @@ void main() {
   test(
     'Event schedule, isolation, retention, validation and answer key',
     () async {
+      b.currentUser!.rankPoints = DemoBackend.customQuestionMinRp;
       final start = DateTime.now().add(const Duration(days: 1));
       final event = b.createCustomEvent(
         title: 'Quiz',

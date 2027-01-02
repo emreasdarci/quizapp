@@ -5,10 +5,10 @@ import 'package:flutter/material.dart';
 import '../../core/services/demo_backend.dart';
 import '../../core/theme/app_tokens.dart';
 
-/// Reusable dark-themed modal sheet allowing the user to pick exactly 4
+/// Reusable dark-themed modal sheet allowing the user to pick up to 4
 /// favorite shows/movies from all titles in [DemoBackend.instance.shows].
 ///
-/// Returns `List<String>` of 4 selected `DemoShow.id` values on confirmation,
+/// Returns `List<String>` of selected `DemoShow.id` values on confirmation,
 /// or `null` if dismissed.
 class FavoriteShowsPickerSheet extends StatefulWidget {
   const FavoriteShowsPickerSheet({
@@ -120,8 +120,7 @@ class _FavoriteShowsPickerSheetState extends State<FavoriteShowsPickerSheet> {
       return true;
     }).toList();
 
-    final isReady = _selectedIds.length == _maxSelection;
-    final remaining = _maxSelection - _selectedIds.length;
+    final isReady = _selectedIds.isNotEmpty;
 
     return SafeArea(
       top: false,
@@ -170,8 +169,8 @@ class _FavoriteShowsPickerSheetState extends State<FavoriteShowsPickerSheet> {
                     children: [
                       Text(
                         isEn
-                            ? 'Pick Your 4 Favorite Titles'
-                            : 'Sevdiğin 4 Yapımı Seç',
+                            ? 'Pick up to 4 favorites'
+                            : 'En fazla 4 favori seç',
                         style: TextStyle(
                           fontSize: 17,
                           fontWeight: FontWeight.w800,
@@ -422,9 +421,7 @@ class _FavoriteShowsPickerSheetState extends State<FavoriteShowsPickerSheet> {
             // Confirm CTA
             FilledButton.icon(
               style: FilledButton.styleFrom(
-                backgroundColor: isReady
-                    ? AppTokens.violet
-                    : _c.surfaceMuted,
+                backgroundColor: isReady ? AppTokens.violet : _c.surfaceMuted,
                 foregroundColor: isReady ? Colors.white : _c.textSecondary,
                 padding: const EdgeInsets.symmetric(vertical: 14),
                 shape: RoundedRectangleBorder(
@@ -443,11 +440,11 @@ class _FavoriteShowsPickerSheetState extends State<FavoriteShowsPickerSheet> {
               label: Text(
                 isReady
                     ? (isEn
-                          ? 'Confirm 4 Favorites (4/4)'
-                          : '4 Favoriyi Onayla (4/4)')
+                          ? 'Save favorites (${_selectedIds.length}/4)'
+                          : 'Favorileri kaydet (${_selectedIds.length}/4)')
                     : (isEn
-                          ? 'Select $remaining more title${remaining == 1 ? '' : 's'}'
-                          : '$remaining yapım daha seç (${_selectedIds.length}/4)'),
+                          ? 'Select at least one title'
+                          : 'En az bir yapım seç'),
                 style: const TextStyle(
                   fontWeight: FontWeight.w700,
                   fontSize: 14,

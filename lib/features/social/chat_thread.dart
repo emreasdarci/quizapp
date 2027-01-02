@@ -41,6 +41,8 @@ class ChatThread extends StatefulWidget {
     required this.en,
     required this.onSend,
     this.onUndo,
+    this.onReport,
+    this.incomingBuilder,
     this.onInvite,
     this.onVisible,
     this.group = false,
@@ -51,6 +53,8 @@ class ChatThread extends StatefulWidget {
     this.emptyTitle,
     this.avatar,
   });
+  final ValueChanged<SocialChatMessage>? onReport;
+  final Widget Function(SocialChatMessage, Widget)? incomingBuilder;
   final Future<void> Function(String)? onUndo;
   final ValueChanged<String>? onInvite;
   final ValueChanged<String>? onVisible;
@@ -398,6 +402,12 @@ class _ChatThreadState extends State<ChatThread> {
     );
     if (mine && !m.removed && widget.onUndo != null) {
       row = GestureDetector(onLongPress: () => undo(m.id), child: row);
+    }
+    if (!mine && !m.removed && widget.onReport != null) {
+      row = GestureDetector(onLongPress: () => widget.onReport!(m), child: row);
+    }
+    if (!mine && !m.removed && widget.incomingBuilder != null) {
+      row = widget.incomingBuilder!(m, row);
     }
     if (!mine && !m.removed && m.status < 3 && widget.onVisible != null) {
       row = VisibilityDetector(

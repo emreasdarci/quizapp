@@ -1,4 +1,6 @@
 import '../../core/services/play_mode.dart';
+import '../../core/services/social_hub_service.dart';
+import '../social/live_room.dart';
 import 'marquee.dart';
 import '../social/inbox.dart';
 import '../../core/widgets/projection.dart';
@@ -68,9 +70,126 @@ class _HomeScreenState extends State<HomeScreen> {
       AppTranslations.instance.t(DemoBackend.instance.language, key);
 
   void _openRoom(String roomId) async {
-    await Navigator.of(
-      context,
-    ).push(MaterialPageRoute(builder: (_) => QuizRoomScreen(roomId: roomId)));
+    final backend = DemoBackend.instance;
+    final user = backend.currentUser;
+    final isEn = backend.language == 'en';
+    final canOnline =
+        accountsEnabled &&
+        signedInOnline &&
+        user != null &&
+        user.uid != 'local' &&
+        accounts.auth.currentUser?.id == user.uid;
+
+    if (!canOnline) {
+      await Navigator.of(
+        context,
+      ).push(MaterialPageRoute(builder: (_) => QuizRoomScreen(roomId: roomId)));
+      if (mounted) setState(() {});
+      return;
+    }
+
+    // Resolve pool key & display title for live matchmaking
+    String poolKey = roomId;
+    String title = roomId;
+    if (roomId.startsWith('CAT_')) {
+      poolKey = roomId.substring(4);
+      final cat = backend.categories
+          .where((c) => c.id.toLowerCase() == poolKey.toLowerCase())
+          .firstOrNull;
+      if (cat != null) title = isEn ? cat.nameEn : cat.nameTr;
+    } else if (roomId.toUpperCase().startsWith('ROOM-')) {
+      poolKey = roomId.substring(5);
+      final show = backend.shows
+          .where((s) => s.id.toLowerCase() == poolKey.toLowerCase())
+          .firstOrNull;
+      if (show != null) title = isEn ? show.titleEn : show.titleTr;
+    }
+
+    final idleCount = SocialHubService.instance
+        .idleCandidates(poolKey: poolKey)
+        .length;
+    final choice = await showModalBottomSheet<String>(
+      context: context,
+      useSafeArea: true,
+      showDragHandle: true,
+      backgroundColor: QuiZappColors.of(context).surface,
+      shape: const RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+      ),
+      builder: (ctx) {
+        final c = QuiZappColors.of(ctx);
+        return Padding(
+          padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                title,
+                style: TextStyle(
+                  color: c.textPrimary,
+                  fontSize: 19,
+                  fontWeight: FontWeight.w900,
+                ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                isEn
+                    ? 'How would you like to play?'
+                    : 'Nasıl yarışmak istersin?',
+                style: TextStyle(color: c.textSecondary, fontSize: 13),
+              ),
+              const SizedBox(height: 16),
+              FilledButton.icon(
+                style: FilledButton.styleFrom(
+                  padding: const EdgeInsets.symmetric(vertical: 14),
+                ),
+                onPressed: () => Navigator.pop(ctx, 'live'),
+                icon: const Icon(Icons.bolt_rounded),
+                label: Text(
+                  idleCount > 0
+                      ? (isEn
+                            ? 'Find Random Online Opponent ($idleCount ready)'
+                            : 'Rastgele Online Rakip Bul ($idleCount kişi müsait)')
+                      : (isEn
+                            ? 'Find Random Online Opponent'
+                            : 'Rastgele Online Rakip Bul'),
+                  style: const TextStyle(fontWeight: FontWeight.w800),
+                ),
+              ),
+              const SizedBox(height: 10),
+              OutlinedButton.icon(
+                style: OutlinedButton.styleFrom(
+                  padding: const EdgeInsets.symmetric(vertical: 14),
+                ),
+                onPressed: () => Navigator.pop(ctx, 'solo'),
+                icon: const Icon(Icons.sports_esports_rounded),
+                label: Text(
+                  isEn ? 'Play Solo (Bot Duel)' : 'Tek Oyna (Bot Düellosu)',
+                  style: const TextStyle(fontWeight: FontWeight.w800),
+                ),
+              ),
+            ],
+          ),
+        );
+      },
+    );
+
+    if (!mounted || choice == null) return;
+    if (choice == 'live') {
+      await openLive(context, {
+        'op': 'matchmake',
+        'pool': poolKey,
+        'count': 10,
+        'title': title,
+        'party': false,
+        'roomId': roomId,
+      });
+    } else {
+      await Navigator.of(
+        context,
+      ).push(MaterialPageRoute(builder: (_) => QuizRoomScreen(roomId: roomId)));
+    }
     if (mounted) setState(() {});
   }
 
@@ -488,9 +607,10 @@ class _HomeScreenState extends State<HomeScreen> {
                     context,
                     initialSelectedIds: const [],
                   );
-                  if (picked != null && picked.length == 4 && mounted) {
+                  if (picked != null && picked.isNotEmpty && mounted) {
                     backend.updateFavoriteShows(picked);
                     setState(() {});
+                    await SocialHubService.instance.syncMyProfile();
                   }
                 },
                 child: Container(
@@ -535,8 +655,8 @@ class _HomeScreenState extends State<HomeScreen> {
                             const SizedBox(height: 2),
                             Text(
                               isEn
-                                  ? 'Tap here to choose 4 favorite shows or movies'
-                                  : '4 favori dizi veya filmini kendin seçmek için dokun',
+                                  ? 'Tap to choose up to 4 favorite shows or movies'
+                                  : 'En fazla 4 favori dizi veya film seçmek için dokun',
                               style: TextStyle(
                                 fontSize: 12,
                                 color: c.textSecondary,

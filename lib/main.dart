@@ -1,3 +1,4 @@
+import 'features/auth/quick_onboarding_screen.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'dart:async';
 import 'package:app_links/app_links.dart';
@@ -5,6 +6,8 @@ import 'features/auth/account.dart';
 import 'core/services/ota_content_service.dart';
 import 'core/services/play_mode.dart';
 import 'core/services/rewarded_ad_service.dart';
+import 'core/services/social_hub_service.dart';
+import 'features/social/live_room.dart';
 import 'core/widgets/projection.dart';
 import 'core/services/studio.dart';
 import 'core/widgets/motion.dart';
@@ -59,6 +62,13 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
     });
   }
 
+  void _signedIn() {
+    if (DemoBackend.instance.currentUser?.needsProfileSetup == false) {
+      unawaited(SocialHubService.instance.start());
+    }
+    setState(() {});
+  }
+
   Future<void> _restoreOnline() async {
     final user = await restoreOnlineSession();
     if (!mounted || user == null) return;
@@ -72,8 +82,8 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
           action: 'online',
         );
       }
-      if (mounted) setState(() {});
     }
+    if (b.currentUser?.uid == user.id) _signedIn();
   }
 
   Future<void> _handleLink(Uri uri) async {
@@ -99,7 +109,7 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
         builder: (_) =>
             AccountSheet(en: DemoBackend.instance.language == 'en', link: uri),
       );
-      if (ok == true && mounted) setState(() {});
+      if (ok == true && mounted) _signedIn();
     } finally {
       _processing = false;
     }
@@ -122,7 +132,7 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
 
   @override
   Widget build(BuildContext context) {
-    final isSignedIn = DemoBackend.instance.currentUser != null;
+    final user = DemoBackend.instance.currentUser;
 
     return AnimatedBuilder(
       animation: Listenable.merge([
@@ -145,7 +155,14 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
                 disableAnimations:
                     media.disableAnimations || !Studio.instance.motion,
               ),
-              child: Projection(child: child!),
+              child: Projection(
+                child: Stack(
+                  children: [
+                    child!,
+                    _IncomingDuelOverlay(navigatorKey: _nav),
+                  ],
+                ),
+              ),
             );
           },
           debugShowCheckedModeBanner: false,
@@ -153,16 +170,124 @@ class _DiziFilmQuizAppState extends State<DiziFilmQuizApp> {
           theme: AppTheme.light,
           darkTheme: AppTheme.dark,
           home: Flourish(
-            key: ValueKey(isSignedIn),
-            child: isSignedIn
+            key: ValueKey((user?.uid, user?.needsProfileSetup)),
+            child: user != null && user.needsProfileSetup
+                ? QuickOnboardingScreen(
+                    initialEmail: user.email,
+                    provider: 'online',
+                    onCompleted: _signedIn,
+                  )
+                : user != null
                 ? HomeScreen(
-                    onLoggedOut: () => setState(() {}),
+                    onLoggedOut: () {
+                      unawaited(SocialHubService.instance.stop());
+                      setState(() {});
+                    },
                     onLanguageChanged: _setLanguage,
                   )
                 : LoginScreen(
-                    onSignedIn: () => setState(() {}),
+                    onSignedIn: _signedIn,
                     onLanguageChanged: _setLanguage,
                   ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _IncomingDuelOverlay extends StatelessWidget {
+  const _IncomingDuelOverlay({required this.navigatorKey});
+  final GlobalKey<NavigatorState> navigatorKey;
+
+  @override
+  Widget build(BuildContext context) {
+    return ValueListenableBuilder<MatchInvite?>(
+      valueListenable: SocialHubService.instance.incomingInvite,
+      builder: (context, inv, _) {
+        if (inv == null) return const SizedBox.shrink();
+        final en = DemoBackend.instance.language == 'en';
+        final navCtx = navigatorKey.currentContext;
+        return Positioned(
+          top: 0,
+          left: 0,
+          right: 0,
+          child: SafeArea(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(12, 8, 12, 0),
+              child: Material(
+                elevation: 8,
+                color: Theme.of(context).colorScheme.surfaceContainerHighest,
+                borderRadius: BorderRadius.circular(18),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 14,
+                    vertical: 12,
+                  ),
+                  child: Row(
+                    children: [
+                      CircleAvatar(
+                        radius: 22,
+                        backgroundImage: AssetImage(inv.senderAvatar),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              en
+                                  ? '${inv.senderName} challenges you!'
+                                  : '${inv.senderName} seni düelloya davet ediyor!',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                fontWeight: FontWeight.w900,
+                                fontSize: 13.5,
+                              ),
+                            ),
+                            const SizedBox(height: 2),
+                            Text(
+                              inv.title,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: Theme.of(context).textTheme.bodySmall,
+                            ),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(width: 6),
+                      TextButton(
+                        onPressed: () {
+                          unawaited(
+                            SocialHubService.instance
+                                .respondToMatchInvite(inv.inviteId, false)
+                                .catchError((_) {}),
+                          );
+                        },
+                        child: Text(en ? 'Skip' : 'Geç'),
+                      ),
+                      FilledButton(
+                        onPressed: () async {
+                          try {
+                            await SocialHubService.instance
+                                .respondToMatchInvite(inv.inviteId, true);
+                          } catch (_) {}
+                          if (navCtx != null && navCtx.mounted) {
+                            await openLive(navCtx, {
+                              'op': 'join',
+                              'code': inv.roomCode,
+                            });
+                          }
+                        },
+                        child: Text(en ? 'Play' : 'Kabul'),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
           ),
         );
       },

@@ -3,6 +3,7 @@ import '../social/dm_client.dart';
 import '../privacy/privacy.dart';
 import '../../core/services/ota_content_service.dart';
 import '../../core/services/play_mode.dart';
+import '../../core/services/social_hub_service.dart';
 import '../../core/widgets/cover_image.dart';
 import '../../core/widgets/screen_print.dart';
 import '../home/marquee.dart';
@@ -50,8 +51,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
       context,
       initialSelectedIds: currentIds,
     );
-    if (picked != null && picked.length == 4 && mounted) {
+    if (picked != null && picked.isNotEmpty && mounted) {
       backend.updateFavoriteShows(picked);
+      unawaited(SocialHubService.instance.syncMyProfile());
       setState(() {});
     }
   }
@@ -222,7 +224,11 @@ class _ProfileScreenState extends State<ProfileScreen> {
                                     ),
                                     builder: (_) => const AvatarPickerSheet(),
                                   );
-                              if (picked != null && mounted) setState(() {});
+                              if (picked != null && mounted) {
+                                backend.updateUserAvatar(picked.assetPath);
+                                unawaited(SocialHubService.instance.syncMyProfile());
+                                setState(() {});
+                              }
                             },
                             icon: const Icon(Icons.edit_outlined, size: 19),
                           ),
@@ -282,7 +288,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 SocialLinks(key: ValueKey(user.uid), uid: user.uid),
               const SizedBox(height: 12),
 
-              // Favori 4 Yapımım Card
+              // Favori Yapımlarım Card
               Card(
                 child: Padding(
                   padding: const EdgeInsets.all(16),
@@ -303,8 +309,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                               children: [
                                 Text(
                                   isEn
-                                      ? 'My 4 Favorite Titles'
-                                      : 'Favori 4 Yapımım',
+                                      ? 'My Favorite Titles'
+                                      : 'Favori Yapımlarım',
                                   style: const TextStyle(
                                     fontSize: 15,
                                     fontWeight: FontWeight.w800,
@@ -402,6 +408,29 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         setState(() {});
                       },
                     ),
+                    if (accountsEnabled && signedInOnline) ...[
+                      const Divider(),
+                      SwitchListTile(
+                        title: Text(
+                          isEn
+                              ? 'Open to random duel invites'
+                              : 'Rastgele düello davetlerine açığım',
+                        ),
+                        subtitle: Text(
+                          isEn
+                              ? 'Online players can invite you when you are not in a match'
+                              : 'Yarışmada değilken çevrimiçi oyuncular seni düelloya davet edebilir',
+                        ),
+                        secondary: const Icon(Icons.bolt_rounded),
+                        value: SocialHubService.instance.allowRandomInvites,
+                        onChanged: (on) async {
+                          await SocialHubService.instance.syncMyProfile(
+                            allowRandomInvites: on,
+                          );
+                          if (mounted) setState(() {});
+                        },
+                      ),
+                    ],
                   ],
                 ),
               ),

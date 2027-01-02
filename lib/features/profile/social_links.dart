@@ -24,6 +24,22 @@ Future<void> clearProfile(String uid) async {
   await prefs.remove(DemoBackend.eventKey(uid));
 }
 
+Future<Map<String, String>?> editProfileLinks(
+  BuildContext context,
+  Map<String, String> links,
+  bool en,
+) => showModalBottomSheet<Map<String, String>>(
+  context: context,
+  isScrollControlled: true,
+  useSafeArea: true,
+  builder: (_) => _Editor(links, en),
+);
+
+Future<bool> saveProfileLinks(String uid, Map<String, String> links) async {
+  final prefs = await SharedPreferences.getInstance();
+  return prefs.setString(keyFor(uid), jsonEncode(checkedHandles(links)));
+}
+
 class SocialLinks extends StatefulWidget {
   const SocialLinks({super.key, required this.uid});
   final String uid;
@@ -35,16 +51,9 @@ class _SocialLinksState extends State<SocialLinks> {
   late Future<Map<String, String>> saved = profileLinks(widget.uid);
   bool get en => DemoBackend.instance.language == 'en';
   Future<void> edit(Map<String, String> values) async {
-    final result = await showModalBottomSheet<Map<String, String>>(
-      context: context,
-      isScrollControlled: true,
-      useSafeArea: true,
-      builder: (_) => _Editor(values, en),
-    );
+    final result = await editProfileLinks(context, values, en);
     if (result == null || !mounted) return;
-    final prefs = await SharedPreferences.getInstance();
-    if (!mounted) return;
-    final ok = await prefs.setString(keyFor(widget.uid), jsonEncode(result));
+    final ok = await saveProfileLinks(widget.uid, result);
     if (!mounted) return;
     if (ok) {
       setState(() {

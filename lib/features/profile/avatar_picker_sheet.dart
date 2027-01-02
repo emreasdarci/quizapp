@@ -5,7 +5,8 @@ import '../../core/services/demo_backend.dart';
 import '../../core/theme/app_tokens.dart';
 
 class AvatarPickerSheet extends StatefulWidget {
-  const AvatarPickerSheet({super.key});
+  const AvatarPickerSheet({super.key, this.selectedAsset});
+  final String? selectedAsset;
 
   @override
   State<AvatarPickerSheet> createState() => _AvatarPickerSheetState();
@@ -20,7 +21,8 @@ class _AvatarPickerSheetState extends State<AvatarPickerSheet> {
     final c = QuiZappColors.of(context);
     final backend = DemoBackend.instance;
     final lang = backend.language;
-    final currentAvatar = backend.currentUser?.avatarAsset ?? '';
+    final currentAvatar =
+        widget.selectedAsset ?? backend.currentUser?.avatarAsset ?? '';
 
     final filtered = backend.avatars.where((a) {
       if (_selectedGroup != 'all' && a.group != _selectedGroup) return false;
@@ -142,7 +144,6 @@ class _AvatarPickerSheetState extends State<AvatarPickerSheet> {
                   final isSelected = av.assetPath == currentAvatar;
                   void selectAvatar() {
                     AppHaptics.tap();
-                    backend.updateUserAvatar(av.assetPath);
                     Navigator.of(context).pop(av);
                   }
 

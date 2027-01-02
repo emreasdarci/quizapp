@@ -31,6 +31,7 @@ class DemoUser {
     required this.username,
     required this.email,
     this.avatarAsset = 'assets/images/avatars/av_002.jpg',
+    this.needsProfileSetup = false,
     this.language = 'tr',
     this.coins = 50,
     this.points = 0,
@@ -41,13 +42,16 @@ class DemoUser {
     this.league = 'Figüran',
     this.dailyAdCount = 0,
     this.lastAdDate = '',
+    this.isPartnerOrganizer = false,
+    this.partnerName,
     List<String>? favoriteShowIds,
   }) : favoriteShowIds = List<String>.from(
          favoriteShowIds ?? defaultFavoriteShowIds,
        );
 
   final String uid;
-  final String username;
+  String username;
+  bool needsProfileSetup;
   final String email;
   String avatarAsset;
   String language;
@@ -60,6 +64,8 @@ class DemoUser {
   String league;
   int dailyAdCount;
   String lastAdDate; // yyyy-MM-dd
+  bool isPartnerOrganizer;
+  String? partnerName;
   List<String> favoriteShowIds;
 }
 
@@ -310,6 +316,11 @@ class DemoSocialEvent {
     required this.inviteCode,
     required this.hostName,
     required this.customQuestions,
+    this.poolType,
+    this.poolKey,
+    this.poolTitle,
+    this.usesCustomQuestions = true,
+    this.hostIsPartner = false,
     this.participantsCount = 1,
   });
 
@@ -322,6 +333,11 @@ class DemoSocialEvent {
   final String inviteCode;
   final String hostName;
   final List<DemoQuestion> customQuestions;
+  final String? poolType; // 'category' | 'show'
+  final String? poolKey;
+  final String? poolTitle;
+  final bool usesCustomQuestions;
+  final bool hostIsPartner;
   int participantsCount;
 
   /// Etkinlik bitiminden 5 gun sonra otomatik kapatilip silinir.
@@ -387,6 +403,19 @@ class DemoBackend {
     return normalized;
   }
 
+  void completeProfile({
+    required String username,
+    required String avatar,
+    required List<String> favorites,
+  }) {
+    final user = currentUser!;
+    user.username = username.trim();
+    user.avatarAsset = avatar;
+    user.favoriteShowIds = _normalizeFavoriteShowIds(favorites);
+    user.needsProfileSetup = false;
+    saveLocal();
+  }
+
   void updateFavoriteShows(List<String> showIds) {
     if (currentUser == null) return;
     currentUser!.favoriteShowIds = _normalizeFavoriteShowIds(showIds);
@@ -428,6 +457,25 @@ class DemoBackend {
     _owned.clear();
   }
 
+  static const int customQuestionMinRp = 2000; // Yıldız ligi ve üzeri
+  static const int maxEventQuestions = 50;
+
+  bool get canAuthorCustomEventQuestions {
+    final u = currentUser;
+    if (u == null) return false;
+    return u.isPartnerOrganizer || u.rankPoints >= customQuestionMinRp;
+  }
+
+  void updatePartnerStatus({required bool isPartner, String? partnerName}) {
+    final u = currentUser;
+    if (u == null) return;
+    u.isPartnerOrganizer = isPartner;
+    u.partnerName = (partnerName != null && partnerName.trim().isNotEmpty)
+        ? partnerName.trim()
+        : null;
+    saveLocal();
+  }
+
   Future<bool> saveEvents() async {
     final user = currentUser;
     if (user == null) return false;
@@ -439,6 +487,11 @@ class DemoBackend {
           'start': ev.startsAt.millisecondsSinceEpoch,
           'code': ev.inviteCode,
           'minutes': ev.endsAt.difference(ev.startsAt).inMinutes,
+          'poolType': ev.poolType,
+          'poolKey': ev.poolKey,
+          'poolTitle': ev.poolTitle,
+          'usesCustomQuestions': ev.usesCustomQuestions,
+          'hostIsPartner': ev.hostIsPartner,
           'questions': [
             for (final q in ev.customQuestions)
               [q.textTr, q.optionsTr, _questionSecrets[q.id]],
@@ -459,6 +512,7 @@ class DemoBackend {
         jsonDecode(prefs.getString(eventKey(user.uid)) ?? '[]') as List;
     for (final row in rows.reversed) {
       final start = DateTime.fromMillisecondsSinceEpoch(row['start']);
+      final savedQs = (row['questions'] as List?) ?? const [];
       createCustomEvent(
         title: row['title'],
         eventType: row['type'],
@@ -466,8 +520,13 @@ class DemoBackend {
         scheduledAtLabel: start.toString().substring(0, 16),
         savedCode: row['code'],
         durationMinutes: row['minutes'],
+        poolType: row['poolType'] as String?,
+        poolKey: row['poolKey'] as String?,
+        poolTitle: row['poolTitle'] as String?,
+        usesCustomQuestions: row['usesCustomQuestions'] != false,
+        enforcePermission: false,
         draftQuestions: [
-          for (final q in row['questions'])
+          for (final q in savedQs)
             (
               text: q[0] as String,
               options: List<String>.from(q[1]),
@@ -640,29 +699,52 @@ class DemoBackend {
     int durationMinutes = 60,
     DateTime? startsAt,
     String? savedCode,
+    String? poolType,
+    String? poolKey,
+    String? poolTitle,
+    bool usesCustomQuestions = true,
+    int readyQuestionCount = 10,
+    bool enforcePermission = true,
     required List<({String text, List<String> options, int correctIndex})>
     draftQuestions,
   }) {
     purgeExpiredEvents();
     final now = DateTime.now();
     final start = startsAt ?? now;
-    if (currentUser == null ||
-        title.trim().isEmpty ||
-        durationMinutes < 1 ||
-        draftQuestions.isEmpty ||
-        draftQuestions.length > 15 ||
-        draftQuestions.any(
-          (d) =>
-              d.text.trim().isEmpty ||
-              d.correctIndex < 0 ||
-              d.correctIndex > 3 ||
-              d.options.length != 4 ||
-              d.options.any((o) => o.trim().isEmpty) ||
-              d.options.map((o) => o.trim().toLowerCase()).toSet().length != 4,
-        )) {
+    if (currentUser == null || title.trim().isEmpty || durationMinutes < 1) {
       throw const DemoFunctionsException(
         'invalid-argument',
         'Etkinlik bilgileri geçersiz.',
+      );
+    }
+    if (usesCustomQuestions) {
+      if (enforcePermission && !canAuthorCustomEventQuestions) {
+        throw const DemoFunctionsException(
+          'permission-denied',
+          'Özel soru üretebilmek için Anlaşmalı Kurum onayı veya Yıldız ligi (2000+ RP) gerekir.',
+        );
+      }
+      if (draftQuestions.isEmpty ||
+          draftQuestions.length > maxEventQuestions ||
+          draftQuestions.any(
+            (d) =>
+                d.text.trim().isEmpty ||
+                d.correctIndex < 0 ||
+                d.correctIndex > 3 ||
+                d.options.length != 4 ||
+                d.options.any((o) => o.trim().isEmpty) ||
+                d.options.map((o) => o.trim().toLowerCase()).toSet().length !=
+                    4,
+          )) {
+        throw const DemoFunctionsException(
+          'invalid-argument',
+          'Etkinlik soruları geçersiz.',
+        );
+      }
+    } else if (poolKey == null || poolKey.trim().isEmpty) {
+      throw const DemoFunctionsException(
+        'invalid-argument',
+        'Hazır soru havuzu için bir yapım veya kategori seçin.',
       );
     }
     String code;
@@ -674,26 +756,69 @@ class DemoBackend {
     }
     final id = 'ev_${now.microsecondsSinceEpoch}_$code';
     final built = <DemoQuestion>[];
+    final cleanPoolKey = poolKey?.trim();
+    final catKeys = [
+      if (cleanPoolKey != null && cleanPoolKey.isNotEmpty) cleanPoolKey,
+      'event',
+    ];
 
-    for (var i = 0; i < draftQuestions.length; i++) {
-      final d = draftQuestions[i];
-      final qId = '${id}_q$i';
-      built.add(
-        DemoQuestion(
-          id: qId,
-          categoryId: 'event',
-          showId: id,
-          allCategoryKeys: const ['event'],
-          textTr: d.text,
-          textEn: d.text,
-          optionsTr: List.unmodifiable(d.options),
-          optionsEn: List.unmodifiable(d.options),
-          explanationTr:
-              'Etkinlik organizatörü tarafından belirlenen cevap anahtarı.',
-          explanationEn: 'Answer key defined by the event organizer.',
-        ),
+    if (usesCustomQuestions) {
+      for (var i = 0; i < draftQuestions.length; i++) {
+        final d = draftQuestions[i];
+        final qId = '${id}_q$i';
+        built.add(
+          DemoQuestion(
+            id: qId,
+            categoryId: cleanPoolKey ?? 'event',
+            showId: id,
+            allCategoryKeys: List.unmodifiable(catKeys),
+            textTr: d.text,
+            textEn: d.text,
+            optionsTr: List.unmodifiable(d.options),
+            optionsEn: List.unmodifiable(d.options),
+            explanationTr:
+                'Etkinlik organizatörü tarafından belirlenen cevap anahtarı.',
+            explanationEn: 'Answer key defined by the event organizer.',
+          ),
+        );
+        _questionSecrets[qId] = d.correctIndex;
+      }
+    } else {
+      final roomKey = poolType == 'show'
+          ? 'ROOM-$cleanPoolKey'
+          : 'CAT_$cleanPoolKey';
+      final pulled = questionsForRoom(
+        roomKey,
+        limit: readyQuestionCount.clamp(1, maxEventQuestions),
       );
-      _questionSecrets[qId] = d.correctIndex;
+      if (pulled.isEmpty) {
+        throw const DemoFunctionsException(
+          'failed-precondition',
+          'Seçili yapım/kategori için yeterli soru bulunamadı.',
+        );
+      }
+      for (var i = 0; i < pulled.length; i++) {
+        final src = pulled[i];
+        final qId = '${id}_q$i';
+        built.add(
+          DemoQuestion(
+            id: qId,
+            categoryId: cleanPoolKey ?? src.categoryId,
+            showId: id,
+            allCategoryKeys: List.unmodifiable(catKeys),
+            textTr: src.textTr,
+            textEn: src.textEn,
+            optionsTr: List.unmodifiable(src.optionsTr),
+            optionsEn: List.unmodifiable(src.optionsEn),
+            explanationTr: src.explanationTr,
+            explanationEn: src.explanationEn,
+            imageAsset: src.imageAsset,
+            audioAsset: src.audioAsset,
+            questionType: src.questionType,
+          ),
+        );
+        _questionSecrets[qId] = getRevealCorrectIndex(src.id);
+      }
     }
 
     final ev = DemoSocialEvent(
@@ -704,8 +829,17 @@ class DemoBackend {
       startsAt: start,
       endsAt: start.add(Duration(minutes: durationMinutes)),
       inviteCode: code,
-      hostName: currentUser?.username ?? 'Organizatör',
+      hostName:
+          (currentUser?.isPartnerOrganizer == true &&
+              currentUser?.partnerName != null)
+          ? currentUser!.partnerName!
+          : (currentUser?.username ?? 'Organizatör'),
       customQuestions: built,
+      poolType: poolType,
+      poolKey: cleanPoolKey,
+      poolTitle: poolTitle,
+      usesCustomQuestions: usesCustomQuestions,
+      hostIsPartner: currentUser?.isPartnerOrganizer == true,
       participantsCount: 1,
     );
     _owned.add(ev.id);
@@ -1137,6 +1271,7 @@ class DemoBackend {
         username: name,
         email: email,
         language: language,
+        needsProfileSetup: data['needsProfileSetup'] == true,
         avatarAsset: data['avatar'],
         coins: data['coins'],
         points: data['points'],
@@ -1146,6 +1281,8 @@ class DemoBackend {
         league: leagueForRp(data['rp']),
         dailyAdCount: data['bonus'],
         lastAdDate: data['day'],
+        isPartnerOrganizer: data['isPartner'] == true,
+        partnerName: data['partnerName'] as String?,
         favoriteShowIds: _normalizeFavoriteShowIds(
           List<String>.from(data['favorites']),
         ),
@@ -1165,6 +1302,7 @@ class DemoBackend {
     final prefs = _storage;
     if (u == null || prefs == null) return;
     final json = jsonEncode({
+      'needsProfileSetup': u.needsProfileSetup,
       'name': u.username,
       'avatar': u.avatarAsset,
       'coins': u.coins,
@@ -1174,6 +1312,8 @@ class DemoBackend {
       'rp': u.rankPoints,
       'bonus': u.dailyAdCount,
       'day': u.lastAdDate,
+      'isPartner': u.isPartnerOrganizer,
+      'partnerName': u.partnerName,
       'favorites': u.favoriteShowIds,
       'solved': solvedQuestionIds.toList(),
     });
@@ -1229,6 +1369,7 @@ class DemoBackend {
         : null;
     currentUser = DemoUser(
       uid: uid,
+      needsProfileSetup: action == 'online',
       username: username.isEmpty ? 'Sinefil' : username,
       email: email,
       avatarAsset: (avatarAsset != null && avatarAsset.isNotEmpty)

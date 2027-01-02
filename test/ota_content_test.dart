@@ -29,6 +29,7 @@ void main() {
     final b = DemoBackend.instance;
     await b.loadPack();
     b.signIn(username: 'Tester', email: 't@test.test', action: 'test');
+    b.currentUser!.rankPoints = DemoBackend.customQuestionMinRp;
     final ev = b.createCustomEvent(
       title: 'Local Night',
       eventType: 'test',

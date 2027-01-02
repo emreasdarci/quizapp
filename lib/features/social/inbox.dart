@@ -8,6 +8,7 @@ import '../../core/services/demo_backend.dart';
 import '../../core/services/dm_protocol.dart';
 import 'chat_thread.dart';
 import 'dm_client.dart';
+import 'social_inbox_screen.dart';
 
 class Inbox extends StatefulWidget {
   const Inbox({super.key, required this.user, required this.en, this.invite});
@@ -757,7 +758,9 @@ Future<void> openInbox(
     await Navigator.push(
       context,
       MaterialPageRoute(
-        builder: (_) => Inbox(user: user, en: en, invite: invite),
+        builder: (_) => (invite != null && invite.isNotEmpty)
+            ? Inbox(user: user, en: en, invite: invite)
+            : SocialInboxScreen(user: user, en: en),
       ),
     );
   }

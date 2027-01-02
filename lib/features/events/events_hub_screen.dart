@@ -288,24 +288,48 @@ class _EventsHubScreenState extends State<EventsHubScreen> {
                           runSpacing: 6,
                           crossAxisAlignment: WrapCrossAlignment.center,
                           children: [
-                            Container(
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 9,
-                                vertical: 4,
-                              ),
-                              decoration: BoxDecoration(
-                                color: c.brandSoft,
-                                borderRadius: BorderRadius.circular(8),
-                              ),
-                              child: Text(
-                                ev.eventType,
-                                style: TextStyle(
-                                  fontSize: 11,
-                                  fontWeight: FontWeight.w700,
-                                  color: c.brand,
+                            if (ev.poolTitle != null &&
+                                ev.poolTitle!.isNotEmpty)
+                              Container(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 9,
+                                  vertical: 4,
+                                ),
+                                decoration: BoxDecoration(
+                                  color: c.surfaceMuted,
+                                  borderRadius: BorderRadius.circular(8),
+                                  border: Border.all(color: c.border),
+                                ),
+                                child: Text(
+                                  ev.poolTitle!,
+                                  style: TextStyle(
+                                    fontSize: 11,
+                                    fontWeight: FontWeight.w700,
+                                    color: c.textPrimary,
+                                  ),
                                 ),
                               ),
-                            ),
+                            if (ev.hostIsPartner)
+                              Container(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 8,
+                                  vertical: 4,
+                                ),
+                                decoration: BoxDecoration(
+                                  color: c.gold.withValues(alpha: 0.16),
+                                  borderRadius: BorderRadius.circular(8),
+                                ),
+                                child: Text(
+                                  lang == 'en'
+                                      ? 'Partner'
+                                      : 'Anlaşmalı Kurum',
+                                  style: TextStyle(
+                                    fontSize: 10.5,
+                                    fontWeight: FontWeight.w800,
+                                    color: c.gold,
+                                  ),
+                                ),
+                              ),
 
                             Icon(
                               Icons.schedule_rounded,
@@ -364,7 +388,7 @@ class _EventsHubScreenState extends State<EventsHubScreen> {
                         ),
                         const SizedBox(height: 4),
                         Text(
-                          '${ev.hostName} • ${ev.customQuestions.length} ${lang == 'en' ? 'custom questions' : 'özel soru'} • ${ev.participantsCount} ${lang == 'en' ? 'invited' : 'katılımcı'}',
+                          '${ev.hostName} • ${ev.customQuestions.length} ${ev.usesCustomQuestions ? (lang == 'en' ? 'custom questions' : 'özel soru') : (lang == 'en' ? 'curated questions' : 'hazır soru')} • ${ev.participantsCount} ${lang == 'en' ? 'invited' : 'katılımcı'}',
                           style: TextStyle(
                             fontSize: 12.5,
                             color: c.textSecondary,
@@ -398,21 +422,37 @@ class _EventsHubScreenState extends State<EventsHubScreen> {
                                 !ev.upcoming &&
                                 !ev.isEntryClosed)
                               OutlinedButton.icon(
-                                onPressed: () => openLive(context, {
-                                  'op': 'create',
-                                  'party': true,
-                                  'title': ev.title,
-                                  'custom': [
-                                    for (final q in ev.customQuestions)
-                                      {
-                                        'text': q.textTr,
-                                        'opts': q.optionsTr,
-                                        'key': backend.getRevealCorrectIndex(
-                                          q.id,
-                                        ),
-                                      },
-                                  ],
-                                }),
+                                onPressed: () => openLive(
+                                  context,
+                                  ev.usesCustomQuestions || ev.poolKey == null
+                                      ? {
+                                          'op': 'create',
+                                          'party': true,
+                                          'title': ev.title,
+                                          'custom': [
+                                            for (final q in ev.customQuestions)
+                                              {
+                                                'text': q.textTr,
+                                                'opts': q.optionsTr,
+                                                'key': backend
+                                                    .getRevealCorrectIndex(
+                                                      q.id,
+                                                    ),
+                                              },
+                                          ],
+                                        }
+                                      : {
+                                          'op': 'create',
+                                          'party': true,
+                                          'title': ev.title,
+                                          'pool': ev.poolKey,
+                                          'count': ev.customQuestions.length
+                                              .clamp(
+                                                1,
+                                                DemoBackend.maxEventQuestions,
+                                              ),
+                                        },
+                                ),
                                 icon: const Icon(Icons.wifi),
                                 label: Text(
                                   lang == 'en'
@@ -512,6 +552,166 @@ class _CreateEventSheetState extends State<_CreateEventSheet> {
   }
 
   String _eventType = 'Şirket Etkinliği';
+  String _poolType = 'category'; // 'category' | 'show'
+  String? _poolKey;
+  String? _poolTitle;
+  bool _useCustomQuestions = false;
+  int _questionCount = 10;
+
+  @override
+  void initState() {
+    super.initState();
+    final b = DemoBackend.instance;
+    if (b.categories.isNotEmpty) {
+      _poolType = 'category';
+      _poolKey = b.categories.first.id;
+      _poolTitle = b.language == 'en'
+          ? b.categories.first.nameEn
+          : b.categories.first.nameTr;
+    }
+    _useCustomQuestions = b.canAuthorCustomEventQuestions;
+  }
+
+  Future<void> _pickPool() async {
+    final b = DemoBackend.instance;
+    final en = b.language == 'en';
+    final searchCtrl = TextEditingController();
+    int tab = _poolType == 'show' ? 1 : 0;
+    final picked =
+        await showModalBottomSheet<({String type, String key, String title})>(
+          context: context,
+          isScrollControlled: true,
+          useSafeArea: true,
+          showDragHandle: true,
+          backgroundColor: QuiZappColors.of(context).surface,
+          shape: const RoundedRectangleBorder(
+            borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+          ),
+          builder: (ctx) => StatefulBuilder(
+            builder: (ctx, refresh) {
+              final q = searchCtrl.text.trim().toLowerCase();
+              final cats = b.categories
+                  .where(
+                    (cat) =>
+                        q.isEmpty ||
+                        cat.nameTr.toLowerCase().contains(q) ||
+                        cat.nameEn.toLowerCase().contains(q),
+                  )
+                  .toList();
+              final shows = b.shows
+                  .where(
+                    (sh) =>
+                        q.isEmpty ||
+                        sh.titleTr.toLowerCase().contains(q) ||
+                        sh.titleEn.toLowerCase().contains(q),
+                  )
+                  .take(80)
+                  .toList();
+              return SizedBox(
+                height: MediaQuery.sizeOf(ctx).height * 0.72,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(18, 0, 18, 10),
+                      child: Text(
+                        en
+                            ? 'Select Title or Category'
+                            : 'Etkinlik için Yapım / Kategori Seç',
+                        style: const TextStyle(
+                          fontSize: 17,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 18),
+                      child: SegmentedButton<int>(
+                        segments: [
+                          ButtonSegment(
+                            value: 0,
+                            label: Text(en ? 'Categories' : 'Kategoriler'),
+                          ),
+                          ButtonSegment(
+                            value: 1,
+                            label: Text(en ? 'Titles' : 'Yapımlar'),
+                          ),
+                        ],
+                        selected: {tab},
+                        onSelectionChanged: (v) => refresh(() => tab = v.first),
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(18, 10, 18, 8),
+                      child: TextField(
+                        controller: searchCtrl,
+                        decoration: InputDecoration(
+                          isDense: true,
+                          prefixIcon: const Icon(Icons.search_rounded),
+                          hintText: en
+                              ? 'Search title or category…'
+                              : 'Yapım veya kategori ara…',
+                          border: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(14),
+                          ),
+                        ),
+                        onChanged: (_) => refresh(() {}),
+                      ),
+                    ),
+                    Expanded(
+                      child: tab == 0
+                          ? ListView.builder(
+                              itemCount: cats.length,
+                              itemBuilder: (_, i) {
+                                final cat = cats[i];
+                                final label = en ? cat.nameEn : cat.nameTr;
+                                return ListTile(
+                                  leading: Text(
+                                    cat.icon,
+                                    style: const TextStyle(fontSize: 20),
+                                  ),
+                                  title: Text(label),
+                                  onTap: () => Navigator.pop(ctx, (
+                                    type: 'category',
+                                    key: cat.id,
+                                    title: label,
+                                  )),
+                                );
+                              },
+                            )
+                          : ListView.builder(
+                              itemCount: shows.length,
+                              itemBuilder: (_, i) {
+                                final sh = shows[i];
+                                final label = en ? sh.titleEn : sh.titleTr;
+                                return ListTile(
+                                  leading: const Icon(Icons.movie_outlined),
+                                  title: Text(label),
+                                  subtitle: Text(sh.year),
+                                  onTap: () => Navigator.pop(ctx, (
+                                    type: 'show',
+                                    key: sh.id,
+                                    title: label,
+                                  )),
+                                );
+                              },
+                            ),
+                    ),
+                  ],
+                ),
+              );
+            },
+          ),
+        );
+    searchCtrl.dispose();
+    if (picked == null || !mounted) return;
+    setState(() {
+      _poolType = picked.type;
+      _poolKey = picked.key;
+      _poolTitle = picked.title;
+      warning = null;
+    });
+  }
 
   final _qTextCtrl = TextEditingController();
   final _optACtrl = TextEditingController();
@@ -547,13 +747,14 @@ class _CreateEventSheetState extends State<_CreateEventSheet> {
         q.length > 300 ||
         opts.any((o) => o.isEmpty || o.length > 120) ||
         opts.map((o) => o.toLowerCase()).toSet().length != 4 ||
-        _draftQuestions.length >= 15 ||
+        _draftQuestions.length >= _questionCount ||
         _draftQuestions.any(
           (item) => item.text.toLowerCase() == q.toLowerCase(),
         )) {
       setState(
-        () => warning =
-            'En fazla 15 farklı soru (300 karakter) ve her soruda 4 farklı şık (120 karakter) gir.',
+        () => warning = _draftQuestions.length >= _questionCount
+            ? 'Belirlediğin $_questionCount soru sayısına ulaştın. Daha fazla eklemek için soru sayısını artır.'
+            : 'Farklı bir soru (en fazla 300 karakter) ve 4 farklı şık (120 karakter) gir.',
       );
       return;
     }
@@ -574,11 +775,17 @@ class _CreateEventSheetState extends State<_CreateEventSheet> {
   }
 
   void _saveEvent() {
+    final b = DemoBackend.instance;
     final title = _titleCtrl.text.trim();
-    if (title.isEmpty || title.length > 100 || _draftQuestions.isEmpty) {
+    if (title.isEmpty || title.length > 100) {
       setState(
-        () => warning =
-            'Başlık (en fazla 100 karakter) ve en az bir soru gerekli.',
+        () => warning = 'Başlık (en fazla 100 karakter) gerekli.',
+      );
+      return;
+    }
+    if (_poolKey == null || _poolKey!.isEmpty) {
+      setState(
+        () => warning = 'Lütfen etkinlik için bir yapım veya kategori seç.',
       );
       return;
     }
@@ -586,29 +793,58 @@ class _CreateEventSheetState extends State<_CreateEventSheet> {
       setState(() => warning = 'Başlangıç saati geçmiş. Yeni bir saat seç.');
       return;
     }
-    if ([
-      _qTextCtrl,
-      _optACtrl,
-      _optBCtrl,
-      _optCCtrl,
-      _optDCtrl,
-    ].any((field) => field.text.trim().isNotEmpty)) {
-      setState(
-        () => warning =
-            'Kaydetmeden önce açık soruyu ekle veya alanları temizle.',
-      );
-      return;
+    if (_useCustomQuestions) {
+      if (!b.canAuthorCustomEventQuestions) {
+        setState(
+          () => warning =
+              'Kendi sorularını üretmek için Anlaşmalı Kurum onayı veya Yıldız ligi (2000+ RP) gerekir.',
+        );
+        return;
+      }
+      if (_draftQuestions.isEmpty) {
+        setState(() => warning = 'En az bir özel soru eklemelisin.');
+        return;
+      }
+      if (_draftQuestions.length != _questionCount) {
+        setState(
+          () => warning =
+              'Seçtiğin soru sayısı $_questionCount, eklenen ${_draftQuestions.length}. Kalan soruları ekle veya soru sayısını ${_draftQuestions.length} olarak güncelle.',
+        );
+        return;
+      }
+      if ([
+        _qTextCtrl,
+        _optACtrl,
+        _optBCtrl,
+        _optCCtrl,
+        _optDCtrl,
+      ].any((field) => field.text.trim().isNotEmpty)) {
+        setState(
+          () => warning =
+              'Kaydetmeden önce açık soruyu ekle veya alanları temizle.',
+        );
+        return;
+      }
     }
-    final ev = DemoBackend.instance.createCustomEvent(
-      title: title,
-      eventType: _eventType,
-      startsAt: start,
-      scheduledAtLabel: _scheduleCtrl.text.trim().isEmpty
-          ? 'Şimdi'
-          : _scheduleCtrl.text.trim(),
-      draftQuestions: _draftQuestions,
-    );
-    Navigator.of(context).pop(ev);
+    try {
+      final ev = b.createCustomEvent(
+        title: title,
+        eventType: _eventType,
+        startsAt: start,
+        scheduledAtLabel: _scheduleCtrl.text.trim().isEmpty
+            ? 'Şimdi'
+            : _scheduleCtrl.text.trim(),
+        poolType: _poolType,
+        poolKey: _poolKey,
+        poolTitle: _poolTitle,
+        usesCustomQuestions: _useCustomQuestions,
+        readyQuestionCount: _questionCount,
+        draftQuestions: _useCustomQuestions ? _draftQuestions : const [],
+      );
+      Navigator.of(context).pop(ev);
+    } on DemoFunctionsException catch (e) {
+      setState(() => warning = e.message);
+    }
   }
 
   @override
@@ -694,8 +930,264 @@ class _CreateEventSheetState extends State<_CreateEventSheet> {
               ],
             ),
             const Divider(height: 24),
+            Builder(
+              builder: (ctx) {
+                final b = DemoBackend.instance;
+                final c = QuiZappColors.of(ctx);
+                final u = b.currentUser;
+                final canCustom = b.canAuthorCustomEventQuestions;
+                final rp = u?.rankPoints ?? 0;
+                final minRp = DemoBackend.customQuestionMinRp;
+                final progress = (rp / minRp).clamp(0.0, 1.0);
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    const Text(
+                      '1) Yapım / Kategori Seçimi',
+                      style: TextStyle(fontWeight: FontWeight.w800),
+                    ),
+                    const SizedBox(height: 8),
+                    OutlinedButton.icon(
+                      onPressed: _pickPool,
+                      icon: Icon(
+                        _poolType == 'show'
+                            ? Icons.movie_outlined
+                            : Icons.category_outlined,
+                      ),
+                      label: Align(
+                        alignment: Alignment.centerLeft,
+                        child: Text(
+                          _poolTitle == null
+                              ? 'Yapım veya kategori seç…'
+                              : '${_poolType == 'show' ? 'Yapım' : 'Kategori'}: $_poolTitle',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(fontWeight: FontWeight.w700),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: 14),
+                    const Text(
+                      '2) Soru Kaynağı',
+                      style: TextStyle(fontWeight: FontWeight.w800),
+                    ),
+                    const SizedBox(height: 8),
+                    SegmentedButton<bool>(
+                      segments: [
+                        const ButtonSegment(
+                          value: false,
+                          icon: Icon(Icons.auto_awesome_outlined, size: 17),
+                          label: Text('Hazır Havuz'),
+                        ),
+                        ButtonSegment(
+                          value: true,
+                          icon: Icon(
+                            canCustom
+                                ? Icons.edit_note_rounded
+                                : Icons.lock_outline_rounded,
+                            size: 17,
+                          ),
+                          label: const Text('Kendi Sorularım'),
+                        ),
+                      ],
+                      selected: {_useCustomQuestions},
+                      onSelectionChanged: (s) {
+                        final wantCustom = s.first;
+                        if (wantCustom && !canCustom) {
+                          setState(() {
+                            warning =
+                                'Kendi sorularını üretmek için Anlaşmalı Kurum onayı veya Yıldız ligi ($minRp RP) gerekir.';
+                          });
+                          return;
+                        }
+                        setState(() {
+                          _useCustomQuestions = wantCustom;
+                          warning = null;
+                        });
+                      },
+                    ),
+                    if (!canCustom) ...[
+                      const SizedBox(height: 10),
+                      Container(
+                        padding: const EdgeInsets.all(12),
+                        decoration: BoxDecoration(
+                          color: c.surfaceMuted,
+                          borderRadius: BorderRadius.circular(14),
+                          border: Border.all(color: c.border),
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Row(
+                              children: [
+                                Icon(Icons.lock_rounded, size: 16, color: c.gold),
+                                const SizedBox(width: 6),
+                                const Expanded(
+                                  child: Text(
+                                    'Özel Soru Üretme Yetkisi Kilitli',
+                                    style: TextStyle(
+                                      fontWeight: FontWeight.w800,
+                                      fontSize: 12.5,
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              'Bu özellik yalnızca Anlaşmalı Kurumlara ve evde seviye artırıp Yıldız ligine ($minRp+ RP) ulaşan oyunculara açıktır.',
+                              style: TextStyle(
+                                fontSize: 12,
+                                color: c.textSecondary,
+                              ),
+                            ),
+                            const SizedBox(height: 8),
+                            LinearProgressIndicator(
+                              value: progress,
+                              minHeight: 6,
+                              borderRadius: BorderRadius.circular(6),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              'Mevcut seviyen: ${u?.league ?? 'Figüran'} ($rp / $minRp RP)',
+                              style: TextStyle(
+                                fontSize: 11.5,
+                                fontWeight: FontWeight.w700,
+                                color: c.textSecondary,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ] else if (u?.isPartnerOrganizer == true) ...[
+                      const SizedBox(height: 8),
+                      Text(
+                        'Anlaşmalı Kurum yetkisi aktif${u?.partnerName != null ? ' (${u!.partnerName})' : ''} — seçtiğin yapım/kategori için kendi sorularını üretebilirsin.',
+                        style: TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w700,
+                          color: c.gold,
+                        ),
+                      ),
+                    ] else ...[
+                      const SizedBox(height: 8),
+                      Text(
+                        '${u?.league} ($rp RP) yetkisi aktif — seçtiğin yapım/kategori için kendi sorularını üretebilirsin.',
+                        style: TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w700,
+                          color: c.correct,
+                        ),
+                      ),
+                    ],
+                    const SizedBox(height: 14),
+                    const Text(
+                      '3) Etkinlik Soru Sayısı',
+                      style: TextStyle(fontWeight: FontWeight.w800),
+                    ),
+                    const SizedBox(height: 6),
+                    Wrap(
+                      spacing: 6,
+                      runSpacing: 6,
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        for (final preset in const [5, 10, 15, 20, 30, 50])
+                          ChoiceChip(
+                            label: Text('$preset'),
+                            selected: _questionCount == preset,
+                            onSelected: (_) {
+                              final minAllowed = _useCustomQuestions &&
+                                      _draftQuestions.isNotEmpty
+                                  ? _draftQuestions.length
+                                  : 1;
+                              setState(() {
+                                _questionCount = preset < minAllowed
+                                    ? minAllowed
+                                    : preset;
+                                warning = null;
+                              });
+                            },
+                          ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Row(
+                      children: [
+                        IconButton.outlined(
+                          tooltip: 'Azalt',
+                          onPressed: _questionCount >
+                                  (_useCustomQuestions &&
+                                          _draftQuestions.isNotEmpty
+                                      ? _draftQuestions.length
+                                      : 1)
+                              ? () => setState(() {
+                                    _questionCount--;
+                                    warning = null;
+                                  })
+                              : null,
+                          icon: const Icon(Icons.remove_rounded, size: 18),
+                        ),
+                        Expanded(
+                          child: Slider(
+                            value: _questionCount.toDouble(),
+                            min: 1,
+                            max: DemoBackend.maxEventQuestions.toDouble(),
+                            divisions: DemoBackend.maxEventQuestions - 1,
+                            label: '$_questionCount soru',
+                            onChanged: (v) {
+                              final next = v.round();
+                              final minAllowed = _useCustomQuestions &&
+                                      _draftQuestions.isNotEmpty
+                                  ? _draftQuestions.length
+                                  : 1;
+                              setState(() {
+                                _questionCount = next < minAllowed
+                                    ? minAllowed
+                                    : next;
+                                warning = null;
+                              });
+                            },
+                          ),
+                        ),
+                        IconButton.outlined(
+                          tooltip: 'Artır',
+                          onPressed:
+                              _questionCount < DemoBackend.maxEventQuestions
+                              ? () => setState(() {
+                                    _questionCount++;
+                                    warning = null;
+                                  })
+                              : null,
+                          icon: const Icon(Icons.add_rounded, size: 18),
+                        ),
+                        const SizedBox(width: 4),
+                        Text(
+                          '$_questionCount',
+                          style: const TextStyle(
+                            fontSize: 15,
+                            fontWeight: FontWeight.w900,
+                          ),
+                        ),
+                      ],
+                    ),
+                    Text(
+                      _useCustomQuestions
+                          ? 'Hedef: $_questionCount özel soru (eklenen: ${_draftQuestions.length} / $_questionCount)'
+                          : 'Hazır havuzdan $_questionCount soru seçilecek (maks. ${DemoBackend.maxEventQuestions}).',
+                      style: TextStyle(
+                        fontSize: 11.5,
+                        color: c.textSecondary,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ],
+                );
+              },
+            ),
+            if (_useCustomQuestions) ...[
+            const SizedBox(height: 14),
             Text(
-              'Özel Soru & Cevap Anahtarı Ekle (${_draftQuestions.length} eklendi)',
+              'Özel Soru & Cevap Anahtarı Ekle (${_draftQuestions.length} / $_questionCount)',
               style: const TextStyle(fontWeight: FontWeight.w700),
             ),
             const SizedBox(height: 8),
@@ -812,6 +1304,7 @@ class _CreateEventSheetState extends State<_CreateEventSheet> {
                   ),
                 ),
               ),
+            ],
             ],
             const SizedBox(height: 16),
             if (warning != null)
